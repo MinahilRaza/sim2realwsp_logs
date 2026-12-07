@@ -1,0 +1,13 @@
+OUTPUT of code run 18 of at most 150:
+```
+n states 762
+orig(raw) systematic(mean)  [ 0.042  0.013  0.003  0.146 -0.012 -0.002 -0.065 -0.153] 
+          rms         [0.06  0.033 0.014 0.163 0.028 0.026 0.072 0.168] 
+          a7 sign flips vs clean: 0.123
+FixA(raw) systematic(mean)  [ 0.     0.003  0.    -0.001 -0.     0.     0.     0.002] 
+          rms         [0.018 0.026 0.005 0.048 0.01  0.011 0.022 0.051] 
+          a7 sign flips vs clean: 0.020
+orig implied steady eef drift per step (mm): [ 0.315 -0.016  0.259]
+FixA implied steady eef drift per step (mm): [-0.004  0.005 -0.01 ]
+
+```

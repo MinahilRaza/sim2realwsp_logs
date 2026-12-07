@@ -1,0 +1,9 @@
+OUTPUT of code run 43 of at most 150:
+```
+robot 0 FK err median/max mm 0.030203858972925813 0.3594234056458562
+robot 1 FK err median/max mm 0.024619274320340386 0.2721179679289636
+<cell-43>:36: RankWarning: Polyfit may be poorly conditioned
+  np.round([np.polyfit(dq_cmd[:,sel,j].ravel(), dq_real[:,sel,j].ravel(),1)[0] for j in range(7)],2))
+approach realized/commanded dq ratio (reg slope) per joint r0: [0.12 0.07 0.09 0.11 0.1  0.12 0.07]
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of code run 64 of at most 150:
+```
+TARGET perceive orig    : r0: zover +0.005 clean 0.10 hover 0.00 z20 +0.009 z40 -0.001 zmin -0.022 | r1: zover -0.016 clean 0.05 hover 0.00 z20 +0.009 z40 -0.036 zmin -0.044
+TARGET perceive q       : r0: zover +0.006 clean 0.00 hover 0.00 z20 +0.006 z40 +0.014 zmin -0.018 | r1: zover -0.010 clean 0.05 hover 0.00 z20 +0.008 z40 -0.017 zmin -0.030
+TARGET perceive q+eef   : r0: zover +0.011 clean 0.05 hover 0.00 z20 +0.006 z40 +0.021 zmin -0.018 | r1: zover -0.007 clean 0.10 hover 0.00 z20 +0.008 z40 -0.011 zmin -0.025
+TARGET perceive full    : r0: zover +0.006 clean 0.00 hover 0.00 z20 +0.005 z40 +0.011 zmin -0.020 | r1: zover -0.009 clean 0.10 hover 0.00 z20 +0.008 z40 -0.017 zmin -0.030
+TARGET perceive pot+hdl : r0: zover +0.003 clean 0.05 hover 0.00 z20 +0.008 z40 -0.010 zmin -0.026 | r1: zover -0.022 clean 0.05 hover 0.00 z20 +0.009 z40 -0.040 zmin -0.047
+
+```

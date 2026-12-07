@@ -1,0 +1,8 @@
+OUTPUT of code run 35 of at most 150:
+```
+['W0', 'b0']
+check saved == WA: True
+['b0.npy', 'W0.npy']
+2616
+
+```

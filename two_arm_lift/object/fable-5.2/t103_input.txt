@@ -1,0 +1,18 @@
+OUTPUT of code run 102 of at most 150:
+```
+r1 early (t0-15) pre-clip shoulder drive under B, recorded target: all 1.603284 | yaw<0 1.138813 | yaw<=-20 1.010084 | yaw<20 1.252576 | yaw>=0 2.181954
+g1_neg 1.220008 | g1_rule 1.411659 | midpoint(all, g1_neg) 1.411646 | midpoint(all, yaw<0) 1.371048
+   window t3-12: all 1.6706 yaw<0 1.1106 per-episode-median, yaw<0: 1.1112
+   window t0-12: all 1.5387 yaw<0 1.0229 per-episode-median, yaw<0: 1.0288
+   window t0-9: all 1.4029 yaw<0 0.7411 per-episode-median, yaw<0: 0.7068
+   window t3-15: all 1.7931 yaw<0 1.2047 per-episode-median, yaw<0: 1.1736
+  W0: rebuilt vs saved max|diff| 0.00e+00 | rebuilt vs original max|diff| 5.9990 | dtype saved float64
+  b0: rebuilt vs saved max|diff| 0.00e+00 | rebuilt vs original max|diff| 0.0733 | dtype saved float64
+  W1: rebuilt vs saved max|diff| 0.00e+00 | rebuilt vs original max|diff| 0.0000 | dtype saved float64
+  b1: rebuilt vs saved max|diff| 0.00e+00 | rebuilt vs original max|diff| 0.0000 | dtype saved float64
+  W2: rebuilt vs saved max|diff| 0.00e+00 | rebuilt vs original max|diff| 0.0594 | dtype saved float64
+  b2: rebuilt vs saved max|diff| 0.00e+00 | rebuilt vs original max|diff| 0.4883 | dtype saved float64
+S (re-reading vector, non-zero entries): {2: -0.014, 9: -0.028, 12: -0.028, 19: 0.0008, 20: 0.0863, 21: -0.0007, 22: 0.0229, 23: -0.0003, 24: 0.0638, 25: -0.0028, 26: -0.0, 27: -0.0301, 28: 0.0, 29: 0.0135, 30: 0.0, 31: -0.0001, 32: 0.0022, 33: 0.0008, 34: 0.0808, 35: -0.0007, 36: -0.0185, 37: -0.0003, 38: -0.0638, 39: -0.0018, 56: -0.028, 69: 0.004, 70: 0.0904, 71: -0.0097, 72: 0.0179, 73: -0.0251, 74: 0.0721, 75: 0.0182, 76: -0.0, 77: -0.0223, 78: 0.0011, 79: 0.0096, 80: -0.0011, 81: -0.02, 82: -0.0108, 83: 0.004, 84: 0.0876, 85: -0.0096, 86: -0.0151, 87: -0.0251, 88: -0.0692, 89: 0.0146, 106: -0.028}
+d_B norm 0.1061 | d_B . mref_B -0.1609 | gammas {0: 3.0348098470707705, 1: 1.4116591543802255}
+
+```

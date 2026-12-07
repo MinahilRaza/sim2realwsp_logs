@@ -1,0 +1,44 @@
+OUTPUT of code run 13 of at most 150:
+```
+           e  close_on  lift_on  grasp_on  lift-close  grasp-close
+count  100.0     100.0     88.0     100.0        88.0         74.0
+mean    49.5      70.4     86.3      64.6        19.7         23.8
+std     29.0      23.7     20.4      51.3        11.9         30.8
+min      0.0      35.0     56.0      -1.0         0.0          4.0
+25%     24.8      48.0     68.8      -1.0        11.8          9.0
+50%     49.5      72.0     84.5      70.5        20.0         18.5
+75%     74.2      92.0    100.0      90.0        26.2         26.0
+max     99.0     116.0    157.0     319.0        57.0        225.0
+train: lift-close vs grasp-close corr 0.44
+count     88.0
+mean      21.1
+std       45.9
+min     -180.0
+25%        1.0
+50%        5.0
+75%       15.0
+max      136.0
+dtype: float64
+     e  close_on  lift_on  grasp_on  lift-close  grasp-close  seed  tg_succ
+0    0        72     85.0        -1        13.0          NaN     0    False
+1    1        95    110.0       117        15.0         22.0     1     True
+2    2       105    116.0        -1        11.0          NaN     2     True
+3    3        99      NaN        -1         NaN          NaN     3    False
+4    4        94      NaN       110         NaN         16.0     4    False
+5    5        76    110.0       104        34.0         28.0     5     True
+6    6        53     80.0        -1        27.0          NaN     6     True
+7    7        61     76.0        82        15.0         21.0     7     True
+8    8        48     62.0        -1        14.0          NaN     8     True
+9    9        57     71.0        -1        14.0          NaN     9    False
+10  10        40     64.0        -1        24.0          NaN    10    False
+11  11        78     99.0       100        21.0         22.0    11     True
+12  12        46     67.0        84        21.0         38.0    12     True
+13  13        89    102.0       107        13.0         18.0    13     True
+14  14        65     90.0        -1        25.0          NaN    14    False
+15  15        37     68.0        69        31.0         32.0    15     True
+16  16        92    146.0       112        54.0         20.0    17    False
+17  17        78     84.0        -1         6.0          NaN    18    False
+18  18        35     60.0        -1        25.0          NaN    21    False
+19  19        50     91.0        -1        41.0          NaN    22    False
+
+```

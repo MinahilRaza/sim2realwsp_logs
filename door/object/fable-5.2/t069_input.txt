@@ -1,0 +1,13 @@
+OUTPUT of code run 68 of at most 150:
+```
+orig dtypes: float64 float64 | shapes (256, 64) (256,)
+matches W_V4: 0.0 0.0
+sig == sqrt(obs_var+eps): 0.0 | mu == obs_mean: 0.0
+max |W0_new| 6.82 (orig 0.42) | max |b0_new| 1.43 (orig 0.21)
+edited(): ['W0', 'b0']
+saved dtypes: float64 float64 | other tensors unchanged: True
+saved vs in-memory V4 actions: train max diff 0.00e+00, target max diff 0.00e+00
+float32 forward vs float64 in-memory: target max diff 2.15e-06, train max diff 2.06e-06
+files in /work/edited: ['b0.npy', 'W0.npy'] | best_1: ['b0.npy', 'W0.npy']
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of code run 37 of at most 150:
+```
+orig, train dyn            r0 dev mm @10/20/30/39:   0.0   0.0   0.0   0.0 | r1 dev@39   0.0 | r0 peak spd 0.330, spd 30-39 0.226 | d0@20/30/39 0.062 0.060 0.069
+base(mean-repl), train dyn r0 dev mm @10/20/30/39:   3.8   7.1   6.2   7.8 | r1 dev@39   5.0 | r0 peak spd 0.326, spd 30-39 0.229 | d0@20/30/39 0.065 0.061 0.072
+base(mean-repl), target dyn r0 dev mm @10/20/30/39:  26.5  69.8  83.1  79.7 | r1 dev@39  38.7 | r0 peak spd 0.605, spd 30-39 0.433 | d0@20/30/39 0.087 0.131 0.126
+G1 edit, target dyn        r0 dev mm @10/20/30/39:   7.4  12.7  15.7  19.7 | r1 dev@39  10.5 | r0 peak spd 0.430, spd 30-39 0.217 | d0@20/30/39 0.057 0.061 0.073
+G1 edit, train dyn         r0 dev mm @10/20/30/39:   8.3  19.3  25.1  27.9 | r1 dev@39   8.7 | r0 peak spd 0.288, spd 30-39 0.183 | d0@20/30/39 0.067 0.052 0.052
+
+```

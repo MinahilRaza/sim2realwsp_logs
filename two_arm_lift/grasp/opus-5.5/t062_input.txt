@@ -1,0 +1,11 @@
+OUTPUT of code run 60 of at most 150:
+```
+REF train gripper/orig (model contact): dz p10/50/90 [-0.006  0.004  0.016] dh [0.006 0.028 0.057]
+REF train recorded grasp0 onset:      dz p10/50/90 [-0.005  0.005  0.017] dh [0.007 0.026 0.055]
+TARGET recorded grasp0 onset (all):    dz p10/50/90 [-0.011 -0.     0.016] dh [0.005 0.02  0.052]
+F1g tgt gripper, train traj, lead<=10 n= 77: dz p10/50/90 [-0.008  0.007  0.017] dh [0.012 0.037 0.054] | train success of these eps 0.86
+F1g tgt gripper, train traj, lead>10  n= 21: dz p10/50/90 [-0.021 -0.009  0.004] dh [0.007 0.016 0.031] | train success of these eps 0.81
+orig tgt gripper, train traj (late case):  dz p10/50/90 [-0.005  0.006  0.017] dh [0.007 0.023 0.052]
+lead distribution (train traj): [ 0.   3.   5.5  9.  20. ]  frac >10: 0.21
+
+```

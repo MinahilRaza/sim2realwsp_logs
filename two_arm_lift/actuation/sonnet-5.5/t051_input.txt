@@ -1,0 +1,22 @@
+OUTPUT of code run 50 of at most 150:
+```
+j0 reach 0-25: mean|z| 0.80 frac|z|>1 0.33 frac|z|>2 0.01 | mean|v| train 0.091
+j1 reach 0-25: mean|z| 2.97 frac|z|>1 1.00 frac|z|>2 0.93 | mean|v| train 0.148
+j2 reach 0-25: mean|z| 0.69 frac|z|>1 0.18 frac|z|>2 0.02 | mean|v| train 0.082
+j3 reach 0-25: mean|z| 0.32 frac|z|>1 0.02 frac|z|>2 0.00 | mean|v| train 0.042
+j4 reach 0-25: mean|z| 0.62 frac|z|>1 0.17 frac|z|>2 0.00 | mean|v| train 0.068
+j5 reach 0-25: mean|z| 1.38 frac|z|>1 0.83 frac|z|>2 0.07 | mean|v| train 0.139
+j6 reach 0-25: mean|z| 1.46 frac|z|>1 0.60 frac|z|>2 0.38 | mean|v| train 0.082
+rec j0 reach frac|z|>1 0.28  later frac|z|>1 0.36  mean|z| later 0.83
+rec j1 reach frac|z|>1 0.99  later frac|z|>1 0.07  mean|z| later 0.35
+rec j2 reach frac|z|>1 0.20  later frac|z|>1 0.51  mean|z| later 1.09
+rec j3 reach frac|z|>1 0.02  later frac|z|>1 0.46  mean|z| later 0.86
+rec j4 reach frac|z|>1 0.16  later frac|z|>1 0.06  mean|z| later 0.34
+rec j5 reach frac|z|>1 0.82  later frac|z|>1 0.25  mean|z| later 0.70
+rec j6 reach frac|z|>1 0.60  later frac|z|>1 0.10  mean|z| later 0.42
+G1 target model joint5 dq mean by step (mrad): [ 0.  7. 24. 34. 38. 38. 34. 29. 26. 24.]
+joint5 v ref vs G1 (mean over eps, every 4 steps):
+[0.    0.148 0.155 0.155 0.153 0.146 0.127 0.085 0.055 0.04 ]
+[0.    0.223 0.229 0.186 0.163 0.138 0.097 0.068 0.037 0.036]
+
+```

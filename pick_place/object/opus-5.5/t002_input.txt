@@ -1,0 +1,30 @@
+OUTPUT of code run 1 of at most 150:
+```
+['target_rollouts.npz', 'policy.npz', 'rollout_labels.csv', 'edit_rules.json', 'train_rollouts.npz'] ['edited']
+{'env': (), 'seed': (100,), 'success': (100,), 'episode_return': (100,), 'obs': (100, 500, 64), 'actions': (100, 500, 8), 'rewards': (100, 500), 'is_success': (100, 500), 'obs_fields': (14,), 'phases': (100, 500, 6), 'phase_names': (6,), 'phase_first_step': (100, 6)}
+{'env': (), 'seed': (20,), 'success': (20,), 'episode_return': (20,), 'obs': (20, 500, 64), 'actions': (20, 500, 8), 'rewards': (20, 500), 'is_success': (20, 500), 'obs_fields': (14,), 'phases': (20, 500, 6), 'phase_names': (6,), 'phase_first_step': (20, 6)}
+                    file  episode  seed    label  episode_return reach grasp lift carry place back_off
+100  target_rollouts.npz        0     0  success          367.71    81   121  121   140   153      153
+101  target_rollouts.npz        1     1  failure           12.68   332    no   no    no    no       no
+102  target_rollouts.npz        2     2  success          411.73    55    62   74   102   112      112
+103  target_rollouts.npz        3     3  success          332.06   102   110  158   186   212      212
+104  target_rollouts.npz        4     4  failure           15.46   109    no   no    no    no       no
+105  target_rollouts.npz        5     5  failure           15.11    94   281   no    no    no       no
+106  target_rollouts.npz        6     6  success          376.10    79    91  114   134   154      154
+107  target_rollouts.npz        7     7  success          380.61    75    82  106   136   151      151
+108  target_rollouts.npz        8     8  success          398.77    63    73   84   114   130      130
+109  target_rollouts.npz        9     9  success          388.69    74    83  102   123   138      138
+110  target_rollouts.npz       10    10  success          395.09    66    76   90   121   132      132
+111  target_rollouts.npz       11    11  success          345.71   101   113  145   176   186      186
+112  target_rollouts.npz       12    12  success          391.35    71    75   95   122   139      139
+113  target_rollouts.npz       13    15  failure           18.94   150    72   88    no    no       no
+114  target_rollouts.npz       14    24  failure           24.15   107   112   no    no    no       no
+115  target_rollouts.npz       15    25  failure           17.16    91   275  293    no    no       no
+116  target_rollouts.npz       16    35  failure           14.90    no    no   no    no    no       no
+117  target_rollouts.npz       17    37  failure           47.47   201   304   no    no    no       no
+118  target_rollouts.npz       18    39  failure           19.08   134    no   no    no    no       no
+119  target_rollouts.npz       19    40  failure           77.02   258   222   no    no    no       no
+{'W0': (256, 64), 'b0': (256,), 'W1': (256, 256), 'b1': (256,), 'W2': (8, 256), 'b2': (8,)}
+{'milk_to_eef_pos': slice(0, 3, None), 'milk_to_eef_quat': slice(3, 7, None), 'milk_pos': slice(7, 10, None), 'milk_quat': slice(10, 14, None), 'joint_pos': slice(14, 21, None), 'joint_pos_cos': slice(21, 28, None), 'joint_pos_sin': slice(28, 35, None), 'joint_vel': slice(35, 42, None), 'joint_acc': slice(42, 49, None), 'eef_pos': slice(49, 52, None), 'eef_quat': slice(52, 56, None), 'eef_quat_site': slice(56, 60, None), 'gripper_qpos': slice(60, 62, None), 'gripper_qvel': slice(62, 64, None)}
+
+```

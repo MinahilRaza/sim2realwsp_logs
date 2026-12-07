@@ -1,0 +1,26 @@
+OUTPUT of code run 30 of at most 150:
+```
+train ep3 t45 grasp: eef rel [-8.  5. -9.] f1 [ 7.  2. -9.] f2 [-17.   7.  -9.] hand z axis (world) [-0.07  0.14 -0.99] hand y in handle frame [ 0.98 -0.2   0.01]
+TARGET stall points: finger positions in handle frame (inward, along, up) mm
+seed  0 r0 t= 21 eef [38.  2. 21.] f1 [ 13. -23.  20.] f2 [66. 29. 22.] fq [ 0.036 -0.039] hand-y·inward -0.71
+seed  0 r1 t= 15 eef [87. 60. 18.] f1 [71. 35. 19.] f2 [107.  93.  17.] fq [ 0.03  -0.039] hand-y·inward -0.52
+seed  3 r1 t= 26 eef [39.  5. 21.] f1 [ 74. -15.  19.] f2 [ 5. 25. 22.] fq [ 0.04  -0.039] hand-y·inward +0.86
+seed  4 r1 t= 20 eef [55. 51. 21.] f1 [29. 23. 22.] f2 [81. 79. 19.] fq [ 0.038 -0.039] hand-y·inward -0.68
+seed  7 r1 t= 13 eef [57.  9. 19.] f1 [ 74. -28.  19.] f2 [40. 44. 20.] fq [ 0.041 -0.039] hand-y·inward +0.42
+seed  8 r0 t=  7 eef [55. 10. 19.] f1 [ 62. -27.  19.] f2 [48. 44. 19.] fq [ 0.037 -0.035] hand-y·inward +0.20
+seed  9 r0 t= 45 eef [48. 24. 22.] f1 [80. -0. 25.] f2 [21. 44. 20.] fq [ 0.04  -0.033] hand-y·inward +0.80
+seed  9 r1 t= 19 eef [47.  7. 20.] f1 [ 74. -23.  19.] f2 [21. 37. 21.] fq [ 0.041 -0.039] hand-y·inward +0.65
+seed 10 r1 t= 26 eef [31. 27. 17.] f1 [61.  2. 16.] f2 [ 3. 51. 19.] fq [ 0.039 -0.038] hand-y·inward +0.76
+seed 11 r1 t= 17 eef [61. 28. 15.] f1 [ 73. -10.  15.] f2 [53. 56. 15.] fq [ 0.04  -0.029] hand-y·inward +0.30
+seed  2 r0 t= 18 eef [82. 16. 19.] f1 [ 69. -21.  19.] f2 [96. 54. 19.] fq [ 0.039 -0.041] hand-y·inward -0.33
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-28>", line 16, in <module>
+    o=O_tg[k,t]; f1,f2,yh,xh,zh=finger_positions(o,r)
+      ~~~~^^^^^
+IndexError: index 21 is out of bounds for axis 0 with size 20
+
+```

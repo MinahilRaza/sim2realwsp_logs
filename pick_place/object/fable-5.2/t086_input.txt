@@ -1,0 +1,34 @@
+OUTPUT of code run 85 of at most 150:
+```
+pre-contact train rows (6863, 7)
+joint 0 dq = 0.00258 a + 0.03426 qd (rms err 1.29e-05 rad, rms dq 3.54e-03) | qd' = 0.0880 a + 0.4453 qd (rms err 4.401e-04, rms 7.423e-02) | acc' = 1.142 a + -8.283 qd (rms err 8.34e-03, rms 6.51e-01)
+joint 1 dq = 0.00263 a + 0.03399 qd (rms err 3.55e-05 rad, rms dq 5.07e-04) | qd' = 0.0895 a + 0.4363 qd (rms err 1.425e-03, rms 9.532e-03) | acc' = 1.151 a + -8.356 qd (rms err 3.86e-02, rms 1.08e-01)
+joint 2 dq = 0.00255 a + 0.03375 qd (rms err 3.14e-05 rad, rms dq 2.76e-03) | qd' = 0.0865 a + 0.4304 qd (rms err 1.214e-03, rms 5.720e-02) | acc' = 1.104 a + -8.352 qd (rms err 3.34e-02, rms 4.85e-01)
+joint 3 dq = 0.00257 a + 0.03403 qd (rms err 3.21e-05 rad, rms dq 1.97e-03) | qd' = 0.0874 a + 0.4396 qd (rms err 1.239e-03, rms 4.245e-02) | acc' = 1.115 a + -8.231 qd (rms err 3.36e-02, rms 4.31e-01)
+joint 4 dq = 0.00247 a + 0.03426 qd (rms err 8.84e-05 rad, rms dq 5.48e-03) | qd' = 0.0835 a + 0.4506 qd (rms err 3.080e-03, rms 1.101e-01) | acc' = 1.046 a + -7.954 qd (rms err 5.60e-02, rms 4.75e-01)
+joint 5 dq = 0.00252 a + 0.03362 qd (rms err 1.15e-04 rad, rms dq 2.65e-03) | qd' = 0.0849 a + 0.4308 qd (rms err 3.381e-03, rms 5.546e-02) | acc' = 1.037 a + -8.034 qd (rms err 9.83e-02, rms 3.68e-01)
+joint 6 dq = 0.00159 a + 0.03909 qd (rms err 1.75e-04 rad, rms dq 6.04e-04) | qd' = 0.0551 a + 0.6015 qd (rms err 6.309e-03, rms 1.149e-02) | acc' = 0.785 a + -6.792 qd (rms err 1.21e-01, rms 1.57e-01)
+theory (kp50, crit. damped, 0.05 s): dq = 0.00250 a + 0.03510 qd ; qd' = 0.0877 a + 0.4535 qd
+eef_quat offset rot:
+ [[ 0.7067  0.7075 -0.    ]
+ [-0.7075  0.7067  0.    ]
+ [ 0.     -0.      1.    ]] max dev 0.0007761170097854907 | quat err up to sign 0.00046517931699177617 | frac sign flips 0.014511587611002815 | obs w min/max -0.27918741106987 0.12955787777900696 | obs x min/max 0.4965730309486389 0.9991804957389832
+eef_quat_site offset rot:
+ [[-0.7075  0.7067 -0.    ]
+ [-0.7067 -0.7075  0.    ]
+ [ 0.      0.      1.    ]] max dev 0.0007761626809350986 | quat err up to sign 0.0003878109317652645 | frac sign flips 0.05263157894736842 | obs w min/max 5.455764039652422e-06 0.4451683461666107 | obs x min/max -0.9637951850891113 0.9835255146026611
+eef_pos FK err max (m) 0.00043166879357035837
+milk_to_eef_pos lag check max err 0.012243530686948265
+milk_to_eef_quat as Re^T Rm max err up to sign 0.011317727471633787 frac neg sign 0.2998997995991984
+milk_to_eef_quat as Rm^T Re max err up to sign 1.4136364997032642 frac neg sign 0.325751503006012
+qinv(qe)*qm max err signed 1.981030842152995  up to sign 0.011317725719285937
+qm*qinv(qe) max err signed 1.9822901099181527  up to sign 1.3623810221625279
+qinv(qm)*qe max err signed 1.9879357728248648  up to sign 1.3912291862058999
+qe*qinv(qm) max err signed 1.9602793435719768  up to sign 1.3623810221625279
+finger rows (6863, 13) | qpos range 0.021326696500182152 0.04002070054411888 | c range -1.0 0.19999999999999996
+  c=-1.0 steady n= 4678  next qpos0 mean 0.0393 sd 0.0007  qvel0 mean 0.0019
+finger qpos' = 0.7204 qpos + 0.01150 qvel + -0.00522 c_next + 0.00585  (rms err 1.24e-04)
+finger qvel' = -5.8991 qpos + 0.02336 qvel + -0.11036 c_next + 0.12318  (rms err 2.55e-03, rms 1.85e-02)
+symmetry: max |qpos0+qpos1| 0.0009853057563304901  max |qvel0+qvel1| 0.011386709287762642
+
+```

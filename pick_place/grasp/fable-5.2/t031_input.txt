@@ -1,0 +1,37 @@
+OUTPUT of code run 30 of at most 150:
+```
+TRAINING reference: fingers reach carton width at lift onset +1 (median), 10-90 pct [-3, +3]
+orig                              | deficit at lift onset: median  10.9, max  35.3, n>13mm 8/17 | fingers reach carton width at lift onset +5 [min -4, max +15], n later than +5: 8, n earlier than -6: 0 | min margin to carton while hand high  11.9 mm
+close vote a=0.5, release vote b=0.0| deficit at lift onset: median   4.6, max  30.6, n>13mm 3/17 | fingers reach carton width at lift onset +2 [min -33, max +13], n later than +5: 4, n earlier than -6: 3 | min margin to carton while hand high   9.4 mm
+close vote a=0.5, release vote b=2.8| deficit at lift onset: median  -0.5, max  26.7, n>13mm 3/17 | fingers reach carton width at lift onset -3 [min -42, max +11], n later than +5: 3, n earlier than -6: 8 | min margin to carton while hand high -33.2 mm
+close vote a=0.75, release vote b=0.0| deficit at lift onset: median   2.4, max  20.7, n>13mm 1/17 | fingers reach carton width at lift onset -1 [min -36, max +9], n later than +5: 2, n earlier than -6: 4 | min margin to carton while hand high   5.2 mm
+close vote a=0.75, release vote b=2.8| deficit at lift onset: median  -5.1, max  24.3, n>13mm 2/17 | fingers reach carton width at lift onset -13 [min -49, max +10], n later than +5: 2, n earlier than -6: 11 | min margin to carton while hand high -38.0 mm
+close vote a=1.0, release vote b=0.0| deficit at lift onset: median  -3.0, max  20.7, n>13mm 1/17 | fingers reach carton width at lift onset -6 [min -39, max +9], n later than +5: 1, n earlier than -6: 7 | min margin to carton while hand high   4.4 mm
+close vote a=1.0, release vote b=2.8| deficit at lift onset: median -18.5, max  24.3, n>13mm 1/17 | fingers reach carton width at lift onset -14 [min -47, max +10], n later than +5: 1, n earlier than -6: 14 | min margin to carton while hand high -38.0 mm
+
+window offsets for a=0.75, b=2.8: {'K0': -0.08, 'K1': 0.68, 'K2': 0.06, 'K3': -3.16, 'K4': -2.07}
+
+per-episode, a=0.75 b=2.8 vs orig:
+    seed      x    wg  lift  orig_w_lift  new_w_lift  orig_reach  new_reach  new_relz_at_reach  new_min_high
+0      0  0.119  37.1    78         72.4        46.0        15.0        4.0                5.1          57.1
+1      1  0.181  50.0   106         60.3        15.2         4.0      -39.0               10.6          12.0
+2      2  0.023  44.7    51         60.9        69.0         8.0       10.0                5.8          73.1
+3      3  0.211  43.4   144         77.9        57.3        15.0      -49.0                4.8          59.6
+4      4  0.174  48.8   114         38.4         3.3        -4.0      -43.0               10.5          14.4
+5      5  0.134   NaN    90         52.9         5.0        15.0       15.0                NaN          40.8
+6      6  0.132  46.7    77         57.6        49.9         5.0      -21.0               10.0          39.3
+7      7  0.086  43.1    75         67.7        21.8        10.0      -11.0                6.3          57.8
+8      8  0.077  55.4    60         62.8        50.3         3.0       -3.0                4.7          74.5
+9      9  0.110  48.4    69         61.6        46.7         7.0       -6.0                6.2          53.1
+10    10  0.062  56.3    62         61.8        53.6         4.0       -3.0                5.0          64.4
+11    11  0.181  37.1    97         45.6         7.7         4.0      -24.0                9.5          26.8
+12    12  0.100  41.3    67         50.5        26.5         4.0      -11.0                7.1          45.6
+13    13  0.198  42.5   100         60.3         1.6         7.0      -28.0                9.3          24.0
+14    14  0.173  38.6    90         44.5        24.9         3.0      -13.0                7.1          43.6
+15    15  0.092  47.5    63         60.9        56.8         9.0        6.0                5.6          72.7
+16    17  0.182  40.0   110         38.4        13.5        -1.0      -17.0                4.7          64.5
+17    18  0.147  55.0    83         74.5        58.2         8.0      -19.0                8.5          50.7
+18    21  0.022   NaN    59         58.6        58.7        15.0       15.0                NaN          69.4
+19    22  0.089   NaN    80         48.0        19.0        15.0       15.0                NaN          50.8
+
+```

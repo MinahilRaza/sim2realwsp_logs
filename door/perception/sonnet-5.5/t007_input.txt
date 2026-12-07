@@ -1,0 +1,31 @@
+OUTPUT of code run 5 of at most 150:
+```
+mean over eps&time [ 0.0098 -0.0001 -0.0001]
+per-episode mean (x): [0.0101 0.0096 0.0089 0.0098 0.0105 0.0085 0.0098 0.0086 0.0097 0.0096
+ 0.0096 0.0093 0.0103 0.0117 0.0095 0.0104 0.0104 0.0098 0.0105 0.0097]
+within-episode std (x,y,z): [0.0028 0.0028 0.0027]
+lag-1 autocorr of residual [-0.06 -0.06 -0.13]
+residual corr between axes [[ 1.   -0.06  0.07]
+ [-0.06  1.   -0.02]
+ [ 0.07 -0.02  1.  ]]
+ep0 x series [0.0104 0.0103 0.0139 0.0062 0.003  0.0078 0.0112 0.0141 0.0127 0.0072
+ 0.007  0.0116 0.008  0.0145 0.014 ]
+dist at t=0.. [0.248 0.279 0.275 0.283 0.256]
+door_pos             2nd-diff mean abs train 9.00e-10 target 9.00e-10 ratio 1.00
+handle_pos           2nd-diff mean abs train 7.57e-08 target 5.74e-03 ratio 75789.59
+hinge_qpos           2nd-diff mean abs train 1.22e-10 target 1.22e-10 ratio 0.99
+door_to_eef_pos      2nd-diff mean abs train 4.89e-04 target 5.12e-04 ratio 1.05
+handle_to_eef_pos    2nd-diff mean abs train 4.89e-04 target 5.76e-03 ratio 11.77
+handle_qpos          2nd-diff mean abs train 1.22e-06 target 1.22e-06 ratio 1.00
+joint_pos            2nd-diff mean abs train 6.01e-04 target 5.97e-04 ratio 0.99
+joint_pos_cos        2nd-diff mean abs train 1.45e-04 target 1.45e-04 ratio 1.00
+joint_pos_sin        2nd-diff mean abs train 5.66e-04 target 5.62e-04 ratio 0.99
+joint_vel            2nd-diff mean abs train 2.44e-02 target 2.52e-02 ratio 1.03
+joint_acc            2nd-diff mean abs train 6.60e-01 target 6.79e-01 ratio 1.03
+eef_pos              2nd-diff mean abs train 4.89e-04 target 5.12e-04 ratio 1.05
+eef_quat             2nd-diff mean abs train 4.62e-04 target 4.66e-04 ratio 1.01
+eef_quat_site        2nd-diff mean abs train 5.83e-04 target 5.89e-04 ratio 1.01
+gripper_qpos         2nd-diff mean abs train 1.02e-03 target 1.05e-03 ratio 1.03
+gripper_qvel         2nd-diff mean abs train 3.63e-02 target 3.71e-02 ratio 1.02
+
+```

@@ -1,0 +1,62 @@
+OUTPUT of code run 27 of at most 150:
+```
+TRAIN  per phase: n | close frac orig -> edit | close->open flips | open->close flips | mean |d arm action| (clipped)
+   A reref
+      approach     n   6509 | 0.11 -> 0.14 | c->o 0.007 | o->c 0.041 | arm 0.087
+      precontact   n    799 | 0.77 -> 0.75 | c->o 0.048 | o->c 0.023 | arm 0.123
+      hold_rest    n   1699 | 0.90 -> 0.88 | c->o 0.019 | o->c 0.001 | arm 0.085
+      lifted       n   3874 | 0.82 -> 0.80 | c->o 0.022 | o->c 0.001 | arm 0.088
+      after_place  n  31772 | 0.49 -> 0.48 | c->o 0.003 | o->c 0.000 | arm 0.065
+      other        n   5347 | 0.53 -> 0.51 | c->o 0.024 | o->c 0.012 | arm 0.089
+   B gain k6
+      approach     n   6509 | 0.11 -> 0.02 | c->o 0.092 | o->c 0.001 | arm 0.225
+      precontact   n    799 | 0.77 -> 0.41 | c->o 0.362 | o->c 0.000 | arm 0.209
+      hold_rest    n   1699 | 0.90 -> 0.96 | c->o 0.001 | o->c 0.057 | arm 0.095
+      lifted       n   3874 | 0.82 -> 0.79 | c->o 0.031 | o->c 0.005 | arm 0.071
+      after_place  n  31772 | 0.49 -> 0.14 | c->o 0.349 | o->c 0.000 | arm 0.710
+      other        n   5347 | 0.53 -> 0.52 | c->o 0.086 | o->c 0.078 | arm 0.206
+   E bias-1
+      approach     n   6509 | 0.11 -> 0.02 | c->o 0.083 | o->c 0.000 | arm 0.000
+      precontact   n    799 | 0.77 -> 0.39 | c->o 0.378 | o->c 0.000 | arm 0.000
+      hold_rest    n   1699 | 0.90 -> 0.74 | c->o 0.161 | o->c 0.000 | arm 0.000
+      lifted       n   3874 | 0.82 -> 0.71 | c->o 0.108 | o->c 0.000 | arm 0.000
+      after_place  n  31772 | 0.49 -> 0.33 | c->o 0.157 | o->c 0.000 | arm 0.000
+      other        n   5347 | 0.53 -> 0.27 | c->o 0.261 | o->c 0.000 | arm 0.000
+   C gate
+      approach     n   6509 | 0.11 -> 0.00 | c->o 0.104 | o->c 0.000 | arm 0.007
+      precontact   n    799 | 0.77 -> 0.30 | c->o 0.471 | o->c 0.000 | arm 0.015
+      hold_rest    n   1699 | 0.90 -> 0.90 | c->o 0.006 | o->c 0.005 | arm 0.018
+      lifted       n   3874 | 0.82 -> 0.82 | c->o 0.001 | o->c 0.002 | arm 0.006
+      after_place  n  31772 | 0.49 -> 0.00 | c->o 0.486 | o->c 0.000 | arm 0.005
+      other        n   5347 | 0.53 -> 0.39 | c->o 0.145 | o->c 0.003 | arm 0.019
+TARGET  per phase: n | close frac orig -> edit | close->open flips | open->close flips | mean |d arm action| (clipped)
+   A reref
+      approach     n   1524 | 0.06 -> 0.08 | c->o 0.007 | o->c 0.025 | arm 0.077
+      precontact   n    371 | 0.65 -> 0.64 | c->o 0.035 | o->c 0.024 | arm 0.117
+      hold_rest    n    515 | 0.88 -> 0.88 | c->o 0.000 | o->c 0.004 | arm 0.078
+      lifted       n    673 | 0.87 -> 0.86 | c->o 0.016 | o->c 0.000 | arm 0.096
+      after_place  n   3483 | 0.47 -> 0.47 | c->o 0.002 | o->c 0.000 | arm 0.067
+      other        n   3434 | 0.54 -> 0.53 | c->o 0.026 | o->c 0.022 | arm 0.104
+   B gain k6
+      approach     n   1524 | 0.06 -> 0.01 | c->o 0.050 | o->c 0.000 | arm 0.238
+      precontact   n    371 | 0.65 -> 0.35 | c->o 0.310 | o->c 0.005 | arm 0.187
+      hold_rest    n    515 | 0.88 -> 0.93 | c->o 0.000 | o->c 0.050 | arm 0.113
+      lifted       n    673 | 0.87 -> 0.89 | c->o 0.000 | o->c 0.019 | arm 0.050
+      after_place  n   3483 | 0.47 -> 0.21 | c->o 0.258 | o->c 0.000 | arm 0.649
+      other        n   3434 | 0.54 -> 0.44 | c->o 0.158 | o->c 0.063 | arm 0.237
+   E bias-1
+      approach     n   1524 | 0.06 -> 0.01 | c->o 0.048 | o->c 0.000 | arm 0.000
+      precontact   n    371 | 0.65 -> 0.31 | c->o 0.340 | o->c 0.000 | arm 0.000
+      hold_rest    n    515 | 0.88 -> 0.49 | c->o 0.390 | o->c 0.000 | arm 0.000
+      lifted       n    673 | 0.87 -> 0.78 | c->o 0.097 | o->c 0.000 | arm 0.000
+      after_place  n   3483 | 0.47 -> 0.40 | c->o 0.065 | o->c 0.000 | arm 0.000
+      other        n   3434 | 0.54 -> 0.26 | c->o 0.282 | o->c 0.000 | arm 0.000
+   C gate
+      approach     n   1524 | 0.06 -> 0.00 | c->o 0.058 | o->c 0.000 | arm 0.006
+      precontact   n    371 | 0.65 -> 0.17 | c->o 0.477 | o->c 0.000 | arm 0.015
+      hold_rest    n    515 | 0.88 -> 0.88 | c->o 0.004 | o->c 0.002 | arm 0.021
+      lifted       n    673 | 0.87 -> 0.88 | c->o 0.001 | o->c 0.003 | arm 0.008
+      after_place  n   3483 | 0.47 -> 0.00 | c->o 0.470 | o->c 0.000 | arm 0.006
+      other        n   3434 | 0.54 -> 0.26 | c->o 0.282 | o->c 0.004 | arm 0.020
+
+```

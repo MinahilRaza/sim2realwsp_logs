@@ -1,0 +1,77 @@
+OUTPUT of code run 42 of at most 150:
+```
+===== edit_shoulder_dir =====
+def edit_shoulder_dir(W, dvec, mref, gammas):
+    """trial edit: shoulder_r' = shoulder_r - gamma_r * dvec.(h1 - mref)   (rows 1 and 9 of W2, and b2)"""
+    Wn = {k: v.copy() for k, v in W.items()}
+    for r in (0, 1):
+        j = 8*r + 1
+        Wn['W2'][j] = W['W2'][j] - gammas[r] * dvec
+        Wn['b2'][j] = W['b2'][j] + gammas[r] * (dvec @ mref)
+    return Wn
+
+
+===== make_dir2 =====
+def make_dir2(m_hi, m_lo, ortho_vecs):
+    """direction along (m_hi - m_lo), orthogonalised (Gram-Schmidt) against the given difference vectors, normalised so that phi(m_hi)=1, phi(m_lo)=0"""
+    d = m_hi - m_lo; B = []
+    for v in ortho_vecs:
+        v = v.copy()
+        for bvec in B: v = v - (v @ bvec) * bvec
+        if np.linalg.norm(v) > 1e-9: B.append(unit(v))
+    for bvec in B: d = d - (d @ bvec) * bvec
+    return d / (d @ (m_hi - m_lo))
+
+
+===== build_B =====
+def build_B(W, scale=1.0, db=DB):
+    """Component B: size-proportional vertical re-reading. x' = x + s(x) * S with s = ((h0z+h1z)/2 - pot_z - 0.06)/0.014.
+    Implemented as W0' = W0 + (W0 S_n) a^T, b0' = b0 + (W0 S_n) s0. Only W0 columns 2, 9, 12 and b0 change."""
+    S = np.zeros(119)
+    S[2] = -db; S[9] = -2 * db; S[12] = -2 * db                     # pot centre z, handle z (training-pot values for the same handle clearance)
+    for r in (0, 1):
+        S[F[f'robot{r}_eef_pos']][2] = 0                            # (placeholder, set below with explicit index)
+    S[56] = -2 * db; S[106] = -2 * db                               # gripper heights
+    for r in (0, 1):
+        jp = F[f'robot{r}_joint_pos']; jc = F[f'robot{r}_joint_pos_cos']; js = F[f'robot{r}_joint_pos_sin']
+        S[jp] = DQ_REF[r]; S[jc] = -np.sin(QREF[r]) * DQ_REF[r]; S[js] = np.cos(QREF[r]) * DQ_REF[r]
+    S = S * scale
+    Sn = S / sd
+    a = np.zeros(119); a[9] = 0.5 * sd[9] / db; a[12] = 0.5 * sd[12] / db; a[2] = -sd[2] / db
+    s0 = (0.5 * mu[9] + 0.5 * mu[12] - mu[2] - 0.06) / db
+    v = W['W0'] @ Sn
+    Wn = {k: x.copy() for k, x in W.items()}
+    Wn['W0'] = W['W0'] + np.outer(v, a); Wn['b0'] = W['b0'] + v * s0
+    return Wn, S
+
+
+===== phi_of =====
+def phi_of(H, d=d_g, mref=m_grasp): return (H - mref) @ d
+
+
+===== td_summary =====
+def td_summary(name, P, b, grasp_first=None, show=True):
+    res = {}
+    for r in (0, 1):
+        td = touchdown(P, r, b); ok = td['t'] >= 0; res[r] = td
+        if show:
+            g = P[np.arange(len(P)), np.maximum(td['t'], 0)]
+            gl = g2h_local(g, r) * (np.array([1, 1, 1]) if r == 0 else np.array([-1, -1, 1]))
+            print(f' {name} r{r}: touch in {ok.mean():.2f}; t_touch 10/50/90 {np.nanpercentile(td["t"][ok], [10, 50, 90])}; sd mm 10/25/50/75 {np.round(np.nanpercentile(td["sd"][ok], [10, 25, 50, 75]) * 1000, 1)}; share sd>4mm {(td["sd"][ok] > 0.004).mean():.2f}; straddle {td["straddle"][ok].mean():.2f}; g2h_local at touch median {np.round(np.median(gl[ok], 0) * 1000, 1)} mm')
+    return res
+
+
+W_A <class 'dict'> ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+   W2: |delta| max 0.0443, fro 0.3533, rows changed 2 [1 9]
+   b2: |delta| max 0.4969, fro 0.6051, rows changed 2 [1 9]
+W_B <class 'dict'> ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+   W0: |delta| max 5.9990, fro 43.8229, rows changed 256 [ 0  1  2  3  4  5  6  7  8  9 10 11]
+   b0: |delta| max 0.0733, fro 0.4322, rows changed 256 [ 0  1  2  3  4  5  6  7  8  9 10 11]
+W_AB <class 'dict'> ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+   W0: |delta| max 5.9990, fro 43.8229, rows changed 256 [ 0  1  2  3  4  5  6  7  8  9 10 11]
+   b0: |delta| max 0.0733, fro 0.4322, rows changed 256 [ 0  1  2  3  4  5  6  7  8  9 10 11]
+   W2: |delta| max 0.0443, fro 0.3533, rows changed 2 [1 9]
+   b2: |delta| max 0.4969, fro 0.6051, rows changed 2 [1 9]
+W_orig <class 'dict'> ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+
+```

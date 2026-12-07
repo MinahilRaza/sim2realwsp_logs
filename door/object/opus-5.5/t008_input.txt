@@ -1,0 +1,14 @@
+OUTPUT of code run 7 of at most 150:
+```
+tr d> 0.03 n 1091 eps 9 mean dhq 0.002 frac neg<-0.01 0.0
+tr d> 0.04 n 293 eps 1 mean dhq 0.0003 frac neg<-0.01 0.0
+tr d> 0.05 n 0 eps 0 mean dhq None frac neg<-0.01 None
+tr d> 0.06 n 0 eps 0 mean dhq None frac neg<-0.01 None
+tg d> 0.03 n 4588 eps 20 mean dhq -0.0006 frac neg<-0.01 0.09
+tg d> 0.04 n 3125 eps 18 mean dhq -0.0037 frac neg<-0.01 0.12
+tg d> 0.05 n 1490 eps 18 mean dhq -0.0098 frac neg<-0.01 0.23
+tg d> 0.06 n 307 eps 17 mean dhq -0.0211 frac neg<-0.01 0.59
+train ep 9 [(40, np.float32(0.081), np.float32(-0.001), 0.047, np.float32(-0.0)), (70, np.float32(0.047), np.float32(-0.0), 0.047, np.float32(0.0)), (100, np.float32(0.022), np.float32(-0.0), 0.048, np.float32(0.0)), (130, np.float32(0.017), np.float32(-0.001), 0.046, np.float32(0.038)), (160, np.float32(-0.002), np.float32(-0.001), 0.044, np.float32(0.04)), (190, np.float32(-0.014), np.float32(-0.001), 0.044, np.float32(0.04)), (220, np.float32(-0.035), np.float32(-0.001), 0.043, np.float32(0.04)), (250, np.float32(-0.059), np.float32(-0.001), 0.042, np.float32(0.04)), (280, np.float32(-0.083), np.float32(-0.001), 0.042, np.float32(0.04)), (310, np.float32(-0.105), np.float32(-0.001), 0.041, np.float32(0.04)), (340, np.float32(-0.127), np.float32(-0.001), 0.041, np.float32(0.04)), (370, np.float32(-0.148), np.float32(-0.001), 0.041, np.float32(0.04)), (400, np.float32(-0.171), np.float32(-0.001), 0.04, np.float32(0.04)), (430, np.float32(-0.195), np.float32(-0.001), 0.04, np.float32(0.04)), (460, np.float32(-0.222), np.float32(-0.001), 0.039, np.float32(0.04)), (490, np.float32(-0.254), np.float32(-0.001), 0.039, np.float32(0.04))]
+train ep 11 [(40, np.float32(0.015), np.float32(-0.002), 0.039, np.float32(0.015)), (70, np.float32(0.172), np.float32(-0.001), 0.034, np.float32(0.034)), (100, np.float32(0.289), np.float32(-0.0), 0.036, np.float32(0.035)), (130, np.float32(0.446), np.float32(0.015), 0.039, np.float32(0.037)), (160, np.float32(0.557), np.float32(0.015), 0.038, np.float32(0.04)), (190, np.float32(0.651), np.float32(0.016), 0.039, np.float32(0.04)), (220, np.float32(0.731), np.float32(0.017), 0.041, np.float32(0.04)), (250, np.float32(0.774), np.float32(0.018), 0.042, np.float32(0.04)), (280, np.float32(0.779), np.float32(0.019), 0.042, np.float32(0.04)), (310, np.float32(0.779), np.float32(0.019), 0.042, np.float32(0.041)), (340, np.float32(0.78), np.float32(0.019), 0.042, np.float32(0.041)), (370, np.float32(0.78), np.float32(0.019), 0.042, np.float32(0.041)), (400, np.float32(0.779), np.float32(0.019), 0.042, np.float32(0.041)), (430, np.float32(0.779), np.float32(0.019), 0.042, np.float32(0.041)), (460, np.float32(0.779), np.float32(0.019), 0.041, np.float32(0.041)), (490, np.float32(0.779), np.float32(0.019), 0.041, np.float32(0.041))]
+
+```

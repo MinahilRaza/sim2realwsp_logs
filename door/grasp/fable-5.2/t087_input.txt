@@ -1,0 +1,24 @@
+OUTPUT of code run 86 of at most 150:
+```
+
+target: Q3 vs reread-only by gate state
+   all gates off                        n   8742 in  20 eps | arm mean 0.0098 q99 0.055 max 1.029 | a7 mean |d| 0.0051, sign differs 0.0019
+   only V on (finger moving, no lag)    n    314 in  20 eps | arm mean 0.0198 q99 0.069 max 0.098 | a7 mean |d| 0.0196, sign differs 0.0287
+   A and V on (lagging but moving)      n     36 in   6 eps | arm mean 0.0221 q99 0.085 max 0.168 | a7 mean |d| 0.0228, sign differs 0.0000
+   B on (pinned), relay off             n    373 in   3 eps | arm mean 0.1012 q99 0.512 max 0.517 | a7 mean |d| 0.2064, sign differs 0.0912
+   relay on                             n    534 in   8 eps | arm mean 0.8738 q99 2.000 max 2.000 | a7 mean |d| 0.5520, sign differs 0.0581
+   reference: reread-only vs original, before door moves: arm mean 0.0310, a7 sign differs 0.0498 ; Q3 vs original: arm mean 0.1702, a7 sign differs 0.0542
+   pinned states (B on): mean arm |Q3 - original| 0.0453 vs |reread-only - original| 0.1189
+
+train: Q3 vs reread-only by gate state
+   all gates off                        n  48601 in 100 eps | arm mean 0.0077 q99 0.050 max 1.273 | a7 mean |d| 0.0047, sign differs 0.0026
+   only V on (finger moving, no lag)    n   1216 in 100 eps | arm mean 0.0206 q99 0.073 max 0.121 | a7 mean |d| 0.0215, sign differs 0.0214
+   A and V on (lagging but moving)      n     20 in  12 eps | arm mean 0.0281 q99 0.099 max 0.115 | a7 mean |d| 0.0286, sign differs 0.0000
+   B on (pinned), relay off             n    116 in   5 eps | arm mean 0.0988 q99 0.473 max 0.491 | a7 mean |d| 0.2480, sign differs 0.3017
+   relay on                             n     47 in  12 eps | arm mean 0.8186 q99 1.970 max 2.000 | a7 mean |d| 0.6574, sign differs 0.1277
+   reference: reread-only vs original, before door moves: arm mean 0.0100, a7 sign differs 0.0230 ; Q3 vs original: arm mean 0.0239, a7 sign differs 0.0250
+   pinned states (B on): mean arm |Q3 - original| 0.0452 vs |reread-only - original| 0.0661
+
+saved Q3; edited(): ['W0', 'W1', 'W2', 'b0', 'b1', 'b2'] ; reload equals WQ3: True
+
+```

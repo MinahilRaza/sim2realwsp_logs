@@ -1,0 +1,20 @@
+OUTPUT of code run 86 of at most 150:
+```
+['env', 'seed', 'succ', 't_open', 'lag_w', 'lag_g', 'hand_mm_step', 'mx_open', 'my_open', 'mz_open', 'mx_rel', 'my_rel', 'mz_rel', 'mx_end', 'my_end', 'mz_end', 'a7_m12', 'a7_m8', 'a7_m4', 'hold'] 80 8
+TRAIN (release = open cmd + 7) n=80
+  slack (steps before release point at which carton is already inside with 20 mm margin): p10 1 p25 3 median 5 p75 6 p90 9 ; share slack>=5: 0.55, >=8: 0.15, >=12: 0.03
+  carton at release: x med 0.027 (p10 -0.021, p90 0.060), y med 0.136 (p10 0.078 p90 0.182), z med 0.950 | 5 steps earlier: x 0.061 y 0.097 z 0.985 | 10 steps earlier: x 0.094 y 0.049 z 0.989 | carton speed before release 10.9 mm/step
+TARGET recorded (release = open cmd + 20) n=8
+  slack (steps before release point at which carton is already inside with 20 mm margin): p10 0 p25 10 median 17 p75 19 p90 19 ; share slack>=5: 0.75, >=8: 0.75, >=12: 0.75
+  carton at release: x med -0.047 (p10 -0.168, p90 -0.021), y med 0.170 (p10 0.157 p90 0.189), z med 0.898 | 5 steps earlier: x -0.032 y 0.171 z 0.943 | 10 steps earlier: x 0.005 y 0.167 z 0.957 | carton speed before release 5.0 mm/step
+   seed  t_open  slack  in_at_rel  x_rel  y_rel  z_rel   z_m5  z_m10   x_m5   y_m5  x_m10  y_m10    spd
+0     1     173     17       True -0.036  0.181  0.932  0.939  0.950 -0.004  0.172  0.028  0.163  6.561
+1     4     226      0      False -0.171  0.162  0.944  0.986  0.995 -0.160  0.169 -0.132  0.175  2.787
+2     5     150     19       True -0.025  0.198  0.881  0.939  0.955 -0.035  0.186  0.002  0.180  3.012
+3     7     125     17       True -0.045  0.160  0.911  0.924  0.947 -0.023  0.151  0.013  0.149  4.874
+4    11     147     14       True -0.012  0.177  0.885  0.950  0.960  0.015  0.174  0.046  0.162  5.383
+5    12     110     20       True -0.049  0.185  0.943  0.947  0.969 -0.044  0.192 -0.007  0.189  1.662
+6    15      99     19       True -0.053  0.155  0.885  0.910  0.932 -0.030  0.144  0.007  0.140  5.146
+7    17     203      0      False -0.167  0.158  0.830  0.981  0.989 -0.143  0.165 -0.116  0.171  5.058
+
+```

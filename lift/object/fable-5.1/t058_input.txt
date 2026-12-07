@@ -1,0 +1,31 @@
+OUTPUT of code run 57 of at most 150:
+```
+per-episode median settle g2c_y (cm): train base mean +0.42 sd 0.76 max|.| 1.73 | L04 mean -0.23 sd 0.35 max|.| 1.04
+                                       target base mean +0.34 sd 0.84 max|.| 1.56 | L04 mean -0.24 sd 0.54 max|.| 1.07
+target episodes: recorded |off_f|+ext vs predicted with L04 (cm); collision threshold empirically between 3.9 and 4.6
+ ep  succ  rec_sum  L04_sum  recorded_off  L04_off
+  0  True     3.67     4.22         -0.30     0.85
+  1  True     3.35     2.89         -0.74     0.29
+  2 False     4.76     3.67         -1.42     0.34
+  3  True     3.84     4.49          0.43    -1.07
+  4  True     3.93     3.69         -0.61     0.37
+  5  True     3.13     2.66          0.63    -0.16
+  6  True     4.59     3.16         -1.50     0.07
+  7  True     2.55     3.52          0.05     1.02
+  8  True     3.50     4.30          0.09     0.89
+  9  True     3.72     2.89         -0.85    -0.02
+ 10 False     3.64     3.67          0.17     0.20
+ 11  True     3.32     4.19         -0.06     0.93
+ 12  True     3.39     2.82         -0.76     0.20
+ 13  True     3.57     2.98         -0.62    -0.03
+ 14  True     3.63     3.60         -0.71     0.68
+ 15 False     3.38     3.37         -0.02    -0.00
+ 16  True     4.75     3.59         -1.40    -0.24
+ 17  True     3.53     3.22         -0.76    -0.45
+ 18  True     4.92     3.40         -1.54    -0.02
+ 19  True     3.70     4.25          0.38     0.93
+columns changed: [10 11 12 13 14 15 16 46 56 57]  max|dW| per changed column: [0.39  0.102 0.346 0.155 0.05  0.017 0.01  0.289 0.06  0.059]  |db0| max 0.022
+base: frac |h0|>0.99: 0.018  mean|pre0| 0.67
+L04: frac |h0|>0.99: 0.018  mean|pre0| 0.66
+
+```

@@ -1,0 +1,18 @@
+OUTPUT of code run 8 of at most 150:
+```
+max |clip(A0)-recorded| 2.9802265766321057e-08
+bias abs only                pre-grasp mean|dA| arm 0.0125 grip 0.0136 | grasped arm 0.0065 grip 0.0022
+bias rel only                pre-grasp mean|dA| arm 0.0870 grip 0.0597 | grasped arm 0.0448 grip 0.0128
+bias both                    pre-grasp mean|dA| arm 0.0955 grip 0.0701 | grasped arm 0.0488 grip 0.0134
+noise 3mm only               pre-grasp mean|dA| arm 0.0167 grip 0.0199 | grasped arm 0.0094 grip 0.0045
+bias both + noise            pre-grasp mean|dA| arm 0.0965 grip 0.0717 | grasped arm 0.0495 grip 0.0141
+mean |A0c| pre-grasp arm 0.7846060020985033 grip 0.7152680377128783
+milk_to_eef_pos [5.3082 4.8904 3.3252]
+milk_pos [2.9169 2.5516 3.2189]
+eef_pos [1.8966 2.056  2.79  ]
+milk_to_eef_quat [2.0631 2.4506 2.2494 2.3989]
+milk_quat [2.3954 2.3172 2.1915 2.4693]
+joint_pos [2.3458 2.0684 2.1742 1.9159 2.0969 2.3558 2.1642]
+gripper_qpos [3.1303 2.9462]
+
+```

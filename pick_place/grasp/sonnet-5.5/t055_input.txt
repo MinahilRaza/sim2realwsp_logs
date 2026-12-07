@@ -1,0 +1,9 @@
+OUTPUT of code run 54 of at most 150:
+```
+max diff edited-net vs scaled-input: 6.435254998327089e-08
+train closing window, orig: [array([-0.084, -0.115, -0.063]), np.float64(0.199), 17, 115]
+target closing window, orig: [array([-0.035,  0.01 , -0.023]), np.float64(0.181), 12, 207]
+target closing window, E1: [array([-0.085, -0.063, -0.052]), np.float64(0.207), 12, 207]
+train closing window, E1: [array([-0.137, -0.106, -0.109]), np.float64(0.235), 17, 115]
+
+```

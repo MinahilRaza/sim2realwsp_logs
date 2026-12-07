@@ -1,0 +1,12 @@
+OUTPUT of code run 54 of at most 150:
+```
+A      target  fast near-handle joint-steps n=2223: mean change along v -0.307 (expected ~-K|v| = -0.433) | slow |change| 0.089
+        grip0 flip, grip1 flip, mean|d r1 arm| per phase: {'approach': (np.float64(0.021), np.float64(0.0189), np.float64(0.06)), 'grasp..lift': (np.float64(0.0331), np.float64(0.0239), np.float64(0.045)), 'after lift': (np.float64(0.006), np.float64(0.0174), np.float64(0.042))}
+A s=1  target  fast near-handle joint-steps n=2223: mean change along v -0.244 (expected ~-K|v| = -0.433) | slow |change| 0.073
+        grip0 flip, grip1 flip, mean|d r1 arm| per phase: {'approach': (np.float64(0.021), np.float64(0.0189), np.float64(0.06)), 'grasp..lift': (np.float64(0.0331), np.float64(0.0239), np.float64(0.045)), 'after lift': (np.float64(0.006), np.float64(0.0174), np.float64(0.042))}
+A      train   fast near-handle joint-steps n=4412: mean change along v -0.099 (expected ~-K|v| = -0.314) | slow |change| 0.078
+        grip0 flip, grip1 flip, mean|d r1 arm| per phase: {'approach': (np.float64(0.0273), np.float64(0.0162), np.float64(0.056)), 'grasp..lift': (np.float64(0.0195), np.float64(0.0154), np.float64(0.046)), 'after lift': (np.float64(0.0026), np.float64(0.0132), np.float64(0.033))}
+A s=1  train   fast near-handle joint-steps n=4412: mean change along v -0.060 (expected ~-K|v| = -0.314) | slow |change| 0.071
+        grip0 flip, grip1 flip, mean|d r1 arm| per phase: {'approach': (np.float64(0.0273), np.float64(0.0162), np.float64(0.056)), 'grasp..lift': (np.float64(0.0195), np.float64(0.0154), np.float64(0.046)), 'after lift': (np.float64(0.0026), np.float64(0.0132), np.float64(0.033))}
+
+```

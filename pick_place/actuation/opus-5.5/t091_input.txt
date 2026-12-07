@@ -1,0 +1,26 @@
+OUTPUT of code run 90 of at most 150:
+```
+def release_info(obs, act, ph, pf, succ, E):
+    rows=[]
+    for e in range(E):
+        lt = pf[e,2]
+        if lt < 0: continue
+        # first step after lift onset where a7<0 for 2 consecutive steps
+        a7 = act[e,:,7]; cand = [t for t in range(lt, 498) if a7[t]<0 and a7[t+1]<0]
+        if not cand: continue
+        t = cand[0]; m = obs[e,t,7:10]; v = (obs[e,t,49:52]-obs[e,t-3,49:52])/3*1000
+        land = obs[e, min(t+25,499), 7:10]
+        rows.append((e, t, m[0], m[1], m[2]-obs[e,0,9], v[0], v[1], v[2], land[0], land[1], succ[e]))
+    return np.array(rows, float)
+
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-90>", line 3, in <module>
+    ri_tg = [release_info(obs_tg, e) for e in range(20)] if obs_tg_ is not None else None
+             ~~~~~~~~~~~~^^^^^^^^^^^
+TypeError: release_info() missing 4 required positional arguments: 'ph', 'pf', 'succ', and 'E'
+
+```

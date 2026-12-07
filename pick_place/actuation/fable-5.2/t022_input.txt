@@ -1,0 +1,35 @@
+OUTPUT of code run 21 of at most 150:
+```
+joint 1: episodes with saturated start: train 75, target 0
+   train  vel : [0.   0.09 0.13 0.14 0.15 0.16 0.16 0.16 0.16]
+   train  acc : [ 4.4   1.14  0.42  0.09 -0.05 -0.12 -0.15 -0.16 -0.17]
+/opt/python/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+   target vel : nan
+   target acc : nan
+   target vel/0.71 : nan
+   target acc/0.5  : nan
+joint 3: episodes with saturated start: train 92, target 20
+   train  vel : [0.   0.09 0.13 0.14 0.15 0.15 0.16 0.16 0.16]
+   train  acc : [-2.43  1.13  0.4   0.08 -0.06 -0.12 -0.15 -0.16 -0.17]
+   target vel : [0.   0.05 0.08 0.09 0.1  0.1  0.11 0.11 0.11]
+   target acc : [-0.    0.72  0.38  0.19  0.08  0.02 -0.01 -0.03 -0.05]
+   target vel/0.71 : [0.   0.07 0.1  0.13 0.14 0.15 0.15 0.15 0.16]
+   target acc/0.5  : [-0.    1.43  0.76  0.38  0.17  0.04 -0.03 -0.07 -0.09]
+train: normalised joint_acc std per joint [0.64 0.36 0.55 0.98 0.74 0.54 0.33]  | 95th pct |x| [1.51 0.55 1.31 2.61 1.74 1.44 0.54]
+train: normalised joint_vel 95th pct |x| [2.4  1.67 2.03 1.81 2.63 2.04 1.74]
+target: normalised joint_acc std per joint [0.41 0.13 0.28 0.18 0.33 0.1  0.11]  | 95th pct |x| [0.99 0.21 0.56 0.12 0.87 0.09 0.09]
+target: normalised joint_vel 95th pct |x| [1.74 1.13 1.37 1.18 1.89 1.45 1.15]
+
+matched approach states (505 pairs):
+  target as is                 a7 med -0.31 frac>0 0.28 | arm |clip diff to train| 0.110 | arm pre-clip corr with train 0.961
+  vel/0.71                     a7 med -0.94 frac>0 0.03 | arm |clip diff to train| 0.116 | arm pre-clip corr with train 0.968
+  vel/0.71, acc/0.71           a7 med -0.92 frac>0 0.04 | arm |clip diff to train| 0.118 | arm pre-clip corr with train 0.967
+  vel/0.71, acc/0.5            a7 med -0.88 frac>0 0.04 | arm |clip diff to train| 0.122 | arm pre-clip corr with train 0.966
+  vel/0.65                     a7 med -1.12 frac>0 0.02 | arm |clip diff to train| 0.133 | arm pre-clip corr with train 0.967
+  vel/0.78                     a7 med -0.77 frac>0 0.07 | arm |clip diff to train| 0.106 | arm pre-clip corr with train 0.968
+  vel/1.0, acc/0.5             a7 med -0.27 frac>0 0.32 | arm |clip diff to train| 0.110 | arm pre-clip corr with train 0.959
+
+```

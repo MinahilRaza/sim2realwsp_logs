@@ -1,0 +1,15 @@
+OUTPUT of code run 61 of at most 150:
+```
+baseline a7 / arm|a|:
+('tg', 15) base:+0.55/0.01 | cube_pos:+0.50/0.14 | cube_quat:-0.65/0.66 | gripper_to_cube_pos:+0.68/0.19 | joint_pos:+0.64/0.12 | joint_pos_cos:+0.58/0.08 | joint_pos_sin:+0.62/0.10 | joint_vel:+0.59/0.05 | joint_acc:+0.56/0.01 | eef_pos:+0.56/0.11 | eef_quat:+0.40/0.14 | eef_quat_site:+0.55/0.05 | gripper_qpos:+1.00/0.68 | gripper_qvel:+0.54/0.01
+('tr', 22) base:+0.52/0.02 | cube_pos:-0.18/0.19 | cube_quat:+0.26/0.24 | gripper_to_cube_pos:+0.51/0.09 | joint_pos:+0.30/0.17 | joint_pos_cos:+0.58/0.17 | joint_pos_sin:+0.38/0.15 | joint_vel:+0.49/0.07 | joint_acc:+0.53/0.03 | eef_pos:+0.52/0.04 | eef_quat:+0.54/0.10 | eef_quat_site:+0.59/0.08 | gripper_qpos:+0.96/0.72 | gripper_qvel:+0.52/0.02
+('tr', 57) base:+1.00/0.01 | cube_pos:+1.00/0.13 | cube_quat:-0.04/0.63 | gripper_to_cube_pos:+1.00/0.24 | joint_pos:+1.00/0.20 | joint_pos_cos:+0.92/0.19 | joint_pos_sin:+1.00/0.18 | joint_vel:+1.00/0.04 | joint_acc:+1.00/0.01 | eef_pos:+1.00/0.05 | eef_quat:+0.90/0.18 | eef_quat_site:+1.00/0.07 | gripper_qpos:+1.00/0.58 | gripper_qvel:+1.00/0.01
+('tr', 65) base:+1.00/0.01 | cube_pos:+1.00/0.15 | cube_quat:-0.03/0.60 | gripper_to_cube_pos:+1.00/0.24 | joint_pos:+0.99/0.21 | joint_pos_cos:+0.97/0.19 | joint_pos_sin:+0.99/0.18 | joint_vel:+1.00/0.04 | joint_acc:+1.00/0.02 | eef_pos:+1.00/0.07 | eef_quat:+0.93/0.15 | eef_quat_site:+1.00/0.08 | gripper_qpos:+1.00/0.55 | gripper_qvel:+1.00/0.01
+('tr', 89) base:+1.00/0.06 | cube_pos:+0.99/0.15 | cube_quat:+0.41/0.51 | gripper_to_cube_pos:+1.00/0.14 | joint_pos:+1.00/0.13 | joint_pos_cos:+1.00/0.14 | joint_pos_sin:+1.00/0.13 | joint_vel:+1.00/0.07 | joint_acc:+1.00/0.06 | eef_pos:+1.00/0.10 | eef_quat:+1.00/0.26 | eef_quat_site:+1.00/0.05 | gripper_qpos:+1.00/0.64 | gripper_qvel:+1.00/0.06
+tg 15 [('cube_quat[1]', 6.3), ('cube_quat[0]', -4.7), ('gripper_qpos[1]', 2.9), ('gripper_qpos[0]', -2.9), ('cube_pos[0]', -1.2), ('eef_pos[1]', 0.9), ('gripper_to_cube_pos[1]', -0.9), ('joint_pos_sin[0]', 0.9), ('joint_pos[0]', 0.9), ('cube_quat[3]', 0.8)]
+tr 22 [('cube_quat[0]', -3.0), ('gripper_qpos[1]', 2.9), ('gripper_qpos[0]', -2.9), ('cube_quat[1]', -2.8), ('cube_pos[0]', -2.3), ('joint_pos_cos[6]', 1.4), ('joint_pos[6]', -1.4), ('joint_pos_sin[6]', -1.4), ('cube_quat[3]', 1.3), ('cube_quat[2]', -1.1)]
+tr 57 [('cube_quat[0]', -7.7), ('gripper_qpos[1]', 2.9), ('gripper_qpos[0]', -2.9), ('cube_quat[2]', -1.9), ('gripper_to_cube_pos[1]', -1.6), ('eef_quat[1]', 1.5), ('cube_pos[1]', -1.4), ('joint_pos_cos[4]', -1.4), ('eef_quat[3]', 1.3), ('joint_pos_sin[5]', 1.3)]
+approach states n 899  mean |jvel| 0.051  mean|jacc| 0.146  a7 there: -0.64
+stuck mean |jvel| 0.0  |jacc| 0.0
+
+```

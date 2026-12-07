@@ -1,0 +1,12 @@
+OUTPUT of code run 19 of at most 150:
+```
+clip_obs 10.0
+C s=0.85 [tgt]               r0 dev mm @10/15/20/24:  27.2  51.2  70.6  80.1 | r1 dev @24  25.4 | r0 peak speed 0.569 | r0 dist@15/24 0.065 0.103
+C s=0.7 [tgt]                r0 dev mm @10/15/20/24:  23.3  44.2  66.0  80.4 | r1 dev @24  23.7 | r0 peak speed 0.535 | r0 dist@15/24 0.059 0.103
+C s=0.55 [tgt]               r0 dev mm @10/15/20/24:  20.8  38.6  59.8  77.1 | r1 dev @24  21.8 | r0 peak speed 0.490 | r0 dist@15/24 0.055 0.099
+B m=1.2 s=0.85 [tgt]         r0 dev mm @10/15/20/24:  30.6  57.2  77.6  87.3 | r1 dev @24  30.5 | r0 peak speed 0.570 | r0 dist@15/24 0.069 0.111
+B m=1.44 s=0.85 [tgt]        r0 dev mm @10/15/20/24:  34.3  62.8  84.6  95.3 | r1 dev @24  36.5 | r0 peak speed 0.567 | r0 dist@15/24 0.073 0.121
+B m=1.8 s=0.85 [tgt]         r0 dev mm @10/15/20/24:  38.6  69.1  93.3 105.8 | r1 dev @24  45.8 | r0 peak speed 0.560 | r0 dist@15/24 0.078 0.134
+B m=1.44 s=1 [tgt]           r0 dev mm @10/15/20/24:  37.9  68.4  87.6  94.8 | r1 dev @24  38.1 | r0 peak speed 0.589 | r0 dist@15/24 0.078 0.120
+
+```

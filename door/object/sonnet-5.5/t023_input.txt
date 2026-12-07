@@ -1,0 +1,24 @@
+OUTPUT of code run 12 of at most 150:
+```
+TRAIN reach pre-clip mean|a| 0.695  frac>1 0.243 mean [-0.38 -0.43 -1.5   0.12  0.3   0.11  0.11]
+TRAIN turn pre-clip mean|a| 0.593  frac>1 0.202 mean [0.77 1.2  0.34 0.82 0.01 0.53 0.14]
+TRAIN pull pre-clip mean|a| 0.480  frac>1 0.108 mean [ 0.51  0.28  0.78  0.97 -0.3   0.32  0.07]
+TARGET reach pre-clip mean|a| 0.666  frac>1 0.218 mean [-0.27 -0.28 -1.42  0.2   0.3   0.15  0.1 ]
+TARGET turn pre-clip mean|a| 0.406  frac>1 0.041 mean [ 0.56  0.84 -0.1   0.21  0.03  0.43  0.01]
+TARGET pull pre-clip mean|a| 0.335  frac>1 0.026 mean [ 0.07 -0.06  0.14  0.16 -0.13  0.05 -0.03]
+total arm action diff (target-train) from h1 diff: [-0.35 -0.48 -0.51 -0.6   0.05 -0.06 -0.12]
+unit 229 dh 0.83 h1_tr -0.71 h1_tg 0.12 W2 arm [-0.03  0.01 -0.03 -0.07  0.01 -0.05 -0.01]
+unit 172 dh -0.63 h1_tr -0.18 h1_tg -0.82 W2 arm [-0.02 -0.01 -0.01  0.08 -0.01  0.07 -0.01]
+unit 96 dh 0.70 h1_tr -0.69 h1_tg 0.01 W2 arm [-0.05 -0.01 -0.   -0.01 -0.05  0.01 -0.06]
+unit 242 dh 0.53 h1_tr -0.61 h1_tg -0.08 W2 arm [-0.   -0.04  0.03 -0.04  0.05 -0.05 -0.05]
+unit 69 dh 0.45 h1_tr -0.18 h1_tg 0.27 W2 arm [-0.03 -0.02 -0.02  0.08 -0.05  0.03  0.05]
+unit 135 dh 0.83 h1_tr -0.78 h1_tg 0.05 W2 arm [ 0.01  0.   -0.07 -0.02  0.02 -0.01  0.02]
+unit 169 dh 0.57 h1_tr -0.64 h1_tg -0.07 W2 arm [ 0.02  0.04 -0.02  0.    0.06  0.04  0.02]
+unit 46 dh -0.63 h1_tr 0.06 h1_tg -0.58 W2 arm [-0.01  0.01  0.04  0.03 -0.05  0.03 -0.01]
+unit 235 dh 0.46 h1_tr -0.45 h1_tg 0.01 W2 arm [ 0.01 -0.01 -0.05 -0.01  0.07  0.02 -0.06]
+unit 232 dh 0.39 h1_tr -0.62 h1_tg -0.23 W2 arm [-0.03 -0.03  0.02 -0.04  0.03  0.06  0.04]
+unit 39 dh -0.44 h1_tr 0.49 h1_tg 0.05 W2 arm [ 0.04  0.02  0.02  0.01 -0.08 -0.05 -0.01]
+unit 51 dh -0.44 h1_tr 0.62 h1_tg 0.18 W2 arm [ 0.01  0.06 -0.04 -0.04  0.06  0.    0.01]
+share of top-12 units in |contrib| sum: 0.18
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of code run 6 of at most 150:
+```
+train reward reproduction: mean abs err 3.297532794785407e-08 max 2.7681242269483874e-06
+target bias [0. 0. 0.] mean abs err 0.00511 median 0.00449
+target bias [0.01 0.   0.  ] mean abs err 0.00257 median 0.00161
+target bias [-0.01  0.    0.  ] mean abs err 0.0084 median 0.00823
+target bias [0.005 0.    0.   ] mean abs err 0.00333 median 0.00247
+
+```

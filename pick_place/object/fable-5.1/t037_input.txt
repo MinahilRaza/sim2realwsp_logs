@@ -1,0 +1,8 @@
+OUTPUT of code run 36 of at most 150:
+```
+fix C: scale W0[u,2] for the 12 most rel-z-driven units [134  35 172  61  56  16 243 192 217 165  25 148]
+  gain 3.0: joint |delta| mean 0.038 max 1.07; hold open frac 0.071; plunge(fingers open, relz .04-.07) dz -3.19 mm; target close rel z: [0.072, 0.063, 0.048, 0.072, 0.085, 0.07, 0.072, 0.056, 0.044, 0.085, 0.053, 0.067, 0.075, 0.069, 0.092]
+  gain 5.0: joint |delta| mean 0.065 max 1.47; hold open frac 0.046; plunge(fingers open, relz .04-.07) dz -3.32 mm; target close rel z: [0.072, 0.063, 0.048, 0.072, 0.085, 0.07, 0.072, 0.056, 0.044, 0.085, 0.053, 0.067, 0.075, 0.069, 0.092]
+  gain 8.0: joint |delta| mean 0.086 max 1.78; hold open frac 0.027; plunge(fingers open, relz .04-.07) dz -3.41 mm; target close rel z: [0.072, 0.063, 0.048, 0.072, 0.085, 0.07, 0.072, 0.056, 0.044, 0.085, 0.053, 0.067, 0.075, 0.069, 0.071]
+
+```

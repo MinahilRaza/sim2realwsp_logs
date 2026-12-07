@@ -1,0 +1,19 @@
+OUTPUT of code run 90 of at most 150:
+```
+def jac(q, base_pos, yaw, tz=0.095, eps=1e-5):
+    p0,_=fk(q,base_pos,yaw,tz); J=np.zeros((3,7))
+    for k in range(7):
+        q2=q.copy(); q2[k]+=eps; p,_=fk(q2,base_pos,yaw,tz); J[:,k]=(p-p0)/eps
+    return J
+
+----
+def intended_batch(o_flat,a_flat,which):
+    out=np.zeros((len(o_flat),3))
+    for n in range(len(o_flat)):
+        if which==0: J=jac(o_flat[n,19:26],B0,np.pi/2); out[n]=J@(0.05*a_flat[n,0:7])
+        else: J=jac(o_flat[n,69:76],B1,-np.pi/2); out[n]=J@(0.05*a_flat[n,8:15])
+    return out
+
+2.356194490192345 {0: ((0, -0.56, 0.912), 1.5707963267948966), 1: ((0, 0.56, 0.912), -1.5707963267948966)}
+
+```

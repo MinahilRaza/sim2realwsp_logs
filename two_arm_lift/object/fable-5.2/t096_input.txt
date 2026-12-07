@@ -1,0 +1,15 @@
+OUTPUT of code run 95 of at most 150:
+```
+reference heights are relative to own handle site (mm): +20 = fingertip at bar top, 0 = grip site level with handle, -8 = below
+orig  TRAIN                        | r0: reach +20 1.00 (t med 25), reach 0 1.00, reach -8 0.92; steps +20 -> -8 med 11 p90 107; first close cmd t med 26; fingers <25mm t med 0 share 1.00; z at first close cmd med +18 mm | r1: reach +20 1.00 (t med 24), reach 0 1.00, reach -8 1.00; steps +20 -> -8 med 8 p90 10; first close cmd t med 28; fingers <25mm t med 0 share 1.00; z at first close cmd med +8 mm
+best_2 TRAIN                       | r0: reach +20 1.00 (t med 41), reach 0 0.98, reach -8 0.87; steps +20 -> -8 med 14 p90 75; first close cmd t med 40; fingers <25mm t med 0 share 1.00; z at first close cmd med +18 mm | r1: reach +20 1.00 (t med 30), reach 0 1.00, reach -8 1.00; steps +20 -> -8 med 8 p90 9; first close cmd t med 36; fingers <25mm t med 0 share 1.00; z at first close cmd med +11 mm
+orig  TARGET                       | r0: reach +20 1.00 (t med 15), reach 0 1.00, reach -8 1.00; steps +20 -> -8 med 9 p90 26; first close cmd t med 0; fingers <25mm t med 0 share 1.00; z at first close cmd med +40 mm | r1: reach +20 1.00 (t med 15), reach 0 1.00, reach -8 1.00; steps +20 -> -8 med 8 p90 11; first close cmd t med 20; fingers <25mm t med 0 share 1.00; z at first close cmd med +1 mm
+B only TARGET                      | r0: reach +20 1.00 (t med 14), reach 0 1.00, reach -8 1.00; steps +20 -> -8 med 9 p90 52; first close cmd t med 0; fingers <25mm t med 0 share 1.00; z at first close cmd med +39 mm | r1: reach +20 1.00 (t med 14), reach 0 1.00, reach -8 1.00; steps +20 -> -8 med 8 p90 10; first close cmd t med 21; fingers <25mm t med 0 share 1.00; z at first close cmd med +2 mm
+best_1 TARGET                      | r0: reach +20 1.00 (t med 36), reach 0 0.99, reach -8 0.95; steps +20 -> -8 med 11 p90 49; first close cmd t med 0; fingers <25mm t med 0 share 1.00; z at first close cmd med +39 mm | r1: reach +20 1.00 (t med 28), reach 0 1.00, reach -8 1.00; steps +20 -> -8 med 9 p90 12; first close cmd t med 31; fingers <25mm t med 0 share 1.00; z at first close cmd med +13 mm
+best_2 TARGET                      | r0: reach +20 1.00 (t med 35), reach 0 0.99, reach -8 0.89; steps +20 -> -8 med 10 p90 45; first close cmd t med 0; fingers <25mm t med 0 share 1.00; z at first close cmd med +39 mm | r1: reach +20 1.00 (t med 23), reach 0 1.00, reach -8 1.00; steps +20 -> -8 med 9 p90 12; first close cmd t med 27; fingers <25mm t med 0 share 1.00; z at first close cmd med +9 mm
+orig    early t3-12 post-clip shoulder median: target r0 +1.00 r1 +1.00 | train r0 +1.00 r1 +1.00
+B       early t3-12 post-clip shoulder median: target r0 +1.00 r1 +1.00 | train r0 +1.00 r1 +1.00
+best_1  early t3-12 post-clip shoulder median: target r0 -0.16 r1 -0.28 | train r0 +0.17 r1 +0.18
+best_2  early t3-12 post-clip shoulder median: target r0 -0.16 r1 +0.28 | train r0 +0.17 r1 +0.78
+
+```

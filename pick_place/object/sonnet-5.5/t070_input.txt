@@ -1,0 +1,6 @@
+OUTPUT of code run 69 of at most 150:
+```
+tr: approach states n=4913, recorded fw median 0.078 (frac <0.075: 0.32); arm |da| mean 0.050; intended dp diff signed mean (mm) [1.15 0.36 0.94], rms 12.50; rms intended |dp| 34.5
+tg: approach states n=2084, recorded fw median 0.078 (frac <0.075: 0.40); arm |da| mean 0.127; intended dp diff signed mean (mm) [5.38 2.75 4.58], rms 23.67; rms intended |dp| 35.8
+
+```

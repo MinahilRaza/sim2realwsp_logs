@@ -1,0 +1,66 @@
+OUTPUT of code run 3 of at most 150:
+```
+--- step 1: mean diff (target - train) per field, and max abs
+  gripper0_to_handle0    meandiff=[-0.     -0.0001  0.    ] maxabs=0.000
+  robot0_joint_pos       meandiff=[-0.0003  0.0003  0.0002  0.0002  0.0002  0.0003  0.0001] maxabs=0.000
+  robot0_joint_pos_cos   meandiff=[-0.     -0.0001  0.      0.0001  0.     -0.     -0.0001] maxabs=0.000
+  robot0_joint_pos_sin   meandiff=[-0.0003  0.0003  0.0002 -0.0002  0.0002 -0.0002  0.0001] maxabs=0.000
+  robot0_joint_vel       meandiff=[-0.0142  0.0149  0.0127  0.01    0.0101  0.0132  0.006 ] maxabs=0.015
+  robot0_joint_acc       meandiff=[-0.4665  0.4899  0.4215  0.3288  0.3204  0.4328  0.1746] maxabs=0.496
+  robot0_eef_pos         meandiff=[ 0.      0.0001 -0.    ] maxabs=0.000
+  robot0_eef_quat        meandiff=[ 0.0001 -0.0001  0.     -0.0001] maxabs=0.000
+  robot0_eef_quat_site   meandiff=[-0.  0. -0. -0.] maxabs=0.000
+  robot0_gripper_qvel    meandiff=[-0. -0.] maxabs=0.000
+--- step 2: mean diff (target - train) per field, and max abs
+  gripper0_to_handle0    meandiff=[-0.0004 -0.0004  0.0003] maxabs=0.001
+  gripper1_to_handle1    meandiff=[-0.0001  0.0001 -0.    ] maxabs=0.000
+  robot0_joint_pos       meandiff=[-0.0017  0.0017  0.0009  0.0011  0.0014  0.0015  0.0002] maxabs=0.002
+  robot0_joint_pos_cos   meandiff=[-0.     -0.0004 -0.      0.0005 -0.     -0.0003 -0.0001] maxabs=0.001
+  robot0_joint_pos_sin   meandiff=[-0.0017  0.0017  0.0009 -0.0009  0.0014 -0.0015  0.0001] maxabs=0.002
+  robot0_joint_vel       meandiff=[-0.0399  0.0423  0.0142  0.0235  0.0341  0.0372 -0.0085] maxabs=0.061
+  robot0_joint_acc       meandiff=[-0.3748  0.5292 -0.0218  0.2316  0.3272  0.4725 -0.5261] maxabs=0.865
+  robot0_eef_pos         meandiff=[ 0.0004  0.0004 -0.0003] maxabs=0.001
+  robot0_eef_quat        meandiff=[ 0.0008 -0.0008  0.0001 -0.0005] maxabs=0.001
+  robot0_eef_quat_site   meandiff=[ 0.0012 -0.0999 -0.003   0.0001] maxabs=1.999
+  robot0_gripper_qvel    meandiff=[-0.0002 -0.0002] maxabs=0.001
+  robot1_joint_pos       meandiff=[ 0.0002  0.      0.      0.0002  0.     -0.0001  0.0001] maxabs=0.001
+  robot1_joint_pos_cos   meandiff=[-0.     -0.     -0.      0.0001  0.      0.     -0.0001] maxabs=0.000
+  robot1_joint_pos_sin   meandiff=[ 0.0002  0.      0.     -0.0002  0.      0.0001  0.0001] maxabs=0.001
+  robot1_joint_vel       meandiff=[ 0.0079  0.0002  0.0003  0.0074  0.0005 -0.0038  0.0029] maxabs=0.024
+  robot1_joint_acc       meandiff=[ 0.1024  0.0031  0.0031  0.0968  0.0086 -0.0512  0.0421] maxabs=0.321
+  robot1_eef_pos         meandiff=[ 0.0001 -0.0001  0.    ] maxabs=0.000
+  robot1_eef_quat        meandiff=[0. 0. 0. 0.] maxabs=0.000
+  robot1_eef_quat_site   meandiff=[-0.      0.0001  0.      0.    ] maxabs=0.000
+  robot1_gripper_qvel    meandiff=[0.0001 0.0001] maxabs=0.000
+--- step 3: mean diff (target - train) per field, and max abs
+  gripper0_to_handle0    meandiff=[-0.001  -0.0011  0.0008] maxabs=0.003
+  gripper1_to_handle1    meandiff=[-0.0003  0.0002 -0.0001] maxabs=0.001
+  robot0_joint_pos       meandiff=[-0.0034  0.0046  0.0014  0.0028  0.0031  0.0041 -0.0009] maxabs=0.005
+  robot0_joint_pos_cos   meandiff=[-0.0001 -0.001  -0.      0.0014 -0.     -0.0007  0.0006] maxabs=0.002
+  robot0_joint_pos_sin   meandiff=[-0.0034  0.0045  0.0014 -0.0024  0.0031 -0.004  -0.0006] maxabs=0.005
+  robot0_joint_vel       meandiff=[-0.0267  0.0682  0.0032  0.0419  0.0308  0.0615 -0.0313] maxabs=0.077
+  robot0_joint_acc       meandiff=[ 0.4339  0.4086 -0.2958  0.2688 -0.2396  0.3871 -0.3914] maxabs=1.088
+  robot0_eef_pos         meandiff=[ 0.001   0.0011 -0.0008] maxabs=0.003
+  robot0_eef_quat        meandiff=[ 0.0014 -0.0015  0.0005 -0.0011] maxabs=0.003
+  robot0_eef_quat_site   meandiff=[ 0.0034 -0.1994 -0.0134  0.0001] maxabs=1.996
+  robot0_gripper_qvel    meandiff=[0.     0.0001] maxabs=0.001
+  robot1_joint_pos       meandiff=[ 0.0007  0.      0.      0.0005  0.     -0.0001  0.0003] maxabs=0.002
+  robot1_joint_pos_cos   meandiff=[-0.     -0.     -0.      0.0002  0.      0.     -0.0002] maxabs=0.001
+  robot1_joint_pos_sin   meandiff=[ 0.0007  0.      0.     -0.0004  0.      0.0001  0.0002] maxabs=0.002
+  robot1_joint_vel       meandiff=[ 0.0098  0.0002 -0.0003  0.0034 -0.      0.0032  0.0046] maxabs=0.031
+  robot1_joint_acc       meandiff=[ 0.0158  0.001  -0.0082 -0.0584 -0.0059  0.0924  0.021 ] maxabs=0.397
+  robot1_eef_pos         meandiff=[ 0.0003 -0.0002  0.0001] maxabs=0.001
+  robot1_eef_quat        meandiff=[0.0001 0.0001 0.0001 0.0001] maxabs=0.001
+  robot1_eef_quat_site   meandiff=[-0.      0.0002  0.      0.0002] maxabs=0.001
+  robot1_gripper_qvel    meandiff=[-0.  0.] maxabs=0.000
+
+ep0 train jv0 step1: [-0.0878  0.0872  0.0869  0.0372  0.085   0.0856  0.0597]
+ep0 target jv0 step1: [-0.1028  0.1021  0.1017  0.0435  0.0993  0.1002  0.0694]
+ep0 train jpos0 step0: [ 0.0043  0.2035 -0.0131 -2.6206  0.0157  2.9715  0.7602]
+train step1: [ 0.0017  0.206  -0.0105 -2.6195  0.0182  2.974   0.762 ]
+target step1: [ 0.0014  0.2063 -0.0103 -2.6194  0.0185  2.9742  0.7622]
+action0 step0 : [-1.      1.      1.      0.4358  1.      1.      0.7408  0.2916]
+jpos delta train: [-0.0026  0.0026  0.0025  0.0011  0.0025  0.0025  0.0018]
+jpos delta target: [-0.0029  0.0028  0.0028  0.0012  0.0028  0.0028  0.002 ]
+
+```

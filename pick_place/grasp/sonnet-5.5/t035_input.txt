@@ -1,0 +1,11 @@
+OUTPUT of code run 34 of at most 150:
+```
+train n 100 steps aligned->lift start: median 13.0 p10 8.0 p90 21.200000000000017
+target n 20 steps aligned->lift start: median 11.5 p10 8.0 p90 67.30000000000001
+target per-episode (t_aligned, t_lift, grasp step, window): [(np.int64(0), 66, 78, -1, 12, -999), (np.int64(1), 85, 138, 117, 53, 32), (np.int64(2), 40, 51, 69, 11, 29), (np.int64(3), 85, 148, -1, 63, -999), (np.int64(4), 99, 169, 110, 70, 11), (np.int64(5), 81, 91, 104, 10, 23), (np.int64(6), 66, 77, -1, 11, -999), (np.int64(7), 60, 76, 82, 16, 22), (np.int64(8), 46, 60, -1, 14, -999), (np.int64(9), 62, 70, -1, 8, -999), (np.int64(10), 52, 62, -1, 10, -999), (np.int64(11), 92, 97, 100, 5, 8), (np.int64(12), 59, 67, 84, 8, 25), (np.int64(13), 82, 101, 107, 19, 25), (np.int64(14), 82, 90, -1, 8, -999), (np.int64(15), 54, 64, 69, 10, 15), (np.int64(17), 86, 153, 112, 67, 26), (np.int64(18), 71, 83, -1, 12, -999), (np.int64(21), 51, 61, -1, 10, -999), (np.int64(22), 74, 259, -1, 185, -999)]
+train grasp z offset [-0.01,0.035): n=12 success 0.58
+train grasp z offset [0.035,0.05): n=49 success 0.96
+train grasp z offset [0.05,0.06): n=31 success 0.94
+train grasp z offset [0.06,0.08): n=1 success 1.00
+
+```

@@ -1,0 +1,22 @@
+OUTPUT of code run 33 of at most 150:
+```
+a7 raw change early->late (sum of contributions): 0.613
+top h1 units by contribution to a7 ramp:
+  unit  85  dcontrib 0.125  W2[7] 0.13  max|W2 arm| 0.03  h1 mean early/late -0.81 0.14
+  unit 124  dcontrib 0.060  W2[7] 0.08  max|W2 arm| 0.06  h1 mean early/late -0.63 0.14
+  unit  94  dcontrib -0.052  W2[7] 0.07  max|W2 arm| 0.05  h1 mean early/late 0.32 -0.38
+  unit  69  dcontrib 0.050  W2[7] -0.05  max|W2 arm| 0.07  h1 mean early/late 0.69 -0.36
+  unit  75  dcontrib -0.045  W2[7] 0.06  max|W2 arm| 0.05  h1 mean early/late 0.87 0.10
+  unit 101  dcontrib 0.039  W2[7] 0.10  max|W2 arm| 0.05  h1 mean early/late -0.66 -0.28
+  unit 225  dcontrib 0.038  W2[7] -0.05  max|W2 arm| 0.04  h1 mean early/late 0.12 -0.70
+  unit  46  dcontrib 0.033  W2[7] 0.06  max|W2 arm| 0.02  h1 mean early/late -0.69 -0.11
+  unit   8  dcontrib 0.032  W2[7] 0.05  max|W2 arm| 0.05  h1 mean early/late -0.65 -0.07
+  unit 191  dcontrib 0.032  W2[7] 0.07  max|W2 arm| 0.09  h1 mean early/late -0.98 -0.56
+  unit 144  dcontrib -0.030  W2[7] -0.05  max|W2 arm| 0.07  h1 mean early/late -0.32 0.25
+  unit 242  dcontrib -0.028  W2[7] -0.06  max|W2 arm| 0.10  h1 mean early/late -0.55 -0.10
+h1 units with |W2[7]| > 2x max|W2 arm| and |W2[7]|>0.3: []
+h1 importance quantiles [0.027 0.07  0.114 0.153 0.345]  least important h1: [ 70 168  24 163  21  19 169 147] [0.0274 0.0283 0.0298 0.0465 0.0532 0.0565 0.0567 0.058 ]
+h0 importance quantiles [ 6.371  7.53   9.27  10.409 15.135]  least important h0: [202 133 211 153 124 152 167  78] [6.3706 6.6573 6.7297 6.7806 6.8043 7.0052 7.1892 7.3299]
+h1 units saturated (|mean|>0.97 & std<0.05): []  h0: []
+
+```

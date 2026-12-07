@@ -1,0 +1,11 @@
+OUTPUT of code run 23 of at most 150:
+```
+mean joint action diff (target-train) hold: [ 0.001 -0.079 -0.007  0.057 -0.002  0.045  0.   ]
+J_z at hold config                         : [ 0.    -0.564 -0.019  0.279  0.004  0.121  0.   ]
+predicted dm*g/2.5*J_z (dm=0.044kg)        : [ 0.    -0.097 -0.003  0.048  0.001  0.021  0.   ]
+corr between dA and J_z: 0.969 ; LS scale dm_est=0.0409 kg
+dz=+0.003: d commanded (x,y,z) mm/step [-1.5   -1.215 -1.869]  => dz_cmd/dz = -623.1 per m (mm/step per mm: -0.62)
+dz=+0.006: d commanded (x,y,z) mm/step [-2.996 -2.409 -3.761]  => dz_cmd/dz = -626.9 per m (mm/step per mm: -0.63)
+dz=-0.006: d commanded (x,y,z) mm/step [3.041 2.374 3.714]  => dz_cmd/dz = -618.9 per m (mm/step per mm: -0.62)
+
+```

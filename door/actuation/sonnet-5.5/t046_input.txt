@@ -1,0 +1,17 @@
+OUTPUT of code run 43 of at most 150:
+```
+model coef kp50 kd14.1 : [0.035 0.003 0.454 0.088]
+model coef kp25 kd10   : [0.039 0.001 0.584 0.049]
+model coef kp50 kd20   : [0.031 0.002 0.335 0.077]
+== train
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-43>", line 42, in <module>
+    print(f' j{j} c1..c4 {np.round(c[j,:4],4)} R2x {c[j,4]:.3f} R2v {c[j,5]:.3f} -> kp {kp_:.1f} kd {kd_:.1f} (crit kd {2*np.sqrt(kp_):.1f})')
+                                                                                       ^^^^^^^^^
+TypeError: unsupported format string passed to numpy.ndarray.__format__
+
+```

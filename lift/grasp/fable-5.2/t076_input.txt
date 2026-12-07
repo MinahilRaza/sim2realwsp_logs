@@ -1,0 +1,32 @@
+OUTPUT of code run 75 of at most 150:
+```
+closed-hand states: train 37314 target 7459
+directions (principal axes of training closed-hand states) with the largest target/train mean-square ratio:
+  axis 10: train sd 0.0000, target rms 0.000, ratio      52.5 | response original 0.000, saved 0.000 | joint_pos[6] -0.78, joint_pos_cos[6] -0.40, joint_pos_sin[6] +0.38, joint_pos[5] +0.20, joint_pos_sin[5] +0.19
+  axis 33: train sd 0.1131, target rms 0.436, ratio      14.9 | response original 0.035, saved 0.076 | gripper_qpos[1] -0.47, gripper_qpos[0] -0.33, joint_pos_sin[5] -0.28, joint_pos[5] +0.28, gripper_to_cube_pos[1] -0.25
+  axis  9: train sd 0.0000, target rms 0.000, ratio      14.5 | response original 0.000, saved 0.000 | joint_pos[2] +0.69, joint_pos_sin[2] -0.69, joint_pos[4] -0.16, joint_pos_sin[4] +0.16, joint_pos[6] -0.05
+  axis 19: train sd 0.0020, target rms 0.007, ratio      13.8 | response original 0.000, saved 0.000 | eef_quat[1] +0.60, joint_pos_sin[4] +0.34, joint_pos[4] +0.33, eef_quat[3] -0.27, eef_pos[1] -0.25
+  axis 27: train sd 0.0283, target rms 0.096, ratio      11.7 | response original 0.014, saved 0.014 | joint_pos_cos[5] +0.84, eef_quat[0] -0.31, joint_pos_cos[2] -0.21, joint_pos_cos[0] -0.15, eef_quat[1] -0.15
+  axis 11: train sd 0.0000, target rms 0.000, ratio       7.4 | response original 0.000, saved 0.000 | joint_pos_sin[5] +0.68, joint_pos[5] +0.67, joint_pos[6] +0.21, joint_pos[1] +0.12, joint_pos_cos[6] +0.11
+  axis 31: train sd 0.0992, target rms 0.258, ratio       6.8 | response original 0.046, saved 0.024 | gripper_qpos[0] -0.50, gripper_to_cube_pos[1] +0.47, joint_vel[1] -0.37, gripper_qpos[1] -0.23, joint_pos_sin[5] +0.20
+  axis  8: train sd 0.0000, target rms 0.000, ratio       6.5 | response original 0.000, saved 0.000 | joint_pos[4] +0.66, joint_pos_sin[4] -0.66, joint_pos[0] +0.21, joint_pos_sin[0] -0.21, joint_pos[2] +0.15
+  axis 17: train sd 0.0012, target rms 0.003, ratio       6.1 | response original 0.000, saved 0.000 | eef_pos[1] +0.43, joint_pos_cos[3] -0.34, joint_pos[0] -0.32, joint_pos_sin[0] -0.32, cube_pos[1] +0.29
+  axis 16: train sd 0.0005, target rms 0.001, ratio       6.1 | response original 0.000, saved 0.000 | eef_pos[2] -0.49, gripper_to_cube_pos[2] +0.37, joint_pos_sin[3] +0.25, joint_pos_cos[1] +0.25, eef_pos[0] +0.22
+  axis  7: train sd 0.0000, target rms 0.000, ratio       6.0 | response original 0.000, saved 0.000 | joint_pos[0] +0.67, joint_pos_sin[0] -0.67, joint_pos[4] -0.20, joint_pos_sin[4] +0.20, joint_pos[6] -0.09
+  axis 21: train sd 0.0064, target rms 0.015, ratio       5.7 | response original 0.000, saved 0.000 | joint_pos_cos[0] -0.84, eef_quat[3] +0.25, joint_pos_sin[2] +0.15, joint_pos[2] +0.15, eef_quat_site[2] -0.15
+  axis 25: train sd 0.0145, target rms 0.030, ratio       4.4 | response original 0.002, saved 0.002 | joint_pos_cos[2] +0.69, eef_quat[0] -0.43, eef_quat_site[2] -0.22, joint_pos_cos[4] -0.22, joint_pos_cos[0] +0.21
+  axis 38: train sd 0.1660, target rms 0.339, ratio       4.2 | response original 0.043, saved 0.040 | cube_pos[2] -0.40, gripper_to_cube_pos[2] -0.36, gripper_qpos[1] -0.28, joint_vel[2] +0.23, cube_quat[0] -0.21
+
+per-reading spread in closed-hand states (normalised units), largest target/train ratios:
+  cube_pos[1]           : train sd 0.390, target sd 1.044, train range [-2.62,+2.63], target range [-2.09,+2.38]
+  eef_pos[1]            : train sd 0.332, target sd 0.856, train range [-2.41,+2.64], target range [-1.84,+2.33]
+  joint_pos_cos[0]      : train sd 0.059, target sd 0.142, train range [-0.44,+0.37], target range [-0.25,+0.36]
+  joint_pos_sin[5]      : train sd 0.223, target sd 0.523, train range [-1.96,+0.81], target range [-1.93,+0.62]
+  joint_pos[5]          : train sd 0.221, target sd 0.520, train range [-0.80,+1.95], target range [-0.62,+1.92]
+  gripper_to_cube_pos[1]: train sd 0.225, target sd 0.523, train range [-1.12,+1.40], target range [-1.17,+1.26]
+  eef_quat[3]           : train sd 0.267, target sd 0.555, train range [-1.72,+1.35], target range [-1.67,+1.56]
+  joint_pos_cos[6]      : train sd 0.328, target sd 0.653, train range [-1.36,+3.17], target range [-1.29,+1.46]
+  joint_pos[0]          : train sd 0.199, target sd 0.397, train range [-1.69,+1.10], target range [-0.83,+0.81]
+  joint_pos_sin[0]      : train sd 0.200, target sd 0.398, train range [-1.70,+1.10], target range [-0.84,+0.82]
+
+```

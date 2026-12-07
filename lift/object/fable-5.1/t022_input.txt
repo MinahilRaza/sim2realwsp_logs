@@ -1,0 +1,30 @@
+OUTPUT of code run 21 of at most 150:
+```
+predicted hover-height shift (m) per target held episode (need = recorded hover command):
+  ep  0 cubez=0.8474  shifts: orig=+0.000  A=+0.005  A+B1.258=+0.005  A+B1.4=+0.005
+  ep  1 cubez=0.8374  shifts: orig=-0.000  A=+0.001  A+B1.258=+0.005  A+B1.4=+0.007
+  ep  3 cubez=0.8438  shifts: orig=+0.000  A=+0.002  A+B1.258=+0.004  A+B1.4=+0.005
+  ep  4 cubez=0.8504  shifts: orig=+0.000  A=+0.005  A+B1.258=+0.007  A+B1.4=+0.009
+  ep  5 cubez=0.8518  shifts: orig=+0.000  A=+0.001  A+B1.258=+0.004  A+B1.4=+0.005
+  ep  6 cubez=0.8482  shifts: orig=+0.000  A=+0.002  A+B1.258=+0.004  A+B1.4=+0.005
+  ep  7 cubez=0.8626  shifts: orig=+0.000  A=+0.001  A+B1.258=+0.000  A+B1.4=-0.000
+  ep  8 cubez=0.8475  shifts: orig=-0.000  A=+0.002  A+B1.258=+0.003  A+B1.4=+0.003
+  ep  9 cubez=0.8466  shifts: orig=-0.000  A=+0.001  A+B1.258=+0.004  A+B1.4=+0.006
+  ep 10 cubez=0.8388  shifts: orig=+0.000  A=+0.003  A+B1.258=+0.004  A+B1.4=+0.005
+  ep 11 cubez=0.8502  shifts: orig=-0.000  A=+0.003  A+B1.258=+0.002  A+B1.4=+0.000
+  ep 12 cubez=0.8589  shifts: orig=-0.000  A=+0.001  A+B1.258=+0.004  A+B1.4=+0.005
+  ep 13 cubez=0.8582  shifts: orig=+0.000  A=+0.002  A+B1.258=+0.004  A+B1.4=+0.005
+  ep 14 cubez=0.8531  shifts: orig=+0.000  A=+0.002  A+B1.258=+0.004  A+B1.4=+0.005
+  ep 15 cubez=0.8387  shifts: orig=+0.000  A=+0.004  A+B1.258=+0.006  A+B1.4=+0.008
+  ep 16 cubez=0.8506  shifts: orig=-0.000  A=+0.001  A+B1.258=+0.002  A+B1.4=+0.002
+  ep 17 cubez=0.8592  shifts: orig=+0.000  A=+0.002  A+B1.258=+0.004  A+B1.4=+0.005
+  ep 18 cubez=0.8566  shifts: orig=+0.000  A=+0.002  A+B1.258=+0.004  A+B1.4=+0.005
+  ep 19 cubez=0.8506  shifts: orig=+0.000  A=+0.004  A+B1.258=+0.005  A+B1.4=+0.006
+orig      mean shift +0.0000  min -0.0000
+A         mean shift +0.0025  min +0.0006
+A+B1.258  mean shift +0.0040  min +0.0003
+A+B1.4    mean shift +0.0048  min -0.0001
+orig ep10 vz vs shift: {np.float64(-0.02): np.float64(0.00153), np.float64(-0.015): np.float64(0.00129), np.float64(-0.01): np.float64(0.00102), np.float64(-0.005): np.float64(0.00074), np.float64(0.0): np.float64(0.00044), np.float64(0.005): np.float64(0.00013), np.float64(0.01): np.float64(-0.00019), np.float64(0.015): np.float64(-0.0005), np.float64(0.02): np.float64(-0.00081), np.float64(0.025): np.float64(-0.00112), np.float64(0.03): np.float64(-0.00141), np.float64(0.035): np.float64(-0.0017), np.float64(0.04): np.float64(-0.00196), np.float64(0.045): np.float64(-0.0022), np.float64(0.05): np.float64(-0.00239)}
+A+B ep10 vz vs shift: {np.float64(-0.02): np.float64(0.00184), np.float64(-0.015): np.float64(0.00159), np.float64(-0.01): np.float64(0.00132), np.float64(-0.005): np.float64(0.00103), np.float64(0.0): np.float64(0.00072), np.float64(0.005): np.float64(0.0004), np.float64(0.01): np.float64(8e-05), np.float64(0.015): np.float64(-0.00025), np.float64(0.02): np.float64(-0.00057), np.float64(0.025): np.float64(-0.00088), np.float64(0.03): np.float64(-0.00119), np.float64(0.035): np.float64(-0.00149), np.float64(0.04): np.float64(-0.00177), np.float64(0.045): np.float64(-0.00203), np.float64(0.05): np.float64(-0.00226)}
+
+```

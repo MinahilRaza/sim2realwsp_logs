@@ -1,0 +1,27 @@
+OUTPUT of code run 57 of at most 150:
+```
+tr 10 tipped at 121 no grasp after; success True
+tr 19 tipped at 102 no grasp after; success False
+tr 22 tipped at 229 no grasp after; success False
+tr 24 tipped at 173 no grasp after; success False
+tr 42 tipped at 121 no grasp after; success True
+tr 46 tipped at 133 no grasp after; success False
+tr 47 tipped at 392 no grasp after; success True
+tr 48 tipped at 101 no grasp after; success True
+tr 49 tipped at 114 no grasp after; success True
+tr 51 tipped at 166 no grasp after; success True
+tr 52 tipped at 154 no grasp after; success True
+tr 56 tipped at 105 no grasp after; success True
+tr 57 tipped at 96 no grasp after; success True
+tr 70 tipped at 114 no grasp after; success True
+tr 71 tipped at 225 no grasp after; success False
+tr 75 tipped at 110 no grasp after; success True
+tr 76 tipped at 111 no grasp after; success True
+tr 78 tipped at 273 no grasp after; success False
+tg 4 tipped at 128 no grasp after; success False
+tg 13 tipped at 110 no grasp after; success False
+tg 14 tipped at 146 no grasp after; success False
+tg 16 tipped at 224 no grasp after; success False
+tg 17 tipped at 225 grasp after at 304 s at that grasp -0.029 mz 0.839 lifted later False success False
+
+```

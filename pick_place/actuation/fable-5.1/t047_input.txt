@@ -1,0 +1,13 @@
+OUTPUT of code run 46 of at most 150:
+```
+gripper dfing ~ [fing, a7_t, a7_t-1, a7_t-2, a7_t-3, a7_t-4, 1]
+train  [-0.0143 -0.0005 -0.0004 -0.0002  0.0002  0.0002  0.0005]
+target [-0.0515  0.0006  0.0001 -0.0009 -0.0005 -0.0004  0.0014]
+[] train (flip rate, |da7|) (np.float64(0.273), np.float64(0.0))  target (np.float64(0.133), np.float64(0.0))
+['joint_vel'] train (flip rate, |da7|) (np.float64(0.031), np.float64(1.073))  target (np.float64(0.061), np.float64(1.12))
+['joint_acc'] train (flip rate, |da7|) (np.float64(0.263), np.float64(0.26))  target (np.float64(0.102), np.float64(0.155))
+['joint_vel', 'joint_acc'] train (flip rate, |da7|) (np.float64(0.006), np.float64(1.087))  target (np.float64(0.028), np.float64(1.135))
+['gripper_qvel'] train (flip rate, |da7|) (np.float64(0.282), np.float64(0.106))  target (np.float64(0.129), np.float64(0.128))
+['joint_vel', 'joint_acc', 'gripper_qvel'] train (flip rate, |da7|) (np.float64(0.004), np.float64(1.087))  target (np.float64(0.01), np.float64(1.156))
+
+```

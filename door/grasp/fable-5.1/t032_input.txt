@@ -1,0 +1,17 @@
+OUTPUT of code run 31 of at most 150:
+```
+door normal n= [ 0.591  0.766 -0.255]  width axis w= [-0.099 -0.995  0.   ]
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-31>", line 10, in <module>
+    n_e,w_e=door_axes(tr['obs'][e]); print(e,'n',np.round(n_e,3),'w',np.round(w_e,3))
+            ~~~~~~~~~^^^^^^^^^^^^^^
+  File "<cell-31>", line 5, in door_axes
+    w=o[idx2[-1],3:6]-o[idx2[0],3:6]; w-= (w@n)*n; w[2]=0; w/=np.linalg.norm(w)  # in-plane horizontal axis (approx lever/width direction)
+        ~~~~^^^^
+IndexError: index -1 is out of bounds for axis 0 with size 0
+
+```

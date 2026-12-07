@@ -1,0 +1,11 @@
+OUTPUT of code run 67 of at most 150:
+```
+check: a7 change at h=-0.95: 0.0
+E1 TR: open lead median 0 p10 0 p90 0 max 1 | new spurious holds-open 0/67 | close shift median 0 p10 -4 p90 7
+E1 TG: open lead median 0 p10 -0 p90 1 max 2 | new spurious holds-open 0/10 | close shift median 0 p10 0 p90 0
+E1+R76 TR: open lead median 9 p10 6 p90 12 max 57 | new spurious holds-open 4/67 | close shift median 0 p10 -8 p90 4
+E1+R76 TG: open lead median 8 p10 5 p90 18 max 18 | new spurious holds-open 0/10 | close shift median 0 p10 -2 p90 0
+TR unit76 on outside window: {'grasped': 760, 'not grasped': 1962}
+TG unit76 on outside window: {'grasped': 143, 'not grasped': 1474}
+
+```

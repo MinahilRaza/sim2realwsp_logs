@@ -1,0 +1,57 @@
+OUTPUT of code run 3 of at most 150:
+```
+ep 0
+  door_pos           first diff step   19  diff@t 1.76e-04
+  handle_pos         first diff step   14  diff@t 1.19e-06
+  hinge_qpos         first diff step   19  diff@t 7.06e-04
+  door_to_eef_pos    first diff step    7  diff@t 1.52e-06
+  handle_to_eef_pos  first diff step    7  diff@t 1.52e-06
+  handle_qpos        first diff step    5  diff@t 1.12e-06
+  joint_pos          first diff step    5  diff@t 7.15e-06
+  joint_pos_cos      first diff step    5  diff@t 1.37e-06
+  joint_pos_sin      first diff step    5  diff@t 6.94e-06
+  joint_vel          first diff step    4  diff@t 1.73e-06
+  joint_acc          first diff step    4  diff@t 1.76e-04
+  eef_pos            first diff step    7  diff@t 1.52e-06
+  eef_quat           first diff step    5  diff@t 2.42e-06
+  eef_quat_site      first diff step    5  diff@t 1.76e-06
+  gripper_qpos       first diff step    4  diff@t 4.80e-05
+  gripper_qvel       first diff step    4  diff@t 3.17e-04
+ep 2
+  door_pos           first diff step   43  diff@t 4.86e-06
+  handle_pos         first diff step   14  diff@t 1.19e-06
+  hinge_qpos         first diff step   43  diff@t 5.91e-05
+  door_to_eef_pos    first diff step    3  diff@t 9.65e-06
+  handle_to_eef_pos  first diff step    3  diff@t 9.65e-06
+  handle_qpos        first diff step    5  diff@t 1.12e-06
+  joint_pos          first diff step    2  diff@t 1.23e-06
+  joint_pos_cos      first diff step    3  diff@t 1.17e-05
+  joint_pos_sin      first diff step    2  diff@t 1.23e-06
+  joint_vel          first diff step    2  diff@t 1.39e-05
+  joint_acc          first diff step    2  diff@t 1.46e-03
+  eef_pos            first diff step    3  diff@t 9.65e-06
+  eef_quat           first diff step    3  diff@t 6.62e-06
+  eef_quat_site      first diff step    3  diff@t 6.12e-06
+  gripper_qpos       first diff step    2  diff@t 2.58e-04
+  gripper_qvel       first diff step    2  diff@t 7.42e-04
+ep 5
+  door_pos           first diff step   18  diff@t 6.50e-05
+  handle_pos         first diff step   14  diff@t 1.19e-06
+  hinge_qpos         first diff step   18  diff@t 3.32e-04
+  door_to_eef_pos    first diff step    9  diff@t 1.94e-06
+  handle_to_eef_pos  first diff step    9  diff@t 1.95e-06
+  handle_qpos        first diff step    5  diff@t 1.12e-06
+  joint_pos          first diff step    9  diff@t 8.58e-06
+  joint_pos_cos      first diff step    9  diff@t 2.03e-06
+  joint_pos_sin      first diff step    9  diff@t 8.26e-06
+  joint_vel          first diff step    8  diff@t 1.82e-06
+  joint_acc          first diff step    8  diff@t 1.80e-04
+  eef_pos            first diff step    9  diff@t 1.94e-06
+  eef_quat           first diff step    9  diff@t 3.73e-06
+  eef_quat_site      first diff step    9  diff@t 2.68e-06
+  gripper_qpos       first diff step    8  diff@t 4.69e-05
+  gripper_qvel       first diff step    8  diff@t 3.11e-04
+train ratio dq/(0.05a) per joint (lstsq slope): [np.float32(0.149), np.float32(0.15), np.float32(0.14), np.float32(0.1), np.float32(0.108), np.float32(0.085), np.float32(0.063)]
+targ ratio dq/(0.05a) per joint (lstsq slope): [np.float32(0.147), np.float32(0.15), np.float32(0.137), np.float32(0.094), np.float32(0.108), np.float32(0.088), np.float32(0.064)]
+
+```

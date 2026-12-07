@@ -1,0 +1,12 @@
+OUTPUT of code run 49 of at most 150:
+```
+W0 global is original: True | Wbase original: False
+REF train orig         r0 dev mm @10/20/30/39:   0.0   0.0   0.0   0.0 | r1@39   0.0 | pk spd 0.318 spd30+ 0.223 | d0@20/39 0.063 0.074 | dq/j mrad [0. 0. 0. 0. 0. 0. 0.]
+TG orig                r0 dev mm @10/20/30/39:  24.4  72.8  79.8  78.2 | r1@39  35.3 | pk spd 0.544 spd30+ 0.393 | d0@20/39 0.089 0.126 | dq/j mrad [61. 72. 27. 26. 12. 59. 15.]
+TG G1 func             r0 dev mm @10/20/30/39:   6.5  12.0  15.0  19.0 | r1@39  10.1 | pk spd 0.380 spd30+ 0.197 | d0@20/39 0.059 0.073 | dq/j mrad [12. 13.  5.  4.  4. 26. 12.]
+TG G1 weights          r0 dev mm @10/20/30/39:   6.2   9.1  15.6  19.7 | r1@39  10.3 | pk spd 0.372 spd30+ 0.200 | d0@20/39 0.061 0.074 | dq/j mrad [10. 12.  7.  4.  5. 26. 12.]
+TG G1 wrist-gains      r0 dev mm @10/20/30/39:   6.6  12.2  15.1  19.1 | r1@39   9.8 | pk spd 0.384 spd30+ 0.202 | d0@20/39 0.059 0.073 | dq/j mrad [12. 13.  5.  4.  5. 26. 12.]
+TR G1 weights          r0 dev mm @10/20/30/39:   7.8  20.4  26.9  31.4 | r1@39   9.0 | pk spd 0.276 spd30+ 0.179 | d0@20/39 0.068 0.053 | dq/j mrad [19. 16. 14.  7.  9. 12.  4.]
+TR G1 wrist-gains      r0 dev mm @10/20/30/39:   6.1  15.7  24.5  33.1 | r1@39   8.5 | pk spd 0.283 spd30+ 0.178 | d0@20/39 0.064 0.050 | dq/j mrad [18. 16. 10.  7.  5. 12.  4.]
+
+```

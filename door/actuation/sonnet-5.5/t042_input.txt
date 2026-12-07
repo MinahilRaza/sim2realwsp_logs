@@ -1,0 +1,16 @@
+OUTPUT of code run 41 of at most 150:
+```
+['sys', 'types', 'np', 'NAMES', 'SHAPES', 'NORM', 'OBS_FIELDS', 'load_original', 'load', 'save_edit', 'drop_edit', 'edited', 'current_weights', 'normalize', 'policy_forward', 'policy_act', 'pd', 'os', 'tr', 'tg', 'ts', 'gs', 'first_succ', 'O_tr', 'O_tg', 'h', 'hi', 'diff', 'name', 'sl', 'a', 'b', 'A_tr', 'A_tg', 'jp', 'd', 't', 'gain', 'q_tr', 'q_tg', 'jv', 'ja', 'dtr', 'dtg', 'atr', 'atg', 'r_tr', 'r_tg', 'gq', 'rew_from_obs', 'nm', 'D', 'O', 'R', 'rc', 'off', 'T', 'err', 'e', 'fit_delay']
+{'W0': (256, 64), 'b0': (256,), 'W1': (256, 256), 'b1': (256,), 'W2': (8, 256), 'b2': (8,)}
+target success [1 1 0 1 0 0 1 1 1 0 1 0 0 0 0 0 1 1 1 1] 0.55
+2 h_end 1.09 hinge_end 0.044 pre-clip mean last100: [ 0.43 -0.2   1.62  1.78 -0.52  0.64 -0.23 -0.15]
+4 h_end 1.09 hinge_end 0.044 pre-clip mean last100: [ 0.45 -0.22  1.57  1.84 -0.5   0.7  -0.23 -0.14]
+5 h_end 1.03 hinge_end 0.035 pre-clip mean last100: [ 0.44 -0.22  1.64  1.88 -0.52  0.71 -0.24 -0.14]
+9 h_end -0.00 hinge_end -0.000 pre-clip mean last100: [-0.03 -0.03 -0.07  2.47 -0.08  0.22 -0.06 -0.74]
+11 h_end 1.11 hinge_end 0.047 pre-clip mean last100: [ 0.44 -0.19  1.69  1.84 -0.52  0.68 -0.24 -0.12]
+12 h_end 1.10 hinge_end 0.045 pre-clip mean last100: [ 0.43 -0.2   1.61  1.81 -0.52  0.66 -0.23 -0.16]
+13 h_end 1.13 hinge_end 0.053 pre-clip mean last100: [ 0.42 -0.19  1.73  1.85 -0.54  0.67 -0.2  -0.07]
+14 h_end 1.04 hinge_end 0.036 pre-clip mean last100: [ 0.45 -0.22  1.54  1.83 -0.47  0.69 -0.24 -0.18]
+15 h_end 1.16 hinge_end 0.061 pre-clip mean last100: [ 0.43 -0.18  1.65  1.78 -0.52  0.64 -0.22 -0.1 ]
+
+```

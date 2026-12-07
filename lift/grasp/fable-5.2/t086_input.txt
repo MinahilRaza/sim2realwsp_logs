@@ -1,0 +1,20 @@
+OUTPUT of code run 85 of at most 150:
+```
+TRAIN open hand + tipped cube; per episode: steps, t range, cube pos rel. table centre (mm), cube z, gripper-to-cube vector (mm), hand height above table, commanded hand velocity (mm/step) orig -> edit, a7
+ ep37: n=144 t=179..485 success=False | cube xy [-1. 11.] z 21 tilt 90 | g2c [ 18.   5. -59.] | hand z 80 | v orig [-0.01  0.15 -0.44] -> edit [ 0.1  -2.21 -0.79] | a7 -0.13 -> -0.66
+        edited arm action median [-0.97  0.91 -0.73  0.87 -0.46 -0.84 -1.  ] | orig [-0.09  0.43  0.18  0.25 -0.04 -0.04 -0.11]
+        ORIGINAL policy on equivalent upright cube: v [-0.02 -2.12 -0.85] a7 -0.72 | |edit - upright-orig| arm 0.047
+ ep84: n=349 t=151..499 success=False | cube xy [ 26. -13.] z 22 tilt 90 | g2c [ 24.  -3. -44.] | hand z 66 | v orig [-0.01  0.   -0.01] -> edit [ 0.41 -2.77 -0.2 ] | a7 -0.33 -> -0.43
+        edited arm action median [-1.    0.43 -0.87  0.96 -0.62 -1.   -1.  ] | orig [ 0.    0.   -0.   -0.   -0.01 -0.01  0.02]
+        ORIGINAL policy on equivalent upright cube: v [ 0.28 -2.72 -0.31] a7 -0.57 | |edit - upright-orig| arm 0.063
+ ep86: n=75 t=281..499 success=False | cube xy [-85. -45.] z 21 tilt 90 | g2c [-31.  -5. -56.] | hand z 77 | v orig [ 0.24  0.07 -0.57] -> edit [ 0.11  1.49 -0.8 ] | a7 -0.25 -> +0.02
+        edited arm action median [0.93 0.93 0.21 0.57 0.22 0.21 0.84] | orig [ 0.07  0.76 -0.01  0.65 -0.12  0.04  0.13]
+        ORIGINAL policy on equivalent upright cube: v [ 0.04  1.5  -0.84] a7 +0.00 | |edit - upright-orig| arm 0.039
+
+reference (original policy, upright cube, open hand, 30-80 mm away): n=2181, g2c median [ 20.   7. -48.] mm, hand z 69 mm, v median [ 0.42  0.02 -0.7 ], speed 0.82 mm/step
+hand height above table (mm): normal approach end (opening>0.07, g2c<0.03) median 33.4
+ ep84 timeline (t: opening mm, cube z mm, tilt deg, g2c mm, hand z mm): [(80, 80, 19, 7, 29, 44), (115, 50, 53, 19, 23, 74), (150, 66, 21, 90, 71, 84), (185, 79, 21, 89, 52, 62), (220, 79, 21, 89, 50, 66), (255, 79, 21, 89, 50, 66), (290, 79, 21, 89, 50, 66), (325, 79, 21, 89, 50, 66), (360, 79, 21, 89, 50, 66), (395, 79, 21, 89, 50, 65), (430, 79, 21, 89, 50, 65), (465, 79, 21, 89, 50, 65)]
+ ep37 timeline (t: opening mm, cube z mm, tilt deg, g2c mm, hand z mm): [(80, 80, 19, 1, 31, 47), (115, 60, 51, 29, 16, 66), (150, 54, 38, 35, 18, 56), (185, 77, 21, 89, 62, 81), (220, 76, 21, 89, 67, 86), (255, 50, 21, 89, 57, 75), (290, 10, 20, 88, 44, 59), (325, 21, 21, 90, 38, 51), (360, 57, 21, 89, 43, 60), (395, 76, 21, 89, 52, 70), (430, 77, 21, 89, 62, 81), (465, 74, 21, 90, 63, 82)]
+ ep86 timeline (t: opening mm, cube z mm, tilt deg, g2c mm, hand z mm): [(80, 79, 21, 0, 23, 44), (115, 21, 55, 11, 27, 51), (150, 19, 68, 9, 28, 64), (185, 16, 69, 10, 29, 65), (220, 14, 70, 10, 31, 66), (255, 1, 21, 90, 73, 82), (290, 78, 21, 89, 69, 84), (325, 2, 21, 89, 50, 34), (360, 0, 21, 89, 75, 84), (395, 78, 21, 89, 63, 76), (430, 1, 21, 89, 58, 45), (465, 0, 21, 89, 73, 85)]
+
+```

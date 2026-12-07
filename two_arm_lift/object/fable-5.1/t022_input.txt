@@ -1,0 +1,12 @@
+OUTPUT of code run 21 of at most 150:
+```
+out[1] robot0 window saturated: top channels (signed mean, mean|.|) for +0.2std
+   robot0_joint_vel[6]:-0.02/0.02, robot0_gripper_qvel[1]:+0.02/0.02, robot0_joint_pos_sin[4]:-0.02/0.02, gripper0_to_handle0[0]:-0.02/0.02, robot0_joint_acc[1]:-0.02/0.02, robot1_joint_pos_cos[4]:+0.02/0.02, robot0_joint_vel[4]:-0.02/0.02, robot0_joint_pos[4]:-0.02/0.02, robot0_eef_pos[2]:+0.01/0.01, robot0_joint_pos_sin[0]:-0.01/0.01, gripper1_to_handle1[0]:-0.01/0.01, robot1_joint_pos_cos[2]:-0.01/0.01, robot0_joint_vel[2]:-0.01/0.01, gripper0_to_handle0[2]:-0.01/0.01
+out[1] robot0 window decay: top channels (signed mean, mean|.|) for +0.2std
+   robot0_joint_vel[6]:-0.04/0.04, gripper0_to_handle0[2]:-0.04/0.04, robot0_gripper_qvel[1]:+0.03/0.03, robot0_joint_pos_sin[1]:-0.03/0.03, robot0_joint_pos_cos[1]:+0.03/0.03, robot0_joint_vel[4]:-0.02/0.02, robot0_joint_acc[1]:-0.02/0.02, robot1_eef_quat[3]:+0.02/0.02, robot0_eef_pos[2]:+0.02/0.02, gripper0_to_handle0[0]:-0.02/0.02, robot0_joint_pos_sin[5]:+0.02/0.02, robot0_joint_pos[4]:-0.02/0.02, robot1_joint_pos_cos[1]:+0.02/0.02, gripper1_to_handle1[2]:-0.02/0.02
+out[9] robot1 window saturated: top channels (signed mean, mean|.|) for +0.2std
+   robot1_gripper_qvel[0]:-0.03/0.03, handle0_xpos[2]:-0.03/0.03, robot1_joint_acc[6]:+0.02/0.02, gripper1_to_handle1[0]:-0.02/0.02, robot1_eef_pos[2]:+0.02/0.02, robot0_joint_pos_sin[2]:+0.02/0.02, robot0_joint_pos[2]:+0.02/0.02, robot0_joint_acc[3]:+0.02/0.02, robot1_eef_quat[3]:+0.02/0.02, robot1_joint_acc[0]:-0.02/0.02, robot0_gripper_qpos[1]:-0.02/0.02, robot1_joint_vel[0]:-0.02/0.02, robot1_joint_pos_sin[0]:-0.01/0.01, robot0_joint_vel[0]:-0.01/0.01
+out[9] robot1 window decay: top channels (signed mean, mean|.|) for +0.2std
+   gripper1_to_handle1[2]:-0.04/0.04, handle0_xpos[2]:-0.04/0.04, robot1_eef_quat[3]:+0.04/0.04, robot1_eef_pos[2]:+0.04/0.04, robot1_gripper_qvel[0]:-0.04/0.04, robot1_joint_acc[6]:+0.03/0.03, robot0_joint_vel[0]:-0.03/0.03, robot1_joint_pos_sin[0]:-0.02/0.02, robot1_joint_pos_sin[1]:-0.02/0.02, robot1_eef_quat_site[0]:+0.02/0.02, robot0_joint_vel[6]:-0.02/0.02, robot0_gripper_qpos[1]:-0.02/0.02, robot1_joint_pos_cos[1]:+0.02/0.02, robot0_joint_acc[6]:+0.02/0.02
+
+```

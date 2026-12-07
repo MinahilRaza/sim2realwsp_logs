@@ -1,0 +1,10 @@
+OUTPUT of code run 36 of at most 150:
+```
+REF train env orig: contact-onset med 9.0 p10 9.0 p90 10.7 | disp med 0.0203 p10 0.0136 | d0(contact)-d0(onset) med -0.0049 p90 0.0039
+delta 0.0 TARGET-ramp on 100 train trajs: contact-onset med 16.0 p10 16.0 p90 19.0 | early(<0) 0 | disp med 0.0248 | d0 diff med -0.0083 p90 0.0024 || TRAIN-ramp contact-onset med 9.0 p10 9.0, early 0
+delta 0.3 TARGET-ramp on 100 train trajs: contact-onset med 14.0 p10 10.0 p90 16.0 | early(<0) 0 | disp med 0.0209 | d0 diff med -0.0075 p90 0.0026 || TRAIN-ramp contact-onset med 6.0 p10 3.0, early 1
+delta 0.5 TARGET-ramp on 100 train trajs: contact-onset med 11.0 p10 6.0 p90 14.0 | early(<0) 0 | disp med 0.0185 | d0 diff med -0.0048 p90 0.0033 || TRAIN-ramp contact-onset med 4.0 p10 -0.4, early 10
+delta 0.7 TARGET-ramp on 100 train trajs: contact-onset med 9.0 p10 4.6 p90 12.0 | early(<0) 0 | disp med 0.0182 | d0 diff med -0.0032 p90 0.0038 || TRAIN-ramp contact-onset med 2.0 p10 -3.0, early 25
+delta 0.9 TARGET-ramp on 100 train trajs: contact-onset med 7.0 p10 4.0 p90 11.0 | early(<0) 0 | disp med 0.0153 | d0 diff med -0.0017 p90 0.0045 || TRAIN-ramp contact-onset med 0.0 p10 -3.0, early 47
+
+```

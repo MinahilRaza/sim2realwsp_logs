@@ -1,0 +1,22 @@
+OUTPUT of code run 37 of at most 150:
+```
+states 260  baseline c=1.4,g=1: mean 0.98 p90 1.11 frac>1 0.42
+single-row scaling to 0.4 (others 1):
+  joint 0: mean 0.970 p90 1.096 frac>1 0.35
+  joint 1: mean 0.957 p90 1.091 frac>1 0.33
+  joint 2: mean 0.969 p90 1.093 frac>1 0.35
+  joint 3: mean 0.970 p90 1.088 frac>1 0.36
+  joint 4: mean 0.956 p90 1.091 frac>1 0.32
+  joint 5: mean 0.969 p90 1.108 frac>1 0.37
+  joint 6: mean 0.962 p90 1.091 frac>1 0.33
+all rows 0.4 except joint j kept at 1:
+  keep joint 0: mean 0.818 p90 0.920 frac>1 0.02
+  keep joint 1: mean 0.843 p90 0.973 frac>1 0.09
+  keep joint 2: mean 0.814 p90 0.913 frac>1 0.02
+  keep joint 3: mean 0.824 p90 0.933 frac>1 0.03
+  keep joint 4: mean 0.830 p90 0.926 frac>1 0.03
+  keep joint 5: mean 0.825 p90 0.943 frac>1 0.04
+  keep joint 6: mean 0.837 p90 0.947 frac>1 0.05
+all 0.4: mean 0.787 p90 0.882 frac>1 0.02
+
+```

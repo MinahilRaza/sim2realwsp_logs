@@ -1,0 +1,48 @@
+OUTPUT of code run 6 of at most 150:
+```
+joint 0
+  train delay 0: alpha=0.750 beta=0.036 R2=0.9930
+  train delay 1: alpha=0.954 beta=0.006 R2=0.9874
+  train delay 2: alpha=1.008 beta=-0.003 R2=0.9877
+  train delay 3: alpha=0.964 beta=0.004 R2=0.9876
+  train delay 4: alpha=0.970 beta=0.003 R2=0.9872
+  target delay 0: alpha=0.896 beta=0.013 R2=0.9815
+  target delay 1: alpha=0.802 beta=0.025 R2=0.9872
+  target delay 2: alpha=0.679 beta=0.039 R2=0.9948
+  target delay 3: alpha=0.637 beta=0.043 R2=0.9909
+  target delay 4: alpha=1.057 beta=-0.008 R2=0.9829
+joint 1
+  train delay 0: alpha=0.650 beta=0.050 R2=0.9954
+  train delay 1: alpha=0.735 beta=0.038 R2=0.9924
+  train delay 2: alpha=1.008 beta=-0.002 R2=0.9906
+  train delay 3: alpha=0.983 beta=0.002 R2=0.9904
+  train delay 4: alpha=1.002 beta=-0.001 R2=0.9902
+  target delay 0: alpha=0.863 beta=0.015 R2=0.9835
+  target delay 1: alpha=0.806 beta=0.021 R2=0.9860
+  target delay 2: alpha=0.741 beta=0.028 R2=0.9888
+  target delay 3: alpha=0.769 beta=0.025 R2=0.9862
+  target delay 4: alpha=0.940 beta=0.006 R2=0.9828
+joint 2
+  train delay 0: alpha=0.949 beta=0.008 R2=0.9004
+  train delay 1: alpha=0.976 beta=0.002 R2=0.9044
+  train delay 2: alpha=0.988 beta=-0.002 R2=0.9058
+  train delay 3: alpha=0.979 beta=0.000 R2=0.9050
+  train delay 4: alpha=0.979 beta=-0.000 R2=0.9038
+  target delay 0: alpha=0.895 beta=0.013 R2=0.8915
+  target delay 1: alpha=0.873 beta=0.015 R2=0.8931
+  target delay 2: alpha=0.875 beta=0.015 R2=0.8914
+  target delay 3: alpha=0.929 beta=0.007 R2=0.8863
+  target delay 4: alpha=0.992 beta=-0.001 R2=0.8853
+joint 3
+  train delay 0: alpha=0.844 beta=0.012 R2=0.9295
+  train delay 1: alpha=0.904 beta=0.006 R2=0.9184
+  train delay 2: alpha=0.936 beta=0.003 R2=0.9165
+  train delay 3: alpha=0.932 beta=0.003 R2=0.9161
+  train delay 4: alpha=0.932 beta=0.003 R2=0.9157
+  target delay 0: alpha=0.882 beta=0.008 R2=0.9192
+  target delay 1: alpha=0.844 beta=0.012 R2=0.9253
+  target delay 2: alpha=0.813 beta=0.014 R2=0.9303
+  target delay 3: alpha=0.857 beta=0.009 R2=0.9222
+  target delay 4: alpha=0.953 beta=-0.000 R2=0.9158
+
+```

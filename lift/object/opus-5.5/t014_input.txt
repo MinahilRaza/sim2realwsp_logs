@@ -1,0 +1,11 @@
+OUTPUT of code run 13 of at most 150:
+```
+R2 per joint [0.9999 1.     0.9998 0.9999 0.9994 0.9991 0.9974]
+train  free  n= 5600 resid(mrad/step)=[-0.001 -0.003  0.002  0.01   0.003  0.002 -0.003]  cancel_action=[ 0.     0.001 -0.001 -0.004 -0.001 -0.001  0.001]
+train  table n=  757 resid(mrad/step)=[ 0.03  -0.439  0.075 -0.35  -0.039  0.174 -0.021]  cancel_action=[-0.011  0.171 -0.031  0.134  0.014 -0.068  0.01 ]
+train  air   n=36759 resid(mrad/step)=[ 0.     0.    -0.    -0.002 -0.    -0.     0.   ]  cancel_action=[-0.    -0.     0.     0.001  0.     0.    -0.   ]
+target free  n= 1120 resid(mrad/step)=[-0.001 -0.003  0.     0.009  0.001  0.005  0.002]  cancel_action=[ 0.     0.001 -0.    -0.003 -0.    -0.002 -0.001]
+target table n=  114 resid(mrad/step)=[-0.002 -0.641 -0.098 -0.486 -0.038  0.124 -0.054]  cancel_action=[ 0.001  0.25   0.038  0.186  0.014 -0.048  0.024]
+target air   n= 7038 resid(mrad/step)=[-0.001  0.24   0.015 -0.118  0.    -0.111  0.004]  cancel_action=[ 0.    -0.093 -0.006  0.048 -0.     0.046 -0.002]
+
+```

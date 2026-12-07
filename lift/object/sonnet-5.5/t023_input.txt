@@ -1,0 +1,14 @@
+OUTPUT of code run 22 of at most 150:
+```
+mean commanded eef displacement (mm/step) x,y,z | mean a_grip
+TRAIN orig                      [-2.221  0.584  0.915] 0.541
+TARGET orig                     [1.923 0.269 2.462] 0.33306837398278044
+TARGET cz,g2c -3.6mm            [1.783 1.19  2.409] 0.2991771611164862
+TARGET cz only -3.6mm           [2.073 1.107 2.707] 0.3082610537422175
+TARGET width map k=1.2          [1.509 4.863 2.902] 0.30851218818549453
+TARGET both (cz,g2c + width)    [1.366 5.855 2.862] 0.2740340244235814
+TRAIN with +3.6mm cz,g2c        [-2.197 -0.398  0.775] 0.5711259186780996
+TRAIN with width k=1/1.2 (wider) [-1.867 -4.64   0.297] 0.5673285864233676
+TRAIN both (target-like)        [-1.844 -5.522  0.168] 0.5959452335188686
+
+```

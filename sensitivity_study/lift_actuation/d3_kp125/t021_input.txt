@@ -1,0 +1,32 @@
+OUTPUT of code run 19 of at most 150:
+```
+critical gain factor on the TARGET plant (d=3): median, 10th pct, frac of states <=0.2 | on TRAIN plant (d=0) median, 10th pct
+original cols train far | 0.5 0.42 0.01 | 1.0 0.5
+original cols train near | 0.42 0.3 0.0 | 0.92 0.7
+original cols train held | 0.35 0.3 0.0 | 0.85 0.7
+original cols target far | 0.7 0.5 0.0 | 1.0 1.0
+original cols target near | 0.6 0.42 0.0 | 1.0 1.0
+original cols target held | 0.5 0.35 0.0 | 1.0 0.85
+   ALL states: 10th pct critical gain 0.35 median 0.5 -> 6 dB rule s = 0.175
+vel+acc x0.06 train far | 0.35 0.3 0.01 | 1.0 0.69
+vel+acc x0.06 train near | 0.3 0.2 0.29 | 1.0 1.0
+vel+acc x0.06 train held | 0.25 0.2 0.41 | 1.0 1.0
+vel+acc x0.06 target far | 0.5 0.35 0.04 | 1.0 0.59
+vel+acc x0.06 target near | 0.5 0.25 0.04 | 1.0 1.0
+vel+acc x0.06 target held | 0.35 0.2 0.12 | 1.0 1.0
+   ALL states: 10th pct critical gain 0.2 median 0.35 -> 6 dB rule s = 0.1
+vel x0.06 train far | 0.42 0.35 0.01 | 1.0 0.59
+vel x0.06 train near | 0.35 0.25 0.02 | 1.0 0.7
+vel x0.06 train held | 0.3 0.25 0.0 | 0.85 0.7
+vel x0.06 target far | 0.55 0.42 0.01 | 1.0 1.0
+vel x0.06 target near | 0.5 0.3 0.0 | 1.0 1.0
+vel x0.06 target held | 0.42 0.25 0.02 | 1.0 0.84
+   ALL states: 10th pct critical gain 0.25 median 0.42 -> 6 dB rule s = 0.125
+STATIC FIELD (training states): attenuated vs original raw arm action
+far >0.1 n 750 cos median 0.972 10th pct 0.952 mean eef-velocity dir (J a) orig [ 0.124 -0.015 -0.272] att [ 0.177 -0.031 -0.236] a7 mean orig/att -0.76 -0.96 a7<0 0.99 1.0
+mid .04-.1 n 657 cos median 0.909 10th pct 0.547 mean eef-velocity dir (J a) orig [ 0.09   0.005 -0.137] att [ 0.125  0.091 -0.124] a7 mean orig/att -0.21 -0.23 a7<0 0.7 0.69
+near, gripper open n 326 cos median 0.806 10th pct 0.311 mean eef-velocity dir (J a) orig [ 0.158  0.    -0.162] att [ 0.226  0.18  -0.107] a7 mean orig/att 0.13 0.12 a7<0 0.53 0.53
+held, z<0.84 n 45 cos median 0.825 10th pct 0.57 mean eef-velocity dir (J a) orig [ 0.099 -0.237  0.353] att [-0.013 -0.47   0.309] a7 mean orig/att 0.83 0.77 a7<0 0.02 0.0
+held, z>0.84 n 4535 cos median 0.366 10th pct -0.081 mean eef-velocity dir (J a) orig [ 0.005 -0.013  0.019] att [-0.109 -0.048 -0.122] a7 mean orig/att 0.74 1.1 a7<0 0.19 0.0
+
+```

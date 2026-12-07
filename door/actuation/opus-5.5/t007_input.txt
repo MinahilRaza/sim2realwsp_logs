@@ -1,0 +1,13 @@
+OUTPUT of code run 6 of at most 150:
+```
+train mean|r - f(obs[t+off])| off=0..4 [0.0019 0.     0.0019 0.0038 0.0057]
+train is_success agreement [np.float64(0.9982), np.float64(1.0), np.float64(0.9982), np.float64(0.9964), np.float64(0.9946)]
+target mean|r - f(obs[t+off])| off=0..4 [0.0015 0.     0.0015 0.003  0.0045]
+target is_success agreement [np.float64(0.9989), np.float64(1.0), np.float64(0.9989), np.float64(0.9978), np.float64(0.9967)]
+0 train coef [0.0024 0.7027] target(delay2) coef [0.0012 0.8014]
+1 train coef [0.0023 0.707 ] target(delay2) coef [0.0012 0.7949]
+3 train coef [0.0013 0.7899] target(delay2) coef [0.001  0.7966]
+4 train coef [0.0022 0.6557] target(delay2) coef [0.0013 0.7282]
+5 train coef [0.0023 0.6445] target(delay2) coef [0.0015 0.7035]
+
+```

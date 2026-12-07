@@ -1,0 +1,18 @@
+OUTPUT of code run 8 of at most 150:
+```
+check RTb vs scipy: 3.128844607014347e-09
+check quadratic form: 1.4384421605229125e-09
+nominal q0 (mean hand orientation near/holding the carton): [ 0.9128 -0.3136  0.2598 -0.0306]
+deviation covariance eigenvalues: [0.0018 0.0028 0.0053 0.0494] 
+principal directions (cols):
+ [[-0.8668  0.0068  0.078  -0.4925]
+ [ 0.3754  0.0704 -0.5454 -0.7461]
+ [-0.3269 -0.0278 -0.8344  0.4428]
+ [-0.0297  0.9971  0.0147  0.0684]]
+lambda (cancels the variance-weighted second-order term): [-0.0029 -0.0104  0.0135]
+(a) none                    residual offset mm  all: mean 21.21 p95 21.21 max 21.21  pre-grasp: mean 21.21 p95 21.21 max 21.21  near pre-grasp: mean 21.21 p95 21.21 max 21.21  grasped: mean 21.21 p95 21.21 max 21.21
+(b) constant                residual offset mm  all: mean 12.05 p95 17.95 max 27.81  pre-grasp: mean  9.42 p95 16.56 max 24.05  near pre-grasp: mean  8.08 p95 20.35 max 24.05  grasped: mean  7.42 p95 14.53 max 18.89
+(c) taylor@q0               residual offset mm  all: mean  2.35 p95  4.46 max 12.35  pre-grasp: mean  1.61 p95  3.93 max  8.69  near pre-grasp: mean  1.42 p95  6.78 max  8.69  grasped: mean  1.08 p95  3.89 max  5.22
+(d) taylor@q0 + unit-norm   residual offset mm  all: mean  1.29 p95  3.16 max 14.67  pre-grasp: mean  1.01 p95  2.73 max  4.53  near pre-grasp: mean  0.91 p95  3.48 max  4.53  grasped: mean  0.54 p95  2.20 max  3.12
+
+```

@@ -1,0 +1,28 @@
+OUTPUT of code run 64 of at most 150:
+```
+target: n=12 release x median 0.079 [10-90%: 0.022 0.099]  y median 0.092 | final x out of range (>0.10): 2 | carton shift at grasp |dx|,|dy| median 0.007 0.005 | x vel at release -0.0048 m/step
+train: n=87 release x median 0.053 [10-90%: 0.001 0.090]  y median 0.106 | final x out of range (>0.10): 2 | carton shift at grasp |dx|,|dy| median 0.001 0.003 | x vel at release -0.0067 m/step
+target per ep: rel x, rel y, final x, final y, grasp shift dx, dy, vx, success
+[[ 0.094  0.104  0.044  0.149  0.    -0.003 -0.005  1.   ]
+ [   nan    nan    nan    nan    nan    nan    nan  0.   ]
+ [   nan    nan    nan    nan    nan    nan    nan  0.   ]
+ [ 0.061  0.084  0.047  0.107  0.002 -0.001 -0.005  1.   ]
+ [ 0.019  0.117  0.028  0.152  0.     0.    -0.006  1.   ]
+ [ 0.059 -0.015  0.027 -0.077  0.001  0.    -0.002  0.   ]
+ [ 0.094  0.095  0.012  0.196  0.007  0.001 -0.005  1.   ]
+ [ 0.05   0.091  0.019  0.113  0.009  0.012 -0.006  1.   ]
+ [ 0.096  0.09  -0.009  0.143  0.007  0.007 -0.004  1.   ]
+ [   nan    nan    nan    nan    nan    nan    nan  0.   ]
+ [   nan    nan    nan    nan    nan    nan    nan  0.   ]
+ [   nan    nan    nan    nan    nan    nan    nan  1.   ]
+ [ 0.092  0.085  0.055  0.116  0.007  0.014 -0.005  1.   ]
+ [ 0.153  0.155  0.202  0.22   0.006  0.007 -0.005  0.   ]
+ [   nan    nan    nan    nan    nan    nan    nan  1.   ]
+ [-0.035  0.093 -0.046  0.1    0.068 -0.047 -0.003  1.   ]
+ [   nan    nan    nan    nan    nan    nan    nan  0.   ]
+ [ 0.066  0.152  0.053  0.182  0.008  0.003 -0.005  1.   ]
+ [   nan    nan    nan    nan    nan    nan    nan  0.   ]
+ [ 0.099  0.07   0.162  0.114  0.017  0.013 -0.005  0.   ]]
+matched train first 20 release x: [0.083 0.112 0.001 0.041 0.035   nan 0.062 0.043 0.002 0.09  0.048 0.082 0.08  0.085 0.083 0.026 0.088 0.033 0.08    nan]
+
+```

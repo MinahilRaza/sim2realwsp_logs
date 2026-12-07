@@ -1,0 +1,11 @@
+OUTPUT of code run 16 of at most 150:
+```
+n hold states 27835
+base uz mean 0.00091 ux 0.00072 a7 0.557
+dz -0.020: cube+g2c -> duz -0.00023 a7 0.40 | eef+g2c -> duz +0.00429 | g2c only -> duz -0.00138 | cube z only -> duz +0.00124
+dz -0.010: cube+g2c -> duz -0.00003 a7 0.48 | eef+g2c -> duz +0.00216 | g2c only -> duz -0.00069 | cube z only -> duz +0.00067
+dz -0.005: cube+g2c -> duz +0.00000 a7 0.52 | eef+g2c -> duz +0.00108 | g2c only -> duz -0.00034 | cube z only -> duz +0.00035
+dz +0.005: cube+g2c -> duz -0.00003 a7 0.59 | eef+g2c -> duz -0.00109 | g2c only -> duz +0.00034 | cube z only -> duz -0.00037
+dz +0.010: cube+g2c -> duz -0.00009 a7 0.62 | eef+g2c -> duz -0.00218 | g2c only -> duz +0.00069 | cube z only -> duz -0.00077
+
+```

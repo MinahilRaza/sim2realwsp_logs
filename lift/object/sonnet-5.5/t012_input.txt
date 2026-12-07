@@ -1,0 +1,10 @@
+OUTPUT of code run 11 of at most 150:
+```
+tr sum cmd mm (mean over eps) [259.0984   1.6413 277.7922]  actual displacement mm [-2.7394  0.2346  0.6764] mean|qd| 0.026738456
+tg sum cmd mm (mean over eps) [1362.1587    0.7744 1357.9654]  actual displacement mm [ 0.1725  2.8783 -0.2629] mean|qd| 0.025683198
+tr mean a (hold) [ 0.0004 -0.0276 -0.0006  0.0073  0.0006  0.0124 -0.0024]  mean qd [-0.0001 -0.0004  0.     -0.0007  0.      0.0002 -0.0001]
+tg mean a (hold) [ 0.0005 -0.118  -0.0042  0.0581 -0.0001  0.0639 -0.0002]  mean qd [ 0.      0.0001  0.0002 -0.0001 -0.      0.0005  0.0001]
+tr approach t0-80: sum cmd mm [ 731.0189  -68.6736 -988.5732]  actual mm [ 109.1898   -6.6008 -158.6275]
+tg approach t0-80: sum cmd mm [ 733.1631  -69.3896 -987.5471]  actual mm [ 109.5169   -6.532  -158.4127]
+
+```

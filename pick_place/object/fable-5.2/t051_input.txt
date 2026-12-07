@@ -1,0 +1,14 @@
+OUTPUT of code run 50 of at most 150:
+```
+TRAIN hover steps 30138 | gap quantiles 5,25,50,75,95: [0.0597 0.0683 0.0757 0.0763 0.0763] | frac gap>0.07: 0.67
+   grip-site to carton distance quantiles 1,5,50,95: [0.142 0.161 0.2   0.273]
+   |cmd(edit, open fingers) - cmd(orig, recorded)| mm/step: mean 7.07 p95 14.58 ; commanded motion toward carton mm/step: orig mean -0.95, edit+open mean -0.68
+   per-episode: mean gap quantiles [0.052  0.068  0.076  0.076  0.0769] | episodes hovering >90% open: 59 of 86 | min end distance 0.173
+TARGET hover steps 3293 | gap quantiles 5,25,50,75,95: [0.0677 0.0757 0.0757 0.0763 0.0763] | frac gap>0.07: 0.89
+   grip-site to carton distance quantiles 1,5,50,95: [0.14  0.161 0.193 0.252]
+   |cmd(edit, open fingers) - cmd(orig, recorded)| mm/step: mean 6.02 p95 13.00 ; commanded motion toward carton mm/step: orig mean -0.96, edit+open mean +0.18
+   per-episode: mean gap quantiles [0.068  0.076  0.0761 0.0762 0.0763] | episodes hovering >90% open: 9 of 10 | min end distance 0.175
+train ever success 86 final success 86 lost after success 0 | fraction of post-first-success steps that are success: 1.000
+target ever success 10 final success 10 lost after success 0 | fraction of post-first-success steps that are success: 1.000
+
+```

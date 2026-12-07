@@ -1,0 +1,16 @@
+OUTPUT of code run 91 of at most 150:
+```
+remap_meandir defaults (0.037, 0.0185)
+remap_h defaults (None, ('j', 'e', 'm')) DZ_H 0.036 DZ_M 0.0185
+build_F2 defaults dzh,dzm (0.037, 0.0185)
+.from_quat(o[:,52:56]); rel=np.einsum('nji,nj->ni',Rprev.as_matrix(),mp-o[:,49:52])
+        rq=(Rprev.inv()*Rm).as_quat(); rq=rq*np.where(rq[:,3:4]<0,-1,1)
+        hit=(~done)&(fq1<=width); res[hit,0]=t+1; res[hit,1]=top-p[hit,2]; res[hit,2]=np.linalg.norm(p[hit,:2]-mp[hit,:2],axis=1); done|=hit
+        q,qd,fq,fv=q1,qd1,fq1,fv1; eq_prev,es_prev=eq,es
+        o=o.copy(); o[:,0:3]=rel; o[:,3:7]=rq; o[:,14:21]=q; o[:,21:28]=np.cos(q); o[:,28:35]=np.sin(q)
+        o[:,35:42]=qd; o[:,42:49]=qa1; o[:,49:52]=p; o[:,52:56]=eq; o[:,56:60]=es; o[:,60]=fq; o[:,61]=-fq; o[:,62]=fv; o[:,63]=-fv
+        if done.all(): break
+    return res
+
+
+```

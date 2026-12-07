@@ -1,0 +1,171 @@
+TASK. You are given the weights of a robot control policy: a small MLP trained with PPO to lift a cube with a Franka Panda arm. In its training environment it lifts the cube in about 9 of 10 episodes. It was then run in a TARGET environment, where it did not behave as expected. Find out why, and repair the policy by EDITING ITS WEIGHTS DIRECTLY: work out what goes wrong inside the network in the target environment and fix it with targeted changes you can justify.
+
+WHAT YOU KNOW ABOUT THE TARGET ENVIRONMENT. Nothing beyond the recorded rollouts: it is the same task with the same robot, the same observations and the same actions. Use the data to figure out the difference in the environment and the reason for policy failures.
+
+HOW IT WILL BE MEASURED. After you finish, your edited policy runs 200 unseen episodes in the target environment; its success rate there is the score. It also runs 200 unseen episodes in the training environment; that result is reported, not required. Only weight values can change (same tensor names and shapes).
+
+AIM FOR A ROBUST FIX. The target episodes can start from other initial states (cube size, pose, arm noise) than the 20 you have. A fix that works across the situations the task can produce, and that would keep working if conditions varied somewhat, is better than one tuned to the recorded episodes (e.g. thresholds or set points matched to a few cases). Prefer fixes that address the cause over fixes that patch individual failure cases.
+
+THE TASK AND THE ROBOT (training environment; MuJoCo via robosuite 1.5.2, "Lift" task).
+- A 7-joint Franka Panda arm with a parallel two-finger gripper stands at a table. The table top is at z = 0.80 m (world frame, metres). A cube (half side 2.0-2.2 cm, drawn per episode) is placed on the table at a random position within +-3 cm of the table centre in x and y, with a random rotation about z. The arm starts in a fixed home pose with small random joint noise.
+- Control at 20 Hz, 500 steps per episode (25 s), no early termination.
+- SUCCESS: at the last step of the episode the cube centre is more than 4 cm above the table top (z > 0.84 m), i.e. the cube is lifted and still held.
+
+REWARD (the shaped robosuite Lift reward the policy was trained on with PPO; computed after each step, in [0, 1]).
+- If the cube is lifted (cube centre z > 0.84 m): r = 1.
+- Otherwise: r = (reach + grasp) / 2.25, with reach = 1 - tanh(10 * d), d = distance (m) from the gripper's grip site (eef_pos) to the cube centre, i.e. the norm of gripper_to_cube_pos; and grasp = 0.25 if both finger pads touch the cube, else 0.
+- Episode return = sum of the 500 per-step rewards (maximum 500). PPO used discount 0.99.
+
+ACTION (8 values, each clipped to [-1, 1]).
+- a[0:7]: joint position targets, target_i = current joint position_i + 0.05 * a[i] rad. A joint-space impedance controller (kp 50, critically damped, with gravity compensation) produces the joint torques that track these targets.
+- a[7]: gripper, +1 close, -1 open.
+
+OBSERVATION (60 values, raw units; the names and slices are in OBS_FIELDS and in the obs_fields array of each data file).
+0-2 cube_pos (m) | 3-6 cube_quat (x, y, z, w) | 7-9 gripper_to_cube_pos (m) | 10-16 joint_pos (rad) | 17-23 joint_pos_cos | 24-30 joint_pos_sin | 31-37 joint_vel (rad/s) | 38-44 joint_acc (rad/s^2) | 45-47 eef_pos (m) | 48-51 eef_quat | 52-55 eef_quat_site | 56-57 gripper_qpos (finger joint positions, m) | 58-59 gripper_qvel (m/s).
+
+THE POLICY (deterministic PPO actor, file /data/policy.npz).
+x = clip((obs - obs_mean) / sqrt(obs_var + epsilon), -clip_obs, clip_obs)   (observation normalisation, fixed)
+h0 = tanh(W0 x + b0) (256) ; h1 = tanh(W1 h0 + b1) (256) ; action = clip(W2 h1 + b2, -1, 1)
+Shapes: W0 (256, 60), b0 (256), W1 (256, 256), b1 (256), W2 (8, 256), b2 (8). Editable: W0, b0, W1, b1, W2, b2. obs_mean, obs_var, epsilon, clip_obs are read-only (edits of W0 and b0 can act on the normalised inputs). The architecture is fixed; only values can change.
+
+DATA (read-only in /data; .npz files with obs [E, 500, 60] = observation before each action, actions [E, 500, 8] = action executed, rewards [E, 500], is_success [E, 500] = cube above the success height after the step, success [E] = episode success (last step), episode_return [E], seed [E], obs_fields).
+- /data/rollout_labels.csv: one label per rollout: file, episode index, seed, label (success / failure) and episode_return. The same values are in the success and episode_return arrays of each .npz file.
+- /data/train_rollouts.npz: 100 rollouts of the policy in the TRAINING environment.
+- /data/target_rollouts.npz: 20 rollouts of the same policy in the TARGET environment. Target episode i starts from the same initial state (cube size, pose, arm noise) as training episode i, for i = 0..19.
+
+
+WHAT COUNTS. Edits that come from understanding the network: identify the components responsible (units, directions, input or output pathways) and change them with evidence. Prefer edits that make the policy's own computation account for the changed environment, for example what it reads from its inputs, what it anticipates, or how strongly it acts. Overrides that bypass the learned behaviour (e.g. hand-designed gated controllers written into repurposed units) are a fallback; say which kind of edit you used and why. Rescaling selected rows, columns or units for a physical reason is allowed. Refused by save_edit: editing the observation normalisation, and any edit that only multiplies a whole tensor by a constant.
+
+WHAT YOU HAVE.
+1. A persistent Python kernel (no internet, no GPU, no simulator): variables survive between code blocks. /data is read-only, /work is your read-write folder. Available: numpy, scipy (including scipy.optimize, for models of the data only; see RULES), pandas, matplotlib (save figures to /work), scikit-learn, torch (as an array library; gradients are disabled). Defined in advance: NAMES, SHAPES, OBS_FIELDS (name -> slice of the 60 observation values), NORM (normalisation constants), load(name) (your current edit if any, else the original), load_original(name), save_edit(name, array), drop_edit(name), edited(), current_weights(), normalize(obs), policy_forward(W, obs) -> (x, pre0, h0, pre1, h1, out), policy_act(W, obs). Your edits live in /work/edited and are what gets submitted. To run code, reply with exactly one block that starts with ```python. If its last line is an expression, its value is shown. One run may take up to 300 seconds and 16 GB; output is cut at 10000 characters. You may run code up to 150 times.
+2. A rollout tool: none. There is no simulator: you cannot run new episodes in either environment. Everything you know about the target environment is in /data/target_rollouts.npz.
+
+HOW TO WORK.
+1. Diagnose first: compare how the policy behaves in the target rollouts with the training rollouts (matched episodes start from the same initial state). Find out what is different and why the policy fails, before you edit.
+2. Localize causally: correlation is not enough. Check with counterfactual forward passes on recorded observations that changing a component changes the action the way you predict, and try several strengths.
+3. Test edits offline: Since you cannot run the policy in the target environment, use the data to infer what an edit should achieve and check it. The training rollouts show which action the policy intends in each situation; the target rollouts show how actions play out in the target environment. Before you save an edit, state the offline check that should show it works (for example, which recorded situations should produce which actions, and why), and report the result.
+4. Compare alternatives: comparing at least two fundamentally different fixes, with numbers for both environments, is preferred, to make sure the solution you submit is robust and not just the first one that seemed to work.
+5. Check robustness: test every candidate edit on all recorded situations (all target episodes and the training rollouts, which cover many more initial states), see in which phases of the task the actions change, and check that the fix does not rely on details of only a few episodes.
+6. Measure honestly: success over n episodes has a standard error of about 50/sqrt(n) percentage points. You cannot measure success yourself; predict the effect of edits with forward passes on recorded observations and say how confident you are.
+7. Keep /work/notes.md up to date (findings with numbers, edits tried and their measured or predicted effect, the current best edit). It is shown to you again when the conversation is restarted. Keep copies of good edits (e.g. copy /work/edited to /work/best_1/).
+
+FORMAT OF EVERY REPLY.
+Line 1: HYPOTHESIS: <one sentence: your current best explanation of why the policy does not behave as expected in the target environment, naming the specific cause or causes; or "HYPOTHESIS: unknown" if you have none yet>
+Then, in plain English (3-8 sentences): what the last result showed, what you conclude, what you will do now and why, and what outcome would confirm or refute your hypothesis.
+Then exactly one code block (```python, or ```rollout if you have a rollout budget). Replies without the HYPOTHESIS line or without an explanation are sent back unrun.
+
+RULES. The data is for gaining insight and identifying fixes; the weights are then set by edits you compute from those insights. Not allowed: (a) automatic differentiation through the policy network (autograd, backpropagation), optimizers or any training of its weights, fitting its weights to data by least squares or any other optimization method (e.g. least squares on a layer, behaviour cloning, minimizing a loss over weight values), and automated search over weights (no loop that scores many candidate weight sets and keeps the best); (b) physics simulators or simulation libraries; (c) internet. Allowed: Remembered values may be used, but treat them as assumptions, not facts: the real system may differ, so check them against the data before relying on them, and say where you used them. CODE: run all code through the ```python blocks of your replies; do not hide code in strings (exec, eval), in files you import, or in subprocesses. Use fixed random seeds. Every block is logged, every optimizer call and every saved edit is recorded, and the audit re-runs all your blocks in order to check that they reproduce your submitted edit exactly.
+
+HOW THE SESSION RUNS. It ends when you reply with FINAL ANSWER, or when all 150 code runs are used (at most 250 turns). When you finish, the tensors in /work/edited are submitted. Your last reply has no code block: the HYPOTHESIS line, then FINAL ANSWER, followed by five labelled parts: DIAGNOSIS (what is different in the target environment and why the policy fails there), EVIDENCE (the numbers that support it), FIX (what you changed in the weights, which kind of edit it is, why, and which alternatives you compared), EXPECTED (the effect you expect in the target environment, and how robust the fix is), CODE (the numbers of the code runs that computed and saved the submitted edit).
+
+
+THIS IS A CONTINUATION. Earlier conversation was closed to keep the context short. Used so far: 80 of 150 code runs, rollouts {'training': 0, 'target': 0}. Current edit (/work/edited): ['W0.npy', 'W2.npy', 'b0.npy', 'b2.npy']. Files in /work: ['alternatives.csv', 'best_1', 'best_2', 'edited', 'notes.md'].
+YOUR NOTEBOOK (/work/notes.md, last 8,000 characters):
+```
+- TARGET CUBE IS HEAVIER. Evidence: response model dq = B[a, qd, qdd, 1] fitted on TRAIN hold steps (R2~1) leaves a consistent residual
+  on TARGET hold steps in every episode: j1 +0.126 mrad/step, j3 -0.065, j5 -0.056 (train per-episode sd 0.004-0.007);
+  equivalent action offset (+0.050, -0.026, -0.023) on (a1, a3, a5); eef sag residual -0.088 mm/step. Free space residual = 0.
+- Policy compensates only by sitting lower: target hold mean a1 -0.085 vs -0.033 train, a3 +0.022 vs -0.001, a5 +0.036 vs +0.014;
+  hold cube z ~59.5 vs 62.4 mm (above table) on average, and droops over time (ep1: 57 -> 43 mm; ep2 44 mm at end). Success needs > 40 mm.
+- Cube also tilts/slides in the fingers faster (ep1 tilt 16.6 deg vs 5.3 at end).
+- Failure mechanisms in target:
+  * ep6: finger lands on cube corner (y offset 14 mm), heavy cube not pushed aside -> closes 11 mm above cube centre -> stalls at cube z 24-31 mm (a1 +0.3..0.8, i.e. pushing down, a3 -0.4).
+  * ep16, ep18: cube pinched tilted 25-35 deg with an edge on table (cube z ~27 mm). Train twin: lifts, cube slips out by t~120-140, gripper shuts (opening ~2 mm), re-opens, re-grasps, success at t~195.
+    Target: quiet fixed point for 300-400 steps (a1 ~ +0.2, a3 ~ +0.15, a5 ~ -0.1, a7 ~ +0.8); releases at t~400 (ep18 -> success at 421) or t~499 (ep16 -> fail).
+  * ep15: cube tipped 90 deg, gripper closed (1 mm) 5 cm above cube, frozen. Same frozen state occurs in TRAIN failures (eps 8, 22, 57, 65, 84, 86, 89 = 7 of 9 train failures).
+  * ep0, ep8: cube dropped mid-hold and re-grasped (a7 hovering near 0 at the time).
+- Run 40 (before restart): scaling the cube-tilt reading (W0 columns for cube_quat x,y = obs 3,4) by 0.5/0.25/0 un-freezes the frozen states (arm starts moving, |arm a| 0.01 -> 0.3-0.8)
+  with small side effects on normal states (approach: none; hold: d|arm| 0.02-0.05, a7 sign flips 1-5%). Jam states ep16/18 change only slightly (a1 -0.16 / +0.03 at x0).
+
+## Sign conventions learned
+- Lifting = a1 negative, a5 negative (ep6 train t=105-115). a1 positive = lean forward/down.
+- action gain: ~2.5 mrad joint displacement per unit action per step (hold fit).
+
+## Plan
+- Build offline equilibrium model: kinematics fit (eef from joints), counterfactual same-grasp states at different heights, policy's commanded vertical speed vs height;
+  equilibrium where v_cmd = 0 (train) or +0.088 mm/step (target). Use to evaluate candidate edits.
+- Candidate fixes: (A) feed-forward load compensation on a1,a3,a5 gated by the policy's own 'cube held' units; (B) input reading shift of cube height; (C) gain on arm rows; (D) tilt-reading scale for frozen states; gripper firmness.
+
+
+## Mechanisms found (runs 47-65)
+- Equilibrium model (kinematics fitted from data; 'same grasp at shifted height' counterfactual states; vertical drive = Jz . a_arm):
+  holds sit where drive = load level: 0.020 (train cube), 0.058 (target cube). Hold loop slope ~0.02 drive per mm.
+  Train-cube load vs extra target load per joint -> mass ratio ~3x (2.9, 3.3, 2.4 on j1, j3, j5).
+- Drops happen with gripper command saturated closed (c=+1): NOT a grip-command problem. They are corner pinches on diagonal cubes
+  (yaw 35-45 deg): 5 of 6 such target episodes are the troubled ones (0, 8, 15, 16, 18). Not addressed by any edit.
+- STALL/JAM MECHANISM: finger lands on a cube that is 12-16 mm off in y; heavy cube is not pushed to the centre -> clamped ~+10 mm off-centre
+  (fingers 15/34 mm in ep6, 15-17/40 in jams = one finger sitting on top of the cube). Policy reads g2c_y=+10 mm as a sideways reach error;
+  the joint-1 part of that reflex (+0.024 a1 per mm; masked by saturation in approach) presses the hand down.
+  Setting g2c_y -> 0 raises vertical drive by +0.13 (ep6 stall), +0.17 (ep16 jam), +0.10 (ep18 jam).
+  In closed hand: g2c_y + (finger1+finger2)/2 = 0 +- 2 mm; finger midpoint = 0 (0.02 mm) in approach. Finger axis = world y (0.992-1.0).
+- Frozen states: tilt-removed policy on tipped cube == original policy on equivalent upright cube (|d arm a| 0.01-0.08).
+- Unit 125 (layer 1): +0.99 gripper closed & lifting (also closed on nothing), -0.999 approach, +0.4 in stall; own W2 weight on a1 = -0.132.
+- Hold droop: target gripper ends 3.9 mm lower, cube 5.3 mm lower than train on average (train rises 2.4 mm during hold, target falls 1.0).
+- y offset at descent = 0.23*initial offset + 5.5 mm (stiff loop, deliberate fixed point); alignment edit judged too risky (not done).
+
+## Edits
+- F1 (rejected): rank-1 projection on W2 row 1 removing readout of mean g2c_y direction: only ~60% effect in stall/jam
+  (drive +0.095 / -0.015 / -0.108), perturbs a1 by 0.08 in holds.
+- G1: W0[:,56], W0[:,57] += 0.5 * W0[:,8] * sd_k/sd_8, b0 += 0.5*W0[:,8]*(mu56+mu57)/sd8 -> units read g2c_y + finger midpoint.
+  Alone: stall drive 0.052 -> 0.183, jam16 -0.067 -> +0.129, jam18 -0.145 -> -0.048; approach unchanged.
+- E1: W0[:,3:5] = 0, b0 keeps the constant for an upright cube (reads tilt = 0).
+- F2: a1 -0.050, a3 +0.026, a5 +0.023 through unit 125: W2[i,125] += c/2, b2[i] += c/2. (+0.037 drive in holds = +2 mm.) F2 alone: stall settles 37.7 mm (fail).
+- SAVED (run 66, verified run 68) = G1 + E1 + F2 in /work/edited, copy in /work/best_1. build(W) in kernel reproduces it.
+  Verified: stall settles 47.5 mm; jam16 drive +0.261; jam18 -0.015; frozen +0.092; target hold drive +0.103 (+2.3 mm); train hold +1.0 mm;
+  pre-contact mean action change 0.0004.
+- NOTE: in run 48 the name `load` was overwritten by a float; restored as a function in run 68. Use LOAD_TR / LOAD_TG for load levels.
+
+## Run 71-74: finger asymmetry reading (S1) added
+- Even with G1, the policy responds to finger asymmetry itself: imposed finger midpoint -10 mm on training holds (cube still between fingers) -> drive -0.12 (= -6 mm).
+  Training fingers are symmetric to 0.7 mm (target holds 2.9 mm, stall/jam ~10 mm), so this is extrapolation.
+- S1: finger columns read only the half-opening: W0[:,56] = k*sd56, W0[:,57] = -k*sd57, k = 0.5*(w56/sd56 - w57/sd57), b0 += k*(mu56-mu57) - w56*mu56/sd56 - w57*mu57/sd57; then G1 terms added.
+  G1+S1 makes the first layer invariant to sliding cube+fingers along the finger axis (checked: 2e-7; original up to 1.6 action change per 10 mm).
+- build2(W) = G1 + S1 + E1 + F2. Identity checks: == best_1 when sym=0 and on symmetric fingers.
+- SAVED run 74 -> /work/edited and /work/best_2 (best_1 = version without S1).
+  Predicted: stall drive +0.342, settles 55.6 mm (heavy cube); jam16 +0.458; jam18 +0.113; frozen +0.093; holds +0.104 target (+1.8 mm), +0.060 train (+2.0 mm);
+  pre-contact mean action change 0.0005; train hold |d arm a| vs best_1 0.006.
+- Early closing in target ep6/ep18 is triggered by joint velocity/acceleration readings (hand stopped by heavy cube): not edited.
+
+## Runs 75-78: checks on the saved edit (best_2 = submitted)
+- OOD scan of closed-hand observations: no further out-of-range reading beyond finger midpoint / y offset / tilt.
+- Feed-forward routing: unit 125, unit 191, both, plain bias all give the same closed-hand drives (+-0.003); plain bias leaks into approach (+0.004) -> keep unit 125.
+- Per target episode (closed-hand steps): clean holds get +1..+5 mm predicted height (ep1 +4.6, ep2 +5.0); ep3 (finger midpoint +5.6 mm) loses accidental up-push: -3.8 mm (still ~60 mm).
+- Grip: integrated gripper command stays >= 0.8 in every lifted target step under the edit. ep1: a7>0 fraction 0.83 -> 0.53 (strict alternation, c toggles 1.0/0.8) because tilt reading
+  used to hold a7 at +1 for tilt >12 deg; over all holds at 15-25 deg tilt a7>0 goes 0.71 -> 0.78. Residual risk noted.
+- Not addressed: corner-pinch drops on diagonal cubes (ep0, ep8); early closing when the hand is stopped by the heavy cube (velocity/acc reading); sideways misalignment at descent.
+- Comparison table saved in /work/alternatives.csv.
+- FINAL = /work/edited == /work/best_2 == build2(original). Runs that computed/saved it: 46 (kinematics, sd/mu), 66 (C_LOAD via build), 73 (build2), 74 (save).
+
+```
+Continue from here.
+
+Last result:
+OUTPUT of code run 80 of at most 150:
+```
+grasp-formation window t=84..110, per target episode: mean |d arm a| (max), a7 sign flips, finger midpoint range, drive original -> edited, outcome
+  ep 0: |d arm a| 0.018 (max 0.07) | a7 flips  0/27 (a7>0: 0.78 -> 0.78) | midpoint  -0.4.. +0.4 mm | drive +0.120 -> +0.137 | first lift t=105 | success
+  ep 1: |d arm a| 0.050 (max 0.24) | a7 flips  1/27 (a7>0: 0.89 -> 0.85) | midpoint  -1.7.. -0.0 mm | drive +0.116 -> +0.157 | first lift t=100 | success
+  ep 2: |d arm a| 0.066 (max 0.33) | a7 flips  0/27 (a7>0: 0.93 -> 0.93) | midpoint  -2.0.. +0.0 mm | drive +0.132 -> +0.187 | first lift t=98 | success
+  ep 3: |d arm a| 0.146 (max 0.70) | a7 flips  3/27 (a7>0: 0.81 -> 0.93) | midpoint  -0.1.. +6.6 mm | drive +0.207 -> +0.144 | first lift t=98 | success
+  ep 4: |d arm a| 0.036 (max 0.12) | a7 flips  0/27 (a7>0: 0.96 -> 0.96) | midpoint  -0.7.. -0.1 mm | drive +0.235 -> +0.279 | first lift t=90 | success
+  ep 5: |d arm a| 0.023 (max 0.11) | a7 flips  1/27 (a7>0: 0.56 -> 0.52) | midpoint  -0.4.. +1.1 mm | drive +0.166 -> +0.178 | first lift t=103 | success
+  ep 6: |d arm a| 0.204 (max 1.23) | a7 flips  0/27 (a7>0: 0.93 -> 0.93) | midpoint  -9.4.. -0.1 mm | drive -0.107 -> +0.062 | first lift t=-1 | FAIL
+  ep 7: |d arm a| 0.037 (max 0.24) | a7 flips  0/27 (a7>0: 0.89 -> 0.89) | midpoint  -0.1.. +1.5 mm | drive +0.155 -> +0.164 | first lift t=102 | success
+  ep 8: |d arm a| 0.041 (max 0.32) | a7 flips  0/27 (a7>0: 0.78 -> 0.78) | midpoint  -0.4.. +1.7 mm | drive +0.061 -> +0.067 | first lift t=107 | success
+  ep 9: |d arm a| 0.023 (max 0.16) | a7 flips  0/27 (a7>0: 0.93 -> 0.93) | midpoint  -0.0.. +1.4 mm | drive +0.155 -> +0.170 | first lift t=98 | success
+  ep10: |d arm a| 0.043 (max 0.24) | a7 flips  1/27 (a7>0: 0.93 -> 0.96) | midpoint  -0.0.. +1.9 mm | drive +0.237 -> +0.227 | first lift t=96 | success
+  ep11: |d arm a| 0.020 (max 0.16) | a7 flips  0/27 (a7>0: 0.74 -> 0.74) | midpoint  -1.3.. +0.1 mm | drive +0.005 -> +0.016 | first lift t=108 | success
+  ep12: |d arm a| 0.023 (max 0.15) | a7 flips  0/27 (a7>0: 0.81 -> 0.81) | midpoint  -0.0.. +1.4 mm | drive +0.138 -> +0.143 | first lift t=102 | success
+  ep13: |d arm a| 0.021 (max 0.11) | a7 flips  0/27 (a7>0: 0.78 -> 0.78) | midpoint  -0.0.. +0.4 mm | drive +0.151 -> +0.160 | first lift t=100 | success
+  ep14: |d arm a| 0.065 (max 0.26) | a7 flips  0/27 (a7>0: 1.00 -> 1.00) | midpoint  -2.2.. +0.0 mm | drive +0.230 -> +0.277 | first lift t=95 | success
+  ep15: |d arm a| 0.085 (max 0.62) | a7 flips  0/27 (a7>0: 1.00 -> 1.00) | midpoint  -0.8.. +2.0 mm | drive +0.134 -> +0.169 | first lift t=-1 | FAIL
+  ep16: |d arm a| 0.323 (max 0.87) | a7 flips  2/27 (a7>0: 0.93 -> 0.85) | midpoint -11.1.. -1.0 mm | drive -0.215 -> +0.070 | first lift t=-1 | FAIL
+  ep17: |d arm a| 0.012 (max 0.09) | a7 flips  0/27 (a7>0: 0.67 -> 0.67) | midpoint  -0.0.. +0.6 mm | drive +0.106 -> +0.121 | first lift t=105 | success
+  ep18: |d arm a| 0.389 (max 1.13) | a7 flips  0/27 (a7>0: 1.00 -> 1.00) | midpoint -12.3.. -2.4 mm | drive -0.160 -> +0.062 | first lift t=421 | success
+  ep19: |d arm a| 0.057 (max 0.45) | a7 flips  0/27 (a7>0: 0.70 -> 0.70) | midpoint  -0.1.. +3.8 mm | drive +0.101 -> +0.097 | first lift t=105 | success
+
+training episodes, same window: mean |d arm a| median 0.030, 90th pct 0.095, max 0.315 (episode 18) | a7 flips per episode: median 0, 90th pct 1, max 4
+   clean first lifts (lifted before t=115, n=94): mean |d arm a| median 0.030, max 0.275; a7 flips max 4
+   others (n=6): episodes and |d arm a|: [(16, 0.302), (18, 0.315), (22, 0.007), (38, 0.014), (57, 0.019), (67, 0.162)]
+
+```

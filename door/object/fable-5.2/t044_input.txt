@@ -1,0 +1,58 @@
+OUTPUT of code run 43 of at most 150:
+```
+def build_T6c(kappa, w, kq=1.0):
+    L, c0 = shift_linear_map2(kappa, w); G = G_matrix_T6c(kq)
+    W0 = load_original('W0'); b0 = load_original('b0')
+    M = (G / sig[:, None]) @ L * sig[None, :]
+    Wd = {k: load_original(k) for k in NAMES}
+    Wd['W0'] = W0 @ (np.eye(64) + M); Wd['b0'] = b0 + W0 @ ((G / sig[:, None]) @ (L @ mu + c0))
+    return Wd
+
+-----
+def G_matrix_T6c(kq=1.0):
+    G = np.zeros((64, 3))
+    G[10:13] = np.eye(3); G[7:10] = np.eye(3); G[49:52] = -np.eye(3)
+    G[14:21] = -kq * JCOMP
+    G[21:28, :2] = kq * np.sin(Q_xy)[:, None] * A_xy; G[21:28, 2] = kq * np.sin(Q_z) * A_z
+    G[28:35, :2] = -kq * np.cos(Q_xy)[:, None] * A_xy; G[28:35, 2] = -kq * np.cos(Q_z) * A_z
+    return G
+
+-----
+def mv_compJ_exactshift(lsel):
+    def f(Oc, O, s):
+        dl = -0.045 * lsel; return Oc + dl @ GC.T
+    return f
+
+-----
+def best_right_inverse(weights, cols):
+    JtJ = np.einsum('n,nki,kl,nlj->ij', weights, J6b, Sw @ Sw, J6b)
+    E = np.zeros((6, 3)); E[:3] = np.eye(3)
+    JtE = np.einsum('n,nki,kl,lc->ic', weights, J6b, Sw @ Sw, E)
+    return np.linalg.solve(JtJ, JtE)[:, cols]
+
+-----
+def twist_net(Wd, O):
+    a = policy_act(Wd, O); J, _, _ = jac6(O[:, 14:21])
+    return np.einsum('nij,nj->ni', J, 0.05 * a[:, :7]), a
+
+-----
+def ik_displace(qs, disp, iters=4):
+    # move grip site by disp (world) keeping orientation; min-norm joint change
+    q = qs.copy(); p_goal = fk_full(qs)[0] + disp; R_goal = fk_full(qs)[1]
+    for _ in range(iters):
+        J, p, R = jac6(q)
+        dR = np.einsum('nij,nkj->nik', R_goal, R)
+        w = 0.5 * np.stack([dR[:, 2, 1] - dR[:, 1, 2], dR[:, 0, 2] - dR[:, 2, 0], dR[:, 1, 0] - dR[:, 0, 1]], -1)
+        err = np.concatenate([p_goal - p, w], -1)
+        Jp = np.linalg.pinv(J)
+        q = q + np.einsum('nij,nj->ni', Jp, err)
+    return q
+
+-----
+def sample_phase(mask, n=1500, seed=0):
+    idx = np.argwhere(mask); rs = np.random.default_rng(seed)
+    return idx[rs.choice(len(idx), min(n, len(idx)), replace=False)]
+
+-----
+
+```

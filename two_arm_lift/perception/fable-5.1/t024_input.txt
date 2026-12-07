@@ -1,0 +1,9 @@
+OUTPUT of code run 23 of at most 150:
+```
+edited tensors: ['b0']
+b0 edit equals b0_fixA: True  max |b0 change| 0.2014
+other tensors unchanged: True
+submitted policy on target obs vs original on clean obs: mean diff max 0.0038, rms mean 0.023 (noise-only level)
+robot0 target-approach mean cmd disp (mm): original [-5.44 -4.67 -9.48] -> submitted [ -8.13  -6.75 -10.8 ]
+
+```

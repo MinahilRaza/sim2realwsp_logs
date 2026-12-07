@@ -1,0 +1,11 @@
+OUTPUT of code run 111 of at most 150:
+```
+edited tensors: ['W2']
+check equals make_W readout: 0.0  other tensors unchanged: True
+m waits (eef toward handle -0.4..-0.5 mm/step in window), window open 0.69->0.86, BUT turning-phase arm |da| 0.17 (elbow 0.45) ~ eef -1.9mm/step x, -1.3 z: uncontrolled -> not used (s=0.85 would halve it).
+- Earlier opening via units 87/240 (switch at d~0.12): rejected, arm never saw open fingers at 6.5-12cm (arm |da| 0.42-0.53 vs std 0.25/0.16, servo fights +0.67).
+- 'Never close' (direction B over h1): rejected, arm approach depends strongly on finger clock (44% sign flips).
+- Global arm slowdown (W2 rows 0-6 scaled): not pursued, reduces contact forces (tracking gain only 0.13 in contact).
+
+
+```

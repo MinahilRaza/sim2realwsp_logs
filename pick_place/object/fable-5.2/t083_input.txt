@@ -1,0 +1,34 @@
+OUTPUT of code run 82 of at most 150:
+```
+['cand_A', 'cand_B', 'cand_E', 'cand_C', 'cands', 'f32', 'gate_curve', 'hs', 'nm_env', 'Wn', 'gc', 'clipa', 'phase_masks', 'Mtr', 'Mtg', 'side_effects', 'env', 'M', 'C2', 'orig', 'phn', 'cm0', 'cm1', 'o_or', 'o_c2', 'f', 'rng_', 'hi', 'lo', 'mid', 'fs', 'g0', 'hover_table', 'ht', 'hg', 'H', 'label', 'Xh', 'ax', 'dd', 'LIM_LO', 'LIM_HI', 'q', 'margin', 'far', 'hc', 'su', 'm', 'mx', 'my', 'farm', 'os', 'shutil', 'U0', 'U1', 'C0', 'CF', 'compare', 'fl', 'gate_s', 'yaw_rel', 'a6', 'Q6c', 'Yc', 'Sc', 'q6a', 'a6a', 'orig32', 'n', 'arr', 'Wcur', 'o_sv', 'supp', 'fn', 'notes', 'horiz_feedback', 'arrived_states', 'Rtg', 'Rtr', 'p0', 'p1', 'descent_states', 'Dtg', 'idx_tg', 'Dtr', 'idx_tr', 'Do', 'da', 'J', 'drift', 'q0', 'arm_change', 'set_q', 'zero_vel', 'mod', 'cl', 'set_qv', 'qv', 'mv', 'pad_offset', 'succ', 'xa', 'ya', 'rela', 'xc', 'yc', 'relc', 'df', 'a', 'qmin', 'ts', 'xp', 'yp', 'my_', 'mx_', 'still_open_motion', 'vg', 'v_n', 'vg_n', 'rel', 'actual_g', 'vv', 'sy', 'iy', 'sx', 'ix', 'obs', 'mz', 'ez', 'quat_tilt', 'ep_summary', 'act', 'gap', 'ph', 'z', 'lying', 'g', 'gg', 'trseed', 'first_move', 'et', 'ot', 'og', 'c_tr', 'c_tg', 'djoint', 'dj', 'td', 'quat_to_R', 'Rm', 'loc', 'k_tr', 'k_tg', 'names', 'arrs', 'others', 'inspect', 'fn_', 'src', 'Worig', 'Wed', 'Wc', 'o_test', 'dive_table', 't1', 'ep_stats', 'fm', 'hfm', 'dtr', 'bins', 'stage_effect', 'hover_stats', 'h_tr', 'h_tg', 'ever', 'fin', 'approach_states', 'WA', 'lab_', 'dzv', 'Xd', 'dq_', 'err_', 'ro', 'ra', 'co', 'ca', 'allo', 'ro_all', 'ro_open', 'yaw_of', 'pre', 'gap_at', 'Re_', 'yax', 'gy', 'rel_yaw', 'k0', 'dg', 'true_rel', 'gframe', 'lateral_field', 'vq', 'set_fingers', 'lat_equilibrium', 'fing', 'eq', 'vz', 'gr', 'horiz_geom', 'sf', 'sl_', 'tl_', 'G', 'fwd_field', 'dive_components', 'dive_base_states', 'field_at', 'Xb', 'vs', 'h_t', 'fwd_t', 'ff', 'zz', 'ge', 'ce', 'er', 'go', 'on', 'ends', 'lens', 'R', 'Gr', 'Gt', 'C1', 'release_profile', 'Xb_tr', 'nm_', 'W_', 'E', 'tt_', 'tilt_', 'mk', 'r0', 'hover_states', 'hover_shift', 'Tt', 'mt', 'A_', 'Xr', 'coef', 'pad_heights', 'top', 'yz', 'hu', 'hl', 'xz', 'yzg', 'hug', 'hlg', 'Pt', 'col', 'rs_', 'S_all', 'x_', 'pre0_', 'h0_', 'pre1_', 'h1_', 'out_', 'a0', 'W1o', 'b1o', 'W2o', 'b2o', 'm0_', 'm1_', 'imp1max', 'j', 'dout', 'imp0', 'imp0max', 'pre1n', 'outn', 'C3', 'n_close_orig', 'n_close_new', 'hc_new', 'idx0', 'stage_effect_W', 'stage_effect2', 'Wsv', 's_true', 'out_c3', 'f_', 'notes_add', 'vel_scan', 'rel_h', 'sd', 'cand', 'slope_rec', 'dh', 'Fw', 'S_', 'set_fingers2', 'cmd_at', 'near', 'base_of', 'Xnear', 'Xfar', 'XB', 'vl', 'ss', 'fwd_scan', 'base_window', 'Xnear_hi', 'amp', 'ok_g', 'Qt', 'side_scan', 'WB', 'WE', 'summarize_cand', 'cols', 'tab', 'W32', 'o64', 'x32', 'h0_32', 'h1_32', 'o32', 'stop_model', 'closing', 'Hs', 'wide', 'tilt_c', 'Dp', 'allq', 'yaxz_exact', 'ref', 'c0', 'grad', 'yaxz_lin', 'errall', 'cand_R', 'R2', 's_R', 'chk', 'release_by_group', 'Xnear_tr', 'Xfar_tr', 'near_upright_states', 'yl', 'ye', 'rr', 'i3', 'ir', 'CS', 'B_', 'R3', 'sR3', 'glob', 'ld', 'b1_', 'b2_', 'diff']
+===== cand_C
+def cand_C(d0=0.0084, kappa=250.0, a=1.5, c=4.0, u0=229, u1=190, compensate=True):
+    Wn = W_copy()
+    if compensate:   # fold the mean activity of the two reused units into the downstream biases (mean ablation)
+        Wn['b1'] = Wn['b1'] + Wn['W1'][:, u0] * m0[u0]
+        Wn['b2'] = Wn['b2'] + Wn['W2'][:, u1] * m1[u1]
+    # layer-1 unit u0: tanh(kappa * s), s = eef_z - top_z + d0, top_z = Z_FLOOR + TOP_RATIO*(milk_z - Z_FLOOR)
+    Wn['W0'][u0, :] = 0.0
+    Wn['W0'][u0, 51] = kappa * stdv[51]; Wn['W0'][u0, 9] = -kappa * TOP_RATIO * stdv[9]
+    Wn['b0'][u0] = kappa * (mean[51] - TOP_RATIO * mean[9] - Z_FLOOR * (1 - TOP_RATIO) + d0)
+    # layer-2 unit u1: tanh(a*(1+h0[u0])) in [0, ~1]; reads only u0
+    Wn['W1'][:, u0] = 0.0; Wn['W1'][u1, :] = 0.0; Wn['W1'][u1, u0] = a; Wn['b1'][u1] = a
+    Wn['W2'][:, u1] = 0.0; Wn['W2'][7, u1] = -c
+    return Wn
+
+===== cand_R
+def cand_R(d0=0.0015, k_r=0.035, kappa=250.0, a=1.5, c=10.0, u0=229, u1=190):
+    Wn = W_copy()
+    Wn['b1'] = Wn['b1'] + Wn['W1'][:, u0] * m0[u0]      # mean-ablate the two reused units
+    Wn['b2'] = Wn['b2'] + Wn['W2'][:, u1] * m1[u1]
+    # s = eef_z - top_z + d0 - k_r * yaxz_lin ;  top_z = Z_FLOOR + TOP_RATIO*(milk_z - Z_FLOOR) ; yaxz_lin = c0 + grad.(q - q0)
+    coef = np.zeros(64); coef[51] = 1.0; coef[9] = -TOP_RATIO; coef[52:56] = -k_r*grad
+    const = -Z_FLOOR*(1-TOP_RATIO) + d0 - k_r*(c0 - grad @ q0)
+    Wn['W0'][u0, :] = kappa*coef*stdv
+    Wn['b0'][u0] = kappa*(coef @ mean + const)
+    Wn['W1'][:, u0] = 0.0; Wn['W1'][u1, :] = 0.0; Wn['W1'][u1, u0] = a; Wn['b1'][u1] = a
+    Wn['W2'][:, u1] = 0.0; Wn['W2'][7, u1] = -c
+    return Wn
+
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of code run 33 of at most 150:
+```
+TRAIN reference: margin rise-contact median 13.0 p10 9.0 p90 18.8 ; contact-onset median 9.0
+orig           target margin median 7.0 p10 2.2 p90 13.4 ; contact-onset median 16.0  per-ep [10.  6. 10.  7. 14. 10. 12.  3. 14.  6. -4. nan nan nan  5.  1. 13.  3.  9.  3.]
+F1 d0.3        target margin median 10.0 p10 4.8 p90 16.4 ; contact-onset median 13.0  per-ep [12. 13. 13.  7. 19. 17. 12.  8. 16.  9. -4. nan nan nan  7.  3. 15.  9. 10.  6.]
+F1 d0.5        target margin median 12.0 p10 5.6 p90 18.2 ; contact-onset median 11.0  per-ep [15. 17. 16. 11. 24. 20. 16. 10. 16. 11.  1. nan nan nan  8.  5. 17. 10. 12.  6.]
+F1 d0.7        target margin median 16.0 p10 7.1 p90 19.9 ; contact-onset median 9.0  per-ep [19. 17. 17. 15. 24. 22. 18. 12. 18. 13.  3. nan nan  5. 10.  8. 17. 12. 19.  9.]
+F2 k1.8        target margin median 7.0 p10 2.2 p90 14.0 ; contact-onset median 16.0  per-ep [10.  4. 10.  7. 14. 10. 12.  3. 14.  6. -4. nan nan nan  5.  1. 14.  3.  9.  3.]
+F1 0.5+F2 1.8  target margin median 13.0 p10 6.0 p90 20.2 ; contact-onset median 11.0  per-ep [19. 17. 16. 13. 22. 22. 16. 10. 16. 11.  3. nan nan nan  8.  6. 17. 10. 12.  6.]
+
+```

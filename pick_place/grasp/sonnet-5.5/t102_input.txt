@@ -1,0 +1,13 @@
+OUTPUT of code run 100 of at most 150:
+```
+hover obs (1500, 64)
+finger qpos sample (recorded) median [ 0.037  -0.0368] | qvel p10/50/90 f0 [-0.038  0.     0.016] f1 [-0.013  0.     0.037]
+recorded             orig: z7 med -0.35 frac>0 0.328 | current edit: med -0.42 frac>0 0.317
+qvel/2.5             orig: z7 med -0.34 frac>0 0.333 | current edit: med -0.38 frac>0 0.323
+qvel=0               orig: z7 med -0.33 frac>0 0.341 | current edit: med -0.37 frac>0 0.330
+gap open             orig: z7 med +0.01 frac>0 0.503 | current edit: med -0.21 frac>0 0.423
+gap open & qvel 0    orig: z7 med +0.06 frac>0 0.522 | current edit: med -0.05 frac>0 0.482
+steps with finger0 vel<-0.005: 409 | z7 rec -0.21 qvel/2.5 -0.24 qvel0 -0.23
+steps with finger0 vel>+0.005: 175 | z7 rec 0.44 qvel/2.5 0.46 qvel0 0.54
+
+```

@@ -1,0 +1,28 @@
+OUTPUT of code run 61 of at most 150:
+```
+TRAIN r0: episodes with >=10-step jam dwell: 11/100; success among them 0.64, among others 0.88
+    ep4 seed4 jam t21-46 (26 steps) cmd(out,lat,up) [27.2  4.6 -9.6] grip -0.78 -> rel 10 steps after [0.6 2.1 0.8]  grasp0 first 69  succ 1
+    ep15 seed15 jam t27-41 (15 steps) cmd(out,lat,up) [ 24.5   6.8 -11.9] grip -0.52 -> rel 10 steps after [-0.3  1.4  0.8]  grasp0 first 57  succ 1
+    ep16 seed16 jam t22-34 (13 steps) cmd(out,lat,up) [ 20.4   5.2 -16.6] grip -0.27 -> rel 10 steps after [0.4 1.1 1.1]  grasp0 first 52  succ 1
+    ep33 seed33 jam t13-199 (118 steps) cmd(out,lat,up) [  3.2   4.2 -11.2] grip -0.40 -> rel 10 steps after [-3.8 -1.9  3.4]  grasp0 first -1  succ 0
+    ep34 seed34 jam t27-36 (10 steps) cmd(out,lat,up) [ 19.    1.3 -14.1] grip -0.53 -> rel 10 steps after [ 1.2 -0.4  0.1]  grasp0 first 59  succ 1
+    ep42 seed42 jam t15-42 (28 steps) cmd(out,lat,up) [22.2 20.7 -8.6] grip -0.66 -> rel 10 steps after [-2.4  3.6  2.3]  grasp0 first 70  succ 0
+    ep55 seed55 jam t13-36 (24 steps) cmd(out,lat,up) [ 18.4   8.1 -13.4] grip -0.45 -> rel 10 steps after [-1.3  3.   1. ]  grasp0 first 59  succ 1
+    ep58 seed58 jam t28-38 (11 steps) cmd(out,lat,up) [ 20.7   0.8 -16.2] grip -0.70 -> rel 10 steps after [2.6 2.2 0.2]  grasp0 first 62  succ 1
+TRAIN r1: episodes with >=10-step jam dwell: 0/100; success among them nan, among others 0.85
+TARGET r0: episodes with >=10-step jam dwell: 14/20; success among them 0.43, among others 0.67
+    ep0 seed0 jam t10-94 (85 steps) cmd(out,lat,up) [ 24.   -4.9 -21.7] grip -0.42 -> rel 10 steps after [-2.7  2.8  2.6]  grasp0 first -1  succ 0
+    ep2 seed2 jam t8-39 (32 steps) cmd(out,lat,up) [ 17.1  14.7 -13.9] grip -0.73 -> rel 10 steps after [-4.7  4.7  1.6]  grasp0 first 80  succ 1
+    ep3 seed3 jam t15-57 (43 steps) cmd(out,lat,up) [ 22.8 -25.7 -12.5] grip -0.59 -> rel 10 steps after [-5.7 -0.1  0.7]  grasp0 first -1  succ 0
+    ep4 seed4 jam t15-199 (160 steps) cmd(out,lat,up) [ 28.5 -17.3 -20.7] grip -0.55 -> rel 10 steps after [-4.4  2.1  1.8]  grasp0 first -1  succ 0
+    ep5 seed5 jam t55-135 (73 steps) cmd(out,lat,up) [ 4.8 -9.1 -7.9] grip -0.28 -> rel 10 steps after [-2.9 -0.9  2.5]  grasp0 first -1  succ 0
+    ep6 seed6 jam t11-26 (16 steps) cmd(out,lat,up) [13.  17.9 -9.7] grip -0.37 -> rel 10 steps after [-1.2  2.7  2.2]  grasp0 first 49  succ 1
+    ep7 seed7 jam t9-150 (142 steps) cmd(out,lat,up) [ 11.9 -12.8 -19.9] grip -0.76 -> rel 10 steps after [-6.5 -3.4  3.3]  grasp0 first -1  succ 0
+    ep8 seed8 jam t0-136 (131 steps) cmd(out,lat,up) [ 10.    1.9 -11.3] grip -0.51 -> rel 10 steps after [-6.2  3.2  2.8]  grasp0 first -1  succ 0
+TARGET r1: episodes with >=10-step jam dwell: 4/20; success among them 0.00, among others 0.62
+    ep3 seed3 jam t18-199 (182 steps) cmd(out,lat,up) [ 17.4 -21.2 -12.1] grip -0.89 -> rel 10 steps after [-3.9 -2.2  2.1]  grasp1 first -1  succ 0
+    ep7 seed7 jam t5-199 (195 steps) cmd(out,lat,up) [ 14.6 -23.6 -17. ] grip -0.79 -> rel 10 steps after [-5.5 -1.1  1.9]  grasp1 first -1  succ 0
+    ep9 seed9 jam t9-199 (191 steps) cmd(out,lat,up) [ 16.6 -25.4 -14.4] grip -0.84 -> rel 10 steps after [-5.1 -1.5  2. ]  grasp1 first -1  succ 0
+    ep11 seed11 jam t1-22 (22 steps) cmd(out,lat,up) [ 13.8 -22.2 -19.6] grip -0.38 -> rel 10 steps after [-6.1 -3.1  2. ]  grasp1 first 45  succ 0
+
+```

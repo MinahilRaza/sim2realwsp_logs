@@ -1,0 +1,8 @@
+HYPOTHESIS: the target's handle-position observation carries a fixed world-frame +1.0 cm x bias plus ~3 mm i.i.d. noise; the bias moves the finger-opening point 1 cm toward the lever tip so the door-side finger hits the tip; subtracting the bias at the network input (b0 shift on channels 3 and 10) restores the training behaviour, and the noise only adds ~3 mm scatter to the opening point.
+
+The noise analysis shows the 3 mm sensor noise jitters the gripper-opening time by ±1.3 steps (std), i.e. ≈2.8 mm of clearance scatter at the 2.2 mm/step approach speed — which explains the wider target clearance spread (6.1 vs 3.4 mm) and leaves a ~1–3 % residual tail below the ≈1.8–2 cm failure threshold once the bias is removed. The ablation shows the h2e x pathway (channel 10) carries most of the bias effect (residual RMS 0.05 vs 0.19 on a7 when only it is compensated; 0.14 when only channel 3 is), but both must be shifted to recover the clean behaviour exactly. Before choosing between the exact compensation (A) and a compensation with a small safety margin (B), I check in the training data whether larger clearances have any cost (slower turning or lower return), and evaluate how A and B change actions on clean training observations per phase, to quantify the side effect in the training environment.
+
+```python
+st = st_tr.copy(); st['t_turn']=df_tr_all = None
+d_all = summarize(tr['obs'], tr['actions'], "")  # prints 100 rows... suppress by not printing again
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 33 of at most 150:
+```
+weights vs hook max |Δa|: 7.771561172376096e-16
+ramp c=0.5                   TARGET: cross t med 13.0, inward med  44.9 (90%  77.5), frac inward>30 0.78, |along| med 29.8, no-cross 0.00, align t med 50.0, frac aligned<45 0.28
+                             TRAIN : cross t med 20.0, inward med  10.1 (90%  49.9), frac inward>30 0.20, |along| med 45.6, no-cross 0.00, align t med 50.0, frac aligned<45 0.24
+ramp c=1.0                   TARGET: cross t med 12.0, inward med  42.0 (90%  76.1), frac inward>30 0.80, |along| med 36.8, no-cross 0.00, align t med 50.0, frac aligned<45 0.33
+                             TRAIN : cross t med 19.0, inward med   3.9 (90%  44.7), frac inward>30 0.14, |along| med 42.7, no-cross 0.00, align t med 50.0, frac aligned<45 0.22
+ramp c=1.5                   TARGET: cross t med 11.0, inward med  40.8 (90%  76.2), frac inward>30 0.70, |along| med 38.1, no-cross 0.00, align t med 50.0, frac aligned<45 0.38
+                             TRAIN : cross t med 17.5, inward med  -0.6 (90%  40.0), frac inward>30 0.12, |along| med 41.1, no-cross 0.00, align t med 50.0, frac aligned<45 0.26
+ramp c=2.0                   TARGET: cross t med 10.5, inward med  40.7 (90%  73.7), frac inward>30 0.68, |along| med 45.8, no-cross 0.00, align t med 50.0, frac aligned<45 0.38
+                             TRAIN : cross t med 16.5, inward med  -4.2 (90%  32.6), frac inward>30 0.12, |along| med 44.1, no-cross 0.00, align t med 50.0, frac aligned<45 0.26
+
+```

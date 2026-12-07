@@ -1,0 +1,8 @@
+OUTPUT of code run 30 of at most 150:
+```
+layer0 least-harm ablations (unit, arm |da|, grip |da|): [(88, np.float64(0.0059), np.float64(0.005)), (222, np.float64(0.0054), np.float64(0.0062)), (229, np.float64(0.0058), np.float64(0.0062)), (237, np.float64(0.0066), np.float64(0.0054)), (201, np.float64(0.0063), np.float64(0.0058)), (140, np.float64(0.0069), np.float64(0.0056)), (162, np.float64(0.008), np.float64(0.0046)), (212, np.float64(0.0077), np.float64(0.0053)), (137, np.float64(0.0064), np.float64(0.0067)), (59, np.float64(0.0082), np.float64(0.0051))]
+layer0 median harm [0.0111 0.0087]
+layer1 least-harm: [(82, np.float64(0.0067), np.float64(0.0001)), (163, np.float64(0.0066), np.float64(0.0007)), (30, np.float64(0.0072), np.float64(0.0012)), (7, np.float64(0.0077), np.float64(0.0008)), (188, np.float64(0.0054), np.float64(0.0036)), (182, np.float64(0.0085), np.float64(0.0005)), (193, np.float64(0.0076), np.float64(0.0019)), (220, np.float64(0.0051), np.float64(0.0043)), (133, np.float64(0.0062), np.float64(0.0033)), (157, np.float64(0.0063), np.float64(0.0035))]
+natural step-to-step |da| arm 0.9801 grip 1.3258
+
+```

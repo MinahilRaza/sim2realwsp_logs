@@ -1,0 +1,6 @@
+OUTPUT of code run 19 of at most 150:
+```
+robot 0 best yaw 0.000 rms err 0.00005 m, params (dtool, dbase xyz, dyaw) [ 0.0965 -0.      0.     -0.      1.5708]
+robot 1 best yaw -1.571 rms err 0.00004 m, params (dtool, dbase xyz, dyaw) [ 0.0963 -0.     -0.     -0.0002  0.0001]
+
+```

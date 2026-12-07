@@ -1,0 +1,14 @@
+OUTPUT of code run 25 of at most 150:
+```
+row-1 raw |out| far 10/50/90 pct [1.94 2.33 2.65] frac>1 0.99
+row-1 raw |out| near 10/50/90 pct [0.11 0.47 1.71] frac>1 0.29
+row-1 raw |out| held 10/50/90 pct [0.09 0.37 0.67] frac>1 0.01
+row 3 far |raw| 50/90 [1.11 1.66] frac>1 0.62
+row 5 far |raw| 50/90 [0.12 1.15] frac>1 0.14
+G row-1 scale 0.352
+train held static equilibrium cube z original [0.8523 0.8619]
+C | x/z ratio bands [0.64, 0.76, 0.76] | (x,z) cos far/near/held [0.995, 0.998, 0.998] | stable d3 per set [0.86, 1.0, 0.94, 0.96, 0.96, 0.93] | delay-only fails 12 / 480 | worst d4/gain1.2 stable 0.72 | hold z eq 10th pct, median 0.8523 0.8619 frac>0.845 0.99
+F (lat only) | x/z ratio bands [0.89, 0.95, 1.0] | (x,z) cos far/near/held [0.999, 0.999, 0.998] | stable d3 per set [0.82, 0.86, 0.68, 0.91, 0.86, 0.89] | delay-only fails 51 / 480 | worst d4/gain1.2 stable 0.34 | hold z eq 10th pct, median 0.8523 0.8619 frac>0.845 0.99
+G (row1 clip-eq) | x/z ratio bands [1.16, 1.74, 2.45] | (x,z) cos far/near/held [0.976, 0.898, 0.986] | stable d3 per set [0.95, 1.0, 0.97, 1.0, 1.0, 1.0] | delay-only fails 2 / 480 | worst d4/gain1.2 stable 0.88 | hold z eq 10th pct, median 0.8523 0.8619 frac>0.845 0.99
+
+```

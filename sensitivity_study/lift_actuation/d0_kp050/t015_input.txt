@@ -1,0 +1,17 @@
+OUTPUT of code run 14 of at most 150:
+```
+(i) a7 target -0.327 vs train -0.428 (diff -0.101); joint pose patch -0.136 (frac of diff 1.35); joint vel+acc patch 0.024; all -0.100; n=37
+(ii) matched seeds: real train 0.0171, converted train 0.0165, real target 0.0235
+(iii) target joint 0 n 4419 median |a| of steps that then move: 0.097; median |a| of steps that stay: 0.009
+(iii) target joint 3 n 3261 median |a| of steps that then move: 0.130; median |a| of steps that stay: 0.021
+(iii) target joint 5 n 4210 median |a| of steps that then move: 0.227; median |a| of steps that stay: 0.062
+(iii) target joint 6 n 5218 median |a| of steps that then move: 0.244; median |a| of steps that stay: 0.050
+(iii) train joint 0 n 1112 median |a| of steps that then move: 0.155; median |a| of steps that stay: 0.007
+(iii) train joint 3 n 954 median |a| of steps that then move: 0.305; median |a| of steps that stay: 0.020
+(iii) train joint 5 n 1119 median |a| of steps that then move: 0.275; median |a| of steps that stay: 0.017
+(iii) train joint 6 n 1504 median |a| of steps that then move: 0.210; median |a| of steps that stay: 0.018
+(iv) descent kp50 radius orig 1.076 edit 1.874 | kp25 edit 1.069
+(iv) hold kp50 radius orig 1.210 edit 2.241 | kp25 edit 1.201
+(v) relz+6 by success: succ [-0.0002  0.0055  0.0056  0.0061  0.0064  0.007   0.0114  0.0129  0.0184  0.0278] fail [0.0129 0.0141 0.0173 0.0189 0.0203 0.022  0.0226 0.0234 0.0238 0.0478]
+
+```

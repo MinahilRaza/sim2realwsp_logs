@@ -1,0 +1,46 @@
+OUTPUT of code run 21 of at most 150:
+```
+total d grip for +4cm (mean): -0.15  sum of unit contributions -0.15
+most negative h1 contributions (unit, contrib, mean dh1, W2[7,u], mean h1, std h1):
+   u 59 -0.044  dh1 +0.209  w -0.209  h1 mean +0.66 std 0.63
+   u150 -0.036  dh1 -0.196  w +0.183  h1 mean -0.26 std 0.87
+   u161 -0.030  dh1 +0.296  w -0.103  h1 mean -0.09 std 0.91
+   u222 -0.028  dh1 +0.181  w -0.157  h1 mean +0.32 std 0.73
+   u134 -0.025  dh1 +0.203  w -0.121  h1 mean +0.33 std 0.76
+   u 78 -0.023  dh1 -0.254  w +0.091  h1 mean +0.01 std 0.84
+   u 51 -0.021  dh1 -0.309  w +0.068  h1 mean -0.01 std 0.79
+   u238 -0.021  dh1 +0.213  w -0.097  h1 mean -0.42 std 0.81
+   u110 -0.019  dh1 +0.140  w -0.135  h1 mean -0.36 std 0.82
+   u 93 -0.015  dh1 +0.198  w -0.075  h1 mean +0.05 std 0.89
+   u 34 -0.013  dh1 -0.300  w +0.045  h1 mean +0.50 std 0.77
+   u 12 -0.012  dh1 +0.107  w -0.117  h1 mean -0.15 std 0.92
+most positive:
+   u178 +0.015  dh1 +0.104  w +0.142  h1 mean -0.57 std 0.73
+   u207 +0.015  dh1 +0.208  w +0.072  h1 mean +0.61 std 0.70
+   u112 +0.016  dh1 +0.116  w +0.138  h1 mean +0.08 std 0.92
+   u104 +0.017  dh1 +0.294  w +0.058  h1 mean -0.27 std 0.79
+   u 56 +0.025  dh1 +0.127  w +0.198  h1 mean -0.01 std 0.91
+   u 95 +0.026  dh1 +0.240  w +0.108  h1 mean -0.49 std 0.75
+   u 35 +0.028  dh1 -0.241  w -0.115  h1 mean -0.14 std 0.84
+   u 20 +0.028  dh1 -0.262  w -0.108  h1 mean -0.00 std 0.91
+cumulative: top-10 negative sum -0.261 top-30 -0.482 all negative -0.705 all positive 0.555
+h0 units most sensitive to +4cm height (unit, dh0, w_relz, w_milkz, w_eefz, h0 mean, std):
+   u120 -0.328  w_relz -0.15 w_milkz +0.07 w_eefz -0.25  h0 mean -0.00 std 0.55
+   u198 -0.284  w_relz -0.06 w_milkz -0.18 w_eefz -0.43  h0 mean +0.06 std 0.74
+   u 16 +0.279  w_relz +0.63 w_milkz -0.09 w_eefz +0.33  h0 mean +0.26 std 0.63
+   u173 +0.277  w_relz +0.15 w_milkz -0.03 w_eefz +0.19  h0 mean -0.15 std 0.57
+   u 79 +0.277  w_relz +0.05 w_milkz +0.14 w_eefz +0.24  h0 mean -0.54 std 0.54
+   u134 +0.261  w_relz +0.83 w_milkz -0.06 w_eefz +0.26  h0 mean +0.08 std 0.61
+   u 25 +0.253  w_relz +0.40 w_milkz -0.07 w_eefz +0.09  h0 mean +0.13 std 0.69
+   u152 +0.252  w_relz +0.15 w_milkz +0.32 w_eefz +0.34  h0 mean -0.02 std 0.73
+   u125 -0.251  w_relz +0.10 w_milkz -0.29 w_eefz -0.30  h0 mean -0.13 std 0.65
+   u 52 -0.251  w_relz -0.11 w_milkz -0.06 w_eefz -0.40  h0 mean -0.36 std 0.53
+   u 55 +0.247  w_relz +0.19 w_milkz +0.20 w_eefz +0.28  h0 mean -0.43 std 0.64
+   u122 +0.246  w_relz +0.23 w_milkz +0.20 w_eefz +0.08  h0 mean +0.26 std 0.56
+   u165 -0.241  w_relz -0.44 w_milkz +0.36 w_eefz -0.11  h0 mean -0.32 std 0.53
+   u172 +0.236  w_relz +0.78 w_milkz -0.09 w_eefz +0.37  h0 mean +0.24 std 0.49
+   u148 -0.231  w_relz +0.37 w_milkz -0.13 w_eefz -0.05  h0 mean -0.03 std 0.51
+norms of W0 columns: relz 3.33 milkz 3.22 eefz 2.79 relx 5.31 jvel1 3.42 median col norm 2.35
+cosine between W0 columns relz & milkz -0.242  relz & eefz 0.458
+
+```

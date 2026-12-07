@@ -1,0 +1,11 @@
+OUTPUT of code run 62 of at most 150:
+```
+gripper-frame carton offset at grasp onset: mean [-0.021  0.005  0.044] std [0.011 0.006 0.011]
+TRAIN actual closing drift, gripper frame (cm): mean [-0.1  0.5  0.5] mean |.| per axis [0.4 0.8 0.7]
+TARGET orig: corrected drift t0->+14 gripper frame mean [-0.6 -1.4  0.7] mean|.| per axis [1.6 2.4 2.3]
+TARGET k1.5: corrected drift t0->+14 gripper frame mean [-0.6  0.2  0.7] mean|.| per axis [1.5 2.7 2.1]
+TARGET k2.0: corrected drift t0->+14 gripper frame mean [-0.6  1.4  0.8] mean|.| per axis [1.6 3.  2. ]
+TARGET k2.5: corrected drift t0->+14 gripper frame mean [-0.7  2.   0.8] mean|.| per axis [1.7 3.2 2. ]
+TARGET k3.0: corrected drift t0->+14 gripper frame mean [-0.8  2.2  0.9] mean|.| per axis [1.8 3.2 2. ]
+
+```

@@ -1,0 +1,38 @@
+OUTPUT of code run 12 of at most 150:
+```
+target seed9 68<-70 swaps (a1, zmm):
+   pre (1.0, -2.35)
+   post (-1.0, 2.95)
+   milk_to_eef_pos (1.0, -2.4)
+   milk_to_eef_quat (1.0, -2.36)
+   milk_pos (1.0, -2.34)
+   milk_quat (1.0, -2.36)
+   joint_pos (1.0, -2.36)
+   joint_pos_cos (1.0, -2.35)
+   joint_pos_sin (1.0, -2.38)
+   joint_vel (-1.0, 3.21)
+   joint_acc (0.22, -0.87)
+   eef_pos (1.0, -2.35)
+   eef_quat (1.0, -2.37)
+   eef_quat_site (1.0, -2.36)
+   gripper_qpos (1.0, -2.36)
+   gripper_qvel (1.0, -2.35)
+train onsets: mean zproxy (mm/step) when swapping one field from onset into onset-2:
+   pre -2.02
+   post 2.76
+   milk_to_eef_pos -2.02
+   milk_to_eef_quat -2.02
+   milk_pos -2.02
+   milk_quat -2.03
+   joint_pos -2.03
+   joint_pos_cos -2.02
+   joint_pos_sin -2.03
+   joint_vel 0.69
+   joint_acc -0.6
+   eef_pos -2.02
+   eef_quat -2.02
+   eef_quat_site -2.02
+   gripper_qpos -2.12
+   gripper_qvel -1.56
+
+```

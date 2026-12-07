@@ -1,0 +1,29 @@
+OUTPUT of code run 12 of at most 150:
+```
+orig                   target: mean|err| bias-only 0.0379, rms err bias+noise 0.0679, gripper sign flips 0.93% | train: rms change 0.0000, gripper flips 0.00%
+A b0 s=0.5             target: mean|err| bias-only 0.0191, rms err bias+noise 0.0460, gripper sign flips 0.70% | train: rms change 0.0302, gripper flips 0.33%
+A b0 s=1.0             target: mean|err| bias-only 0.0000, rms err bias+noise 0.0359, gripper sign flips 0.58% | train: rms change 0.0606, gripper flips 0.63%
+A b0 s=1.5             target: mean|err| bias-only 0.0195, rms err bias+noise 0.0472, gripper sign flips 0.65% | train: rms change 0.0911, gripper flips 0.91%
+B b2 offset            target: mean|err| bias-only 0.0151, rms err bias+noise 0.0425, gripper sign flips 0.78% | train: rms change 0.0513, gripper flips 0.30%
+C b1 offset            target: mean|err| bias-only 0.0100, rms err bias+noise 0.0387, gripper sign flips 0.66% | train: rms change 0.0561, gripper flips 0.67%
+E b0 top-10 units      target: mean|err| bias-only 0.0290, rms err bias+noise 0.0576, gripper sign flips 0.74% | train: rms change 0.0194, gripper flips 0.32%
+E b0 top-50 units      target: mean|err| bias-only 0.0135, rms err bias+noise 0.0408, gripper sign flips 0.67% | train: rms change 0.0490, gripper flips 0.44%
+E b0 top-150 units     target: mean|err| bias-only 0.0035, rms err bias+noise 0.0362, gripper sign flips 0.58% | train: rms change 0.0598, gripper flips 0.62%
+noise-only floor: rms 0.03598558770159454
+
+real target obs, rms(act_cand(obs) - act_orig(obs - bias)):
+   orig                   0.0622
+   A b0 s=0.5             0.0313
+   A b0 s=1.0             0.0000
+   A b0 s=1.5             0.0313
+   B b2 offset            0.0269
+   C b1 offset            0.0188
+   E b0 top-10 units      0.0496
+   E b0 top-50 units      0.0220
+   E b0 top-150 units     0.0059
+
+|dpre0| sorted: top 10 [0.199 0.198 0.191 0.186 0.184 0.184 0.175 0.166 0.161 0.152]  units [119, 74, 38, 244, 253, 210, 34, 145, 179, 251]
+share of sum|dpre0| in top 10/50/150 units: [0.123, 0.443, 0.851]
+mean |h0 shift| caused by bias (train states): 0.0268 ; units with mean |shift| > 0.05: 35
+
+```

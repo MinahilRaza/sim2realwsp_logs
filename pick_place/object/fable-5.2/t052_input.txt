@@ -1,0 +1,47 @@
+OUTPUT of code run 51 of at most 150:
+```
+def cand_A(dz_hand=0.038, dz_milk=0.019):
+    Wn = W_copy()
+    Xa = Aall.copy()
+    _, dq, _ = displace(Xa, np.array([0, 0, dz_hand])); dq = dq.mean(0); qbar = Xa[:, 14:21].mean(0)
+    Rz = Rot.from_quat(Xa[:, 52:56]).inv().apply(np.array([0, 0, 1.0])).mean(0)   # world z in gripper frame
+    dobs = np.zeros(64)
+    dobs[9] = dz_milk; dobs[51] = dz_hand; dobs[0:3] = Rz * (dz_milk - dz_hand)
+    dobs[14:21] = dq; dobs[21:28] = -np.sin(qbar) * dq; dobs[28:35] = np.cos(qbar) * dq
+    Wn['b0'] = Wn['b0'] + Wn['W0'] @ (dobs / stdv)
+    return Wn
+
+TRAIN glide (h 0.10-0.14) n 1253
+   hand shifted -0.03 m: orig cmd dz  -3.86 mm/step, grip raw mean -0.85 (close frac 0.04) | cand A cmd dz  -4.31, grip raw -0.70 (close frac 0.06) | fk err 5.6e-16
+   hand shifted -0.02 m: orig cmd dz  -3.69 mm/step, grip raw mean -0.85 (close frac 0.03) | cand A cmd dz  -4.18, grip raw -0.69 (close frac 0.07) | fk err 5.6e-16
+   hand shifted -0.01 m: orig cmd dz  -3.52 mm/step, grip raw mean -0.85 (close frac 0.03) | cand A cmd dz  -4.05, grip raw -0.68 (close frac 0.07) | fk err 5.6e-16
+   hand shifted +0.00 m: orig cmd dz  -3.34 mm/step, grip raw mean -0.85 (close frac 0.03) | cand A cmd dz  -3.93, grip raw -0.67 (close frac 0.08) | fk err 0.0e+00
+   hand shifted +0.01 m: orig cmd dz  -3.18 mm/step, grip raw mean -0.85 (close frac 0.02) | cand A cmd dz  -3.80, grip raw -0.65 (close frac 0.08) | fk err 6.7e-16
+   hand shifted +0.02 m: orig cmd dz  -3.03 mm/step, grip raw mean -0.84 (close frac 0.03) | cand A cmd dz  -3.67, grip raw -0.63 (close frac 0.10) | fk err 6.7e-16
+   hand shifted +0.03 m: orig cmd dz  -2.89 mm/step, grip raw mean -0.83 (close frac 0.03) | cand A cmd dz  -3.57, grip raw -0.62 (close frac 0.12) | fk err 6.7e-16
+TRAIN late approach/dive start (h 0.07-0.10) n 988
+   hand shifted -0.03 m: orig cmd dz  -5.00 mm/step, grip raw mean -0.72 (close frac 0.05) | cand A cmd dz  -5.30, grip raw -0.70 (close frac 0.05) | fk err 4.4e-16
+   hand shifted -0.02 m: orig cmd dz  -4.86 mm/step, grip raw mean -0.75 (close frac 0.04) | cand A cmd dz  -5.21, grip raw -0.71 (close frac 0.05) | fk err 5.6e-16
+   hand shifted -0.01 m: orig cmd dz  -4.73 mm/step, grip raw mean -0.77 (close frac 0.03) | cand A cmd dz  -5.14, grip raw -0.71 (close frac 0.06) | fk err 5.6e-16
+   hand shifted +0.00 m: orig cmd dz  -4.62 mm/step, grip raw mean -0.79 (close frac 0.03) | cand A cmd dz  -5.07, grip raw -0.71 (close frac 0.06) | fk err 0.0e+00
+   hand shifted +0.01 m: orig cmd dz  -4.51 mm/step, grip raw mean -0.80 (close frac 0.03) | cand A cmd dz  -5.02, grip raw -0.70 (close frac 0.06) | fk err 4.4e-16
+   hand shifted +0.02 m: orig cmd dz  -4.41 mm/step, grip raw mean -0.80 (close frac 0.03) | cand A cmd dz  -4.98, grip raw -0.69 (close frac 0.07) | fk err 5.6e-16
+   hand shifted +0.03 m: orig cmd dz  -4.33 mm/step, grip raw mean -0.80 (close frac 0.03) | cand A cmd dz  -4.97, grip raw -0.67 (close frac 0.09) | fk err 4.4e-16
+TARGET glide (h 0.10-0.14) n 521
+   hand shifted -0.03 m: orig cmd dz  -4.16 mm/step, grip raw mean -1.03 (close frac 0.02) | cand A cmd dz  -4.54, grip raw -0.94 (close frac 0.02) | fk err 4.4e-16
+   hand shifted -0.02 m: orig cmd dz  -4.04 mm/step, grip raw mean -1.04 (close frac 0.02) | cand A cmd dz  -4.45, grip raw -0.93 (close frac 0.02) | fk err 4.4e-16
+   hand shifted -0.01 m: orig cmd dz  -3.92 mm/step, grip raw mean -1.04 (close frac 0.02) | cand A cmd dz  -4.36, grip raw -0.93 (close frac 0.02) | fk err 5.6e-16
+   hand shifted +0.00 m: orig cmd dz  -3.81 mm/step, grip raw mean -1.04 (close frac 0.02) | cand A cmd dz  -4.27, grip raw -0.92 (close frac 0.03) | fk err 0.0e+00
+   hand shifted +0.01 m: orig cmd dz  -3.69 mm/step, grip raw mean -1.04 (close frac 0.02) | cand A cmd dz  -4.18, grip raw -0.90 (close frac 0.03) | fk err 4.4e-16
+   hand shifted +0.02 m: orig cmd dz  -3.58 mm/step, grip raw mean -1.04 (close frac 0.02) | cand A cmd dz  -4.08, grip raw -0.88 (close frac 0.03) | fk err 6.7e-16
+   hand shifted +0.03 m: orig cmd dz  -3.47 mm/step, grip raw mean -1.03 (close frac 0.02) | cand A cmd dz  -3.99, grip raw -0.86 (close frac 0.04) | fk err 4.4e-16
+TARGET late approach/dive start (h 0.07-0.10) n 139
+   hand shifted -0.03 m: orig cmd dz  -5.96 mm/step, grip raw mean -0.71 (close frac 0.06) | cand A cmd dz  -6.38, grip raw -0.82 (close frac 0.03) | fk err 3.3e-16
+   hand shifted -0.02 m: orig cmd dz  -5.86 mm/step, grip raw mean -0.77 (close frac 0.06) | cand A cmd dz  -6.38, grip raw -0.84 (close frac 0.02) | fk err 3.6e-16
+   hand shifted -0.01 m: orig cmd dz  -5.80 mm/step, grip raw mean -0.82 (close frac 0.04) | cand A cmd dz  -6.40, grip raw -0.85 (close frac 0.01) | fk err 4.4e-16
+   hand shifted +0.00 m: orig cmd dz  -5.77 mm/step, grip raw mean -0.85 (close frac 0.04) | cand A cmd dz  -6.45, grip raw -0.86 (close frac 0.01) | fk err 0.0e+00
+   hand shifted +0.01 m: orig cmd dz  -5.75 mm/step, grip raw mean -0.87 (close frac 0.03) | cand A cmd dz  -6.52, grip raw -0.86 (close frac 0.01) | fk err 4.4e-16
+   hand shifted +0.02 m: orig cmd dz  -5.75 mm/step, grip raw mean -0.89 (close frac 0.01) | cand A cmd dz  -6.62, grip raw -0.85 (close frac 0.01) | fk err 3.3e-16
+   hand shifted +0.03 m: orig cmd dz  -5.77 mm/step, grip raw mean -0.89 (close frac 0.01) | cand A cmd dz  -6.76, grip raw -0.84 (close frac 0.01) | fk err 3.3e-16
+
+```

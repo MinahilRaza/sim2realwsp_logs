@@ -1,0 +1,16 @@
+OUTPUT of code run 16 of at most 150:
+```
+n 500 base mean a7 -0.43 P(a7>0) 0.13 base mean arm act [ 0.06  1.49 -0.1   1.27  0.    0.07 -0.04]
+vel x1.5               a7 -0.43 P>0 0.19 | d arm act mean [-0.18 -0.02  0.03 -0.12 -0.12 -0.21  0.08] mean|d| 0.130
+vel x2                 a7 -0.43 P>0 0.25 | d arm act mean [-0.32 -0.05  0.03 -0.25 -0.22 -0.34  0.14] mean|d| 0.227
+acc x2.4               a7 -0.37 P>0 0.20 | d arm act mean [-0.    0.01  0.03 -0.07  0.04 -0.01  0.03] mean|d| 0.082
+vel x1.5 + acc x2.4    a7 -0.38 P>0 0.23 | d arm act mean [-0.17 -0.01  0.06 -0.18 -0.09 -0.21  0.11] mean|d| 0.150
+acc->0                 a7 -0.47 P>0 0.10 | d arm act mean [ 0.   -0.02 -0.02  0.03 -0.03  0.01 -0.03] mean|d| 0.061
+vel->0                 a7 -0.41 P>0 0.12 | d arm act mean [ 0.44 -0.1  -0.13  0.15  0.25  0.61 -0.32] mean|d| 0.355
+gripper_qvel x0        a7 -0.44 P>0 0.12 | d arm act mean [-0.   -0.01 -0.01 -0.   -0.01 -0.   -0.  ] mean|d| 0.010
+normalised vel   mean |x|: train 0.709 target 0.65
+normalised acc   mean |x|: train 0.238 target 0.156
+per-joint mean qd train [ 0.007  0.15  -0.003  0.144 -0.006  0.004 -0.004] target [ 0.006  0.106 -0.006  0.102 -0.004  0.004 -0.005]
+per-joint mean acc train [-0.006 -0.172 -0.002 -0.167  0.013  0.005 -0.003] target [ 0.001 -0.072 -0.016 -0.065  0.015 -0.004  0.002]
+
+```

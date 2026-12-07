@@ -1,0 +1,8 @@
+OUTPUT of code run 8 of at most 150:
+```
+step0 err using R0, milk at train step0: [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+prev max err 0.01004 median 0.00474
+cur max err 0.00985 median 0.004663
+train clean formula err max 0.00996 median 0.005293
+
+```

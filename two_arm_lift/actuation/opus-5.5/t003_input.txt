@@ -1,0 +1,36 @@
+OUTPUT of code run 2 of at most 150:
+```
+{"editable": ["W0", "b0", "W1", "b1", "W2", "b2"], "blocked_imports": ["torch.optim", "jax", "tensorflow", "mujoco", "robosuite", "pybullet", "gymnasium", "gym", "pinocchio", "roboticstoolbox", "ikpy"], "refuse_whole_tensor_scaling": true}
+{'pot_pos': slice(0, 3, None), 'pot_quat': slice(3, 7, None), 'handle0_xpos': slice(7, 10, None), 'handle1_xpos': slice(10, 13, None), 'gripper0_to_handle0': slice(13, 16, None), 'gripper1_to_handle1': slice(16, 19, None), 'robot0_joint_pos': slice(19, 26, None), 'robot0_joint_pos_cos': slice(26, 33, None), 'robot0_joint_pos_sin': slice(33, 40, None), 'robot0_joint_vel': slice(40, 47, None), 'robot0_joint_acc': slice(47, 54, None), 'robot0_eef_pos': slice(54, 57, None), 'robot0_eef_quat': slice(57, 61, None), 'robot0_eef_quat_site': slice(61, 65, None), 'robot0_gripper_qpos': slice(65, 67, None), 'robot0_gripper_qvel': slice(67, 69, None), 'robot1_joint_pos': slice(69, 76, None), 'robot1_joint_pos_cos': slice(76, 83, None), 'robot1_joint_pos_sin': slice(83, 90, None), 'robot1_joint_vel': slice(90, 97, None), 'robot1_joint_acc': slice(97, 104, None), 'robot1_eef_pos': slice(104, 107, None), 'robot1_eef_quat': slice(107, 111, None), 'robot1_eef_quat_site': slice(111, 115, None), 'robot1_gripper_qpos': slice(115, 117, None), 'robot1_gripper_qvel': slice(117, 119, None)}
+train
+  robot0 j0 slope=0.0016 corr=0.521 mean|dq|=0.0014
+  robot0 j1 slope=0.0040 corr=0.771 mean|dq|=0.0016
+  robot0 j2 slope=0.0009 corr=0.375 mean|dq|=0.0011
+  robot0 j3 slope=0.0009 corr=0.349 mean|dq|=0.0009
+  robot0 j4 slope=0.0023 corr=0.630 mean|dq|=0.0011
+  robot0 j5 slope=0.0015 corr=0.451 mean|dq|=0.0013
+  robot0 j6 slope=0.0039 corr=0.747 mean|dq|=0.0019
+  robot1 j0 slope=0.0012 corr=0.484 mean|dq|=0.0009
+  robot1 j1 slope=0.0056 corr=0.881 mean|dq|=0.0021
+  robot1 j2 slope=0.0009 corr=0.352 mean|dq|=0.0013
+  robot1 j3 slope=0.0011 corr=0.412 mean|dq|=0.0012
+  robot1 j4 slope=0.0010 corr=0.467 mean|dq|=0.0006
+  robot1 j5 slope=0.0013 corr=0.482 mean|dq|=0.0012
+  robot1 j6 slope=0.0015 corr=0.443 mean|dq|=0.0013
+target
+  robot0 j0 slope=0.0022 corr=0.429 mean|dq|=0.0025
+  robot0 j1 slope=0.0057 corr=0.683 mean|dq|=0.0034
+  robot0 j2 slope=0.0012 corr=0.308 mean|dq|=0.0020
+  robot0 j3 slope=0.0015 corr=0.356 mean|dq|=0.0014
+  robot0 j4 slope=0.0024 corr=0.483 mean|dq|=0.0018
+  robot0 j5 slope=0.0016 corr=0.296 mean|dq|=0.0022
+  robot0 j6 slope=0.0040 corr=0.676 mean|dq|=0.0029
+  robot1 j0 slope=0.0016 corr=0.523 mean|dq|=0.0013
+  robot1 j1 slope=0.0052 corr=0.828 mean|dq|=0.0026
+  robot1 j2 slope=0.0016 corr=0.483 mean|dq|=0.0019
+  robot1 j3 slope=0.0020 corr=0.529 mean|dq|=0.0017
+  robot1 j4 slope=0.0012 corr=0.507 mean|dq|=0.0010
+  robot1 j5 slope=0.0015 corr=0.464 mean|dq|=0.0018
+  robot1 j6 slope=0.0021 corr=0.560 mean|dq|=0.0018
+
+```

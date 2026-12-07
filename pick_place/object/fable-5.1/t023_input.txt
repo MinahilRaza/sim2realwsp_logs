@@ -1,0 +1,23 @@
+OUTPUT of code run 22 of at most 150:
+```
+samples: plunge 329 approach 1259 hold 4288 place(released) 3440
+grip pre-clip means: plunge 1.76 approach -0.75 hold 2.68 place -0.46 (b2=0.04)
+top units driving plunge-close (unit, dC approach->plunge, C_plunge, C_hold, C_place, W2 grip weight):
+  150  +0.287  +0.146  +0.111  -0.179  w=+0.183  h1 mean plunge +0.80 approach -0.77 hold +0.61
+   59  +0.274  +0.081  +0.012  -0.188  w=-0.209  h1 mean plunge -0.39 approach +0.92 hold -0.06
+  132  +0.193  +0.071  +0.066  -0.117  w=-0.133  h1 mean plunge -0.53 approach +0.92 hold -0.49
+  121  +0.183  +0.082  +0.062  -0.103  w=-0.114  h1 mean plunge -0.72 approach +0.89 hold -0.55
+   35  +0.140  +0.050  +0.076  +0.114  w=-0.115  h1 mean plunge -0.44 approach +0.78 hold -0.66
+  155  +0.133  +0.059  +0.074  +0.090  w=+0.101  h1 mean plunge +0.59 approach -0.73 hold +0.74
+  145  +0.122  +0.038  +0.031  -0.087  w=+0.093  h1 mean plunge +0.41 approach -0.91 hold +0.33
+  110  +0.114  +0.115  +0.082  -0.089  w=-0.135  h1 mean plunge -0.86 approach -0.01 hold -0.61
+   49  +0.108  -0.025  +0.097  +0.051  w=+0.147  h1 mean plunge -0.17 approach -0.90 hold +0.66
+   56  +0.092  -0.039  +0.127  +0.195  w=+0.198  h1 mean plunge -0.20 approach -0.67 hold +0.64
+  115  +0.089  -0.016  +0.032  -0.103  w=-0.111  h1 mean plunge +0.14 approach +0.94 hold -0.29
+  238  +0.088  +0.084  -0.000  -0.094  w=-0.097  h1 mean plunge -0.87 approach +0.04 hold +0.00
+   51  +0.079  +0.033  +0.025  -0.008  w=+0.068  h1 mean plunge +0.49 approach -0.67 hold +0.37
+   93  +0.078  +0.051  -0.021  -0.029  w=-0.075  h1 mean plunge -0.67 approach +0.36 hold +0.27
+  161  +0.077  +0.075  -0.011  -0.098  w=-0.103  h1 mean plunge -0.73 approach +0.02 hold +0.11
+sum of top-15 deltas: 2.06 of total delta 2.51
+
+```

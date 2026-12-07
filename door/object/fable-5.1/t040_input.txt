@@ -1,0 +1,14 @@
+OUTPUT of code run 39 of at most 150:
+```
+unit 186: frac>0.5 tr_turn 0.91, tg_turn 0.90; percentiles tg_turn [0.14 0.78 0.92 0.98 1.  ]
+unit 92: frac>0.5 tr_turn 0.93, tg_turn 0.88; percentiles tg_turn [0.15 0.79 0.95 0.99 1.  ]
+unit 251: frac>0.5 tr_turn 0.92, tg_turn 0.78; percentiles tg_turn [-0.66  0.61  0.87  0.96  0.99]
+unit 79: frac>0.5 tr_turn 0.02, tg_turn 0.06; percentiles tg_turn [-1.   -0.99 -0.91 -0.48  0.61]
+unit186 target ep3 @ steps 0,20,40,50,60,80,100,120,140,160,180,200,250,300: ['+0.21', '-0.90', '+0.61', '+0.89', '+0.91', '+0.92', '+0.99', '+0.99', '+0.99', '+0.94', '+0.87', '+0.84', '+0.99', '+0.98']
+unit186 train  ep3: ['+0.21', '-0.90', '+0.77', '+0.99', '+0.91', '+0.96', '+0.99', '+0.98', '+0.83', '-0.02', '-0.90', '-0.89', '-0.86', '-0.79']
+unit92  target ep3: ['-0.89', '+0.09', '+0.97', '+0.99', '+0.98', '+1.00', '+0.78', '+0.89', '+0.99', '+0.99', '+0.90', '+0.94', '+0.98', '+0.88']
+unit92  train  ep3: ['-0.89', '+0.09', '+0.95', '+0.93', '+0.74', '+0.97', '+0.98', '+0.97', '+0.98', '+0.56', '-0.29', '-0.90', '-0.94', '-0.92']
+unit 186 sensitivities on target turn states: (np.float64(0.8), {'f2 closed(+1cm)': np.float64(-0.017), 'f1 closed(-1cm)': np.float64(0.026), 'hq +0.3': np.float64(0.019), 'hinge +0.1': np.float64(0.011), 'hinge +0.3': np.float64(0.032), 'h2e z -0.01': np.float64(0.001), 'h2e y -0.01': np.float64(-0.008), 'h2e x -0.01': np.float64(0.007), 'fingers fully closed': np.float64(0.015), 'fingers fully open': np.float64(-0.026), 'dist x3': np.float64(-0.038)})
+unit 92 sensitivities on target turn states: (np.float64(0.82), {'f2 closed(+1cm)': np.float64(0.038), 'f1 closed(-1cm)': np.float64(0.061), 'hq +0.3': np.float64(-0.019), 'hinge +0.1': np.float64(-0.054), 'hinge +0.3': np.float64(-0.208), 'h2e z -0.01': np.float64(-0.008), 'h2e y -0.01': np.float64(-0.009), 'h2e x -0.01': np.float64(0.006), 'fingers fully closed': np.float64(0.13), 'fingers fully open': np.float64(-0.203), 'dist x3': np.float64(-0.025)})
+
+```

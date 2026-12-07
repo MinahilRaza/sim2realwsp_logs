@@ -1,0 +1,84 @@
+OUTPUT of code run 4 of at most 150:
+```
+train lifted residual mean [ 0.0003 -0.0444 -0.0009 -0.0018 -0.0026  0.0001  0.0025]  std [0.0003 0.0182 0.0005 0.0009 0.0019 0.0019 0.0027] n 37100
+   finger qpos lifted mean/std [ 0.0205 -0.0214] [0.0033 0.0038]  g2c mean [-0.0066  0.0001 -0.0007] std [0.011  0.0018 0.0071] a7 mean 0.55899984 frac a7<0 0.18654986522911052
+target lifted residual mean [ 0.      0.0025  0.0002 -0.0023  0.0011 -0.0031 -0.0011]  std [0.0006 0.0007 0.0012 0.001  0.0044 0.003  0.0071] n 3391
+   finger qpos lifted mean/std [ 0.0212 -0.0212] [0.0039 0.0039]  g2c mean [ 0.005   0.0014 -0.0061] std [0.0118 0.0024 0.0107] a7 mean 0.38474202 frac a7<0 0.26747272191094074
+train lag 0 corr(a7[t-L], d width) -0.17670900106097528 | train lag 1 corr(a7[t-L], d width) -0.1441516987619279 | train lag 2 corr(a7[t-L], d width) -0.048892732496342524 | train lag 3 corr(a7[t-L], d width) 0.07941591758336158 | train lag 4 corr(a7[t-L], d width) 0.20444281622807156 | train lag 5 corr(a7[t-L], d width) 0.3863987023189449 | 
+target lag 0 corr(a7[t-L], d width) -0.09084105159659775 | target lag 1 corr(a7[t-L], d width) -0.11897071765060054 | target lag 2 corr(a7[t-L], d width) -0.20731030303709097 | target lag 3 corr(a7[t-L], d width) -0.4510657590230768 | target lag 4 corr(a7[t-L], d width) -0.3789071108084695 | target lag 5 corr(a7[t-L], d width) -0.15210736163644967 | 
+seed 0 succ False
+  t 60 TGT g2c [ 5.5  1.  -3.5] cubez 82.0 w 7.9 |v| 0.38 a7 -0.73 | TRN g2c [ 3.7  0.5 -6.8] cubez 82.0 w 8.0 |v| 0.22 a7 -0.89
+  t 70 TGT g2c [ 4.   1.4 -0.9] cubez 82.0 w 8.0 |v| 0.34 a7 -1.0 | TRN g2c [ 2.3  0.5 -4.6] cubez 82.0 w 8.0 |v| 0.24 a7 -0.41
+  t 80 TGT g2c [2.8 0.1 0.5] cubez 82.0 w 7.8 |v| 0.25 a7 -0.06 | TRN g2c [ 1.2  0.4 -2.2] cubez 82.0 w 8.0 |v| 0.24 a7 -0.07
+  t 90 TGT g2c [ 0.9 -0.5 -0.6] cubez 82.0 w 7.1 |v| 0.3 a7 0.11 | TRN g2c [0.  0.4 0.1] cubez 82.0 w 7.6 |v| 0.22 a7 0.63
+  t 100 TGT g2c [ 0.   0.  -2.1] cubez 82.2 w 4.2 |v| 0.23 a7 0.1 | TRN g2c [-1.2 -0.   0.3] cubez 82.3 w 5.4 |v| 0.17 a7 1.0
+  t 110 TGT g2c [ 0.1  0.  -2.1] cubez 83.7 w 4.1 |v| 0.32 a7 -0.28 | TRN g2c [-1.2 -0.   0.3] cubez 85.0 w 5.2 |v| 0.19 a7 0.88
+  t 120 TGT g2c [ 0.1  0.  -2.1] cubez 85.5 w 4.0 |v| 0.25 a7 0.81 | TRN g2c [-1.2 -0.   0.3] cubez 85.9 w 5.0 |v| 0.14 a7 0.46
+  t 130 TGT g2c [ 0.   0.1 -2.2] cubez 86.3 w 4.2 |v| 0.29 a7 1.0 | TRN g2c [-1.3 -0.   0.3] cubez 86.2 w 4.9 |v| 0.1 a7 1.0
+  t 140 TGT g2c [-0.1 -2.3 -4.9] cubez 82.0 w 0.6 |v| 0.3 a7 -1.0 | TRN g2c [-1.3 -0.   0.3] cubez 85.9 w 4.8 |v| 0.11 a7 -0.14
+  t 150 TGT g2c [ 0.1  2.6 -5.7] cubez 82.0 w 4.4 |v| 0.26 a7 0.65 | TRN g2c [-1.4 -0.   0.3] cubez 85.8 w 4.6 |v| 0.06 a7 0.29
+  t 160 TGT g2c [ 2.4 -4.  -4.2] cubez 82.0 w 0.8 |v| 0.32 a7 -0.94 | TRN g2c [-1.4 -0.   0.2] cubez 85.8 w 4.5 |v| 0.09 a7 0.39
+  t 170 TGT g2c [ 0.1  3.8 -7.9] cubez 82.0 w 7.4 |v| 0.36 a7 0.12 | TRN g2c [-1.5 -0.   0.2] cubez 85.8 w 4.4 |v| 0.05 a7 0.1
+  t 180 TGT g2c [ 2.3 -2.6 -5.1] cubez 82.0 w 7.3 |v| 0.3 a7 -0.92 | TRN g2c [-1.6 -0.   0.2] cubez 85.9 w 4.3 |v| 0.08 a7 0.11
+  t 190 TGT g2c [ 1.2 -0.3 -3.3] cubez 82.0 w 7.7 |v| 0.34 a7 -0.56 | TRN g2c [-1.6 -0.   0.2] cubez 85.9 w 4.2 |v| 0.06 a7 0.03
+  t 200 TGT g2c [ 0.3 -0.5 -0.9] cubez 82.8 w 7.9 |v| 0.33 a7 -0.58 | TRN g2c [-1.7 -0.   0.2] cubez 85.9 w 4.0 |v| 0.09 a7 0.37
+  t 240 TGT g2c [-0.9 -0.4 -1.2] cubez 86.6 w 4.3 |v| 0.35 a7 0.08 | TRN g2c [-1.9 -0.1  0.2] cubez 86.2 w 3.6 |v| 0.08 a7 0.06
+  t 280 TGT g2c [-1.6  0.2 -8. ] cubez 82.0 w 2.0 |v| 0.32 a7 0.35 | TRN g2c [-2.1 -0.2  0.1] cubez 86.2 w 3.2 |v| 0.08 a7 0.21
+  t 320 TGT g2c [ 1.  -2.  -2.2] cubez 81.7 w 7.2 |v| 0.37 a7 0.18 | TRN g2c [-2.3 -0.2  0.1] cubez 86.2 w 2.8 |v| 0.09 a7 0.27
+  t 360 TGT g2c [-2.9 -0.4 -5. ] cubez 82.0 w 1.3 |v| 0.36 a7 0.82 | TRN g2c [-2.5 -0.2  0. ] cubez 86.4 w 2.5 |v| 0.09 a7 0.31
+  t 400 TGT g2c [-0.   0.9 -7.7] cubez 82.0 w 6.7 |v| 0.35 a7 -0.66 | TRN g2c [-2.7 -0.2 -0. ] cubez 86.5 w 2.2 |v| 0.09 a7 0.38
+  t 440 TGT g2c [-1.5 -0.9 -3.5] cubez 82.0 w 6.7 |v| 0.25 a7 -0.21 | TRN g2c [-2.8 -0.2 -0.1] cubez 86.5 w 1.9 |v| 0.07 a7 0.36
+  t 480 TGT g2c [ 1.  -2.9 -3.8] cubez 82.0 w 7.6 |v| 0.34 a7 -0.62 | TRN g2c [-2.9 -0.3 -0.1] cubez 86.6 w 1.6 |v| 0.06 a7 0.58
+seed 1 succ False
+seed 2 succ False
+  t 60 TGT g2c [ 3.4  3.  -4.5] cubez 82.1 w 7.8 |v| 0.38 a7 0.58 | TRN g2c [ 1.7  1.7 -7.5] cubez 82.1 w 8.0 |v| 0.22 a7 -0.31
+  t 70 TGT g2c [ 2.8  0.3 -1.3] cubez 82.1 w 5.6 |v| 0.33 a7 0.31 | TRN g2c [ 0.4  1.5 -5.3] cubez 82.1 w 8.0 |v| 0.22 a7 -0.3
+  t 80 TGT g2c [ 1.8  1.  -0.5] cubez 82.1 w 6.6 |v| 0.33 a7 0.71 | TRN g2c [-0.7  1.3 -3. ] cubez 82.1 w 8.0 |v| 0.21 a7 -0.08
+  t 90 TGT g2c [1.7 0.5 0.9] cubez 82.2 w 3.7 |v| 0.25 a7 0.74 | TRN g2c [-1.3  0.3 -1. ] cubez 82.0 w 4.8 |v| 0.2 a7 1.0
+  t 100 TGT g2c [1.6 0.2 1.1] cubez 85.5 w 3.6 |v| 0.28 a7 -0.2 | TRN g2c [-1.3  0.4 -1.1] cubez 84.7 w 4.7 |v| 0.19 a7 1.0
+  t 110 TGT g2c [1.7 0.2 1.1] cubez 88.4 w 3.5 |v| 0.22 a7 0.46 | TRN g2c [-1.4  0.4 -1.1] cubez 85.6 w 4.7 |v| 0.09 a7 -0.38
+  t 120 TGT g2c [1.8 0.2 1. ] cubez 88.2 w 3.4 |v| 0.23 a7 -0.29 | TRN g2c [-1.4  0.4 -1. ] cubez 85.3 w 4.7 |v| 0.08 a7 1.0
+  t 130 TGT g2c [1.8 0.2 1.1] cubez 88.8 w 3.3 |v| 0.27 a7 0.26 | TRN g2c [-1.4  0.4 -1. ] cubez 84.9 w 4.6 |v| 0.09 a7 0.38
+  t 140 TGT g2c [1.9 0.2 1. ] cubez 87.2 w 3.2 |v| 0.33 a7 0.28 | TRN g2c [-1.4  0.4 -1.1] cubez 85.1 w 4.6 |v| 0.08 a7 0.8
+  t 150 TGT g2c [1.9 0.2 1.1] cubez 87.5 w 3.1 |v| 0.33 a7 0.87 | TRN g2c [-1.4  0.4 -1.1] cubez 85.1 w 4.6 |v| 0.08 a7 1.0
+  t 160 TGT g2c [1.9 0.2 1.1] cubez 88.8 w 3.0 |v| 0.23 a7 0.8 | TRN g2c [-1.4  0.4 -1.1] cubez 85.1 w 4.5 |v| 0.11 a7 -0.7
+  t 170 TGT g2c [2.  0.2 1.1] cubez 88.4 w 2.9 |v| 0.22 a7 0.68 | TRN g2c [-1.5  0.4 -1.1] cubez 85.0 w 4.5 |v| 0.1 a7 1.0
+  t 180 TGT g2c [2.  0.3 1.1] cubez 87.9 w 2.8 |v| 0.29 a7 1.0 | TRN g2c [-1.5  0.4 -1.1] cubez 85.4 w 4.5 |v| 0.07 a7 0.01
+  t 190 TGT g2c [2.1 0.3 1.1] cubez 88.1 w 2.7 |v| 0.23 a7 0.74 | TRN g2c [-1.5  0.3 -1.1] cubez 85.1 w 4.5 |v| 0.08 a7 1.0
+  t 200 TGT g2c [2.1 0.3 1.1] cubez 89.1 w 2.6 |v| 0.2 a7 1.0 | TRN g2c [-1.5  0.3 -1.1] cubez 85.1 w 4.4 |v| 0.09 a7 0.58
+  t 240 TGT g2c [2.3 0.3 1.1] cubez 88.9 w 2.3 |v| 0.27 a7 1.0 | TRN g2c [-1.5  0.3 -1.2] cubez 85.4 w 4.3 |v| 0.08 a7 1.0
+  t 280 TGT g2c [2.5 0.2 1. ] cubez 88.8 w 2.0 |v| 0.17 a7 0.71 | TRN g2c [-1.6  0.2 -1.2] cubez 85.1 w 4.2 |v| 0.09 a7 -0.3
+  t 320 TGT g2c [2.7 0.3 1.1] cubez 89.7 w 1.7 |v| 0.28 a7 0.82 | TRN g2c [-1.6  0.2 -1.2] cubez 85.1 w 4.2 |v| 0.09 a7 0.21
+  t 360 TGT g2c [2.8 0.4 1.1] cubez 89.8 w 1.5 |v| 0.19 a7 1.0 | TRN g2c [-1.7  0.2 -1.3] cubez 85.5 w 4.1 |v| 0.1 a7 0.26
+  t 400 TGT g2c [2.9 0.4 1. ] cubez 89.8 w 1.2 |v| 0.27 a7 1.0 | TRN g2c [-1.7  0.1 -1.3] cubez 85.4 w 4.2 |v| 0.1 a7 0.15
+  t 440 TGT g2c [ 9.1 -0.2 -7.8] cubez 82.0 w 7.9 |v| 0.28 a7 -1.0 | TRN g2c [-1.7  0.1 -1.3] cubez 85.4 w 4.0 |v| 0.08 a7 0.19
+  t 480 TGT g2c [ 5.7  0.6 -1.9] cubez 82.0 w 8.0 |v| 0.29 a7 -0.91 | TRN g2c [-1.7  0.  -1.3] cubez 85.6 w 4.0 |v| 0.1 a7 0.21
+seed 5 succ False
+  t 60 TGT g2c [ 7.2  1.3 -3.2] cubez 82.1 w 7.8 |v| 0.3 a7 -0.16 | TRN g2c [ 5.5 -0.6 -6.2] cubez 82.1 w 8.0 |v| 0.22 a7 -1.0
+  t 70 TGT g2c [ 5.1 -1.  -0.7] cubez 82.1 w 7.8 |v| 0.29 a7 0.2 | TRN g2c [ 4.2 -0.6 -4. ] cubez 82.1 w 8.0 |v| 0.22 a7 -0.93
+  t 80 TGT g2c [ 2.9 -1.8 -0. ] cubez 81.8 w 7.3 |v| 0.23 a7 0.69 | TRN g2c [ 2.9 -0.6 -1.7] cubez 82.1 w 8.0 |v| 0.22 a7 -0.52
+  t 90 TGT g2c [-0.6  0.3 -2.3] cubez 82.1 w 7.7 |v| 0.29 a7 -0.1 | TRN g2c [ 1.8 -0.5  0.6] cubez 82.1 w 8.0 |v| 0.21 a7 0.07
+  t 100 TGT g2c [-1.1  0.1 -2.5] cubez 82.1 w 5.3 |v| 0.27 a7 -0.17 | TRN g2c [1.4 0.1 0.5] cubez 82.9 w 4.3 |v| 0.09 a7 -0.1
+  t 110 TGT g2c [-1.1 -0.4 -2.7] cubez 82.6 w 4.2 |v| 0.32 a7 0.33 | TRN g2c [1.3 0.1 0.6] cubez 85.9 w 4.2 |v| 0.15 a7 0.31
+  t 120 TGT g2c [ 1.1 -3.4 -3.2] cubez 82.1 w 0.6 |v| 0.28 a7 -0.4 | TRN g2c [1.3 0.1 0.5] cubez 86.6 w 4.3 |v| 0.12 a7 0.8
+  t 130 TGT g2c [-0.1  2.1 -7.2] cubez 82.1 w 0.7 |v| 0.35 a7 0.11 | TRN g2c [1.3 0.1 0.5] cubez 86.6 w 4.3 |v| 0.06 a7 0.28
+  t 140 TGT g2c [ 3.4 -3.6 -6. ] cubez 82.1 w 3.4 |v| 0.33 a7 -1.0 | TRN g2c [1.3 0.1 0.5] cubez 86.8 w 4.2 |v| 0.07 a7 1.0
+  t 150 TGT g2c [ 1.5  0.5 -9.6] cubez 82.1 w 7.1 |v| 0.32 a7 -0.95 | TRN g2c [1.3 0.1 0.5] cubez 86.5 w 4.2 |v| 0.06 a7 1.0
+  t 160 TGT g2c [ 5.2  0.1 -4.9] cubez 82.1 w 7.8 |v| 0.34 a7 -0.88 | TRN g2c [1.3 0.1 0.5] cubez 86.6 w 4.2 |v| 0.09 a7 -0.32
+  t 170 TGT g2c [ 4.8 -2.  -1.7] cubez 82.1 w 7.9 |v| 0.4 a7 -0.53 | TRN g2c [1.3 0.1 0.5] cubez 86.6 w 4.2 |v| 0.07 a7 1.0
+  t 180 TGT g2c [ 3.8 -2.1  0.3] cubez 82.1 w 7.8 |v| 0.32 a7 0.09 | TRN g2c [1.4 0.1 0.5] cubez 86.6 w 4.2 |v| 0.08 a7 1.0
+  t 190 TGT g2c [ 1.  -0.9 -0.2] cubez 82.1 w 7.3 |v| 0.33 a7 -0.7 | TRN g2c [1.4 0.1 0.5] cubez 86.5 w 4.2 |v| 0.1 a7 1.0
+  t 200 TGT g2c [-0.9  0.7 -2.7] cubez 82.3 w 5.4 |v| 0.31 a7 0.04 | TRN g2c [1.4 0.1 0.5] cubez 86.5 w 4.2 |v| 0.03 a7 -0.03
+  t 240 TGT g2c [ 1.3 -0.6 -3.2] cubez 82.4 w 6.5 |v| 0.3 a7 -1.0 | TRN g2c [1.4 0.1 0.5] cubez 86.5 w 4.2 |v| 0.05 a7 1.0
+  t 280 TGT g2c [-1.3 -0.2 -2.4] cubez 84.1 w 4.3 |v| 0.33 a7 -0.39 | TRN g2c [1.4 0.1 0.5] cubez 86.6 w 4.2 |v| 0.08 a7 1.0
+  t 320 TGT g2c [-0.  -2.1 -3.9] cubez 82.1 w 7.7 |v| 0.3 a7 -1.0 | TRN g2c [1.4 0.1 0.5] cubez 86.6 w 4.2 |v| 0.07 a7 -0.81
+  t 360 TGT g2c [-0.2 -0.5 -2. ] cubez 82.1 w 7.8 |v| 0.26 a7 0.03 | TRN g2c [1.4 0.1 0.4] cubez 86.4 w 4.2 |v| 0.05 a7 -0.53
+  t 400 TGT g2c [ 0.2 -1.1 -2.2] cubez 82.1 w 6.9 |v| 0.27 a7 -0.33 | TRN g2c [1.4 0.1 0.4] cubez 86.6 w 4.3 |v| 0.1 a7 1.0
+  t 440 TGT g2c [-0.3 -1.3 -1.9] cubez 82.0 w 7.2 |v| 0.29 a7 -0.05 | TRN g2c [1.4 0.1 0.4] cubez 86.5 w 4.2 |v| 0.08 a7 1.0
+  t 480 TGT g2c [ 0.5 -1.2 -1.5] cubez 82.1 w 7.5 |v| 0.27 a7 -0.09 | TRN g2c [1.4 0.1 0.4] cubez 86.7 w 4.2 |v| 0.09 a7 -0.76
+seed 6 succ False
+seed 9 succ False
+  t 60 TGT g2c [ 4.1  3.5 -3.9] cubez 82.1 w 8.0 |v| 0.4 a7 -0.28 | TRN g2c [ 2.3  1.1 -7.1] cubez 82.1 w 8.0 |v| 0.22 a7 -0.78
+  t 70 TGT g2c [ 3.1 -0.8 -0.9] cubez 82.1 w 7.7 |v| 0.34 a7 -0.4 | TRN g2c [ 0.8  0.9 -5. ] cubez 8
+[output cut at 10,000 characters]
+```

@@ -1,0 +1,15 @@
+OUTPUT of code run 14 of at most 150:
+```
+x-error regressed on true handle (x,y,z) [slopes, intercept]: [ 0.0006 -0.0003  0.0006  0.01  ]  handle x range (m): -0.155 -0.006
+  slope SE approx: [0.0008 0.0004 0.0005]
+edited tensors: ['b0']
+W0 (256, 64) float64 max abs change vs original 0.0
+b0 (256,) float64 max abs change vs original 0.2374771609902382
+W1 (256, 256) float64 max abs change vs original 0.0
+b1 (256,) float64 max abs change vs original 0.0
+W2 (8, 256) float64 max abs change vs original 0.0
+b2 (8,) float64 max abs change vs original 0.0
+saved policy on recorded target obs vs original on bias-removed obs: max abs diff 2.2800262698685625e-06  rms vs intended 0.03278703691115353
+copied ['b0.npy']
+
+```

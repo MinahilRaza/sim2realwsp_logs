@@ -1,0 +1,125 @@
+OUTPUT of code run 16 of at most 150:
+```
+
+=== phase approach (d>0.04,|q|<0.05): n=4553 (sampled 3000)
+  shift 2cm along lever dir:
+      door moved (HP+H2E+DP+D2E) [reference]     |da| rms 0.898  proj-on-ref  1.00  cos  1.00
+      H2E only                                   |da| rms 0.393  proj-on-ref  0.36  cos  0.81
+      HP only                                    |da| rms 0.166  proj-on-ref  0.16  cos  0.85
+      HP+H2E                                     |da| rms 0.537  proj-on-ref  0.52  cos  0.87
+      D2E only                                   |da| rms 0.108  proj-on-ref  0.08  cos  0.69
+      DP only                                    |da| rms 0.491  proj-on-ref  0.41  cos  0.75
+      H2E+D2E                                    |da| rms 0.490  proj-on-ref  0.44  cos  0.81
+      H2E+D2E+EEF (robot moved)                  |da| rms 0.597  proj-on-ref  0.50  cos  0.76
+      EEF only                                   |da| rms 0.131  proj-on-ref  0.06  cos  0.43
+  shift 2cm along door normal:
+      door moved (HP+H2E+DP+D2E) [reference]     |da| rms 0.314  proj-on-ref  1.00  cos  1.00
+      H2E only                                   |da| rms 0.105  proj-on-ref  0.29  cos  0.88
+      HP only                                    |da| rms 0.103  proj-on-ref  0.19  cos  0.57
+      HP+H2E                                     |da| rms 0.167  proj-on-ref  0.48  cos  0.90
+      D2E only                                   |da| rms 0.090  proj-on-ref  0.24  cos  0.84
+      DP only                                    |da| rms 0.122  proj-on-ref  0.30  cos  0.76
+      H2E+D2E                                    |da| rms 0.190  proj-on-ref  0.54  cos  0.89
+      H2E+D2E+EEF (robot moved)                  |da| rms 0.261  proj-on-ref  0.72  cos  0.87
+      EEF only                                   |da| rms 0.075  proj-on-ref  0.18  cos  0.76
+<cell-8>:46: RuntimeWarning: invalid value encountered in scalar divide
+  cos = (da * ref).sum() / np.sqrt((da * da).sum() * (ref * ref).sum())
+  shift 2cm along world z:
+      door moved (HP+H2E+DP+D2E) [reference]     |da| rms 0.301  proj-on-ref  1.00  cos  1.00
+      H2E only                                   |da| rms 0.212  proj-on-ref  0.68  cos  0.96
+      HP only                                    |da| rms 0.086  proj-on-ref  0.18  cos  0.64
+      HP+H2E                                     |da| rms 0.261  proj-on-ref  0.86  cos  0.99
+      D2E only                                   |da| rms 0.054  proj-on-ref  0.14  cos  0.77
+      DP only                                    |da| rms 0.000  proj-on-ref  0.00  cos   nan
+      H2E+D2E                                    |da| rms 0.255  proj-on-ref  0.82  cos  0.96
+      H2E+D2E+EEF (robot moved)                  |da| rms 0.296  proj-on-ref  0.93  cos  0.94
+      EEF only                                   |da| rms 0.051  proj-on-ref  0.11  cos  0.64
+
+=== phase turn (0.1<q<1.4,h<0.05): n=7335 (sampled 3000)
+  shift 2cm along lever dir:
+      door moved (HP+H2E+DP+D2E) [reference]     |da| rms 1.035  proj-on-ref  1.00  cos  1.00
+      H2E only                                   |da| rms 0.536  proj-on-ref  0.42  cos  0.81
+      HP only                                    |da| rms 0.192  proj-on-ref  0.15  cos  0.82
+      HP+H2E                                     |da| rms 0.670  proj-on-ref  0.57  cos  0.87
+      D2E only                                   |da| rms 0.168  proj-on-ref  0.13  cos  0.83
+      DP only                                    |da| rms 0.524  proj-on-ref  0.37  cos  0.73
+      H2E+D2E                                    |da| rms 0.686  proj-on-ref  0.55  cos  0.83
+      H2E+D2E+EEF (robot moved)                  |da| rms 0.846  proj-on-ref  0.66  cos  0.81
+      EEF only                                   |da| rms 0.188  proj-on-ref  0.12  cos  0.64
+  shift 2cm along door normal:
+      door moved (HP+H2E+DP+D2E) [reference]     |da| rms 0.434  proj-on-ref  1.00  cos  1.00
+      H2E only                                   |da| rms 0.137  proj-on-ref  0.28  cos  0.90
+      HP only                                    |da| rms 0.138  proj-on-ref  0.17  cos  0.55
+      HP+H2E                                     |da| rms 0.220  proj-on-ref  0.46  cos  0.91
+      D2E only                                   |da| rms 0.119  proj-on-ref  0.23  cos  0.84
+      DP only                                    |da| rms 0.160  proj-on-ref  0.30  cos  0.80
+      H2E+D2E                                    |da| rms 0.252  proj-on-ref  0.52  cos  0.90
+      H2E+D2E+EEF (robot moved)                  |da| rms 0.344  proj-on-ref  0.69  cos  0.86
+      EEF only                                   |da| rms 0.097  proj-on-ref  0.16  cos  0.71
+  shift 2cm along world z:
+      door moved (HP+H2E+DP+D2E) [reference]     |da| rms 0.365  proj-on-ref  1.00  cos  1.00
+      H2E only                                   |da| rms 0.258  proj-on-ref  0.67  cos  0.94
+      HP only                                    |da| rms 0.100  proj-on-ref  0.18  cos  0.65
+      HP+H2E                                     |da| rms 0.316  proj-on-ref  0.86  cos  0.99
+      D2E only                                   |da| rms 0.063  proj-on-ref  0.14  cos  0.80
+      DP only                                    |da| rms 0.000  proj-on-ref  0.00  cos   nan
+      H2E+D2E                                    |da| rms 0.304  proj-on-ref  0.81  cos  0.97
+      H2E+D2E+EEF (robot moved)                  |da| rms 0.348  proj-on-ref  0.91  cos  0.96
+      EEF only                                   |da| rms 0.052  proj-on-ref  0.11  cos  0.75
+
+=== phase pull (0.05<h<0.3): n=4676 (sampled 3000)
+  shift 2cm along lever dir:
+      door moved (HP+H2E+DP+D2E) [reference]     |da| rms 0.320  proj-on-ref  1.00  cos  1.00
+      H2E only                                   |da| rms 0.214  proj-on-ref  0.61  cos  0.90
+      HP only                                    |da| rms 0.076  proj-on-ref  0.13  cos  0.55
+      HP+H2E                                     |da| rms 0.251  proj-on-ref  0.73  cos  0.93
+      D2E only                                   |da| rms 0.057  proj-on-ref  0.15  cos  0.84
+      DP only                                    |da| rms 0.097  proj-on-ref  0.12  cos  0.38
+      H2E+D2E                                    |da| rms 0.258  proj-on-ref  0.75  cos  0.94
+      H2E+D2E+EEF (robot moved)                  |da| rms 0.303  proj-on-ref  0.88  cos  0.93
+      EEF only                                   |da| rms 0.054  proj-on-ref  0.13  cos  0.75
+  shift 2cm along door normal:
+      door moved (HP+H2E+DP+D2E) [reference]     |da| rms 0.220  proj-on-ref  1.00  cos  1.00
+      H2E only                                   |da| rms 0.064  proj-on-ref  0.17  cos  0.59
+      HP only                                    |da| rms 0.108  proj-on-ref  0.31  cos  0.62
+      HP+H2E                                     |da| rms 0.139  proj-on-ref  0.48  cos  0.75
+      D2E only                                   |da| rms 0.068  proj-on-ref  0.12  cos  0.37
+      DP only                                    |da| rms 0.117  proj-on-ref  0.38  cos  0.71
+      H2E+D2E                                    |da| rms 0.109  proj-on-ref  0.29  cos  0.58
+      H2E+D2E+EEF (robot moved)                  |da| rms 0.172  proj-on-ref  0.41  cos  0.53
+      EEF only                                   |da| rms 0.068  proj-on-ref  0.12  cos  0.40
+  shift 2cm along world z:
+      door moved (HP+H2E+DP+D2E) [reference]     |da| rms 0.260  proj-on-ref  1.00  cos  1.00
+      H2E only                                   |da| rms 0.183  proj-on-ref  0.66  cos  0.94
+      HP only                                    |da| rms 0.073  proj-on-ref  0.18  cos  0.65
+      HP+H2E                                     |da| rms 0.223  proj-on-ref  0.85  cos  0.99
+      D2E only                                   |da| rms 0.048  proj-on-ref  0.15  cos  0.81
+      DP only                                    |da| rms 0.000  proj-on-ref  0.00  cos   nan
+      H2E+D2E                                    |da| rms 0.217  proj-on-ref  0.81  cos  0.97
+      H2E+D2E+EEF (robot moved)                  |da| rms 0.248  proj-on-ref  0.91  cos  0.96
+      EEF only                                   |da| rms 0.040  proj-on-ref  0.11  cos  0.72
+
+=== phase hold (h>0.3): n=29257 (sampled 3000)
+  shift 2cm along lever dir:
+      door moved (HP+H2E+DP+D2E) [reference]     |da| rms 0.189  proj-on-ref  1.00  cos  1.00
+      H2E only                                   |da| rms 0.141  proj-on-ref  0.69  cos  0.93
+      HP only                                    |da| rms 0.056  proj-on-ref  0.10  cos  0.33
+      HP+H2E                                     |da| rms 0.151  proj-on-ref  0.80  cos  0.99
+      D2E only                                   |da| rms 0.041  proj-on-ref  0.20  cos  0.92
+      DP only                                    |da| rms 0.008  proj-on-ref  0.00  cos  0.05
+      H2E+D2E                                    |da| rms 0.178  proj-on-ref  0.90  cos  0.96
+      H2E+D2E+EEF (robot moved)                  |da| rms 0.217  proj-on-ref  1.08  cos  0.94
+      EEF only                                   |da| rms 0.046  proj-on-ref  0.16  cos  0.67
+  shift 2cm along door normal:
+      door moved (HP+H2E+DP+D2E) [reference]     |da| rms 0.206  proj-on-ref  1.00  cos  1.00
+      H2E only                                   |da| rms 0.087  proj-on-ref  0.36  cos  0.86
+      HP only                                    |da| rms 0.086  proj-on-ref  0.35  cos  0.82
+      HP+H2E                                     |da| rms 0.166  proj-on-ref  0.71  cos  0.88
+      D2E only                                   |da| rms 0.045  proj-on-ref  0.07  cos  0.30
+      DP only                                    |da| rms 0.084  proj-on-ref  0.18  cos  0.44
+      H2E+D2E                                    |da| rms 0.104  proj-on-ref  0.43  cos  0.84
+      H2E+D2E+EEF (robot moved)                  |da| rms 0.139  proj-on-ref  0.54  cos  0.80
+      EEF only                                   |da| rms 0.041  proj-on-ref  0.11  cos  0.57
+  shift 2c
+[output cut at 10,000 characters]
+```

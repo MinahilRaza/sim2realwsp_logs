@@ -1,0 +1,44 @@
+OUTPUT of code run 17 of at most 150:
+```
+a7 pre mean/std on approach 0.019 0.57
+                field   j  mean_abs   mean
+63       gripper_qvel  63     0.160 -0.160
+61       gripper_qpos  61     0.121 -0.121
+10  handle_to_eef_pos  10     0.112 -0.112
+35          joint_vel  35     0.096 -0.096
+49            eef_pos  49     0.082  0.082
+3          handle_pos   3     0.080 -0.080
+44          joint_acc  44     0.076  0.076
+7     door_to_eef_pos   7     0.063 -0.063
+13        handle_qpos  13     0.060  0.060
+6          hinge_qpos   6     0.060  0.060
+43          joint_acc  43     0.055  0.054
+45          joint_acc  45     0.054  0.054
+16          joint_pos  16     0.046  0.046
+20          joint_pos  20     0.045  0.045
+12  handle_to_eef_pos  12     0.045 -0.045
+42          joint_acc  42     0.042  0.036
+40          joint_vel  40     0.041 -0.041
+58      eef_quat_site  58     0.041  0.041
+37          joint_vel  37     0.039  0.039
+1            door_pos   1     0.036 -0.036
+field
+joint_acc            0.306
+joint_vel            0.282
+joint_pos            0.204
+gripper_qvel         0.194
+handle_to_eef_pos    0.168
+joint_pos_cos        0.153
+gripper_qpos         0.138
+eef_pos              0.134
+joint_pos_sin        0.132
+door_to_eef_pos      0.128
+handle_pos           0.124
+eef_quat_site        0.106
+door_pos             0.088
+eef_quat             0.075
+handle_qpos          0.060
+hinge_qpos           0.060
+Name: mean_abs, dtype: float64
+
+```

@@ -1,0 +1,49 @@
+OUTPUT of code run 5 of at most 150:
+```
+cube_pos std [0.0253 0.0151 0.0275]
+cube_quat std [0.092  0.0887 0.3274 0.7003]
+gripper_to_cube_pos std [0.0414 0.0084 0.0494]
+joint_pos std [0.0236 0.1965 0.0203 0.1955 0.0324 0.0458 0.0216]
+joint_pos_cos std [0.0018 0.1177 0.0013 0.1463 0.0022 0.0045 0.0155]
+joint_pos_sin std [0.0235 0.1546 0.0202 0.1267 0.0323 0.0456 0.015 ]
+joint_vel std [0.0411 0.0685 0.0393 0.0656 0.043  0.0451 0.0414]
+joint_acc std [0.7572 0.5948 0.7652 0.5602 0.6718 0.5647 0.7396]
+eef_pos std [0.0452 0.0135 0.0494]
+eef_quat std [0.0015 0.0149 0.019  0.0089]
+eef_quat_site std [0.074  0.0762 0.0115 0.0157]
+gripper_qpos std [0.0083 0.0083]
+gripper_qvel std [0.0151 0.0158]
+base, tool offset [-0.5601  0.      0.9125  0.204 ] max resid 0.00016279483956620384
+eef_quat rel mean
+ [[ 0.7068  0.7075 -0.    ]
+ [-0.7075  0.7068  0.    ]
+ [ 0.     -0.      1.    ]] std max 9.852248696903391e-05 sign w pattern [0.9961 0.0311 0.0782 0.0206]
+eef_quat_site rel mean
+ [[-0.7075  0.7068 -0.    ]
+ [-0.7068 -0.7075  0.    ]
+ [ 0.      0.      1.    ]] std max 9.852191770199827e-05 sign w pattern [0.6824 0.7264 0.0407 0.0698]
+train plant (a),(v): (array([0.0025, 0.0878, 1.1348]), array([ 0.0351,  0.4539, -8.175 ]))  target plant: (array([0.0019, 0.069 , 0.9578]), array([ 0.0368,  0.5108, -7.6367]))
+ep 1 t 20 rho train 1.000 | kp only 1.000 | delay only 1.125 | target 1.090 period 14.6 steps
+ep 1 t 40 rho train 1.000 | kp only 1.000 | delay only 1.159 | target 1.120 period 13.6 steps
+ep 1 t 60 rho train 1.057 | kp only 1.000 | delay only 1.210 | target 1.168 period 13.9 steps
+ep 1 t 75 rho train 1.120 | kp only 1.000 | delay only 1.210 | target 1.161 period 13.1 steps
+ep 1 t 100 rho train 1.247 | kp only 1.009 | delay only 1.177 | target 1.133 period 13.1 steps
+ep 1 t 120 rho train 1.045 | kp only 1.000 | delay only 1.204 | target 1.163 period 14.0 steps
+ep 14 t 20 rho train 1.000 | kp only 1.000 | delay only 1.129 | target 1.086 period 11.6 steps
+ep 14 t 40 rho train 1.000 | kp only 1.000 | delay only 1.143 | target 1.096 period 11.3 steps
+ep 14 t 60 rho train 1.270 | kp only 1.017 | delay only 1.217 | target 1.163 period 10.5 steps
+ep 14 t 75 rho train 1.503 | kp only 1.100 | delay only 1.269 | target 1.212 period 10.3 steps
+ep 14 t 100 rho train 1.041 | kp only 0.982 | delay only 1.111 | target 1.080 period 20.0 steps
+ep 14 t 120 rho train 1.682 | kp only 1.283 | delay only 1.286 | target 1.228 period 9.9 steps
+ep 25 t 20 rho train 1.000 | kp only 1.000 | delay only 1.131 | target 1.090 period 14.0 steps
+ep 25 t 40 rho train 1.041 | kp only 1.000 | delay only 1.175 | target 1.135 period 14.9 steps
+ep 25 t 60 rho train 1.006 | kp only 1.000 | delay only 1.186 | target 1.146 period 13.6 steps
+ep 25 t 75 rho train 1.136 | kp only 1.000 | delay only 1.208 | target 1.162 period 12.8 steps
+ep 25 t 100 rho train 1.000 | kp only 1.000 | delay only 1.176 | target 1.131 period 11.8 steps
+ep 25 t 120 rho train 1.262 | kp only 1.005 | delay only 1.167 | target 1.123 period 13.5 steps
+Kq diag [-53.0415 -10.1101 -95.8555 -24.7165 -34.24   -26.3452 -60.1731] 
+Kv diag [ -0.4743  -1.7739 -10.9083  -1.884   -5.5315  -2.5247  -4.8667] 
+Ka diag [-0.013  -0.2382 -0.0793 -0.0022  0.1705 -0.2489  0.1419] 
+K_grip on q [-23.6419 -10.2705 -25.3009  10.3039  -4.493   10.8921 -12.1131] v [-1.1094 -1.3879 -4.3078  1.0502  1.556   1.6618 -0.2005] a [ 0.0063 -0.143  -0.1933 -0.413  -0.0389  0.1358  0.2699]
+
+```

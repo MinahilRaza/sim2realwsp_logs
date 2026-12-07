@@ -1,0 +1,33 @@
+OUTPUT of code run 41 of at most 150:
+```
+['file', 'episode', 'seed', 'label', 'episode_return', 'reach', 'grasp', 'lift', 'carry', 'place', 'back_off']
+target seeds [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 17 18 21 22] succ [0 1 1 0 0 1 1 1 1 0 0 1 1 1 0 1 0 0 0 0]
+[np.str_('reach'), np.str_('grasp'), np.str_('lift'), np.str_('carry'), np.str_('place'), np.str_('back_off')]
+seed  0 TG succ 0 ret   16.7 first [156  -1  -1  -1  -1  -1] | TR succ 1 ret  390.2 first [ -1  80 100 124 133 133]
+seed  1 TG succ 1 ret  341.1 first [ -1 117 145 173 196 196] | TR succ 1 ret  354.9 first [ 99 103 139  -1 171 171]
+seed  2 TG succ 1 ret  412.5 first [-1 69 69 -1 99 99] | TR succ 1 ret  420.1 first [ -1  53  65  88 106 106]
+seed  3 TG succ 0 ret   18.0 first [98 -1 -1 -1 -1 -1] | TR succ 1 ret  344.1 first [ 97 107 152 174 189 189]
+seed  4 TG succ 0 ret   58.1 first [102 110 174 198  -1  -1] | TR succ 1 ret  348.9 first [ -1 100 150 170 181 181]
+seed  5 TG succ 1 ret  362.8 first [ -1 104 125 146 169 169] | TR succ 0 ret   58.1 first [159  85  -1  -1  -1  -1]
+seed  6 TG succ 1 ret  381.8 first [ -1  -1  -1  -1 133 133] | TR succ 1 ret  397.3 first [ 75  79  91 114 123 123]
+seed  7 TG succ 1 ret  387.1 first [ -1  82  94 124 145 145] | TR succ 1 ret  385.4 first [ 70  79 101 133 144 144]
+seed  8 TG succ 1 ret  398.0 first [ -1  -1  -1  -1 117 117] | TR succ 1 ret  413.3 first [ -1  58  74  96 111 111]
+seed  9 TG succ 0 ret   18.2 first [157  -1  -1  -1  -1  -1] | TR succ 1 ret  404.1 first [ -1  73  84 107 116 116]
+seed 10 TG succ 0 ret   23.1 first [121  -1  -1  -1  -1  -1] | TR succ 1 ret  411.4 first [ 61  63  74 101 110 110]
+seed 11 TG succ 1 ret  364.7 first [ -1 100 123 149 165 165] | TR succ 1 ret  365.6 first [ -1  99 125 152 159 159]
+seed 12 TG succ 1 ret  397.2 first [ -1  84  84 106 134 134] | TR succ 1 ret  406.5 first [ -1  71  80 106 115 115]
+seed 13 TG succ 1 ret  346.0 first [ -1 107 135  -1 177 177] | TR succ 1 ret  361.6 first [ -1  96 129 160 166 166]
+seed 14 TG succ 0 ret    8.9 first [-1 -1 -1 -1 -1 -1] | TR succ 1 ret  377.2 first [ -1  94 110 139 145 145]
+seed 15 TG succ 1 ret  408.4 first [ -1  69  80  97 116 116] | TR succ 1 ret  414.4 first [ -1  63  75  93 106 106]
+seed 17 TG succ 0 ret   47.8 first [ -1 112 161 181  -1  -1] | TR succ 1 ret  357.0 first [ -1  99 139 159 172 172]
+seed 18 TG succ 0 ret   22.6 first [165  -1  -1  -1  -1  -1] | TR succ 1 ret  386.5 first [ -1  82 101 129 138 138]
+seed 21 TG succ 0 ret   15.8 first [131  -1  -1  -1  -1  -1] | TR succ 1 ret  405.6 first [ -1  -1  -1  -1 101 101]
+seed 22 TG succ 0 ret   21.9 first [145  -1  -1  -1  -1  -1] | TR succ 0 ret   12.2 first [169  -1  -1  -1  -1  -1]
+tracking gain train [0.032 0.127 0.031 0.12  0.04  0.059 0.05 ]
+tracking gain target [0.044 0.117 0.042 0.115 0.06  0.074 0.075]
+train gripper qpos when a7>0.5 mean [ 0.0318 -0.0315] when a7<-0.5 [ 0.0348 -0.0346]
+train milk z start mean 0.885
+target gripper qpos when a7>0.5 mean [ 0.0286 -0.0281] when a7<-0.5 [ 0.0312 -0.0313]
+target milk z start mean 0.885
+
+```

@@ -1,0 +1,39 @@
+OUTPUT of code run 38 of at most 150:
+```
+number of units with |sep|>2: 45  >3: 20  >4: 11
+units used 20 Z 34.27
+t: [0, 10, 20, 30, 40, 50, 60, 80, 100, 150, 200, 300, 400, 499]
+train ep  0 succ 1 grasp0  47 lift  60: g = [ 0.81  1.02  0.85  0.83  0.52  0.54  0.32  0.21  0.14  0.04  0.01 -0.02
+ -0.05 -0.07]
+train ep  3 succ 1 grasp0  41 lift  48: g = [ 0.76  1.01  1.03  0.9   0.56  0.38  0.17 -0.02 -0.04 -0.04 -0.04 -0.04
+ -0.04 -0.04]
+train ep  9 succ 1 grasp0  40 lift  47: g = [ 0.79  1.03  1.03  0.98  0.61  0.44  0.2   0.04 -0.05 -0.04 -0.05 -0.05
+ -0.05 -0.05]
+train ep 12 succ 1 grasp0  53 lift  65: g = [ 0.85  1.02  0.96  0.84  0.59  0.65  0.5   0.17  0.13  0.08  0.03  0.01
+ -0.03 -0.03]
+train ep 11 succ 0 grasp0  34 lift  45: g = [ 0.84  1.02  1.01  0.62  0.54  0.35  0.22  0.2   0.24 -0.03  0.04 -0.03
+  0.67  0.37]
+train ep 14 succ 0 grasp0  49 lift  -1: g = [0.78 1.01 0.93 0.65 0.65 0.58 0.64 0.72 0.72 0.69 0.79 0.79 0.68 0.71]
+train ep 33 succ 0 grasp0  -1 lift  -1: g = [0.87 1.04 1.   0.97 0.55 0.83 0.68 0.66 0.71 0.62 0.59 0.66 0.61 0.63]
+target seed  0 succ 0 grasp0  -1 lift  -1: g = [0.78 0.88 0.76 0.63 0.72 0.61 0.58 0.59 0.51 0.48 0.62 0.63 0.5  0.52]
+target seed  9 succ 0 grasp0  -1 lift  -1: g = [0.79 1.01 0.94 0.99 0.8  0.93 0.93 0.9  0.92 0.93 0.91 0.87 0.75 0.78]
+target seed  5 succ 0 grasp0  -1 lift 409: g = [0.74 1.01 1.   0.58 0.6  0.68 0.6  0.6  0.62 0.54 0.56 0.62 0.64 0.64]
+target seed  6 succ 1 grasp0  49 lift  69: g = [ 0.87  1.02  0.8   0.66  0.74  0.61  0.33  0.19  0.19  0.03 -0.01 -0.06
+ -0.03 -0.03]
+target seed 17 succ 1 grasp0  28 lift  38: g = [ 0.81  1.01  0.88  0.48  0.34  0.42  0.22  0.21 -0.01 -0.02 -0.02  0.05
+  0.02  0.09]
+target seed 36 succ 1 grasp0  27 lift  42: g = [ 0.79  1.04  0.88  0.53  0.34  0.39  0.23  0.25  0.02  0.04  0.11 -0.03
+  0.13  0.11]
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-36>", line 21, in <module>
+    g=g_traj(O_tg,k); print(f'target seed {seeds_tg[k]:2d} succ {int(tg["success"][k])} grasp0 {tg["phase_first_step"][k,2]:3d} lift {tg["phase_first_step"][k,4]:3d}: g =', np.round(g[ts],2))
+  File "<cell-36>", line 15, in g_traj
+    x,pre0,h0,pre1,h1,out = policy_forward(Wd, O[e]); return gate(h1)
+                                               ~^^^
+IndexError: index 22 is out of bounds for axis 0 with size 20
+
+```

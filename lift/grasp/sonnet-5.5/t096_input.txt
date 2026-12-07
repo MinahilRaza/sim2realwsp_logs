@@ -1,0 +1,116 @@
+OUTPUT of code run 94 of at most 150:
+```
+== TRAIN: failed episodes final state
+ e | cz-80 | gz  gx  gy (cm) | fs | a7(last20) | |a_arm|(last20) | steps cond | first cond t
+  8 |  2.04 | -6.55 -2.58 -0.40 |  19.5 | +0.06 | 0.145 |  44 | 0
+ 22 |  3.24 | -3.67 -2.10 -0.45 |   1.0 | +0.52 | 0.020 | 185 | 0
+ 37 |  2.10 | -4.00  1.91 -0.64 |  14.0 | +0.16 | 0.315 | 140 | 0
+ 38 |  3.36 | -3.22 -2.16 -0.35 |   5.1 | +0.60 | 0.192 |  13 | 0
+ 57 |  2.07 | -5.08 -0.95 -1.28 |   1.0 | +1.00 | 0.007 | 354 | 0
+ 65 |  2.08 | -4.97 -0.93 -1.40 |   1.0 | +1.00 | 0.012 | 325 | 0
+ 84 |  2.16 | -4.44  2.43 -0.29 |  80.0 | -0.32 | 0.005 |  17 | 0
+ 86 |  2.10 | -4.95 -3.24 -0.57 |  78.5 | -0.35 | 0.271 | 153 | 0
+ 89 |  2.13 | -3.79 -3.63 -0.56 |   1.0 | +1.00 | 0.025 | 163 | 0
+TRAIN: successful episodes with cond steps >0: 91 of 91; max steps 73; total 694
+   success ep 0: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.7 1.9 1.9]
+   success ep 1: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 2. ]
+   success ep 2: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.  2.1]
+   success ep 3: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.  2.1]
+   success ep 4: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.1 2.1]
+   success ep 5: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 2.  2. ]
+   success ep 6: cond steps 7 at t=[0 1 2 3 4 5 6]  cz at those steps [3.1 1.9 1.8 1.9 2.  2. ]
+   success ep 7: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.  2.1]
+   success ep 9: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 2.  1.9 2.  2. ]
+   success ep 10: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.  2.1]
+   success ep 11: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 2.  1.9 2.  2. ]
+   success ep 12: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 2. ]
+   success ep 13: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.  2.1]
+   success ep 14: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 2.  1.9 2.  2.1]
+   success ep 15: cond steps 52 at t=[  0   1   2   3   4   5   6   7   8   9  10 315]  cz at those steps [3.1 1.9 1.8 1.9 2.  2. ]
+   success ep 16: cond steps 25 at t=[  0   1   2   3   4 131 132 133 134 135 136 137]  cz at those steps [3.  1.9 1.8 1.9 1.9 3.2]
+   success ep 17: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 2.  1.8 2.  2. ]
+   success ep 18: cond steps 36 at t=[  0   1   2   3   4 117 118 119 120 121 122 123]  cz at those steps [3.1 1.9 1.8 1.9 2.  3.2]
+   success ep 19: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 1.9 2. ]
+   success ep 20: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 1.9]
+   success ep 21: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 2.  1.9 2.  2.1]
+   success ep 23: cond steps 73 at t=[  0   1   2   3   4 129 136 137 138 139 140 141]  cz at those steps [3.  1.9 1.8 1.9 2.  2.3]
+   success ep 24: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 2.  1.8 2.  2. ]
+   success ep 25: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 2. ]
+   success ep 26: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.7 1.9 1.9]
+   success ep 27: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 1.9]
+   success ep 28: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.  2.1]
+   success ep 29: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 2.  2. ]
+   success ep 30: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 1.9]
+   success ep 31: cond steps 7 at t=[0 1 2 3 4 5 6]  cz at those steps [3.1 2.  1.9 2.  2.1 2.1]
+   success ep 32: cond steps 11 at t=[ 0  1  2  3  4  5  6  7  8  9 10]  cz at those steps [3.1 1.9 1.8 1.9 2.  2. ]
+   success ep 33: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.  2.1]
+   success ep 34: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 2. ]
+   success ep 35: cond steps 7 at t=[0 1 2 3 4 5 6]  cz at those steps [3.2 2.  1.9 2.1 2.1 2.1]
+   success ep 36: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.  2.1]
+   success ep 39: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 2. ]
+   success ep 40: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.1 2.1]
+   success ep 41: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 1.9]
+   success ep 42: cond steps 7 at t=[0 1 2 3 4 5 6]  cz at those steps [3.2 2.  1.9 2.  2.1 2.1]
+   success ep 43: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.8 1.7 1.9 1.9]
+   success ep 44: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 1.9 2. ]
+   success ep 45: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.  2.1]
+   success ep 46: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 1.9 2. ]
+   success ep 47: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 2.  2. ]
+   success ep 48: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 2.  2. ]
+   success ep 49: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 1.9 2. ]
+   success ep 50: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 2.  1.8 2.  2. ]
+   success ep 51: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 1.9 2. ]
+   success ep 52: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 2.  2. ]
+   success ep 53: cond steps 9 at t=[0 1 2 3 4 5 6 7 8]  cz at those steps [3.1 1.9 1.8 1.9 2.  2. ]
+   success ep 54: cond steps 19 at t=[  0   1   2   3   4 432 433 434 435 436 437 438]  cz at those steps [3.  1.9 1.8 1.9 1.9 3. ]
+   success ep 55: cond steps 11 at t=[ 0  1  2  3  4  5  6  7  8  9 10]  cz at those steps [3.  1.9 1.8 1.9 2.  2. ]
+   success ep 56: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.1 2.1]
+   success ep 58: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 2. ]
+   success ep 59: cond steps 7 at t=[0 1 2 3 4 5 6]  cz at those steps [3.  1.9 1.8 1.9 1.9 2. ]
+   success ep 60: cond steps 11 at t=[ 0  1  2  3  4  5  6  7  8  9 10]  cz at those steps [3.  1.9 1.7 1.9 1.9 2. ]
+   success ep 61: cond steps 7 at t=[0 1 2 3 4 5 6]  cz at those steps [3.1 2.  1.9 2.  2.1 2.1]
+   success ep 62: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.  2.1]
+   success ep 63: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 2. ]
+   success ep 64: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.7 1.9 1.9]
+   success ep 66: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.7 1.9 1.9]
+   success ep 67: cond steps 26 at t=[  0   1   2   3   4  99 100 101 102 103 104 105]  cz at those steps [3.1 1.9 1.8 2.  2.  2.8]
+   success ep 68: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 2.  1.9 2.  2.1]
+   success ep 69: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.  2.1]
+   success ep 70: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 1.9 2. ]
+   success ep 71: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.  2.1]
+   success ep 72: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 2. ]
+   success ep 73: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 1.9 2. ]
+   success ep 74: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 2.  1.9 2.  2.1]
+   success ep 75: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 2.  1.9 2.  2.1]
+   success ep 76: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 2.  1.9 2.  2.1]
+   success ep 77: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 2. ]
+   success ep 78: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 2.  2. ]
+   success ep 79: cond steps 9 at t=[0 1 2 3 4 5 6 7 8]  cz at those steps [3.2 2.  1.9 2.  2.1 2.1]
+   success ep 80: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.7 1.9 1.9]
+   success ep 81: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.  2.1]
+   success ep 82: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 2. ]
+   success ep 83: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 2.  1.9 2.  2.1]
+   success ep 85: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 2.  2. ]
+   success ep 87: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 2. ]
+   success ep 88: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 2.  1.9 2.  2.1]
+   success ep 90: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 2.  2. ]
+   success ep 91: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.2 2.  1.9 2.  2.1]
+   success ep 92: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 1.9 2. ]
+   success ep 93: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 2.  2. ]
+   success ep 94: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 2.  1.9 2.  2.1]
+   success ep 95: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 2. ]
+   success ep 96: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 2.  1.8 2.  2. ]
+   success ep 97: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 2.  2. ]
+   success ep 98: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.7 1.9 1.9]
+   success ep 99: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.1 1.9 1.8 2.  2. ]
+== TARGET: failed episodes final state
+ e | cz-80 | gz  gx  gy (cm) | fs | a7(last20) | |a_arm|(last20) | steps cond | first cond t
+  6 |  2.74 | -1.26 -0.25  0.87 |  41.4 | +0.40 | 0.329 |   7 | 0
+ 15 |  2.12 | -5.11 -0.92 -0.71 |   1.0 | +0.55 | 0.005 | 395 | 0
+ 16 |  2.00 | -3.28  1.70  1.25 |  77.3 | -0.70 | 0.488 |  16 | 0
+TARGET: successful episodes with cond steps >0: 17 of 17; max steps 55; total 202
+   success ep 0: cond steps 54 at t=[  0   1   2   3   4 151 152 157 158 159 160 161]  cz at those steps [3.  1.9 1.7 1.9 1.9 1.9]
+   success ep 1: cond steps 5 at t=[0 1 2 3 4]  cz at those steps [3.  1.9 1.8 1.9 2. ]
+   success ep 2: cond steps 5 at t=[0 1 2 3 4]  cz at those
+[output cut at 10,000 characters]
+```

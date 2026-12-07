@@ -1,0 +1,33 @@
+OUTPUT of code run 14 of at most 150:
+```
+true grasp offset gx = slope*cube_x0 + intercept
+  train (n=100): slope 0.435 intercept -0.0069 m  resid sd 0.0065
+  target(n=20): slope 0.393 intercept -0.0148 m  resid sd 0.0069
+  -> policy follows cube x with gain 0.57; predicted grasp shift from a 10 mm bias = -5.7 mm; observed intercept shift (at mean x0) = -7.9 mm
+
+pooled failure rate per true-offset bin (train+target):
+                  n  fail  p_fail
+bin                              
+(-0.06, -0.025]   5     3   0.583
+(-0.025, -0.02]   9     2   0.250
+(-0.02, -0.015]  18     4   0.237
+(-0.015, -0.01]  22     0   0.022
+(-0.01, 0.0]     39     3   0.088
+(0.0, 0.01]      24     1   0.060
+(0.01, 0.04]      3     0   0.125
+
+predicted success from the offset distribution alone:
+  target, original policy  (target offsets as recorded)      : 0.787   (actual 16/20 = 0.80)
+  train , original policy  (train offsets as recorded)       : 0.891   (actual 91/100)
+  target, edited policy    (= train offsets, bias cancelled)  : 0.891
+  train , edited policy    (train offsets +5.7 mm)           : 0.913   (offsets up to 19.0 mm, beyond the 13.4 mm seen so far)
+  share of grasps with true offset < -15 mm: target now 0.45 -> after fix 0.23 ; < -25 mm: 0.20 -> 0.01
+
+first-layer pre-activation difference, target minus matched train, steps 2-39 (mean over 760 obs, per unit):
+  original weights: rms 0.0573 ; correlation with predicted bias direction 0.914 ; regression slope on prediction 0.921
+  edited weights  : rms 0.0238
+  hidden layer 0 mean activation gap to train: original 0.0351 -> edited 0.0151 (rms over units)
+  mean action gap to train (8 actions): original [-0.001  0.     0.009  0.005  0.002 -0.001 -0.012 -0.013]
+                                         edited   [ 0.011  0.     0.045 -0.053 -0.013 -0.013 -0.038  0.027]
+
+```

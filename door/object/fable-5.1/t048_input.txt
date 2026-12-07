@@ -1,0 +1,45 @@
+OUTPUT of code run 47 of at most 150:
+```
+pairs 5425
+push: target obs 0.47 | matched train obs 1.57
+--- replace ONE group in target obs by train value ---
+door_pos       push 0.48
+handle_pos     push 0.47
+hinge          push 0.47
+d2e            push 0.59
+h2e            push 0.69
+handle_q       push 0.47
+joint_pos+cs   push 0.57
+joint_vel      push 0.55
+joint_acc      push 0.49
+eef_pos        push 0.54
+eef_quat       push 0.71
+gripper        push 0.90
+--- replace ALL BUT one group (keep target value only for that group) ---
+door_pos       push 1.57
+handle_pos     push 1.57
+hinge          push 1.57
+d2e            push 1.51
+h2e            push 1.47
+handle_q       push 1.57
+joint_pos+cs   push 1.40
+joint_vel      push 1.51
+joint_acc      push 1.52
+eef_pos        push 1.55
+eef_quat       push 1.47
+gripper        push 1.12
+mean |target-train| per group (normalised units):
+door_pos       0.02  signed mean [-0.02 -0.04  0.  ]
+handle_pos     0.02  signed mean [ 0.01 -0.04 -0.  ]
+hinge          0.05  signed mean [-0.04]
+d2e            0.32  signed mean [-0.09 -0.33  0.4 ]
+h2e            0.64  signed mean [-0.14 -0.33  1.18]
+handle_q       0.01  signed mean [0.]
+joint_pos+cs   0.43  signed mean [ 0.74  0.32 -0.56 -0.34 -0.24  0.5  -0.08 -0.24 -0.28 -0.7  -0.33  0.23  0.16  0.09  0.76  0.33 -0.54  0.34 -0.24 -0.52 -0.08]
+joint_vel      1.09  signed mean [-1.35 -1.51  0.83 -0.87 -0.01 -1.34  0.  ]
+joint_acc      0.95  signed mean [0.12 0.16 0.06 0.41 0.01 0.14 0.01]
+eef_pos        0.29  signed mean [ 0.08  0.26 -0.4 ]
+eef_quat       0.45  signed mean [ 0.22  0.52  0.41  0.46 -0.38  0.47 -0.39  0.45]
+gripper        1.01  signed mean [-1.39  0.91 -0.03  0.02]
+
+```

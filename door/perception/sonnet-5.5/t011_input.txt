@@ -1,0 +1,29 @@
+OUTPUT of code run 9 of at most 150:
+```
+edited: ['b0']
+train handle-door over ALL steps: mean [ 0.1227  0.1213 -0.1191] std [0.0353 0.0239 0.0507]
+  z range -0.15 0.0311
+ hinge[0,0.02) n=9721 z mean -0.0551 std 0.0341
+ hinge[0.02,0.1) n=2968 z mean -0.1325 std 0.0088
+ hinge[0.1,0.2) n=1849 z mean -0.1492 std 0.0013
+ hinge[0.2,0.3) n=1925 z mean -0.1500 std 0.0001
+ hinge[0.3,0.5) n=29257 z mean -0.1500 std 0.0001
+ handle_q[-0.2,0.05) hinge~0 n=7361 z mean -0.0224 std 0.0061
+ handle_q[0.05,0.5) hinge~0 n=3297 z mean -0.0545 std 0.0167
+ handle_q[0.5,1.0) hinge~0 n=2692 z mean -0.1027 std 0.0092
+<cell-9>:22: RuntimeWarning: Mean of empty slice
+  m=(hq>=lo)&(hq<hi)&(hing<0.02); print(f' handle_q[{lo},{hi}) hinge~0 n={m.sum()} z mean {v_all[m,2].mean():.4f} std {v_all[m,2].std():.4f}')
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:178: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:211: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+ handle_q[1.0,1.6) hinge~0 n=0 z mean nan std nan
+axis 0 noise -> rms action change (edit B) [0.011 0.008 0.005 0.041 0.012 0.011 0.019 0.034]
+axis 1 noise -> rms action change (edit B) [0.01  0.008 0.005 0.005 0.005 0.005 0.01  0.004]
+axis 2 noise -> rms action change (edit B) [0.005 0.02  0.004 0.008 0.004 0.004 0.004 0.011]
+
+```

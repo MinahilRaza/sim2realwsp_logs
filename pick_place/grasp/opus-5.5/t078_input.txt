@@ -1,0 +1,9 @@
+OUTPUT of code run 76 of at most 150:
+```
+train clip_obs 10.0 normalised qvel |x| p99 3.58 max 10.16 frac |x|>clip 0.0000  frac |3.05x|>clip 0.0175
+target clip_obs 10.0 normalised qvel |x| p99 2.03 max 8.16 frac |x|>clip 0.0000  frac |3.05x|>clip 0.0023
+qvel mean [ 0.00008 -0.00011] sd [0.0177 0.0174]
+edits on disk: ['W0', 'b0']  best_1 files: ['b0.npy', 'W0.npy']
+best_1 matches current: True
+
+```

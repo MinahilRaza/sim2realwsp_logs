@@ -1,0 +1,15 @@
+OUTPUT of code run 61 of at most 150:
+```
+transit         joint speed norm median train 0.329  target 0.239
+final approach  joint speed norm median train 0.287  target 0.218
+hold/lift       joint speed norm median train 0.320  target 0.225
+carry           joint speed norm median train 0.358  target 0.207
+after release   joint speed norm median train 0.130  target 0.128
+scale 1.0: train commit shift median 0 p90 0, dz median 0.055, frac dz>0.09 0.03 | target high commits [10, 15, 16] none [] | train release delay median 0 max 0 | mean|da| joints 0.000 grip 0.000
+scale 1.2: train commit shift median 0 p90 3, dz median 0.054, frac dz>0.09 0.01 | target high commits [10, 15] none [] | train release delay median 0 max 3 | mean|da| joints 0.046 grip 0.078
+scale 1.39: train commit shift median 0 p90 6, dz median 0.053, frac dz>0.09 0.00 | target high commits [10, 15] none [] | train release delay median 1 max 4 | mean|da| joints 0.084 grip 0.124
+scale 1.6: train commit shift median 1 p90 8, dz median 0.053, frac dz>0.09 0.00 | target high commits [10, 15] none [] | train release delay median 1 max 5 | mean|da| joints 0.120 grip 0.158
+scale 1.8: train commit shift median 1 p90 8, dz median 0.053, frac dz>0.09 0.00 | target high commits [10, 15] none [] | train release delay median 2 max 8 | mean|da| joints 0.148 grip 0.184
+scale 2.0: train commit shift median 2 p90 9, dz median 0.053, frac dz>0.09 0.00 | target high commits [10, 15] none [] | train release delay median 2 max 11 | mean|da| joints 0.172 grip 0.204
+
+```

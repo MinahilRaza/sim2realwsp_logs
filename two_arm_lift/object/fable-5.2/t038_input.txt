@@ -1,0 +1,20 @@
+OUTPUT of code run 37 of at most 150:
+```
+size signal s: train pct 0.1/50/99.9: [-4.287 -0.032  0.   ]  target: [0.788 0.988 1.   ]
+changed W0 columns: [ 2  9 12]  |dW0| max 5.999  |db0| max 0.073  (|W0| max 0.472 )
+(1) TRAIN obs: rms action change 0.0812  max 2.0  share of steps with any |change|>0.1: 0.1927
+(2) TARGET obs: rms |affine edit - exact shift| = 0.313  vs rms |exact shift - raw| = 0.482  ; sign agreement of gripper cmds 0.938
+      t<40: rms affine-vs-exact 0.194; rms exact-vs-raw 0.343
+      t 40-150: rms affine-vs-exact 0.218; rms exact-vs-raw 0.389
+      t>=150: rms affine-vs-exact 0.347; rms exact-vs-raw 0.521
+ (3) A + B(affine) TARGET starts r0: touch in 0.98; t_touch 10/50/90 [30.  36.  44.3]; sd mm 10/25/50/75 [-1.4  8.6 13.7 19.6]; share sd>4mm 0.85; straddle 1.00; g2h_local at touch median [-12.8   9.4 -20.4] mm
+ (3) A + B(affine) TARGET starts r1: touch in 1.00; t_touch 10/50/90 [17.  28.5 52.2]; sd mm 10/25/50/75 [-7.7  5.8 17.7 20.9]; share sd>4mm 0.79; straddle 0.99; g2h_local at touch median [-42.9  30.4 -20.5] mm
+   r0: never down within 90 steps 0.02
+   r1: never down within 90 steps 0.00
+ (3) A + B(affine) TRAIN starts (b=0.07) r0: touch in 0.98; t_touch 10/50/90 [39. 47. 54.]; sd mm 10/25/50/75 [-6.4  2.1 12.  20. ]; share sd>4mm 0.69; straddle 1.00; g2h_local at touch median [-25.6   1.7 -20. ] mm
+ (3) A + B(affine) TRAIN starts (b=0.07) r1: touch in 1.00; t_touch 10/50/90 [27.  37.  56.1]; sd mm 10/25/50/75 [ 5.3  7.5 12.8 16.4]; share sd>4mm 0.93; straddle 1.00; g2h_local at touch median [-45.3  20.4 -20.9] mm
+     B(affine) alone, TARGET starts r0: touch in 1.00; t_touch 10/50/90 [ 8.9 14.  21. ]; sd mm 10/25/50/75 [-15.2  -7.   -3.3   3.9]; share sd>4mm 0.24; straddle 0.74; g2h_local at touch median [ -6.5  50.4 -19.7] mm
+     B(affine) alone, TARGET starts r1: touch in 1.00; t_touch 10/50/90 [ 9.  14.5 24. ]; sd mm 10/25/50/75 [-8.5 -5.2  1.7  7.8]; share sd>4mm 0.36; straddle 0.99; g2h_local at touch median [-22.   47.3 -19.8] mm
+(4) TARGET hold states: intended vertical offset original r0 +24.0 r1 +10.6 mm -> with B r0 +30.6 r1 +20.5 mm; gripper cmd share>0: 1.00 0.95
+
+```

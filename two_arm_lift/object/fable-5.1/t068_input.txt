@@ -1,0 +1,10 @@
+OUTPUT of code run 67 of at most 150:
+```
+arm0: straddle&gate-on states 467 from 14 episodes; grasp happened later in 52 (median 22 steps later, pct90 70); never grasped 415; already grasped-before(lost) 0
+   rel_up cm pct 10/50/90: [-1.82 -1.64 -1.59]  rel_out cm: [-1.87 -1.52  0.23]  t pct 10/50/90: [ 39. 265. 452.]
+   top episodes (ep: count, succ, grasp step): [(97, 391, False, -1), (1, 13, True, 70), (33, 9, False, -1), (89, 9, False, -1), (5, 8, True, 110), (94, 8, True, 56), (6, 6, True, 51), (22, 6, True, 55)]
+arm1: straddle&gate-on states 16 from 4 episodes; grasp happened later in 4 (median 28 steps later, pct90 31); never grasped 12; already grasped-before(lost) 0
+   rel_up cm pct 10/50/90: [-1.87 -1.71 -1.55]  rel_out cm: [-0.74 -0.27  1.68]  t pct 10/50/90: [ 28.  70. 120.]
+   top episodes (ep: count, succ, grasp step): [(87, 7, False, -1), (20, 5, False, -1), (88, 3, True, 56), (29, 1, True, 44)]
+
+```

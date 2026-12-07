@@ -1,0 +1,30 @@
+OUTPUT of code run 55 of at most 150:
+```
+train hq in (-0.05,0.05), hz<0.02: n=1170 rel handle mean [ 0.065  0.09  -0.025] std [0.007 0.004 0.002] | norm 0.1146
+train hq in (0.45,0.55), hz<0.02: n=149 rel handle mean [ 0.079  0.089 -0.085] std [0.006 0.005 0.003] | norm 0.1467
+<cell-55>:9: RuntimeWarning: Mean of empty slice
+  print(lab_, f"hq in ({lo},{hi}), hz<0.02: n={m.sum()} rel handle mean {r[m].mean(0).round(4)} std {r[m].std(0).round(4)} | norm {np.linalg.norm(r[m],axis=1).mean():.4f}")
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:178: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:208: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+train hq in (0.95,1.05), hz<0.02: n=0 rel handle mean [nan nan nan] std [nan nan nan] | norm nan
+train hq in (1.5,1.6), hz<0.02: n=0 rel handle mean [nan nan nan] std [nan nan nan] | norm nan
+target hq in (-0.05,0.05), hz<0.02: n=1244 rel handle mean [ 0.065  0.09  -0.026] std [0.007 0.005 0.002] | norm 0.1147
+target hq in (0.45,0.55), hz<0.02: n=139 rel handle mean [ 0.079  0.089 -0.085] std [0.006 0.005 0.003] | norm 0.1466
+target hq in (0.95,1.05), hz<0.02: n=0 rel handle mean [nan nan nan] std [nan nan nan] | norm nan
+target hq in (1.5,1.6), hz<0.02: n=0 rel handle mean [nan nan nan] std [nan nan nan] | norm nan
+[[-0.19  -0.34   1.1   -0.132 -0.244  1.075]
+ [-0.205 -0.356  1.1   -0.154 -0.257  1.075]
+ [-0.194 -0.34   1.1   -0.123 -0.254  1.075]]
+[[-0.19  -0.34   1.1   -0.132 -0.244  1.075]
+ [-0.205 -0.356  1.1   -0.154 -0.257  1.075]
+ [-0.194 -0.34   1.1   -0.123 -0.254  1.075]]
+
+```

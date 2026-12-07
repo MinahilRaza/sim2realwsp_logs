@@ -1,0 +1,395 @@
+OUTPUT of code run 81 of at most 150:
+```
+NAMES: list len 6
+SHAPES: dict len 6 keys ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+NORM: dict len 4 keys ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+OBS_FIELDS: dict len 26 keys ['pot_pos', 'pot_quat', 'handle0_xpos', 'handle1_xpos', 'gripper0_to_handle0', 'gripper1_to_handle1', 'robot0_joint_pos', 'robot0_joint_pos_cos', 'robot0_joint_pos_sin', 'robot0_joint_vel', 'robot0_joint_acc', 'robot0_eef_pos']
+load_original: func
+load: func
+save_edit: func
+drop_edit: func
+edited: func
+current_weights: func
+normalize: func
+policy_forward: func
+policy_act: func
+tr: NpzFile
+tg: NpzFile
+pn: list len 6
+lab: DataFrame
+seeds_tg: ndarray(20,) int64
+rows: list len 40
+e: int=19
+s: slice
+i: int=36
+df: DataFrame
+idx: dict len 20 keys [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+F: DataFrame
+O_tr: ndarray(100, 500, 119) float32
+O_tg: ndarray(20, 500, 119) float32
+A_tr: DataFrame
+A_tg: DataFrame
+d0: ndarray(20, 500, 3) float32
+k: int=255
+sl: slice
+a0: ndarray(871, 7) float64
+a: DataFrame
+b: ndarray(119,) float32
+sep_a: float32
+sep_b: float32
+g2h: func
+pf_tr: ndarray(100, 6) int64
+pf_tg: ndarray(20, 6) int64
+r: int=1
+v: ndarray(100, 30, 7) float32
+t: int=26
+m: ndarray(20, 500) bool
+vv: ndarray(33682, 3) float32
+m2: ndarray(20, 499) bool
+vv2: ndarray(5450, 3) float32
+out: ndarray(3000, 16) float64
+d_tg: ndarray(500,) float32
+d_tr: ndarray(500,) float32
+trace: func
+e9: int=9
+mu: ndarray(119,) float64
+mean: ndarray(119,) float64
+var: ndarray(119,) float64
+eps: range
+clip: ndarray() float64
+sd: ndarray(119,) float64
+name: str=eef1z
+eef: ndarray(500, 3) float32
+gq: ndarray(500, 2) float32
+pz: ndarray(500,) float32
+pp: ndarray(20, 3) float32
+DH_a: list len 7
+DH_d: list len 7
+DH_al: list len 7
+tf: func
+fk_flange: func
+least_squares: func
+fit_robot: func
+P0: list len 20
+P1: list len 20
+fk_world: func
+cmd_disp: func
+fails: list len 10
+cd: ndarray(499, 3) float64
+ad: ndarray(499, 3) float32
+cdt: ndarray(499, 3) float64
+contact_onset: func
+dz: float=-0.028
+dl: list len 3
+cg: ndarray(15, 3) float64
+ct: ndarray(15, 3) float64
+W: dict len 6 keys ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+cmd_from_obs: func
+cart_cmd: func
+fk_full: func
+jac: func
+S: DataFrame
+a_base: ndarray(2500, 16) float64
+resp: func
+virtual_robot_shift: func
+Ssub: ndarray(900, 119) float32
+o0: ndarray(6,) int64
+dq0: ndarray(900, 7) float64
+o01: ndarray(900, 119) float32
+dq1: ndarray(900, 7) float64
+a1: ndarray(871, 7) float64
+d: ndarray(250, 6) float64
+St: ndarray(800, 119) float32
+fail_e: list len 10
+Ss: ndarray(220, 119) float32
+nm: str=C
+SS: ndarray(170, 119) float32
+gi: slice
+row: list len 5
+c: ndarray(1294, 3) float64
+c0: ndarray(4845, 3) float64
+quat_tilt: func
+bt: ndarray(500,) float32
+bb: ndarray(500,) float32
+tl: int=-1
+tlt: ndarray(500,) float32
+hold_stats: func
+tg_succ: list len 10
+tr_matched: list len 10
+tr_succ_all: list len 85
+O: ndarray(1500, 119) float32
+A: ndarray(5462, 3, 3) float32
+L: list len 10
+h: ndarray(170, 3) float64
+handle_axis: func
+ax: ndarray(100, 2) float32
+a0_: ndarray(220, 16) float64
+c0_: ndarray(1742, 3) float64
+lat: ndarray(220,) float64
+dt: float=0.05
+qd: ndarray(100, 500, 7) float32
+acc: ndarray(100, 30, 7) float32
+fd: ndarray(100, 29, 7) float32
+fit_joint_model: func
+JM0: list len 7
+JM1: list len 7
+Rot: func
+fit_quat: func
+QOFF: dict len 4 keys [(0, 'eef_quat'), (0, 'quat_site'), (1, 'eef_quat'), (1, 'quat_site')]
+Roff: ndarray(3, 3) float64
+err: float64=0.0008578160645360891
+sgn: float64=0.549
+ACCM: dict len 2 keys [0, 1]
+qs: float=0.028
+vs: int=90
+accs: int=97
+ac: int=8
+cs: list len 7
+j: int64
+X: ndarray(240, 5) float32
+y: ndarray(240,) int64
+GM: dict len 2 keys [0, 1]
+gs: int=115
+ga: int=15
+p: ndarray(100, 16) float32
+cp: ndarray(4,) float64
+cv: ndarray(4,) float64
+quat_from_R: func
+build_obs: func
+JMc: dict len 2 keys [0, 1]
+surrogate_rollout: func
+OO: ndarray(20, 500, 119) float32
+Osim: ndarray(21, 20, 119) float32
+e0: ndarray(20,) float32
+e1: ndarray(20,) float32
+AA: ndarray(20, 500, 16) float32
+Asim: ndarray(4, 20, 16) float64
+worst: list len 6
+sl2: slice
+v2: ndarray(10000, 4) float32
+fit_gripper: func
+best: tuple len 5
+sp: float=1.0
+rp: float64=0.00028262904730645173
+rv: float=-0.01
+align_at_bar: func
+D: NpzFile
+rad: float32
+tan: float32
+gf: int64
+AL: DataFrame
+bins: list len 6
+Wt: dict len 6 keys ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+unit_contrib: func
+ph_tr: ndarray(100, 500, 6) bool
+appr: ndarray(100, 500) bool
+lift: list len 95
+hold: list len 85
+g0: ndarray(20, 500) float32
+g1: ndarray(20, 500) float32
+gfirst: int64
+lf: int64
+Sa: ndarray(1641, 119) float32
+Sl: ndarray(855, 119) float32
+Sh: ndarray(850, 119) float32
+ca: ndarray(1641, 256) float64
+cl: ndarray(855, 256) float64
+ch: ndarray(850, 256) float64
+ma: ndarray(256,) float64
+ml: ndarray(256,) float64
+mh: ndarray(256,) float64
+order: ndarray(12,) int64
+order2: ndarray(10,) int64
+up_dir: func
+ua: ndarray(329, 7) float64
+ul: ndarray(285, 7) float64
+uh: ndarray(284, 7) float64
+mn: ndarray(7,) float64
+cos: func
+preclip: func
+o: dict len 2 keys [0, 1]
+fields: list len 26
+occl: func
+res: dict len 3 keys ['TRAIN orig', 'TARGET orig', 'TARGET perceive2.8']
+f: float=1.25
+dj: float64=-0.08619864710197325
+dc: float64=-0.7551351427199867
+rng: Generator
+SA: ndarray(900, 119) float32
+SS2: ndarray(220, 119) float32
+pairA: ndarray(220, 119) float32
+groups: dict len 26 keys ['pot_pos', 'pot_quat', 'handle0_xpos', 'handle1_xpos', 'gripper0_to_handle0', 'gripper1_to_handle1', 'robot0_joint_pos', 'robot0_joint_pos_cos', 'robot0_joint_pos_sin', 'robot0_joint_vel', 'robot0_joint_acc', 'robot0_eef_pos']
+bS: ndarray(220, 16) float64
+bA: ndarray(220, 16) float64
+gname: str=grip
+fl: list len 4
+to_target_geom: func
+chk: ndarray(20, 119) float32
+init_tr: ndarray(100, 119) float32
+init_tg: ndarray(100, 119) float32
+crossing_stats: func
+summarize: func
+res_tr0: ndarray(100, 2, 3) float64
+res_tg0: ndarray(100, 2, 3) float64
+rec: ndarray(21, 119) float32
+U_UP: dict len 2 keys [0, 1]
+edit_out_bias: func
+qbar: dict len 2 keys [0, 1]
+DQ: dict len 2 keys [0, 1]
+dq: ndarray(7,) float64
+proprio_dx: func
+edit_in_offset: func
+cands: dict len 5 keys ['P2 k1.6', 'P2 k2.3', 'P2 k3', 'P3 D1', 'P2k2.3+P3D1']
+Wc: dict len 6 keys ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+r1: ndarray(100, 2, 3) float64
+r2: ndarray(100, 2, 3) float64
+res_: dict len 5 keys ['hown', 'g_only', 'habs_only', 'pot', 'potandh']
+Osim_tg: ndarray(21, 100, 119) float32
+Asim_tg: ndarray(20, 100, 16) float64
+P: dict len 2 keys [0, 1]
+cz: list len 6
+cr: list len 6
+O_: ndarray(871, 119) float32
+A_: ndarray(100, 7) float64
+Js: ndarray(100, 3, 7) float64
+contrib: ndarray(100, 3, 7) float64
+h1_of: func
+appr_early: ndarray(900, 119) float32
+near_bar: ndarray(994, 119) float32
+Hs: dict len 5 keys ['appr', 'nearbar', 'tg_stall', 'lift', 'hold']
+mA: ndarray(20, 500) bool
+mP: ndarray(256,) float64
+sep: ndarray(256,) float64
+edit_j1: func
+phase_cmd: func
+z: ndarray(500,) float32
+others: list len 6
+U_UP2: dict len 2 keys [0, 1]
+us: ndarray(165, 7) float64
+q: ndarray(100, 30, 7) float32
+J: ndarray(7, 3) float32
+Jo: ndarray(6, 6) float64
+u: ndarray(660, 3) float32
+eff: ndarray(170, 6) float64
+edit_out_bias2: func
+edit_g2h_lat: func
+stall_info: func
+st: ndarray(20,) bool
+ts: int=999
+tb: int=20
+zt: float=-0.01
+ST: DataFrame
+tab: DataFrame
+hand_axes: func
+pot_frame: func
+describe: func
+t2: int64
+DFG: DataFrame
+pad_points: func
+obstacle_mask: func
+predict_landing: func
+R_: DataFrame
+surrogate_clean: func
+rep: func
+seeds_t: ndarray(20,) int64
+idx_tr: dict len 100 keys [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+ph_t: ndarray(20, 500, 6) bool
+ph_r: ndarray(100, 500, 6) bool
+pz_t: ndarray(20, 500) float32
+pz_r: ndarray(100, 500) float32
+quat_to_mat: func
+h0: ndarray(20, 3) float32
+h1: ndarray(20, 3) float32
+R: ndarray(3, 3) float32
+l0: ndarray(20, 3) float32
+l1: ndarray(20, 3) float32
+pot_frame_offsets: func
+d0r: ndarray(100, 500, 3) float32
+d1r: ndarray(100, 500, 3) float32
+d0t: ndarray(20, 500, 3) float32
+d1t: ndarray(20, 500, 3) float32
+fail: ndarray(20,) bool
+w: tuple len 2
+approach_stats: func
+fitJ: func
+J0: ndarray(7, 3) float32
+r20: ndarray(3,) float32
+gn0: ndarray(7,) float32
+J1: ndarray(7, 3) float32
+r21: ndarray(3,) float32
+gn1: ndarray(7,) float32
+cmd_vel: func
+shift_handle: func
+base: ndarray(660,) float64
+dv: ndarray(100, 29, 7) float32
+NM: dict len 4 keys ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+arm_slices: func
+perturb: func
+parts: tuple len 2
+o2: ndarray(1137, 119) float32
+clipv: ndarray() float64
+O2: ndarray(2108, 119) float32
+fit_dyn: func
+B: ndarray(7,) float32
+R2: ndarray(7,) float32
+fk_local: func
+fit_fk: func
+th: ndarray(5,) float64
+mx: ndarray(3,) float64
+rms: ndarray(3,) float64
+quat_to_mat_xyzw: func
+mat_to_quat_xyzw: func
+Coff: dict len 4 keys [(0, 'quat'), (0, 'site'), (1, 'quat'), (1, 'site')]
+Rw: ndarray(10000, 3, 3) float64
+Rr: ndarray(10000, 3, 3) float32
+M: ndarray(3, 3) float64
+U: ndarray(3, 3) float64
+Vt: ndarray(3, 3) float64
+C: ndarray(3, 3) float64
+qq: ndarray(10000, 4) float32
+ka: float32
+DYN: dict len 2 keys [0, 1]
+grip_c: func
+fo0: ndarray(100, 60) float32
+pre: ndarray(500,) bool
+cc: ndarray(2,) float64
+model_rollout: func
+errs_cl: list len 10
+errs_ol: list len 10
+ep: int=19
+trj: ndarray(61, 119) float32
+trj_ol: ndarray(21, 119) float32
+fk_pose_vec: func
+jac6: func
+QG: dict len 2 keys [0, 1]
+J6: ndarray(6, 7) float64
+p1: ndarray(16700, 3) float64
+R1: ndarray(16700, 3, 3) float64
+p0: ndarray(16700, 3) float64
+R0: ndarray(16700, 3, 3) float64
+dp: list len 3
+ang: float64=3.4559200549089
+perceive: func
+model_rollout_T: func
+handle_frame_path: func
+approach_summary: func
+T: int=36
+d1: ndarray(20, 500, 3) float32
+Oa: ndarray(1137, 119) float32
+mask: ndarray(3500,) bool
+sd_data: ndarray(119,) float32
+cmd_world: func
+b0c: ndarray(1137, 3) float64
+b1c: ndarray(1137, 3) float64
+imp: list len 26
+d0z: float64=0.0029205084737292126
+d0y: float64=0.007051069427813613
+d1z: float64=0.0038117921122076117
+d1y: float64=0.006757650833728248
+o3: ndarray(1137, 119) float32
+c1: ndarray(4845, 3) float64
+I: DataFrame
+yaw: float32
+notes: str=# Notes (context restarted at run 
+[output cut at 10,000 characters]
+```

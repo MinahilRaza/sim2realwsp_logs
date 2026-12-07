@@ -1,0 +1,38 @@
+OUTPUT of code run 56 of at most 150:
+```
+        env  seed   succ   fm      h    fwd   side    tilt    gap
+119  target    40  False  118  0.053  0.019 -0.021  44.772  0.047
+101  target     1  False  102  0.057  0.011 -0.022  43.633  0.044
+117  target    37  False  105  0.051  0.000 -0.013  39.725  0.047
+116  target    35  False  100  0.053  0.018 -0.015  40.575  0.041
+104  target     4  False  104  0.053  0.016 -0.023  43.927  0.059
+105  target     5  False   95  0.047  0.010 -0.017  36.146  0.055
+115  target    25  False   93  0.047 -0.000 -0.011  32.994  0.046
+114  target    24  False  110  0.044  0.004 -0.011  39.402  0.056
+113  target    15  False   72  0.057 -0.002 -0.009  21.942  0.052
+118  target    39  False  119  0.050  0.033 -0.030  52.999  0.042
+112  target    12   True   77  0.032  0.001 -0.003  23.341  0.051
+100  target     0   True   88  0.036  0.001 -0.010  30.394  0.066
+110  target    10   True   71  0.039  0.007 -0.000  20.547  0.056
+108  target     8   True   72  0.028  0.000 -0.003  23.257  0.063
+107  target     7   True   80  0.040  0.002 -0.003  27.782  0.049
+106  target     6   True   88  0.030  0.002 -0.008  24.292  0.066
+103  target     3   True  107  0.040  0.004 -0.010  39.951  0.042
+102  target     2   True   65  0.032 -0.003 -0.003  16.029  0.048
+111  target    11   True  111  0.033 -0.005 -0.005  38.413  0.043
+109  target     9   True   82  0.029  0.000 -0.006  22.913  0.058
+                  h           fwd          side           tilt            gap       
+               mean    std   mean    std   mean    std    mean     std   mean    std
+env    succ                                                                         
+target False  0.051  0.004  0.011  0.011 -0.017  0.007  39.611   8.231  0.049  0.006
+       True   0.034  0.005  0.001  0.003 -0.005  0.003  26.692   7.620  0.054  0.009
+train  False  0.059  0.012  0.014  0.015 -0.010  0.010  41.620  10.787  0.057  0.010
+       True   0.059  0.010  0.000  0.006 -0.002  0.008  27.123   9.848  0.061  0.007
+TARGET open static, lowered 0 cm: fwd offset -> cmd fwd velocity (mm/step): +0.066:+13.6 +0.056:+13.3 +0.046:+12.9 +0.036:+12.2 +0.026:+11.4 | zero at fwd -18.26 cm, slope 0.06/step, cmd dz -6.0
+TARGET open static, lowered 2 cm: fwd offset -> cmd fwd velocity (mm/step): +0.066:+12.9 +0.056:+12.7 +0.046:+12.2 +0.036:+11.6 +0.026:+10.9 | zero at fwd -18.99 cm, slope 0.05/step, cmd dz -6.1
+TARGET open static, lowered 4 cm: fwd offset -> cmd fwd velocity (mm/step): +0.066:+12.2 +0.056:+11.9 +0.046:+11.5 +0.036:+10.9 +0.026:+10.2 | zero at fwd -18.01 cm, slope 0.05/step, cmd dz -6.3
+TRAIN open static, lowered 0 cm: fwd offset -> cmd fwd velocity (mm/step): +0.067:+15.7 +0.057:+15.5 +0.047:+15.1 +0.037:+14.6 +0.027:+13.9 | zero at fwd -28.74 cm, slope 0.04/step, cmd dz -4.8
+TRAIN open static, lowered 2 cm: fwd offset -> cmd fwd velocity (mm/step): +0.067:+15.3 +0.057:+15.0 +0.047:+14.7 +0.037:+14.1 +0.027:+13.4 | zero at fwd -27.13 cm, slope 0.05/step, cmd dz -5.0
+TRAIN open static, lowered 4 cm: fwd offset -> cmd fwd velocity (mm/step): +0.067:+14.8 +0.057:+14.5 +0.047:+14.1 +0.037:+13.5 +0.027:+12.8 | zero at fwd -23.94 cm, slope 0.05/step, cmd dz -5.3
+
+```

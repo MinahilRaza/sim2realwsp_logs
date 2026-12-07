@@ -1,0 +1,18 @@
+OUTPUT of code run 44 of at most 150:
+```
+R2 per axis [np.float64(0.9622993476761548), np.float64(0.49388112607221724), np.float64(0.9199862164685703)]
+J (m per unit action)
+ [[-0.0003 -0.0015 -0.0008  0.0046 -0.0002  0.0013  0.001 ]
+ [ 0.0022  0.0003  0.0007 -0.0003  0.0024  0.0003  0.0004]
+ [-0.0003 -0.0022 -0.0007  0.0024 -0.0002  0.001   0.0009]]
+sanity: edited vs recorded actions (target) mean abs diff 0.031700879517752335  train 0.0330591130199035
+m=1.0 train: vy-vs-gy slope -0.0028->-0.0028; mean dA_grip approach +0.000, max|dA_grip| approach 0.00, hold mean|dA_joint| 0.0000, hold mean dA_grip +0.000, hold mean dv(mm/step) [0. 0. 0.]
+m=1.0 target: vy-vs-gy slope -0.0014->-0.0014; mean dA_grip approach +0.000, max|dA_grip| approach 0.00, hold mean|dA_joint| 0.0000, hold mean dA_grip +0.000, hold mean dv(mm/step) [0. 0. 0.]
+m=1.5 train: vy-vs-gy slope -0.0028->0.0142; mean dA_grip approach +0.070, max|dA_grip| approach 0.27, hold mean|dA_joint| 0.0171, hold mean dA_grip -0.002, hold mean dv(mm/step) [-0.    -0.004  0.001]
+m=1.5 target: vy-vs-gy slope -0.0014->0.0154; mean dA_grip approach +0.062, max|dA_grip| approach 0.21, hold mean|dA_joint| 0.0258, hold mean dA_grip +0.010, hold mean dv(mm/step) [-0.055  0.05  -0.057]
+m=2.0 train: vy-vs-gy slope -0.0028->0.0248; mean dA_grip approach +0.134, max|dA_grip| approach 0.48, hold mean|dA_joint| 0.0341, hold mean dA_grip -0.004, hold mean dv(mm/step) [ 0.002 -0.008  0.003]
+m=2.0 target: vy-vs-gy slope -0.0014->0.0267; mean dA_grip approach +0.120, max|dA_grip| approach 0.40, hold mean|dA_joint| 0.0498, hold mean dA_grip +0.019, hold mean dv(mm/step) [-0.102  0.089 -0.108]
+m=3.0 train: vy-vs-gy slope -0.0028->0.0251; mean dA_grip approach +0.248, max|dA_grip| approach 0.84, hold mean|dA_joint| 0.0655, hold mean dA_grip -0.011, hold mean dv(mm/step) [ 0.009 -0.011  0.007]
+m=3.0 target: vy-vs-gy slope -0.0014->0.0285; mean dA_grip approach +0.225, max|dA_grip| approach 0.69, hold mean|dA_joint| 0.0935, hold mean dA_grip +0.036, hold mean dv(mm/step) [-0.179  0.146 -0.198]
+
+```

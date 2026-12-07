@@ -1,0 +1,17 @@
+OUTPUT of code run 13 of at most 150:
+```
+target topples (before or without grasp):
+ ep1 tip 225: min opening 31mm, opening at tip 45, dist 4.0cm, eef z 0.873, a7 mean -0.36
+ ep2 tip 62: min opening 35mm, opening at tip 44, dist 9.1cm, eef z 0.958, a7 mean 0.03
+ ep10 tip 113: min opening 26mm, opening at tip 63, dist 9.4cm, eef z 0.939, a7 mean -0.35
+ ep11 tip 261: min opening 15mm, opening at tip 26, dist 13.8cm, eef z 1.052, a7 mean -0.15
+ ep15 tip 131: min opening 34mm, opening at tip 44, dist 9.8cm, eef z 0.936, a7 mean -0.05
+ ep16 tip 94: min opening 35mm, opening at tip 60, dist 8.8cm, eef z 0.923, a7 mean -0.41
+ ep18 tip 413: min opening 42mm, opening at tip 72, dist 4.4cm, eef z 0.907, a7 mean -0.24
+min opening within 12cm before first grasp (mm) train quantiles [31. 44. 50. 55.]
+target per ep [45. 28.  2. 41. 61. 38. 35. 43. 51. 28.  5. 17. 35. 41. 18.  2.  5. 36. 21.  4.]
+train first20 [48. 50. 56. 44. 60. 42. 52. 52. 66. 55. 62. 48. 42. 47. 46. 49. 50. 46. 67. 11.]
+finger direction reversals before grasp train20 [1, 6, 9, 9, 3, 5, 11, 9, 5, 3, 9, 5, 5, 3, 7, 7, 3, 7, 7, 137]
+target [22, 34, 75, 16, 16, 6, 17, 13, 12, 22, 24, 76, 15, 29, 22, 26, 75, 20, 69, 26]
+
+```

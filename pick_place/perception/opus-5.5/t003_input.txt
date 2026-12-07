@@ -1,0 +1,39 @@
+OUTPUT of code run 2 of at most 150:
+```
+{'milk_to_eef_pos': slice(0, 3, None), 'milk_to_eef_quat': slice(3, 7, None), 'milk_pos': slice(7, 10, None), 'milk_quat': slice(10, 14, None), 'joint_pos': slice(14, 21, None), 'joint_pos_cos': slice(21, 28, None), 'joint_pos_sin': slice(28, 35, None), 'joint_vel': slice(35, 42, None), 'joint_acc': slice(42, 49, None), 'eef_pos': slice(49, 52, None), 'eef_quat': slice(52, 56, None), 'eef_quat_site': slice(56, 60, None), 'gripper_qpos': slice(60, 62, None), 'gripper_qvel': slice(62, 64, None)}
+milk_to_eef_pos 0.021181
+milk_to_eef_quat 0.0
+milk_pos 0.021123
+milk_quat 0.0
+joint_pos 0.0
+joint_pos_cos 0.0
+joint_pos_sin 0.0
+joint_vel 0.0
+joint_acc 0.0
+eef_pos 0.0
+eef_quat 0.0
+eef_quat_site 0.0
+gripper_qpos 0.0
+gripper_qvel 0.0
+0 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+1 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+2 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+3 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+4 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+5 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+6 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+7 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+8 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+9 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+10 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+11 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+12 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+15 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+18 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+19 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+20 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+24 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+26 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+31 first act diverge 0 first obs diverge 0 fields ['milk_to_eef_pos', 'milk_pos']
+
+```

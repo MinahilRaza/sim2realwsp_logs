@@ -1,0 +1,25 @@
+OUTPUT of code run 53 of at most 150:
+```
+TRAIN first20
+   hq~0.3: handle_pos - start = [ 0.0052 -0.0005 -0.0364] (n=31)
+   hinge~0.1: |door_pos shift| = 0.025299999862909317 (n=69)
+   hinge~0.2: |door_pos shift| = 0.05079999938607216 (n=62)
+   hinge~0.3: |door_pos shift| = 0.07620000094175339 (n=84)
+TARGET
+   hq~0.3: handle_pos - start = [ 0.0053 -0.0008 -0.0365] (n=182)
+   hq~0.6: handle_pos - start = [ 0.0214 -0.0028 -0.0703] (n=453)
+   hinge~0.1: |door_pos shift| = 0.025599999353289604 (n=16)
+   hinge~0.2: |door_pos shift| = 0.050700001418590546 (n=18)
+   hinge~0.3: |door_pos shift| = 0.07620000094175339 (n=17)
+0 tr hq 0.594 dhandle [ 0.0204  0.0021 -0.0699]
+0 tg hq 0.602 dhandle [ 0.0207  0.0031 -0.0707]
+1 tr hq 0.603 dhandle [ 0.0205  0.0048 -0.0708]
+1 tg hq 0.604 dhandle [ 0.0206  0.0049 -0.071 ]
+2 tr hq 0.603 dhandle [ 0.0211  0.0003 -0.0709]
+2 tg hq 0.599 dhandle [ 0.0213 -0.0049 -0.0706]
+3 tr hq 0.601 dhandle [ 0.0208  0.0026 -0.0706]
+3 tg hq 0.6 dhandle [ 0.0219 -0.0017 -0.0707]
+4 tr hq 0.606 dhandle [ 0.0212  0.0009 -0.0711]
+4 tg hq 0.601 dhandle [ 0.0209  0.0009 -0.0706]
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 10 of at most 150:
+```
+corr per axis [np.float64(0.85), np.float64(0.905), np.float64(0.658)] ratio [np.float64(0.107), np.float64(0.128), np.float64(0.063)]
+corr per axis [np.float64(0.902), np.float64(0.905), np.float64(0.795)] ratio [np.float64(0.122), np.float64(0.127), np.float64(0.096)]
+0 [0.022 0.845] R2 0.956
+1 [0.03  0.803] R2 0.986
+2 [0.02  0.849] R2 0.956
+3 [0.046 0.703] R2 0.983
+4 [0.022 0.842] R2 0.975
+5 [0.022 0.85 ] R2 0.985
+6 [0.022 0.844] R2 0.978
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of code run 92 of at most 150:
+```
+ep 16 carry@93 open_rec@93 tf_rec 98 | edited first z7<0 @85 carton y there +0.019 u235 -0.06 | pred tf 89 (BEFORE train release) xy [0.128 0.102] z 0.997
+ep 20 carry@89 open_rec@90 tf_rec 97 | edited first z7<0 @85 carton y there +0.029 u235 +0.00 | pred tf 88 (BEFORE train release) xy [0.111 0.1  ] z 1.004
+ep 57 carry@79 open_rec@79 tf_rec 87 | edited first z7<0 @73 carton y there -0.022 u235 +0.20 | pred tf 73 (BEFORE train release) xy [0.093 0.014] z 0.965
+ep 64 carry@79 open_rec@82 tf_rec 90 | edited first z7<0 @68 carton y there -0.065 u235 +0.55 | pred tf 69 (BEFORE train release) xy [ 0.059 -0.016] z 0.970
+ep 88 carry@86 open_rec@89 tf_rec 96 | edited first z7<0 @75 carton y there -0.034 u235 +1.00 | pred tf 88 (BEFORE train release) xy [0.105 0.093] z 1.003
+
+```

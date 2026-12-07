@@ -1,0 +1,37 @@
+OUTPUT of code run 1 of at most 150:
+```
+train keys {'env': (), 'seed': (100,), 'success': (100,), 'episode_return': (100,), 'obs': (100, 500, 64), 'actions': (100, 500, 8), 'rewards': (100, 500), 'is_success': (100, 500), 'obs_fields': (16,)}
+target keys {'env': (), 'seed': (20,), 'success': (20,), 'episode_return': (20,), 'obs': (20, 500, 64), 'actions': (20, 500, 8), 'rewards': (20, 500), 'is_success': (20, 500), 'obs_fields': (16,)}
+OBS_FIELDS {'door_pos': slice(0, 3, None), 'handle_pos': slice(3, 6, None), 'hinge_qpos': slice(6, 7, None), 'door_to_eef_pos': slice(7, 10, None), 'handle_to_eef_pos': slice(10, 13, None), 'handle_qpos': slice(13, 14, None), 'joint_pos': slice(14, 21, None), 'joint_pos_cos': slice(21, 28, None), 'joint_pos_sin': slice(28, 35, None), 'joint_vel': slice(35, 42, None), 'joint_acc': slice(42, 49, None), 'eef_pos': slice(49, 52, None), 'eef_quat': slice(52, 56, None), 'eef_quat_site': slice(56, 60, None), 'gripper_qpos': slice(60, 62, None), 'gripper_qvel': slice(62, 64, None)}
+NORM keys {'obs_mean': (64,), 'obs_var': (64,), 'epsilon': (), 'clip_obs': ()}
+train success rate 0.94  target success rate 0.55
+train return mean 346.5288385073954  target return mean 227.08346900098303
+ ep  tr_succ  tg_succ  tr_ret  tg_ret  tr_hinge_end  tg_hinge_end  tr_hinge_max  tg_hinge_max  tr_handle_max  tg_handle_max  tr_dmin  tg_dmin
+  0        1        1 358.135 283.285         0.400         0.398         0.400         0.400          1.573          1.562    0.007    0.006
+  1        1        1 341.093 255.263         0.377         0.369         0.377         0.369          1.572          1.550    0.008    0.008
+  2        1        0 369.035 151.766         0.401         0.044         0.401         0.044          1.574          1.094    0.022    0.012
+  3        1        1 364.876 309.790         0.400         0.389         0.400         0.400          1.573          1.570    0.010    0.009
+  4        1        0 376.608 153.355         0.401         0.044         0.401         0.044          1.575          1.093    0.012    0.012
+  5        1        0 378.155 147.704         0.401         0.035         0.401         0.035          1.573          1.029    0.016    0.016
+  6        1        1 377.931 302.362         0.400         0.400         0.400         0.400          1.575          1.470    0.011    0.012
+  7        1        1 377.367 286.100         0.400         0.400         0.400         0.400          1.573          1.525    0.009    0.009
+  8        1        1 372.196 308.823         0.399         0.400         0.400         0.400          1.574          1.554    0.009    0.010
+  9        0        0  79.063  73.783        -0.001        -0.000         0.000         0.009          0.265          0.099    0.039    0.042
+ 10        1        1 363.449 307.513         0.380         0.389         0.387         0.389          1.572          1.545    0.011    0.011
+ 11        0        0 120.750 153.045         0.019         0.047         0.019         0.047          0.780          1.109    0.032    0.011
+ 12        1        0 374.030 152.850         0.401         0.045         0.401         0.045          1.574          1.098    0.013    0.010
+ 13        1        0 372.404 150.273         0.401         0.053         0.401         0.053          1.574          1.134    0.014    0.012
+ 14        1        0 371.060 148.340         0.401         0.036         0.401         0.036          1.575          1.036    0.012    0.015
+ 15        1        0 376.037 158.060         0.401         0.061         0.401         0.061          1.575          1.161    0.010    0.007
+ 16        1        1 363.404 308.559         0.382         0.393         0.386         0.400          1.573          1.558    0.013    0.010
+ 17        1        1 350.487 268.359         0.400         0.400         0.400         0.400          1.574          1.515    0.011    0.008
+ 18        1        1 373.461 313.078         0.394         0.387         0.397         0.399          1.573          1.571    0.009    0.007
+ 19        1        1 367.071 309.362         0.400         0.396         0.400         0.400          1.573          1.561    0.009    0.007
+                 file  episode  seed    label  episode_return
+0  train_rollouts.npz        0     0  success          358.13
+1  train_rollouts.npz        1     1  success          341.09
+2  train_rollouts.npz        2     2  success          369.03
+3  train_rollouts.npz        3     3  success          364.88
+4  train_rollouts.npz        4     4  success          376.61
+
+```

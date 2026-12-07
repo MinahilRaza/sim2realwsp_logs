@@ -1,0 +1,35 @@
+OUTPUT of code run 78 of at most 150:
+```
+--- target ep6 t=150: baseline a7 +0.85, cos-to-lift -0.55, |arm| 1.11
+   swap cube_pos      -> a7 +0.95, cos -0.29, |arm| 1.03
+   swap cube_pos_z    -> a7 +0.93, cos -0.55, |arm| 1.10
+   swap cube_pos_xy   -> a7 +0.85, cos -0.31, |arm| 1.03
+   swap cube_quat     -> a7 +0.90, cos -0.49, |arm| 1.08
+   swap g2c           -> a7 +0.88, cos +0.12, |arm| 1.29
+   swap joint_pos     -> a7 +1.00, cos -0.36, |arm| 1.62
+   swap joint_vel     -> a7 +1.00, cos -0.23, |arm| 0.88
+   swap joint_acc     -> a7 +0.70, cos -0.38, |arm| 0.72
+   swap eef_pos       -> a7 +0.95, cos -0.60, |arm| 1.27
+   swap eef_quat      -> a7 +0.83, cos -0.59, |arm| 1.24
+   swap gripper_qpos  -> a7 +0.84, cos -0.20, |arm| 1.08
+   swap gripper_qvel  -> a7 +0.92, cos -0.61, |arm| 1.13
+--- target ep16 t=150: baseline a7 +0.85, cos-to-lift -0.58, |arm| 0.36
+   swap cube_pos      -> a7 +0.93, cos +0.44, |arm| 0.90
+   swap cube_pos_z    -> a7 +0.90, cos -0.53, |arm| 0.35
+   swap cube_pos_xy   -> a7 +0.89, cos +0.43, |arm| 0.89
+   swap cube_quat     -> a7 +0.65, cos +0.37, |arm| 0.75
+   swap g2c           -> a7 +0.88, cos +0.35, |arm| 1.07
+   swap joint_pos     -> a7 +1.00, cos +0.09, |arm| 1.25
+   swap joint_vel     -> a7 +1.00, cos -0.29, |arm| 0.41
+   swap joint_acc     -> a7 +0.85, cos -0.85, |arm| 0.42
+   swap eef_pos       -> a7 +0.85, cos -0.57, |arm| 0.75
+   swap eef_quat      -> a7 +0.61, cos -0.70, |arm| 1.03
+   swap gripper_qpos  -> a7 +0.84, cos +0.62, |arm| 0.65
+   swap gripper_qvel  -> a7 +0.87, cos -0.75, |arm| 0.37
+ep6 with cube z=0.82: cos-to-lift -0.55 a7 +0.81
+ep6 with cube z=0.83: cos-to-lift -0.55 a7 +0.91
+ep6 with cube z=0.84: cos-to-lift -0.54 a7 +1.00
+ep6 with cube z=0.86: cos-to-lift -0.50 a7 +1.00
+ep6 with cube z=0.88: cos-to-lift -0.44 a7 +1.00
+
+```

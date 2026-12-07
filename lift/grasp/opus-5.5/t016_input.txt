@@ -1,0 +1,14 @@
+OUTPUT of code run 15 of at most 150:
+```
+J (3x7):
+ [[-0.033 -0.368  0.038  0.518 -0.018  0.184  0.041]
+ [ 0.554 -0.004  0.573 -0.057 -0.119  0.044  0.107]
+ [-0.044 -0.535 -0.003  0.261  0.004  0.103  0.008]] 
+R2 [0.9815 0.9784 0.976 ]
+mean held q train [ 0.018  0.782 -0.047 -2.166 -0.091  3.113  0.796] sd [0.003 0.022 0.004 0.031 0.008 0.008 0.007]
+R2 on target [0.9836 0.9813 0.9823]
+Cartesian cmd of action shift (m per unit 0.05*a): [ 1.65e-03 -1.00e-05  1.84e-03]
+train mean commanded Cartesian offset during hold (m): [ 6.8e-04 -1.0e-05  9.1e-04] sd [3.5e-04 9.0e-05 2.3e-04]
+target mean commanded Cartesian offset during hold (m): [ 2.37e-03 -1.00e-05  2.77e-03] sd [0.00068 0.00018 0.00031]
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 39 of at most 150:
+```
+                train kp50 d0    tgt kp25 d2        kp25 d1        kp25 d3        kp20 d2        kp35 d2  grip Δmean turn  eq width shift (mm)
+cand                                                                                                                                          
+orig            0.79/1.02 τ65  0.90/0.98 τ79  0.77/0.88 τ79  0.96/1.02 τ80  0.86/0.93 τ85  0.97/1.05 τ70              NaN                  NaN
+A vel j2-6      0.76/0.86 τ56  0.81/0.91 τ70  0.68/0.86 τ71  0.87/0.96 τ72  0.76/0.87 τ76  0.90/0.95 τ62            0.143                 -7.4
+B vel+acc j2-6  0.72/0.80 τ56  0.80/0.93 τ70  0.64/0.87 τ71  0.86/0.95 τ72  0.73/0.86 τ76  0.90/0.96 τ62            0.172                 -8.9
+C vel+acc all   0.71/0.77 τ52  0.79/0.93 τ65  0.61/0.87 τ66  0.85/0.94 τ67  0.72/0.84 τ72  0.89/0.95 τ57            0.394                -20.4
+A vel j2-6 train {'reach': np.float64(0.092), 'turn': np.float64(0.096), 'pull': np.float64(0.058), 'open': np.float64(0.006)}  grip {'reach': np.float64(0.115), 'turn': np.float64(0.125), 'pull': np.float64(0.061), 'open': np.float64(0.007)}
+A vel j2-6 target {'reach': np.float64(0.078), 'turn': np.float64(0.053), 'pull': np.float64(0.045), 'open': np.float64(0.006)}  grip {'reach': np.float64(0.079), 'turn': np.float64(0.056), 'pull': np.float64(0.053), 'open': np.float64(0.011)}
+B vel+acc j2-6 train {'reach': np.float64(0.096), 'turn': np.float64(0.101), 'pull': np.float64(0.059), 'open': np.float64(0.006)}  grip {'reach': np.float64(0.113), 'turn': np.float64(0.157), 'pull': np.float64(0.063), 'open': np.float64(0.007)}
+B vel+acc j2-6 target {'reach': np.float64(0.083), 'turn': np.float64(0.055), 'pull': np.float64(0.046), 'open': np.float64(0.006)}  grip {'reach': np.float64(0.087), 'turn': np.float64(0.068), 'pull': np.float64(0.054), 'open': np.float64(0.011)}
+
+```

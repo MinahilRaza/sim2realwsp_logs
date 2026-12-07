@@ -1,0 +1,18 @@
+OUTPUT of code run 52 of at most 150:
+```
+target  approach (<grasp0)  n= 2905 sat/joint [0.33 0.38 0.43 0.09 0.15 0.31 0.37] | |pre| given sat q25/50/75/90 [1.18 1.49 1.99 2.57]
+target  grasp..lift         n=  544 sat/joint [0.51 0.21 0.6  0.06 0.2  0.3  0.21] | |pre| given sat q25/50/75/90 [1.17 1.46 1.89 2.46]
+target  after lift          n= 7688 sat/joint [0.46 0.16 0.49 0.26 0.12 0.27 0.23] | |pre| given sat q25/50/75/90 [1.18 1.4  1.78 2.17]
+train   approach (<grasp0)  n= 6782 sat/joint [0.38 0.62 0.35 0.04 0.15 0.48 0.38] | |pre| given sat q25/50/75/90 [1.24 1.58 2.26 2.98]
+train   grasp..lift         n= 2201 sat/joint [0.53 0.3  0.6  0.22 0.27 0.32 0.43] | |pre| given sat q25/50/75/90 [1.2  1.47 1.84 2.2 ]
+train   after lift          n=41784 sat/joint [0.36 0.07 0.51 0.49 0.06 0.24 0.11] | |pre| given sat q25/50/75/90 [1.15 1.33 1.64 2.  ]
+target  V1 s=0.87 K=2.00  kd5.66 0.614 kd7.07 0.482 kd8.5 0.388 kd14.14 0.375
+target  V1 s=0.75 K=1.40  kd5.66 0.615 kd7.07 0.501 kd8.5 0.428 kd14.14 0.417
+target  V1 s=0.65 K=0.85  kd5.66 0.699 kd7.07 0.564 kd8.5 0.490 kd14.14 0.458
+target  V1 s=0.50 K=0.00  kd5.66 0.848 kd7.07 0.696 kd8.5 0.589 kd14.14 0.509
+train   V1 s=0.87 K=2.00  kd5.66 0.692 kd7.07 0.549 kd8.5 0.450 kd14.14 0.391
+train   V1 s=0.75 K=1.40  kd5.66 0.660 kd7.07 0.532 kd8.5 0.462 kd14.14 0.436
+train   V1 s=0.65 K=0.85  kd5.66 0.714 kd7.07 0.596 kd8.5 0.510 kd14.14 0.466
+train   V1 s=0.50 K=0.00  kd5.66 0.842 kd7.07 0.682 kd8.5 0.593 kd14.14 0.512
+
+```

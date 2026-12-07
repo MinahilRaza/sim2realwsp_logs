@@ -1,0 +1,19 @@
+OUTPUT of code run 82 of at most 150:
+```
+J fit resid rms 6.731432e-05 de rms 0.0005663108
+train: |h0|>0.99 frac orig 0.006 F 0.007; |h1|>0.99 0.138/0.137; out clipped 0.126/0.130; joint2 |a|>=1 0.193/0.231
+  reach    n=  7895 mean|da| joints 0.158 a7 0.099 | vz proxy -0.01377->-0.01382 | vy +0.00108->+0.02155 | a7 mean -0.64->-0.58
+  descent  n=  1341 mean|da| joints 0.177 a7 0.168 | vz proxy -0.01279->-0.01259 | vy +0.00009->+0.02370 | a7 mean -0.08->+0.05
+  closing  n=   834 mean|da| joints 0.207 a7 0.066 | vz proxy +0.00579->+0.00579 | vy -0.00445->+0.01409 | a7 mean +0.81->+0.81
+  hover    n= 37439 mean|da| joints 0.176 a7 0.139 | vz proxy +0.00127->+0.01008 | vy -0.00019->-0.00316 | a7 mean +0.56->+0.42
+  other    n=  2491 mean|da| joints 0.186 a7 0.141 | vz proxy -0.00400->-0.00032 | vy -0.00272->-0.00687 | a7 mean +0.22->+0.08
+target: |h0|>0.99 frac orig 0.006 F 0.007; |h1|>0.99 0.131/0.127; out clipped 0.126/0.136; joint2 |a|>=1 0.220/0.254
+  reach    n=  1694 mean|da| joints 0.167 a7 0.121 | vz proxy -0.01483->-0.01498 | vy +0.00114->+0.02304 | a7 mean -0.60->-0.51
+  descent  n=   340 mean|da| joints 0.143 a7 0.128 | vz proxy -0.01132->-0.01082 | vy -0.00036->+0.01722 | a7 mean -0.06->+0.02
+  closing  n=   243 mean|da| joints 0.213 a7 0.098 | vz proxy +0.00108->+0.00214 | vy -0.00757->+0.01324 | a7 mean +0.74->+0.75
+  hover    n=  5310 mean|da| joints 0.145 a7 0.104 | vz proxy +0.00447->+0.01264 | vy -0.00030->+0.00044 | a7 mean +0.47->+0.37
+  other    n=  2413 mean|da| joints 0.124 a7 0.068 | vz proxy +0.00354->+0.00822 | vy -0.00116->+0.00573 | a7 mean +0.35->+0.29
+train hover vy proxy (orig/F) vs arm+cube y displacement: -3cm: +0.0410/+0.0196 | -2cm: +0.0319/+0.0121 | -1cm: +0.0182/+0.0043 | +0cm: -0.0002/-0.0032 | +1cm: -0.0195/-0.0101 | +2cm: -0.0361/-0.0163 | +3cm: -0.0468/-0.0221
+target hover vy proxy (orig/F) vs arm+cube y displacement: -3cm: +0.0434/+0.0267 | -2cm: +0.0349/+0.0184 | -1cm: +0.0202/+0.0093 | +0cm: -0.0004/+0.0003 | +1cm: -0.0215/-0.0078 | +2cm: -0.0384/-0.0150 | +3cm: -0.0483/-0.0214
+
+```

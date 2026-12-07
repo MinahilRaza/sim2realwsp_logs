@@ -1,0 +1,12 @@
+OUTPUT of code run 79 of at most 150:
+```
+orig  TRAIN  r0 t@x 24.6 rad@x -0.018 Pst 0.10 hov 0.00 | rad20 -0.034 z20 +0.041 rad40 +0.011 z40 -0.002 || r1 t@x 24.8 rad@x -0.030 Pst 0.14 hov 0.00 | rad20 -0.039 z20 +0.041 rad40 +0.003 z40 -0.017 | grip a mean t<30 -0.74
+orig  TARGET r0 t@x 12.6 rad@x -0.058 Pst 0.29 hov 0.00 | rad20 -0.039 z20 +0.009 rad40 -0.027 z40 -0.001 || r1 t@x 13.8 rad@x -0.061 Pst 0.36 hov 0.00 | rad20 -0.046 z20 +0.009 rad40 -0.000 z40 -0.036 | grip a mean t<30 -0.47
+A     TRAIN  r0 t@x 24.6 rad@x -0.018 Pst 0.10 hov 0.00 | rad20 -0.034 z20 +0.041 rad40 +0.011 z40 -0.002 || r1 t@x 24.8 rad@x -0.030 Pst 0.14 hov 0.00 | rad20 -0.039 z20 +0.041 rad40 +0.003 z40 -0.017 | grip a mean t<30 -0.74
+A     TARGET r0 t@x 11.7 rad@x -0.058 Pst 0.29 hov 0.00 | rad20 -0.032 z20 +0.005 rad40 -0.029 z40 +0.014 || r1 t@x 13.5 rad@x -0.058 Pst 0.29 hov 0.00 | rad20 -0.039 z20 +0.006 rad40 +0.001 z40 -0.026 | grip a mean t<30 -0.37
+B     TRAIN  r0 t@x 24.7 rad@x -0.018 Pst 0.10 hov 0.00 | rad20 -0.034 z20 +0.041 rad40 +0.011 z40 -0.002 || r1 t@x 24.9 rad@x -0.030 Pst 0.14 hov 0.00 | rad20 -0.040 z20 +0.041 rad40 +0.005 z40 -0.017 | grip a mean t<30 -0.75
+B     TARGET r0 t@x 12.5 rad@x -0.059 Pst 0.30 hov 0.00 | rad20 -0.042 z20 +0.009 rad40 -0.035 z40 +0.007 || r1 t@x 15.8 rad@x -0.055 Pst 0.28 hov 0.00 | rad20 -0.046 z20 +0.014 rad40 -0.007 z40 -0.021 | grip a mean t<30 -0.50
+C     TRAIN  r0 t@x 24.7 rad@x -0.018 Pst 0.10 hov 0.00 | rad20 -0.034 z20 +0.041 rad40 +0.011 z40 -0.002 || r1 t@x 24.9 rad@x -0.030 Pst 0.14 hov 0.00 | rad20 -0.040 z20 +0.041 rad40 +0.005 z40 -0.017 | grip a mean t<30 -0.75
+C     TARGET r0 t@x 11.6 rad@x -0.058 Pst 0.27 hov 0.00 | rad20 -0.034 z20 +0.005 rad40 -0.032 z40 +0.019 || r1 t@x 14.9 rad@x -0.053 Pst 0.26 hov 0.00 | rad20 -0.039 z20 +0.011 rad40 -0.003 z40 -0.014 | grip a mean t<30 -0.40
+
+```

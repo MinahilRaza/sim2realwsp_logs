@@ -1,0 +1,24 @@
+OUTPUT of code run 60 of at most 150:
+```
+def yaw_of(obs):
+    R = quat_to_mat(obs[..., F['pot_quat']])
+    return np.degrees(np.arctan2(R[..., 1, 0], R[..., 0, 0]))
+
+TRAIN orig             r0 clean   n= 71: t 24 | eef rel (x,y) mm med (+31,-8) iqr x [+12,+42] y [-31,+9] | pad A (x,y) (+4,-30) pad B (+63,+11) | finger opening mm 39 | yaw deg med +7802 iqr [-8954,+9103] | pot x,y mm (-5,-1)
+TRAIN orig             r0 unclean n= 29: t 30 | eef rel (x,y) mm med (+9,-26) iqr x [-3,+17] y [-38,-20] | pad A (x,y) (-12,-3) pad B (+23,-57) | finger opening mm 39 | yaw deg med -7589 iqr [-8339,-7249] | pot x,y mm (-4,+1)
+TRAIN orig             r1 clean   n= 89: t 24 | eef rel (x,y) mm med (+47,-21) iqr x [+30,+54] y [-42,-0] | pad A (x,y) (+12,-32) pad B (+79,-9) | finger opening mm 39 | yaw deg med +6995 iqr [-8494,+8934] | pot x,y mm (-3,-2)
+TRAIN orig             r1 unclean n= 11: t 26 | eef rel (x,y) mm med (+59,-39) iqr x [+27,+69] y [-59,-15] | pad A (x,y) (+31,-35) pad B (+85,-46) | finger opening mm 39 | yaw deg med -7249 iqr [-8084,+7913] | pot x,y mm (-16,+11)
+TARGET orig            r0 clean   n= 24: t 16 | eef rel (x,y) mm med (+26,-46) iqr x [+3,+33] y [-59,-38] | pad A (x,y) (-8,-51) pad B (+63,-46) | finger opening mm 39 | yaw deg med -433 iqr [-9643,+9225] | pot x,y mm (+1,+13)
+TARGET orig            r0 unclean n= 76: t 15 | eef rel (x,y) mm med (+6,-56) iqr x [-8,+16] y [-69,-42] | pad A (x,y) (-21,-63) pad B (+30,-56) | finger opening mm 39 | yaw deg med +6987 iqr [-8255,+8656] | pot x,y mm (-6,-6)
+TARGET orig            r1 clean   n= 46: t 14 | eef rel (x,y) mm med (+38,-50) iqr x [+32,+49] y [-59,-42] | pad A (x,y) (+5,-53) pad B (+75,-50) | finger opening mm 39 | yaw deg med -8356 iqr [-9286,+9036] | pot x,y mm (-6,-7)
+TARGET orig            r1 unclean n= 54: t 16 | eef rel (x,y) mm med (+19,-54) iqr x [+7,+48] y [-71,-26] | pad A (x,y) (+4,-53) pad B (+47,-35) | finger opening mm 39 | yaw deg med +7196 iqr [-7527,+8602] | pot x,y mm (-3,+2)
+TARGET A(d_B)+B x1.0   r0 clean   n= 84: t 37 | eef rel (x,y) mm med (+5,-4) iqr x [-15,+40] y [-19,+8] | pad A (x,y) (-1,-32) pad B (+14,-14) | finger opening mm 39 | yaw deg med +6989 iqr [-8234,+8960] | pot x,y mm (-5,+0)
+TARGET A(d_B)+B x1.0   r0 unclean n= 16: t 36 | eef rel (x,y) mm med (-2,-34) iqr x [-20,+22] y [-45,-21] | pad A (x,y) (-29,-39) pad B (+20,-56) | finger opening mm 39 | yaw deg med -8934 iqr [-9174,+8325] | pot x,y mm (+1,-21)
+TARGET A(d_B)+B x1.0   r1 clean   n= 74: t 31 | eef rel (x,y) mm med (+38,-18) iqr x [+26,+49] y [-47,-4] | pad A (x,y) (+6,-39) pad B (+72,-3) | finger opening mm 39 | yaw deg med +7798 iqr [-9004,+9127] | pot x,y mm (-6,-4)
+TARGET A(d_B)+B x1.0   r1 unclean n= 26: t 19 | eef rel (x,y) mm med (+49,-72) iqr x [+44,+52] y [-74,-67] | pad A (x,y) (+18,-47) pad B (+77,-97) | finger opening mm 39 | yaw deg med -7622 iqr [-8182,-7352] | pot x,y mm (+0,+5)
+TRAIN A(d_B)+B x1.0    r0 clean   n= 75: t 43 | eef rel (x,y) mm med (+20,+1) iqr x [-6,+37] y [-9,+8] | pad A (x,y) (+1,-28) pad B (+35,+19) | finger opening mm 39 | yaw deg med +7802 iqr [-7442,+9102] | pot x,y mm (-3,-1)
+TRAIN A(d_B)+B x1.0    r0 unclean n= 25: t 46 | eef rel (x,y) mm med (+1,-29) iqr x [-14,+15] y [-39,-18] | pad A (x,y) (-34,-16) pad B (+30,-46) | finger opening mm 38 | yaw deg med -8966 iqr [-9209,-8339] | pot x,y mm (-6,-0)
+TRAIN A(d_B)+B x1.0    r1 clean   n= 90: t 34 | eef rel (x,y) mm med (+46,-15) iqr x [+27,+56] y [-52,+8] | pad A (x,y) (+13,-29) pad B (+80,-1) | finger opening mm 39 | yaw deg med +7131 iqr [-8551,+8834] | pot x,y mm (-5,-2)
+TRAIN A(d_B)+B x1.0    r1 unclean n= 10: t 28 | eef rel (x,y) mm med (+43,-73) iqr x [+37,+45] y [-75,-50] | pad A (x,y) (+12,-47) pad B (+71,-98) | finger opening mm 39 | yaw deg med -7376 iqr [-7557,-7025] | pot x,y mm (-3,+4)
+
+```

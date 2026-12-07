@@ -1,0 +1,29 @@
+OUTPUT of code run 53 of at most 150:
+```
+train hq at unlatch: mean 0.992 std 0.004 min 0.985 max 1.004
+target hq at unlatch: mean 0.990 std 0.004 min 0.985 max 0.997
+    ep  t_unlatch  hq_at_unlatch  hz_before
+0    0        143          0.994      0.030
+1    1        120          0.986      0.029
+2    2        130          0.986      0.029
+3    3        117          0.985      0.029
+4    4        128          0.989      0.029
+5    5         -1            NaN        NaN
+6    6        130          0.992      0.029
+7    7        180          0.991      0.029
+8    8        128          0.993      0.029
+9    9        460          0.987      0.029
+10  10        121          0.986      0.029
+11  11        129          0.994      0.030
+12  12        131          0.988      0.029
+13  13        130          0.995      0.030
+14  14         -1            NaN        NaN
+15  15        122          0.989      0.029
+16  16        127          0.994      0.029
+17  17        156          0.987      0.029
+18  18        117          0.986      0.029
+19  19        127          0.997      0.030
+train quasi-static hand, door open: n= 8586  mean dhz/step=0.00016  frac negative=0.00
+target quasi-static hand, door open: n= 1649  mean dhz/step=0.00008  frac negative=0.08
+
+```

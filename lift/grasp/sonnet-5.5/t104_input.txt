@@ -1,0 +1,23 @@
+OUTPUT of code run 102 of at most 150:
+```
+TRAIN ep6 t110-200     mean|a| 0.357  |mean a| 0.163  proj on lift dir +0.114  lag1 autocorr -0.50  |ja| 1.61 |jv| 0.091  eef dz +1.63 cm
+TARGET ep6 t110-200    mean|a| 0.440  |mean a| 0.088  proj on lift dir +0.054  lag1 autocorr -0.86  |ja| 2.09 |jv| 0.083  eef dz -0.08 cm
+lift dir [-0.21  -0.93  -0.271 -0.009 -0.032  0.003 -0.126]
+train mean a [-0.004 -0.121  0.006 -0.104  0.01  -0.031 -0.012]
+target mean a [ 0.006 -0.061 -0.003  0.054 -0.014  0.022  0.021]
+TARGET ep1 hold        mean|a| 0.461  |mean a| 0.087  proj on lift dir +0.057  lag1 autocorr -0.79  |ja| 2.24 |jv| 0.088  eef dz -0.38 cm
+TARGET ep2 hold        mean|a| 0.440  |mean a| 0.092  proj on lift dir +0.035  lag1 autocorr -0.71  |ja| 2.11 |jv| 0.090  eef dz -0.58 cm
+TARGET ep4 hold        mean|a| 0.394  |mean a| 0.104  proj on lift dir +0.065  lag1 autocorr -0.66  |ja| 1.97 |jv| 0.083  eef dz -0.26 cm
+TARGET ep9 hold        mean|a| 0.445  |mean a| 0.096  proj on lift dir +0.065  lag1 autocorr -0.66  |ja| 2.11 |jv| 0.092  eef dz -0.40 cm
+TARGET ep12 hold       mean|a| 0.529  |mean a| 0.141  proj on lift dir +0.096  lag1 autocorr -0.95  |ja| 2.42 |jv| 0.096  eef dz +0.03 cm
+ep6 target a7: frac<0 0.01, mean 0.51
+orig policy on target-obs: proj 0.053973942487152794  on train-obs (same t): proj 0.11364321135913995
+  swap cube_pos             -> proj on lift dir +0.439
+  swap gripper_to_cube_pos  -> proj on lift dir +0.401
+  swap joint_vel            -> proj on lift dir +0.159
+  swap joint_acc            -> proj on lift dir +0.068
+  swap eef_pos              -> proj on lift dir -0.209
+  swap gripper_qpos         -> proj on lift dir +0.328
+  swap joint_pos            -> proj on lift dir -0.064
+
+```

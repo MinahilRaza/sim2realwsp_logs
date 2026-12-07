@@ -1,0 +1,33 @@
+OUTPUT of code run 14 of at most 150:
+```
+S_full
+ [[ 0.415 -0.013  0.008 -0.108 -0.08   0.019  0.045]
+ [-0.071  0.79   0.029  0.14  -0.095  0.089  0.113]
+ [-0.01   0.02   0.252 -0.017  0.04   0.032  0.037]
+ [-0.095  0.2   -0.022  0.671 -0.051 -0.04   0.027]
+ [ 0.184 -0.044  0.038 -0.069  0.336 -0.057  0.015]
+ [ 0.119 -0.025 -0.042 -0.226  0.066  0.57   0.033]
+ [ 0.111  0.02   0.005  0.091 -0.057 -0.096  0.396]] 
+S_diag [0.429 0.732 0.251 0.589 0.369 0.579 0.383]
+off-diag leak from joint 1 & 3 (mean |raw| 2.4, 1.3): col1*2.4 [-0.03  1.9   0.05  0.48 -0.11 -0.06  0.05]  col3*1.3 [-0.14  0.18 -0.02  0.87 -0.09 -0.29  0.12]
+original               target plant, delay 2    train  osc median 1.274 p90 1.326 frac>1 1.00 | real median 1.000 max 1.000 frac>1.001 0.00
+original               target plant, delay 2    target osc median 1.112 p90 1.220 frac>1 0.93 | real median 1.000 max 1.000 frac>1.001 0.00
+   t+2 err reach 0.137 grasp 0.299 late 0.434 | reach per joint [0.11 0.15 0.15 0.16 0.11 0.17 0.08] | mean cmd j1 1.00 j3 0.81 | gripper sign agree grasp vs averaged 0.920 | target-obs action step-change reach 0.266
+phys full-S            target plant, delay 2    train  osc median 0.872 p90 0.932 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+phys full-S            target plant, delay 2    target osc median 0.846 p90 0.934 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+   t+2 err reach 0.144 grasp 0.149 late 0.109 | reach per joint [0.11 0.15 0.06 0.23 0.13 0.19 0.07] | mean cmd j1 1.00 j3 0.92 | gripper sign agree grasp vs averaged 0.923 | target-obs action step-change reach 0.085
+phys diag-S            target plant, delay 2    train  osc median 0.878 p90 0.934 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+phys diag-S            target plant, delay 2    target osc median 0.857 p90 0.946 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+   t+2 err reach 0.171 grasp 0.193 late 0.111 | reach per joint [0.12 0.15 0.05 0.16 0.1  0.31 0.17] | mean cmd j1 1.00 j3 0.66 | gripper sign agree grasp vs averaged 0.923 | target-obs action step-change reach 0.091
+gain-only rho          target plant, delay 2    train  osc median 1.209 p90 1.257 frac>1 0.99 | real median 1.000 max 1.000 frac>1.001 0.00
+gain-only rho          target plant, delay 2    target osc median 1.077 p90 1.156 frac>1 0.82 | real median 1.000 max 1.000 frac>1.001 0.00
+   t+2 err reach 0.117 grasp 0.259 late 0.376 | reach per joint [0.09 0.15 0.12 0.14 0.08 0.14 0.06] | mean cmd j1 1.00 j3 0.77 | gripper sign agree grasp vs averaged 0.920 | target-obs action step-change reach 0.249
+gain-only 0.5 rho      target plant, delay 2    train  osc median 0.963 p90 1.008 frac>1 0.17 | real median 1.000 max 1.001 frac>1.001 0.01
+gain-only 0.5 rho      target plant, delay 2    target osc median 0.944 p90 0.966 frac>1 0.01 | real median 0.998 max 1.001 frac>1.001 0.00
+   t+2 err reach 0.148 grasp 0.197 late 0.181 | reach per joint [0.05 0.12 0.06 0.31 0.09 0.16 0.06] | mean cmd j1 0.94 j3 0.45 | gripper sign agree grasp vs averaged 0.920 | target-obs action step-change reach 0.157
+gain-only 0.25 rho     target plant, delay 2    train  osc median 0.884 p90 0.977 frac>1 0.00 | real median 1.000 max 1.001 frac>1.001 0.00
+gain-only 0.25 rho     target plant, delay 2    target osc median 0.966 p90 0.980 frac>1 0.00 | real median 0.999 max 1.001 frac>1.001 0.00
+   t+2 err reach 0.272 grasp 0.268 late 0.098 | reach per joint [0.06 0.37 0.06 0.54 0.14 0.25 0.09] | mean cmd j1 0.49 j3 0.22 | gripper sign agree grasp vs averaged 0.920 | target-obs action step-change reach 0.080
+232
+
+```

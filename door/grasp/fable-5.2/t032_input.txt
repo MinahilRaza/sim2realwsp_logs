@@ -1,0 +1,16 @@
+OUTPUT of code run 31 of at most 150:
+```
+reference states 2568
+unit 61 old mean activation folded: 0.221  |v| 15.3  typical |pre1| sd 1.98
+   lag  +0.2 mm handle 0.00 -> gate 0.005
+   lag  +1.6 mm handle 0.05 -> gate 0.028
+   lag  +3.0 mm handle 0.05 -> gate 0.214
+   lag  +5.0 mm handle 0.05 -> gate 0.870
+   lag  +5.0 mm handle 0.30 -> gate 0.354
+   lag +10.0 mm handle 0.10 -> gate 1.000
+   lag +10.0 mm handle 1.40 -> gate 0.027
+   lag -17.0 mm handle 1.57 -> gate 0.000
+   lag -39.0 mm handle 1.57 -> gate 0.000
+   lag +20.0 mm handle 0.00 -> gate 1.000
+
+```

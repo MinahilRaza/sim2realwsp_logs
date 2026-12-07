@@ -1,0 +1,15 @@
+OUTPUT of code run 38 of at most 150:
+```
+TRAIN approach t<30             : tilt deg pct 50/95/99 [0.  0.4 2.7]; s pct 1/50 [-0.005  0.   ]; implied height offset mm (median) 0.0; rms action change 0.001; arm joints only 0.001; gripper sign flips 0.0000
+TRAIN grasp/lift t30-100        : tilt deg pct 50/95/99 [ 3.2 11.4 16.4]; s pct 1/50 [-0.175 -0.007]; implied height offset mm (median) -0.2; rms action change 0.020; arm joints only 0.021; gripper sign flips 0.0002
+TRAIN hold t>=150 (successes)   : tilt deg pct 50/95/99 [ 8.  17.4 25.5]; s pct 1/50 [-0.417 -0.042]; implied height offset mm (median) -1.2; rms action change 0.046; arm joints only 0.049; gripper sign flips 0.0013
+TRAIN t>=150 (failed episodes)  : tilt deg pct 50/95/99 [ 8.9 51.2 90. ]; s pct 1/50 [-4.287 -0.052]; implied height offset mm (median) -1.5; rms action change 0.219; arm joints only 0.228; gripper sign flips 0.0217
+calibration on TARGET states: rms |exact 2.8cm - exact 2.3cm| = 0.099  (affine-vs-exact was 0.313)
+target tilt deg pct 50/95/99 in successes t>=150: [ 7.2 14.1 15.7]  s pct 1/50: [0.802 0.959]
+delay x0.7: TARGET clean r0 0.38 r1 0.65, both 0.27; t_touch med 20/20; not down in 150: 0.00/0.00 | TRAIN clean r0 0.72 r1 0.84, both 0.62; t_touch med 28/28; not down in 150: 0.00/0.00
+delay x0.85: TARGET clean r0 0.63 r1 0.73, both 0.44; t_touch med 26/24; not down in 150: 0.00/0.00 | TRAIN clean r0 0.76 r1 0.84, both 0.66; t_touch med 35/32; not down in 150: 0.00/0.00
+delay x1.0: TARGET clean r0 0.85 r1 0.79, both 0.65; t_touch med 36/28; not down in 150: 0.00/0.00 | TRAIN clean r0 0.69 r1 0.93, both 0.66; t_touch med 47/37; not down in 150: 0.00/0.00
+delay x1.15: TARGET clean r0 0.60 r1 0.71, both 0.43; t_touch med 46/35; not down in 150: 0.18/0.05 | TRAIN clean r0 0.32 r1 0.96, both 0.31; t_touch med 69/47; not down in 150: 0.15/0.00
+reference: original policy TARGET both clean 0.13  TRAIN both clean (pred) 0.65  (recorded) 0.67
+
+```

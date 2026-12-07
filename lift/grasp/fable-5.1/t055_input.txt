@@ -1,0 +1,27 @@
+OUTPUT of code run 54 of at most 150:
+```
+hold states n=5100, base pred dz 0.196 mm/step, actual eef drift over hold ~0
+  eef_z only    -0.02 m: pred dz +0.344 mm/step (a7 0.46->0.47, mean|da arm| 0.041)
+  eef_z only    -0.01 m: pred dz +0.271 mm/step (a7 0.46->0.47, mean|da arm| 0.021)
+  eef_z only    +0.01 m: pred dz +0.119 mm/step (a7 0.46->0.46, mean|da arm| 0.021)
+  eef_z only    +0.02 m: pred dz +0.042 mm/step (a7 0.46->0.46, mean|da arm| 0.041)
+  cube_z only   -0.02 m: pred dz +0.270 mm/step (a7 0.46->0.35, mean|da arm| 0.080)
+  cube_z only   -0.01 m: pred dz +0.237 mm/step (a7 0.46->0.41, mean|da arm| 0.040)
+  cube_z only   +0.01 m: pred dz +0.143 mm/step (a7 0.46->0.52, mean|da arm| 0.040)
+  cube_z only   +0.02 m: pred dz +0.078 mm/step (a7 0.46->0.57, mean|da arm| 0.079)
+  eef_z+cube_z  -0.02 m: pred dz +0.417 mm/step (a7 0.46->0.36, mean|da arm| 0.097)
+  eef_z+cube_z  -0.01 m: pred dz +0.313 mm/step (a7 0.46->0.41, mean|da arm| 0.049)
+  eef_z+cube_z  +0.01 m: pred dz +0.065 mm/step (a7 0.46->0.52, mean|da arm| 0.049)
+  eef_z+cube_z  +0.02 m: pred dz -0.076 mm/step (a7 0.46->0.56, mean|da arm| 0.097)
+  g2c_z only    -0.02 m: pred dz +0.103 mm/step (a7 0.46->0.43, mean|da arm| 0.019)
+  g2c_z only    -0.01 m: pred dz +0.150 mm/step (a7 0.46->0.45, mean|da arm| 0.009)
+  g2c_z only    +0.01 m: pred dz +0.241 mm/step (a7 0.46->0.48, mean|da arm| 0.009)
+  g2c_z only    +0.02 m: pred dz +0.286 mm/step (a7 0.46->0.50, mean|da arm| 0.019)
+train hold eef+cube z -0.01: pred dz +0.235 (base +0.098)
+train hold eef+cube z +0.01: pred dz -0.044 (base +0.098)
+train eef z t=300 mean 0.8643 std 0.0052 ; corr with cube size proxy (sep at hold) -0.10
+approach shift eef_z        -1cm: mean|da| 0.010, frac any>0.3 0.000, a7 flips 0.0022
+approach shift cube_z       -1cm: mean|da| 0.024, frac any>0.3 0.000, a7 flips 0.0111
+approach shift eef_z+cube_z -1cm: mean|da| 0.025, frac any>0.3 0.000, a7 flips 0.0090
+
+```

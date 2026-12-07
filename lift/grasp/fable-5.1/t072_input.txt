@@ -1,0 +1,20 @@
+OUTPUT of code run 71 of at most 150:
+```
+tr57                   orig  toward -0.02 mm/step | pred dxy [0.03 0.01] | actual eef dxy/step [ 0. -0.] mm | g2c xy [-0.9 -1.3] cm | dz -0.07 a7 +1.00
+tr57                   edit  toward -0.06 mm/step | pred dxy [-0.67  0.56] | actual eef dxy/step [ 0. -0.] mm | g2c xy [-0.9 -1.3] cm | dz +0.24 a7 +0.74
+tr22                   orig  toward +0.01 mm/step | pred dxy [-0.02  0.02] | actual eef dxy/step [-0.  0.] mm | g2c xy [-2.1 -0.4] cm | dz -0.07 a7 +0.52
+tr22                   edit  toward +0.16 mm/step | pred dxy [-0.22  0.27] | actual eef dxy/step [-0.  0.] mm | g2c xy [-2.1 -0.4] cm | dz +0.13 a7 +0.45
+tr89                   orig  toward +0.03 mm/step | pred dxy [-0.03 -0.01] | actual eef dxy/step [-0.04  0.  ] mm | g2c xy [-3.7 -0.6] cm | dz -0.02 a7 +1.00
+tr89                   edit  toward +1.02 mm/step | pred dxy [-1.12  0.56] | actual eef dxy/step [-0.04  0.  ] mm | g2c xy [-3.7 -0.6] cm | dz +0.40 a7 +0.81
+tr84                   orig  toward +0.04 mm/step | pred dxy [0.04 0.01] | actual eef dxy/step [ 0.03 -0.  ] mm | g2c xy [ 2.6 -0.3] cm | dz -0.10 a7 -0.33
+tr84                   edit  toward +0.73 mm/step | pred dxy [ 0.6  -1.12] | actual eef dxy/step [ 0.03 -0.  ] mm | g2c xy [ 2.6 -0.3] cm | dz +0.35 a7 -0.39
+tr86                   orig  toward +0.04 mm/step | pred dxy [-0.03 -0.03] | actual eef dxy/step [-0.09 -0.07] mm | g2c xy [-3.8 -0.6] cm | dz +0.03 a7 +0.26
+tr86                   edit  toward -0.04 mm/step | pred dxy [-0.01  0.38] | actual eef dxy/step [-0.09 -0.07] mm | g2c xy [-3.8 -0.6] cm | dz -0.09 a7 +0.36
+tg15                   orig  toward -0.01 mm/step | pred dxy [ 0.02 -0.  ] | actual eef dxy/step [ 0. -0.] mm | g2c xy [-0.9 -0.7] cm | dz -0.04 a7 +0.55
+tg15                   edit  toward +0.64 mm/step | pred dxy [-0.39 -0.54] | actual eef dxy/step [ 0. -0.] mm | g2c xy [-0.9 -0.7] cm | dz +1.01 a7 -0.15
+approach ref           orig  toward +0.82 mm/step | pred dxy [0.86 0.18] | actual eef dxy/step [-0.03 -0.02] mm | g2c xy [2.3 0.6] cm | dz -1.91 a7 -0.66
+approach ref           edit  toward +0.80 mm/step | pred dxy [0.83 0.21] | actual eef dxy/step [-0.03 -0.02] mm | g2c xy [2.3 0.6] cm | dz -1.95 a7 -0.65
+tg0 recovery 160-185   orig  toward +0.33 mm/step | pred dxy [-0.24 -0.3 ] | actual eef dxy/step [-0.72 -0.71] mm | g2c xy [ 0.1 -0.1] cm | dz +0.99 a7 -0.39
+tg0 recovery 160-185   edit  toward +0.33 mm/step | pred dxy [-0.22 -0.31] | actual eef dxy/step [-0.72 -0.71] mm | g2c xy [ 0.1 -0.1] cm | dz +1.03 a7 -0.38
+
+```

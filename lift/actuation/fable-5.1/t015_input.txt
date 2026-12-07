@@ -1,0 +1,20 @@
+OUTPUT of code run 14 of at most 150:
+```
+n votes 114
+pool size 4796
+base mean a7 0.300  matched-train mean a7 -0.383
+cube_pos             mean a7 0.317  frac flipped negative 0.04
+cube_quat            mean a7 0.202  frac flipped negative 0.26
+gripper_to_cube_pos  mean a7 0.300  frac flipped negative 0.02
+joint_pos            mean a7 0.262  frac flipped negative 0.12
+joint_pos_cos        mean a7 0.274  frac flipped negative 0.12
+joint_pos_sin        mean a7 0.285  frac flipped negative 0.09
+joint_vel            mean a7 -0.039  frac flipped negative 0.61
+joint_acc            mean a7 0.331  frac flipped negative 0.12
+eef_pos              mean a7 0.302  frac flipped negative 0.04
+eef_quat             mean a7 0.189  frac flipped negative 0.32
+eef_quat_site        mean a7 0.240  frac flipped negative 0.18
+gripper_qpos         mean a7 0.304  frac flipped negative 0.00
+gripper_qvel         mean a7 0.226  frac flipped negative 0.18
+
+```

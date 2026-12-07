@@ -1,0 +1,16 @@
+OUTPUT of code run 89 of at most 150:
+```
+outward radial of handle1 at yaw>=40 (world xy): 1.0 | at yaw ~0: [-0.003  0.996]
+yaw bins: [(-61, -40), (-40, -20), (-20, 0), (0, 20), (20, 40), (40, 61)]  entries r0/r1 clean
+best_2                       TARGET r0 0.86 r1 0.75 both 0.65 | 0.94/1.00 0.75/0.69 0.89/1.00 0.86/1.00 0.72/0.72 1.00/0.06
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-87>", line 25, in <module>
+    perp50 = np.array([-u50[1], u50[0]])
+                        ~~~^^^
+IndexError: invalid index to scalar variable.
+
+```

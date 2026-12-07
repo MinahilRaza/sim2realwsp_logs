@@ -1,0 +1,12 @@
+OUTPUT of code run 58 of at most 150:
+```
+TRAIN robot 0 at grasp: site x-axis mean [0.44 0.1  0.12] y-axis [ 0.04 -0.44  0.32] z-axis [ 0.17 -0.14 -0.91]
+    site-y angle vs pot radial at grasp: mean 1.9 sd 128.7 | at t=10 mean 13.4 sd 147.0
+TRAIN robot 1 at grasp: site x-axis mean [-0.43 -0.6  -0.  ] y-axis [-0.59  0.43  0.13] z-axis [-0.1   0.   -0.97]
+    site-y angle vs pot radial at grasp: mean -56.2 sd 43.2 | at t=10 mean -7.6 sd 36.3
+TARGET robot 0 at grasp: site x-axis mean [ 0.62 -0.05  0.11] y-axis [-0.09 -0.61  0.22] z-axis [ 0.16 -0.16 -0.94]
+    site-y angle vs pot radial at grasp: mean -23.3 sd 140.8 | at t=10 mean -2.2 sd 148.0
+TARGET robot 1 at grasp: site x-axis mean [-0.73 -0.41 -0.03] y-axis [-0.42  0.73  0.08] z-axis [-0.01  0.05 -0.99]
+    site-y angle vs pot radial at grasp: mean -32.4 sd 34.2 | at t=10 mean -5.2 sd 35.4
+
+```

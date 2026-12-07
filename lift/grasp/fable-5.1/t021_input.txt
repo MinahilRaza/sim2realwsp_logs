@@ -1,0 +1,23 @@
+OUTPUT of code run 20 of at most 150:
+```
+train failures: [ 8 22 37 38 57 65 84 86 89]
+ep8 ret=378 ever_lifted=True n_lift=352 final: sep=0.0195 g=[ 0.0097 -0.0099] d=0.071 eef z=0.886 cube z=0.820 a_grip_mean_last100=0.58 arm_act_absmean=0.26
+     last step with d differing >5mm from final: 467  transitions [108 460]
+ep22 ret=271 ever_lifted=True n_lift=200 final: sep=0.0010 g=[ 0.0004 -0.0006] d=0.043 eef z=0.869 cube z=0.832 a_grip_mean_last100=0.52 arm_act_absmean=0.02
+     last step with d differing >5mm from final: 319  transitions [119 319]
+ep37 ret=143 ever_lifted=True n_lift=35 final: sep=0.0140 g=[ 0.0074 -0.0067] d=0.045 eef z=0.861 cube z=0.821 a_grip_mean_last100=-0.09 arm_act_absmean=0.29
+     last step with d differing >5mm from final: 496  transitions [107 129 150 163]
+ep38 ret=400 ever_lifted=True n_lift=376 final: sep=0.0051 g=[ 0.0024 -0.0027] d=0.039 eef z=0.866 cube z=0.834 a_grip_mean_last100=0.64 arm_act_absmean=0.32
+     last step with d differing >5mm from final: 490  transitions [115 491]
+ep57 ret=135 ever_lifted=True n_lift=37 final: sep=0.0010 g=[ 0.0004 -0.0006] d=0.053 eef z=0.872 cube z=0.821 a_grip_mean_last100=1.00 arm_act_absmean=0.01
+     last step with d differing >5mm from final: 199  transitions [154 191]
+ep65 ret=182 ever_lifted=True n_lift=96 final: sep=0.0010 g=[ 0.0004 -0.0006] d=0.052 eef z=0.870 cube z=0.821 a_grip_mean_last100=1.00 arm_act_absmean=0.01
+     last step with d differing >5mm from final: 193  transitions [ 89 185]
+ep84 ret=132 ever_lifted=True n_lift=30 final: sep=0.0800 g=[ 0.0399 -0.04  ] d=0.051 eef z=0.866 cube z=0.822 a_grip_mean_last100=-0.32 arm_act_absmean=0.01
+     last step with d differing >5mm from final: 180  transitions [108 138]
+ep86 ret=193 ever_lifted=True n_lift=125 final: sep=0.0785 g=[ 0.0392 -0.0393] d=0.059 eef z=0.871 cube z=0.821 a_grip_mean_last100=0.11 arm_act_absmean=0.21
+     last step with d differing >5mm from final: 495  transitions [108 233]
+ep89 ret=279 ever_lifted=True n_lift=216 final: sep=0.0010 g=[ 0.0004 -0.0006] d=0.053 eef z=0.859 cube z=0.821 a_grip_mean_last100=1.00 arm_act_absmean=0.03
+     last step with d differing >5mm from final: 436  transitions [ 96 312]
+
+```

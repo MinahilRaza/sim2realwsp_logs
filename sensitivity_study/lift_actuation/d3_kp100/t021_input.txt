@@ -1,0 +1,17 @@
+OUTPUT of code run 20 of at most 150:
+```
+calm reach n 72 
+  |Kq_jj| calm mean [ 50.6  10.6 100.2  22.2  39.2  28.5  56.6] p90 [ 60.8  14.  115.2  27.2  49.8  33.9  69.7] 
+  ratio to the dithered Kd used in the rule [1.05 1.31 1.22 1.04 0.99 1.03 0.94] 
+  Kv_jj [ -2.5  -1.4 -10.7  -1.7  -7.9  -2.1  -4.7]
+calm hold n 96 
+  |Kq_jj| calm mean [ 71.3   8.9  97.4  33.8  69.2  43.  101.4] p90 [ 85.1  13.2 118.3  40.9  84.6  53.4 124.2] 
+  ratio to the dithered Kd used in the rule [1.48 1.1  1.19 1.58 1.74 1.56 1.68] 
+  Kv_jj [ -8.8  -0.6 -19.2  -2.2 -11.5  -0.8 -10.8]
+dithered Kd used [48.1  8.1 82.  21.4 39.7 27.6 60.5]
+same times dithered hold |Kq_jj| [48.6  5.8 65.6 22.3 43.4 29.6 68.9]
+v1 calm hold weakest mode: radius med 0.950, period med 19.6 (p10 13.8 p90 55.8) 
+  joint participation mean [0.15 0.17 0.05 0.11 0.19 0.16 0.17] 
+  in the least stable 25%: [0.13 0.22 0.05 0.12 0.14 0.19 0.15]
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 21 of at most 150:
+```
+target approach               n= 1710 mean|da| arm 0.027 mean da7 +0.060 cmd eef dx change -1.35 mm
+target grasp                  n=  667 mean|da| arm 0.041 mean da7 +0.088 cmd eef dx change -3.00 mm
+target lifted                 n= 6515 mean|da| arm 0.046 mean da7 +0.050 cmd eef dx change -2.73 mm
+target post-drop/not lifted   n= 1108 mean|da| arm 0.036 mean da7 +0.070 cmd eef dx change -2.98 mm
+train  approach               n= 8744 mean|da| arm 0.030 mean da7 +0.074
+train  grasp                  n= 1668 mean|da| arm 0.043 mean da7 +0.089
+train  lifted                 n=37207 mean|da| arm 0.046 mean da7 +0.046
+train  post                   n= 2381 mean|da| arm 0.039 mean da7 +0.056
+train offsets >+0.0136 (would pass +2cm): 0 /100; max train offset 0.0134
+fraction of shifted train offsets in |off|>0.02: 0.01  original: 0.07
+
+```

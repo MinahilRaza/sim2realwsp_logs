@@ -1,0 +1,7 @@
+OUTPUT of code run 53 of at most 150:
+```
+target gripper model: s=0.0590 beta=0.000 gamma=0.246  RMS=0.93 mm; max abs error per episode: median 1.4, worst 8.0  (0 s)
+train gripper model: s=0.1832 beta=0.064 gamma=0.302  RMS=1.67 mm; max abs error per episode: median 3.0, worst 22.5  (1 s)
+ratio of integrator steps train/target: 3.11
+
+```

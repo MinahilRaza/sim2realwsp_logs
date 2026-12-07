@@ -1,0 +1,7 @@
+OUTPUT of code run 78 of at most 150:
+```
+A percept      TR: mean|da| 0.007 hold dh r0 -0.1cm r1 -0.1cm || TG: mean|da| 0.083 hold dh r0 +1.0cm r1 +1.1cm
+B drive        TR: mean|da| 0.011 hold dh r0 -0.1cm r1 -0.1cm || TG: mean|da| 0.129 hold dh r0 +2.1cm r1 +2.1cm
+C A+0.75B      TR: mean|da| 0.015 hold dh r0 -0.1cm r1 -0.1cm || TG: mean|da| 0.146 hold dh r0 +2.4cm r1 +2.3cm
+
+```

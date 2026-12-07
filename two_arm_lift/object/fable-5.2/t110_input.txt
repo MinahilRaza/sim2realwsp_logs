@@ -1,0 +1,24 @@
+OUTPUT of code run 109 of at most 150:
+```
+TRAIN  r0 grasping (r1 not)           n= 9020 (grip height above handle med    +0 mm): close-cmd share orig 0.97 B 0.96 (close->open 0.01, open->close 0.00) saved 0.96 (close->open 0.01, open->close 0.00) 
+TRAIN  r1 grasping (r0 not)           n=13799 (grip height above handle med   -12 mm): close-cmd share orig 0.97 B 0.97 (close->open 0.00, open->close 0.00) saved 0.97 (close->open 0.00, open->close 0.00) 
+TRAIN  r0 NOT grasping, r1 grasping   n=13799 (grip height above handle med    +9 mm): close-cmd share orig 0.88 B 0.88 (close->open 0.00, open->close 0.00) saved 0.88 (close->open 0.00, open->close 0.00) 
+TRAIN  r1 NOT grasping, r0 grasping   n= 9020 (grip height above handle med   -12 mm): close-cmd share orig 0.83 B 0.83 (close->open 0.00, open->close 0.00) saved 0.83 (close->open 0.00, open->close 0.00) 
+TRAIN  r0 no grasp either, t15-40     n= 2231 (grip height above handle med   +21 mm): close-cmd share orig 0.31 B 0.31 (close->open 0.00, open->close 0.00) saved 0.31 (close->open 0.00, open->close 0.00) 
+TRAIN  r1 no grasp either, t15-40     n= 2231 (grip height above handle med   +18 mm): close-cmd share orig 0.34 B 0.34 (close->open 0.00, open->close 0.00) saved 0.34 (close->open 0.00, open->close 0.00) 
+TRAIN  r0 no grasp either, t>40       n= 3499 (grip height above handle med    +0 mm): close-cmd share orig 0.86 B 0.82 (close->open 0.04, open->close 0.00) saved 0.82 (close->open 0.04, open->close 0.00) 
+TRAIN  r1 no grasp either, t>40       n= 3499 (grip height above handle med    -7 mm): close-cmd share orig 0.77 B 0.77 (close->open 0.00, open->close 0.00) saved 0.77 (close->open 0.00, open->close 0.00) 
+TRAIN  r0 both grasped                n=19951 (grip height above handle med    +4 mm): close-cmd share orig 1.00 B 1.00 (close->open 0.00, open->close 0.00) saved 1.00 (close->open 0.00, open->close 0.00) 
+TRAIN  r1 both grasped                n=19951 (grip height above handle med   -14 mm): close-cmd share orig 0.96 B 0.96 (close->open 0.00, open->close 0.00) saved 0.96 (close->open 0.00, open->close 0.00) 
+TARGET r0 grasping (r1 not)           n=  593 (grip height above handle med    -4 mm): close-cmd share orig 1.00 B 1.00 (close->open 0.00, open->close 0.00) saved 1.00 (close->open 0.00, open->close 0.00) 
+TARGET r1 grasping (r0 not)           n= 3478 (grip height above handle med   -11 mm): close-cmd share orig 0.92 B 0.98 (close->open 0.00, open->close 0.06) saved 0.98 (close->open 0.00, open->close 0.06) 
+TARGET r0 NOT grasping, r1 grasping   n= 3478 (grip height above handle med   +12 mm): close-cmd share orig 0.65 B 0.76 (close->open 0.00, open->close 0.12) saved 0.76 (close->open 0.00, open->close 0.12) 
+TARGET r1 NOT grasping, r0 grasping   n=  593 (grip height above handle med    -7 mm): close-cmd share orig 0.95 B 0.99 (close->open 0.00, open->close 0.04) saved 0.99 (close->open 0.00, open->close 0.04) 
+TARGET r0 no grasp either, t15-40     n=  412 (grip height above handle med   +19 mm): close-cmd share orig 0.11 B 0.20 (close->open 0.00, open->close 0.09) saved 0.20 (close->open 0.00, open->close 0.09) 
+TARGET r1 no grasp either, t15-40     n=  412 (grip height above handle med   +18 mm): close-cmd share orig 0.30 B 0.51 (close->open 0.01, open->close 0.21) saved 0.51 (close->open 0.01, open->close 0.21) 
+TARGET r0 no grasp either, t>40       n= 3233 (grip height above handle med   +17 mm): close-cmd share orig 0.33 B 0.40 (close->open 0.00, open->close 0.07) saved 0.40 (close->open 0.00, open->close 0.07) 
+TARGET r1 no grasp either, t>40       n= 3233 (grip height above handle med   +18 mm): close-cmd share orig 0.24 B 0.35 (close->open 0.00, open->close 0.11) saved 0.35 (close->open 0.00, open->close 0.11) 
+TARGET r0 both grasped                n= 1984 (grip height above handle med    -5 mm): close-cmd share orig 1.00 B 1.00 (close->open 0.00, open->close 0.00) saved 1.00 (close->open 0.00, open->close 0.00) 
+TARGET r1 both grasped                n= 1984 (grip height above handle med   -17 mm): close-cmd share orig 0.93 B 0.96 (close->open 0.00, open->close 0.04) saved 0.96 (close->open 0.00, open->close 0.04) 
+
+```

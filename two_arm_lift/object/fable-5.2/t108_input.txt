@@ -1,0 +1,13 @@
+OUTPUT of code run 107 of at most 150:
+```
+wrapper check (fixed mode vs saved weights) max action diff: 1.942890293094024e-15
+saved edit (fixed 1.97)  TARGET r0 0.830 r1 0.772 both 0.620 (r1 touch step 27, not down 0.000) r1 by yaw: 0.92 0.85 1.00 1.00 0.64 0.13
+                         TRAIN  r0 0.767 r1 0.905 both 0.682 (r1 touch step 34, not down 0.000) r1 by yaw: 0.95 0.91 0.99 0.93 0.99 0.60
+fixed 3.0                TARGET r0 0.812 r1 0.827 both 0.648 (r1 touch step 42, not down 0.000) r1 by yaw: 0.97 0.95 1.00 1.00 0.87 0.04
+                         TRAIN  r0 0.765 r1 0.682 both 0.538 (r1 touch step 50, not down 0.000) r1 by yaw: 0.97 0.61 0.66 0.83 0.71 0.24
+IDEAL drive-matched      TARGET r0 0.793 r1 0.775 both 0.582 (r1 touch step 30, not down 0.000) r1 by yaw: 0.96 0.83 1.00 1.00 0.65 0.13
+                         TRAIN  r0 0.763 r1 0.723 both 0.598 (r1 touch step 46, not down 0.000) r1 by yaw: 0.98 0.83 0.87 0.80 0.59 0.21
+IDEAL matched + rise     TARGET r0 0.818 r1 0.795 both 0.627 (r1 touch step 36, not down 0.000) r1 by yaw: 0.91 0.94 1.00 0.99 0.72 0.11
+                         TRAIN  r0 0.738 r1 0.575 both 0.520 (r1 touch step 56, not down 0.000) r1 by yaw: 0.95 0.81 0.67 0.60 0.17 0.24
+
+```

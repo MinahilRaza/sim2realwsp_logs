@@ -1,0 +1,12 @@
+OUTPUT of code run 56 of at most 150:
+```
+edited: ['W2', 'b2']
+max |loaded - Wg2|: 0.0 | changed W2 entries: [[7, 31], [7, 202]] | b2 delta: [0.    0.    0.    0.    0.    0.    0.    0.261 0.    0.    0.    0.    0.    0.    0.    0.   ]
+losed on nothing (target) 27.5% -> 7.7%.
+- F1g (gated anticipation, CURRENT BEST, saved in /work/edited and /work/best_1): offset = 0.5*(z - m_c)/(m_o - m_c), z = mean(h1[202], h1[31]) (policy's own
+  'not-yet-grasped' phase units, corr -0.68/-0.66 with gap), m_o = median z near handle pre-onset (-0.894), m_c = median z while holding (0.976).
+  Implemented: W2[7,202] += -0.134, W2[7,31] += -0.134 (gain -0.267/2 each), b2[7] += 0.267*0.976.
+  Effect: offset +0.50 near handle open, 0.00 hold, ~0 closed-on-nothing; closed@lift 92%, late 4%, early 15%, retry opens 23% (orig 27.5%), hold opens ~0.
+
+
+```

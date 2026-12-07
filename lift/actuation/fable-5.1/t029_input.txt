@@ -1,0 +1,28 @@
+OUTPUT of code run 28 of at most 150:
+```
+target hold K_j=da_j/dq_j (per rad), median/90pct:
+   joint 0: median   -56.7  p90    68.3  -> loop gain/step 0.376
+   joint 1: median    -5.1  p90     6.2  -> loop gain/step 0.034
+   joint 2: median   -66.7  p90    77.8  -> loop gain/step 0.428
+   joint 3: median    -2.2  p90     2.8  -> loop gain/step 0.015
+   joint 4: median   -42.7  p90    53.2  -> loop gain/step 0.293
+   joint 5: median   -15.3  p90    19.7  -> loop gain/step 0.108
+   joint 6: median   -76.9  p90    89.6  -> loop gain/step 0.493
+target descent K_j=da_j/dq_j (per rad), median/90pct:
+   joint 0: median   -30.7  p90    36.3  -> loop gain/step 0.200
+   joint 1: median    -1.9  p90     3.7  -> loop gain/step 0.020
+   joint 2: median   -33.1  p90    40.6  -> loop gain/step 0.223
+   joint 3: median    -1.1  p90     1.7  -> loop gain/step 0.009
+   joint 4: median   -23.8  p90    31.3  -> loop gain/step 0.172
+   joint 5: median   -11.8  p90    13.6  -> loop gain/step 0.075
+   joint 6: median   -47.8  p90    57.4  -> loop gain/step 0.316
+train hold K_j=da_j/dq_j (per rad), median/90pct:
+   joint 0: median   -46.6  p90    54.3  -> loop gain/step 0.299
+   joint 1: median    -4.3  p90     5.1  -> loop gain/step 0.028
+   joint 2: median   -55.4  p90    67.9  -> loop gain/step 0.373
+   joint 3: median    -1.8  p90     2.2  -> loop gain/step 0.012
+   joint 4: median   -36.6  p90    45.4  -> loop gain/step 0.250
+   joint 5: median   -13.1  p90    15.9  -> loop gain/step 0.087
+   joint 6: median   -68.0  p90    80.1  -> loop gain/step 0.441
+
+```

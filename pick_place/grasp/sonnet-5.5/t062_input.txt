@@ -1,0 +1,10 @@
+OUTPUT of code run 61 of at most 150:
+```
+TRAIN orig model-predicted disp t0->contact: mean [-1.1 -1.3 -0.7] |.| median 1.6 n 54
+TARGET orig: disp t0->t0+14 mean [-0.8  0.5 -0.5] |.| median 3.7  +y>2cm in 7/17  |xy|>3cm in 7
+TARGET k1.5: disp t0->t0+14 mean [-1.8 -0.8 -0.8] |.| median 3.7  +y>2cm in 5/17  |xy|>3cm in 10
+TARGET k2.0: disp t0->t0+14 mean [-2.5 -1.7 -1.1] |.| median 4.3  +y>2cm in 2/17  |xy|>3cm in 13
+TARGET k2.5: disp t0->t0+14 mean [-2.8 -2.1 -1.3] |.| median 4.6  +y>2cm in 0/17  |xy|>3cm in 15
+TARGET k3.0: disp t0->t0+14 mean [-3.  -2.3 -1.5] |.| median 4.5  +y>2cm in 0/17  |xy|>3cm in 14
+
+```

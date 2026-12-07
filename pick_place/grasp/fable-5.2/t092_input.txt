@@ -1,0 +1,13 @@
+OUTPUT of code run 91 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-40>", line 9, in <module>
+    etr = int(np.where(trD['seed'] == s_)[0][0]); tg_tr = int(trD['phase_first_step'][etr, 1]); trv_tr = ls_all.get((True, s_), None)
+                                                              ~~~^^^^^^^^^^^^^^^^^^^^
+KeyError: 'phase_first_step'
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 59 of at most 150:
+```
+173 sep 1.85 start-bin mean/std -0.341 0.563  out-of-bin mean/std 0.944 0.131  start-bin min/max -1.0 0.999  out min/max -0.997 1.0
+28 sep 1.83 start-bin mean/std -0.447 0.646  out-of-bin mean/std 0.969 0.128  start-bin min/max -1.0 1.0  out min/max -0.961 1.0
+126 sep 1.82 start-bin mean/std 0.537 0.612  out-of-bin mean/std -0.881 0.168  start-bin min/max -1.0 1.0  out min/max -1.0 0.765
+217 sep 1.79 start-bin mean/std -0.388 0.686  out-of-bin mean/std 0.967 0.069  start-bin min/max -1.0 0.999  out min/max -0.796 1.0
+189 sep 1.78 start-bin mean/std -0.329 0.741  out-of-bin mean/std 0.999 0.006  start-bin min/max -1.0 0.999  out min/max 0.384 1.0
+77 sep 1.64 start-bin mean/std -0.255 0.675  out-of-bin mean/std 0.967 0.071  start-bin min/max -1.0 1.0  out min/max -0.641 1.0
+213 sep 1.62 start-bin mean/std -0.478 0.761  out-of-bin mean/std 0.952 0.12  start-bin min/max -1.0 1.0  out min/max -0.959 1.0
+106 sep 1.6 start-bin mean/std 0.268 0.768  out-of-bin mean/std -0.996 0.022  start-bin min/max -1.0 1.0  out min/max -1.0 0.131
+74 sep 1.57 start-bin mean/std 0.347 0.757  out-of-bin mean/std -0.976 0.085  start-bin min/max -1.0 1.0  out min/max -1.0 0.898
+79 sep 1.51 start-bin mean/std -0.39 0.638  out-of-bin mean/std 0.89 0.211  start-bin min/max -1.0 1.0  out min/max -0.895 0.999
+
+```

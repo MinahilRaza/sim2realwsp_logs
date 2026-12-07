@@ -1,0 +1,15 @@
+OUTPUT of code run 68 of at most 150:
+```
+pull direction [ 0.48  0.31  0.52  0.57 -0.19  0.22  0.05]
+train turn: width pct [0.05  0.061 0.075] asym>2mm 0.88  f1 med 0.034 f2 med -0.027
+train pull: width pct [0.034 0.04  0.051] asym>2mm 0.95  f1 med 0.025 f2 med -0.015
+train open: width pct [0.022 0.033 0.038] asym>2mm 1.00  f1 med 0.024 f2 med -0.007
+target turn: width pct [0.022 0.036 0.061] asym>2mm 0.01  f1 med 0.018 f2 med -0.018
+target pull: width pct [0.001 0.004 0.041] asym>2mm 0.14  f1 med 0.002 f2 med -0.003
+target open: width pct [0.011 0.024 0.036] asym>2mm 1.00  f1 med 0.022 f2 med -0.001
+train pull   pull-dir proj actual 1.538 -> fingers open 1.798 | turn-dir 1.367 -> 1.589 | mean |da| 0.167
+target pull  pull-dir proj actual 0.352 -> fingers open 1.300 | turn-dir 0.290 -> 1.016 | mean |da| 0.451
+train turn   pull-dir proj actual 1.338 -> fingers open 1.614 | turn-dir 1.505 -> 1.747 | mean |da| 0.145
+target turn  pull-dir proj actual 0.356 -> fingers open 1.085 | turn-dir 0.403 -> 1.014 | mean |da| 0.336
+
+```

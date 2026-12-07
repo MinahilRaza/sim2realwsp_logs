@@ -1,0 +1,6 @@
+OUTPUT of code run 65 of at most 150:
+```
+shapes/dtypes ok; edited tensors: ['W2', 'b0', 'b2']
+notes length 4846
+
+```

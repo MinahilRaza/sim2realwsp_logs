@@ -1,0 +1,49 @@
+OUTPUT of code run 70 of at most 150:
+```
+def carve(D, eps, qmax=1.3):
+    carved = np.zeros(len(VOX), bool)
+    for i in eps:
+        o = D['obs'][i]
+        loc = eef_local(D, i)
+        ts = np.where((np.linalg.norm(loc, axis=1) < 0.12) & (np.abs(o[:, 13]) < qmax))[0]
+        if len(ts) == 0: continue
+        Rw = handle_frames(D, i)[ts]; Re = quat_to_R_batch(o[ts, 52:56])
+        origin = o[ts, 49:52] - 0.097 * Re[:, :, 2]
+        A = np.einsum('tji,tjk->tik', Rw, Re); off = np.einsum('tji,tj->ti', Rw, origin - o[ts, 3:6])
+        for c0 in range(0, len(ts), 40):
+            sl_ = slice(c0, c0 + 40)
+            # voxel coordinates in hand frame: A^T (vox - off)
+            Ph = np.einsum('tik,tni->tnk', A[sl_], VOX[None] - off[sl_][:, None, :])
+            f1 = o[ts[sl_], 60][:, None]; f2 = o[ts[sl_], 61][:, None]
+            palm = (np.abs(Ph[..., 0]) < 0.0316 - ER) & (np.abs(Ph[..., 1]) < 0.102 - ER) & (Ph[..., 2] > 0.035) & (Ph[..., 2] < 0.066 - ER)
+            fz = (Ph[..., 2] > 0.066 - ER) & (Ph[..., 2] < 0.112 - ER) & (np.abs(Ph[..., 0]) < 0.0105 - ER)
+            fa = fz & (Ph[..., 1] > f1 + ER) & (Ph[..., 1] < f1 + 0.014 - ER)
+            fb = fz & (Ph[..., 1] < f2 - ER) & (Ph[..., 1] > f2 - 0.014 + ER)
+            carved |= (palm | fa | fb).any(axis=0)
+    return carved.reshape(GX.shape)
+
+-----
+def xsec(C, x0):
+    ix = int(np.argmin(np.abs(gx - x0)))
+    return C[ix]
+
+-----
+def first_contact(D, i):
+    q = D['obs'][i, :, 13]; dq = np.abs(np.diff(q))
+    return int(np.argmax(dq > 5e-4)) + 1
+
+-----
+def contact_report(D, i, t):
+    H = hand_pts_handle_frame(D, i, np.array([t]))
+    best = None
+    for k in H:
+        P = H[k][0]; dist = box_dist(P, LEV_LO, LEV_HI)
+        j = np.argmin(dist)
+        if best is None or dist[j] < best[1]: best = (k, dist[j], P[j])
+    return best
+
+-----
+VOX range: [-0.135 -0.027 -0.033] [0.042 0.027 0.033] | gx [-0.135 -0.132 -0.129] [0.036 0.039 0.042] 60 | gy [-0.027 -0.024 -0.021] 0.026999999999999986 19 | gz [-0.033 -0.03  -0.027] 0.032999999999999974 23
+C_tg/C_tr shapes (60, 19, 23) (60, 19, 23) dtype bool | nominal sum 6500
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of code run 72 of at most 150:
+```
+r0 TRAIN  grip pre-act p10/med/p90: far -1.62/-1.14/-0.47 (n1200) | wedge -0.87/-0.48/-0.08 (n906) | 3 steps pre-grasp  0.40/ 0.95/ 1.42 (n285) | lift  0.31/ 0.79/ 1.27 (n3311) | hold  0.50/ 0.81/ 1.26 (n13101)
+r0 TARGET grip pre-act p10/med/p90: far -1.41/-0.84/-0.15 (n240) | wedge -1.01/-0.60/ 0.18 (n1197) | 3 steps pre-grasp  0.39/ 0.88/ 1.48 (n33) | lift  0.50/ 1.01/ 1.55 (n821) | hold  0.71/ 1.06/ 1.50 (n949)
+r1 TRAIN  grip pre-act p10/med/p90: far -1.57/-1.13/-0.71 (n1200) | wedge -0.98/-0.64/-0.40 (n108) | 3 steps pre-grasp  0.38/ 0.84/ 1.25 (n288) | lift  0.32/ 0.72/ 1.11 (n3311) | hold  0.05/ 0.51/ 0.80 (n13101)
+r1 TARGET grip pre-act p10/med/p90: far -1.46/-1.00/-0.48 (n240) | wedge -1.14/-0.82/-0.57 (n1504) | 3 steps pre-grasp  0.54/ 0.91/ 1.33 (n45) | lift  0.04/ 0.67/ 1.08 (n821) | hold  0.04/ 0.55/ 0.77 (n949)
+
+```

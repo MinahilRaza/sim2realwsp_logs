@@ -1,0 +1,28 @@
+OUTPUT of code run 1 of at most 150:
+```
+['env', 'seed', 'success', 'episode_return', 'obs', 'actions', 'rewards', 'is_success', 'obs_fields']
+{'env': (), 'seed': (100,), 'success': (100,), 'episode_return': (100,), 'obs': (100, 500, 64), 'actions': (100, 500, 8), 'rewards': (100, 500), 'is_success': (100, 500), 'obs_fields': (16,)}
+{'env': (), 'seed': (20,), 'success': (20,), 'episode_return': (20,), 'obs': (20, 500, 64), 'actions': (20, 500, 8), 'rewards': (20, 500), 'is_success': (20, 500), 'obs_fields': (16,)}
+train success rate 0.94 target success rate 0.7
+train returns [358.1348 341.093  369.0349 364.8755 376.6085 378.1555 377.9305 377.3669 372.1958  79.0631 363.4493 120.7495 374.0305 372.4043 371.0601 376.0374 363.4039
+ 350.4866 373.4609 367.0708]
+target returns [232.2685 329.1909 375.175  333.0302 376.522   67.1903 366.7141  70.7563 210.5987  71.08   359.3705  77.5463 103.3244 376.2423 375.9992 373.4915 188.0129
+ 366.6771 367.833   69.4676]
+target success [1 1 1 1 1 0 1 0 1 0 1 0 0 1 1 1 1 1 1 0]
+train success first 20 [1 1 1 1 1 1 1 1 1 0 1 0 1 1 1 1 1 1 1 1]
+{'door_pos': slice(0, 3, None), 'handle_pos': slice(3, 6, None), 'hinge_qpos': slice(6, 7, None), 'door_to_eef_pos': slice(7, 10, None), 'handle_to_eef_pos': slice(10, 13, None), 'handle_qpos': slice(13, 14, None), 'joint_pos': slice(14, 21, None), 'joint_pos_cos': slice(21, 28, None), 'joint_pos_sin': slice(28, 35, None), 'joint_vel': slice(35, 42, None), 'joint_acc': slice(42, 49, None), 'eef_pos': slice(49, 52, None), 'eef_quat': slice(52, 56, None), 'eef_quat_site': slice(56, 60, None), 'gripper_qpos': slice(60, 62, None), 'gripper_qvel': slice(62, 64, None)}
+dict_keys(['obs_mean', 'obs_var', 'epsilon', 'clip_obs'])
+                 file  episode  seed    label  episode_return
+0  train_rollouts.npz        0     0  success          358.13
+1  train_rollouts.npz        1     1  success          341.09
+2  train_rollouts.npz        2     2  success          369.03
+3  train_rollouts.npz        3     3  success          364.88
+4  train_rollouts.npz        4     4  success          376.61
+file                 label  
+target_rollouts.npz  success    14
+                     failure     6
+train_rollouts.npz   success    94
+                     failure     6
+Name: count, dtype: int64
+
+```

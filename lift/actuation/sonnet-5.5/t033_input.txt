@@ -1,0 +1,14 @@
+OUTPUT of code run 32 of at most 150:
+```
+yaw error (deg, mod 90) at t=0,40,80,120,160: train mean|err| [21.9, 21.7, 21.4, 18.1, 15.6] target [23.3, 23.2, 23.4, 24.1, 19.7]
+initial yaw error spread (deg, train): 25.5 range -41.6 43.7
+joint 0: corr(mean unclipped a over t=10-70, initial yaw err) +0.01   slope +0.00  mean|a| 0.10 frac |a_unc|>1.67: 0.00
+joint 1: corr(mean unclipped a over t=10-70, initial yaw err) -0.11   slope -0.05  mean|a| 2.35 frac |a_unc|>1.67: 0.99
+joint 2: corr(mean unclipped a over t=10-70, initial yaw err) +0.01   slope +0.00  mean|a| 0.09 frac |a_unc|>1.67: 0.00
+joint 3: corr(mean unclipped a over t=10-70, initial yaw err) +0.05   slope +0.02  mean|a| 1.20 frac |a_unc|>1.67: 0.10
+joint 4: corr(mean unclipped a over t=10-70, initial yaw err) -0.03   slope -0.00  mean|a| 0.16 frac |a_unc|>1.67: 0.00
+joint 5: corr(mean unclipped a over t=10-70, initial yaw err) +0.16   slope +0.02  mean|a| 0.28 frac |a_unc|>1.67: 0.00
+joint 6: corr(mean unclipped a over t=10-70, initial yaw err) -0.02   slope -0.00  mean|a| 0.10 frac |a_unc|>1.67: 0.00
+yaw error at grasp (deg): train success mean 19.5, failures mean 33.3
+
+```

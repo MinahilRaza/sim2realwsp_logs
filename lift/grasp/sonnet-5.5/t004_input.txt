@@ -1,0 +1,24 @@
+OUTPUT of code run 3 of at most 150:
+```
+0 succ tr/tg 1 1 first obs div 57 first act div 58 [('joint_acc', 0.0011), ('joint_vel', 0.0), ('joint_pos', 0.0)]
+1 succ tr/tg 1 1 first obs div 91 first act div 91 [('joint_acc', 0.1128), ('joint_vel', 0.0067), ('gripper_qvel', 0.002)]
+2 succ tr/tg 1 1 first obs div 87 first act div 87 [('joint_acc', 0.5395), ('gripper_qvel', 0.0155), ('joint_vel', 0.0028)]
+3 succ tr/tg 1 1 first obs div 37 first act div 48 [('joint_acc', 0.001), ('joint_vel', 0.0), ('joint_pos', 0.0)]
+4 succ tr/tg 1 1 first obs div 82 first act div 82 [('joint_acc', 0.032), ('joint_vel', 0.002), ('gripper_qvel', 0.0013)]
+5 succ tr/tg 1 1 first obs div 94 first act div 94 [('joint_acc', 0.0816), ('gripper_qvel', 0.0134), ('joint_vel', 0.0084)]
+6 succ tr/tg 1 0 first obs div 8 first act div 82 [('joint_acc', 0.003), ('joint_vel', 0.0001), ('gripper_qvel', 0.0001)]
+7 succ tr/tg 1 1 first obs div 40 first act div 40 [('joint_acc', 0.0013), ('joint_vel', 0.0001), ('joint_pos', 0.0)]
+8 succ tr/tg 0 1 first obs div 97 first act div 97 [('joint_acc', 0.6109), ('joint_vel', 0.0076), ('gripper_qvel', 0.0004)]
+9 succ tr/tg 1 1 first obs div 56 first act div 90 [('joint_acc', 0.001), ('joint_vel', 0.0), ('joint_pos', 0.0)]
+10 succ tr/tg 1 1 first obs div 85 first act div 85 [('joint_acc', 0.1806), ('joint_vel', 0.0126), ('gripper_qvel', 0.005)]
+11 succ tr/tg 1 1 first obs div 100 first act div 100 [('joint_acc', 0.1793), ('joint_vel', 0.0035), ('cube_quat', 0.0001)]
+12 succ tr/tg 1 1 first obs div 95 first act div 95 [('joint_acc', 0.2272), ('gripper_qvel', 0.0033), ('joint_vel', 0.0023)]
+13 succ tr/tg 1 1 first obs div 93 first act div 93 [('joint_acc', 0.5341), ('joint_vel', 0.0033), ('gripper_qvel', 0.0001)]
+14 succ tr/tg 1 1 first obs div 80 first act div 81 [('joint_acc', 0.0015), ('joint_vel', 0.0), ('joint_pos', 0.0)]
+15 succ tr/tg 1 0 first obs div 11 first act div 10 [('joint_acc', 0.0021), ('gripper_qvel', 0.0004), ('joint_vel', 0.0002)]
+16 succ tr/tg 1 0 first obs div 77 first act div 77 [('joint_acc', 0.0015), ('joint_vel', 0.0), ('joint_pos', 0.0)]
+17 succ tr/tg 1 1 first obs div 98 first act div 98 [('joint_acc', 0.0012), ('gripper_qvel', 0.0001), ('joint_vel', 0.0)]
+18 succ tr/tg 1 1 first obs div 78 first act div 78 [('joint_acc', 0.4614), ('joint_vel', 0.0212), ('cube_quat', 0.0014)]
+19 succ tr/tg 1 1 first obs div 7 first act div 51 [('joint_acc', 0.0015), ('joint_vel', 0.0), ('gripper_qvel', 0.0)]
+
+```

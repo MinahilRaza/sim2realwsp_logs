@@ -1,0 +1,35 @@
+OUTPUT of code run 34 of at most 150:
+```
+TARGET ep13
+ t214 milk xyz [0.214 0.045 1.04 ] over 0 open   45 G1 spd  8.7 a7 rec +1.00 | A +1.00 | vel|0.27
+ t216 milk xyz [0.207 0.061 1.042] over 0 open   45 G1 spd  8.7 a7 rec +1.00 | A +1.00 | vel|0.27
+ t218 milk xyz [0.2   0.078 1.042] over 0 open   45 G1 spd  8.8 a7 rec +1.00 | A +1.00 | vel|0.27
+ t220 milk xyz [0.191 0.094 1.042] over 0 open   45 G1 spd  8.7 a7 rec +0.89 | A +0.98 | vel|0.27
+ t222 milk xyz [0.183 0.11  1.04 ] over 0 open   45 G1 spd  8.8 a7 rec +0.59 | A +0.72 | vel|0.26
+ t224 milk xyz [0.173 0.125 1.038] over 0 open   45 G1 spd  8.8 a7 rec +0.16 | A +0.24 | vel|0.26
+ t226 milk xyz [0.163 0.14  1.034] over 0 open   45 G1 spd  8.8 a7 rec -0.15 | A -0.16 | vel|0.25
+ t228 milk xyz [0.153 0.155 1.031] over 0 open   45 G1 spd  8.8 a7 rec -1.00 | A -1.00 | vel|0.25
+ t230 milk xyz [0.143 0.171 1.027] over 0 open   45 G0 spd  8.8 a7 rec -1.00 | A -1.00 | vel|0.25
+ t232 milk xyz [0.134 0.183 1.023] over 0 open   46 G0 spd  7.2 a7 rec -1.00 | A -1.00 | vel|0.20
+ t234 milk xyz [0.125 0.194 1.009] over 0 open   49 G0 spd  5.4 a7 rec -1.00 | A -1.00 | vel|0.19
+ t236 milk xyz [0.122 0.208 0.959] over 0 open   60 G0 spd  5.1 a7 rec +0.10 | A -0.04 | vel|0.21
+ t238 milk xyz [0.139 0.219 0.957] over 0 open   72 G0 spd  5.5 a7 rec +0.57 | A +0.57 | vel|0.17
+ t240 milk xyz [0.168 0.221 0.928] over 0 open   70 G0 spd  7.5 a7 rec -0.47 | A -0.26 | vel|0.21
+ t242 milk xyz [0.202 0.22  0.833] over 0 open   65 G0 spd  8.6 a7 rec -0.97 | A -0.82 | vel|0.18
+TARGET ep9
+ t121 milk xyz [ 0.122 -0.217  0.882] over 0 open   31 G0 spd  0.4 a7 rec +1.00 | A +0.88 | vel|0.10
+ t124 milk xyz [ 0.123 -0.217  0.882] over 0 open   31 G1 spd  0.4 a7 rec +1.00 | A +1.00 | vel|0.07
+ t127 milk xyz [ 0.123 -0.218  0.885] over 0 open   30 G1 spd  1.5 a7 rec +1.00 | A +1.00 | vel|0.17
+ t130 milk xyz [ 0.126 -0.218  0.889] over 0 open   26 G0 spd  1.4 a7 rec +1.00 | A +1.00 | vel|0.21
+ t133 milk xyz [ 0.132 -0.218  0.884] over 0 open    7 G0 spd  2.7 a7 rec +0.96 | A +1.00 | vel|0.22
+ t136 milk xyz [ 0.127 -0.216  0.883] over 0 open    3 G0 spd  4.6 a7 rec +0.38 | A +1.00 | vel|0.22
+ t139 milk xyz [ 0.118 -0.218  0.882] over 0 open    2 G0 spd  4.3 a7 rec +0.89 | A +1.00 | vel|0.17
+ t142 milk xyz [ 0.12  -0.218  0.881] over 0 open    2 G0 spd  2.5 a7 rec -0.23 | A +0.80 | vel|0.15
+ t145 milk xyz [ 0.121 -0.218  0.881] over 0 open    3 G0 spd  2.9 a7 rec +0.36 | A +1.00 | vel|0.15
+ t148 milk xyz [ 0.121 -0.218  0.881] over 0 open   14 G0 spd  2.4 a7 rec +0.39 | A +0.52 | vel|0.10
+ t151 milk xyz [ 0.121 -0.218  0.881] over 0 open   12 G0 spd  2.0 a7 rec -0.40 | A -0.45 | vel|0.15
+ t154 milk xyz [ 0.121 -0.22   0.882] over 0 open   21 G0 spd  3.5 a7 rec -1.00 | A -1.00 | vel|0.17
+ t157 milk xyz [ 0.124 -0.226  0.883] over 0 open   43 G0 spd  3.5 a7 rec -1.00 | A -1.00 | vel|0.20
+ t160 milk xyz [ 0.122 -0.222  0.882] over 0 open   66 G0 spd  2.0 a7 rec +0.10 | A -0.81 | vel|0.24
+
+```

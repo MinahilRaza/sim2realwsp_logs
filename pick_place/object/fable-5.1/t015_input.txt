@@ -1,0 +1,18 @@
+OUTPUT of code run 14 of at most 150:
+```
+approach samples 2216
+baseline approach cmd dz pct 10/50/90 (mm): [-9.6009 -3.0434  2.5707]
+mean plunge joint delta over 6 steps: [ 0.0128  0.044  -0.0116  0.0411  0.0359 -0.0037  0.0398]
+perceive +1cm: pinv dir: dz delta pct [-6.0571  0.1855  6.1684], dxy |delta| mean 3.20 | plunge dir: dz delta pct [-5.9601  0.0202  6.5459], dxy |delta| 3.66
+perceive +2cm: pinv dir: dz delta pct [-6.0774  0.3509  6.4161], dxy |delta| mean 3.62 | plunge dir: dz delta pct [-5.7817  0.2904  6.5204], dxy |delta| 4.61
+perceive +3cm: pinv dir: dz delta pct [-5.5669  0.6222  6.7672], dxy |delta| mean 4.01 | plunge dir: dz delta pct [-5.6632  0.2707  6.7797], dxy |delta| 5.46
+per joint +0.05 rad (pos+cos+sin consistent) -> mean delta dz (mm), delta a7:
+  j1: dz -0.06 (|.| 0.20), a7 +0.000;  J_z (m/rad) mean +0.005
+  j2: dz -0.52 (|.| 2.76), a7 -0.013;  J_z (m/rad) mean -0.617
+  j3: dz -0.24 (|.| 1.69), a7 +0.010;  J_z (m/rad) mean -0.006
+  j4: dz +0.38 (|.| 2.38), a7 -0.014;  J_z (m/rad) mean +0.379
+  j5: dz +0.01 (|.| 0.23), a7 +0.007;  J_z (m/rad) mean +0.018
+  j6: dz +0.40 (|.| 0.86), a7 -0.008;  J_z (m/rad) mean +0.180
+  j7: dz -0.01 (|.| 0.15), a7 -0.007;  J_z (m/rad) mean +0.005
+
+```

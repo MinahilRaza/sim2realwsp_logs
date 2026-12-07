@@ -1,0 +1,13 @@
+OUTPUT of code run 39 of at most 150:
+```
+train f*=-0.02: closed&gate-on frac | grasped 0.011 lifted 0.000 carry 0.000 place 0.999 not-grasped 0.454
+train f*=-0.015: closed&gate-on frac | grasped 0.004 lifted 0.000 carry 0.000 place 0.999 not-grasped 0.402
+train f*=-0.01: closed&gate-on frac | grasped 0.001 lifted 0.000 carry 0.000 place 0.999 not-grasped 0.360
+target f*=-0.02: closed&gate-on frac | grasped 0.012 lifted 0.000 carry 0.000 place 1.000 not-grasped 0.596
+target f*=-0.015: closed&gate-on frac | grasped 0.007 lifted 0.000 carry 0.000 place 1.000 not-grasped 0.550
+target f*=-0.01: closed&gate-on frac | grasped 0.006 lifted 0.000 carry 0.000 place 1.000 not-grasped 0.475
+train f at commit pct10/50/90 [-0.0309 -0.0238 -0.0101]  f at first grasp pct10/50/90 [-0.0457 -0.0272 -0.0206]
+tg succ f at commit pct10/50/90 [-0.0319 -0.0278  0.0007]  f at first grasp pct10/50/90 [-0.0409 -0.0321 -0.0243]
+tg fail f at commit pct10/50/90 [-0.0019  0.0231  0.0458]  f at first grasp pct10/50/90 [-0.0504 -0.0226 -0.0066]
+
+```

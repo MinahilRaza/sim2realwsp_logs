@@ -1,0 +1,13 @@
+OUTPUT of code run 21 of at most 150:
+```
+fraction of training obs with some normalised input clipped at 10: 0.0025  which fields: [np.int64(25), np.int64(43), np.int64(45), np.int64(46), np.int64(47), np.int64(48), np.int64(63)]
+max gripper diff among non-clipped obs: 0.0
+gripper flips by phase: {'approach': (np.float64(0.0386), 13037), 'grasped_low': (np.float64(0.0019), 2611), 'lift/carry': (np.float64(0.0172), 2494), 'after_place': (np.float64(0.0011), 31858)}
+flips to OPEN while lifting/carrying: 43 of 2494
+arm sign disagreement by phase: {'approach': np.float64(0.041), 'grasped_low': np.float64(0.028), 'lift/carry': np.float64(0.026), 'after_place': np.float64(0.039)}
+true ratio 0.3: gripper flips 0.047, flips-to-open in carry 4, arm sign agreement 0.912
+true ratio 0.42: gripper flips 0.000, flips-to-open in carry 0, arm sign agreement 1.000
+true ratio 0.6: gripper flips 0.012, flips-to-open in carry 0, arm sign agreement 0.952
+true ratio 1.0: gripper flips 0.032, flips-to-open in carry 3, arm sign agreement 0.918
+
+```

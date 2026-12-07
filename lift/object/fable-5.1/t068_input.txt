@@ -1,0 +1,16 @@
+OUTPUT of code run 67 of at most 150:
+```
+linearised absolute-y pull: descent total -0.0218 (measured -0.018) | hover total -0.0289 (measured ~ -0.019)
+corr of per-unit contributions descent vs hover: 0.91
+top descent-pull units:  [ 26 197 122 205  50 243  66 219  63  88 146 112] [-0.0013 -0.0012 -0.0008 -0.0008 -0.0008 -0.0007 -0.0006 -0.0006 -0.0006
+ -0.0006 -0.0005 -0.0005]  hover contrib: [-0.0012 -0.0022 -0.0006 -0.001  -0.0009 -0.0007 -0.0007 -0.0008 -0.0006
+ -0.0004 -0.0007 -0.0004]
+top hover-anchor units: [197  26 205  50 214 219  66  39 146 242 243  71] [-0.0022 -0.0012 -0.001  -0.0009 -0.0009 -0.0008 -0.0007 -0.0007 -0.0007
+ -0.0007 -0.0007 -0.0006]  descent contrib: [-0.0012 -0.0013 -0.0008 -0.0008 -0.0004 -0.0006 -0.0006 -0.0005 -0.0005
+ -0.0004 -0.0007 -0.0005]
+units for 80% of descent pull: 35 ; of hover anchor: 43
+units cd<-0.0004 & ch>-0.0002: n=0, descent sum 0.0000, hover sum 0.0000
+units cd<-0.0002 & ch>-0.0001: n=2, descent sum -0.0004, hover sum -0.0001
+positive (anti-pull) units: descent sum 0.0054 hover sum 0.0050
+
+```

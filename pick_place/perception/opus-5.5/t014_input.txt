@@ -1,0 +1,12 @@
+OUTPUT of code run 13 of at most 150:
+```
+policy reproduces recorded train actions: 2.9802265766321057e-08
+reproduces target actions: 2.9800581002881188e-08
+bias both       pre arm 0.095 grip 0.070 | hold arm 0.048 grip 0.013 | post arm 0.064 grip 0.010
+bias pos only   pre arm 0.012 grip 0.014 | hold arm 0.006 grip 0.002 | post arm 0.007 grip 0.002
+bias m2e only   pre arm 0.086 grip 0.059 | hold arm 0.045 grip 0.013 | post arm 0.057 grip 0.010
+noise only      pre arm 0.017 grip 0.020 | hold arm 0.009 grip 0.005 | post arm 0.012 grip 0.004
+bias+noise      pre arm 0.096 grip 0.071 | hold arm 0.049 grip 0.014 | post arm 0.065 grip 0.011
+mean |a| clean pre arm 0.785
+
+```

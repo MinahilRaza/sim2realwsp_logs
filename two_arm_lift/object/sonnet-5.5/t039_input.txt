@@ -1,0 +1,16 @@
+OUTPUT of code run 38 of at most 150:
+```
+stall         False  True 
+env    pred               
+target False     12      0
+       True       8     20
+train  False    124      2
+       True      38     36
+          200   201    202   203   204    205   206    207    208   209    210    211   212    213   214    215   216    217   218    219   220   221    222   223    224    225    226    227   228    229   230    231   232   233   234    235   236   237    238    239
+e           0     0      1     1     2      2     3      3      4     4      5      5     6      6     7      7     8      8     9      9    10    10     11    11     12     12     13     13    14     14    15     15    16    16    17     17    18    18     19     19
+r           0     1      0     1     0      1     0      1      0     1      0      1     0      1     0      1     0      1     0      1     0     1      0     1      0      1      0      1     0      1     0      1     0     1     0      1     0     1      0      1
+t_land     16     7     12    10    11     -1    15     22     39    20     20     -1    16     11    12     12     6     -1    15     16    17    24     -1     5     -1     -1     -1     11    20     -1    11     -1     6    11    15     -1    23    10     -1     -1
+stall    True  True  False  True  True  False  True  False  False  True  False  False  True  False  True  False  True  False  True  False  True  True  False  True  False  False  False  False  True  False  True  False  True  True  True  False  True  True  False  False
+t_stall    26    10    999    17    26    999    54    999     39    33    999    999    24    999    18    999    10    999    17    999    25    31    999     8    999    999    999    999   184    999    30    999    11    23    22    999    30    36    999    999
+
+```

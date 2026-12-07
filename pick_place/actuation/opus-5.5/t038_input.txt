@@ -1,0 +1,10 @@
+OUTPUT of code run 37 of at most 150:
+```
+recorded TRAIN: open<60: 2 median open 77.8 median step 61.0
+recorded TARGET: open<60: 8 median open 75.4 median step 95.5
+probe orig TRAIN plant  {'arrived': 20, 'med_step': 65.0, 'open_med': 71.15354297837253, 'open_lt60': 3, 'minopen10_lt55': 2, 'lat_med': 1.878428339958191}
+probe orig TARGET plant {'arrived': 20, 'med_step': 89.5, 'open_med': 65.92439452596636, 'open_lt60': 9, 'minopen10_lt55': 12, 'lat_med': 3.1058857440948486}
+per-episode probe target opening at arrival: [69. 74. 66. 80. 80. 80. 36. 45. 80. 39. 45. 43. 69. 30. 36. 36. 43. 74. 80. 65.]
+per-episode probe train  opening at arrival: [80. 80. 70. 80. 80. 71. 64. 74. 80. 65. 70. 72. 54. 71. 56. 59. 68. 71. 80. 66.]
+
+```

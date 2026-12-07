@@ -1,0 +1,23 @@
+OUTPUT of code run 36 of at most 150:
+```
+x8 mean 0.822 ; total sum over all units for m-1=1: d cmd_y 20.09 mm/step, d a_grip 0.109, d cmd_z 0.11
+top 12 units by |lateral contribution|: unit, w8, contrib_y, contrib_grip, contrib_z
+122 0.325 1.142 -0.0020 0.008
+197 -0.287 0.806 0.0081 -0.015
+218 0.317 0.665 -0.0098 0.112
+31 -0.273 0.575 0.0060 0.039
+146 -0.267 0.569 0.0016 0.027
+26 0.162 0.518 0.0013 -0.012
+242 0.271 0.517 -0.0009 0.076
+118 0.212 0.515 -0.0011 0.061
+10 -0.285 0.515 0.0020 0.018
+16 -0.246 0.457 -0.0022 -0.005
+63 -0.215 0.434 0.0046 -0.017
+147 0.219 0.406 0.0010 0.008
+ratio<0.05: n units 119, sum d cmd_y 21.96, sum d a_grip 0.103, sum d cmd_z 0.22
+ratio<0.10: n units 124, sum d cmd_y 22.15, sum d a_grip 0.106, sum d cmd_z 0.27
+ratio<0.20: n units 125, sum d cmd_y 22.19, sum d a_grip 0.102, sum d cmd_z 0.27
+ratio<0.30: n units 125, sum d cmd_y 22.19, sum d a_grip 0.102, sum d cmd_z 0.27
+ratio<0.50: n units 125, sum d cmd_y 22.19, sum d a_grip 0.102, sum d cmd_z 0.27
+
+```

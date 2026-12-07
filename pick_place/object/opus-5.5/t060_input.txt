@@ -1,0 +1,10 @@
+OUTPUT of code run 59 of at most 150:
+```
+site rel rot mean
+ [[-0.  1. -0.]
+ [-1. -0. -0.]
+ [-0.  0.  1.]]  std 0.0
+milk_to_eef_quat formula err median/p99 0.00049 0.0078
+obs milk_to_eef_quat w>=0 frac 1.0  milk_quat w>=0 0.42754  eef_quat w>=0 0.14978
+
+```

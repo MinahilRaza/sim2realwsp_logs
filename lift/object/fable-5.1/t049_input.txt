@@ -1,0 +1,11 @@
+OUTPUT of code run 48 of at most 150:
+```
+home eef y mean -0.0004 sd 0.0133 | zero-offset cube y c* -0.0136 | cube y mean 0.0011
+home eef x mean -0.1033 sd 0.0136 | off_p = 0.0042 + 0.524*(cx-0.0009) -> zero at cx -0.0071
+original                     | train: valid 300/300 settle g2c_y mean +0.0059 sd 0.0075 max|.| 0.0207 slope 0.394 | target: valid 60/60 settle g2c_y mean +0.0055 sd 0.0082 max|.| 0.0166 slope 0.393
+base A+B+D                   | train: valid 300/300 settle g2c_y mean +0.0051 sd 0.0074 max|.| 0.0196 slope 0.388 | target: valid 60/60 settle g2c_y mean +0.0048 sd 0.0080 max|.| 0.0157 slope 0.383
+eef_y compress f=0.5         | train: valid 300/300 settle g2c_y mean +0.0055 sd 0.0066 max|.| 0.0186 slope 0.324 | target: valid 60/60 settle g2c_y mean +0.0053 sd 0.0075 max|.| 0.0168 slope 0.318
+eef_y compress f=0.3         | train: valid 300/300 settle g2c_y mean +0.0056 sd 0.0063 max|.| 0.0181 slope 0.294 | target: valid 60/60 settle g2c_y mean +0.0055 sd 0.0073 max|.| 0.0177 slope 0.289
+eef_y compress f=0.0         | train: valid 300/300 settle g2c_y mean +0.0059 sd 0.0059 max|.| 0.0188 slope 0.245 | target: valid 60/60 settle g2c_y mean +0.0059 sd 0.0071 max|.| 0.0193 slope 0.239
+
+```

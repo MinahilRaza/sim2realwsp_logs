@@ -1,0 +1,18 @@
+OUTPUT of code run 11 of at most 150:
+```
+train hover mean action [-0.    -0.026 -0.001  0.01   0.     0.012 -0.   ]
+target hover mean action [ 0.    -0.119 -0.007  0.057 -0.001  0.059  0.002]
+ratio (target/train) on joints 1,3: [4.59 5.7 ]
+train corr(eefz, a1)=-0.19  mean a1=-0.026  mean a3=0.010
+target corr(eefz, a1)=-0.29  mean a1=-0.119  mean a3=0.057
+--- sweep gripper_qpos (symmetric q, opening=2q) on hover obs ---
+q=0.0400 opening=0.000 | target-obs vz=0.00009 a7=+0.52 | train-obs vz=-0.00049 a7=+0.63
+q=0.0350 opening=0.010 | target-obs vz=0.00030 a7=+0.51 | train-obs vz=-0.00033 a7=+0.62
+q=0.0300 opening=0.020 | target-obs vz=0.00049 a7=+0.49 | train-obs vz=-0.00016 a7=+0.61
+q=0.0250 opening=0.030 | target-obs vz=0.00066 a7=+0.45 | train-obs vz=-0.00000 a7=+0.58
+q=0.0205 opening=0.039 | target-obs vz=0.00077 a7=+0.41 | train-obs vz=0.00012 a7=+0.55
+q=0.0150 opening=0.050 | target-obs vz=0.00088 a7=+0.36 | train-obs vz=0.00026 a7=+0.50
+q=0.0100 opening=0.060 | target-obs vz=0.00096 a7=+0.32 | train-obs vz=0.00038 a7=+0.47
+q=0.0000 opening=0.080 | target-obs vz=0.00105 a7=+0.25 | train-obs vz=0.00058 a7=+0.41
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 18 of at most 150:
+```
+train turn ref [ 0.81  0.94  0.66  0.8  -0.11  0.45  0.13]
+original                     TGturn [ 0.47  0.66  0.16  0.31 -0.06  0.39  0.  ] L1 to train 1.84 | TG|a|pull 0.33 | dTR reach 0.000 push 0.000
+handle_qpos x0.7             TGturn [ 0.46  0.63  0.14  0.29 -0.05  0.37  0.  ] L1 to train 1.95 | TG|a|pull 0.33 | dTR reach 0.013 push 0.017
+handle_qpos x1.3             TGturn [ 0.48  0.69  0.17  0.32 -0.07  0.42 -0.  ] L1 to train 1.75 | TG|a|pull 0.33 | dTR reach 0.013 push 0.017
+fingers read more open       TGturn [ 0.58  0.58  0.4   0.93 -0.25  0.67  0.14] L1 to train 1.37 | TG|a|pull 0.43 | dTR reach 0.144 push 0.133
+finger60 only                TGturn [ 0.52  0.72  0.24  0.39 -0.15  0.5   0.2 ] L1 to train 1.51 | TG|a|pull 0.35 | dTR reach 0.059 push 0.064
+h2e read nearer              TGturn [ 0.54  0.74  0.19  0.39 -0.09  0.42 -0.03] L1 to train 1.55 | TG|a|pull 0.34 | dTR reach 0.025 push 0.025
+h2e + fingers                TGturn [ 0.64  0.66  0.43  0.96 -0.27  0.69  0.11] L1 to train 1.26 | TG|a|pull 0.45 | dTR reach 0.140 push 0.133
+arm gain 2.0                 TGturn [ 0.8   0.88  0.29  0.5  -0.12  0.61  0.  ] L1 to train 1.03 | TG|a|pull 0.56 | dTR reach 0.183 push 0.190
+arm gain 2.5                 TGturn [ 0.86  0.91  0.35  0.54 -0.15  0.65 -0.  ] L1 to train 1.03 | TG|a|pull 0.64 | dTR reach 0.235 push 0.238
+
+```

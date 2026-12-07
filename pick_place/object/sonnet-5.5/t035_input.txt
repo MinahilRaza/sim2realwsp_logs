@@ -1,0 +1,26 @@
+OUTPUT of code run 34 of at most 150:
+```
+FixA train: close->open flips 17026 (34.05% of steps); open->close 9; flips while grasp/lift/carry phase 12; flips with s<-0.02: 35; flips in steps<30: 335
+FixA target: close->open flips 2743 (27.43% of steps); open->close 18; flips while grasp/lift/carry phase 2; flips with s<-0.02: 12; flips in steps<30: 40
+seed  0 succ 1 clamp s=-0.026: closing cmds in [t-15,t] orig  9 -> edited  6; g at clamp orig +4.45 new +4.46
+seed  1 succ 0 clamp s=+0.003: closing cmds in [t-15,t] orig  6 -> edited  0; g at clamp orig +1.02 new -2.48
+seed  2 succ 1 clamp s=-0.029: closing cmds in [t-15,t] orig 10 -> edited  4; g at clamp orig +3.10 new +3.12
+seed  3 succ 1 clamp s=-0.019: closing cmds in [t-15,t] orig  6 -> edited  2; g at clamp orig +0.65 new +0.63
+seed  4 succ 0 clamp s=+0.012: closing cmds in [t-15,t] orig  6 -> edited  0; g at clamp orig +0.98 new -2.51
+seed  5 succ 0 clamp s=+0.027: closing cmds in [t-15,t] orig  6 -> edited  0; g at clamp orig +0.21 new -3.30
+seed  6 succ 1 clamp s=+0.006: closing cmds in [t-15,t] orig  9 -> edited  0; g at clamp orig +0.01 new -3.51
+seed  7 succ 1 clamp s=-0.033: closing cmds in [t-15,t] orig 10 -> edited  5; g at clamp orig +1.23 new +1.21
+seed  8 succ 1 clamp s=-0.033: closing cmds in [t-15,t] orig 10 -> edited  7; g at clamp orig +4.27 new +4.28
+seed  9 succ 1 clamp s=+0.015: closing cmds in [t-15,t] orig  7 -> edited  0; g at clamp orig -1.07 new -4.58
+seed 10 succ 1 clamp s=-0.031: closing cmds in [t-15,t] orig 10 -> edited  5; g at clamp orig +2.27 new +2.27
+seed 11 succ 1 clamp s=+0.019: closing cmds in [t-15,t] orig 10 -> edited  0; g at clamp orig +0.11 new -3.40
+seed 12 succ 1 clamp s=+0.030: closing cmds in [t-15,t] orig  7 -> edited  0; g at clamp orig +1.16 new -2.36
+seed 15 succ 0 clamp s=-0.007: closing cmds in [t-15,t] orig 10 -> edited  2; g at clamp orig +3.20 new -0.15
+seed 24 succ 0 clamp s=+0.021: closing cmds in [t-15,t] orig  6 -> edited  0; g at clamp orig +0.63 new -2.89
+seed 25 succ 0 clamp s=-0.013: closing cmds in [t-15,t] orig  7 -> edited  0; g at clamp orig +0.27 new -0.20
+seed 35 succ 0 clamp s=-0.004: closing cmds in [t-15,t] orig  6 -> edited  0; g at clamp orig +0.26 new -3.25
+seed 37 succ 0 clamp s=-0.011: closing cmds in [t-15,t] orig  9 -> edited  2; g at clamp orig +3.39 new +2.03
+seed 39 succ 0 clamp s=-0.066: closing cmds in [t-15,t] orig 10 -> edited 10; g at clamp orig +2.62 new +2.62
+seed 40 succ 0 clamp s=+0.025: closing cmds in [t-15,t] orig  6 -> edited  0; g at clamp orig +0.28 new -3.24
+
+```

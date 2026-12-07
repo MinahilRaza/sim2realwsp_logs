@@ -1,0 +1,32 @@
+OUTPUT of code run 14 of at most 150:
+```
+seed 37: a7 averaged over windows (train twin first)
+  steps 15 train -0.88 raw:-0.92 debias:-0.89 denoise:-0.93 both:-0.90
+  steps 25 train 0.17 raw:-0.65 debias:-0.59 denoise:-0.66 both:-0.59
+  steps 35 train 0.66 raw:-0.32 debias:-0.28 denoise:-0.31 both:-0.27
+  steps 45 train 0.84 raw:-0.25 debias:-0.22 denoise:-0.26 both:-0.23
+  steps 60 train 0.87 raw:-0.50 debias:-0.45 denoise:-0.51 both:-0.46
+  steps 80 train 0.84 raw:-0.50 debias:-0.44 denoise:-0.49 both:-0.44
+seed 43: a7 averaged over windows (train twin first)
+  steps 15 train -0.94 raw:-0.97 debias:-0.95 denoise:-0.96 both:-0.94
+  steps 25 train -0.08 raw:-0.48 debias:-0.40 denoise:-0.49 both:-0.41
+  steps 35 train 0.98 raw:-0.37 debias:-0.34 denoise:-0.38 both:-0.35
+  steps 45 train 0.84 raw:-0.21 debias:-0.17 denoise:-0.21 both:-0.18
+  steps 60 train 0.93 raw:-0.30 debias:-0.27 denoise:-0.31 both:-0.28
+  steps 80 train 0.68 raw:-0.40 debias:-0.35 denoise:-0.38 both:-0.33
+seed 5: a7 averaged over windows (train twin first)
+  steps 15 train -0.68 raw:-0.73 debias:-0.68 denoise:-0.74 both:-0.68
+  steps 25 train -0.33 raw:-0.33 debias:-0.27 denoise:-0.33 both:-0.27
+  steps 35 train 0.27 raw:0.48 debias:0.50 denoise:0.48 both:0.50
+  steps 45 train 0.56 raw:0.35 debias:0.39 denoise:0.35 both:0.40
+  steps 60 train -0.24 raw:-0.02 debias:0.01 denoise:-0.03 both:-0.00
+  steps 80 train -0.21 raw:-0.24 debias:-0.21 denoise:-0.24 both:-0.21
+seed 7: a7 averaged over windows (train twin first)
+  steps 15 train -0.61 raw:-0.72 debias:-0.62 denoise:-0.72 both:-0.62
+  steps 25 train 0.45 raw:-0.15 debias:-0.10 denoise:-0.14 both:-0.08
+  steps 35 train 0.88 raw:0.53 debias:0.58 denoise:0.53 both:0.58
+  steps 45 train 0.95 raw:0.28 debias:0.31 denoise:0.28 both:0.31
+  steps 60 train 0.91 raw:-1.00 debias:-1.00 denoise:-1.00 both:-1.00
+  steps 80 train 0.94 raw:-0.26 debias:-0.22 denoise:-0.25 both:-0.22
+
+```

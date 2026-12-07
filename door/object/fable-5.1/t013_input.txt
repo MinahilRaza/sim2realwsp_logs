@@ -1,0 +1,26 @@
+OUTPUT of code run 12 of at most 150:
+```
+TRAIN ep2: hq, handle_pos-door_pos (xyz), eef-handle (xyz)
+-0.00 [ 0.0709  0.0865 -0.0248] [-0.0277  0.0326 -0.0115] hinge 0.00
+0.40 [ 0.0791  0.0855 -0.0732] [-0.0013  0.019  -0.0129] hinge 0.01
+0.73 [ 0.1007  0.0811 -0.1084] [-0.0051  0.0191 -0.0145] hinge 0.02
+1.04 [ 0.1281  0.0775 -0.1326] [-0.0103  0.0191 -0.02  ] hinge 0.04
+1.57 [ 0.1688  0.1104 -0.15  ] [-0.0207  0.0139 -0.0305] hinge 0.28
+1.54 [ 0.1514  0.1288 -0.15  ] [-0.0232  0.0085 -0.0291] hinge 0.40
+TARGET ep2
+-0.00 [ 0.0709  0.0865 -0.0248] [-0.0277  0.0326 -0.0115] hinge 0.00
+0.36 [ 0.0775  0.0858 -0.0691] [ 0.0141  0.0247 -0.0148] hinge 0.01
+0.67 [ 0.0956  0.0821 -0.1022] [ 0.0073  0.0301 -0.0184] hinge 0.02
+0.91 [ 0.1158  0.0787 -0.1234] [ 0.0036  0.0393 -0.0262] hinge 0.02
+0.89 [ 0.1143  0.0789 -0.1222] [ 0.0064  0.052  -0.0334] hinge 0.02
+0.53 [ 0.0881  0.0826 -0.089 ] [ 0.0038  0.044  -0.039 ] hinge -0.00
+hq~0.0: site-door offset mean [ 0.0625  0.0923 -0.0252] n 5856
+hq~0.5: site-door offset mean [ 0.0773  0.0907 -0.085 ] n 656
+<cell-12>:11: RuntimeWarning: Mean of empty slice
+  mm=(hq>lo)&(hq<hi); print(f"hq~{(lo+hi)/2}: site-door offset mean", off[mm].mean(0).round(4), "n", mm.sum())
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+hq~1.0: site-door offset mean [nan nan nan] n 0
+hq~1.55: site-door offset mean [nan nan nan] n 0
+
+```

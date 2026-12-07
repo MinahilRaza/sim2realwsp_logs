@@ -1,0 +1,10 @@
+OUTPUT of code run 32 of at most 150:
+```
+target  pre_reach            n=  656 mean|da| arm0 0.029 arm1 0.048 grip0 0.037 grip1 0.012 max 0.35 grip flips 0.0000
+target  reach/grasp no lift  n= 3168 mean|da| arm0 0.042 arm1 0.050 grip0 0.042 grip1 0.023 max 0.43 grip flips 0.0000
+target  lifted               n= 6176 mean|da| arm0 0.039 arm1 0.041 grip0 0.030 grip1 0.016 max 0.36 grip flips 0.0000
+train   pre_reach            n= 2526 mean|da| arm0 0.030 arm1 0.045 grip0 0.034 grip1 0.011 max 0.35 grip flips 0.0000
+train   reach/grasp no lift  n= 6470 mean|da| arm0 0.040 arm1 0.050 grip0 0.043 grip1 0.023 max 0.41 grip flips 0.0000
+train   lifted               n=41004 mean|da| arm0 0.041 arm1 0.042 grip0 0.027 grip1 0.016 max 0.35 grip flips 0.0000
+
+```

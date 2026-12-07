@@ -1,0 +1,26 @@
+OUTPUT of code run 17 of at most 150:
+```
+A late S, late D               median/frac>1: tr reach 0.870/0.00 | ta reach 0.877/0.00 | tr grasp 0.928/0.02 | ta grasp 0.923/0.00 | tr lift 0.941/0.06 | ta lift 0.927/0.01 | tr hold 0.947/0.04 | ta hold 0.937/0.00
+   reach per joint err [0.1  0.15 0.08 0.26 0.1  0.17 0.06] mean a3 reach 0.94 (rho*intended 0.69) | t+2 err reach/grasp/late [0.145, 0.158, 0.111]
+B same, col-1 offdiag 0        median/frac>1: tr reach 0.875/0.00 | ta reach 0.882/0.00 | tr grasp 0.933/0.04 | ta grasp 0.927/0.01 | tr lift 0.944/0.07 | ta lift 0.935/0.01 | tr hold 0.949/0.04 | ta hold 0.946/0.02
+   reach per joint err [0.1  0.15 0.05 0.14 0.07 0.17 0.09] mean a3 reach 0.7 (rho*intended 0.69) | t+2 err reach/grasp/late [0.116, 0.149, 0.111]
+  A                      delay1   reach 0.876/0.00 | grasp 0.893/0.00 | lift 0.854/0.00 | hold 0.860/0.00
+  A                      delay2   reach 0.873/0.00 | grasp 0.925/0.01 | lift 0.935/0.03 | hold 0.944/0.02
+  A                      delay3   reach 0.924/0.01 | grasp 0.976/0.28 | lift 1.004/0.52 | hold 1.003/0.53
+  A                      gain0.8  reach 0.892/0.00 | grasp 0.915/0.00 | lift 0.899/0.00 | hold 0.907/0.00
+  A                      gain1.2  reach 0.877/0.00 | grasp 0.943/0.07 | lift 0.965/0.26 | hold 0.976/0.27
+  B                      delay1   reach 0.878/0.00 | grasp 0.903/0.01 | lift 0.868/0.00 | hold 0.874/0.01
+  B                      delay2   reach 0.879/0.00 | grasp 0.927/0.03 | lift 0.939/0.04 | hold 0.947/0.03
+  B                      delay3   reach 0.924/0.01 | grasp 0.980/0.30 | lift 1.001/0.51 | hold 1.008/0.56
+  B                      gain0.8  reach 0.892/0.00 | grasp 0.923/0.01 | lift 0.910/0.00 | hold 0.917/0.01
+  B                      gain1.2  reach 0.878/0.00 | grasp 0.952/0.11 | lift 0.972/0.26 | hold 0.984/0.30
+  saved (avg)            delay1   reach 0.842/0.00 | grasp 0.901/0.00 | lift 0.862/0.00 | hold 0.863/0.00
+  saved (avg)            delay2   reach 0.867/0.00 | grasp 0.944/0.04 | lift 0.955/0.17 | hold 0.971/0.21
+  saved (avg)            delay3   reach 0.944/0.11 | grasp 0.993/0.44 | lift 1.025/0.68 | hold 1.032/0.61
+  saved (avg)            gain0.8  reach 0.869/0.00 | grasp 0.924/0.00 | lift 0.929/0.01 | hold 0.935/0.00
+  saved (avg)            gain1.2  reach 0.893/0.01 | grasp 0.961/0.19 | lift 0.996/0.48 | hold 1.005/0.52
+A close-onset step/|g2c|/z/xy mean [87.84   0.017 -0.009  0.011] (orig [87.94   0.017 -0.008  0.011] ) held frac a7<0 0.00 (orig 0.19)
+B close-onset step/|g2c|/z/xy mean [87.84   0.017 -0.009  0.011] (orig [87.94   0.017 -0.008  0.011] ) held frac a7<0 0.00 (orig 0.19)
+196
+
+```

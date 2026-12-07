@@ -1,0 +1,14 @@
+OUTPUT of code run 105 of at most 150:
+```
+TRAIN hold: up mm/step E1 [23.79 17.38] WG2 [24.28 17.73] WG3 [24.24 17.87]
+TARGET hold: up mm/step E1 [26.42 15.89] WG2 [25.45 15.99] WG3 [26.14 16.03]
+rho .125  | TG P(no wedge both) 0.722 zone r0/r1 0.77/0.72 | TR P(no wedge both) 0.839 zone r0/r1 0.70/0.72
+rho .135  | TG P(no wedge both) 0.747 zone r0/r1 0.87/0.66 | TR P(no wedge both) 0.840 zone r0/r1 0.66/0.60
+zc .030   | TG P(no wedge both) 0.702 zone r0/r1 0.81/0.73 | TR P(no wedge both) 0.821 zone r0/r1 0.70/0.74
+zc .040   | TG P(no wedge both) 0.747 zone r0/r1 0.83/0.65 | TR P(no wedge both) 0.841 zone r0/r1 0.69/0.63
+zlo .008  | TG P(no wedge both) 0.739 zone r0/r1 0.81/0.68 | TR P(no wedge both) 0.838 zone r0/r1 0.68/0.66
+zlo .016  | TG P(no wedge both) 0.738 zone r0/r1 0.80/0.68 | TR P(no wedge both) 0.838 zone r0/r1 0.68/0.66
+k2 2      | TG P(no wedge both) 0.672 zone r0/r1 0.74/0.79 | TR P(no wedge both) 0.815 zone r0/r1 0.68/0.72
+k2 4      | TG P(no wedge both) 0.796 zone r0/r1 0.81/0.65 | TR P(no wedge both) 0.842 zone r0/r1 0.71/0.65
+
+```

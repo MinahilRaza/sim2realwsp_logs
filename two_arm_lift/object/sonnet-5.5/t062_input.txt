@@ -1,0 +1,12 @@
+OUTPUT of code run 61 of at most 150:
+```
+HOLD +2cm via ('q', 'eef', 'pot', 'hdl')  : d cmd z r0 -0.0057 r1 -0.0069 | d cmd y r0 -0.0007 r1 +0.0040
+HOLD +2cm via ('q',)                      : d cmd z r0 -0.0053 r1 -0.0064 | d cmd y r0 -0.0004 r1 +0.0037
+HOLD +2cm via ('eef',)                    : d cmd z r0 -0.0008 r1 -0.0012 | d cmd y r0 -0.0004 r1 +0.0008
+HOLD +2cm via ('pot',)                    : d cmd z r0 +0.0001 r1 +0.0001 | d cmd y r0 +0.0001 r1 -0.0001
+HOLD +2cm via ('hdl',)                    : d cmd z r0 +0.0002 r1 +0.0006 | d cmd y r0 +0.0000 r1 -0.0004
+HOLD +2cm via ('pot', 'hdl')              : d cmd z r0 +0.0003 r1 +0.0007 | d cmd y r0 +0.0002 r1 -0.0005
+HOLD +2cm via ('g',)                      : d cmd z r0 -0.0053 r1 -0.0042 | d cmd y r0 -0.0035 r1 +0.0029
+HOLD +2cm via ('q', 'eef')                : d cmd z r0 -0.0061 r1 -0.0078 | d cmd y r0 -0.0008 r1 +0.0046
+
+```

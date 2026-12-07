@@ -1,0 +1,11 @@
+OUTPUT of code run 27 of at most 150:
+```
+TRAIN orig: step med 83, depth below top: med -0.0654 q25 -0.0731 q75 -0.0352
+TRAIN recorded depth below top med -0.0243 q25 -0.0296 q75 -0.0099
+TARGET Delta 0.000: step med 96, depth below top med -0.0125 q25 -0.0508 q75 0.0007, frac depth>0.015 below top: 0.50
+TARGET Delta 0.030: step med 101, depth below top med -0.0410 q25 -0.0613 q75 -0.0180, frac depth>0.015 below top: 0.75
+TARGET Delta 0.037: step med 106, depth below top med -0.0440 q25 -0.0822 q75 -0.0155, frac depth>0.015 below top: 0.75
+TARGET Delta 0.045: step med 108, depth below top med -0.0473 q25 -0.0704 q75 -0.0224, frac depth>0.015 below top: 0.85
+TARGET Delta 0.055: step med 107, depth below top med -0.0762 q25 -0.0985 q75 -0.0469, frac depth>0.015 below top: 0.90
+
+```

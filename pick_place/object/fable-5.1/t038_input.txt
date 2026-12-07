@@ -1,0 +1,14 @@
+OUTPUT of code run 37 of at most 150:
+```
+shapes ok: True | equals built WA4: True
+  pre     n= 3384: closes suppressed with fingers open   199, with fingers closed  99; joint |delta| max 0.153
+  plunge  n= 4395: closes suppressed with fingers open   227, with fingers closed 290; joint |delta| max 0.220
+  grasp   n= 1450: closes suppressed with fingers open     0, with fingers closed   7; joint |delta| max 0.176
+  lift    n=  709: closes suppressed with fingers open     0, with fingers closed   0; joint |delta| max 0.153
+  carry   n=  210: closes suppressed with fingers open     0, with fingers closed   0; joint |delta| max 0.115
+  done    n= 9852: closes suppressed with fingers open  3526, with fingers closed 259; joint |delta| max 0.160
+target steps 0-29: edited a7 all <=0? True; joint |delta| max 0.107
+fingers-closed hold states: max |delta a7| 0.188, sign flips 0 of 2369
+notes updated
+
+```

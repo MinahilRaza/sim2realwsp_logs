@@ -1,0 +1,12 @@
+OUTPUT of code run 12 of at most 150:
+```
+objects+dz             robot0 mean dcmd (x,y,z) mm [-3.97  2.96  2.96]  grip action change 0.296
+objects+dz             robot1 mean dcmd (x,y,z) mm [-3.61 -0.64  1.38]  grip action change 0.228
+eefpos0+dz             robot0 mean dcmd (x,y,z) mm [ 3.58  0.07 -0.94]  grip action change -0.213
+eefpos0+dz             robot1 mean dcmd (x,y,z) mm [ 2.59 -0.33  0.09]  grip action change 0.011
+joints0+dz             robot0 mean dcmd (x,y,z) mm [6.2  5.22 0.42]  grip action change -0.248
+joints0+dz             robot1 mean dcmd (x,y,z) mm [ 4.99  1.62 -0.57]  grip action change 0.052
+all(obj+both robots)   robot0 mean dcmd (x,y,z) mm [ 5.13 12.5   3.61]  grip action change -0.217
+all(obj+both robots)   robot1 mean dcmd (x,y,z) mm [14.91 -3.13  0.99]  grip action change -0.095
+
+```

@@ -1,0 +1,30 @@
+OUTPUT of code run 21 of at most 150:
+```
+original on training plant, frac stable: {'train far': 0.68, 'train near': 0.5, 'train held': 0.24, 'target far': 0.95, 'target near': 0.94, 'target held': 0.79}
+original on target plant, frac stable: {'train far': 0.03, 'train near': 0.0, 'train held': 0.0, 'target far': 0.09, 'target near': 0.09, 'target held': 0.0}
+A (0.175,0.175) time to lift est median/95th (np.float64(333.0), np.float64(415.0))
+    train far stable frac d3 1.0 d4 1.0 d2 1.0 gain x1.2 1.0 | train d0 1.0 | median radius d3 0.999
+    train near stable frac d3 1.0 d4 1.0 d2 1.0 gain x1.2 1.0 | train d0 1.0 | median radius d3 0.991
+    train held stable frac d3 1.0 d4 1.0 d2 1.0 gain x1.2 1.0 | train d0 1.0 | median radius d3 0.993
+    target far stable frac d3 1.0 d4 1.0 d2 1.0 gain x1.2 1.0 | train d0 1.0 | median radius d3 0.997
+    target near stable frac d3 1.0 d4 1.0 d2 1.0 gain x1.2 1.0 | train d0 1.0 | median radius d3 0.994
+    target held stable frac d3 1.0 d4 1.0 d2 1.0 gain x1.2 0.99 | train d0 1.0 | median radius d3 0.995
+B (0.175,0.425) time to lift est median/95th (np.float64(149.0), np.float64(245.0))
+    train far stable frac d3 0.95 d4 0.95 d2 0.95 gain x1.2 0.91 | train d0 0.95 | median radius d3 0.999
+    train near stable frac d3 1.0 d4 1.0 d2 1.0 gain x1.2 1.0 | train d0 1.0 | median radius d3 0.976
+    train held stable frac d3 1.0 d4 1.0 d2 1.0 gain x1.2 1.0 | train d0 1.0 | median radius d3 0.982
+    target far stable frac d3 1.0 d4 1.0 d2 1.0 gain x1.2 1.0 | train d0 1.0 | median radius d3 0.993
+    target near stable frac d3 1.0 d4 1.0 d2 1.0 gain x1.2 1.0 | train d0 1.0 | median radius d3 0.987
+    target held stable frac d3 0.99 d4 0.99 d2 0.99 gain x1.2 0.97 | train d0 0.99 | median radius d3 0.991
+C (0.175,0.82) time to lift est median/95th (np.float64(99.0), np.float64(186.0))
+    train far stable frac d3 0.86 d4 0.75 d2 0.86 gain x1.2 0.82 | train d0 0.88 | median radius d3 0.998
+    train near stable frac d3 1.0 d4 0.91 d2 1.0 gain x1.2 0.86 | train d0 1.0 | median radius d3 0.974
+    train held stable frac d3 0.94 d4 0.88 d2 0.95 gain x1.2 0.72 | train d0 0.99 | median radius d3 0.979
+    target far stable frac d3 0.96 d4 0.96 d2 0.96 gain x1.2 0.93 | train d0 0.99 | median radius d3 0.991
+    target near stable frac d3 0.96 d4 0.91 d2 0.96 gain x1.2 0.88 | train d0 1.0 | median radius d3 0.984
+    target held stable frac d3 0.93 d4 0.91 d2 0.93 gain x1.2 0.9 | train d0 0.95 | median radius d3 0.988
+slowest lateral time constants (steps): B on target [27.4 13.4 10.   5.7] original on training [10.5  6.4  4.6  4.3]
+train: first step |gtc_y|<4mm (median,90th) 7.0 100.0 first lift 100.0 initial |y| 0.017 |y| at lift 0.0014
+a7 unchanged by row scaling (max diff): 0.0
+
+```

@@ -1,0 +1,34 @@
+OUTPUT of code run 34 of at most 150:
+```
+target linearisation fidelity corr 0.885
+                     corr_with_a7  var_ratio
+cube_pos                   -0.411      0.003
+cube_quat                   0.048      0.001
+gripper_to_cube_pos        -0.008      0.000
+joint_pos                   0.208      0.014
+joint_pos_cos              -0.102      0.008
+joint_pos_sin               0.256      0.008
+joint_vel                   0.793      0.274
+joint_acc                  -0.019      0.083
+eef_pos                     0.124      0.001
+eef_quat                   -0.148      0.018
+eef_quat_site               0.217      0.001
+gripper_qpos                0.070      0.000
+gripper_qvel                0.186      0.001
+train linearisation fidelity corr 0.943
+                     corr_with_a7  var_ratio
+cube_pos                    0.049      0.011
+cube_quat                   0.004      0.002
+gripper_to_cube_pos         0.012      0.000
+joint_pos                  -0.038      0.002
+joint_pos_cos              -0.072      0.002
+joint_pos_sin              -0.034      0.002
+joint_vel                   0.169      0.267
+joint_acc                   0.571      0.466
+eef_pos                    -0.118      0.000
+eef_quat                   -0.010      0.001
+eef_quat_site              -0.019      0.001
+gripper_qpos                0.186      0.003
+gripper_qvel               -0.199      0.000
+
+```

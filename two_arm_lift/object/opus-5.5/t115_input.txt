@@ -1,0 +1,17 @@
+OUTPUT of code run 114 of at most 150:
+```
+L0U3 [88, 35, 198, 101, 7, 129, 116, 223, 124, 224, 17, 78, 20] extra unit eff appr/hold 0.0213 0.0117
+WG5 r0: corr 0.979 mean|diff| 0.0052 on-frac ideal 0.053 built 0.050
+WG5 r1: corr 0.996 mean|diff| 0.0018 on-frac ideal 0.052 built 0.051
+  t<80 side effect rms WG5 0.0842 (WG4 0.0801) j2 bias 0.012/-0.000
+  t>=100 side effect rms WG5 0.0656 (WG4 0.0652) j2 bias -0.005/-0.006
+TARGET WG5 built gate on in lifted steps r0/r1 [0.0, 0.0]
+TRAIN WG5 built gate on in lifted steps r0/r1 [0.0001, 0.0]
+TG WG5                    | r0 P(wedge) 0.138 wall<2.5 0.24 zone 0.86 @t31 | r1 P(wedge) 0.083 wall<2.5 0.00 zone 0.71 @t27 | P(no wedge both) 0.791
+TG WG5                    | r0 cross  -2.5 ok(>-2.5) 0.51 grasp-pose reached 0.63 at t~30 t60 [-4.  -3.4  3.9] | r1 cross  -3.0 ok(>-2.5) 0.38 grasp-pose reached 0.61 at t~28 t60 [-1.8 -5.3  2.6] 
+TR WG5                    | r0 P(wedge) 0.087 wall<2.5 0.00 zone 0.79 @t31 | r1 P(wedge) 0.075 wall<2.5 0.00 zone 0.69 @t29 | P(no wedge both) 0.844
+TR WG5                    | r0 cross   0.1 ok(>-2.5) 0.99 grasp-pose reached 0.74 at t~35 t60 [-3.3 -3.3  5.1] | r1 cross  -0.9 ok(>-2.5) 0.82 grasp-pose reached 0.57 at t~31 t60 [-1.7 -4.4  3.5] 
+TARGET hold WG5: rise t30 0.94 t60 0.61 t100 0.09 | r0-r1 -2.53 | late slope -0.0104
+TRAIN hold WG5: rise t30 1.54 t60 1.76 t100 1.79 | r0-r1 -1.19 | late slope 0.0005
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 41 of at most 150:
+```
+success train 0.94 target 0.1
+return train mean 346.5 target [153.5 326.8  86.7 109.6  94.3  86.3  97.9 132.7 102.3  87.6 110.4  89.   98.8  89.4  82.8  93.5 109.4  98.1 106.2 364.1]
+max |obs0 diff| matched by field: {'door_pos': 0.0, 'handle_pos': 0.0, 'hinge_qpos': 0.0, 'door_to_eef_pos': 0.0, 'handle_to_eef_pos': 0.0, 'handle_qpos': 0.0, 'joint_pos': 0.0, 'joint_pos_cos': 0.0, 'joint_pos_sin': 0.0, 'joint_vel': 0.0, 'joint_acc': 0.0, 'eef_pos': 0.0, 'eef_quat': 0.0, 'eef_quat_site': 0.0, 'gripper_qpos': 0.0, 'gripper_qvel': 0.0}
+train20 max handle_qpos [1.57 1.57 1.57 1.57 1.58 1.57 1.57 1.57 1.57 0.26 1.57 0.78 1.57 1.57 1.58 1.57 1.57 1.57 1.57 1.57]
+train20 max hinge [0.4  0.38 0.4  0.4  0.4  0.4  0.4  0.4  0.4  0.   0.39 0.02 0.4  0.4  0.4  0.4  0.39 0.4  0.4  0.4 ]
+train20 min dist to handle [0.007 0.008 0.022 0.01  0.012 0.016 0.011 0.009 0.009 0.039 0.011 0.032 0.013 0.014 0.012 0.01  0.013 0.011 0.009 0.009]
+target max handle_qpos [1.56 1.57 0.92 1.08 1.05 0.96 0.8  1.44 0.79 0.91 0.92 0.96 1.03 0.88 0.9  0.92 0.98 0.75 0.92 1.57]
+target max hinge [0.17 0.4  0.03 0.04 0.04 0.03 0.02 0.28 0.02 0.02 0.03 0.03 0.03 0.02 0.02 0.03 0.03 0.02 0.02 0.4 ]
+target min dist to handle [0.018 0.008 0.024 0.015 0.021 0.022 0.019 0.014 0.021 0.024 0.016 0.023 0.02  0.021 0.023 0.024 0.015 0.02  0.019 0.018]
+
+```

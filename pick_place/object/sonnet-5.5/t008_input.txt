@@ -1,0 +1,12 @@
+OUTPUT of code run 7 of at most 150:
+```
+train carry: fw median 0.0439 p10 0.0396 p90 0.0535 | eef-milk dz median 0.0530 p10 0.0128 p90 0.0579
+train grasp: fw median 0.0456 p10 0.0368 p90 0.0550 | dz median 0.0523
+train placed carton z median 0.8789
+train fraction of steps tilt>30deg 0.549 episodes ever tilted >45: 56 / 100
+target carry: fw median 0.0439 p10 0.0353 p90 0.0546 | eef-milk dz median 0.0319 p10 0.0271 p90 0.0424
+target grasp: fw median 0.0427 p10 0.0147 p90 0.0530 | dz median 0.0280
+target placed carton z median 0.8624
+target fraction of steps tilt>30deg 0.384 episodes ever tilted >45: 8 / 20
+
+```

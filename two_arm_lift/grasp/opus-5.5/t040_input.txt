@@ -1,0 +1,16 @@
+OUTPUT of code run 39 of at most 150:
+```
+early-closing episodes (delta .5, target ramp): [(0, 40), (1, 62), (6, 45), (16, 44), (19, 35), (23, 61), (26, 43), (28, 45), (38, 31), (55, 53), (82, 54), (87, 46), (89, 44), (91, 40), (94, 47), (98, 159)]
+ep 0 tc 40
+  pa7  [-0.88 -1.02 -0.81 -0.58 -0.54 -0.82 -0.5   0.05  0.1  -0.44 -0.02 -0.09 -0.43 -0.21 -0.15 -0.52 -0.29  0.19  0.57  0.31]
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-39>", line 13, in <module>
+    print('  pa7 ', np.round(pa[4:tc+3:2],2)); print('  d0  ', np.round(d0[4:tc+3:2],3)); print('  |jv|', np.round(jv[4:tc+3:2],2)); print('  dist to final', np.round(dfin[4:tc+3:2],3))
+                                                                        ~~^^^^^^^^^^
+IndexError: invalid index to scalar variable.
+
+```

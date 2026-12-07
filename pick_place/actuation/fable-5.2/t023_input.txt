@@ -1,0 +1,25 @@
+OUTPUT of code run 22 of at most 150:
+```
+TRAIN (first 40 eps): lift step | first sustained open cmd step, carton (x,y,z) there | last grasp step, carton there | final carton pos | success
+  n 87  carton y at first open cmd: median 0.072  10-90% [0.02 0.12]  carton z: 0.986  steps after lift: 26.0
+  final carton y: median 0.174  10-90% [0.1  0.23]  final x 10-90% [-0.05  0.04]
+
+TARGET per episode with lift: lift | recorded: open-cmd step, carton y,z | cf vel/0.71: open-cmd step, carton y,z | cf 0.78 step | cf 0.65 step | last grasp step | final carton (x,y) | success
+ ep 0 lift 148 |  181 y=+0.076 z=1.004 |  182 y=+0.083 z=1.003 |  182 |  183 | last grasp 184 | final (+0.044,+0.149) | 1
+ ep 3 lift 228 |  261 y=+0.058 z=0.981 |  264 y=+0.078 z=0.977 |  263 |  264 | last grasp 264 | final (+0.047,+0.107) | 1
+ ep 4 lift 231 |  266 y=+0.074 z=0.976 |  267 y=+0.080 z=0.974 |  267 |  267 | last grasp 272 | final (+0.028,+0.152) | 1
+ ep 5 lift 198 |  214 y=-0.016 z=0.954 |  216 y=-0.015 z=0.955 |  216 |  225 | last grasp 215 | final (+0.027,-0.077) | 0
+ ep 6 lift 135 |  168 y=+0.061 z=0.977 |  169 y=+0.068 z=0.975 |  169 |  169 | last grasp 172 | final (+0.012,+0.196) | 1
+ ep 7 lift 134 |  178 y=+0.044 z=0.982 |  179 y=+0.051 z=0.979 |  179 |  179 | last grasp 184 | final (+0.019,+0.113) | 1
+ ep 8 lift 107 |  141 y=+0.041 z=1.014 |  142 y=+0.048 z=1.014 |  141 |  143 | last grasp 147 | final (-0.009,+0.143) | 1
+ ep12 lift 119 |  155 y=+0.051 z=0.998 |  156 y=+0.058 z=0.996 |  156 |  156 | last grasp 159 | final (+0.055,+0.116) | 1
+ ep13 lift 171 |  225 y=+0.133 z=1.036 |  226 y=+0.140 z=1.034 |  226 |  226 | last grasp 227 | final (+0.202,+0.220) | 0
+ ep15 lift 304 |  332 y=+0.082 z=0.971 |  345 y=+0.100 z=0.883 |  345 |  345 | last grasp 338 | final (-0.046,+0.100) | 1
+ ep17 lift 215 |  250 y=+0.109 z=0.994 |  251 y=+0.114 z=0.993 |  251 |  252 | last grasp 256 | final (+0.053,+0.182) | 1
+ ep19 lift 172 |  199 y=+0.064 z=0.967 |  200 y=+0.070 z=0.965 |  200 |  201 | last grasp 199 | final (+0.162,+0.114) | 0
+
+joint velocity (rad/s) at the first sustained open command after lift:
+  train median : [ 0.16 -0.06  0.15 -0.13 -0.14 -0.14  0.17]
+  target median: [ 0.12 -0.04  0.11 -0.09 -0.1  -0.1   0.11]  /0.71: [ 0.16 -0.06  0.15 -0.13 -0.14 -0.14  0.16]
+
+```

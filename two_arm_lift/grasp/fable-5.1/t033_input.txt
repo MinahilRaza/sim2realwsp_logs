@@ -1,0 +1,13 @@
+OUTPUT of code run 32 of at most 150:
+```
+orig       : TARGET pre-contact j1 sum robot0  0.89 robot1 -1.00 | TRAIN robot0 -1.97 robot1 -4.75 (frac r0<-2: 0.16) | TRAIN post-contact 6-step lift robot0 -4.08 robot1 -3.71
+A3B2       : TARGET pre-contact j1 sum robot0  7.55 robot1  0.33 | TRAIN robot0 -0.64 robot1 -4.05 (frac r0<-2: 0.12) | TRAIN post-contact 6-step lift robot0 -3.74 robot1 -3.60
+uniform2.5 : TARGET pre-contact j1 sum robot0  6.13 robot1 -0.47 | TRAIN robot0 -1.06 robot1 -4.65 (frac r0<-2: 0.12) | TRAIN post-contact 6-step lift robot0 -3.89 robot1 -3.73
+train eps with lag0>=10: [7, 8, 13, 20, 22, 32, 39, 40, 41, 45, 62, 69, 83, 88]
+  ep 13: lag 10, pre-contact j1 sum orig  0.05 -> edit  3.52; success True, grasp0 frac hold 0.98
+  ep 20: lag 159, pre-contact j1 sum orig -44.34 -> edit -44.74; success False, grasp0 frac hold 0.54
+  ep 32: lag 17, pre-contact j1 sum orig -13.26 -> edit -9.73; success True, grasp0 frac hold 0.46
+  ep 45: lag 12, pre-contact j1 sum orig -14.88 -> edit -10.14; success True, grasp0 frac hold 0.06
+  ep 69: lag 13, pre-contact j1 sum orig -20.00 -> edit -15.54; success True, grasp0 frac hold 0.37
+
+```

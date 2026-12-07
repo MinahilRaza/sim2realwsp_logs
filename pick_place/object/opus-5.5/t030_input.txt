@@ -1,0 +1,36 @@
+OUTPUT of code run 29 of at most 150:
+```
+train ep 0
+30 rec z 0.9821 grip -0.75 q 0.0789 | mod z 0.9821 grip -0.75 q 0.0789
+34 rec z 0.9790 grip -1.00 q 0.0791 | mod z 0.9790 grip -1.00 q 0.0797
+38 rec z 0.9758 grip -1.00 q 0.0792 | mod z 0.9760 grip -1.00 q 0.0799
+42 rec z 0.9727 grip -1.00 q 0.0793 | mod z 0.9730 grip -1.00 q 0.0800
+46 rec z 0.9697 grip -1.00 q 0.0795 | mod z 0.9700 grip -1.00 q 0.0800
+50 rec z 0.9668 grip -0.82 q 0.0795 | mod z 0.9671 grip -1.00 q 0.0800
+54 rec z 0.9639 grip -0.79 q 0.0796 | mod z 0.9644 grip -1.00 q 0.0800
+58 rec z 0.9611 grip -1.00 q 0.0797 | mod z 0.9616 grip -1.00 q 0.0800
+62 rec z 0.9582 grip -0.95 q 0.0797 | mod z 0.9590 grip -0.95 q 0.0800
+66 rec z 0.9556 grip -0.44 q 0.0798 | mod z 0.9565 grip -0.85 q 0.0800
+70 rec z 0.9520 grip -0.09 q 0.0798 | mod z 0.9539 grip -0.67 q 0.0800
+74 rec z 0.9448 grip +1.00 q 0.0734 | mod z 0.9487 grip +0.01 q 0.0800
+78 rec z 0.9358 grip +1.00 q 0.0535 | mod z 0.9356 grip +0.39 q 0.0629
+82 rec z 0.9447 grip +1.00 q 0.0373 | mod z 0.9170 grip -0.90 q 0.0573
+86 rec z 0.9484 grip +1.00 q 0.0371 | mod z 0.9070 grip -0.29 q 0.0732
+train ep 8
+30 rec z 0.9667 grip -0.77 q 0.0790 | mod z 0.9667 grip -0.77 q 0.0790
+34 rec z 0.9636 grip -0.65 q 0.0792 | mod z 0.9636 grip -0.83 q 0.0797
+38 rec z 0.9603 grip -0.42 q 0.0793 | mod z 0.9605 grip -0.62 q 0.0799
+42 rec z 0.9571 grip -0.36 q 0.0794 | mod z 0.9574 grip -0.40 q 0.0800
+46 rec z 0.9538 grip +0.14 q 0.0795 | mod z 0.9542 grip -0.24 q 0.0800
+50 rec z 0.9472 grip +0.03 q 0.0744 | mod z 0.9510 grip +0.05 q 0.0800
+54 rec z 0.9390 grip +0.96 q 0.0734 | mod z 0.9439 grip +0.47 q 0.0752
+58 rec z 0.9304 grip +1.00 q 0.0605 | mod z 0.9341 grip +0.79 q 0.0740
+62 rec z 0.9316 grip +1.00 q 0.0554 | mod z 0.9229 grip +0.63 q 0.0658
+66 rec z 0.9488 grip +1.00 q 0.0554 | mod z 0.9083 grip +0.05 q 0.0552
+70 rec z 0.9602 grip +1.00 q 0.0554 | mod z 0.8934 grip -1.00 q 0.0429
+74 rec z 0.9822 grip +1.00 q 0.0554 | mod z 0.8801 grip -1.00 q 0.0520
+78 rec z 0.9973 grip +1.00 q 0.0553 | mod z 0.8720 grip +1.00 q 0.0656
+82 rec z 1.0053 grip +1.00 q 0.0552 | mod z 0.8583 grip -0.00 q 0.0473
+86 rec z 1.0115 grip +1.00 q 0.0550 | mod z 0.8457 grip -1.00 q 0.0408
+
+```

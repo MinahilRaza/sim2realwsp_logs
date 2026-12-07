@@ -1,0 +1,26 @@
+OUTPUT of code run 8 of at most 150:
+```
+(0, 'tr', array([-0.0133, -0.0001,  0.0027], dtype=float32), np.float32(0.0231), 395) || (0, 'tg', array([-0.0187, -0.0023, -0.0006], dtype=float32), np.float32(0.0089), 158)
+(1, 'tr', array([-0.0176, -0.0012, -0.0156], dtype=float32), np.float32(0.0202), 400) || (1, 'tg', array([-0.0095, -0.0006, -0.0091], dtype=float32), np.float32(0.0201), 398)
+(2, 'tr', array([-0.014 ,  0.004 , -0.0105], dtype=float32), np.float32(0.0218), 403) || (2, 'tg', array([-0.0034,  0.0045, -0.0097], dtype=float32), np.float32(0.0219), 402)
+(3, 'tr', array([-0.0057, -0.0001, -0.0024], dtype=float32), np.float32(0.0275), 401) || (3, 'tg', array([ 0.004 ,  0.0001, -0.0059], dtype=float32), np.float32(0.0277), 401)
+(4, 'tr', array([-0.0012,  0.0014, -0.011 ], dtype=float32), np.float32(0.0241), 410) || (4, 'tg', array([ 0.0033,  0.0013, -0.0081], dtype=float32), np.float32(0.0247), 408)
+(5, 'tr', array([0.0135, 0.0013, 0.0053], dtype=float32), np.float32(0.0211), 397) || (5, 'tg', array([-0.0006, -0.0005, -0.0015], dtype=float32), np.float32(0.0212), 389)
+(6, 'tr', array([-0.0082,  0.0045,  0.0078], dtype=float32), np.float32(0.021), 393) || (6, 'tg', array([-0.0009,  0.0026,  0.0077], dtype=float32), np.float32(0.0225), 391)
+(7, 'tr', array([-0.0144, -0.0015,  0.0032], dtype=float32), np.float32(0.022), 398) || (7, 'tg', array([-0.0046, -0.0016,  0.0033], dtype=float32), np.float32(0.0218), 400)
+(8, 'tr', array([-0.0184,  0.0013,  0.0055], dtype=float32), np.float32(0.0202), 352) || (8, 'tg', array([-0.006 ,  0.001 ,  0.0062], dtype=float32), np.float32(0.0218), 391)
+(9, 'tr', array([-0.0132,  0.001 , -0.0049], dtype=float32), np.float32(0.0211), 402) || (9, 'tg', array([-0.0126,  0.0029,  0.0057], dtype=float32), np.float32(0.0206), 395)
+(10, 'tr', array([-0.012 ,  0.0015, -0.0083], dtype=float32), np.float32(0.0274), 403) || (10, 'tg', array([-0.0186, -0.0022, -0.0054], dtype=float32), np.float32(0.0088), 74)
+(11, 'tr', array([-0.0188, -0.0038,  0.0084], dtype=float32), np.float32(0.0209), 392) || (11, 'tg', array([-0.0079, -0.0051,  0.0021], dtype=float32), np.float32(0.0211), 39)
+(12, 'tr', array([-0.0005, -0.0003, -0.0023], dtype=float32), np.float32(0.0202), 399) || (12, 'tg', array([ 0.0035, -0.0002, -0.0073], dtype=float32), np.float32(0.0198), 393)
+(13, 'tr', array([ 0.0012, -0.0002,  0.0077], dtype=float32), np.float32(0.0234), 400) || (13, 'tg', array([0.0094, 0.0016, 0.0059], dtype=float32), np.float32(0.0213), 397)
+(14, 'tr', array([ 0.0122, -0.0004, -0.0086], dtype=float32), np.float32(0.0204), 405) || (14, 'tg', array([ 0.0065, -0.0001, -0.0058], dtype=float32), np.float32(0.0213), 397)
+(15, 'tr', array([-0.0255, -0.0023, -0.0035], dtype=float32), np.float32(0.012), 254) || (15, 'tg', array([-0.0039, -0.0045, -0.0406], dtype=float32), np.float32(0.0133), 312)
+(16, 'tr', array([-0.0004, -0.    ,  0.0004], dtype=float32), np.float32(0.0273), 306) || (16, 'tg', array([ 0.0003,  0.0007, -0.0033], dtype=float32), np.float32(0.021), 281)
+(17, 'tr', array([0.0041, 0.0002, 0.0059], dtype=float32), np.float32(0.0214), 396) || (17, 'tg', array([0.0081, 0.0016, 0.0002], dtype=float32), np.float32(0.0214), 390)
+(18, 'tr', array([-0.0111,  0.0028,  0.001 ], dtype=float32), np.float32(0.0258), 304) || (18, 'tg', array([-0.006 , -0.0002, -0.0413], dtype=float32), np.float32(0.0203), 111)
+(19, 'tr', array([-0.0076,  0.0015,  0.0064], dtype=float32), np.float32(0.0263), 396) || (19, 'tg', array([-0.0124,  0.0028,  0.0021], dtype=float32), np.float32(0.0213), 388)
+finger qpos at step 0 (open): [ 0.0208 -0.0208]  when fully closed after drop: [ 0.0389 -0.0389]
+cube quat vs eef quat ep0 train t=150: [-0.0504 -0.0591  0.4228  0.9029] [0.9959 0.0359 0.0789 0.0257]
+
+```

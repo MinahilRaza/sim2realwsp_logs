@@ -1,0 +1,6 @@
+OUTPUT of code run 25 of at most 150:
+```
+t>120: informative steps 2242, flag transitions 47, agreement raw 0.849 debiased 0.950
+t>200: informative steps 1441, flag transitions 24, agreement raw 0.888 debiased 0.971
+
+```

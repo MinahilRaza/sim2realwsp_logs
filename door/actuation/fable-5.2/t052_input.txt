@@ -1,0 +1,30 @@
+OUTPUT of code run 51 of at most 150:
+```
+episode, t(q1=0.7), t_end, pre-clip a1 at start (9-step mean), at end, attributed sum:
+   2 198 308 [ 1.08  0.05 -0.93]
+   4 203 313 [ 1.18 -0.03 -1.21]
+   5 201 311 [ 0.96 -0.   -0.98]
+   12 205 315 [ 1.   -0.03 -0.44]
+   13 212 322 [ 1.06 -0.03 -0.97]
+   14 198 308 [ 1.06 -0.02 -0.84]
+   15 201 311 [ 1.18  0.02 -0.82]
+
+mean attribution of the change in pre-clip a1, by observation field:
+  door_pos           total +0.002   per element [ 0. -0.  0.]
+  handle_pos         total +0.025   per element [ 0.01 -0.    0.02]
+  hinge_qpos         total -0.012   per element [-0.01]
+  door_to_eef_pos    total -0.015   per element [-0.    0.01 -0.02]
+  handle_to_eef_pos  total -0.070   per element [ 0.01  0.01 -0.08]
+  handle_qpos        total +0.026   per element [0.03]
+  joint_pos          total +0.052   per element [ 0.04 -0.08  0.06  0.01  0.08 -0.03 -0.03]
+  joint_pos_cos      total -0.591   per element [-0.15 -0.13  0.    0.   -0.13 -0.16 -0.02]
+  joint_pos_sin      total +0.152   per element [ 0.07 -0.04  0.11  0.    0.06 -0.02 -0.02]
+  joint_vel          total +0.029   per element [ 0.    0.09 -0.02 -0.07  0.13 -0.22  0.11]
+  joint_acc          total +0.529   per element [ 0.09  0.01 -0.04 -0.01 -0.05  0.49  0.03]
+  eef_pos            total -0.014   per element [ 0.01  0.   -0.02]
+  eef_quat           total -0.040   per element [ 0.14 -0.28  0.08  0.02]
+  eef_quat_site      total -0.419   per element [-0.19 -0.12 -0.18  0.07]
+  gripper_qpos       total -0.350   per element [-0.01 -0.34]
+  gripper_qvel       total -0.187   per element [-0.03 -0.16]
+
+```

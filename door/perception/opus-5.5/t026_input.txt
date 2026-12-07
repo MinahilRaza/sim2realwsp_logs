@@ -1,0 +1,12 @@
+OUTPUT of code run 25 of at most 150:
+```
+Fix B weights == obs-transform version: max diff 1.530798644455711e-06 1.317123649341445e-06
+top-  5 units corrected: residual systematic error fraction (|a3|,|a7|,|a0|): 0.92 0.85 0.83
+top- 10 units corrected: residual systematic error fraction (|a3|,|a7|,|a0|): 0.69 0.79 0.64
+top- 20 units corrected: residual systematic error fraction (|a3|,|a7|,|a0|): 0.51 0.66 0.50
+top- 40 units corrected: residual systematic error fraction (|a3|,|a7|,|a0|): 0.35 0.35 0.30
+top- 80 units corrected: residual systematic error fraction (|a3|,|a7|,|a0|): 0.21 0.25 0.27
+top-256 units corrected: residual systematic error fraction (|a3|,|a7|,|a0|): 0.01 0.01 0.01
+top units [169 224  97 199 110 229 112 201 220 243]
+
+```

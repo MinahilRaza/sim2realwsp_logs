@@ -1,0 +1,22 @@
+OUTPUT of code run 3 of at most 150:
+```
+  2 pot_pos[2]                   mean diff +0.0140 std 0.0000 min +0.0140 max +0.0140
+  7 handle0_xpos[0]              mean diff +0.0002 std 0.0074 min -0.0121 max +0.0107
+  8 handle0_xpos[1]              mean diff -0.0117 std 0.0019 min -0.0140 max -0.0070
+  9 handle0_xpos[2]              mean diff +0.0280 std 0.0000 min +0.0280 max +0.0280
+ 10 handle1_xpos[0]              mean diff -0.0002 std 0.0074 min -0.0107 max +0.0121
+ 11 handle1_xpos[1]              mean diff +0.0117 std 0.0019 min +0.0070 max +0.0140
+ 12 handle1_xpos[2]              mean diff +0.0280 std 0.0000 min +0.0280 max +0.0280
+ 13 gripper0_to_handle0[0]       mean diff +0.0002 std 0.0074 min -0.0121 max +0.0107
+ 14 gripper0_to_handle0[1]       mean diff -0.0117 std 0.0019 min -0.0140 max -0.0070
+ 15 gripper0_to_handle0[2]       mean diff +0.0280 std 0.0000 min +0.0280 max +0.0280
+ 16 gripper1_to_handle1[0]       mean diff -0.0002 std 0.0074 min -0.0107 max +0.0121
+ 17 gripper1_to_handle1[1]       mean diff +0.0117 std 0.0019 min +0.0070 max +0.0140
+ 18 gripper1_to_handle1[2]       mean diff +0.0280 std 0.0000 min +0.0280 max +0.0280
+train step0 pot_pos z 0.87000006 target 0.884
+train handle0 z 0.93000007 target 0.958
+train handle1 z 0.93000007 target 0.958
+handle separation train 0.30999994 target 0.33799997
+h0-pot train 0.1662077 target 0.18449119
+
+```

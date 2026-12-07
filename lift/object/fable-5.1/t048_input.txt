@@ -1,0 +1,12 @@
+OUTPUT of code run 47 of at most 150:
+```
+mu[0:2] [ 0.00232044 -0.0053475 ] sd[0:2] [0.02527102 0.01507224] mu[7:9] [0.01978853 0.00049868] sd[7:9] [0.04140038 0.00840923]
+settle predictor (orig): n=300 valid 300 | pred g2c_y mean 0.0059 vs recorded 0.0056 | corr 0.89 | rmse 0.0034
+pred slope vs cube_y: 0.394 (recorded regression -off_f slope 0.361)
+hover: d(vx,vy,vz) arm+cube moved +1cm y: [ 0.00643 -0.01989  0.00418]
+hover: d(vx,vy,vz) cube only +1cm y (cube_y,g2c_y): [-0.00167  0.02545 -0.00495]
+hover: d(vx,vy,vz) arm only +1cm y: [ 0.00887 -0.04118  0.00962]
+descent: d(vx,vy) arm moved +1cm x: [-0.00152  0.00186]  cube moved +1cm x: [ 0.00099 -0.00044]
+off_p regression on cx: slope 0.524
+
+```

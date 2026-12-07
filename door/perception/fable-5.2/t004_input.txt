@@ -1,0 +1,11 @@
+OUTPUT of code run 3 of at most 150:
+```
+rel xy norm: min/max 0.11180337 0.20206432
+rel z: min/max -0.15000004 0.031090379
+slope of d(angle) vs hinge: [ 0.5549 -0.4167]
+resid std after hinge fit: 0.03571388789523767
+with hinge~0 and handle turned: max |rel - rel0| 0.056090355
+handle_qpos range train -0.46535912 1.5754428 target -0.18899184 1.5761049
+hinge range train -0.0019880277 0.40117764 target -0.0016014383 0.40112096
+
+```

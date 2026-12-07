@@ -1,0 +1,10 @@
+OUTPUT of code run 64 of at most 150:
+```
+closing-window states: train 2081 target 379
+frac a7<0  train orig 0.566 | target orig 0.121 | target FixA 0.137
+mean a7     train orig 0.31 | target orig 2.13 | target FixA 2.06
+per-episode (seed, neg orig, neg A, window len): [(0, 0, 0, 13), (1, 0, 0, 25), (2, 3, 9, 19), (3, 8, 9, 25), (4, 0, 0, 13), (5, 0, 0, 23), (6, 6, 4, 25), (7, 0, 0, 13), (8, 1, 2, 25), (9, 2, 1, 17), (10, 6, 7, 25), (11, 0, 0, 13), (12, 0, 0, 15), (13, 0, 0, 14), (14, 4, 3, 21), (15, 8, 8, 25), (17, 0, 0, 13), (18, 0, 0, 13), (21, 7, 9, 25), (22, 1, 0, 17)]
+negative-after-positive events under A: 32
+{'m2e_pos': -0.02, 'm2e_quat': 0.0, 'milk_pos': -0.0, 'milk_quat': -0.0, 'joint_pos': -0.01, 'joint_vel': 0.59, 'joint_acc': 0.75, 'eef_pos': -0.01, 'eef_quat': -0.01, 'grip_qpos': 0.06, 'grip_qvel': 0.03}
+
+```

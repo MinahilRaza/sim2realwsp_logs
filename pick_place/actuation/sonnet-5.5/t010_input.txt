@@ -1,0 +1,17 @@
+OUTPUT of code run 8 of at most 150:
+```
+train20 |jvel| mean/std, steps 8-40: [0.122  0.1195]  |jacc|: [0.2256 0.3022]  steps 40-100 jvel [0.1053 0.1064]  jacc [0.3393 0.5324]
+target |jvel| mean/std, steps 8-40: [0.0931 0.0924]  |jacc|: [0.1083 0.1905]  steps 40-100 jvel [0.0758 0.07  ]  jacc [0.1807 0.299 ]
+per-joint std ratio vel target/train (steps 8-100): [0.64 0.23 0.56 0.39 0.64 0.33 0.28]
+per-joint std ratio acc target/train (steps 8-100): [0.68 0.44 0.57 0.46 0.63 0.5  0.38]
+vel std (norm): [0.067 0.084 0.063 0.071 0.066 0.075 0.079]
+joint 0: d a_j = -0.264  mean|d a_j|=0.267  d a7=+0.078  mean|d a7|=0.131
+joint 1: d a_j = +0.083  mean|d a_j|=0.084  d a7=-0.233  mean|d a7|=0.234
+joint 2: d a_j = -0.118  mean|d a_j|=0.141  d a7=+0.149  mean|d a7|=0.169
+joint 3: d a_j = +0.019  mean|d a_j|=0.059  d a7=-0.109  mean|d a7|=0.120
+joint 4: d a_j = -0.167  mean|d a_j|=0.174  d a7=+0.249  mean|d a7|=0.252
+joint 5: d a_j = +0.017  mean|d a_j|=0.056  d a7=-0.071  mean|d a7|=0.104
+joint 6: d a_j = +0.049  mean|d a_j|=0.051  d a7=-0.192  mean|d a7|=0.194
+{'obs_mean': (64,), 'obs_var': (64,), 'epsilon': (), 'clip_obs': ()}
+
+```

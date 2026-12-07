@@ -1,0 +1,8 @@
+OUTPUT of code run 24 of at most 150:
+```
+instantaneous-acc model: corr per joint [np.float64(0.994), np.float64(0.166), np.float64(0.885), np.float64(0.8), np.float64(0.935), np.float64(0.939), np.float64(0.725)]
+RMS err [0.051 0.355 0.247 0.268 0.244 0.177 0.487] RMS acc [0.476 0.236 0.509 0.418 0.548 0.489 0.424]
+finger dq model coef [c0, c_a, c_q] [ 0.00261 -0.0019  -0.09421] R2 0.5826521345213469
+qvel vs dq/dt corr 0.9479218656374487 ratio median 0.87782043
+
+```

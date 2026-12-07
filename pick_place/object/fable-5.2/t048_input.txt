@@ -1,0 +1,76 @@
+OUTPUT of code run 47 of at most 150:
+```
+def cand_C(d0=0.0084, kappa=250.0, a=1.5, c=4.0, u0=229, u1=190, compensate=True):
+    Wn = W_copy()
+    if compensate:   # fold the mean activity of the two reused units into the downstream biases (mean ablation)
+        Wn['b1'] = Wn['b1'] + Wn['W1'][:, u0] * m0[u0]
+        Wn['b2'] = Wn['b2'] + Wn['W2'][:, u1] * m1[u1]
+    # layer-1 unit u0: tanh(kappa * s), s = eef_z - top_z + d0, top_z = Z_FLOOR + TOP_RATIO*(milk_z - Z_FLOOR)
+    Wn['W0'][u0, :] = 0.0
+    Wn['W0'][u0, 51] = kappa * stdv[51]; Wn['W0'][u0, 9] = -kappa * TOP_RATIO * stdv[9]
+    Wn['b0'][u0] = kappa * (mean[51] - TOP_RATIO * mean[9] - Z_FLOOR * (1 - TOP_RATIO) + d0)
+    # layer-2 unit u1: tanh(a*(1+h0[u0])) in [0, ~1]; reads only u0
+    Wn['W1'][:, u0] = 0.0; Wn['W1'][u1, :] = 0.0; Wn['W1'][u1, u0] = a; Wn['b1'][u1] = a
+    Wn['W2'][:, u1] = 0.0; Wn['W2'][7, u1] = -c
+    return Wn
+
+-----
+def displace(obs, d, iters=6):
+    """Return observations with the hand displaced by world vector d (N,3) or (3,), orientation fixed. Updates joint_pos/cos/sin, eef_pos, milk_to_eef_pos."""
+    o = np.array(obs, dtype=np.float64, copy=True)
+    q = o[:, 14:21].copy()
+    R0, p0 = fk_site(q)
+    tgt = p0 + d
+    for _ in range(iters):
+        R, p = fk_site(q)
+        dR = np.einsum('nij,nkj->nik', R0, R)
+        w = np.stack([dR[:, 2, 1] - dR[:, 1, 2], dR[:, 0, 2] - dR[:, 2, 0], dR[:, 1, 0] - dR[:, 0, 1]], 1) / 2
+        e = np.concatenate([tgt - p, w], 1)
+        J = jac(q)
+        dq = np.einsum('nij,nj->ni', np.linalg.pinv(J), e)
+        q = q + dq
+    R, p = fk_site(q)
+    dq_tot = q - o[:, 14:21]
+    o[:, 14:21] = q; o[:, 21:28] = np.cos(q); o[:, 28:35] = np.sin(q)
+    o[:, 49:52] = o[:, 49:52] + (p - p0)
+    # relative position: R_eef^T (milk - eef); orientation unchanged so rel changes by -R^T d_actual
+    Re = Rot.from_quat(o[:, 52:56])
+    o[:, 0:3] = o[:, 0:3] - Re.inv().apply(p - p0)
+    return o, dq_tot, np.abs(p - tgt).max()
+
+-----
+def cart_cmd(obs, a):
+    J = jac(obs[:, 14:21])
+    return np.einsum('nij,nj->ni', J[:, :3], 0.05 * np.clip(a[:, :7], -1, 1))
+
+-----
+def open_fingers(X):
+    X = X.copy(); X[:, 60] = 0.04; X[:, 61] = -0.04; X[:, 62:64] = 0.0; return X
+
+-----
+def fk_site(q):
+    R7, p7 = fk_flange(q)
+    return R7, base_off + p7 + R7 @ tool_off
+
+-----
+def jac(q, eps=1e-5):
+    """numeric Jacobian (N,6,7): position (world) and rotation-vector (world) of the site."""
+    q = np.atleast_2d(q); N = q.shape[0]
+    R0, p0 = fk_site(q)
+    J = np.zeros((N, 6, 7))
+    for j in range(7):
+        dq = q.copy(); dq[:, j] += eps
+        R1, p1 = fk_site(dq)
+        J[:, :3, j] = (p1 - p0) / eps
+        dR = np.einsum('nij,nkj->nik', R1, R0)  # R1 R0^T
+        J[:, 3:, j] = np.stack([dR[:, 2, 1] - dR[:, 1, 2], dR[:, 0, 2] - dR[:, 2, 0], dR[:, 1, 0] - dR[:, 0, 1]], 1) / (2 * eps)
+    return J
+
+-----
+def raw_out(W, obs):
+    return policy_forward(W, obs)[5]
+
+-----
+Z_FLOOR 0.8 TOP_RATIO 1.9259259259259258 base_off [-0.5    -0.1     0.9119] tool_off [ 0.     -0.      0.2034]
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of code run 16 of at most 150:
+```
+robot 0 train close n 13113 median dgap/step 0.00001 p25 -0.00005 p75 0.00004 | open n 193 median 0.00729
+robot 0 target close n 3259 median dgap/step 0.00000 p25 -0.00008 p75 0.00005 | open n 253 median 0.00397
+robot 1 train close n 25436 median dgap/step 0.00002 p25 0.00000 p75 0.00005 | open n 217 median 0.00736
+robot 1 target close n 3862 median dgap/step 0.00002 p25 0.00000 p75 0.00006 | open n 80 median 0.00729
+
+```

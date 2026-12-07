@@ -1,0 +1,28 @@
+OUTPUT of code run 81 of at most 150:
+```
+W0 edited!=orig entries: 64 | ==best_1: True | ==best_2: True
+   rows changed: [np.int64(229)]  n cols changed: 64 [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11)]
+b0 edited!=orig entries: 1 | ==best_1: False | ==best_2: True
+   idx changed: 1
+W1 edited!=orig entries: 511 | ==best_1: True | ==best_2: True
+   rows changed: [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11)]  n cols changed: 256 [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11)]
+b1 edited!=orig entries: 256 | ==best_1: True | ==best_2: True
+   idx changed: 256
+W2 edited!=orig entries: 8 | ==best_1: False | ==best_2: True
+   rows changed: [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7)]  n cols changed: 1 [np.int64(190)]
+b2 edited!=orig entries: 8 | ==best_1: True | ==best_2: True
+   idx changed: 8
+['best_1', 'best_2', 'edited', 'notes.md'] ['W0.npy', 'W1.npy', 'W2.npy', 'b0.npy', 'b1.npy', 'b2.npy']
+566
+['sys', 'types', 'NAMES', 'SHAPES', 'NORM', 'OBS_FIELDS', 'load_original', 'load', 'save_edit', 'drop_edit', 'edited', 'current_weights', 'normalize', 'policy_forward', 'policy_act', 'pd', 'tr', 'tg', 'k', 'lab', 'seeds', 'obs_tr', 'act_tr', 'obs_tg', 'act_tg', 'F', 'name', 'sl', 'd', 't', 'resp', 'd0', 'i', 's', 'Rot', 'consist', 'ph_tr', 'ph_tg', 'grasp_stats', 'tilt', 'timeline', 'steps', 'first_close', 'fc_tr', 'fc_tg', 'close_stats', 'r1', 'r2', 'r3', 'r4', 'e', 'o', 'o2', 'tt', 'p', 'p2', 'timeline2', 'W', 'std', 'nm', 'out', 'raw_out', 'collect', 'obs_', 'fc_', 'offs', 'X', 'base', 'fname', 'idx', 'delta', 'X2', 'DH', 'fk_flange', 'rng', 'allobs', 'sel', 'Q', 'P', 'R7', 'p7', 'A', 'bvec', 'sol', 'res', 'rk', 'sv', 'base_off', 'tool_off', 'pred', 'err', 'Re', 'Rrel', 'Rc', 'dev', 'summarize', 'contact_stats', 'rows_s', 'rows_f', 'r', 'rows', 'ok', 'bad', 'rs', 'sm', 'rws', 'zs', 'fk_site', 'jac', 'displace', 'dq', 'cart_cmd', 'Xs', 'As', 'cm', 'actual', 'pre_contact_states', 'height_profile', 'Xtr', 'Xtg', 'Xtr_m', 'pr', 'groups', 'patch_test', 't0', 'show_seq', 'aligned_states', 'Atr', 'Atg', 'profile_by_height', 'X3', 'o3', 'lift_onset', 'lo_tr', 'lo_tg', 'patch_generic', 'S', 'macro_states', 'off', 'b', 'line', 'dz', 'dr', 'matched_patch', 'Aall', 'Xlo', 'Xhi', 'flo', 'fhi', 'fb', 'dh1', 'dh0', 'c1', 'order', 'u', 'd0m', 'o0', 'cz', 'phase_relz', 'gA', 'phase_out', 'open_fingers', 'Xo', 'h', 'c', 'tl', 'first_grasp', 'n_tip_before', 'n_rec', 'lifted', 'tl_end', 'tipped', 'final_close_start', 'D', 'T', 'act_', 'v', 'tc', 'allX', 'sub', 'x', 'pre0', 'h0', 'pre1', 'h1', 'm0', 'm1', 'imp1', 'rms1', 'o1', 'fwd_from_h0', 'eff0', 'mx0', 'hh', 'mean', 'stdv', 'W_copy', 'Z_FLOOR', 'TOP_RATIO', 'cand_A']
+op), ok 0.045-0.065.
+- Hand tilt at contact = f(carton position) (train R2 0.96, matched corr 1.00); train success falls with tilt (97% <30deg, 68% 40-50, 0/3 >50); target: 7/9 above 36deg fail. Far cartons hit hardest.
+- Finger closing velocity drives the dive (cmd dz -6 static -> -19..-23 closing) and a sideways sweep. Open-finger dive on dive states: cmd dz -11..-19 at all heights 0.075..0.03, fwd cmd falls from +9 (1.5 cm short) to +2.6 (1.5 cm past); slower velocity readings -> more down, less forward. Open-finger lateral equilibrium is horizontally centred (gripper-frame +1.3..1.5 cm is roll projection).
+- Hover after place with forced-open fingers: equilibrium shift 2.2-2.8 cm, stable (eigs <0), hand 14-27 cm from carton -> harmless. No start-bin condition added.
+- Raw gripper output reaches +7.1 (+7.5 with open-finger readings) -> gate strength 6 too weak in stalled states -> c=10.
+- Units 229 (h0) and 190 (h1) are rank 2 and 1 least important by mean-ablation (rms 0.017, 0.0135).
+- FINAL (saved run 66, copy /work/best_2): C3 = cand_C(d0=0.011, c=10): release target h 0.040-0.043 (close frac 0 at >=0.045, 0.78 at 0.040, 1.0 <=0.035); train release 0.055-0.060. All 10 target failures: 0 pre-contact close steps allowed. Holds lifted unchanged; hold near floor -1..2 pts; arm |da| mean 0.005-0.02.
+- Variants: C1 (d0 .0114,c 6, /work/best_1) release 0.042 but beaten by raw>6; C2 (d0 .008,c 10) release 0.044 (first touch would sit at the edge of success range) -> not used.
+
+
+```

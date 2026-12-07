@@ -1,0 +1,46 @@
+OUTPUT of code run 44 of at most 150:
+```
+seed0 robot0
+TR t 10 off [ 0.019 -0.03   0.063] grip_a -0.58 fopen 0.076 |jv| 0.68 reach 0 grasp 0 lift 0 potz 0.870
+TR t 20 off [ 0.015 -0.027  0.038] grip_a +0.10 fopen 0.077 |jv| 0.51 reach 1 grasp 0 lift 0 potz 0.870
+TR t 30 off [ 0.009 -0.015  0.02 ] grip_a -0.21 fopen 0.075 |jv| 0.34 reach 1 grasp 0 lift 0 potz 0.870
+TR t 40 off [-0.025  0.019  0.008] grip_a +0.57 fopen 0.078 |jv| 0.47 reach 1 grasp 0 lift 0 potz 0.874
+TR t 50 off [-0.005  0.004  0.003] grip_a +0.64 fopen 0.039 |jv| 0.33 reach 1 grasp 1 lift 0 potz 0.875
+TR t 60 off [-0.005  0.004  0.004] grip_a +0.64 fopen 0.036 |jv| 0.40 reach 1 grasp 1 lift 1 potz 0.889
+TR t 80 off [-0.005  0.003  0.004] grip_a +0.90 fopen 0.036 |jv| 0.42 reach 1 grasp 1 lift 1 potz 0.918
+TR t120 off [-0.004  0.003  0.005] grip_a +0.90 fopen 0.037 |jv| 0.26 reach 1 grasp 1 lift 1 potz 0.972
+TR t250 off [-0.003  0.002  0.007] grip_a +1.00 fopen 0.034 |jv| 0.22 reach 1 grasp 1 lift 1 potz 1.009
+TR t450 off [-0.002  0.003  0.008] grip_a +1.00 fopen 0.032 |jv| 0.30 reach 1 grasp 1 lift 1 potz 1.012
+TG t 10 off [ 0.024 -0.048  0.035] grip_a -0.99 fopen 0.072 |jv| 0.68 reach 0 grasp 0 lift 0 potz 0.884
+TG t 20 off [ 0.003 -0.038  0.021] grip_a -0.03 fopen 0.075 |jv| 0.58 reach 1 grasp 0 lift 0 potz 0.884
+TG t 30 off [-0.005 -0.039  0.023] grip_a -0.54 fopen 0.072 |jv| 0.35 reach 1 grasp 0 lift 0 potz 0.884
+TG t 40 off [-0.01  -0.038  0.024] grip_a -0.76 fopen 0.069 |jv| 0.27 reach 1 grasp 0 lift 0 potz 0.884
+TG t 50 off [-0.014 -0.037  0.024] grip_a +0.33 fopen 0.067 |jv| 0.32 reach 1 grasp 0 lift 0 potz 0.884
+TG t 60 off [-0.014 -0.041  0.026] grip_a -0.77 fopen 0.070 |jv| 0.25 reach 0 grasp 0 lift 0 potz 0.884
+TG t 80 off [-0.019 -0.039  0.026] grip_a +0.16 fopen 0.068 |jv| 0.35 reach 0 grasp 0 lift 0 potz 0.884
+TG t120 off [-0.03  -0.027  0.026] grip_a -1.00 fopen 0.062 |jv| 0.18 reach 1 grasp 0 lift 0 potz 0.884
+TG t250 off [-0.037 -0.022  0.026] grip_a -0.39 fopen 0.060 |jv| 0.19 reach 0 grasp 0 lift 0 potz 0.884
+TG t450 off [-0.04  -0.019  0.026] grip_a +0.09 fopen 0.061 |jv| 0.27 reach 0 grasp 0 lift 0 potz 0.884
+seed0 robot1
+TR t 10 off [-0.062  0.077  0.042] grip_a -0.83 fopen 0.077 |jv| 0.65 reach 0 grasp 0 lift 0 potz 0.870
+TR t 20 off [-0.056  0.058  0.013] grip_a +0.04 fopen 0.077 |jv| 0.53 reach 0 grasp 0 lift 0 potz 0.870
+TR t 30 off [-0.055  0.039 -0.011] grip_a +0.34 fopen 0.067 |jv| 0.47 reach 0 grasp 0 lift 0 potz 0.870
+TR t 40 off [-0.045  0.03  -0.014] grip_a +0.93 fopen 0.032 |jv| 0.48 reach 0 grasp 1 lift 0 potz 0.874
+TR t 50 off [-0.044  0.031 -0.013] grip_a +0.29 fopen 0.030 |jv| 0.50 reach 0 grasp 1 lift 0 potz 0.875
+TR t 60 off [-0.045  0.032 -0.013] grip_a +1.00 fopen 0.028 |jv| 0.50 reach 0 grasp 1 lift 1 potz 0.889
+TR t 80 off [-0.046  0.033 -0.013] grip_a +0.77 fopen 0.024 |jv| 0.58 reach 0 grasp 1 lift 1 potz 0.918
+TR t120 off [-0.048  0.03  -0.013] grip_a +1.00 fopen 0.024 |jv| 0.41 reach 0 grasp 1 lift 1 potz 0.972
+TR t250 off [-0.046  0.031 -0.013] grip_a +0.69 fopen 0.032 |jv| 0.13 reach 0 grasp 1 lift 1 potz 1.009
+TR t450 off [-0.046  0.031 -0.012] grip_a +0.59 fopen 0.036 |jv| 0.14 reach 0 grasp 1 lift 1 potz 1.012
+TG t 10 off [-0.063  0.089  0.018] grip_a -0.72 fopen 0.072 |jv| 0.39 reach 0 grasp 0 lift 0 potz 0.884
+TG t 20 off [-0.061  0.086  0.018] grip_a -0.47 fopen 0.069 |jv| 0.19 reach 0 grasp 0 lift 0 potz 0.884
+TG t 30 off [-0.065  0.087  0.018] grip_a -0.02 fopen 0.071 |jv| 0.16 reach 0 grasp 0 lift 0 potz 0.884
+TG t 40 off [-0.065  0.086  0.018] grip_a -0.40 fopen 0.072 |jv| 0.17 reach 0 grasp 0 lift 0 potz 0.884
+TG t 50 off [-0.066  0.087  0.018] grip_a -0.18 fopen 0.073 |jv| 0.17 reach 0 grasp 0 lift 0 potz 0.884
+TG t 60 off [-0.066  0.086  0.018] grip_a +0.15 fopen 0.074 |jv| 0.27 reach 0 grasp 0 lift 0 potz 0.884
+TG t 80 off [-0.067  0.086  0.018] grip_a -0.18 fopen 0.074 |jv| 0.18 reach 0 grasp 0 lift 0 potz 0.884
+TG t120 off [-0.059  0.082  0.018] grip_a +0.27 fopen 0.054 |jv| 0.25 reach 0 grasp 0 lift 0 potz 0.884
+TG t250 off [-0.06   0.079  0.018] grip_a -0.01 fopen 0.046 |jv| 0.21 reach 0 grasp 0 lift 0 potz 0.884
+TG t450 off [-0.066  0.078  0.018] grip_a +0.21 fopen 0.037 |jv| 0.16 reach 0 grasp 0 lift 0 potz 0.884
+
+```

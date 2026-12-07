@@ -1,0 +1,33 @@
+OUTPUT of code run 91 of at most 150:
+```
+door-opening direction g (rad hinge per rad joint): [ 1.17  -1.035  0.999  0.849 -1.303  0.752  0.345] | R2 train 0.945 target 0.908 | cosine(train fit, target fit) 0.941 | n 9294, 1581
+
+TARGET hold (hinge > 0.3), per episode: final hinge | f0 f1 at end | commanded opening (mrad/step) original, reread-only, Q3 | a7 original, Q3
+  ep  0 succ 1: final hinge 0.390 max 0.390 | f0 0.0401 f1 -0.0004 |   90.3  118.1  119.3 | a7 +0.37 +0.59 | n 291
+  ep  1 succ 0: final hinge 0.271 max 0.303 | f0 0.0400 f1 -0.0003 |   67.2  106.9  108.3 | a7 +0.63 +0.98 | n 290
+  ep  2 succ 1: final hinge 0.400 max 0.401 | f0 0.0403 f1 -0.0005 |  145.5  164.8  165.8 | a7 +0.18 +0.32 | n 332
+  ep  3 succ 1: final hinge 0.386 max 0.391 | f0 0.0401 f1 -0.0003 |   88.6  117.8  119.5 | a7 +0.51 +0.77 | n 308
+  ep  4 succ 1: final hinge 0.400 max 0.401 | f0 0.0403 f1 -0.0005 |  141.6  160.5  161.1 | a7 +0.17 +0.31 | n 327
+  ep  5: never open (final hinge -0.000)
+  ep  6 succ 1: final hinge 0.400 max 0.400 | f0 0.0401 f1 -0.0004 |   89.0  119.5  121.2 | a7 +0.41 +0.62 | n 319
+  ep  7 succ 1: final hinge 0.400 max 0.400 | f0 0.0401 f1 -0.0004 |   98.3  126.2  127.6 | a7 +0.32 +0.51 | n 262
+  ep  8 succ 1: final hinge 0.394 max 0.398 | f0 0.0400 f1 -0.0003 |   74.0  105.6  107.5 | a7 +0.54 +0.78 | n 316
+  ep  9 succ 1: final hinge 0.314 max 0.314 | f0 0.0357 f1 -0.0027 |  162.2  178.9  179.5 | a7 +0.06 +0.26 | n 3
+  ep 10 succ 1: final hinge 0.368 max 0.373 | f0 0.0401 f1 -0.0003 |   80.3  112.9  114.5 | a7 +0.52 +0.79 | n 306
+  ep 11 succ 1: final hinge 0.400 max 0.401 | f0 0.0403 f1 -0.0005 |  126.8  146.8  147.7 | a7 +0.20 +0.33 | n 332
+  ep 12 succ 1: final hinge 0.400 max 0.401 | f0 0.0403 f1 -0.0005 |  134.4  155.0  155.5 | a7 +0.16 +0.31 | n 325
+  ep 13 succ 1: final hinge 0.400 max 0.400 | f0 0.0402 f1 -0.0005 |  113.0  136.7  137.8 | a7 +0.25 +0.40 | n 333
+  ep 14: never open (final hinge 0.025)
+  ep 15 succ 1: final hinge 0.400 max 0.401 | f0 0.0403 f1 -0.0005 |  126.5  151.9  152.9 | a7 +0.20 +0.37 | n 329
+  ep 16 succ 1: final hinge 0.364 max 0.374 | f0 0.0401 f1 -0.0003 |   78.8  112.2  114.1 | a7 +0.58 +0.87 | n 296
+  ep 17 succ 1: final hinge 0.400 max 0.400 | f0 0.0394 f1 -0.0004 |   73.7   98.9  100.1 | a7 +0.48 +0.68 | n 298
+  ep 18 succ 1: final hinge 0.382 max 0.386 | f0 0.0400 f1 -0.0003 |   76.7  109.1  110.8 | a7 +0.50 +0.75 | n 318
+  ep 19 succ 1: final hinge 0.398 max 0.398 | f0 0.0401 f1 -0.0004 |   93.1  119.6  120.8 | a7 +0.38 +0.61 | n 306
+  target hold, door at limit (>0.395): original 111.5, Q3 137.2 (n 3027) | door open but below limit: original 89.1, Q3 120.0 (n 2014)
+  a7 sign in target hold: original >0 share 0.997, Q3 >0 share 0.999
+
+TRAIN hold: commanded opening original 115.5, reread-only 126.0, Q3 126.0 | at limit: original 123.1 | per-episode q05 q50 q95 of original: [ 90.4 106.8 157.5] | fingers f0 0.0245 f1 -0.0069 | a7>0 share original 0.996 Q3 0.999
+target pull phase: commanded opening original 120.9, Q3 132.0 | fingers f0 0.0389 f1 -0.0160 (median)
+train pull phase: commanded opening original 116.4, Q3 122.1 | fingers f0 0.0275 f1 -0.0172 (median)
+
+```

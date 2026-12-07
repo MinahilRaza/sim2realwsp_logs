@@ -1,0 +1,17 @@
+OUTPUT of code run 54 of at most 150:
+```
+--- TARGET recorded hold states: n=600 states; pot bottom above table (cm) median 11.6
+   system raised -1.4 cm: | orig: intended dz mm/step r0 +20.93 r1 +4.96, grip>0 share 1.00/0.96 | B: intended dz mm/step r0 +21.37 r1 +10.77, grip>0 share 1.00/1.00 | A+B: intended dz mm/step r0 +4.97 r1 +6.30, grip>0 share 1.00/1.00 
+   system raised +0.0 cm: | orig: intended dz mm/step r0 +18.28 r1 +0.71, grip>0 share 1.00/1.00 | B: intended dz mm/step r0 +25.59 r1 +7.89, grip>0 share 1.00/1.00 | A+B: intended dz mm/step r0 +8.47 r1 +4.05, grip>0 share 1.00/1.00 
+   system raised +1.4 cm: | orig: intended dz mm/step r0 +17.82 r1 -5.08, grip>0 share 1.00/1.00 | B: intended dz mm/step r0 +26.67 r1 +4.01, grip>0 share 1.00/1.00 | A+B: intended dz mm/step r0 +14.74 r1 +0.88, grip>0 share 1.00/1.00 
+   system raised +2.8 cm: | orig: intended dz mm/step r0 +18.82 r1 -9.75, grip>0 share 1.00/1.00 | B: intended dz mm/step r0 +25.41 r1 -0.30, grip>0 share 1.00/1.00 | A+B: intended dz mm/step r0 +16.86 r1 -3.68, grip>0 share 1.00/1.00 
+   system raised +4.2 cm: | orig: intended dz mm/step r0 +20.33 r1 -13.25, grip>0 share 1.00/1.00 | B: intended dz mm/step r0 +25.28 r1 -4.21, grip>0 share 1.00/1.00 | A+B: intended dz mm/step r0 +18.25 r1 -7.62, grip>0 share 1.00/1.00 
+--- TRAIN recorded hold states: n=600 states; pot bottom above table (cm) median 14.0
+   system raised -1.4 cm: | orig: intended dz mm/step r0 +22.02 r1 +10.97, grip>0 share 1.00/0.92 | B: intended dz mm/step r0 +21.45 r1 +9.19, grip>0 share 1.00/0.92 | A+B: intended dz mm/step r0 +7.96 r1 +5.52, grip>0 share 1.00/0.92 
+   system raised +0.0 cm: | orig: intended dz mm/step r0 +17.07 r1 +7.29, grip>0 share 1.00/0.95 | B: intended dz mm/step r0 +16.28 r1 +6.06, grip>0 share 1.00/0.94 | A+B: intended dz mm/step r0 +12.32 r1 +5.80, grip>0 share 1.00/0.94 
+   system raised +1.4 cm: | orig: intended dz mm/step r0 +15.90 r1 +4.12, grip>0 share 1.00/0.96 | B: intended dz mm/step r0 +15.39 r1 +3.03, grip>0 share 0.99/0.94 | A+B: intended dz mm/step r0 +16.52 r1 +5.12, grip>0 share 0.99/0.94 
+   system raised +2.8 cm: | orig: intended dz mm/step r0 +15.24 r1 -3.04, grip>0 share 0.99/0.96 | B: intended dz mm/step r0 +14.78 r1 -3.70, grip>0 share 0.98/0.96 | A+B: intended dz mm/step r0 +21.63 r1 -0.79, grip>0 share 0.98/0.96 
+   system raised +4.2 cm: | orig: intended dz mm/step r0 +16.50 r1 -9.35, grip>0 share 0.97/0.96 | B: intended dz mm/step r0 +16.07 r1 -9.80, grip>0 share 0.96/0.95 | A+B: intended dz mm/step r0 +26.22 r1 -6.36, grip>0 share 0.96/0.95 
+size signal s: target hold pct 5/50/95 [0.86 0.92 0.94 0.96 0.99] | train hold [-0.15 -0.09 -0.06 -0.04 -0.  ] | target all steps [0.85 0.95 0.99 1.   1.  ] | train all steps [-0.25 -0.07 -0.03 -0.01  0.  ] | train min/max -4.37 0.0
+
+```

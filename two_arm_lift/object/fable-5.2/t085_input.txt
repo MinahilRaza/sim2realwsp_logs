@@ -1,0 +1,34 @@
+OUTPUT of code run 84 of at most 150:
+```
+  orig                       TARGET clean r0 0.24 r1 0.46 both 0.12 | t_touch med 15/15 p90 24/25 | not down 0.00/0.00 | rise mm 0/0
+  orig                       TRAIN  clean r0 0.71 r1 0.89 both 0.66 | t_touch med 25/24 p90 33/33 | not down 0.00/0.00 | rise mm 0/0
+     elapsed 1 s
+  B only                     TARGET clean r0 0.23 r1 0.43 both 0.09 | t_touch med 14/14 p90 22/28 | not down 0.00/0.00 | rise mm 0/0
+  B only                     TRAIN  clean r0 0.71 r1 0.89 both 0.66 | t_touch med 25/24 p90 33/33 | not down 0.00/0.00 | rise mm 0/0
+     elapsed 1 s
+  best_1 (3.03/1.97)         TARGET clean r0 0.84 r1 0.74 both 0.59 | t_touch med 37/27 p90 66/45 | not down 0.00/0.00 | rise mm 32/16
+  best_1 (3.03/1.97)         TRAIN  clean r0 0.75 r1 0.90 both 0.66 | t_touch med 44/34 p90 57/50 | not down 0.00/0.00 | rise mm 24/12
+     elapsed 2 s
+  best_2 (3.03/1.41)         TARGET clean r0 0.86 r1 0.75 both 0.65 | t_touch med 36/22 p90 68/39 | not down 0.00/0.00 | rise mm 31/5
+  best_2 (3.03/1.41)         TRAIN  clean r0 0.75 r1 0.88 both 0.65 | t_touch med 44/30 p90 56/42 | not down 0.00/0.00 | rise mm 20/0
+     elapsed 3 s
+  g_final (2.64/1.22)        TARGET clean r0 0.74 r1 0.72 both 0.50 | t_touch med 29/20 p90 57/39 | not down 0.00/0.00 | rise mm 19/1
+  g_final (2.64/1.22)        TRAIN  clean r0 0.78 r1 0.89 both 0.70 | t_touch med 36/28 p90 45/41 | not down 0.00/0.00 | rise mm 9/0
+     elapsed 4 s
+yaw arrays: yaw0 (20,) yaw0tr (100,) range -179.36749267578125 179.55599975585938
+<cell-82>:13: RuntimeWarning: Mean of empty slice
+  out_.append('yaw[%+d,%+d) n=%d: r0 %.2f r1 %.2f both %.2f' % (lo_y, hi_y, m_y.sum(), res[env]['clean'][0][m_y].mean(), res[env]['clean'][1][m_y].mean(), (res[env]['clean'][0] & res[env]['clean'][1])[m_y].mean()))
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+orig                   TARGET yaw[-61,-20) n=0: r0 nan r1 nan both nan | yaw[-20,+20) n=0: r0 nan r1 nan both nan | yaw[+20,+61) n=0: r0 nan r1 nan both nan
+orig                   TRAIN  yaw[-61,-20) n=0: r0 nan r1 nan both nan | yaw[-20,+20) n=0: r0 nan r1 nan both nan | yaw[+20,+61) n=0: r0 nan r1 nan both nan
+B only                 TARGET yaw[-61,-20) n=0: r0 nan r1 nan both nan | yaw[-20,+20) n=0: r0 nan r1 nan both nan | yaw[+20,+61) n=0: r0 nan r1 nan both nan
+B only                 TRAIN  yaw[-61,-20) n=0: r0 nan r1 nan both nan | yaw[-20,+20) n=0: r0 nan r1 nan both nan | yaw[+20,+61) n=0: r0 nan r1 nan both nan
+best_1 (3.03/1.97)     TARGET yaw[-61,-20) n=0: r0 nan r1 nan both nan | yaw[-20,+20) n=0: r0 nan r1 nan both nan | yaw[+20,+61) n=0: r0 nan r1 nan both nan
+best_1 (3.03/1.97)     TRAIN  yaw[-61,-20) n=0: r0 nan r1 nan both nan | yaw[-20,+20) n=0: r0 nan r1 nan both nan | yaw[+20,+61) n=0: r0 nan r1 nan both nan
+best_2 (3.03/1.41)     TARGET yaw[-61,-20) n=0: r0 nan r1 nan both nan | yaw[-20,+20) n=0: r0 nan r1 nan both nan | yaw[+20,+61) n=0: r0 nan r1 nan both nan
+best_2 (3.03/1.41)     TRAIN  yaw[-61,-20) n=0: r0 nan r1 nan both nan | yaw[-20,+20) n=0: r0 nan r1 nan both nan | yaw[+20,+61) n=0: r0 nan r1 nan both nan
+g_final (2.64/1.22)    TARGET yaw[-61,-20) n=0: r0 nan r1 nan both nan | yaw[-20,+20) n=0: r0 nan r1 nan both nan | yaw[+20,+61) n=0: r0 nan r1 nan both nan
+g_final (2.64/1.22)    TRAIN  yaw[-61,-20) n=0: r0 nan r1 nan both nan | yaw[-20,+20) n=0: r0 nan r1 nan both nan | yaw[+20,+61) n=0: r0 nan r1 nan both nan
+
+```

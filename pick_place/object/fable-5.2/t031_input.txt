@@ -1,0 +1,22 @@
+OUTPUT of code run 30 of at most 150:
+```
+recorded joint ranges (all data): min [-0.6  -0.18 -0.88 -2.73 -0.77  2.52 -0.56] max [ 0.45  1.76  0.7  -0.24  2.68  3.75  2.06]
+target aligned states displaced to 0.045: IK err 3.8e-16; min margin to joint limits per joint [ 2.57  0.6   2.61  0.75  2.67 -0.01  1.31]; q3 max -1.68; q1 max 1.17
+target aligned states displaced to 0.035: IK err 3.3e-16; min margin to joint limits per joint [ 2.57  0.57  2.61  0.76  2.68 -0.02  1.31]; q3 max -1.66; q1 max 1.19
+target aligned states displaced to 0.025: IK err 4.4e-16; min margin to joint limits per joint [ 2.57  0.54  2.61  0.78  2.68 -0.02  1.31]; q3 max -1.64; q1 max 1.22
+far-corner target episodes (seeds): [1, 4, 24, 35, 39, 40]
+   seed 1: carton xy [ 0.181 -0.324]; at contact-1 eef-milk 0.054; displaced to 0.030: q [-0.25  1.07 -0.1  -1.8   0.02  3.62  1.47], min margin 0.14, lowest eef z reached in episode 0.908
+   seed 4: carton xy [ 0.174 -0.383]; at contact-1 eef-milk 0.054; displaced to 0.030: q [-0.26  1.09 -0.17 -1.76  0.03  3.6   1.5 ], min margin 0.16, lowest eef z reached in episode 0.837
+   seed 24: carton xy [ 0.167 -0.372]; at contact-1 eef-milk 0.044; displaced to 0.030: q [-0.16  1.06 -0.23 -1.76  0.14  3.45  1.53], min margin 0.30, lowest eef z reached in episode 0.834
+   seed 35: carton xy [ 0.186 -0.308]; at contact-1 eef-milk 0.053; displaced to 0.030: q [-0.13  1.05 -0.17 -1.83  0.08  3.56  1.44], min margin 0.20, lowest eef z reached in episode 0.831
+   seed 39: carton xy [ 0.214 -0.388]; at contact-1 eef-milk 0.050; displaced to 0.030: q [-0.2   1.21 -0.23 -1.64  0.06  3.74  1.59], min margin 0.01, lowest eef z reached in episode 0.837
+   seed 40: carton xy [ 0.192 -0.391]; at contact-1 eef-milk 0.053; displaced to 0.030: q [-0.13  1.14 -0.29 -1.69  0.15  3.55  1.58], min margin 0.21, lowest eef z reached in episode 0.834
+train contact height 0.000-0.045: n  8 success 0.75
+train contact height 0.045-0.052: n 22 success 0.86
+train contact height 0.052-0.058: n 39 success 0.95
+train contact height 0.058-0.066: n 16 success 0.69
+train contact height 0.066-0.200: n 15 success 0.87
+train success: carton y < -0.33: 0.61 (n=23) | else 0.94 (n=77)
+train failures carton xy: [[0.12999999523162842, -0.3799999952316284], [0.11999999731779099, -0.10000000149011612], [0.09000000357627869, -0.36000001430511475], [0.17000000178813934, -0.3700000047683716], [0.1899999976158142, -0.30000001192092896], [0.20999999344348907, -0.38999998569488525], [0.1899999976158142, -0.38999998569488525], [0.1599999964237213, -0.33000001311302185], [-0.019999999552965164, -0.28999999165534973], [0.1899999976158142, -0.3700000047683716], [0.18000000715255737, -0.38999998569488525], [0.20999999344348907, -0.1599999964237213], [0.2199999988079071, -0.4000000059604645], [0.20999999344348907, -0.3400000035762787]]
+
+```

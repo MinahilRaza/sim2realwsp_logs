@@ -1,0 +1,25 @@
+OUTPUT of code run 13 of at most 150:
+```
+cube yaw per target episode [deg]: [ 49. 280. 245. 238. 338. 181. 163.   4.  48. 172. 313.  30. 280. 197. 352. 129.  54.  85. 143.  60.]
+bias x [mm]: [ 9.4 10.1  9.9 10.2 10.4  9.7  9.6  8.9 10.1  9.8  9.5 10.4 10.4 10.6  9.9 10.7 10.4 10.1 10.   9.6]
+bias y [mm]: [ 0.2 -0.1 -0.1  0.4  0.3 -0.1  0.1 -0.3  0.2  0.4 -0.9 -0.5 -0.1 -0.2  0.  -0.1  0.1 -0.5 -0.1  0.3]
+yaw range 4..352 deg ; corr(bias_y, sin yaw) 0.07 ; a cube-fixed 10 mm bias would give |bias_y| up to 10.0 mm, observed max 0.9 mm
+
+rms y wobble while lifted [mm]: episodes with a drop 0.729 (n=6) vs without 0.969 (n=14)
+
+residual rms vs intended action on bias-corrupted training obs, for different correction sizes:
+  correction  0.0 mm: residual 0.0593
+  correction  6.0 mm: residual 0.0238
+  correction  8.0 mm: residual 0.0119
+  correction  9.0 mm: residual 0.0060
+  correction 10.0 mm: residual 0.0000
+  correction 11.0 mm: residual 0.0060
+  correction 12.0 mm: residual 0.0119
+  correction 14.0 mm: residual 0.0238
+
+edited tensors: ['b0']
+saved b0 equals candidate: True | other tensors unchanged: True
+saved policy on target obs vs original on de-biased obs: max diff 4.04e-08
+copied to /work/best_1: ['b0.npy']
+
+```

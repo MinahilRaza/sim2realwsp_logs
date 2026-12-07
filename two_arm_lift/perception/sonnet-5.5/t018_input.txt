@@ -1,0 +1,8 @@
+OUTPUT of code run 17 of at most 150:
+```
+robot 0 eef-handle along bar (mm) mean/sd 22.6 23.6  radial 1.0  z -5.7  bias along bar mm mean -8.1 corr(off,biasproj) -0.68
+   frac where bias pushes outward (same sign as offset): 0.2
+robot 1 eef-handle along bar (mm) mean/sd -29.9 20.7  radial -10.1  z -10.2  bias along bar mm mean -8.0 corr(off,biasproj) 0.51
+   frac where bias pushes outward (same sign as offset): 0.86
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of code run 52 of at most 150:
+```
+gripper 0 dq coef [tgt-g, gv, 1] [0.0437 0.04   0.0002] R2 0.891 | qvel coef [0.9669 0.5755 0.0047] R2 0.761 n 2499
+gripper 1 dq coef [tgt-g, gv, 1] [0.0352 0.042  0.0002] R2 0.906 | qvel coef [0.7922 0.6716 0.0045] R2 0.812 n 2997
+TRAIN robot 0 median eef err cm t=5,10,15,20,25,30: [0.24 0.47 0.54 0.7  1.02 1.33]  90pct: [0.39 0.71 1.53 1.92 1.96 3.19]
+TRAIN robot 1 median eef err cm t=5,10,15,20,25,30: [0.15 0.26 0.3  0.47 0.69 1.24]  90pct: [0.25 0.53 0.63 1.06 1.25 3.76]
+TARGET robot 0 median eef err cm t=5,10,15,20,25,30: [0.22 0.67 0.89 2.16 4.25 4.82]  90pct: [ 0.56  1.01  1.78  5.32  8.3  10.24]
+TARGET robot 1 median eef err cm t=5,10,15,20,25,30: [0.18 0.37 0.51 0.95 2.35 5.13]  90pct: [0.27 0.88 2.67 5.5  7.81 8.63]
+{'robot0_joint_vel': np.float64(0.31), 'robot0_joint_acc': np.float64(0.605), 'robot0_eef_quat_site': np.float64(0.292), 'robot0_gripper_qpos': np.float64(0.253), 'robot0_gripper_qvel': np.float64(1.168), 'robot1_joint_vel': np.float64(0.3), 'robot1_joint_acc': np.float64(0.224), 'robot1_gripper_qpos': np.float64(0.146), 'robot1_gripper_qvel': np.float64(0.934)}
+
+```

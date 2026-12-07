@@ -1,0 +1,34 @@
+OUTPUT of code run 2 of at most 150:
+```
+[('pot_pos', slice(0, 3, None)), ('pot_quat', slice(3, 7, None)), ('handle0_xpos', slice(7, 10, None)), ('handle1_xpos', slice(10, 13, None)), ('gripper0_to_handle0', slice(13, 16, None)), ('gripper1_to_handle1', slice(16, 19, None)), ('robot0_joint_pos', slice(19, 26, None)), ('robot0_joint_pos_cos', slice(26, 33, None)), ('robot0_joint_pos_sin', slice(33, 40, None)), ('robot0_joint_vel', slice(40, 47, None)), ('robot0_joint_acc', slice(47, 54, None)), ('robot0_eef_pos', slice(54, 57, None)), ('robot0_eef_quat', slice(57, 61, None)), ('robot0_eef_quat_site', slice(61, 65, None)), ('robot0_gripper_qpos', slice(65, 67, None)), ('robot0_gripper_qvel', slice(67, 69, None)), ('robot1_joint_pos', slice(69, 76, None)), ('robot1_joint_pos_cos', slice(76, 83, None)), ('robot1_joint_pos_sin', slice(83, 90, None)), ('robot1_joint_vel', slice(90, 97, None)), ('robot1_joint_acc', slice(97, 104, None)), ('robot1_eef_pos', slice(104, 107, None)), ('robot1_eef_quat', slice(107, 111, None)), ('robot1_eef_quat_site', slice(111, 115, None)), ('robot1_gripper_qpos', slice(115, 117, None)), ('robot1_gripper_qvel', slice(117, 119, None))]
+max abs diff step0 per field:
+pot_pos 0.014
+pot_quat 0.0
+handle0_xpos 0.028
+handle1_xpos 0.028
+gripper0_to_handle0 0.028
+gripper1_to_handle1 0.028
+robot0_joint_pos 0.0
+robot0_joint_pos_cos 0.0
+robot0_joint_pos_sin 0.0
+robot0_joint_vel 0.0
+robot0_joint_acc 0.0
+robot0_eef_pos 0.0
+robot0_eef_quat 0.0
+robot0_eef_quat_site 0.0
+robot0_gripper_qpos 0.0
+robot0_gripper_qvel 0.0
+robot1_joint_pos 0.0
+robot1_joint_pos_cos 0.0
+robot1_joint_pos_sin 0.0
+robot1_joint_vel 0.0
+robot1_joint_acc 0.0
+robot1_eef_pos 0.0
+robot1_eef_quat 0.0
+robot1_eef_quat_site 0.0
+robot1_gripper_qpos 0.0
+robot1_gripper_qvel 0.0
+action step0 max diff [0.1425 0.     0.1619 0.2004 0.202  0.1023 0.2592 0.3471 0.2493 0.
+ 0.181  0.2109 0.1676 0.3928 0.1472 0.1982]
+
+```

@@ -1,0 +1,10 @@
+OUTPUT of code run 69 of at most 150:
+```
+  original                 TARGET entered r0 0.38 r1 0.68 both 0.29 | never blocked r0 0.28 r1 0.53 | t_enter med 23/18 p90 40/34
+  original                 TRAIN  entered r0 0.73 r1 0.94 both 0.71 | never blocked r0 0.65 r1 0.86 | t_enter med 28/27 p90 39/40
+TARGET robot0: recorded grasp ever 11/20, predicted entered 8/20, agreement 0.75; confusion (rec yes & pred yes 7, rec yes & pred no 4, rec no & pred yes 1, rec no & pred no 8); recorded first grasp t med 51, predicted entry t med (same seeds) 24
+TRAIN  robot0: recorded grasp ever 0.95, predicted entered 0.73, agreement 0.74; recorded first grasp t med 41, predicted entry t med 28
+TARGET robot1: recorded grasp ever 15/20, predicted entered 15/20, agreement 0.80; confusion (rec yes & pred yes 13, rec yes & pred no 2, rec no & pred yes 2, rec no & pred no 3); recorded first grasp t med 32, predicted entry t med (same seeds) 18
+TRAIN  robot1: recorded grasp ever 0.96, predicted entered 0.94, agreement 0.92; recorded first grasp t med 41, predicted entry t med 27
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of code run 36 of at most 150:
+```
+still states 1181 max |da| under A 0.0023787896325066504
+k 1.4: train L0 -0.14 frac>0 0.42 | target L0 +0.21 frac>0 0.57 | target shift-failure windows pos 1.12 | train approach dmax 0.119 held 0.009
+k 1.8: train L0 -0.20 frac>0 0.42 | target L0 -0.03 frac>0 0.45 | target shift-failure windows pos 0.78 | train approach dmax 0.219 held 0.018
+k 2.2: train L0 -0.25 frac>0 0.43 | target L0 -0.23 frac>0 0.39 | target shift-failure windows pos 0.65 | train approach dmax 0.302 held 0.027
+k 2.6: train L0 -0.29 frac>0 0.43 | target L0 -0.39 frac>0 0.34 | target shift-failure windows pos 0.55 | train approach dmax 0.369 held 0.036
+
+```

@@ -1,0 +1,20 @@
+OUTPUT of code run 75 of at most 150:
+```
+TRAIN flips: total 1770  A 191  B 1371  other 208  eps with A 52  eps with B 26
+flips while held: 155  of which B: 2  other: 153
+TARGET flips: total 540  A 45  B 445  other 50  eps with A 14  eps with B 6
+other flips (train) sample (ep,t): [[0, 212], [1, 113], [1, 453], [3, 116], [3, 494], [9, 279], [9, 480], [10, 154], [10, 208], [10, 371], [10, 456], [11, 159], [12, 169], [12, 197], [12, 211]]  n 208
+mean|d arm|: gates off 0.0120  gates on 0.0157 ; 99th pct off 0.031 ; max off 0.055
+<cell-75>:24: RuntimeWarning: Mean of empty slice
+  mm=~gate_on[:,lo:hi]; print(f'  steps {lo}-{hi}: mean|d arm| (off) {d_arm[:,lo:hi][mm].mean():.4f}')
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+  steps 0-30: mean|d arm| (off) nan
+  steps 30-80: mean|d arm| (off) 0.0141
+  steps 80-120: mean|d arm| (off) 0.0186
+  steps 120-200: mean|d arm| (off) 0.0119
+  steps 200-500: mean|d arm| (off) 0.0112
+predicted delay (steps) for high closes: [('tr', 1, -2.5, 99), ('tr', 2, -1.8, 2), ('tr', 4, -1.6, 1), ('tr', 14, -1.6, 1), ('tr', 16, -1.5, 1), ('tr', 18, -2.0, 99), ('tr', 25, -1.7, 1), ('tr', 37, -1.7, 2), ('tr', 43, -1.8, 2), ('tr', 49, -2.0, 3), ('tr', 54, -1.6, 1), ('tr', 57, -4.4, 99), ('tr', 64, -1.8, 2), ('tr', 65, -3.2, 99), ('tr', 67, -2.4, 99), ('tr', 69, -2.1, 99), ('tr', 73, -2.1, 99), ('tr', 82, -2.0, 4), ('tr', 84, -2.2, 99), ('tg', 1, -2.5, 5), ('tg', 2, -1.8, 2), ('tg', 4, -1.6, 1), ('tg', 6, -2.3, 4), ('tg', 14, -1.6, 1), ('tg', 16, -1.8, 2), ('tg', 18, -2.5, 99)]
+median delay 2.5  max 99
+
+```

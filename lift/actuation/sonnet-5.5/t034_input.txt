@@ -1,0 +1,12 @@
+OUTPUT of code run 33 of at most 150:
+```
+osc |eig| of target-env loop with edited-network jacobians; (kp25, kp35) for approach | grasp | hold
+orig                                 [(1.026, 1.081), (0.954, 0.993), (0.99, 1.08)]
+rows A (wrist/red x0.6)              [(0.885, 0.934), (0.952, 0.951), (0.963, 0.967)]
+acc cols -> 0                        [(0.984, 1.049), (0.942, 0.954), (1.02, 1.095)]
+acc cols x2.4 (restore magnitude)    [(1.107, 1.163), (0.985, 1.032), (1.001, 1.089)]
+vel cols x0.5                        [(1.042, 1.088), (0.983, 1.014), (1.015, 1.048)]
+anticipate tau=0.05 (q+tau*v)        [(1.056, 1.123), (0.964, 1.019), (1.037, 1.13)]
+anticipate tau=0.10 (q+tau*v)        [(1.088, 1.182), (0.985, 1.047), (1.052, 1.146)]
+
+```

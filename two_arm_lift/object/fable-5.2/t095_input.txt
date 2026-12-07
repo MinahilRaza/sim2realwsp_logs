@@ -1,0 +1,16 @@
+OUTPUT of code run 94 of at most 150:
+```
+r0 early t3-12 shoulder pre-clip under B: target median 2.8092, train median 3.2604, mean of both 3.0348, min 2.8092 | target p10/p25 2.064/2.470 train p10/p25 2.813/3.027 | per-episode-median: target min 1.664 p25 2.525; train p10 2.997 p25 3.181
+r1 early t3-12 shoulder pre-clip under B: target median 1.6706, train median 2.2646, mean of both 1.9676, min 1.6706 | target p10/p25 0.303/1.085 train p10/p25 1.189/1.677 | per-episode-median: target min 0.819 p25 1.134; train p10 1.516 p25 1.754
+  window t0-12: r1 target median 1.5387 train median 2.0956 mean 1.8171 | r0 target 2.6806 train 3.1606
+  window t3-9: r1 target median 1.4456 train median 2.1096 mean 1.7776 | r0 target 2.7116 train 3.1922
+  window t0-9: r1 target median 1.4029 train median 1.9734 mean 1.6882 | r0 target 2.6221 train 3.0465
+  window t5-14: r1 target median 1.9498 train median 2.5145 mean 2.2321 | r0 target 2.8414 train 3.3550
+  window t3-15: r1 target median 1.7931 train median 2.3868 mean 2.0900 | r0 target 2.7566 train 3.2864
+  window t0-15: r1 target median 1.6033 train median 2.2176 mean 1.9105 | r0 target 2.6663 train 3.2096
+  window t3-19: r1 target median 1.6702 train median 2.4356 mean 2.0529 | r0 target 2.6761 train 3.2758
+r1 train per-episode early median by yaw bin: [-61,-40) 1.52 [-40,-20) 1.83 [-20,+0) 2.21 [+0,+20) 2.79 [+20,+40) 3.10 [+40,+61) 3.08
+r1 low-yaw (yaw<20) train median 1.8272871011749185 | yaw<0 1.712682463047341 | yaw<40 2.038072429085166
+G_FINAL {0: 3.0348098470707705, 1: 1.4116591543802255} ratio r1 to gamB 0.7174532853593496 gsh 0.6991404011461319 gsh*gamB1 1.3756267726625144 gamB1/mult 1.513536392368277 g_tcal1 1.7294343563114964
+
+```

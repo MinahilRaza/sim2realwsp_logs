@@ -1,0 +1,11 @@
+OUTPUT of code run 27 of at most 150:
+```
+dq per m of z: [-0.36 -2.21 -0.53 -0.76 -0.42 -0.42 -0.38]  check Jz.v = 0.9858836469320038
+target orig L(dz): [ 0.164   0.0913  0.0536  0.0155 -0.0227 -0.0609 -0.0988 -0.1361 -0.2085]
+target E1   L(dz): [ 0.2277  0.1568  0.1199  0.0823  0.0444  0.0065 -0.0311 -0.0683 -0.1406]
+target  predicted rise of equilibrium under E1: 0.44 cm
+train orig L(dz): [ 0.1056  0.0289 -0.0096 -0.048  -0.0859 -0.1232 -0.1597 -0.1953 -0.2628]
+train E1   L(dz): [ 0.172   0.0961  0.0578  0.0196 -0.0182 -0.0555 -0.092  -0.1277 -0.1959]
+train  predicted rise of equilibrium under E1: 0.44 cm
+
+```

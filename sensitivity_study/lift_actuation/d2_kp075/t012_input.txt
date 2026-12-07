@@ -1,0 +1,31 @@
+OUTPUT of code run 11 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-11>", line 20, in <module>
+    print('%-18s'%c,scan2(Wc))
+                    ~~~~~^^^^
+  File "<cell-11>", line 10, in scan2
+    return ' | '.join('%s tgt med %.3f p90 %.3f trn p90 %.3f'%(nm,*scan(Wc,S_,held,37.5,2)[:2],scan(Wc,S_,held,50,0)[1]) for nm,S_,held in [('ap',ap,False),('gr',gr,False),('ho',ho,True)])
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell-11>", line 10, in <genexpr>
+    return ' | '.join('%s tgt med %.3f p90 %.3f trn p90 %.3f'%(nm,*scan(Wc,S_,held,37.5,2)[:2],scan(Wc,S_,held,50,0)[1]) for nm,S_,held in [('ap',ap,False),('gr',gr,False),('ho',ho,True)])
+                                                                   ~~~~^^^^^^^^^^^^^^^^^^^
+  File "<cell-7>", line 61, in scan
+    r=[rho(W,o,held,kp,delay) for o in states]; ab=np.array([x[0] for x in r]); per=np.array([ (2*np.pi/abs(np.angle(x[1])) if abs(np.angle(x[1]))>1e-3 else 0) for x in r])
+       ~~~^^^^^^^^^^^^^^^^^^^
+  File "<cell-7>", line 41, in rho
+    K=pol_gain(W,o); D=featJ(o[10:17],held)
+                       ~~~~~^^^^^^^^^^^^^^^
+  File "<cell-7>", line 22, in featJ
+    D=np.zeros((60,7)); J=Jac(q); D[10:17]=np.eye(7); D[17:24]=np.diag(-np.sin(q)); D[24:31]=np.diag(np.cos(q)); D[45:48]=J[:3]; D[48:52]=J[3:7]; D[52:56]=J[7:11]
+                          ~~~^^^
+  File "<cell-7>", line 13, in Jac
+    dq=q-q0; J=C[1:8].copy().T
+               ~^^^^^
+KeyError: slice(1, 8, None)
+
+```

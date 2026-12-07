@@ -1,0 +1,13 @@
+OUTPUT of code run 29 of at most 150:
+```
+42 joint_acc rec 0.00019 sur 0.00000
+43 joint_acc rec 4.49995 sur 0.00000
+44 joint_acc rec -0.02881 sur 0.00000
+45 joint_acc rec -2.29435 sur 0.00000
+46 joint_acc rec -0.00374 sur 0.00000
+47 joint_acc rec 0.67913 sur 0.00000
+48 joint_acc rec -0.00184 sur 0.00000
+policy on rec [-1.    1.    1.    1.   -1.    1.    0.76 -1.  ]
+policy on sur [-1.   -1.    1.    1.   -1.   -0.14 -0.91  1.  ]
+
+```

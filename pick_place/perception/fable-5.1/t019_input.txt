@@ -1,0 +1,14 @@
+OUTPUT of code run 18 of at most 150:
+```
+pre-grasp residual quantiles (mm): [ 2.6  5.   6.7  7.5 17. ]
+episodes with residual>8mm: [24 40 79 97]  their residual comps (mm):
+ [[ -2.4   7.2  -5.3]
+ [ -2.4   7.3  -6.2]
+ [ -3.1  11.2  -8.5]
+ [ -3.1  12.2 -11.4]]
+corr(residual, |q-q0|) 0.9694283926866717
+gripper yaw at grasp: mean -0.7269533356739921 std 0.304507789927886  range -1.745719972216611 -0.16722966710600384
+corr gripper yaw vs sin(2*carton yaw), cos(2*carton yaw): -0.14192030493637273 0.2609581204319439
+eef euler at grasp mean [-2.9073 -0.4264 -0.727 ] std [0.1703 0.141  0.3045]
+
+```

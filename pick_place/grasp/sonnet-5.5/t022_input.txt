@@ -1,0 +1,18 @@
+OUTPUT of code run 21 of at most 150:
+```
+top h1 units by change in z contribution (mm/step):
+  unit  58: dcontrib +0.982  zdir +0.563  h pre -0.88 post +0.87  a7 weight +0.04  a1 weight -0.15
+  unit  90: dcontrib +0.965  zdir +0.586  h pre -0.72 post +0.93  a7 weight -0.02  a1 weight -0.15
+  unit 115: dcontrib -0.782  zdir +0.468  h pre +0.85 post -0.82  a7 weight -0.11  a1 weight -0.13
+  unit  47: dcontrib +0.737  zdir -0.465  h pre +0.84 post -0.75  a7 weight +0.02  a1 weight +0.09
+  unit 134: dcontrib +0.683  zdir -0.601  h pre +0.28 post -0.86  a7 weight -0.12  a1 weight +0.11
+  unit 130: dcontrib +0.667  zdir -0.395  h pre +0.90 post -0.79  a7 weight -0.04  a1 weight +0.15
+  unit   0: dcontrib +0.635  zdir -0.390  h pre +0.77 post -0.86  a7 weight -0.05  a1 weight +0.10
+  unit 151: dcontrib +0.583  zdir -0.384  h pre +0.90 post -0.62  a7 weight -0.01  a1 weight +0.11
+  unit  75: dcontrib +0.489  zdir +0.334  h pre -0.76 post +0.71  a7 weight -0.01  a1 weight -0.12
+  unit  41: dcontrib +0.471  zdir -0.389  h pre +0.27 post -0.95  a7 weight -0.02  a1 weight +0.05
+  unit 214: dcontrib +0.469  zdir -0.289  h pre +0.86 post -0.76  a7 weight -0.03  a1 weight +0.10
+  unit  19: dcontrib +0.464  zdir +0.265  h pre -0.88 post +0.87  a7 weight +0.03  a1 weight -0.11
+total z contrib change 10.503 top12 share 0.61
+
+```

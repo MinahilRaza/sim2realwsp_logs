@@ -1,0 +1,13 @@
+OUTPUT of code run 26 of at most 150:
+```
+approach     n= 1250 g_pre p5  -1.29 p25  -0.94 med  -0.70 p75  -0.46 p95  -0.13
+onset        n=  300 g_pre p5  -1.15 p25   0.05 med   0.30 p75   0.83 p95   1.66
+stop         n=  246 g_pre p5   0.40 p25   2.00 med   3.53 p75   4.66 p95   6.11
+lift         n= 1699 g_pre p5   0.57 p25   2.07 med   3.38 p75   4.48 p95   5.61
+carry        n=  462 g_pre p5  -0.92 p25  -0.56 med  -0.17 p75   0.27 p95   1.68
+place_first  n=   86 g_pre p5  -1.23 p25  -0.62 med  -0.25 p75   0.08 p95   0.69
+pre_release  n=  516 g_pre p5  -1.13 p25  -0.74 med  -0.48 p75  -0.14 p95   0.63
+release      n=  344 g_pre p5  -1.75 p25  -0.90 med  -0.56 p75  -0.03 p95   0.94
+after        n= 4730 g_pre p5  -2.29 p25  -1.68 med  -0.82 p75   0.91 p95   1.70
+
+```

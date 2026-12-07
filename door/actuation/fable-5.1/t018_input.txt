@@ -1,0 +1,11 @@
+OUTPUT of code run 17 of at most 150:
+```
+original       | tr-approach MAE 0.000 signflip 0.00 | tr-turn MAE 0.000 signflip 0.00 | tr-release MAE 0.000 signflip 0.00 | tg-stall a0 +0.54 a1 +0.11 a2 +0.99 | tg-succ-turn MAE 0.000
+quats s=0.50   | tr-approach MAE 0.061 signflip 0.04 | tr-turn MAE 0.083 signflip 0.05 | tr-release MAE 0.073 signflip 0.09 | tg-stall a0 +0.63 a1 +0.43 a2 +0.99 | tg-succ-turn MAE 0.071
+quats s=0.35   | tr-approach MAE 0.081 signflip 0.06 | tr-turn MAE 0.110 signflip 0.07 | tr-release MAE 0.095 signflip 0.09 | tg-stall a0 +0.66 a1 +0.55 a2 +0.99 | tg-succ-turn MAE 0.095
+quats s=0.25   | tr-approach MAE 0.095 signflip 0.07 | tr-turn MAE 0.127 signflip 0.08 | tr-release MAE 0.110 signflip 0.10 | tg-stall a0 +0.67 a1 +0.63 a2 +0.99 | tg-succ-turn MAE 0.111
+quats s=0.00   | tr-approach MAE 0.131 signflip 0.09 | tr-turn MAE 0.173 signflip 0.10 | tr-release MAE 0.147 signflip 0.11 | tg-stall a0 +0.71 a1 +0.80 a2 +1.00 | tg-succ-turn MAE 0.152
+quats+cs s=0.50 | tr-approach MAE 0.088 signflip 0.06 | tr-turn MAE 0.115 signflip 0.07 | tr-release MAE 0.123 signflip 0.07 | tg-stall a0 +0.74 a1 +0.55 a2 +0.97 | tg-succ-turn MAE 0.097
+quats+cs s=0.25 | tr-approach MAE 0.145 signflip 0.09 | tr-turn MAE 0.184 signflip 0.11 | tr-release MAE 0.201 signflip 0.10 | tg-stall a0 +0.82 a1 +0.87 a2 +0.95 | tg-succ-turn MAE 0.159
+
+```

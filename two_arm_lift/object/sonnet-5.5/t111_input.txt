@@ -1,0 +1,13 @@
+OUTPUT of code run 110 of at most 150:
+```
+E5 r0: stuck gate-on frac 0.70 (E4 0.56)
+   aligned gate-on n 762: cmd z orig -33.0 E5 -6.5
+   aligned & h>3cm gate-on n 70: cmd z orig -23.5 E5 +5.3
+E5 r1: stuck gate-on frac 0.88 (E4 0.88)
+   aligned gate-on n 14: cmd z orig -20.2 E5 -12.0
+TR gate max E5: [0.003, 0.003]
+E5             TR: mean|da| 0.028 hold dh r0 +0.0cm r1 -0.0cm || TG: mean|da| 0.198 hold dh r0 +2.0cm r1 +2.2cm
+E5 TG r0 t@x 12.7 rad@x -0.054 Pst 0.29 hov 0.05 | rad20 -0.032 z20 +0.008 rad40 -0.018 z40 +0.014 || r1 t@x 16.1 rad@x -0.047 Pst 0.24 hov 0.00 | rad20 -0.036 z20 +0.014 rad40 -0.002 z40 -0.003
+E5 TR r0 t@x 24.4 rad@x -0.016 Pst 0.09 hov 0.00 | rad20 -0.032 z20 +0.040 rad40 +0.017 z40 -0.002 || r1 t@x 25.1 rad@x -0.027 Pst 0.14 hov 0.00 | rad20 -0.038 z20 +0.042 rad40 +0.009 z40 -0.018
+
+```

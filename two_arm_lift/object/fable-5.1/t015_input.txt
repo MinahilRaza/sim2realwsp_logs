@@ -1,0 +1,26 @@
+OUTPUT of code run 14 of at most 150:
+```
+TRAIN robot0 mean gain d(intended motion)/d(handle displacement) [rows inward,along,up; cols inward,along,up]
+ [[ 0.251 -0.049  0.004]
+ [ 0.009  0.282  0.057]
+ [ 0.085 -0.038  0.032]] 
+ std [[0.118 0.087 0.107]
+ [0.07  0.132 0.067]
+ [0.059 0.099 0.067]]
+TRAIN robot1 mean gain d(intended motion)/d(handle displacement) [rows inward,along,up; cols inward,along,up]
+ [[ 0.525  0.042 -0.007]
+ [-0.015  0.47  -0.016]
+ [ 0.194  0.015  0.004]] 
+ std [[0.21  0.109 0.066]
+ [0.124 0.223 0.049]
+ [0.114 0.135 0.039]]
+TARGET robot0 mean gain
+ [[ 0.25  -0.027 -0.   ]
+ [-0.012  0.289  0.068]
+ [ 0.116 -0.023  0.004]]
+TARGET robot1 mean gain
+ [[ 0.416  0.106 -0.011]
+ [ 0.006  0.357 -0.015]
+ [ 0.182  0.03  -0.002]]
+
+```

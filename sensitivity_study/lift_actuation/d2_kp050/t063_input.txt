@@ -1,0 +1,10 @@
+OUTPUT of code run 62 of at most 150:
+```
+saved candidate 1; edited: ['W2', 'b2']
+pending velocity at t+2 per unit action: [0.076 0.071 0.071 0.071 0.071 0.069 0.066]
+V2 map diag [0.64  0.891 0.482 0.878 0.596 0.77  0.649]  eig [0.475 0.609 0.639 0.648 0.648 0.847 1.072]
+V2 pre: train: rho 0.979 osc - slow 0.979 a7lf 2.1516 | target: rho 0.985 osc (np.float64(0.898), np.float64(0.72)) slow 0.985 a7lf 2.0721
+V2 hold: train: rho 0.939 osc - slow 0.939 a7lf 4.8369 | target: rho 0.951 osc - slow 0.951 a7lf 3.3317
+368
+
+```

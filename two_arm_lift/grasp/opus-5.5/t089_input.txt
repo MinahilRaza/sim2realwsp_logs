@@ -1,0 +1,16 @@
+OUTPUT of code run 87 of at most 150:
+```
+train hz p10/50/90 [-0.006  0.004  0.016]  dxy p50/90 [0.025 0.057]
+   hz [-1.000,-0.020) n=  1 grasp0 near close 0.00  final success 1.00  seeds [5]
+   hz [-0.020,-0.012) n=  2 grasp0 near close 0.00  final success 0.00  seeds [89, 98]
+   hz [-0.012,-0.005) n=  9 grasp0 near close 0.89  final success 0.78  seeds 
+   hz [-0.005,+0.005) n= 39 grasp0 near close 0.95  final success 0.92  seeds 
+   hz [+0.005,+1.000) n= 45 grasp0 near close 0.93  final success 0.89  seeds 
+target hz p10/50/90 [-0.023  0.003  0.014]  dxy p50/90 [0.015 0.057]
+   hz [-1.000,-0.020) n=  3 grasp0 near close 0.00  final success 0.33  seeds [5, 10, 13]
+   hz [-0.020,-0.012) n=  1 grasp0 near close 0.00  final success 0.00  seeds [18]
+   hz [-0.012,-0.005) n=  2 grasp0 near close 0.50  final success 0.00  seeds [14, 17]
+   hz [-0.005,+0.005) n=  7 grasp0 near close 0.86  final success 0.57  seeds [0, 1, 6, 7, 12, 15, 16]
+   hz [+0.005,+1.000) n=  7 grasp0 near close 0.86  final success 0.71  seeds [2, 3, 4, 8, 9, 11, 19]
+
+```

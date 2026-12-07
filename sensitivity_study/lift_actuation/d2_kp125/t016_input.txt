@@ -1,0 +1,40 @@
+OUTPUT of code run 14 of at most 150:
+```
+== original
+  reach    target: d1 1.085/T4.7 d2 1.117/T8.8 d3 1.141/T11.5 | train d0 0.791/T2.4 | per-state d2 median 1.150, frac<1.03 0.00
+  pregrasp target: d1 1.209/T4.7 d2 1.226/T7.3 d3 1.212/T10.1 | train d0 1.179/T2.0 | per-state d2 median 1.208, frac<1.03 0.00
+  hold     target: d1 1.499/T4.5 d2 1.360/T6.7 d3 1.276/T9.0 | train d0 1.545/T2.0 | per-state d2 median 1.403, frac<1.03 0.00
+== gain .85 (actuator ratio only)
+  reach    target: d1 1.004/T4.7 d2 1.069/T9.0 d3 1.103/T11.8 | train d0 0.725/T20.8 | per-state d2 median 1.089, frac<1.03 0.04
+  pregrasp target: d1 1.106/T4.7 d2 1.159/T7.4 d3 1.163/T10.3 | train d0 0.992/T2.0 | per-state d2 median 1.139, frac<1.03 0.00
+  hold     target: d1 1.387/T4.5 d2 1.292/T6.7 d3 1.226/T9.0 | train d0 1.302/T2.0 | per-state d2 median 1.332, frac<1.03 0.00
+== gain .5 all joints
+  reach    target: d1 0.773/T4.7 d2 0.909/T9.7 d3 0.976/T12.8 | train d0 0.699/T39.7 | per-state d2 median 0.914, frac<1.03 1.00
+  pregrasp target: d1 0.877/T7.8 d2 0.961/T7.8 d3 1.011/T11.0 | train d0 0.724/T41.4 | per-state d2 median 0.964, frac<1.03 1.00
+  hold     target: d1 1.071/T4.6 d2 1.086/T6.8 d3 1.073/T9.1 | train d0 0.744/T2.0 | per-state d2 median 1.117, frac<1.03 0.08
+== lead only
+  reach    target: d1 1.237/T4.7 d2 1.212/T7.2 d3 1.190/T9.9 | train d0 0.885/T2.3 | per-state d2 median 1.219, frac<1.03 0.00
+  pregrasp target: d1 1.429/T4.5 d2 1.343/T7.0 d3 1.289/T9.6 | train d0 1.514/T2.0 | per-state d2 median 1.291, frac<1.03 0.00
+  hold     target: d1 1.707/T4.4 d2 1.488/T6.6 d3 1.373/T8.9 | train d0 1.898/T2.0 | per-state d2 median 1.499, frac<1.03 0.00
+== lead + cut wob
+  reach    target: d1 0.889/T6.0 d2 1.067/T9.0 d3 1.120/T11.9 | train d0 0.497/T58.2 | per-state d2 median 1.044, frac<1.03 0.40
+  pregrasp target: d1 1.002/T5.8 d2 1.148/T8.7 d3 1.180/T11.6 | train d0 0.493/T29.8 | per-state d2 median 1.115, frac<1.03 0.00
+  hold     target: d1 1.152/T5.3 d2 1.181/T8.3 d3 1.186/T11.2 | train d0 0.924/T62.9 | per-state d2 median 1.188, frac<1.03 0.08
+== lead + gain .5 wob
+  reach    target: d1 0.857/T4.8 d2 0.940/T7.4 d3 0.985/T11.1 | train d0 0.504/T5.7 | per-state d2 median 0.956, frac<1.03 1.00
+  pregrasp target: d1 0.973/T4.7 d2 1.055/T7.4 d3 1.079/T10.1 | train d0 0.679/T2.0 | per-state d2 median 1.017, frac<1.03 0.72
+  hold     target: d1 1.218/T4.6 d2 1.181/T6.9 d3 1.151/T9.3 | train d0 1.039/T2.0 | per-state d2 median 1.218, frac<1.03 0.08
+== lead+cut + gain .5 wob, 1 on j1 j3
+  reach    target: d1 0.586/T7.9 d2 0.854/T11.1 d3 0.960/T14.1 | train d0 0.414/T91.3 | per-state d2 median 0.826, frac<1.03 1.00
+  pregrasp target: d1 0.683/T7.3 d2 0.929/T10.3 d3 1.017/T13.3 | train d0 0.542/T44.0 | per-state d2 median 0.906, frac<1.03 1.00
+  hold     target: d1 0.954/T65.7 d2 1.000/T8.8 d3 1.051/T12.2 | train d0 0.943/T69.4 | per-state d2 median 1.017, frac<1.03 0.56
+== lead+cut + gain .5 wob, .85 on j1 j3
+  reach    target: d1 0.581/T7.9 d2 0.851/T11.1 d3 0.959/T14.1 | train d0 0.410/T58.5 | per-state d2 median 0.818, frac<1.03 1.00
+  pregrasp target: d1 0.682/T7.2 d2 0.929/T10.3 d3 1.017/T13.2 | train d0 0.545/T43.4 | per-state d2 median 0.907, frac<1.03 1.00
+  hold     target: d1 0.943/T71.0 d2 0.983/T9.0 d3 1.040/T12.4 | train d0 0.934/T78.0 | per-state d2 median 0.989, frac<1.03 0.68
+== lead+cut + gain .4 wob, .6 on j1 j3
+  reach    target: d1 0.487/T8.3 d2 0.779/T12.7 d3 0.910/T15.5 | train d0 0.403/T58.4 | per-state d2 median 0.740, frac<1.03 1.00
+  pregrasp target: d1 0.559/T6.8 d2 0.857/T10.8 d3 0.966/T13.9 | train d0 0.501/T113.0 | per-state d2 median 0.843, frac<1.03 1.00
+  hold     target: d1 0.931/T96.1 d2 0.936/T90.3 d3 0.971/T13.2 | train d0 0.928/T117.7 | per-state d2 median 0.944, frac<1.03 1.00
+
+```

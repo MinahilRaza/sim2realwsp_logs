@@ -1,0 +1,44 @@
+OUTPUT of code run 7 of at most 150:
+```
+0 tr held 0-499 n=398 off start +0.1673 end +0.0011 tilt start 0.0 mid 9.5 end 9.9 maxtilt 9.9 w 0.0417->0.0153
+0 tg held 0-499 n=269 off start +0.1673 end +0.0084 tilt start 0.0 mid 2.6 end 6.7 maxtilt 23.6 w 0.0417->0.0452
+1 tr held 0-499 n=403 off start +0.2053 end +0.0181 tilt start 0.0 mid 2.4 end 5.3 maxtilt 5.3 w 0.0417->0.0419
+1 tg held 0-499 n=403 off start +0.2053 end +0.0206 tilt start 0.0 mid 8.4 end 16.6 maxtilt 16.6 w 0.0417->0.0423
+2 tr held 0-499 n=406 off start +0.1983 end +0.0134 tilt start 0.0 mid 5.1 end 9.4 maxtilt 9.4 w 0.0417->0.0401
+2 tg held 0-499 n=406 off start +0.1983 end +0.0136 tilt start 0.0 mid 5.2 end 11.7 maxtilt 11.7 w 0.0417->0.0448
+3 tr held 0-499 n=405 off start +0.1932 end +0.0044 tilt start 0.0 mid 14.9 end 10.8 maxtilt 16.9 w 0.0417->0.0396
+3 tg held 0-499 n=405 off start +0.1932 end +0.0073 tilt start 0.0 mid 4.0 end 10.5 maxtilt 10.5 w 0.0417->0.0412
+4 tr held 0-499 n=413 off start +0.1674 end +0.0115 tilt start 0.0 mid 2.4 end 2.9 maxtilt 3.2 w 0.0417->0.0413
+4 tg held 0-499 n=413 off start +0.1674 end +0.0125 tilt start 0.0 mid 2.5 end 2.8 maxtilt 3.0 w 0.0417->0.0438
+5 tr held 0-499 n=400 off start +0.1644 end -0.0037 tilt start 0.0 mid 3.0 end 3.5 maxtilt 6.2 w 0.0417->0.0426
+5 tg held 0-499 n=400 off start +0.1644 end -0.0015 tilt start 0.0 mid 3.5 end 7.0 maxtilt 7.0 w 0.0417->0.0431
+6 tr held 0-499 n=396 off start +0.2004 end -0.0068 tilt start 0.0 mid 2.3 end 3.1 maxtilt 3.4 w 0.0417->0.0401
+6 tg held 0-491 n=62 off start +0.2004 end +0.0126 tilt start 0.0 mid 1.5 end 2.3 maxtilt 2.4 w 0.0417->0.0414
+7 tr held 0-499 n=401 off start +0.1629 end -0.0014 tilt start 0.0 mid 3.7 end 6.4 maxtilt 6.5 w 0.0417->0.0429
+7 tg held 0-499 n=401 off start +0.1629 end +0.0008 tilt start 0.0 mid 5.2 end 9.9 maxtilt 10.2 w 0.0417->0.0436
+8 tr held 0-461 n=358 off start +0.1765 end +0.0325 tilt start 0.0 mid 9.6 end 50.6 maxtilt 95.8 w 0.0417->0.0070
+8 tg held 0-499 n=272 off start +0.1765 end +0.0128 tilt start 0.0 mid 3.5 end 6.5 maxtilt 24.2 w 0.0417->0.0444
+9 tr held 0-499 n=405 off start +0.1877 end +0.0063 tilt start 0.0 mid 3.6 end 5.2 maxtilt 5.3 w 0.0417->0.0399
+9 tg held 0-499 n=405 off start +0.1877 end +0.0077 tilt start 0.0 mid 5.1 end 9.6 maxtilt 9.9 w 0.0417->0.0408
+10 tr held 0-499 n=407 off start +0.1802 end +0.0113 tilt start 0.0 mid 25.0 end 12.5 maxtilt 27.2 w 0.0417->0.0450
+10 tg held 0-499 n=408 off start +0.1802 end +0.0090 tilt start 0.0 mid 5.2 end 8.4 maxtilt 8.6 w 0.0417->0.0495
+11 tr held 0-499 n=394 off start +0.1910 end -0.0064 tilt start 0.0 mid 3.4 end 3.6 maxtilt 4.2 w 0.0417->0.0412
+11 tg held 0-499 n=395 off start +0.1910 end -0.0032 tilt start 0.0 mid 6.5 end 14.7 maxtilt 14.7 w 0.0417->0.0443
+12 tr held 0-499 n=401 off start +0.1862 end +0.0029 tilt start 0.0 mid 2.7 end 2.8 maxtilt 3.0 w 0.0417->0.0398
+12 tg held 0-499 n=401 off start +0.1862 end +0.0035 tilt start 0.0 mid 2.6 end 2.5 maxtilt 3.0 w 0.0417->0.0406
+13 tr held 0-499 n=402 off start +0.1676 end -0.0064 tilt start 0.0 mid 3.3 end 3.2 maxtilt 5.8 w 0.0417->0.0423
+13 tg held 0-499 n=402 off start +0.1676 end -0.0054 tilt start 0.0 mid 4.3 end 4.4 maxtilt 5.5 w 0.0417->0.0431
+14 tr held 0-499 n=407 off start +0.1808 end +0.0100 tilt start 0.0 mid 2.6 end 4.1 maxtilt 4.2 w 0.0417->0.0412
+14 tg held 0-499 n=407 off start +0.1808 end +0.0112 tilt start 0.0 mid 3.1 end 7.2 maxtilt 7.4 w 0.0417->0.0416
+15 tr held 0-499 n=296 off start +0.1879 end -0.0011 tilt start 0.0 mid 9.5 end 9.8 maxtilt 44.4 w 0.0417->0.0153
+15 tg held 0-120 n=15 off start +0.1879 end +0.0365 tilt start 0.0 mid 0.0 end 70.8 maxtilt 91.6 w 0.0417->0.0019
+16 tr held 0-499 n=328 off start +0.1861 end +0.0002 tilt start 0.0 mid 6.1 end 4.1 maxtilt 47.5 w 0.0417->0.0404
+16 tg held 0-473 n=14 off start +0.1861 end +0.0371 tilt start 0.0 mid 27.4 end 32.7 maxtilt 38.9 w 0.0417->0.0046
+17 tr held 0-499 n=398 off start +0.1588 end -0.0052 tilt start 0.0 mid 3.2 end 3.8 maxtilt 3.9 w 0.0417->0.0422
+17 tg held 0-499 n=398 off start +0.1588 end -0.0039 tilt start 0.0 mid 3.4 end 4.6 maxtilt 4.7 w 0.0417->0.0430
+18 tr held 0-499 n=329 off start +0.1772 end +0.0016 tilt start 0.0 mid 1.7 end 9.8 maxtilt 38.8 w 0.0417->0.0449
+18 tg held 0-499 n=82 off start +0.1772 end -0.0073 tilt start 0.0 mid 21.0 end 2.5 maxtilt 24.2 w 0.0417->0.0486
+19 tr held 0-499 n=399 off start +0.1705 end -0.0048 tilt start 0.0 mid 5.9 end 8.5 maxtilt 8.5 w 0.0417->0.0405
+19 tg held 0-499 n=399 off start +0.1705 end -0.0014 tilt start 0.0 mid 7.1 end 13.0 maxtilt 13.0 w 0.0417->0.0439
+
+```

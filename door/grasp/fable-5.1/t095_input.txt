@@ -1,0 +1,9 @@
+OUTPUT of code run 93 of at most 150:
+```
+B train far: mean +7.71 q05 +5.12 q95 +8.87 | preopen: mean +7.87 q05 +6.39 q95 +8.96 | open: mean +1.58 q05 -8.83 q95 +6.56 | turn: mean -4.02 q05 -8.52 q95 +2.79 | pull: mean -9.35 q05 -10.27 q95 -8.33 | done: mean -9.78 q05 -10.18 q95 -9.05 |
+B target far: mean +7.71 q05 +5.05 q95 +8.79 | preopen: mean +7.97 q05 +6.64 q95 +8.90 | open: mean -4.26 q05 -9.90 q95 +6.26 | turn: mean -3.16 q05 -8.54 q95 +2.03 | pull: mean -9.00 q05 -10.01 q95 -8.13 | done: mean -9.77 q05 -10.06 q95 -9.47 |
+A train far: mean +5.39 q05 +2.56 q95 +7.65 | preopen: mean +7.87 q05 +5.82 q95 +8.97 | open: mean +2.22 q05 -10.28 q95 +7.62 | turn: mean -4.01 q05 -9.46 q95 +3.42 | pull: mean -10.54 q05 -11.47 q95 -9.52 | done: mean -10.76 q05 -11.35 q95 -9.59 |
+A target far: mean +5.29 q05 +2.51 q95 +7.42 | preopen: mean +7.81 q05 +5.59 q95 +8.83 | open: mean -4.83 q05 -11.29 q95 +6.89 | turn: mean -3.22 q05 -9.56 q95 +2.25 | pull: mean -10.20 q05 -11.36 q95 -9.36 | done: mean -10.92 q05 -11.29 q95 -10.47 |
+pre-clip a7 quantiles in far phase (train): [-0.26  0.35  1.01]  preopen: [-0.44  0.26  1.02]
+
+```

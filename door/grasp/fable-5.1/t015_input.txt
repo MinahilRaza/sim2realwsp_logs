@@ -1,0 +1,19 @@
+OUTPUT of code run 14 of at most 150:
+```
+a in [-1,-0.9): n=8, mean dq=-0.00025, std=0.00000
+a in [-0.9,-0.5): n=27, mean dq=-0.00026, std=0.00007
+a in [-0.5,-0.1): n=212, mean dq=-0.00042, std=0.00032
+a in [-0.1,0.1): n=296, mean dq=-0.00144, std=0.00115
+a in [0.1,0.5): n=833, mean dq=-0.00116, std=0.00103
+a in [0.5,0.9): n=501, mean dq=-0.00060, std=0.00077
+a in [0.9,1.01): n=123, mean dq=-0.00120, std=0.00047
+train approach n= 3839 mean=0.218 frac>0=0.740 frac=+1=0.045 frac=-1=0.007
+train grasp/turn n= 14504 mean=-0.089 frac>0=0.435 frac=+1=0.046 frac=-1=0.052
+train pull n= 2990 mean=0.057 frac>0=0.634 frac=+1=0.000 frac=-1=0.001
+train open n= 29257 mean=0.551 frac>0=0.996 frac=+1=0.000 frac=-1=0.000
+target approach n= 732 mean=0.194 frac>0=0.745 frac=+1=0.044 frac=-1=0.007
+target grasp/turn n= 4349 mean=-0.027 frac>0=0.519 frac=+1=0.026 frac=-1=0.047
+target pull n= 615 mean=0.084 frac>0=0.628 frac=+1=0.000 frac=-1=0.000
+target open n= 5041 mean=0.358 frac>0=0.997 frac=+1=0.000 frac=-1=0.000
+
+```

@@ -1,0 +1,17 @@
+OUTPUT of code run 32 of at most 150:
+```
+train_slow           1.086
+train_max            1.522
+target_slow          1.090
+target_max           1.090
+tg_slow_no_jpos      1.068
+tg_slow_no_cossin    1.055
+tg_slow_no_eef       1.077
+tg_slow_no_quat      1.070
+tg_slow_no_cube      1.093
+tg_slow_no_vel       1.064
+tg_slow_no_acc       1.075
+tg_slow_no_pos       1.045
+frac train slow-mode>1: 0.6333333333333333  target slow-mode>1: 0.9333333333333333
+
+```

@@ -1,0 +1,36 @@
+OUTPUT of code run 75 of at most 150:
+```
+  TRAIN  approach_t0_12         n=  1300: post-clip action change rms: shoulders 0.897 (mean r0 -0.939, r1 -0.488) | other joints 0.000 | grippers 0.000, gripper sign flips 0.000
+  TRAIN  approach_t13_30        n=  1800: post-clip action change rms: shoulders 0.268 (mean r0 -0.233, r1 -0.034) | other joints 0.001 | grippers 0.001, gripper sign flips 0.000
+  TRAIN  grasped_on_table       n=   644: post-clip action change rms: shoulders 0.225 (mean r0 -0.053, r1 +0.017) | other joints 0.004 | grippers 0.002, gripper sign flips 0.000
+  TRAIN  lift                   n=  2734: post-clip action change rms: shoulders 0.214 (mean r0 -0.042, r1 +0.005) | other joints 0.011 | grippers 0.004, gripper sign flips 0.000
+  TRAIN  hold                   n= 16573: post-clip action change rms: shoulders 0.211 (mean r0 +0.045, r1 +0.056) | other joints 0.046 | grippers 0.019, gripper sign flips 0.001
+  TARGET approach_t0_12         n=   260: post-clip action change rms: shoulders 1.167 (mean r0 -1.215, r1 -0.773) | other joints 0.378 | grippers 0.108, gripper sign flips 0.021
+  TARGET approach_t13_30        n=   360: post-clip action change rms: shoulders 0.701 (mean r0 -0.668, r1 -0.378) | other joints 0.454 | grippers 0.208, gripper sign flips 0.121
+  TARGET grasped_on_table       n=   246: post-clip action change rms: shoulders 0.650 (mean r0 -0.579, r1 -0.414) | other joints 0.423 | grippers 0.155, gripper sign flips 0.012
+  TARGET lift                   n=   581: post-clip action change rms: shoulders 0.499 (mean r0 -0.370, r1 -0.319) | other joints 0.370 | grippers 0.127, gripper sign flips 0.028
+  TARGET hold                   n=  1157: post-clip action change rms: shoulders 0.646 (mean r0 -0.549, r1 -0.610) | other joints 0.367 | grippers 0.119, gripper sign flips 0.018
+per recorded target seed: recorded outcome | predicted (contact model) entered r0/r1 original -> final | clean first touchdown r0/r1 final
+  seed  0 yaw  +34.5 recorded F (g0   -1, g1   -1) | orig 1/1 -> final 1/1 (t 68/14) | clean 1/1
+  seed  1 yaw  +34.5 recorded F (g0   -1, g1   47) | orig 0/1 -> final 1/1 (t 72/18) | clean 1/1
+  seed  2 yaw  +24.2 recorded S (g0   80, g1   31) | orig 0/1 -> final 1/1 (t 42/24) | clean 1/1
+  seed  3 yaw  -42.4 recorded F (g0   -1, g1   -1) | orig 0/1 -> final 1/1 (t 44/41) | clean 1/1
+  seed  4 yaw  +49.8 recorded F (g0   -1, g1  269) | orig 0/1 -> final 1/0 (t 82/-1) | clean 1/0
+  seed  5 yaw  -49.7 recorded F (g0   -1, g1   31) | orig 0/1 -> final 1/1 (t 42/40) | clean 1/1
+  seed  6 yaw  +36.0 recorded S (g0   49, g1   27) | orig 1/1 -> final 1/1 (t 51/21) | clean 0/0
+  seed  7 yaw  -16.6 recorded F (g0   -1, g1   -1) | orig 0/0 -> final 1/1 (t 35/30) | clean 1/1
+  seed  8 yaw   -6.1 recorded F (g0   -1, g1   32) | orig 0/1 -> final 1/1 (t 28/26) | clean 1/1
+  seed  9 yaw  -27.9 recorded F (g0   -1, g1   -1) | orig 0/0 -> final 1/1 (t 36/45) | clean 1/0
+  seed 10 yaw  -32.0 recorded F (g0   -1, g1   -1) | orig 0/0 -> final 1/1 (t 35/42) | clean 0/0
+  seed 11 yaw   -4.8 recorded F (g0   31, g1   45) | orig 1/1 -> final 1/1 (t 120/22) | clean 1/1
+  seed 13 yaw  -59.8 recorded S (g0   47, g1   46) | orig 0/0 -> final 1/1 (t 41/49) | clean 1/1
+  seed 17 yaw   -1.3 recorded S (g0   28, g1   27) | orig 1/1 -> final 1/1 (t 41/23) | clean 1/1
+  seed 19 yaw  -42.9 recorded S (g0   51, g1   30) | orig 1/1 -> final 1/1 (t 40/37) | clean 1/1
+  seed 21 yaw  +17.5 recorded S (g0   80, g1   32) | orig 0/1 -> final 1/1 (t 51/25) | clean 1/1
+  seed 22 yaw  +23.9 recorded S (g0  374, g1   48) | orig 1/1 -> final 0/1 (t -1/17) | clean 0/1
+  seed 26 yaw  +22.0 recorded S (g0  378, g1   31) | orig 1/1 -> final 0/1 (t -1/19) | clean 1/1
+  seed 30 yaw  +47.5 recorded S (g0  148, g1  151) | orig 0/0 -> final 1/1 (t 76/42) | clean 1/0
+  seed 36 yaw   +5.9 recorded S (g0   27, g1   32) | orig 1/1 -> final 1/1 (t 36/24) | clean 1/1
+recorded failures predicted to have both arms entered under the final edit: 9/10; recorded successes: 8/10
+
+```

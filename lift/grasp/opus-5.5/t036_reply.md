@@ -1,0 +1,7 @@
+HYPOTHESIS: The target cube is about 3× heavier. The policy's payload compensation is sized for the light cube (stalls/sag, addressed by Fix A), and heavy cubes rotate out of marginal grasps. A cube that ends up rolled onto a side face (tilt 90°) is read by the policy as an unfamiliar orientation, even though it is geometrically identical to an upright cube, and the policy then deadlocks with its gripper closed instead of regrasping.
+
+The segment table shows a striking pattern. Every long closed-empty deadlock has the cube tilted ~90°: training eps 57, 65 and 89 (a7 = +1.00 for 116-311 steps) and target ep 15 (377 steps, a7 +0.54). Most short, recovered segments have the cube upright (tilt 0-5°). The cube is symmetric, so a 90°-rolled cube is physically the same task. But its quaternion has large x/y components the policy rarely saw (training cubes only rotate about z), and their normalised values may be extreme or clipped. I will check the normalisation statistics of cube_quat. Then I will run a causal counterfactual on the deadlocked states: replace the recorded quaternion with the symmetry-equivalent orientation closest to upright (same physical cube) and see whether the policy then commands the gripper open (a7 < 0) and moves to regrasp. If canonicalising the quaternion flips a7 negative, the deadlock is caused by how the policy reads the cube orientation.
+
+```python
+print('obs_mean quat', NORM['obs_mean'][3:7].round(4) if 'obs_mean' in NORM else NORM.keys())
+```

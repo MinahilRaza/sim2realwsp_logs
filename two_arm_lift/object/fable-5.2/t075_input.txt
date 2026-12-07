@@ -1,0 +1,23 @@
+OUTPUT of code run 74 of at most 150:
+```
+both grasped, pot on table: n train 644, n target 246
+  TRAIN  orig : intended dz mm/step r0 +23.9 (p25 +16.6, p75 +31.9) r1 +14.8 (p25 +11.0, p75 +21.2); shoulder pre-clip r0 -1.00 r1 -1.49; sum r0+r1 +37.7
+  TRAIN  B    : intended dz mm/step r0 +23.9 (p25 +16.6, p75 +31.9) r1 +14.8 (p25 +11.0, p75 +21.2); shoulder pre-clip r0 -0.99 r1 -1.49; sum r0+r1 +37.8
+  TRAIN  FINAL: intended dz mm/step r0 +25.4 (p25 +19.1, p75 +32.2) r1 +14.5 (p25 +10.6, p75 +20.8); shoulder pre-clip r0 -1.03 r1 -1.53; sum r0+r1 +40.0
+  TARGET orig : intended dz mm/step r0 -10.0 (p25 -19.5, p75 +1.1) r1 +5.1 (p25 -3.8, p75 +12.4); shoulder pre-clip r0 +0.28 r1 -0.56; sum r0+r1 -5.1
+  TARGET B    : intended dz mm/step r0 -1.0 (p25 -10.7, p75 +4.9) r1 +11.6 (p25 +8.2, p75 +14.9); shoulder pre-clip r0 -0.38 r1 -1.16; sum r0+r1 +8.5
+  TARGET FINAL: intended dz mm/step r0 -3.1 (p25 -8.0, p75 +3.5) r1 +11.9 (p25 +8.3, p75 +15.3); shoulder pre-clip r0 -0.36 r1 -1.18; sum r0+r1 +8.5
+TRAIN  recorded: both grasped ever 0.91 (first at t med 47); of those lift 1.00, both->lift steps med 7 p90 13; both->success steps med 38 p90 69
+TARGET recorded: both grasped ever 0.50 (first at t med 50); of those lift 1.00, both->lift steps med 10 p90 94; both->success steps med 82 p90 211
+   target seed  2 S: both grasped first 80, lift first 165, success first 275, steps on table while both grasped 50, final pot bottom height cm 15.4
+   target seed  6 S: both grasped first 49, lift first 69, success first 149, steps on table while both grasped 1, final pot bottom height cm 12.0
+   target seed 11 F: both grasped first 45, lift first 54, success first 135, steps on table while both grasped 10, final pot bottom height cm 9.7
+   target seed 13 S: both grasped first 47, lift first 51, success first 77, steps on table while both grasped 4, final pot bottom height cm 12.0
+   target seed 17 S: both grasped first 28, lift first 38, success first 103, steps on table while both grasped 11, final pot bottom height cm 11.1
+   target seed 19 S: both grasped first 51, lift first 59, success first 82, steps on table while both grasped 8, final pot bottom height cm 13.8
+   target seed 21 S: both grasped first 80, lift first 255, success first 431, steps on table while both grasped 148, final pot bottom height cm 13.1
+   target seed 22 S: both grasped first 374, lift first 87, success first 165, steps on table while both grasped 0, final pot bottom height cm 11.4
+   target seed 30 S: both grasped first 151, lift first 172, success first 269, steps on table while both grasped 3, final pot bottom height cm 11.7
+   target seed 36 S: both grasped first 32, lift first 42, success first 86, steps on table while both grasped 11, final pot bottom height cm 10.4
+
+```

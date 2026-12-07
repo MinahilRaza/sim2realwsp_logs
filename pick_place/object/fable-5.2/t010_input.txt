@@ -1,0 +1,8 @@
+OUTPUT of code run 9 of at most 150:
+```
+base offset [-0.5   -0.1    0.912] tool offset (link7 frame) [ 0.    -0.     0.203]
+FK position residual: rms [0. 0. 0.] max 0.0004301687928412179
+const tool rotation (quat xyzw) [ 0.     0.     0.383 -0.924] euler zyx deg [-45.029  -0.     -0.001]
+orientation residual deg: mean 0.01848654105589526 max 0.05568200598611788
+
+```

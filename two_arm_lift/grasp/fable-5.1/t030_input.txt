@@ -1,0 +1,20 @@
+OUTPUT of code run 29 of at most 150:
+```
+tier B units [np.int64(18), np.int64(22), np.int64(26), np.int64(37), np.int64(52), np.int64(54), np.int64(114), np.int64(154), np.int64(156), np.int64(161), np.int64(167), np.int64(180), np.int64(210), np.int64(238)]
+two-tier A4 B2        : target pre-contact j1 sums min   2.9 mean   8.5 (n<0: 0) | early dev j2 -0.134 rad, max|dev| 0.177 | train mean|da| appr/clos/hold 0.041/0.020/0.008 frac>0.3 0.25/0.06/0.017 | train post-contact lift -3.69
+two-tier A4 B1.5      : target pre-contact j1 sums min   2.5 mean   7.8 (n<0: 0) | early dev j2 -0.090 rad, max|dev| 0.138 | train mean|da| appr/clos/hold 0.035/0.019/0.007 frac>0.3 0.21/0.06/0.015 | train post-contact lift -3.72
+two-tier A3 B2        : target pre-contact j1 sums min   2.1 mean   7.6 (n<0: 0) | early dev j2 -0.115 rad, max|dev| 0.161 | train mean|da| appr/clos/hold 0.032/0.016/0.006 frac>0.3 0.20/0.05/0.012 | train post-contact lift -3.74
+   selective k=4 train hold slips n=609: mean|da| 0.112 grip0 flips 0.117 a0grip orig 0.09 new 0.13 j1 orig 0.29 new 0.31
+   selective k=4 target hold slips n=948: mean|da| 0.102 grip0 flips 0.124 a0grip orig -0.05 new -0.03 j1 orig 0.33 new 0.37
+   two-tier A4B2 train hold slips n=609: mean|da| 0.132 grip0 flips 0.117 a0grip orig 0.09 new 0.14 j1 orig 0.29 new 0.28
+   two-tier A4B2 target hold slips n=948: mean|da| 0.127 grip0 flips 0.132 a0grip orig -0.05 new -0.03 j1 orig 0.33 new 0.35
+   uniform 2.5 train hold slips n=609: mean|da| 0.236 grip0 flips 0.030 a0grip orig 0.09 new 0.11 j1 orig 0.29 new 0.26
+   uniform 2.5 target hold slips n=948: mean|da| 0.235 grip0 flips 0.024 a0grip orig -0.05 new -0.05 j1 orig 0.33 new 0.31
+seed 65 steps 41-59: orig j1  [ 1.    1.    1.    1.    1.    0.1   0.08 -0.42 -0.54 -0.82 -1.   -0.45 -0.42 -0.5  -1.   -0.39 -0.65 -1.    0.2 ]
+               sel k=4 j1  [ 1.    1.    1.    1.    1.    1.    1.    0.48  0.43  0.05 -0.42  0.55  0.2   0.16 -0.54  0.37 -0.21 -0.74  0.99]  (contact at idx 15 )
+seed 72 steps 24-44: orig j1  [ 1.    0.15  1.    0.64  1.    0.75 -0.25  1.   -0.    0.07 -0.06 -1.    0.64 -1.   -0.84  0.33 -1.   -1.   -0.47 -1.   -1.  ]
+               sel k=4 j1  [ 1.    0.21  1.    1.    1.    1.    0.67  1.    0.65  0.84  0.84 -0.38  1.   -1.    0.44  1.   -0.06  0.01  0.45 -0.22 -0.05]  (contact at idx 17 )
+seed 79 steps 38-56: orig j1  [ 1.    1.    1.    0.95  1.    1.    0.2   0.22 -0.11 -0.54  0.2  -0.54 -1.    0.15 -0.84 -0.35 -0.04 -1.   -0.95]
+               sel k=4 j1  [ 1.    1.    1.    1.    1.    1.    1.    1.    0.58  0.26  1.    0.33  0.08  1.    0.02  0.73  0.57 -1.   -1.  ]  (contact at idx 15 )
+
+```

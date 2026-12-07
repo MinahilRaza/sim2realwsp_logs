@@ -1,0 +1,9 @@
+OUTPUT of code run 37 of at most 150:
+```
+keys ['obs_mean', 'obs_var', 'epsilon', 'clip_obs'] clip 10.0 eps 1e-08
+quat mean [0.005  0.005  0.6211 0.0126] std [0.092  0.0887 0.3274 0.7003]
+initial quats x,y,z,w ranges [-0.     0.     0.004 -0.999] [0. 0. 1. 1.]
+initial yaw deg range 0.5 356.3
+training yaw mid 178.4
+
+```

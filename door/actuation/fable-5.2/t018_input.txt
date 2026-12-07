@@ -1,0 +1,10 @@
+OUTPUT of code run 17 of at most 150:
+```
+fitted base position [-0.56  -0.     0.912]  tool offset in flange frame [-0.    -0.     0.097]
+FK position residual: rms 0.00004 m, max 0.00021 m
+eef_quat xyzw spread of R_fl^T R_obs across samples (max std of entries): 0.0001
+eef_quat wxyz spread of R_fl^T R_obs across samples (max std of entries): 0.4044
+eef_quat_site xyzw spread of R_fl^T R_obs across samples (max std of entries): 0.0001
+eef_quat_site wxyz spread of R_fl^T R_obs across samples (max std of entries): 0.3283
+
+```

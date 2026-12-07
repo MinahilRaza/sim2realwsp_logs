@@ -1,0 +1,20 @@
+OUTPUT of code run 55 of at most 150:
+```
+pre1[125] hold: train mean 3.30 p5 2.07 | target mean 2.32 p5 0.95 p50 2.20
+total linear attribution -1.052  actual mean diff -0.976
+       gripper_qpos[1] shift -0.00789  sens +31.81/unit  -> -0.251
+           cube_pos[2] shift -0.01047  sens +22.72/unit  -> -0.238
+           cube_pos[0] shift +0.01632  sens -13.50/unit  -> -0.220
+      joint_pos_cos[6] shift -0.00524  sens +37.74/unit  -> -0.198
+      joint_pos_sin[6] shift +0.00510  sens -33.48/unit  -> -0.171
+          joint_pos[6] shift +0.00730  sens -22.89/unit  -> -0.167
+      joint_pos_cos[3] shift +0.04529  sens +2.10/unit  -> +0.095
+            eef_pos[0] shift +0.01185  sens +7.86/unit  -> +0.093
+           eef_quat[0] shift -0.00025  sens -357.66/unit  -> +0.090
+       gripper_qpos[0] shift +0.00570  sens -15.04/unit  -> -0.086
+      eef_quat_site[3] shift +0.00289  sens +26.44/unit  -> +0.076
+          joint_pos[3] shift +0.05368  sens +1.16/unit  -> +0.062
+      joint_pos_cos[1] shift -0.02865  sens -1.99/unit  -> +0.057
+      joint_pos_sin[2] shift -0.00469  sens +12.07/unit  -> -0.057
+
+```

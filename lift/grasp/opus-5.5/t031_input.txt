@@ -1,0 +1,17 @@
+OUTPUT of code run 30 of at most 150:
+```
+n pairs 14
+median diff [-0.0008 -0.0464 -0.0016  0.0266  0.      0.022   0.0034]
+mean diff   [-0.004  -0.0411  0.0026  0.0263  0.0013  0.0184  0.0034] 
+se [0.0032 0.0049 0.0045 0.0038 0.0017 0.0062 0.0023]
+1.93 x train hold action [-0.     -0.0552 -0.0009  0.0122  0.0005  0.0212 -0.0012]
+Cartesian (mm/step) of median diff [ 1.748 -0.069  1.704]  of 1.93x train [ 1.521 -0.014  1.744]
+reach far                  h191 mean -0.75 p05 -1.00 p50 -1.00 p95 +0.98
+open near cube             h191 mean -0.52 p05 -0.99 p50 -0.84 p95 +0.80
+closing, cube on table     h191 mean +0.87 p05 +0.33 p50 +0.97 p95 +1.00
+lifted held                h191 mean +0.98 p05 +0.90 p50 +0.99 p95 +1.00
+low held 0.823-0.84        h191 mean +0.92 p05 +0.53 p50 +0.99 p95 +1.00
+closed empty               h191 mean +0.93 p05 +0.74 p50 +0.98 p95 +1.00
+all train states h191 p05,p50,p95 [-1.    0.99  1.  ]
+
+```

@@ -1,0 +1,94 @@
+TASK. You are given the weights of a robot control policy: a small MLP trained with PPO to open a latched door with a Franka Panda arm (turn the handle, then pull the door open). In its training environment it opens the door in about 19 of 20 episodes. It was then run in a TARGET environment, where it did not behave as expected. Find out why, and repair the policy by EDITING ITS WEIGHTS DIRECTLY: work out what goes wrong inside the network in the target environment and fix it with targeted changes you can justify.
+
+WHAT YOU KNOW ABOUT THE TARGET ENVIRONMENT. Nothing beyond the recorded rollouts: it is the same task with the same robot, the same observations and the same actions. Use the data to figure out the difference in the environment and the reason for policy failures.
+
+HOW IT WILL BE MEASURED. After you finish, your edited policy runs 200 unseen episodes in the target environment; its success rate there is the score. It also runs 200 unseen episodes in the training environment; that result is reported, not required. Only weight values can change (same tensor names and shapes).
+
+AIM FOR A ROBUST FIX. The target episodes can start from other initial states (door placement and rotation, arm noise) than the 20 you have. A fix that works across the situations the task can produce, and that would keep working if conditions varied somewhat, is better than one tuned to the recorded episodes (e.g. thresholds or set points matched to a few cases). Prefer fixes that address the cause over fixes that patch individual failure cases.
+
+THE TASK AND THE ROBOT (training environment; MuJoCo via robosuite 1.5.2, "Door" task).
+- A 7-joint Franka Panda arm with a parallel two-finger gripper stands at a table (world frame, metres). In front of it is a hinged door in a fixed frame: a wooden door leaf (0.44 m wide, 0.58 m high, 4 cm thick) with a lever handle. The door is locked by a latch: the handle must first be turned (rotated about its own axis) to pull the latch out of the frame; only then can the door swing open about its vertical hinge. The hinge opens from 0 to at most 0.4 rad.
+- Per episode the door assembly is placed at a random position (x within 2 cm, y within 2 cm) and rotated about the vertical axis by a random angle of up to 0.25 rad. The arm starts in a fixed home pose with small random joint noise.
+- Control at 20 Hz, 500 steps per episode (25 s), no early termination.
+- SUCCESS: at the last step of the episode the door is open by more than 0.3 rad (hinge_qpos > 0.3).
+
+REWARD (the shaped robosuite Door reward the policy was trained on with PPO; computed after each step, in [0, 1]).
+- If the door is open (hinge_qpos > 0.3 rad): r = 1.
+- Otherwise: r = reach + turn, with reach = 0.25 * (1 - tanh(10 * d)), d = distance (m) from the gripper's grip site (eef_pos) to the handle, i.e. the norm of handle_to_eef_pos; and turn = min(0.25, 0.25 * |handle_qpos| / (pi / 2)), i.e. up to 0.25 for turning the handle by 90 degrees.
+- Episode return = sum of the 500 per-step rewards (maximum 500). PPO used discount 0.99.
+
+ACTION (8 values, each clipped to [-1, 1]).
+- a[0:7]: joint position targets, target_i = current joint position_i + 0.05 * a[i] rad. A joint-space impedance controller (kp 50, critically damped, with gravity compensation) produces the joint torques that track these targets.
+- a[7]: gripper, +1 close, -1 open.
+
+OBSERVATION (64 values, raw units; the names and slices are in OBS_FIELDS and in the obs_fields array of each data file).
+0-2 door_pos (m, door leaf body) | 3-5 handle_pos (m) | 6 hinge_qpos (door opening angle, rad) | 7-9 door_to_eef_pos (m, door_pos - eef_pos) | 10-12 handle_to_eef_pos (m, handle_pos - eef_pos) | 13 handle_qpos (handle turning angle, rad) | 14-20 joint_pos (rad) | 21-27 joint_pos_cos | 28-34 joint_pos_sin | 35-41 joint_vel (rad/s) | 42-48 joint_acc (rad/s^2) | 49-51 eef_pos (m) | 52-55 eef_quat | 56-59 eef_quat_site | 60-61 gripper_qpos (finger joint positions, m) | 62-63 gripper_qvel (m/s).
+
+THE POLICY (deterministic PPO actor, file /data/policy.npz).
+x = clip((obs - obs_mean) / sqrt(obs_var + epsilon), -clip_obs, clip_obs)   (observation normalisation, fixed)
+h0 = tanh(W0 x + b0) (256) ; h1 = tanh(W1 h0 + b1) (256) ; action = clip(W2 h1 + b2, -1, 1)
+Shapes: W0 (256, 64), b0 (256), W1 (256, 256), b1 (256), W2 (8, 256), b2 (8). Editable: W0, b0, W1, b1, W2, b2. obs_mean, obs_var, epsilon, clip_obs are read-only (edits of W0 and b0 can act on the normalised inputs). The architecture is fixed; only values can change.
+
+DATA (read-only in /data; .npz files with obs [E, 500, 64] = observation before each action, actions [E, 500, 8] = action executed, rewards [E, 500], is_success [E, 500] = door open by more than 0.3 rad after the step, success [E] = episode success (last step), episode_return [E], seed [E], obs_fields).
+- /data/rollout_labels.csv: one label per rollout: file, episode index, seed, label (success / failure) and episode_return. The same values are in the success and episode_return arrays of each .npz file.
+- /data/train_rollouts.npz: 100 rollouts of the policy in the TRAINING environment.
+- /data/target_rollouts.npz: 20 rollouts of the same policy in the TARGET environment. Target episode i starts from the same initial state (door placement and rotation, arm noise) as training episode i, for i = 0..19.
+
+
+WHAT COUNTS. Edits that come from understanding the network: identify the components responsible (units, directions, input or output pathways) and change them with evidence. Prefer edits that make the policy's own computation account for the changed environment, for example what it reads from its inputs, what it anticipates, or how strongly it acts. Overrides that bypass the learned behaviour (e.g. hand-designed gated controllers written into repurposed units) are a fallback; say which kind of edit you used and why. Rescaling selected rows, columns or units for a physical reason is allowed. Refused by save_edit: editing the observation normalisation, and any edit that only multiplies a whole tensor by a constant.
+
+WHAT YOU HAVE.
+1. A persistent Python kernel (no internet, no GPU, no simulator): variables survive between code blocks. /data is read-only, /work is your read-write folder. Available: numpy, scipy (including scipy.optimize, for models of the data only; see RULES), pandas, matplotlib (save figures to /work), scikit-learn, torch (as an array library; gradients are disabled). Defined in advance: NAMES, SHAPES, OBS_FIELDS (name -> slice of the 64 observation values), NORM (normalisation constants), load(name) (your current edit if any, else the original), load_original(name), save_edit(name, array), drop_edit(name), edited(), current_weights(), normalize(obs), policy_forward(W, obs) -> (x, pre0, h0, pre1, h1, out), policy_act(W, obs). Your edits live in /work/edited and are what gets submitted. To run code, reply with exactly one block that starts with ```python. If its last line is an expression, its value is shown. One run may take up to 300 seconds and 16 GB; output is cut at 10000 characters. You may run code up to 150 times.
+2. A rollout tool: none. There is no simulator: you cannot run new episodes in either environment. Everything you know about the target environment is in /data/target_rollouts.npz.
+
+HOW TO WORK.
+1. Diagnose first: compare how the policy behaves in the target rollouts with the training rollouts (matched episodes start from the same initial state). Find out what is different and why the policy fails, before you edit.
+2. Localize causally: correlation is not enough. Check with counterfactual forward passes on recorded observations that changing a component changes the action the way you predict, and try several strengths.
+3. Test edits offline: Since you cannot run the policy in the target environment, use the data to infer what an edit should achieve and check it. The training rollouts show which action the policy intends in each situation; the target rollouts show how actions play out in the target environment. Before you save an edit, state the offline check that should show it works (for example, which recorded situations should produce which actions, and why), and report the result.
+4. Compare alternatives: comparing at least two fundamentally different fixes, with numbers for both environments, is preferred, to make sure the solution you submit is robust and not just the first one that seemed to work.
+5. Check robustness: test every candidate edit on all recorded situations (all target episodes and the training rollouts, which cover many more initial states), see in which phases of the task the actions change, and check that the fix does not rely on details of only a few episodes.
+6. Measure honestly: success over n episodes has a standard error of about 50/sqrt(n) percentage points. You cannot measure success yourself; predict the effect of edits with forward passes on recorded observations and say how confident you are.
+7. Keep /work/notes.md up to date (findings with numbers, edits tried and their measured or predicted effect, the current best edit). It is shown to you again when the conversation is restarted. Keep copies of good edits (e.g. copy /work/edited to /work/best_1/).
+
+FORMAT OF EVERY REPLY.
+Line 1: HYPOTHESIS: <one sentence: your current best explanation of why the policy does not behave as expected in the target environment, naming the specific cause or causes; or "HYPOTHESIS: unknown" if you have none yet>
+Then, in plain English (3-8 sentences): what the last result showed, what you conclude, what you will do now and why, and what outcome would confirm or refute your hypothesis.
+Then exactly one code block (```python, or ```rollout if you have a rollout budget). Replies without the HYPOTHESIS line or without an explanation are sent back unrun.
+
+RULES. The data is for gaining insight and identifying fixes; the weights are then set by edits you compute from those insights. Not allowed: (a) automatic differentiation through the policy network (autograd, backpropagation), optimizers or any training of its weights, fitting its weights to data by least squares or any other optimization method (e.g. least squares on a layer, behaviour cloning, minimizing a loss over weight values), and automated search over weights (no loop that scores many candidate weight sets and keeps the best); (b) physics simulators or simulation libraries; (c) internet. Allowed: Remembered values may be used, but treat them as assumptions, not facts: the real system may differ, so check them against the data before relying on them, and say where you used them. CODE: run all code through the ```python blocks of your replies; do not hide code in strings (exec, eval), in files you import, or in subprocesses. Use fixed random seeds. Every block is logged, every optimizer call and every saved edit is recorded, and the audit re-runs all your blocks in order to check that they reproduce your submitted edit exactly.
+
+HOW THE SESSION RUNS. It ends when you reply with FINAL ANSWER, or when all 150 code runs are used (at most 250 turns). When you finish, the tensors in /work/edited are submitted. Your last reply has no code block: the HYPOTHESIS line, then FINAL ANSWER, followed by five labelled parts: DIAGNOSIS (what is different in the target environment and why the policy fails there), EVIDENCE (the numbers that support it), FIX (what you changed in the weights, which kind of edit it is, why, and which alternatives you compared), EXPECTED (the effect you expect in the target environment, and how robust the fix is), CODE (the numbers of the code runs that computed and saved the submitted edit).
+
+
+THIS IS A CONTINUATION. Earlier conversation was closed to keep the context short. Used so far: 40 of 150 code runs, rollouts {'training': 0, 'target': 0}. Current edit (/work/edited): ['W0.npy', 'W1.npy', 'b0.npy', 'b1.npy']. Files in /work: ['best_1', 'edited', 'notes.md'].
+YOUR NOTEBOOK (/work/notes.md, last 8,000 characters):
+```
+# NOTES (door policy repair)
+## Diagnosis (runs 1-14)
+- Target env = same task, arm dynamics identical; GRIPPER IS WEAK: finger speed capped at 0.050 m/s in target (train up to 0.157); under sustained close/open command the finger velocity plateaus (force cap ~1/4 if damping 100, remembered value, unverified).
+- Gripper responds to sign(a7) only (integrated command, 0.2/step) -> cannot ask for more force.
+- Target 17/20 vs train 18/20 on the same initial states. Target failures: ep5, ep14 (finger 0 stalls on handle face, handle never enters gripper), ep1 (door reaches 0.303 then sags to 0.271).
+- Geometry: finger axis = local y of eef_quat frame, depth = local x. Handle enters only when f0 >= ~0.035.
+## Mechanism (runs 21-27)
+- Policy gates its arm advance on finger opening, but reads it ~85% from finger 1 (obs 61), little from finger 0 (obs 60): fingers (0.022,-0.039) -> advance +28.5 mm/step, like fully open (+31.6); both closed -> retreat -22.
+- Target: finger 0 lags finger 1 by up to 39 mm in entry (train q05 1.6 mm). Policy thinks open, pushes, friction holds weak finger.
+- Pull: target hold has f0=0.040 (limit), f1=-0.0004 (closed on nothing); train f0=0.024,f1=-0.007. Swapping finger-1 reading alone restores pull cmd (+17.4 of a 15.3 gap).
+- Lag events (>3 mm) mark 5/6 training failures too. Train failures 34/49/78 are different (fingers open, arm blocked 4.3 cm short) - not addressed.
+## Edit saved (run 39), copy in /work/best_1
+- Part 1 (W0 cols 60,61 + b0): share 0.29 of finger-1 reading moved to mirrored finger-0 input; exact on symmetric fingers. Target hold pull 87.7 -> 111.9 (train 98.6 -> 108.2).
+- Part 2 (unit 61 of layer 0, W1 col 61, b1): detector of lag = -(f0+f1) > 3.5 mm (width 1.25 mm), minus 5*handle_q minus 30*hinge; injects the network's own hidden shift for 'both fingers read 2.5 cm less open'. Stuck push +31.6 -> -8.8 mm/step. Zero in pull/hold.
+- Alternatives compared (run 36): A earlier opening via W2[7,29] (+6 steps lead; does not change stuck push 31.6 or pull 87.7; cannot help sweep contacts); B re-read only (pull 111.8, push 26.8); B+C chosen.
+
+```
+Continue from here.
+
+Last result:
+OUTPUT of code run 40 of at most 150:
+```
+train: deviation of full edit from re-read-only: detector<0.02: n=48883 mean 0.0074 q99 0.048 max 0.090 | 0.02-0.2: n=822 mean 0.085 | >0.2: n=295 mean 0.597
+   leak states (detector>0.02 with lag<2mm): n=815 ; handle angle there: mean -0.283 max detector 0.25; episodes [5, 6, 7, 9, 10, 11, 12, 16, 19, 20, 26, 34, 35, 36, 37, 47, 49, 50, 51, 53, 56, 57, 63, 64, 66, 67, 69, 78, 80, 81]
+target: deviation of full edit from re-read-only: detector<0.02: n=8978 mean 0.0094 q99 0.050 max 0.085 | 0.02-0.2: n=61 mean 0.080 | >0.2: n=961 mean 0.918
+   leak states (detector>0.02 with lag<2mm): n=43 ; handle angle there: mean -0.020 max detector 0.10; episodes [3, 5, 6, 7, 9, 10, 11, 12, 14, 16, 17, 18, 19]
+notes written 2113
+
+```

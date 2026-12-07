@@ -1,0 +1,9 @@
+OUTPUT of code run 50 of at most 150:
+```
+orig                   turn tg 0.901/0.983 per  9.6 | reach tg 0.877/0.920 per  8.7
+pred v (tau=.1)        turn tg 0.959/1.037 per  8.5 | reach tg 0.929/0.979 per  7.7
+pred v+acc (tau=.1)    turn tg 1.090/1.220 per  2.0 | reach tg 1.093/1.182 per  2.0
+pred v (tau=.05)       turn tg 0.929/1.008 per  8.9 | reach tg 0.894/0.951 per  8.2
+k2(j0-3,5)+pred v      turn tg 0.983/1.093 per  8.6 | reach tg 0.975/1.049 per  7.4
+
+```

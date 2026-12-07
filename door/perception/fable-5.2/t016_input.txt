@@ -1,0 +1,18 @@
+OUTPUT of code run 15 of at most 150:
+```
+noise on handle x only: action rms total 0.0221  J4 0.0387  gripper 0.0384
+noise on handle y only: action rms total 0.0073  J4 0.0057  gripper 0.0044
+noise on handle z only: action rms total 0.0095  J4 0.0076  gripper 0.0125
+joint 4: per-step noise std percentiles 50/90/99/max: 0.028 0.066 0.111 0.166
+gripper: per-step noise std percentiles 50/90/99/max: 0.031 0.062 0.103 0.170
+gripper command sign differs between noisy and noise-free reading (bias removed): 0.0197 of steps; where |clean cmd|>0.2: 0.00000
+
+position step ~ 0.05 * mean velocity: R2 = 0.9975
+spectral radius of velocity model: 3.789  steady-state displacement per unit one-step action (rad), diag: [ 0.0079  0.0082 -0.0007  0.0077  0.0069  0.0064  0.006 ]
+open-loop drift from noise over steps 0-20: joint rms (rad) [224101.7628   5021.2987 782832.7993 134605.1135  79450.7193   2759.2543  59138.0733] ; gripper rms (mm) xyz [2.4976e+08 3.6466e+08 5.3716e+07]  norm rms 445245102.51
+open-loop drift from noise over steps 0-40: joint rms (rad) [8.3221e+16 1.8647e+15 2.9071e+17 4.9986e+16 2.9504e+16 1.0247e+15 2.1961e+16] ; gripper rms (mm) xyz [9.2750e+19 1.3542e+20 1.9948e+19]  norm rms 165343798545880416256.00
+open-loop drift from noise over steps 0-60: joint rms (rad) [3.0905e+28 6.9246e+26 1.0796e+29 1.8563e+28 1.0957e+28 3.8051e+26 8.1554e+27] ; gripper rms (mm) xyz [3.4443e+31 5.0288e+31 7.4077e+30]  norm rms 61401173347657267547377835704320.00
+open-loop drift from noise over steps 40-80: joint rms (rad) [1.3389e+18 2.9999e+16 4.6769e+18 8.0418e+17 4.7467e+17 1.6485e+16 3.5331e+17] ; gripper rms (mm) xyz [1.4922e+21 2.1786e+21 3.2092e+20]  norm rms 2660046156469987442688.00
+open-loop drift from noise over steps 0-80: joint rms (rad) [1.1477e+40 2.5715e+38 4.0090e+40 6.8933e+39 4.0688e+39 1.4131e+38 3.0285e+39] ; gripper rms (mm) xyz [1.2791e+43 1.8675e+43 2.7509e+42]  norm rms 22801605633990010932339999734233503778209792.00
+
+```

@@ -1,0 +1,38 @@
+OUTPUT of code run 82 of at most 150:
+```
+def early_late(gs, o, tm, ezmin, thr=0.025, hthr=0.005):
+    tc=first_below(gs,thr,5); ok=(tc>=0)&(tm>=0); idx=np.where(ok)[0]
+    h=o[idx,tc[ok],56]-ezmin[ok]; dt=tc[ok]-tm[ok]
+    early=np.mean((dt<0)&(h>hthr)); late=np.mean((dt>0)&(h>hthr)); good=1-early-late
+    nev=np.mean(~(tc>=0)[tm>=0])
+    return early, late, good, np.median(dt), nev
+
+---
+def close_onset(Wd, o):
+    pa=preact(Wd,o)[:,7]; g=o[:,65]-o[:,66]; to=np.where(g>0.07)[0]
+    if len(to)==0: return -1
+    for t in range(to[0],480):
+        if np.all(pa[t:t+3]>0): return t
+    return -1
+
+---
+def first_below(g, thr, start=0):
+    out=np.full(g.shape[0],-1)
+    for e in range(g.shape[0]):
+        idx=np.where(g[e,start:]<thr)[0]; out[e]=idx[0]+start if len(idx) else -1
+    return out
+
+---
+def gap_at(g, ts):
+    return np.array([g[e,t] if t>=0 else np.nan for e,t in enumerate(ts)])
+
+---
+yrel range -59.8 58.0
+bin | n | off_pre | a7 slope pre-onset | margin ls - tclosed(train grip) | lag edit-tg vs train | lag orig-tg vs train | late(edit tclosed>ls)
+[-61,-30)  23 | 0.52 | 0.093 |   6.0 |   1.0 |   7.0 | 0.00
+[-30,-10)  17 | 0.53 | 0.093 |   5.0 |   0.0 |   7.0 | 0.00
+[-10,+10)  19 | 0.48 | 0.147 |   7.0 |   2.0 |   7.0 | 0.00
+[+10,+30)  14 | 0.41 | 0.118 |   6.5 |   3.0 |   7.0 | 0.14
+[+30,+61)  24 | 0.30 | 0.064 |   6.0 |   4.5 |   7.0 | 0.25
+
+```

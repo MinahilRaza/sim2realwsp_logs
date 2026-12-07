@@ -1,0 +1,28 @@
+OUTPUT of code run 19 of at most 150:
+```
+threshold 5 : raw 44, lateral smoothed 13, in-plane smoothed 35, all smoothed 5
+threshold 7 : raw 11, lateral smoothed 6, in-plane smoothed 4, all smoothed 4
+target drops 18 preceded by a7<0 run >=5: 15  >=7: 13
+short runs (L<=3) with growth >4 mm: 16  of which another >=4 open steps lie within 12 steps before / 10 after: 16
+J_pos columns for joints 1,3,5 (rows x,y,z) at a mid-reach train state:
+ [[-0.33   0.546  0.188]
+ [-0.007  0.004  0.023]
+ [-0.526  0.28   0.117]]
+train matched t20 | orig vx 0.0477 vy -0.0077 vz -0.0190 slope -2.51 | lat0.25 vx 0.0478 vy -0.0026 vz -0.0190 slope -2.52 | lat0.25+inp0.8 vx 0.0336 vy -0.0024 vz -0.0260 slope -1.29
+train matched t40 | orig vx 0.0337 vy 0.0020 vz -0.0302 slope -1.11 | lat0.25 vx 0.0337 vy -0.0005 vz -0.0302 slope -1.11 | lat0.25+inp0.8 vx 0.0284 vy -0.0005 vz -0.0328 slope -0.87
+train matched t60 | orig vx 0.0276 vy 0.0073 vz -0.0356 slope -0.77 | lat0.25 vx 0.0275 vy 0.0012 vz -0.0355 slope -0.77 | lat0.25+inp0.8 vx 0.0222 vy 0.0011 vz -0.0382 slope -0.58
+train matched t80 | orig vx 0.0196 vy 0.0113 vz -0.0407 slope -0.48 | lat0.25 vx 0.0194 vy 0.0019 vz -0.0404 slope -0.48 | lat0.25+inp0.8 vx 0.0121 vy 0.0017 vz -0.0438 slope -0.28
+target recorded t20 | orig vx 0.0545 vy -0.0466 vz -0.0150 slope -3.63 | lat0.25 vx 0.0543 vy -0.0114 vz -0.0150 slope -3.61 | lat0.25+inp0.8 vx 0.0432 vy -0.0113 vz -0.0201 slope -2.14
+target recorded t40 | orig vx 0.0293 vy -0.0357 vz -0.0316 slope -0.92 | lat0.25 vx 0.0292 vy -0.0104 vz -0.0316 slope -0.92 | lat0.25+inp0.8 vx 0.0221 vy -0.0102 vz -0.0348 slope -0.64
+target recorded t60 | orig vx 0.0358 vy -0.0775 vz -0.0302 slope -1.18 | lat0.25 vx 0.0351 vy -0.0222 vz -0.0302 slope -1.16 | lat0.25+inp0.8 vx 0.0280 vy -0.0223 vz -0.0336 slope -0.84
+target recorded t80 | orig vx 0.0363 vy -0.0536 vz -0.0289 slope -1.26 | lat0.25 vx 0.0354 vy -0.0180 vz -0.0286 slope -1.24 | lat0.25+inp0.8 vx 0.0333 vy -0.0181 vz -0.0271 slope -1.23
+target wobble-free t20 | orig vx 0.0523 vy -0.0120 vz -0.0156 slope -3.36 | lat0.25 vx 0.0525 vy -0.0031 vz -0.0156 slope -3.37 | lat0.25+inp0.8 vx 0.0418 vy -0.0029 vz -0.0206 slope -2.03
+target wobble-free t40 | orig vx 0.0404 vy -0.0003 vz -0.0253 slope -1.59 | lat0.25 vx 0.0403 vy -0.0011 vz -0.0254 slope -1.59 | lat0.25+inp0.8 vx 0.0388 vy -0.0011 vz -0.0262 slope -1.48
+target wobble-free t60 | orig vx 0.0332 vy 0.0064 vz -0.0316 slope -1.05 | lat0.25 vx 0.0332 vy 0.0010 vz -0.0316 slope -1.05 | lat0.25+inp0.8 vx 0.0325 vy 0.0010 vz -0.0319 slope -1.02
+target wobble-free t80 | orig vx 0.0260 vy 0.0103 vz -0.0362 slope -0.72 | lat0.25 vx 0.0259 vy 0.0019 vz -0.0362 slope -0.72 | lat0.25+inp0.8 vx 0.0267 vy 0.0019 vz -0.0346 slope -0.77
+train matched (grasp/lift) t88 | orig vx 0.0204 vz -0.0254 | lat0.25 vx 0.0201 vz -0.0253 | lat0.25+inp0.8 vx 0.0167 vz -0.0237
+train matched (grasp/lift) t94 | orig vx 0.0346 vz 0.0167 | lat0.25 vx 0.0342 vz 0.0166 | lat0.25+inp0.8 vx 0.0292 vz 0.0141
+train matched (grasp/lift) t100 | orig vx 0.0075 vz 0.0282 | lat0.25 vx 0.0075 vz 0.0281 | lat0.25+inp0.8 vx 0.0084 vz 0.0260
+train matched (grasp/lift) t108 | orig vx -0.0109 vz 0.0247 | lat0.25 vx -0.0110 vz 0.0249 | lat0.25+inp0.8 vx -0.0079 vz 0.0215
+
+```

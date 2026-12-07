@@ -1,0 +1,18 @@
+OUTPUT of code run 96 of at most 150:
+```
+executed-action mean |da| (joints) by phase, TRAIN / TARGET:
+  approach       train 0.107  target 0.095   sign flips of joint cmds train 0.068 target 0.055
+  grasp/lift     train 0.095  target 0.108   sign flips of joint cmds train 0.037 target 0.045
+  carry          train 0.095  target 0.086   sign flips of joint cmds train 0.044 target 0.050
+  place/backoff  train 0.036  target 0.061   sign flips of joint cmds train 0.040 target 0.043
+overall executed mean|da| joints: train 0.060 target 0.087
+
+approach matched-neighbour joint error (executed): orig 0.128 edit 0.127
+  s=1.2: joint err 0.117
+  s=1.6: joint err 0.151
+  s=2.0: joint err 0.195
+  per joint orig [0.332 0.004 0.222 0.024 0.265 0.048 0.002] 
+            edit [0.308 0.001 0.272 0.02  0.243 0.041 0.002]
+  mean cosine(target action, intended): orig 0.951 edit 0.951
+
+```

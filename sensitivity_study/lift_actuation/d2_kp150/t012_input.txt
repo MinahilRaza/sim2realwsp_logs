@@ -1,0 +1,39 @@
+OUTPUT of code run 11 of at most 150:
+```
+original               target plant, delay 2    train  osc median 1.274 p90 1.326 frac>1 1.00 | real median 1.000 max 1.000 frac>1.001 0.00
+original               target plant, delay 2    target osc median 1.112 p90 1.220 frac>1 0.93 | real median 1.000 max 1.000 frac>1.001 0.00
+original               train plant, delay 0     train  osc median 1.156 p90 1.452 frac>1 0.74 | real median 1.000 max 1.000 frac>1.001 0.00
+original               train plant, delay 0     target osc median 0.897 p90 1.069 frac>1 0.16 | real median 1.000 max 1.000 frac>1.001 0.00
+phys lead+pending      target plant, delay 2    train  osc median 0.872 p90 0.932 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+phys lead+pending      target plant, delay 2    target osc median 0.846 p90 0.934 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+phys lead+pending      train plant, delay 0     train  osc median 0.861 p90 0.922 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+phys lead+pending      train plant, delay 0     target osc median 0.836 p90 0.943 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+phys lead+pending      target plant, delay 1    train  osc median 0.820 p90 0.902 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+phys lead+pending      target plant, delay 1    target osc median 0.795 p90 0.929 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+phys lead+pending      target plant, delay 3    train  osc median 0.943 p90 1.009 frac>1 0.15 | real median 1.000 max 1.000 frac>1.001 0.00
+phys lead+pending      target plant, delay 3    target osc median 0.925 p90 0.988 frac>1 0.04 | real median 1.000 max 1.000 frac>1.001 0.00
+phys lead+pending      train plant, delay 2     train  osc median 0.869 p90 0.914 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+phys lead+pending      train plant, delay 2     target osc median 0.860 p90 0.936 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+phys lead, no pending  target plant, delay 2    train  osc median 0.944 p90 1.042 frac>1 0.24 | real median 1.000 max 1.000 frac>1.001 0.00
+phys lead, no pending  target plant, delay 2    target osc median 0.924 p90 1.010 frac>1 0.12 | real median 1.000 max 1.000 frac>1.001 0.00
+phys lead, no pending  train plant, delay 0     train  osc median 0.807 p90 0.931 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+phys lead, no pending  train plant, delay 0     target osc median 0.630 p90 0.941 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+alpha0.25 comp         target plant, delay 2    train  osc median 0.992 p90 1.053 frac>1 0.45 | real median 1.000 max 1.000 frac>1.001 0.00
+alpha0.25 comp         target plant, delay 2    target osc median 0.961 p90 1.025 frac>1 0.21 | real median 1.000 max 1.000 frac>1.001 0.00
+alpha0.25 comp         train plant, delay 0     train  osc median 0.788 p90 0.931 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+alpha0.25 comp         train plant, delay 0     target osc median 0.785 p90 0.936 frac>1 0.00 | real median 1.000 max 1.000 frac>1.001 0.00
+
+rms error of edited action vs rho*intended at t and at t+2 (train obs), per phase; joint-3 mean action
+original                     reach t 0.121 t+2 0.137 | grasp t 0.265 t+2 0.299 | late t 0.439 t+2 0.434 | mean a3 reach 0.81 (rho*intended 0.69)
+alpha0.25 comp (run 9)       reach t 0.156 t+2 0.154 | grasp t 0.154 t+2 0.182 | late t 0.131 t+2 0.126 | mean a3 reach 0.87 (rho*intended 0.69)
+phys, no lead, no pending    reach t 0.179 t+2 0.174 | grasp t 0.169 t+2 0.191 | late t 0.124 t+2 0.120 | mean a3 reach 0.88 (rho*intended 0.69)
+phys, lead, no pending       reach t 0.183 t+2 0.172 | grasp t 0.178 t+2 0.174 | late t 0.147 t+2 0.137 | mean a3 reach 0.89 (rho*intended 0.69)
+phys, lead + pending         reach t 0.164 t+2 0.144 | grasp t 0.163 t+2 0.149 | late t 0.119 t+2 0.109 | mean a3 reach 0.92 (rho*intended 0.69)
+
+target: sustained-close step original [ 87  76  87  74  70 100  72  75  75  70  62  70  81  83  70  72  87  84  70  83]
+alpha0.25 comp (run 9)     [86 76 63 87 61 77 75 78 76 82 85 85 82 71 86 75 77 85 73 83] | a7 sign changes t60-160 per ep: orig 20.5 edited 8.8
+phys, lead, no pending     [88 75 63 91 60 86 75 77 76 82 82 85 82 70 84 75 77 85 73 71] | a7 sign changes t60-160 per ep: orig 20.5 edited 8.7
+phys, lead + pending       [88 75 63 91 60 86 75 77 76 82 82 85 82 70 84 75 77 85 73 71] | a7 sign changes t60-160 per ep: orig 20.5 edited 8.7
+404
+
+```

@@ -1,0 +1,22 @@
+OUTPUT of code run 78 of at most 150:
+```
+two-state model: predicted final handle angle of the 7 failing episodes (joint-0 effect included with ratio r = effect of a0 relative to a1)
+ ratio 0.0:
+   original                             [1.094 1.093 1.029 1.098 1.134 1.036 1.161] mean 1.092 | of 7 reaching 1.17 incl. +0.03 mid-turn gain: 0 | expected success over 100 placements 0.56
+   old edit (rows 0-3 x1.539 + wrist)   [1.154 1.154 1.092 1.167 1.196 1.097 1.233] mean 1.156 | of 7 reaching 1.17 incl. +0.03 mid-turn gain: 5 | expected success over 100 placements 0.75
+   rows 1,2,3 x5/3 + wrist              [1.162 1.163 1.1   1.177 1.207 1.106 1.246] mean 1.166 | of 7 reaching 1.17 incl. +0.03 mid-turn gain: 5 | expected success over 100 placements 0.77
+   SAVED (row1 x3, acc1 x1/3, wrist)    [1.214 1.214 1.149 1.232 1.26  1.153 1.307] mean 1.219 | of 7 reaching 1.17 incl. +0.03 mid-turn gain: 7 | expected success over 100 placements 0.86
+ ratio 0.5:
+   original                             [1.094 1.093 1.029 1.098 1.134 1.036 1.161] mean 1.092 | of 7 reaching 1.17 incl. +0.03 mid-turn gain: 0 | expected success over 100 placements 0.56
+   old edit (rows 0-3 x1.539 + wrist)   [1.09  1.091 1.045 1.1   1.141 1.036 1.165] mean 1.096 | of 7 reaching 1.17 incl. +0.03 mid-turn gain: 2 | expected success over 100 placements 0.63
+   rows 1,2,3 x5/3 + wrist              [1.162 1.163 1.101 1.177 1.207 1.106 1.246] mean 1.166 | of 7 reaching 1.17 incl. +0.03 mid-turn gain: 5 | expected success over 100 placements 0.77
+   SAVED (row1 x3, acc1 x1/3, wrist)    [1.214 1.214 1.149 1.232 1.26  1.152 1.307] mean 1.218 | of 7 reaching 1.17 incl. +0.03 mid-turn gain: 7 | expected success over 100 placements 0.86
+ ratio 0.9:
+   original                             [1.094 1.093 1.029 1.098 1.134 1.036 1.161] mean 1.092 | of 7 reaching 1.17 incl. +0.03 mid-turn gain: 0 | expected success over 100 placements 0.56
+   old edit (rows 0-3 x1.539 + wrist)   [1.044 1.05  1.016 1.057 1.104 0.996 1.121] mean 1.055 | of 7 reaching 1.17 incl. +0.03 mid-turn gain: 0 | expected success over 100 placements 0.55
+   rows 1,2,3 x5/3 + wrist              [1.162 1.163 1.101 1.177 1.207 1.106 1.247] mean 1.166 | of 7 reaching 1.17 incl. +0.03 mid-turn gain: 5 | expected success over 100 placements 0.77
+   SAVED (row1 x3, acc1 x1/3, wrist)    [1.213 1.214 1.149 1.232 1.26  1.152 1.307] mean 1.218 | of 7 reaching 1.17 incl. +0.03 mid-turn gain: 7 | expected success over 100 placements 0.86
+
+mean executed a0 on the 7 failing episodes, q1 0.70-0.95: original 0.67 | old edit 0.93 | saved 0.67
+
+```

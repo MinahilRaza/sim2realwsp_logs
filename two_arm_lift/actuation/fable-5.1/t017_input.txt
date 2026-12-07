@@ -1,0 +1,6 @@
+OUTPUT of code run 16 of at most 150:
+```
+max fraction of pre-activation variance from a single robot0 velocity input, per joint: [0.166 0.192 0.123 0.15  0.125 0.086 0.082]  units: [ 72  99  72 230  14  99 134]
+units with >30% variance from all robot0 vel inputs: 3 [ 99  72  70 117  14 129 134 230  19 175] [0.41 0.39 0.34 0.28 0.26 0.25 0.25 0.23 0.22 0.22]
+
+```

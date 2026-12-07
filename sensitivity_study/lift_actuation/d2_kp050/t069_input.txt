@@ -1,0 +1,6 @@
+OUTPUT of code run 68 of at most 150:
+```
+saved candidate 2: ['W2', 'b2']  check W2 rows scale: [0.657 0.873 0.477 0.815 0.626 0.775 0.641]  gripper row unchanged: True True
+852
+
+```

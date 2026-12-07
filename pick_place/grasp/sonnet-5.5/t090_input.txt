@@ -1,0 +1,14 @@
+OUTPUT of code run 88 of at most 150:
+```
+c=0.00 TRAIN  landed-in 75/75  opens>12 steps early 0  min z7 (lift..t0-15): n=72 p0 +0.66 p10 +2.01 p50 +2.67  #<0.3: 0
+c=0.00 TARGET landed-in 6/8  opens>12 steps early 0  min z7 (lift..t0-15): n=8 p0 +1.30 p10 +1.34 p50 +2.87  #<0.3: 0
+c=0.75 TRAIN  landed-in 74/75  opens>12 steps early 1  min z7 (lift..t0-15): n=72 p0 -0.74 p10 +1.43 p50 +2.55  #<0.3: 3
+c=0.75 TARGET landed-in 7/8  opens>12 steps early 0  min z7 (lift..t0-15): n=8 p0 -0.20 p10 -0.15 p50 +2.22  #<0.3: 2
+c=1.00 TRAIN  landed-in 74/75  opens>12 steps early 1  min z7 (lift..t0-15): n=72 p0 -1.21 p10 +0.96 p50 +2.46  #<0.3: 3
+c=1.00 TARGET landed-in 8/8  opens>12 steps early 2  min z7 (lift..t0-15): n=8 p0 -0.69 p10 -0.65 p50 +1.98  #<0.3: 2
+c=1.25 TRAIN  landed-in 74/75  opens>12 steps early 1  min z7 (lift..t0-15): n=72 p0 -1.68 p10 +0.48 p50 +2.45  #<0.3: 5
+c=1.25 TARGET landed-in 8/8  opens>12 steps early 2  min z7 (lift..t0-15): n=8 p0 -1.19 p10 -1.14 p50 +1.63  #<0.3: 2
+c=1.50 TRAIN  landed-in 74/75  opens>12 steps early 2  min z7 (lift..t0-15): n=72 p0 -2.15 p10 +0.20 p50 +2.45  #<0.3: 9
+c=1.50 TARGET landed-in 8/8  opens>12 steps early 2  min z7 (lift..t0-15): n=8 p0 -1.69 p10 -1.64 p50 +1.22  #<0.3: 3
+
+```

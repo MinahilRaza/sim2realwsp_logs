@@ -1,0 +1,6 @@
+OUTPUT of code run 43 of at most 150:
+```
+{'W0': (256, 60), 'b0': (256,), 'W1': (256, 256), 'b1': (256,), 'W2': (8, 256), 'b2': (8,)}
+<class 'dict'> ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+
+```

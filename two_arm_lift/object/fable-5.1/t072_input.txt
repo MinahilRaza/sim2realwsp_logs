@@ -1,0 +1,14 @@
+OUTPUT of code run 71 of at most 150:
+```
+pinv v=50                    arm0: net (out,side,up) mean [26.  -1.4  3.7], up pct10/50/90 [-7.5  2.4 15.9], frac up>5mm 0.29
+pinv v=50                    arm1: net (out,side,up) mean [ 23.  -13.7   9.9], up pct10/50/90 [ 4.3 10.1 14.5], frac up>5mm 0.89
+joint1 -2.5                  arm0: net (out,side,up) mean [16.6 -4.1  7.8], up pct10/50/90 [-1.9  6.4 18. ], frac up>5mm 0.57
+joint1 -2.5                  arm1: net (out,side,up) mean [ -2.1 -28.3  24.9], up pct10/50/90 [11.1 26.4 35.5], frac up>5mm 0.95
+joint1 -2.5, wrist5 +0.8     arm0: net (out,side,up) mean [13.9 -2.6 11.2], up pct10/50/90 [ 3.7 10.6 19.4], frac up>5mm 0.82
+joint1 -2.5, wrist5 +0.8     arm1: net (out,side,up) mean [ -5.  -29.4  26.7], up pct10/50/90 [13.3 28.3 37.1], frac up>5mm 0.98
+joint1 -2.5, elbow3 -0.4     arm0: net (out,side,up) mean [21.7 -3.7  4. ], up pct10/50/90 [-7.4  2.7 13.8], frac up>5mm 0.35
+joint1 -2.5, elbow3 -0.4     arm1: net (out,side,up) mean [  5.1 -24.   20. ], up pct10/50/90 [ 9.9 20.7 29.9], frac up>5mm 0.94
+joint1 -3.5                  arm0: net (out,side,up) mean [13.3 -5.6 15. ], up pct10/50/90 [ 2.7 12.9 26.8], frac up>5mm 0.79
+joint1 -3.5                  arm1: net (out,side,up) mean [ -3.3 -28.6  27.1], up pct10/50/90 [11.2 29.7 35.6], frac up>5mm 0.96
+
+```

@@ -1,0 +1,7 @@
+OUTPUT of code run 18 of at most 150:
+```
+batch vs recorded target r0 err mm [ 0.   0.   0.4  1.1  1.8  2.8  4.5  6.9  9.3 11.7 14.  16.1 17.8 19.1 20.2 20.9 21.5 22.7]
+ref (orig, train dyn)        r0 dev mm @10/15/20/24:   0.0   0.0   0.0   0.0 | r1 dev @24   0.0 | r0 peak speed 0.328 | r0 dist@15/24 0.076 0.058
+orig, target dyn             r0 dev mm @10/15/20/24:  30.7  57.2  73.5  78.8 | r1 dev @24  26.7 | r0 peak speed 0.591 | r0 dist@15/24 0.070 0.101
+
+```

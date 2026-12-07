@@ -1,0 +1,9 @@
+OUTPUT of code run 61 of at most 150:
+```
+eefz -2cm TRAIN approach_far 2/8047(0.02%) approach_near 8/309(2.59%) close_win 45/1000(4.50%) lift 5/2656(0.19%) hold_pos2neg 96/28365(0.34%) hold_neg2pos 74/7251(1.02%) recovery 7/2372(0.30%)
+eefz -2cm TARGET approach_far 0/1597(0.00%) approach_near 1/53(1.89%) close_win 10/200(5.00%) lift 3/727(0.41%) hold_pos2neg 4/4529(0.09%) hold_neg2pos 12/1402(0.86%) recovery 6/1492(0.40%)
+eefz -3cm TRAIN approach_far 2/8047(0.02%) approach_near 11/309(3.56%) close_win 68/1000(6.80%) lift 7/2656(0.26%) hold_pos2neg 125/28365(0.44%) hold_neg2pos 105/7251(1.45%) recovery 15/2372(0.63%)
+eefz -3cm TARGET approach_far 0/1597(0.00%) approach_near 1/53(1.89%) close_win 14/200(7.00%) lift 4/727(0.55%) hold_pos2neg 4/4529(0.09%) hold_neg2pos 16/1402(1.14%) recovery 9/1492(0.60%)
+train hold flipped steps: n=170, |a7_orig| median 0.005 max 0.041
+
+```

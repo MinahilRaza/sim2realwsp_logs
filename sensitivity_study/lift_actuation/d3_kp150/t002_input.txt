@@ -1,0 +1,49 @@
+OUTPUT of code run 1 of at most 150:
+```
+['target_rollouts.npz', 'policy.npz', 'rollout_labels.csv', 'edit_rules.json', 'train_rollouts.npz'] ['edited']
+train env () <U5
+train seed (100,) int64
+train success (100,) bool
+train episode_return (100,) float64
+train obs (100, 500, 60) float32
+train actions (100, 500, 8) float32
+train rewards (100, 500) float32
+train is_success (100, 500) bool
+train obs_fields (13,) <U24
+target env () <U6
+target seed (20,) int64
+target success (20,) bool
+target episode_return (20,) float64
+target obs (20, 500, 60) float32
+target actions (20, 500, 8) float32
+target rewards (20, 500) float32
+target is_success (20, 500) bool
+target obs_fields (13,) <U24
+{'cube_pos': slice(0, 3, None), 'cube_quat': slice(3, 7, None), 'gripper_to_cube_pos': slice(7, 10, None), 'joint_pos': slice(10, 17, None), 'joint_pos_cos': slice(17, 24, None), 'joint_pos_sin': slice(24, 31, None), 'joint_vel': slice(31, 38, None), 'joint_acc': slice(38, 45, None), 'eef_pos': slice(45, 48, None), 'eef_quat': slice(48, 52, None), 'eef_quat_site': slice(52, 56, None), 'gripper_qpos': slice(56, 58, None), 'gripper_qvel': slice(58, 60, None)}
+{'obs_mean': (60,), 'obs_var': (60,), 'epsilon': array(0.), 'clip_obs': array(10.)}
+train max |policy_act - recorded| 2.9802048828742045e-08
+target max |policy_act - recorded| 2.980015634257427e-08
+train success 0.91 seeds [0 1 2 3 4]
+target seeds [ 0  1  2  3  4  5  6  7  8  9 10 15 19 27 29 64 68 73 74 79]
+target success [0 0 0 0 1 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1]
+return [156.6314 163.6542 344.4405 269.5024 157.4685 155.4988 114.7805 285.9451 404.7787 103.0679 254.6349 307.7731 340.0627 275.8176 191.9119 354.8562 167.1734 282.932  287.3565
+ 319.5279]
+matched train success [1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1]
+[413.6784 414.2482 417.9162 418.1794 424.2052 413.2498 410.5155 415.5929 378.4223 417.8155 420.1104 315.1021 413.8506 419.3293 418.4737 419.2222 417.1542 418.1185 410.646
+ 409.6652]
+step0 diff max abs per field:
+cube_pos 0.0 mean [0. 0. 0.]
+cube_quat 0.0 mean [0. 0. 0. 0.]
+gripper_to_cube_pos 0.0 mean [0. 0. 0.]
+joint_pos 0.0 mean [0. 0. 0. 0. 0. 0. 0.]
+joint_pos_cos 0.0 mean [0. 0. 0. 0. 0. 0. 0.]
+joint_pos_sin 0.0 mean [0. 0. 0. 0. 0. 0. 0.]
+joint_vel 0.0 mean [0. 0. 0. 0. 0. 0. 0.]
+joint_acc 0.0 mean [0. 0. 0. 0. 0. 0. 0.]
+eef_pos 0.0 mean [0. 0. 0.]
+eef_quat 0.0 mean [0. 0. 0. 0.]
+eef_quat_site 0.0 mean [0. 0. 0. 0.]
+gripper_qpos 0.0 mean [0. 0.]
+gripper_qvel 0.0 mean [0. 0.]
+
+```

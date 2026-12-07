@@ -1,0 +1,22 @@
+OUTPUT of code run 2 of at most 150:
+```
+{'pot_pos': slice(0, 3, None), 'pot_quat': slice(3, 7, None), 'handle0_xpos': slice(7, 10, None), 'handle1_xpos': slice(10, 13, None), 'gripper0_to_handle0': slice(13, 16, None), 'gripper1_to_handle1': slice(16, 19, None), 'robot0_joint_pos': slice(19, 26, None), 'robot0_joint_pos_cos': slice(26, 33, None), 'robot0_joint_pos_sin': slice(33, 40, None), 'robot0_joint_vel': slice(40, 47, None), 'robot0_joint_acc': slice(47, 54, None), 'robot0_eef_pos': slice(54, 57, None), 'robot0_eef_quat': slice(57, 61, None), 'robot0_eef_quat_site': slice(61, 65, None), 'robot0_gripper_qpos': slice(65, 67, None), 'robot0_gripper_qvel': slice(67, 69, None), 'robot1_joint_pos': slice(69, 76, None), 'robot1_joint_pos_cos': slice(76, 83, None), 'robot1_joint_pos_sin': slice(83, 90, None), 'robot1_joint_vel': slice(90, 97, None), 'robot1_joint_acc': slice(97, 104, None), 'robot1_eef_pos': slice(104, 107, None), 'robot1_eef_quat': slice(107, 111, None), 'robot1_eef_quat_site': slice(111, 115, None), 'robot1_gripper_qpos': slice(115, 117, None), 'robot1_gripper_qvel': slice(117, 119, None)}
+0 init diff 0.0 act diff0 0.0
+1 init diff 0.0 act diff0 0.0
+2 init diff 0.0 act diff0 0.0
+3 init diff 0.0 act diff0 0.0
+4 init diff 0.0 act diff0 0.0
+0 [('pot_pos', 0.0), ('pot_quat', 0.0), ('handle0_xpos', 0.0), ('handle1_xpos', 0.0), ('gripper0_to_handle0', 0.0)]
+1 [('robot0_gripper_qvel', 0.01474), ('robot0_gripper_qpos', 0.00069), ('robot0_joint_acc', 4e-05), ('robot0_joint_vel', 0.0), ('robot0_eef_quat_site', 0.0)]
+2 [('robot1_joint_acc', 0.46722), ('robot0_joint_acc', 0.23279), ('robot1_joint_vel', 0.03736), ('robot0_joint_vel', 0.01788), ('robot1_joint_pos', 0.00111)]
+3 [('robot1_joint_acc', 0.73856), ('robot0_joint_acc', 0.25745), ('robot0_gripper_qvel', 0.02081), ('robot0_joint_vel', 0.0197), ('robot1_joint_vel', 0.01901)]
+4 [('robot0_joint_acc', 0.61199), ('robot1_joint_acc', 0.25498), ('robot0_joint_vel', 0.07331), ('robot0_gripper_qvel', 0.02695), ('robot1_joint_vel', 0.02081)]
+5 [('robot0_joint_acc', 0.27166), ('robot1_joint_acc', 0.10045), ('robot0_joint_vel', 0.0895), ('robot0_gripper_qvel', 0.03022), ('robot1_joint_vel', 0.01479)]
+6 [('robot0_joint_acc', 0.33949), ('robot1_joint_acc', 0.2617), ('robot0_joint_vel', 0.12319), ('robot0_gripper_qvel', 0.03201), ('robot1_joint_vel', 0.03051)]
+7 [('robot0_eef_quat_site', 1.99343), ('robot0_joint_acc', 0.28782), ('robot1_joint_acc', 0.14804), ('robot0_joint_vel', 0.11392), ('robot0_gripper_qvel', 0.03295)]
+8 [('robot0_eef_quat_site', 1.99325), ('robot0_joint_acc', 1.01594), ('robot1_joint_acc', 0.77266), ('robot1_joint_vel', 0.09016), ('robot0_joint_vel', 0.06129)]
+9 [('robot0_eef_quat_site', 1.99308), ('robot0_joint_acc', 1.5948), ('robot1_joint_acc', 0.73045), ('robot1_joint_vel', 0.06644), ('robot0_joint_vel', 0.06006)]
+10 [('robot0_eef_quat_site', 1.99286), ('robot1_joint_acc', 1.6644), ('robot0_joint_acc', 0.87792), ('robot0_joint_vel', 0.13356), ('robot1_joint_vel', 0.09875)]
+11 [('robot0_eef_quat_site', 1.99262), ('robot1_joint_acc', 1.20054), ('robot0_joint_acc', 0.55609), ('robot0_joint_vel', 0.15958), ('robot1_joint_vel', 0.11702)]
+
+```

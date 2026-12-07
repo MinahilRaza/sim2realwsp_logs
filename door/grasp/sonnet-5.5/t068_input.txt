@@ -1,0 +1,17 @@
+OUTPUT of code run 67 of at most 150:
+```
+t  20  s train100 -0.0001  s target -0.0001   | q0 train 0.0014 target 0.0021
+t  40  s train100 -0.0008  s target -0.0026   | q0 train 0.0124 target 0.0111
+t  60  s train100 +0.0009  s target -0.0030   | q0 train 0.0360 target 0.0317
+t 100  s train100 +0.0064  s target +0.0044   | q0 train 0.0334 target 0.0313
+t 150  s train100 +0.0074  s target +0.0060   | q0 train 0.0264 target 0.0252
+t 200  s train100 +0.0159  s target +0.0264   | q0 train 0.0272 target 0.0352
+t 300  s train100 +0.0164  s target +0.0309   | q0 train 0.0255 target 0.0369
+t 499  s train100 +0.0159  s target +0.0349   | q0 train 0.0241 target 0.0394
+orig dtypes {'W0': dtype('float64'), 'b0': dtype('float64'), 'W1': dtype('float64'), 'b1': dtype('float64'), 'W2': dtype('float64'), 'b2': dtype('float64')}
+edited tensors: ['W0', 'b0']
+saved vs intended max |diff|: 0.0
+train t<30 mean|da| (orig vs saved): [0.0001 0.0001 0.     0.0012 0.0003 0.0006 0.0001 0.0008]
+1573
+
+```

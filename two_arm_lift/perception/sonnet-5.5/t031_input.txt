@@ -1,0 +1,11 @@
+OUTPUT of code run 30 of at most 150:
+```
+['b0.npy']
+pot_pos                mean|output shift| r0 0.0157 r1 0.0131  |mean shift| r0 0.0144 r1 0.0105
+handle0_xpos           mean|output shift| r0 0.0036 r1 0.0037  |mean shift| r0 0.0023 r1 0.0030
+handle1_xpos           mean|output shift| r0 0.0031 r1 0.0037  |mean shift| r0 0.0023 r1 0.0032
+gripper0_to_handle0    mean|output shift| r0 0.0400 r1 0.0241  |mean shift| r0 0.0392 r1 0.0206
+gripper1_to_handle1    mean|output shift| r0 0.0212 r1 0.0531  |mean shift| r0 0.0163 r1 0.0513
+partial (g2h only) {'target_syn': (array([0.0093, 0.0112, 0.0096]), 0.0379), 'train': (array([0.0268, 0.0337, 0.0307]), 0.0509)}
+
+```

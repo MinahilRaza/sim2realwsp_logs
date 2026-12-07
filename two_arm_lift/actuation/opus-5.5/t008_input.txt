@@ -1,0 +1,6 @@
+OUTPUT of code run 7 of at most 150:
+```
+[(5, 119), (5, 256), (5, 256), (5, 256), (5, 256), (5, 16)] <class 'numpy.ndarray'>
+True 2.786929531595206e-08
+
+```

@@ -1,0 +1,37 @@
+OUTPUT of code run 3 of at most 150:
+```
+seed 0
+0 eefdiff 0.0000 jdiff 0.0000 adiff 0.010 milkdiff 0.0255 grip tg [ 0.0208 -0.0208] tr [ 0.0208 -0.0208]
+1 eefdiff 0.0000 jdiff 0.0000 adiff 0.058 milkdiff 0.0180 grip tg [ 0.0216 -0.0216] tr [ 0.0216 -0.0216]
+2 eefdiff 0.0000 jdiff 0.0001 adiff 0.015 milkdiff 0.0184 grip tg [ 0.0235 -0.0236] tr [ 0.0235 -0.0236]
+5 eefdiff 0.0000 jdiff 0.0001 adiff 0.081 milkdiff 0.0184 grip tg [ 0.0334 -0.0335] tr [ 0.0334 -0.0335]
+10 eefdiff 0.0000 jdiff 0.0004 adiff 0.104 milkdiff 0.0184 grip tg [ 0.0386 -0.0388] tr [ 0.0378 -0.0379]
+20 eefdiff 0.0014 jdiff 0.0026 adiff 0.067 milkdiff 0.0184 grip tg [ 0.0392 -0.0393] tr [ 0.0391 -0.0392]
+30 eefdiff 0.0015 jdiff 0.0037 adiff 0.127 milkdiff 0.0184 grip tg [ 0.0394 -0.0396] tr [ 0.0394 -0.0395]
+40 eefdiff 0.0010 jdiff 0.0061 adiff 0.081 milkdiff 0.0184 grip tg [ 0.0396 -0.0397] tr [ 0.0396 -0.0397]
+50 eefdiff 0.0005 jdiff 0.0117 adiff 0.098 milkdiff 0.0184 grip tg [ 0.0398 -0.0398] tr [ 0.0397 -0.0398]
+60 eefdiff 0.0034 jdiff 0.0131 adiff 0.277 milkdiff 0.0184 grip tg [ 0.0399 -0.0399] tr [ 0.0398 -0.0399]
+seed 2
+0 eefdiff 0.0000 jdiff 0.0000 adiff 0.010 milkdiff 0.0255 grip tg [ 0.0208 -0.0208] tr [ 0.0208 -0.0208]
+1 eefdiff 0.0000 jdiff 0.0000 adiff 0.052 milkdiff 0.0180 grip tg [ 0.0216 -0.0216] tr [ 0.0216 -0.0216]
+2 eefdiff 0.0000 jdiff 0.0001 adiff 0.043 milkdiff 0.0184 grip tg [ 0.0236 -0.0236] tr [ 0.0236 -0.0236]
+5 eefdiff 0.0001 jdiff 0.0004 adiff 0.077 milkdiff 0.0184 grip tg [ 0.0333 -0.0335] tr [ 0.0333 -0.0335]
+10 eefdiff 0.0005 jdiff 0.0013 adiff 0.171 milkdiff 0.0184 grip tg [ 0.0386 -0.0387] tr [ 0.0384 -0.0385]
+20 eefdiff 0.0010 jdiff 0.0031 adiff 0.112 milkdiff 0.0184 grip tg [ 0.0392 -0.0393] tr [ 0.0391 -0.0392]
+30 eefdiff 0.0009 jdiff 0.0065 adiff 0.186 milkdiff 0.0184 grip tg [ 0.0386 -0.0386] tr [ 0.0386 -0.0386]
+40 eefdiff 0.0044 jdiff 0.0077 adiff 0.736 milkdiff 0.0184 grip tg [ 0.0369 -0.0368] tr [ 0.0372 -0.037 ]
+50 eefdiff 0.0055 jdiff 0.0155 adiff 1.732 milkdiff 0.0164 grip tg [ 0.0312 -0.0308] tr [ 0.0309 -0.0305]
+60 eefdiff 0.0747 jdiff 0.1508 adiff 2.000 milkdiff 0.0556 grip tg [ 0.0249 -0.0246] tr [ 0.0244 -0.0203]
+seed 8
+0 eefdiff 0.0000 jdiff 0.0000 adiff 0.008 milkdiff 0.0255 grip tg [ 0.0208 -0.0208] tr [ 0.0208 -0.0208]
+1 eefdiff 0.0000 jdiff 0.0000 adiff 0.051 milkdiff 0.0180 grip tg [ 0.0216 -0.0216] tr [ 0.0216 -0.0216]
+2 eefdiff 0.0000 jdiff 0.0000 adiff 0.036 milkdiff 0.0184 grip tg [ 0.0236 -0.0236] tr [ 0.0236 -0.0236]
+5 eefdiff 0.0003 jdiff 0.0007 adiff 0.108 milkdiff 0.0184 grip tg [ 0.0334 -0.0335] tr [ 0.0334 -0.0335]
+10 eefdiff 0.0014 jdiff 0.0029 adiff 0.109 milkdiff 0.0184 grip tg [ 0.0386 -0.0387] tr [ 0.0386 -0.0387]
+20 eefdiff 0.0027 jdiff 0.0053 adiff 0.052 milkdiff 0.0184 grip tg [ 0.0392 -0.0393] tr [ 0.0392 -0.0393]
+30 eefdiff 0.0009 jdiff 0.0070 adiff 0.144 milkdiff 0.0184 grip tg [ 0.0395 -0.0395] tr [ 0.0395 -0.0395]
+40 eefdiff 0.0014 jdiff 0.0120 adiff 0.068 milkdiff 0.0184 grip tg [ 0.0397 -0.0397] tr [ 0.0397 -0.0397]
+50 eefdiff 0.0021 jdiff 0.0129 adiff 0.066 milkdiff 0.0184 grip tg [ 0.0374 -0.037 ] tr [ 0.0373 -0.037 ]
+60 eefdiff 0.0054 jdiff 0.0186 adiff 1.387 milkdiff 0.0155 grip tg [ 0.0325 -0.0321] tr [ 0.0295 -0.0262]
+
+```

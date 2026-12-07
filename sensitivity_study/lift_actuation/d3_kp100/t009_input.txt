@@ -1,0 +1,60 @@
+OUTPUT of code run 8 of at most 150:
+```
+train t(width<.06) [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+aligned on grasp time: rel t, mean preclip out, eef-cube z, eefz, width, mean v joint1,3,5
+ -24 [ 0.1  -0.1  -0.2   0.2  -0.04  0.03 -0.17  0.98] zoff -0.003 eefz 0.865 w 0.040 cz 0.862 v [-0.001 -0.015  0.005] grip out std 0.64
+ -21 [-0.16  0.14  0.37 -0.09  0.05 -0.07 -0.05  0.97] zoff -0.003 eefz 0.866 w 0.040 cz 0.863 v [-0.007  0.011  0.006] grip out std 0.78
+ -18 [-0.01 -0.14 -0.04 -0.11  0.01  0.16  0.13  0.44] zoff -0.003 eefz 0.865 w 0.040 cz 0.863 v [ 0.008  0.008 -0.009] grip out std 0.80
+ -15 [-0.02 -0.02 -0.31  0.07  0.2  -0.17  0.15  0.87] zoff -0.003 eefz 0.865 w 0.040 cz 0.863 v [-0.008 -0.004  0.014] grip out std 0.77
+ -12 [ 0.02  0.04  0.2   0.15 -0.    0.03 -0.15  1.02] zoff -0.003 eefz 0.866 w 0.040 cz 0.863 v [-0.004 -0.01  -0.006] grip out std 0.72
+  -9 [-0.04 -0.09  0.12 -0.16 -0.03  0.07  0.04  0.6 ] zoff -0.003 eefz 0.866 w 0.040 cz 0.863 v [ 0.     0.005 -0.003] grip out std 0.74
+  -6 [ 0.04 -0.09 -0.26  0.03 -0.01  0.01  0.03  0.72] zoff -0.003 eefz 0.866 w 0.040 cz 0.863 v [-0.001  0.     0.001] grip out std 0.75
+  -3 [-0.08  0.05  0.02 -0.02  0.12 -0.13  0.04  0.98] zoff -0.003 eefz 0.866 w 0.040 cz 0.863 v [-0.01  -0.003  0.001] grip out std 0.63
+   0 [-0.55  1.97 -0.84 -0.84 -0.61  1.4   0.16 -0.68] zoff -0.179 eefz 1.010 w 0.042 cz 0.831 v [0. 0. 0.] grip out std 0.51
+   3 [-0.22  1.93 -0.3  -0.52 -0.55  0.36  0.63 -1.37] zoff -0.183 eefz 1.002 w 0.051 cz 0.820 v [ 0.145 -0.072  0.095] grip out std 0.31
+   6 [-0.12  2.07 -0.07 -0.2  -0.45  0.86  0.41 -1.31] zoff -0.169 eefz 0.990 w 0.070 cz 0.821 v [ 0.157 -0.065  0.065] grip out std 0.19
+   9 [ 0.13  2.35  0.06  0.07 -0.47  1.34  0.13 -0.97] zoff -0.159 eefz 0.980 w 0.076 cz 0.821 v [ 0.159 -0.013  0.138] grip out std 0.21
+  12 [ 0.14  2.41 -0.03  0.45 -0.26  1.4   0.2  -0.93] zoff -0.151 eefz 0.972 w 0.078 cz 0.821 v [0.159 0.037 0.15 ] grip out std 0.19
+  15 [ 0.07  2.38 -0.09  0.74 -0.21  1.12  0.18 -0.77] zoff -0.146 eefz 0.966 w 0.078 cz 0.821 v [0.159 0.088 0.153] grip out std 0.17
+  18 [-0.01  2.4  -0.12  0.94 -0.21  0.73  0.17 -0.63] zoff -0.142 eefz 0.962 w 0.078 cz 0.821 v [0.159 0.126 0.132] grip out std 0.12
+  21 [-0.03  2.43 -0.1   1.07 -0.22  0.44  0.17 -0.54] zoff -0.138 eefz 0.959 w 0.079 cz 0.821 v [0.159 0.147 0.089] grip out std 0.10
+  24 [ 0.03  2.44 -0.06  1.14 -0.2   0.26  0.17 -0.52] zoff -0.135 eefz 0.955 w 0.079 cz 0.821 v [0.159 0.155 0.052] grip out std 0.13
+  27 [ 0.08  2.43 -0.04  1.18 -0.18  0.18  0.13 -0.56] zoff -0.131 eefz 0.951 w 0.079 cz 0.821 v [0.158 0.157 0.031] grip out std 0.15
+  30 [ 0.09  2.41 -0.05  1.22 -0.15  0.13  0.1  -0.58] zoff -0.126 eefz 0.947 w 0.079 cz 0.821 v [0.158 0.156 0.021] grip out std 0.17
+  33 [ 0.09  2.4  -0.05  1.27 -0.14  0.1   0.09 -0.61] zoff -0.121 eefz 0.942 w 0.079 cz 0.821 v [0.158 0.157 0.013] grip out std 0.20
+  36 [ 0.09  2.39 -0.05  1.32 -0.13  0.07  0.08 -0.63] zoff -0.116 eefz 0.937 w 0.079 cz 0.821 v [0.158 0.157 0.008] grip out std 0.21
+  39 [ 0.09  2.39 -0.06  1.36 -0.12  0.05  0.06 -0.66] zoff -0.111 eefz 0.932 w 0.079 cz 0.821 v [0.158 0.157 0.006] grip out std 0.23
+train min eefz(first 130) [0.8107 0.8122 0.8191 0.8343] target [0.8111 0.8114 0.8217 0.8415]
+tgt seed 0 succ 1 t(w<.06) 0 zoff -0.167 xy 0.128 -0.012 eefz 0.997 min eefz 0.8114
+tgt seed 1 succ 0 t(w<.06) 0 zoff -0.205 xy 0.069 0.016 eefz 1.036 min eefz 0.8313
+tgt seed 2 succ 0 t(w<.06) 0 zoff -0.198 xy 0.066 0.010 eefz 1.030 min eefz 0.8412
+tgt seed 3 succ 0 t(w<.06) 0 zoff -0.193 xy 0.075 -0.025 eefz 1.025 min eefz 0.8369
+tgt seed 4 succ 0 t(w<.06) 0 zoff -0.167 xy 0.109 0.027 eefz 0.999 min eefz 0.8337
+tgt seed 5 succ 0 t(w<.06) 0 zoff -0.164 xy 0.139 -0.033 eefz 0.995 min eefz 0.8202
+tgt seed 6 succ 0 t(w<.06) 0 zoff -0.200 xy 0.083 0.037 eefz 1.031 min eefz 0.8275
+tgt seed 7 succ 0 t(w<.06) 0 zoff -0.163 xy 0.131 -0.016 eefz 0.994 min eefz 0.8173
+tgt seed 8 succ 1 t(w<.06) 0 zoff -0.177 xy 0.117 -0.017 eefz 1.007 min eefz 0.8165
+tgt seed 9 succ 0 t(w<.06) 0 zoff -0.188 xy 0.084 -0.013 eefz 1.019 min eefz 0.8111
+tgt seed 10 succ 1 t(w<.06) 0 zoff -0.180 xy 0.082 -0.001 eefz 1.012 min eefz 0.8476
+tgt seed 11 succ 0 t(w<.06) 0 zoff -0.191 xy 0.103 -0.000 eefz 1.022 min eefz 0.8232
+tgt seed 12 succ 0 t(w<.06) 0 zoff -0.186 xy 0.118 0.016 eefz 1.017 min eefz 0.8115
+tgt seed 13 succ 1 t(w<.06) 0 zoff -0.168 xy 0.134 -0.024 eefz 0.999 min eefz 0.8111
+tgt seed 23 succ 1 t(w<.06) 0 zoff -0.202 xy 0.083 -0.018 eefz 1.032 min eefz 0.8243
+tgt seed 33 succ 1 t(w<.06) 0 zoff -0.166 xy 0.135 0.026 eefz 0.998 min eefz 0.8150
+tgt seed 38 succ 1 t(w<.06) 0 zoff -0.180 xy 0.119 0.005 eefz 1.012 min eefz 0.8289
+tgt seed 48 succ 1 t(w<.06) 0 zoff -0.180 xy 0.129 -0.012 eefz 1.011 min eefz 0.8121
+tgt seed 64 succ 1 t(w<.06) 0 zoff -0.186 xy 0.070 -0.009 eefz 1.016 min eefz 0.8182
+tgt seed 77 succ 1 t(w<.06) 0 zoff -0.183 xy 0.082 -0.014 eefz 1.013 min eefz 0.8439
+<cell-8>:13: RuntimeWarning: Mean of empty slice
+  i=np.where(tg>0)[0]; ob=X[i,tg[i]]; print('train zoff at w<.06: mean %.3f sd %.3f ; xy abs mean %.3f %.3f'%(ob[:,9].mean(),ob[:,9].std(),np.abs(ob[:,7]).mean(),np.abs(ob[:,8]).mean()))
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:178: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:211: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+train zoff at w<.06: mean nan sd nan ; xy abs mean nan nan
+
+```

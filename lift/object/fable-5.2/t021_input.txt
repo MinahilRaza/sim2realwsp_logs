@@ -1,0 +1,34 @@
+OUTPUT of code run 20 of at most 150:
+```
+reference:
+original policy                                | TARGET dz mean  +0.0 mm (min  -0.0 max  +0.0) dx  +0.0 | cube_z mean 0.8505 min 0.8388, n<0.845: 4, n<0.850: 9 /19 | TRAIN dz  +0.0 cube_z mean 0.8629 min 0.8524 | reach mean|da| tr 0.0000 tg 0.0000, a7 flips 0.000 | resid 0.000
+   target per-episode predicted cube_z: {0: 0.8478, 1: 0.8396, 3: 0.8424, 4: 0.8496, 5: 0.8522, 6: 0.8483, 7: 0.8634, 8: 0.8483, 9: 0.8468, 10: 0.8388, 11: 0.8521, 12: 0.8593, 13: 0.8584, 14: 0.8539, 15: 0.8402, 16: 0.8514, 17: 0.8591, 18: 0.856, 19: 0.851}
+
+A. grasp-mode lift boost along measured load vector
+A1 unit125, f = 1 x d_load                     | TARGET dz mean  +3.4 mm (min  +2.9 max  +4.3) dx  -0.5 | cube_z mean 0.8539 min 0.8428, n<0.845: 3, n<0.850: 4 /19 | TRAIN dz  +3.2 cube_z mean 0.8662 min 0.8558 | reach mean|da| tr 0.0004 tg 0.0001, a7 flips 0.000 | resid 0.000
+A1 unit125, f = 2 x d_load                     | TARGET dz mean  +6.8 mm (min  +5.8 max  +8.3) dx  -1.1 | cube_z mean 0.8573 min 0.8467, n<0.845: 0, n<0.850: 4 /19 | TRAIN dz  +6.5 cube_z mean 0.8694 min 0.8590 | reach mean|da| tr 0.0007 tg 0.0002, a7 flips 0.000 | resid 0.000
+A1 unit125, f = 3 x d_load                     | TARGET dz mean +10.2 mm (min  +8.8 max +12.0) dx  -1.6 | cube_z mean 0.8607 min 0.8504, n<0.845: 0, n<0.850: 0 /19 | TRAIN dz  +9.8 cube_z mean 0.8728 min 0.8622 | reach mean|da| tr 0.0011 tg 0.0003, a7 flips 0.000 | resid 0.001
+A1 unit125, f = 4 x d_load                     | TARGET dz mean +13.6 mm (min +11.8 max +15.6) dx  -2.1 | cube_z mean 0.8641 min 0.8542, n<0.845: 0, n<0.850: 0 /19 | TRAIN dz +13.3 cube_z mean 0.8762 min 0.8654 | reach mean|da| tr 0.0014 tg 0.0004, a7 flips 0.000 | resid 0.001
+A1 unit125, f = 5 x d_load                     | TARGET dz mean +17.2 mm (min +15.0 max +19.4) dx  -2.6 | cube_z mean 0.8676 min 0.8579, n<0.845: 0, n<0.850: 0 /19 | TRAIN dz +17.0 cube_z mean 0.8799 min 0.8688 | reach mean|da| tr 0.0018 tg 0.0005, a7 flips 0.000 | resid 0.001
+A2 units125+64, f = 3 x d_load                 | TARGET dz mean +10.1 mm (min  +8.7 max +11.8) dx  -1.6 | cube_z mean 0.8605 min 0.8503, n<0.845: 0, n<0.850: 0 /19 | TRAIN dz  +9.8 cube_z mean 0.8727 min 0.8621 | reach mean|da| tr 0.0015 tg 0.0006, a7 flips 0.000 | resid 0.001
+A2 units125+64, f = 4 x d_load                 | TARGET dz mean +13.5 mm (min +11.8 max +15.4) dx  -2.1 | cube_z mean 0.8640 min 0.8540, n<0.845: 0, n<0.850: 0 /19 | TRAIN dz +13.3 cube_z mean 0.8762 min 0.8654 | reach mean|da| tr 0.0019 tg 0.0007, a7 flips 0.000 | resid 0.001
+A2 units125+64, f = 5 x d_load                 | TARGET dz mean +17.0 mm (min +15.0 max +19.2) dx  -2.6 | cube_z mean 0.8675 min 0.8578, n<0.845: 0, n<0.850: 0 /19 | TRAIN dz +16.9 cube_z mean 0.8799 min 0.8688 | reach mean|da| tr 0.0024 tg 0.0009, a7 flips 0.000 | resid 0.001
+
+A3. scale unit 125 output column by s (bias compensated so reach is unchanged)
+A3 unit125 column x 1.5                        | TARGET dz mean  +3.6 mm (min  +3.2 max  +4.4) dx  -4.3 | cube_z mean 0.8540 min 0.8424, n<0.845: 3, n<0.850: 4 /19 | TRAIN dz  +3.8 cube_z mean 0.8668 min 0.8559 | reach mean|da| tr 0.0006 tg 0.0002, a7 flips 0.000 | resid 0.001
+A3 unit125 column x 2.0                        | TARGET dz mean  +7.2 mm (min  +6.4 max  +8.8) dx  -8.8 | cube_z mean 0.8576 min 0.8459, n<0.845: 0, n<0.850: 4 /19 | TRAIN dz  +8.0 cube_z mean 0.8709 min 0.8595 | reach mean|da| tr 0.0012 tg 0.0004, a7 flips 0.000 | resid 0.002
+A3 unit125 column x 3.0                        | TARGET dz mean +14.9 mm (min +13.1 max +20.2) dx -18.6 | cube_z mean 0.8654 min 0.8531, n<0.845: 0, n<0.850: 0 /19 | TRAIN dz +18.0 cube_z mean 0.8810 min 0.8673 | reach mean|da| tr 0.0024 tg 0.0007, a7 flips 0.001 | resid 0.007
+
+B. finger reading recalibration
+B1 scale finger readings x 0.853               | TARGET dz mean  +3.4 mm (min  +1.4 max  +6.6) dx  -6.5 | cube_z mean 0.8539 min 0.8439, n<0.845: 1, n<0.850: 4 /19 | TRAIN dz  +1.9 cube_z mean 0.8648 min 0.8547 | reach mean|da| tr 0.0983 tg 0.0960, a7 flips 0.009 | resid 0.003
+B2 shift finger half-opening -3.6 mm           | TARGET dz mean  +2.8 mm (min  +1.1 max  +4.6) dx  -5.6 | cube_z mean 0.8533 min 0.8435, n<0.845: 3, n<0.850: 5 /19 | TRAIN dz  +2.1 cube_z mean 0.8651 min 0.8550 | reach mean|da| tr 0.0584 tg 0.0567, a7 flips 0.007 | resid 0.003
+
+C. ungated output bias
+C b2 += 1 x d_load                             | TARGET dz mean  +3.5 mm (min  +2.9 max  +4.4) dx  -0.5 | cube_z mean 0.8540 min 0.8430, n<0.845: 3, n<0.850: 4 /19 | TRAIN dz  +3.2 cube_z mean 0.8662 min 0.8558 | reach mean|da| tr 0.0100 tg 0.0094, a7 flips 0.000 | resid 0.000
+C b2 += 4 x d_load                             | TARGET dz mean +13.7 mm (min +11.9 max +15.7) dx  -2.1 | cube_z mean 0.8642 min 0.8544, n<0.845: 0, n<0.850: 0 /19 | TRAIN dz +13.3 cube_z mean 0.8762 min 0.8654 | reach mean|da| tr 0.0380 tg 0.0355, a7 flips 0.000 | resid 0.001
+
+D. scale output rows of lifting joints 1,3,5
+D rows 1,3,5 x 1.5                             | TARGET dz mean  +1.1 mm (min  -1.1 max  +1.9) dx  -0.5 | cube_z mean 0.8516 min 0.8406, n<0.845: 4, n<0.850: 8 /19 | TRAIN dz  +0.1 cube_z mean 0.8631 min 0.8521 | reach mean|da| tr 0.0166 tg 0.0174, a7 flips 0.000 | resid 0.006
+D rows 1,3,5 x 2.0                             | TARGET dz mean  +0.3 mm (min  -3.0 max  +2.2) dx  -0.1 | cube_z mean 0.8507 min 0.8403, n<0.845: 4, n<0.850: 9 /19 | TRAIN dz  -0.5 cube_z mean 0.8625 min 0.8492 | reach mean|da| tr 0.0259 tg 0.0274, a7 flips 0.000 | resid 0.239
+
+```

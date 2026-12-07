@@ -1,0 +1,85 @@
+OUTPUT of code run 42 of at most 150:
+```
+===== make_fixA
+def make_fixA(Wd, dff, unit=191, low=-1.0):
+    W=dict((k,v.copy()) for k,v in Wd.items())
+    span = 1.0-low
+    W['W2'][:,unit] += dff/span
+    W['b2'] += -dff*low/span
+    return W
+
+===== make_fixB
+def make_fixB(Wd,k,rows=(1,3,5)):
+    W=dict((kk,v.copy()) for kk,v in Wd.items())
+    for r in rows: W['W2'][r]*=k; W['b2'][r]*=k
+    return W
+
+===== make_tilt
+def make_tilt(Wd, alpha=0.0):
+    W=dict((kk,v.copy()) for kk,v in Wd.items())
+    # x_norm for quat x,y multiplied by alpha: W0 cols scaled (bias unaffected since normalized mean ~0 there)
+    for c in (3,4): W['W0'][:,c]*=alpha
+    return W
+
+===== phase_eval2
+def phase_eval2(Wn,label):
+    out=[]
+    for nm,O in [('train',Otr),('target',Otg)]:
+        X,P,ep,tt=phases(O)
+        # initial approach: before first time gripper closes (w<0.06) in that episode
+        w=X[:,56]-X[:,57]; first=np.zeros(len(X),bool)
+        for e_ in range(O.shape[0]):
+            idx=np.where(w[ep==e_]<0.06)[0]; tc=idx[idx>5][0] if len(idx[idx>5]) else 500
+            first[(ep==e_)&(tt<tc)&(tt>5)]=True
+        P2={'initial approach':first,'post-drop reach': P['reach far']&~first,'lifted held':P['lifted held'],'closing':P['closing, cube on table'],'closed empty':P['closed empty']}
+        a0=policy_act(Wor,X); a1=policy_act(Wn,X); da=a1-a0
+        s=f"{label:10s} {nm:6s}"
+        for k_,m in P2.items():
+            s+=f" | {k_}: |da|arm {np.abs(da[m,:7]).mean():.3f} duz {(uz(a1[m]).mean()-uz(a0[m]).mean())*1e3:+.2f}"
+        print(s)
+
+===== classify
+def classify(O,A,i):
+    cz=O[i,:,2]; w=O[i,:,56]-O[i,:,57]; d=np.linalg.norm(O[i,:,7:10],axis=1)
+    lifted=(cz>0.84).any(); fin_w=w[-1]; fin_d=d[-1]; fin_cz=cz[-1]
+    if fin_cz>0.84: return 'success'
+    if fin_w<0.01: kind='closed EMPTY'
+    elif fin_w>0.07: kind='open'
+    else: kind='closed ON cube?'
+    return f"{kind:16s} lifted_ever={lifted} fin cz {fin_cz:.3f} d {fin_d:.3f} w {fin_w:.4f} last-100 mean a7 {A[i,-100:,7].mean():+.2f} ez {O[i,-1,47]:.3f}"
+
+===== sim_target
+def sim_target(a7, mode, s):
+    c=0.0; out=np.zeros(len(a7))
+    for t in range(len(a7)):
+        if mode=='sign': c=np.clip(c+s*np.sign(a7[t]),-1,1)
+        elif mode=='lin': c=np.clip(c+s*a7[t],-1,1)
+        else: c=a7[t]
+        out[t]=0.02-0.02*c
+    return out
+
+===== fit_model
+def fit_model(mode,s,n=40):
+    X_=[];Y_=[]
+    for i in range(n):
+        q1=Otr[i,:,56]; tg_=sim_target(Atr[i,:,7],mode,s); d=np.linalg.norm(Otr[i,:,7:10],axis=1)
+        m=np.where(d[:-1]>0.06)[0]
+        X_.append(np.stack([tg_[m]-q1[m]],1)); Y_.append(q1[m+1]-q1[m])
+    X_=np.concatenate(X_);Y_=np.concatenate(Y_); c,_,_,_=lstsq(X_,Y_,rcond=None)
+    return c[0], 1-np.var(Y_-X_@c)/np.var(Y_)
+
+===== canon_all
+def canon_all(q):
+    cands = qmul(np.repeat(q[None],24,0), sym)
+    zz = 1-2*(cands[:,0]**2+cands[:,1]**2)
+    best = cands[zz>zz.max()-1e-3]
+    best = best*np.where(best[:,2:3]<0,-1,1)
+    yaws=2*np.arctan2(best[:,2],best[:,3]); o=np.argsort(np.mod(yaws,2*np.pi))
+    return best[o]
+
+===== zero_xy
+def zero_xy(O):
+    Oc=O.copy(); Oc[...,3]=om[3]; Oc[...,4]=om[4]; return Oc
+
+
+```

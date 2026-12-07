@@ -1,0 +1,68 @@
+OUTPUT of code run 83 of at most 150:
+```
+===== ep_stats
+def ep_stats(d, e):
+    obs = d['obs'][e]; act = d['actions'][e]
+    fm = first_move(d, e)
+    h = obs[:,51]-obs[:,9]
+    return fm, h[fm-1], obs[fm-1,51]
+
+===== release_by_group
+def release_by_group(W, XB, top):
+    out=[]
+    for below in (0.004,0.008,0.010,0.012,0.014,0.016,0.018,0.020,0.022,0.025,0.030):
+        _,_,ge,ce,_ = field_at(XB, W, top-below, 0.0, 0.85); out.append('%.1f:%.2f'%(below*100, ce))
+    return ' '.join(out)
+
+===== near_upright_states
+def near_upright_states(d, pre_only=None):
+    X=[]; flag=[]
+    for e in range(d['obs'].shape[0]):
+        fm = first_move(d,e); o = d['obs'][e].astype(np.float64)
+        h = o[:,51]-o[:,9]; tilt_c = quat_tilt(o[:,10:14]); m = o[:,9]-0.8
+        sf, sd, tl_, f = horiz_geom(o)
+        ok = (np.arange(500)>20)&(tilt_c<10)&(m<0.09)&(h<0.10)&(h>0.0)&(np.abs(sf)<0.05)&(np.abs(sd)<0.05)&(o[:,8]<0.0)
+        X.append(o[ok]); flag.append((np.arange(500)[ok] < fm))
+    return np.concatenate(X), np.concatenate(flag)
+
+===== yaxz_exact
+def yaxz_exact(o):
+    q = o[:,52:56]; return 2*(q[:,1]*q[:,2] + q[:,0]*q[:,3])
+
+===== summarize_cand
+def summarize_cand(W):
+    out=[]
+    for XBs, hi_h, lo_h in ((Xb, 0.055, 0.033), (Xb_tr, 0.072, 0.050)):
+        _,_,g_hi,c_hi,_ = field_at(XBs, W, hi_h, 0.0, 0.85); _,_,g_lo,c_lo,_ = field_at(XBs, W, lo_h, 0.0, 0.85)
+        zz_hi = field_at(XBs, W, hi_h, 0.0, 0.85)[1]
+        out += [c_hi, c_lo, zz_hi]
+    for d in (tg, tr):
+        obs = d['obs'].reshape(-1,64).astype(np.float64); E = d['obs'].shape[0]; tt_ = np.tile(np.arange(500),E)
+        g = np.roll(d['phases'][:,:,1].reshape(-1),1); g[tt_==0]=False; m = obs[:,9]-0.8; mk = g&(m>=0.10)
+        ro = raw_out(Worig, obs[mk]); rn = raw_out(W, obs[mk])
+        pl = np.roll(d['phases'][:,:,4].reshape(-1),1)&~g; pl[tt_==0]=False
+        idx = np.where(pl)[0][::7]
+        da = np.abs(np.clip(raw_out(Worig, obs[idx])[:,:7],-1,1)-np.clip(raw_out(W, obs[idx])[:,:7],-1,1)).mean()
+        out += [(rn[:,7]>0).mean(), da]
+    return out
+
+===== dive_base_states
+def dive_base_states(d, nback=10):
+    X=[]
+    for e in range(d['obs'].shape[0]):
+        fm = first_move(d,e)
+        if fm < 40: continue
+        X.append(d['obs'][e][max(fm-nback,21):fm-1].astype(np.float64))
+    return np.concatenate(X)
+
+===== W_copy
+def W_copy(): return {n: load_original(n).astype(np.float64).copy() for n in NAMES}
+
+C3 nonzero inputs [np.int64(9), np.int64(51)] coef [-1.9259  1.    ] b0 4.73369407745333 W2[7,190] -10.0 W1[190,229] 1.5 b1[190] 1.5
+R2 nonzero inputs [np.int64(9), np.int64(51), np.int64(52), np.int64(53), np.int64(54), np.int64(55)] coef [-1.9259  1.      0.0001 -0.0171  0.0152 -0.0662] b0 3.953103845695416 W2[7,190] -10.0 W1[190,229] 1.5 b1[190] 1.5
+R3 nonzero inputs [np.int64(9), np.int64(51), np.int64(52), np.int64(53), np.int64(54), np.int64(55)] coef [-1.9259  1.      0.0001 -0.0122  0.0109 -0.0473] b0 4.122558197626275 W2[7,190] -10.0 W1[190,229] 1.5 b1[190] 1.5
+c0 -0.10811450956807722 grad [-0.0021  0.4878 -0.4351  1.8902] q0 [ 0.9451 -0.2176  0.2439 -0.0011] TOP_RATIO 1.9259259259259258 Z_FLOOR 0.8
+k_r R3 est: [0.025 0.025 0.025 0.025]  R2: [0.035 0.035 0.035 0.035]
+<class 'numpy.ndarray'> (12000,) <class 'pandas.DataFrame'> <class 'pandas.DataFrame'>
+
+```

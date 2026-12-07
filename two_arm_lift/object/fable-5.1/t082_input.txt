@@ -1,0 +1,13 @@
+OUTPUT of code run 81 of at most 150:
+```
+589
+['A0', 'A1', 'A_tg', 'A_tr', 'Ac', 'As', 'As_g', 'As_o', 'B0', 'B1', 'BASE', 'C', 'C0', 'C1', 'Cp0', 'Cp1', 'D', 'D0', 'D1', 'DH', 'Dv0', 'Dv1', 'E', 'E0', 'E1', 'F', 'G', 'G0', 'G1', 'Gs', 'H_app', 'H_hold', 'J', 'J0', 'J1', 'Jz', 'Jz0', 'Jz0m', 'Jz1', 'Jz1m', 'K', 'Kp', 'Kv', 'L0', 'L1', 'LU', 'Lh0', 'Lh1', 'NAMES', 'NORM', 'O', 'O2', 'OBS_FIELDS', 'O_tg', 'O_tr', 'Oall', 'Oc', 'Ochk', 'Oeval', 'Of', 'Ofield', 'Opre', 'Os', 'Os_g', 'Os_o', 'Oset', 'Ost0', 'Ostall', 'Otr', 'Otr_ap', 'Phi', 'Q', 'Q0', 'Q1', 'R', 'R0', 'Rfk', 'Rg', 'Rh', 'Rm', 'Ro', 'Rot', 'Rrec', 'Rs', 'Rz_eef', 'Rz_site', 'S', 'SHAPES', 'Ss', 'T', 'U', 'W', 'Wa', 'Wc1', 'Wc2', 'Wc3', 'Wd', 'Wg', 'Wg2', 'Wk', 'Wn', 'Wo', 'Wr', 'Ws', 'Wt', 'X', 'Y', 'Z', 'a', 'a2', 'a_base', 'a_cf', 'a_f', 'a_mod', 'a_n', 'a_new', 'a_o', 'a_orig', 'a_rec', 'a_tg', 'a_tr', 'ac', 'acc', 'acc_prev', 'accs', 'acs', 'act', 'af', 'afield', 'ak', 'al', 'alpha', 'am', 'ao', 'ap', 'appr', 'appr_q', 'ast', 'ax', 'b', 'b0', 'b0_', 'b1', 'b1_', 'base', 'base0', 'base1', 'base_T', 'base_a', 'base_tg', 'base_tr', 'best', 'best1', 'beta', 'box_grasp', 'build', 'build_dir', 'build_float', 'bz0', 'bz1', 'c', 'c0', 'c1', 'c2', 'cands', 'cands0', 'cart_gain', 'cfg0', 'cfg1', 'cfgh0', 'cfgh1', 'ci', 'cl', 'cmd', 'cmdtr', 'cnt', 'cnt_h', 'col', 'cols', 'contrib_app', 'contrib_hold', 'cost0', 'cost0max', 'cost1', 'cost1max', 'cov', 'cross', 'crossing_stats', 'current_weights', 'cz0', 'cz1', 'd', 'd0', 'd0tg', 'd0tr', 'd1', 'd1tg', 'd1tr', 'dA', 'd_app']
+edited==best_2: {'W0': True, 'b0': True, 'W1': True, 'b1': True, 'W2': True, 'b2': True}
+W0 n changed 1071 max 19.653166416666828
+b0 n changed 9 max 16.96234849349345
+W1 n changed 2798 max 4.09672986716032
+b1 n changed 256 max 16.05431369319558
+W2 n changed 32 max 2.242502815555781
+b2 n changed 16 max 2.2499550080518262
+
+```

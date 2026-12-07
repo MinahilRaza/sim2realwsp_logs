@@ -1,0 +1,6 @@
+OUTPUT of code run 11 of at most 150:
+```
+robot0: yaw 90.00 deg, tool [-0.      0.      0.0965], rms err 0.09 mm, max 0.29 mm
+robot1: yaw -90.00 deg, tool [0.     0.     0.0965], rms err 0.07 mm, max 0.21 mm
+
+```

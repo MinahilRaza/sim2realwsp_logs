@@ -1,0 +1,11 @@
+OUTPUT of code run 18 of at most 150:
+```
+train (1, 3, 5) delay 0 kp,kd,c [23.903 15.482  2.104] 2sqrt(kp) 9.78 rms 0.0001457
+train (0, 2, 4, 6) delay 0 kp,kd,c [17.067 17.936  3.   ] 2sqrt(kp) 8.26 rms 9.38e-05
+target (1, 3, 5) delay 2 kp,kd,c [23.291  9.576  0.951] 2sqrt(kp) 9.65 rms 0.0001603
+target (0, 2, 4, 6) delay 2 kp,kd,c [15.168 12.034  1.655] 2sqrt(kp) 7.79 rms 0.0001427
+target delay 1 [21.722  5.45   0.635] rms 0.0002583
+target delay 3 [22.462  7.877  0.761] rms 0.0003782
+target mix 2/3: kp,kd,c,w [23.291  9.576  0.951  0.   ] rms 0.0001603
+
+```

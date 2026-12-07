@@ -1,0 +1,6 @@
+OUTPUT of code run 6 of at most 150:
+```
+steps 3515 reach flag agreement obs 0.92375533428165 debiased 0.977524893314367 true rest 0.8546230440967283
+disagreements obs 268 deb 79 true 511
+
+```

@@ -1,0 +1,15 @@
+OUTPUT of code run 7 of at most 150:
+```
+train within-ep std of cube pos (t<20): [0.     0.     0.0024]  step diff std: [0.     0.     0.0026]
+train cube quat within-ep std: [0. 0. 0. 0.]
+train g2c within-ep std: [0.0089 0.006  0.0161]
+target within-ep std of cube pos (t<20): [0.0029 0.0028 0.0036]  step diff std: [0.0042 0.0039 0.0048]
+target cube quat within-ep std: [0. 0. 0. 0.]
+target g2c within-ep std: [0.0089 0.0063 0.0159]
+train t=300..340 step-diff std cube: [0.0004 0.0005 0.0005]  eef: [0.0004 0.0005 0.0004]
+target t=300..340 step-diff std cube: [0.0045 0.0039 0.0045]  eef: [0.0005 0.0009 0.0009]
+hold g2c mean train(all succ): [-0.0059  0.0001 -0.0012]  target succ: [-0.0019 -0.0003 -0.0036]
+matched both-succ diff of g2c in hold: [ 0.0036 -0.0007 -0.0003]
+matched both-succ diff of cube-eef computed: [ 0.0036 -0.0007 -0.0003]
+
+```

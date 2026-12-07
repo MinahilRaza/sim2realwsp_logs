@@ -1,0 +1,8 @@
+OUTPUT of code run 16 of at most 150:
+```
+train {'unfixed': 0.0147, 'V1 clip(s*pre-Kv)': 0.0096, 'V2 clip(s*clip(pre)-Kv)': 0.0014, 'A (network)': 0.011}
+target {'unfixed': 0.0202, 'V1 clip(s*pre-Kv)': 0.0115, 'V2 clip(s*clip(pre)-Kv)': 0.0021, 'A (network)': 0.0132}
+train freeze-only mean|dA| robot0 arm 0.0389, robot1 arm 0.0361
+target freeze-only mean|dA| robot0 arm 0.0513, robot1 arm 0.0465
+
+```

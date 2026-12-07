@@ -1,0 +1,111 @@
+OUTPUT of code run 82 of at most 150:
+```
+FUNCTIONS (109):
+G_from(Axy, Az, Qxy, Qz)
+G_from_A(Aq, Qxy, Qz)
+G_matrix(mode)
+G_matrix_T6(Jb, Qb, kq=1.0)
+G_matrix_T6c(kq=1.0)
+R_(x)
+R_to_quat_batch(R, ref)
+apply_inject(O, delta, mode)
+attractor3d(inject_fn, O, l, nn, up, shift=0.045, iters=3)
+base_clearance(D, eps_list, shifts, R_CYL=0.025, y_lo=-0.025, y_hi=0.1)
+best_right_inverse(weights, cols)
+box_dist(P, lo, hi)
+build_A(w_xy_, w_z_)
+build_T6c(kappa, w, kq=1.0)
+build_edit(mode, kappa, hinge_mode='secant')
+build_edit2(mode, kappa, w)
+build_edit_G(G, kappa, w=0.0)
+build_from(G, L, c0)
+build_general(G, L, c, Kv=None)
+cart_cmd(Wd, O)
+carve(D, eps, qmax=1.3)
+carve_fine(D, eps, VOX_, qmax=1.3, er=0.002, tmax=500)
+cf_obs(O, disp)
+cmd_local(Wd, O, l, n, u)
+composite_from(mask_xy_fn, mask_z_fn, weights=False, seed=5)
+contact_report(D, i, t)
+crossing_stats(D, n, tip_x)
+current_weights()
+detail(D, GAP, i, ts, nm)
+drop_edit(name)
+edited()
+eef_local(D, i)
+enc_sens(O, j, which)
+ep_trace(D, i, ts)
+equiv_bounds(O, l, nn)
+equiv_test(Wd, O, l, nn, SGRID=array([-0.075, -0.06 , -0.045, -0.03 , -0.015,  0.   ,  0.015]))
+err_table_L(L, c0)
+f(D, i, t)
+finger_phase_stats(D, eps, tip_mm)
+finger_tracks(D, i)
+first_contact(D, i)
+first_idx(mask)
+fk(qs)
+fk_full(qs)
+fn(O, d)
+frames_all(D)
+free_segments(D, GAP, n, clear=0.008)
+fwd32(Wd, O)
+gap_series(D, i)
+geom(D, n)
+hand_pts_handle_frame(D, i, ts)
+handle_frames(D, i)
+hook_x(D, i, qlo=0.15, qhi=0.7)
+ik_displace(qs, disp, iters=4)
+in_lever(P, shrink=0.003)
+inject_T6(O, delta, kq=1.0)
+jac6(qs, h=1e-05)
+joint_sens(O, j, nsig=1.0)
+lin_shift(O, kappa=1.0, hinge_mode='secant')
+lin_shift2(O, kappa, w)
+load(name)
+load_original(name)
+load_units(O_, A_)
+local_all(D)
+margins(Dt, tip_mm)
+min_z_approach(i)
+min_z_generic(loc_, obs_, i)
+mv_compJ_exactshift(lsel)
+mv_exactJ_exactshift(lsel)
+mv_exactJ_linshift(Oc, O, s)
+mv_exactJ_linshift_w(w)
+normalize(obs)
+ols(y, Xcols, names)
+orient_dev(Aq, O, l, nn, Lm=array([[ 0.084,  0.035,  0.277, -0.084, -0.035, -0.277, -0.003,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   , -0.044,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ],
+       [ 0.665,  0.276, -0.667, -0.665, -0.276,  0.667, -0.025,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.106,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ],
+       [ 0.   ,  0.   ,  0.36 ,  0.   ,  0.   , -0.36 ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ]]), cm=array([ 0.046,  0.078, -0.009]))
+perturb(obs, delta, groups)
+phase_masks(O, t)
+policy_act(W, obs)
+policy_forward(W, obs)
+quat_to_R_batch(q)
+raw_out(Wd, obs)
+realised(Aq, O, delta)
+report(tag, O, l, nn)
+report3(CGd, Lm=array([[ 0.084,  0.035,  0.277, -0.084, -0.035, -0.277, -0.003,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   , -0.044,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ],
+       [ 0.665,  0.276, -0.667, -0.665, -0.276,  0.667, -0.025,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.106,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ],
+       [ 0.   ,  0.   ,  0.36 ,  0.   ,  0.   , -0.36 ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,  0.   ,
+         0.   ,  0. 
+ARRAYS/SCALARS (539):
+A[100, 3] A0_[2766, 7] A2[100, 3] AA[20, 499, 7] ALPHA_Q=1.27 A_[500, 3, 3] A_ls[7, 3] A_v1[7, 3] A_v2[7, 3] A_v3[7, 3] A_v4[7, 3] A_v5[7, 3] A_v6[7, 3] A_xy[7, 2] A_z[7] Aq[7, 3] Aq_[7, 3] Axy1[7, 2] Axy2[7, 2] Axy_t[7, 2] Az1[7] Az2[7] Az_t[7] BASE[3] BETA_S=-0.995 Bn[4000, 7, 3] CBAR[3] CPRIME[3] C_SEC[3] C_tg[60, 19, 23] C_tr[60, 19, 23] Cf_tg[51, 15, 20] Cf_tr[51, 15, 20] D0=0.011 D0_MM=11 DH_A[7] DH_AL[7] DH_D[7] DSTART=248.99 D_RAMP=0.23799 E[100, 500] ER=0.002 Em[100, 500] FU[150, 3] G[64, 3] GAP_TG[20, 500] GAP_TR[100, 500] GC[64, 3] GX[60, 19, 23] GXf[51, 15, 20] GY[60, 19, 23] GYf[51, 15, 20] GZ[60, 19, 23] GZf[51, 15, 20] G_T1[64, 3] G_V1[64, 3] G_V2[64, 3] G_V3[64, 3] G_V4[64, 3] G_V5[64, 3] G_V6[64, 3] G_final[64, 3] Gt[64, 3] H_SEC=0.35 J2[2, 2] J6b[3000, 6, 7] J6n[4000, 6, 7] JBAR[7, 3] JCOMP[7, 3] Jm_s[11750, 6, 7] Jmid[3000, 6, 7] Jp_[500, 7, 3] Jp_bar[3, 7] Jp_mid[3000, 7, 3] Jp_s[11750, 7, 3] Jpb[3000, 7, 3] Jpinv_b[3000, 7, 3] Jr[1283, 6, 7] K[3, 3] K0[2, 2] KR=0.18909 K_v[7, 7] L[3, 64] L4[3, 64] L7[3, 64] LAM=0.36 LEV[100, 500, 3] LEV_HI[3] LEV_LO[3] LU[20, 499, 7] LU_tg[20, 499, 7] LU_tr[100, 499, 7] LUt[100, 499, 7] MAG=0.02 M_final[64, 64] N=100 NF=150 NP_=500 NRM[100, 500, 3] O[10000, 64] OT[10000, 64] O_[94, 64] O_all[50000, 64] O_big[47000, 64] O_next[94, 64] O_p[94, 64] O_s[11750, 64] O_tg[10000, 64] O_trn_all[50000, 64] Ob[3000, 64] Oc[20, 64] Ochk[1623, 64] Oe[4600, 64] Oh[500, 64] On[4000, 64] Oq[1500, 64] Ot4[500, 64] Ot7[500, 64] Ovirt[1623, 64] P[17, 5] PALM[500, 3] PHI0=-2.0344 PSIBAR=3.0166 P_tr[100, 500, 3] QBAR[7] Q_xy[7] Q_z[7] Qxy1[7] Qxy2[7] Qxy3[7] Qxy4[7] Qxy_t[7] Qz1[7] Qz2[7] Qz3[7] Qz4[7] Qz_t[7] R7[50000, 3, 3] ROT_W=0.1 Rchk[200, 3, 3] Re_all[50000, 3, 3] Rrel[50000, 3, 3] Rw[500, 3, 3] S0[100, 2] SG[7] SHIFT=0.045 SV[9] Sw[6, 6] TOOL_Z=0.204 UH[100, 500, 3] V0[2766, 7] V1[2766, 7] VOX[26220, 3] VOXf[15300, 3] W0_new[256, 64] W0_orig[256, 64] X_[94, 3] Xtr[50000, 64] a[256] a0[10000, 8] a0T[10000, 8] a0_[94, 8] a1[10000, 8] a1_[94, 8] a4T[10000, 8] a_4[4600, 8] a_7[4600, 8] a_e[4000, 8] a_m=1.0393 a_mem_tg[10000, 8] a_mem_tr[4000, 8] a_o[4600, 8] a_rec[500, 8] a_saved_tg[10000, 8] a_saved_tr[4000, 8] a_tg[10000, 8] a_x=1.7016 act_tg[20, 500, 8] act_trn[100, 500, 8] al[1500] an[1500] ang[1500] au[1500] b[256] b0_new[256] b0_orig[256] base[3000, 8] beta[3] c[1880] c0[3] c4[3] c7[3] cf_[2] clip_obs=10 clipv=10 coef[3] coef2[3] coefs[7, 2] cos=0.66503 ct[15, 20] d[10000, 8] d04=0.74875 d4[4600, 3] d4_[500, 3] d7[4600, 3] d7_[500, 3] dD[94, 3] dI[40, 500] dT[10000] d_[20, 3] d_all[100, 500] d_big[47000] d_s[11750] d_tr[100, 500] da[3000, 8] db2[8] delta[1200, 3] delta4[100, 500, 3] dev[94, 3] dh0[256] disp4[100] disp7[100] dist=-0.0018064 dist2=-0.0017977 dl4[64] dn_bar[100, 500] dn_cross[94] dn_true[100, 500] door0[94, 3] door_dx[94] door_dy[94] dp[1500, 3] dq[100, 499] dq2[20, 499] dq_comp[500, 7] dq_exact[3000, 7] dq_v1[3000, 7] dq_v2[3000, 7] dqm[7] dqv[94, 7] ds[94] dv[20, 3] e[100, 500] e0[100, 3] e_[10000, 3] e_abs[20, 500] e_all[50000, 3] e_g=0.99291 e_lev[20, 500] e_n[20, 500] e_pos=10.859 e_rot=0.05651 e_up=-4.3126 e_z[20, 500] eg=1.0675 en[262] en_all[100, 500] ep_[94] ep_s[94] eps_[5] eps_s[47] eps_t[40] err[20, 500, 3] est[100, 500] exact[20, 500, 3] f1[500, 3] f2[500, 3] f_[6, 3] fail_eps[6] far[100, 500] feat[1800, 8] ff[40, 2] frac[64] gap_tr[100, 500] ge[100, 36] go[100, 36] grip_tr[100, 500] gx[60] gx_f[51] gy[19] gy_f[15] gz[23] gz_f[20] h[100, 500] h0[2500, 256] h0_hab[2260, 256] h0_tru[2260, 256] h1[2500, 256] h2d[100, 500] hI[40, 500] hT[10000] h_[499] h_all[100, 500] h_s[11750] h_tr_[100, 500] hb[3000] hg[100, 500] hh[20, 499] hhi=1 hi=0.13 hi_=1.1 hk_tg[20, 3] hk_tr[100, 3] hlo=0.3 htg[20, 499] htr[100, 499] i=63 ic=0 ic2=-0.74207 icx=5.0467 idx[9] ix=59 ix_=50 ix_r[1283, 2] iz=0 j=6 l[1500, 3] lR[100, 500, 3] lT[20, 500, 3] lTf[10000, 3] l_[20, 3] l_big[47000, 3] l_s[11750, 3] lb[3000, 3] lbar[3] le[4600, 3] lev[20, 500, 3] lev_tg[20, 500, 3] lev_tr[100, 500, 3] lo=0.045 lo_=0.7 loc[500, 3] loc_tg[20, 500, 3] loc_tr[100, 500, 3] loc_true4[100, 500, 3] m[3000] m2[10000] mag[10000] mag0[100] mag_all[50000] mask[100, 500] mk[40, 500] mk2[50000] mm[3000] mu[64] mz[100] mz_true[100] nR[100, 500, 3] nT[20, 500, 3] nTf[10000, 3] n_[20, 3] n_ep=20 n_tg[20, 500
+
+```

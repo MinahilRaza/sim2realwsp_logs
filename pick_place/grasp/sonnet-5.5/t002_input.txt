@@ -1,0 +1,34 @@
+OUTPUT of code run 1 of at most 150:
+```
+{'env': ((), dtype('<U6')), 'seed': ((20,), dtype('int64')), 'success': ((20,), dtype('bool')), 'episode_return': ((20,), dtype('float64')), 'obs': ((20, 500, 64), dtype('float32')), 'actions': ((20, 500, 8), dtype('float32')), 'rewards': ((20, 500), dtype('float32')), 'is_success': ((20, 500), dtype('bool')), 'obs_fields': ((14,), dtype('<U20')), 'phases': ((20, 500, 6), dtype('bool')), 'phase_names': ((6,), dtype('<U8')), 'phase_first_step': ((20, 6), dtype('int64'))}
+                 file  episode  seed    label  episode_return reach grasp lift carry place back_off
+0  train_rollouts.npz        0     0  success          390.22    no    80  100   124   133      133
+1  train_rollouts.npz        1     1  success          354.88    99   103  139    no   171      171
+2  train_rollouts.npz        2     2  success          420.13    no    53   65    88   106      106
+['reach' 'grasp' 'lift' 'carry' 'place' 'back_off'] [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 17 18 21 22]
+target success [0 1 1 0 0 1 1 1 1 0 0 1 1 1 0 1 0 0 0 0]
+train success for those seeds [1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 0]
+0 0 [156  -1  -1  -1  -1  -1] | train 1 [ -1  80 100 124 133 133] 16.7 390.2
+1 1 [ -1 117 145 173 196 196] | train 1 [ 99 103 139  -1 171 171] 341.1 354.9
+2 1 [-1 69 69 -1 99 99] | train 1 [ -1  53  65  88 106 106] 412.5 420.1
+3 0 [98 -1 -1 -1 -1 -1] | train 1 [ 97 107 152 174 189 189] 18.0 344.1
+4 0 [102 110 174 198  -1  -1] | train 1 [ -1 100 150 170 181 181] 58.1 348.9
+5 1 [ -1 104 125 146 169 169] | train 0 [159  85  -1  -1  -1  -1] 362.8 58.1
+6 1 [ -1  -1  -1  -1 133 133] | train 1 [ 75  79  91 114 123 123] 381.8 397.3
+7 1 [ -1  82  94 124 145 145] | train 1 [ 70  79 101 133 144 144] 387.1 385.4
+8 1 [ -1  -1  -1  -1 117 117] | train 1 [ -1  58  74  96 111 111] 398.0 413.3
+9 0 [157  -1  -1  -1  -1  -1] | train 1 [ -1  73  84 107 116 116] 18.2 404.1
+10 0 [121  -1  -1  -1  -1  -1] | train 1 [ 61  63  74 101 110 110] 23.1 411.4
+11 1 [ -1 100 123 149 165 165] | train 1 [ -1  99 125 152 159 159] 364.7 365.6
+12 1 [ -1  84  84 106 134 134] | train 1 [ -1  71  80 106 115 115] 397.2 406.5
+13 1 [ -1 107 135  -1 177 177] | train 1 [ -1  96 129 160 166 166] 346.0 361.6
+14 0 [-1 -1 -1 -1 -1 -1] | train 1 [ -1  94 110 139 145 145] 8.9 377.2
+15 1 [ -1  69  80  97 116 116] | train 1 [ -1  63  75  93 106 106] 408.4 414.4
+17 0 [ -1 112 161 181  -1  -1] | train 1 [ -1  99 139 159 172 172] 47.8 357.0
+18 0 [165  -1  -1  -1  -1  -1] | train 1 [ -1  82 101 129 138 138] 22.6 386.5
+21 0 [131  -1  -1  -1  -1  -1] | train 1 [ -1  -1  -1  -1 101 101] 15.8 405.6
+22 0 [145  -1  -1  -1  -1  -1] | train 0 [169  -1  -1  -1  -1  -1] 21.9 12.2
+{'milk_to_eef_pos': slice(0, 3, None), 'milk_to_eef_quat': slice(3, 7, None), 'milk_pos': slice(7, 10, None), 'milk_quat': slice(10, 14, None), 'joint_pos': slice(14, 21, None), 'joint_pos_cos': slice(21, 28, None), 'joint_pos_sin': slice(28, 35, None), 'joint_vel': slice(35, 42, None), 'joint_acc': slice(42, 49, None), 'eef_pos': slice(49, 52, None), 'eef_quat': slice(52, 56, None), 'eef_quat_site': slice(56, 60, None), 'gripper_qpos': slice(60, 62, None), 'gripper_qvel': slice(62, 64, None)}
+False
+
+```

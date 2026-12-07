@@ -1,0 +1,34 @@
+OUTPUT of code run 6 of at most 150:
+```
+max |recorded - recomputed| action (train): 2.9799367085026063e-08
+max |recorded - recomputed| action (target): 2.9784553157163884e-08
+ep 2 target stall pre-clip action: [ 0.43 -0.12  1.72  1.88 -0.52  0.68 -0.22  0.03]
+       train same-handle pre-clip action: [ 0.77  0.99  0.98  1.45 -0.37  0.7  -0.16  0.37]
+   door_pos           normalised diff (target stall - train): [0. 0. 0.]
+   handle_pos         normalised diff (target stall - train): [-0.01  0.    0.  ]
+   hinge_qpos         normalised diff (target stall - train): [0.]
+   door_to_eef_pos    normalised diff (target stall - train): [ 0.09  0.3  -0.01]
+   handle_to_eef_pos  normalised diff (target stall - train): [ 0.16  0.3  -0.03]
+   handle_qpos        normalised diff (target stall - train): [-0.01]
+   joint_pos          normalised diff (target stall - train): [ 1.81  1.26 -1.82 -0.16  0.71  0.78 -0.47]
+   joint_pos_cos      normalised diff (target stall - train): [-3.34 -2.48 -3.37 -0.19 -1.18  1.99  0.47]
+   joint_pos_sin      normalised diff (target stall - train): [ 1.68  0.83 -1.48  0.15  0.71 -0.74 -0.47]
+   joint_vel          normalised diff (target stall - train): [-1.88 -2.07  0.77 -1.56 -0.38 -1.25 -0.23]
+   joint_acc          normalised diff (target stall - train): [-0.7   0.84 -2.13  0.    0.63  0.9  -0.42]
+   eef_pos            normalised diff (target stall - train): [-0.09 -0.26  0.01]
+   eef_quat           normalised diff (target stall - train): [-3.69  1.83  0.45  1.98]
+   eef_quat_site      normalised diff (target stall - train): [-1.89  1.08 -3.63  1.4 ]
+   gripper_qpos       normalised diff (target stall - train): [ 0.03 -1.35]
+   gripper_qvel       normalised diff (target stall - train): [ 0.06 -0.74]
+
+Change in pre-clip (a0, a1) when ONE group of the target stall obs is replaced by the train value:
+ ep  t_train     door_pos handle_pos  hinge_qpos door_to_eef_pos handle_to_eef_pos handle_qpos     joint_pos joint_pos_cos joint_pos_sin     joint_vel      joint_acc        eef_pos       eef_quat eef_quat_site  gripper_qpos  gripper_qvel
+  2      145  [0.0, -0.0] [0.0, 0.0] [-0.0, 0.0]  [-0.02, -0.03]    [-0.02, -0.02]  [0.0, 0.0] [0.11, -0.21]  [0.15, 0.59]  [0.06, -0.2]  [-0.3, 0.29]  [-0.12, 0.06] [-0.01, -0.03]  [-0.22, -0.0]  [0.32, 0.61]  [-0.08, 0.1] [0.03, -0.07]
+  4      134  [-0.0, 0.0] [0.0, 0.0] [0.0, -0.0]   [-0.01, -0.0]     [-0.01, 0.05]  [0.0, 0.0] [0.13, -0.17]  [0.17, 0.63]  [0.06, -0.2]  [-0.25, 0.3]  [-0.11, 0.05]   [-0.0, -0.0] [-0.26, -0.01]  [0.32, 0.62] [-0.14, 0.12] [-0.01, 0.04]
+  5      131 [-0.0, -0.0] [0.0, 0.0] [-0.0, 0.0]  [-0.01, -0.01]     [-0.02, 0.05]  [0.0, 0.0] [0.13, -0.17]   [0.2, 0.63] [0.03, -0.23] [-0.26, 0.29]  [0.08, -0.07]  [-0.0, -0.01] [-0.23, -0.02]  [0.35, 0.64] [-0.07, 0.07]  [0.11, -0.2]
+ 12      139  [0.0, -0.0] [0.0, 0.0] [0.0, -0.0]     [-0.0, 0.0]     [-0.01, 0.06]  [0.0, 0.0] [0.11, -0.22]  [0.13, 0.59] [0.05, -0.25] [-0.25, 0.27] [-0.08, -0.01]    [0.0, -0.0]   [-0.22, 0.0]    [0.3, 0.6] [-0.14, 0.13] [0.05, -0.18]
+ 13      145  [0.0, -0.0] [0.0, 0.0] [0.0, -0.0]    [-0.01, 0.0]     [-0.01, 0.08]  [0.0, 0.0] [0.11, -0.12]  [0.25, 0.67] [0.02, -0.17]  [-0.27, 0.3]  [-0.16, 0.08]    [-0.0, 0.0] [-0.21, -0.01]  [0.32, 0.57] [-0.02, 0.06] [0.07, -0.08]
+ 14      141 [-0.0, -0.0] [0.0, 0.0] [-0.0, 0.0]  [-0.02, -0.02]     [-0.02, 0.02]  [0.0, 0.0] [0.09, -0.16]  [0.15, 0.54] [0.05, -0.17] [-0.26, 0.28]  [-0.17, 0.09] [-0.01, -0.01] [-0.24, -0.02]  [0.32, 0.63] [-0.09, 0.11] [0.05, -0.11]
+ 15      136  [-0.0, 0.0] [0.0, 0.0] [0.0, -0.0]     [-0.0, 0.0]     [-0.01, 0.07]  [0.0, 0.0] [0.12, -0.23]  [0.16, 0.64] [0.07, -0.22] [-0.23, 0.22] [-0.02, -0.03]    [-0.0, 0.0]   [-0.24, 0.0]  [0.31, 0.61] [-0.13, 0.12] [0.05, -0.14]
+
+```

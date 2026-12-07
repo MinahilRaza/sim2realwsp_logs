@@ -1,0 +1,10 @@
+HYPOTHESIS: In the target environment the handle lever is about 45 mm shorter (tip ends ~20 mm before the handle site instead of 25 mm beyond it), so the policy, which aims its palm and fingers at the handle site, only catches the lever tip, slips off at about 0.8-1.0 rad of handle turn, and the latch never releases.
+
+The clearance check shows the shift size matters physically. With a 45 mm inward shift the palm would be at or slightly inside the assumed handle-base cylinder in a noticeable share of states (5th percentile -1 to -2 mm during turning, median only +2 mm while holding the door), whereas at 38 mm the 5th percentile is +3 to +7 mm and at 30 mm it is +8 mm or more; the fingers are never close. So there are two opposing margins: shifting too little leaves the door-side finger unable to hook behind the short lever (the observed failure), and shifting too much brings the palm onto the handle base and tightens the passage of the finger around the lever tip. I will quantify both from the training episodes: where the door-side finger is, relative to the tip, when it crosses to the door side of the lever, and how deep it sits behind the lever in the early turn. Then, for a range of shifts and for tip positions of -18, -20 and -22 mm, I compute the fraction of training episodes whose shifted geometry both clears the short tip at crossing and overlaps the lever enough afterwards. The shift should sit in the middle of the range where both hold for nearly all episodes.
+
+```python
+print(src(crossing_stats)[:3500]); print('----')
+print(type(cs_tr), (list(cs_tr.keys())[:10] if isinstance(cs_tr, dict) else (len(cs_tr), cs_tr[0] if len(cs_tr) else None)))
+print(type(st_tr), (list(st_tr.keys())[:10] if isinstance(st_tr, dict) else (len(st_tr), st_tr[0] if len(st_tr) else None)))
+print("FU extents (finger pts, finger frame):", FU.min(0), FU.max(0), "| PALM extents:", PALM.min(0), PALM.max(0))
+```

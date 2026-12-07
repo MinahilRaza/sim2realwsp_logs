@@ -1,0 +1,7 @@
+OUTPUT of code run 10 of at most 150:
+```
+model A (current perturbation added) median 2.2431550478207996e-08 max 0.0001340835981260488
+model B (from lagged corrupted milk_pos) median 0.005135598327067309 max 0.01606471350197347
+train milk z steps 0-5 [0.885  0.8803 0.8808 0.8809 0.8809 0.8809]
+
+```

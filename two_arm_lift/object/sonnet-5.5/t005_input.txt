@@ -1,0 +1,30 @@
+OUTPUT of code run 4 of at most 150:
+```
+train robot 0 g2h at grasp onset median [ 0.0237 -0.0051  0.0053] std [0.0227 0.0107 0.008 ]
+  train g2h during grasp: median [ 0.0157 -0.0137 -0.0031]
+  target g2h during grasp: median [ 0.0148 -0.0106  0.005 ] n 2570
+train robot 1 g2h at grasp onset median [-0.0424  0.0006  0.0119] std [0.0212 0.0085 0.0064]
+  train g2h during grasp: median [-0.0384  0.0165  0.0131]
+  target g2h during grasp: median [-0.0435  0.0265  0.0134] n 5450
+0 False r0 tgmin 0.043@18 v[ 0.026 -0.029 -0.02 ] trmin 0.006 r1 tgmin 0.101@141 v[-0.093  0.034 -0.018] trmin 0.055
+1 False r0 tgmin 0.032@62 v[-0.011 -0.017 -0.025] trmin 0.013 r1 tgmin 0.064@11 v[-0.055  0.027 -0.019] trmin 0.053
+2 True r0 tgmin 0.044@142 v[-0.034 -0.027  0.006] trmin 0.057 r1 tgmin 0.054@131 v[-0.05   0.015  0.016] trmin 0.046
+3 False r0 tgmin 0.057@72 v[-0.034 -0.046 -0.005] trmin 0.011 r1 tgmin 0.044@67 v[ 0.022  0.032 -0.021] trmin 0.013
+4 False r0 tgmin 0.051@148 v[ 0.021 -0.044 -0.015] trmin 0.003 r1 tgmin 0.078@20 v[-0.075 -0.003 -0.021] trmin 0.057
+5 False r0 tgmin 0.037@140 v[-0.028 -0.01  -0.022] trmin 0.012 r1 tgmin 0.003@28 v[-0.003 -0.     0.001] trmin 0.007
+6 True r0 tgmin 0.011@149 v[-0.008 -0.001  0.008] trmin 0.005 r1 tgmin 0.060@43 v[-0.058  0.008  0.016] trmin 0.054
+7 False r0 tgmin 0.048@13 v[-0.022 -0.038 -0.019] trmin 0.031 r1 tgmin 0.056@78 v[ 0.008  0.052 -0.019] trmin 0.030
+8 False r0 tgmin 0.059@7 v[ 0.004 -0.055 -0.019] trmin 0.049 r1 tgmin 0.049@73 v[-0.041  0.018  0.018] trmin 0.027
+9 False r0 tgmin 0.050@17 v[-0.007 -0.046 -0.019] trmin 0.032 r1 tgmin 0.051@23 v[ 0.015  0.045 -0.02 ] trmin 0.014
+10 False r0 tgmin 0.068@18 v[-0.012 -0.064 -0.019] trmin 0.034 r1 tgmin 0.044@24 v[-0.003  0.04  -0.018] trmin 0.008
+11 False r0 tgmin 0.055@26 v[ 0.043 -0.033  0.004] trmin 0.041 r1 tgmin 0.049@44 v[-0.037  0.032 -0.001] trmin 0.047
+13 True r0 tgmin 0.006@26 v[ 0.002  0.002 -0.005] trmin 0.012 r1 tgmin 0.009@35 v[ 0.007 -0.006  0.001] trmin 0.016
+17 True r0 tgmin 0.054@18 v[ 0.039 -0.037 -0.004] trmin 0.046 r1 tgmin 0.057@23 v[-0.044  0.032  0.018] trmin 0.038
+19 True r0 tgmin 0.008@48 v[ 0.001 -0.003 -0.007] trmin 0.006 r1 tgmin 0.014@45 v[-0.007  0.002  0.012] trmin 0.018
+21 True r0 tgmin 0.039@142 v[-0.03  -0.024  0.005] trmin 0.061 r1 tgmin 0.052@69 v[-0.047  0.002  0.021] trmin 0.045
+22 True r0 tgmin 0.013@149 v[-0.009 -0.004  0.009] trmin 0.008 r1 tgmin 0.057@64 v[-0.053  0.018  0.01 ] trmin 0.047
+26 True r0 tgmin 0.027@149 v[-0.024 -0.007  0.012] trmin 0.028 r1 tgmin 0.058@86 v[-0.051  0.02   0.018] trmin 0.045
+30 True r0 tgmin 0.007@137 v[-0.002  0.006 -0.003] trmin 0.019 r1 tgmin 0.078@149 v[-0.078 -0.005  0.005] trmin 0.061
+36 True r0 tgmin 0.062@36 v[ 0.048 -0.038  0.01 ] trmin 0.051 r1 tgmin 0.046@31 v[-0.042  0.008  0.018] trmin 0.039
+
+```

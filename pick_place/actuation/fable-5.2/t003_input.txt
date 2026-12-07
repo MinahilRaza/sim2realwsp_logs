@@ -1,0 +1,48 @@
+OUTPUT of code run 2 of at most 150:
+```
+max |obs diff| at step 0 per field:
+  milk_to_eef_pos    0.00000
+  milk_to_eef_quat   0.00000
+  milk_pos           0.00000
+  milk_quat          0.00000
+  joint_pos          0.00000
+  joint_pos_cos      0.00000
+  joint_pos_sin      0.00000
+  joint_vel          0.00000
+  joint_acc          0.00000
+  eef_pos            0.00000
+  eef_quat           0.00000
+  eef_quat_site      0.00000
+  gripper_qpos       0.00000
+  gripper_qvel       0.00000
+max action diff at step 0: 0.0
+
+TRAIN: regression slope dq[t] ~ sum_k c_k * 0.05*a[t-k], k=0..4
+  joint 0: c = [0.047 0.055 0.023 0.008 0.003]  sum = 0.137  R2 = 0.868
+  joint 1: c = [ 0.062  0.053  0.017  0.007 -0.006]  sum = 0.133  R2 = 0.854
+  joint 2: c = [0.044 0.048 0.019 0.006 0.001]  sum = 0.118  R2 = 0.783
+  joint 3: c = [0.049 0.055 0.023 0.012 0.006]  sum = 0.144  R2 = 0.928
+  joint 4: c = [0.046 0.053 0.022 0.01  0.004]  sum = 0.135  R2 = 0.924
+  joint 5: c = [0.044 0.05  0.02  0.01  0.007]  sum = 0.131  R2 = 0.885
+  joint 6: c = [0.053 0.053 0.019 0.008 0.   ]  sum = 0.134  R2 = 0.905
+
+TARGET: regression slope dq[t] ~ sum_k c_k * 0.05*a[t-k], k=0..4
+  joint 0: c = [-0.001  0.009  0.021  0.031  0.034]  sum = 0.093  R2 = 0.905
+  joint 1: c = [0.01  0.002 0.029 0.032 0.021]  sum = 0.094  R2 = 0.843
+  joint 2: c = [-0.004  0.004  0.02   0.029  0.024]  sum = 0.073  R2 = 0.759
+  joint 3: c = [0.006 0.001 0.026 0.033 0.031]  sum = 0.098  R2 = 0.908
+  joint 4: c = [0.003 0.007 0.022 0.033 0.029]  sum = 0.094  R2 = 0.937
+  joint 5: c = [0.003 0.004 0.024 0.033 0.025]  sum = 0.089  R2 = 0.874
+  joint 6: c = [0.006 0.005 0.024 0.033 0.025]  sum = 0.093  R2 = 0.943
+
+mean |a| per dim, train(first 20) vs target, steps 0-150
+ train : [0.66  0.881 0.563 0.821 0.787 0.877 0.955 0.773]
+ target: [0.716 0.957 0.462 0.905 0.829 0.89  0.969 0.608]
+mean |joint_vel| per joint, steps 0-150
+ train : [0.083 0.135 0.069 0.118 0.097 0.119 0.121]
+ target: [0.064 0.101 0.04  0.092 0.076 0.085 0.087]
+fraction of saturated actions (|a|>0.999), steps 0-150
+ train : [0.418 0.798 0.318 0.673 0.548 0.735 0.902 0.511]
+ target: [0.513 0.885 0.153 0.818 0.631 0.793 0.936 0.328]
+
+```

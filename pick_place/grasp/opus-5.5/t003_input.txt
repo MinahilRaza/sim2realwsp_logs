@@ -1,0 +1,28 @@
+OUTPUT of code run 2 of at most 150:
+```
+{'milk_to_eef_pos': slice(0, 3, None), 'milk_to_eef_quat': slice(3, 7, None), 'milk_pos': slice(7, 10, None), 'milk_quat': slice(10, 14, None), 'joint_pos': slice(14, 21, None), 'joint_pos_cos': slice(21, 28, None), 'joint_pos_sin': slice(28, 35, None), 'joint_vel': slice(35, 42, None), 'joint_acc': slice(42, 49, None), 'eef_pos': slice(49, 52, None), 'eef_quat': slice(52, 56, None), 'eef_quat_site': slice(56, 60, None), 'gripper_qpos': slice(60, 62, None), 'gripper_qvel': slice(62, 64, None)}
+max abs diff of obs at step0 per ep: [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+per-field step0 diff max: {'milk_to_eef_pos': np.float32(0.0), 'milk_to_eef_quat': np.float32(0.0), 'milk_pos': np.float32(0.0), 'milk_quat': np.float32(0.0), 'joint_pos': np.float32(0.0), 'joint_pos_cos': np.float32(0.0), 'joint_pos_sin': np.float32(0.0), 'joint_vel': np.float32(0.0), 'joint_acc': np.float32(0.0), 'eef_pos': np.float32(0.0), 'eef_quat': np.float32(0.0), 'eef_quat_site': np.float32(0.0), 'gripper_qpos': np.float32(0.0), 'gripper_qvel': np.float32(0.0)}
+act diff step0: [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+0 first div step 1 fields: ['gripper_qvel']
+1 first div step 1 fields: ['gripper_qvel']
+2 first div step 1 fields: ['gripper_qvel']
+3 first div step 1 fields: ['gripper_qvel']
+4 first div step 1 fields: ['gripper_qvel']
+5 first div step 1 fields: ['gripper_qvel']
+6 first div step 1 fields: ['gripper_qvel']
+7 first div step 1 fields: ['gripper_qvel']
+8 first div step 1 fields: ['gripper_qvel']
+9 first div step 1 fields: ['gripper_qvel']
+10 first div step 1 fields: ['gripper_qvel']
+11 first div step 1 fields: ['gripper_qvel']
+12 first div step 1 fields: ['gripper_qvel']
+13 first div step 1 fields: ['gripper_qvel']
+14 first div step 1 fields: ['gripper_qvel']
+15 first div step 1 fields: ['gripper_qvel']
+17 first div step 1 fields: ['gripper_qvel']
+18 first div step 1 fields: ['gripper_qvel']
+21 first div step 1 fields: ['gripper_qvel']
+22 first div step 1 fields: ['gripper_qvel']
+
+```

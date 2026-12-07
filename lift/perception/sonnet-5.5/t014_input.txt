@@ -1,0 +1,7 @@
+OUTPUT of code run 13 of at most 150:
+```
+['b0']
+['b0.npy']
+1329
+
+```

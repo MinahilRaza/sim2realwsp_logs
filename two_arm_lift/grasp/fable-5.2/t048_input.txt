@@ -1,0 +1,25 @@
+OUTPUT of code run 47 of at most 150:
+```
+== train: robot1 clamped (c1=1, fingers still, gap 15-40mm), pot not lifted, t<150: n=907
+   c0 in (-1.01,-0.99]  n= 229  lift1 cmd mean    1.3 med    1.6 frac>5 0.41 | lift0 cmd mean  -14.1 | gap0  77.5 v0    0.7 | eps 24
+   c0 in (-0.99,-0.30]  n= 110  lift1 cmd mean    2.7 med    3.1 frac>5 0.42 | lift0 cmd mean  -15.8 | gap0  74.8 v0   -8.6 | eps 30
+   c0 in (-0.30, 0.30]  n=  66  lift1 cmd mean    3.3 med    5.1 frac>5 0.50 | lift0 cmd mean  -18.4 | gap0  58.9 v0  -47.3 | eps 27
+   c0 in ( 0.30, 0.99]  n=  72  lift1 cmd mean    7.3 med    9.1 frac>5 0.69 | lift0 cmd mean   -4.2 | gap0  39.0 v0  -38.3 | eps 32
+   c0 in ( 0.99, 1.01]  n= 430  lift1 cmd mean   15.7 med   12.1 frac>5 0.88 | lift0 cmd mean   24.6 | gap0  30.6 v0   -4.5 | eps 75
+== target: robot1 clamped (c1=1, fingers still, gap 15-40mm), pot not lifted, t<150: n=390
+   c0 in (-1.01,-0.99]  n=  63  lift1 cmd mean   -1.7 med   -3.3 frac>5 0.24 | lift0 cmd mean  -22.7 | gap0  77.1 v0    6.6 | eps 9
+   c0 in (-0.99,-0.30]  n=  86  lift1 cmd mean    5.1 med    5.8 frac>5 0.52 | lift0 cmd mean  -13.5 | gap0  68.1 v0    3.2 | eps 10
+   c0 in (-0.30, 0.30]  n=  73  lift1 cmd mean   13.2 med   13.1 frac>5 0.86 | lift0 cmd mean    2.5 | gap0  46.2 v0  -11.3 | eps 9
+   c0 in ( 0.30, 0.99]  n= 108  lift1 cmd mean   19.6 med   18.4 frac>5 0.94 | lift0 cmd mean   20.3 | gap0  25.3 v0  -15.5 | eps 15
+   c0 in ( 0.99, 1.01]  n=  60  lift1 cmd mean   18.0 med   14.1 frac>5 0.85 | lift0 cmd mean   28.1 | gap0  20.3 v0   -7.1 | eps 15
+target: r1 clamped & r0 closing states n = 117 episodes 15
+   as recorded              lift1 cmd mean   14.5 frac>5 0.86 | lift0 cmd mean    4.9 frac>5 0.49
+   v0 x2                    lift1 cmd mean   14.0 frac>5 0.82 | lift0 cmd mean   -6.1 frac>5 0.27
+   v0 x3                    lift1 cmd mean   12.8 frac>5 0.77 | lift0 cmd mean  -14.0 frac>5 0.09
+   v0 = 0                   lift1 cmd mean   15.3 frac>5 0.88 | lift0 cmd mean   15.9 frac>5 0.68
+   gap0 78 open, v0 0       lift1 cmd mean   13.3 frac>5 0.84 | lift0 cmd mean   10.3 frac>5 0.60
+   gap0 23 clamped, v0 0    lift1 cmd mean   16.7 frac>5 0.91 | lift0 cmd mean   20.5 frac>5 0.80
+   gap0 78, v0 -0.064       lift1 cmd mean   11.9 frac>5 0.76 | lift0 cmd mean  -11.5 frac>5 0.15
+   gap0 50, v0 -0.064       lift1 cmd mean   14.2 frac>5 0.87 | lift0 cmd mean   -6.0 frac>5 0.24
+
+```

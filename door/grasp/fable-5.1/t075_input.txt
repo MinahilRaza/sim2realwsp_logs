@@ -1,0 +1,7 @@
+OUTPUT of code run 74 of at most 150:
+```
+units selective for engaged phases: 1
+     fist  open  turn  pull  hold  stuck    w7
+148  -0.0  0.15  0.82  0.86  0.67   0.18 -0.02
+
+```

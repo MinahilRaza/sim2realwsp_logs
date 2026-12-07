@@ -1,0 +1,14 @@
+OUTPUT of code run 10 of at most 150:
+```
+<class 'dict'> ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+clip_obs 10.0 eps 1e-08
+sd for cube_pos x,y,z: [0.0253 0.0151 0.0275]  g2c x,y,z: [0.0414 0.0084 0.0494]
+mean for cube_pos: [ 0.0023 -0.0053  0.8389]  g2c: [ 0.0198  0.0005 -0.0225]
+W0 col norms (cube xyz): [1.89 1.64 1.79]  g2c xyz: [1.54 2.21 1.56]
+check1 max |a_edit(shifted) - a_ref(clean)|: 4.4698434842338486e-08
+original    t<5: mean shift vs train action [-0.008  0.     0.003  0.048 -0.009  0.006  0.001 -0.013]  rms [0.049 0.    0.119 0.065 0.065 0.039 0.045 0.044]
+original    t<30: mean shift vs train action [-0.001  0.     0.006  0.014 -0.002 -0.004 -0.002 -0.014]  rms [0.083 0.    0.259 0.067 0.129 0.129 0.116 0.091]
+bias-fixed  t<5: mean shift vs train action [ 0.006  0.     0.028 -0.018 -0.012 -0.003 -0.006  0.001]  rms [0.048 0.    0.123 0.045 0.065 0.039 0.04  0.033]
+bias-fixed  t<30: mean shift vs train action [ 0.021  0.     0.045 -0.057 -0.016 -0.011 -0.026  0.02 ]  rms [0.089 0.    0.268 0.092 0.133 0.131 0.122 0.093]
+
+```

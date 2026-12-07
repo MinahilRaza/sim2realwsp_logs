@@ -1,0 +1,14 @@
+OUTPUT of code run 31 of at most 150:
+```
+train joint_vel power frac in period 4-8 steps (f .125-.25): [0.031 0.021 0.112 0.029 0.137 0.079 0.124]
+train arm action  power frac in period 4-8 steps         : [0.044 0.038 0.118 0.106 0.091 0.127 0.101]
+train arm action  power frac period 2-4 (f .25-.5)       : [0.617 0.074 0.259 0.495 0.717 0.693 0.579]
+train rms |v| per joint: [0.076 0.079 0.038 0.04  0.011 0.069 0.008]  std of a per joint: [0.343 0.486 0.444 0.246 0.209 0.255 0.148]
+target joint_vel power frac in period 4-8 steps (f .125-.25): [0.496 0.166 0.332 0.208 0.604 0.584 0.406]
+target arm action  power frac in period 4-8 steps         : [0.605 0.235 0.368 0.447 0.629 0.629 0.422]
+target arm action  power frac period 2-4 (f .25-.5)       : [0.105 0.144 0.13  0.202 0.052 0.087 0.115]
+target rms |v| per joint: [0.067 0.079 0.044 0.037 0.023 0.069 0.014]  std of a per joint: [0.275 0.406 0.592 0.285 0.355 0.367 0.228]
+train a_grip band frac 4-8: [0.16]  2-4: [0.737]
+target a_grip band frac 4-8: [0.635]  2-4: [0.059]
+
+```

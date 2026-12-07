@@ -1,0 +1,29 @@
+OUTPUT of code run 54 of at most 150:
+```
+base target 0.47, train 1.57
+dy       -> 0.55
+dz       -> 0.57
+dx       -> 0.51
+d2e_y    -> 0.55
+d2e_z    -> 0.49
+grip0    -> 0.68
+grip1    -> 0.74
+gripvel  -> 0.46
+vel      -> 0.55
+eefq     -> 0.71
+eefpos   -> 0.54
+jpos     -> 0.57
+['grip0', 'grip1'] -> 0.91
+['grip0', 'grip1', 'gripvel'] -> 0.90
+['dy', 'dz', 'd2e_y', 'd2e_z'] -> 0.74
+['grip0', 'grip1', 'dy', 'dz', 'd2e_y', 'd2e_z', 'eefpos'] -> 1.26
+['grip0', 'grip1', 'vel'] -> 0.94
+['grip0', 'grip1', 'dy', 'dz', 'd2e_y', 'd2e_z', 'eefpos', 'vel'] -> 1.26
+['grip0', 'grip1', 'dy', 'dz', 'd2e_y', 'd2e_z', 'eefpos', 'vel', 'eefq'] -> 1.37
+['grip0', 'grip1', 'dy', 'dz', 'd2e_y', 'd2e_z', 'eefpos', 'vel', 'eefq', 'jpos'] -> 1.49
+fit R2 per axis: [0.84 0.71 0.71]
+eef motion direction of the push dir (joint space) via J: [ 0.266  0.258 -0.051]
+dy perturb -0.01: mean dA [-0.09 -0.1  -0.03 -0.03 -0.03 -0.03  0.01]  -> eef dir [-0.015 -0.045  0.031]
+dy perturb +0.01: mean dA [ 0.09  0.1   0.03  0.02  0.03  0.03 -0.01]  -> eef dir [ 0.016  0.044 -0.028]
+
+```

@@ -1,0 +1,43 @@
+OUTPUT of code run 55 of at most 150:
+```
+closing-finger readings (qpos1,qpos2,qvel1,qvel2) median: [ 0.0337 -0.0334 -0.0397  0.0383] n 675
+TARGET n 139
+   lowered 2 cm, fingers gap 0.0798 static : lateral zero at rel_y +1.55 cm (slope 0.91 /step), cmd world dz   -5.7 mm, grip raw -0.76
+   lowered 2 cm, fingers gap 0.0700 closing: lateral zero at rel_y -3.66 cm (slope 0.40 /step), cmd world dz  -23.1 mm, grip raw +0.09
+   lowered 2 cm, fingers gap 0.0650 static : lateral zero at rel_y +0.77 cm (slope 0.86 /step), cmd world dz   -5.6 mm, grip raw -1.14
+   lowered 2 cm, fingers gap 0.0650 closing: lateral zero at rel_y -3.86 cm (slope 0.38 /step), cmd world dz  -23.6 mm, grip raw -0.11
+   lowered 2 cm, fingers gap 0.0600 static : lateral zero at rel_y +0.51 cm (slope 0.83 /step), cmd world dz   -5.7 mm, grip raw -1.24
+   lowered 2 cm, fingers gap 0.0600 closing: lateral zero at rel_y -4.10 cm (slope 0.36 /step), cmd world dz  -24.3 mm, grip raw -0.31
+   lowered 2 cm, fingers gap 0.0550 static : lateral zero at rel_y +0.23 cm (slope 0.79 /step), cmd world dz   -6.1 mm, grip raw -1.35
+   lowered 2 cm, fingers gap 0.0550 closing: lateral zero at rel_y -4.39 cm (slope 0.34 /step), cmd world dz  -25.0 mm, grip raw -0.53
+   lowered 2 cm, fingers gap 0.0500 closing: lateral zero at rel_y -4.75 cm (slope 0.32 /step), cmd world dz  -25.8 mm, grip raw -0.76
+   lowered 4 cm, fingers gap 0.0798 static : lateral zero at rel_y +1.25 cm (slope 0.83 /step), cmd world dz   -6.0 mm, grip raw -0.63
+   lowered 4 cm, fingers gap 0.0700 closing: lateral zero at rel_y -5.62 cm (slope 0.35 /step), cmd world dz  -19.2 mm, grip raw +0.16
+   lowered 4 cm, fingers gap 0.0650 static : lateral zero at rel_y +0.34 cm (slope 0.77 /step), cmd world dz   -6.0 mm, grip raw -1.02
+   lowered 4 cm, fingers gap 0.0650 closing: lateral zero at rel_y -6.01 cm (slope 0.33 /step), cmd world dz  -19.9 mm, grip raw -0.03
+   lowered 4 cm, fingers gap 0.0600 static : lateral zero at rel_y +0.01 cm (slope 0.74 /step), cmd world dz   -6.2 mm, grip raw -1.14
+   lowered 4 cm, fingers gap 0.0600 closing: lateral zero at rel_y -6.40 cm (slope 0.32 /step), cmd world dz  -20.6 mm, grip raw -0.22
+   lowered 4 cm, fingers gap 0.0550 static : lateral zero at rel_y -0.34 cm (slope 0.71 /step), cmd world dz   -6.6 mm, grip raw -1.26
+   lowered 4 cm, fingers gap 0.0550 closing: lateral zero at rel_y -6.76 cm (slope 0.30 /step), cmd world dz  -21.3 mm, grip raw -0.43
+   lowered 4 cm, fingers gap 0.0500 closing: lateral zero at rel_y -7.12 cm (slope 0.29 /step), cmd world dz  -22.3 mm, grip raw -0.66
+TRAIN n 500
+   lowered 2 cm, fingers gap 0.0798 static : lateral zero at rel_y +2.12 cm (slope 1.02 /step), cmd world dz   -4.7 mm, grip raw -0.76
+   lowered 2 cm, fingers gap 0.0700 closing: lateral zero at rel_y -2.61 cm (slope 0.40 /step), cmd world dz  -18.9 mm, grip raw -0.28
+   lowered 2 cm, fingers gap 0.0650 static : lateral zero at rel_y +1.50 cm (slope 0.96 /step), cmd world dz   -4.7 mm, grip raw -1.22
+   lowered 2 cm, fingers gap 0.0650 closing: lateral zero at rel_y -2.75 cm (slope 0.38 /step), cmd world dz  -19.3 mm, grip raw -0.46
+   lowered 2 cm, fingers gap 0.0600 static : lateral zero at rel_y +1.28 cm (slope 0.94 /step), cmd world dz   -4.9 mm, grip raw -1.35
+   lowered 2 cm, fingers gap 0.0600 closing: lateral zero at rel_y -2.85 cm (slope 0.36 /step), cmd world dz  -19.8 mm, grip raw -0.64
+   lowered 2 cm, fingers gap 0.0550 static : lateral zero at rel_y +1.05 cm (slope 0.92 /step), cmd world dz   -5.2 mm, grip raw -1.46
+   lowered 2 cm, fingers gap 0.0550 closing: lateral zero at rel_y -2.93 cm (slope 0.35 /step), cmd world dz  -20.3 mm, grip raw -0.83
+   lowered 2 cm, fingers gap 0.0500 closing: lateral zero at rel_y -2.99 cm (slope 0.34 /step), cmd world dz  -20.9 mm, grip raw -1.01
+   lowered 4 cm, fingers gap 0.0798 static : lateral zero at rel_y +1.84 cm (slope 0.95 /step), cmd world dz   -5.0 mm, grip raw -0.69
+   lowered 4 cm, fingers gap 0.0700 closing: lateral zero at rel_y -4.34 cm (slope 0.36 /step), cmd world dz  -16.3 mm, grip raw -0.18
+   lowered 4 cm, fingers gap 0.0650 static : lateral zero at rel_y +1.04 cm (slope 0.88 /step), cmd world dz   -5.1 mm, grip raw -1.14
+   lowered 4 cm, fingers gap 0.0650 closing: lateral zero at rel_y -4.57 cm (slope 0.34 /step), cmd world dz  -16.7 mm, grip raw -0.36
+   lowered 4 cm, fingers gap 0.0600 static : lateral zero at rel_y +0.76 cm (slope 0.85 /step), cmd world dz   -5.4 mm, grip raw -1.27
+   lowered 4 cm, fingers gap 0.0600 closing: lateral zero at rel_y -4.76 cm (slope 0.33 /step), cmd world dz  -17.1 mm, grip raw -0.54
+   lowered 4 cm, fingers gap 0.0550 static : lateral zero at rel_y +0.47 cm (slope 0.84 /step), cmd world dz   -5.7 mm, grip raw -1.39
+   lowered 4 cm, fingers gap 0.0550 closing: lateral zero at rel_y -4.91 cm (slope 0.31 /step), cmd world dz  -17.7 mm, grip raw -0.72
+   lowered 4 cm, fingers gap 0.0500 closing: lateral zero at rel_y -5.04 cm (slope 0.30 /step), cmd world dz  -18.4 mm, grip raw -0.91
+
+```

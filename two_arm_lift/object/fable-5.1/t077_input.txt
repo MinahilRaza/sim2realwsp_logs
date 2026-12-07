@@ -1,0 +1,7 @@
+OUTPUT of code run 76 of at most 150:
+```
+vthr=0.3 mm/step: stall coverage arm0 0.59 arm1 0.93; train gate-on approach 0.018 grasping 0.000 holding 0.0000; succ eps mean on-steps 3.9, fail 126.6; net up gate-on arm0 25.0 arm1 27.0
+vthr=0.6 mm/step: stall coverage arm0 0.74 arm1 0.93; train gate-on approach 0.022 grasping 0.000 holding 0.0000; succ eps mean on-steps 5.9, fail 156.9; net up gate-on arm0 24.7 arm1 27.1
+vthr=0.9 mm/step: stall coverage arm0 0.81 arm1 0.93; train gate-on approach 0.025 grasping 0.003 holding 0.0000; succ eps mean on-steps 7.0, fail 167.4; net up gate-on arm0 24.0 arm1 27.1
+
+```

@@ -1,0 +1,7 @@
+HYPOTHESIS: The target gripper's fingers have a much lower force limit: speed is capped at ~0.05 m/s and the fingers can't hold or push against contact. In target episode 5 finger 1 was blocked by the handle while opening (stuck at 0.019–0.023 for over 200 steps while a7 was negative), so the hand jammed against the handle at d = 0.035 and the handle stopped at 0.19 rad.
+
+In the training twin of episode 5 both fingers opened to 0.038 between steps 40 and 60 and the handle went between them. In the target, finger 1 only reached 0.023 because the hand was already pressing on the handle. The gripper is slower to open and too weak to push the handle aside, so the policy stays stuck; it keeps sending moderate open commands without backing off. A weak finger that is force-limited would give exactly this blocked finger under a sustained open command, plus the 0.05 m/s plateau, which fits damping times speed ≈ force limit. Next I'll trace target episodes 14 and 1, and one successful episode with a delay (episode 7: turn at 147 versus 84). I want to know whether the failures share this mechanism (a slow or blocked finger when the hand arrives at the handle), or whether a weak hold during the pull is a separate failure mode.
+
+```python
+trace(14, range(20,300,10))
+```

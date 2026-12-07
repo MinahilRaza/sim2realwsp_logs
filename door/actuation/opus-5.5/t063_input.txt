@@ -1,0 +1,13 @@
+OUTPUT of code run 57 of at most 150:
+```
+handle-site radius about pivot (train fits): mean 0.1015 sd 0.0147
+ep   env    rho(eef) at hq=0.3/0.6/0.9/1.0/onset-or-1.1/end  (site radius r)
+train    mean [0.09 0.09 0.1  0.1  0.1  0.12 0.1 ]
+tg succ  mean [0.08 0.08 0.08 0.08 0.09 0.12 0.09]
+tg fail  mean [0.11 0.12 0.12 0.13 0.13 0.14 0.12]
+tg ep4 rho over stall t=230..330 step 20: [np.float64(0.123), np.float64(0.126), np.float64(0.128), np.float64(0.129), np.float64(0.13), np.float64(0.13)]  r 0.114
+train ep4 hq=1.0: eef angle about pivot 0.94 rad, site angle 0.96, rho 0.117
+tg fail ep4 hq=1.0: eef angle about pivot 0.95 rad, site angle 0.96, rho 0.118
+tg succ ep3 hq=1.0: eef angle about pivot 1.01 rad, site angle 1.09, rho 0.071
+
+```

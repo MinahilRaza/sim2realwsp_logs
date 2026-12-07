@@ -1,0 +1,22 @@
+OUTPUT of code run 34 of at most 150:
+```
+normalised joint velocity inputs: percentiles of |x| per joint (50, 95, 99, max)
+  training (as seen)       p50 [0.92 0.44 0.94 0.61 1.1  0.69 0.93] p95 [2.34 2.1  2.39 2.07 2.38 2.03 1.91] p99 [2.39 2.11 2.45 2.61 2.62 2.07 2.1 ] max [2.62 4.93 3.4  3.41 3.66 2.44 4.97]
+  target unchanged         p50 [0.73 0.72 0.61 0.85 1.   0.67 0.94] p95 [1.7  1.56 1.72 1.9  1.82 1.44 1.39] p99 [1.74 1.58 1.76 1.99 1.89 1.45 1.56] max [1.91 1.69 2.5  2.01 1.96 1.9  2.08]
+  target as read by edit   p50 [1.03 0.99 0.85 1.13 1.41 0.94 1.37] p95 [2.39 2.11 2.42 2.52 2.49 2.01 1.94] p99 [2.44 2.14 2.48 2.64 2.59 2.05 2.14] max [2.69 2.29 3.53 2.66 2.71 2.69 2.86]
+share of first-layer activations with |h0| > 0.98: training 0.2743  target original 0.1808  target edited 0.2061
+share of second-layer activations with |h1| > 0.98: training 0.7667  target original 0.7333  target edited 0.7425
+approach_mid : training n=93 median joint-speed norm 0.309 | target n=16 median 0.223 | ratio 0.72
+      median velocities training [-0.04  0.16 -0.01  0.16 -0.01  0.15  0.14]
+      median velocities target   [-0.    0.11  0.    0.11 -0.04  0.1   0.1 ]  target/0.71 [-0.    0.16  0.    0.16 -0.05  0.15  0.14]
+grasp        : training n=93 median joint-speed norm 0.190 | target n=16 median 0.157 | ratio 0.83
+      median velocities training [-0.05 -0.    0.04 -0.    0.07 -0.06  0.01]
+      median velocities target   [ 0.01  0.03 -0.01  0.05  0.06 -0.02  0.05]  target/0.71 [ 0.01  0.05 -0.01  0.07  0.09 -0.02  0.07]
+lift         : training n=87 median joint-speed norm 0.318 | target n=12 median 0.222 | ratio 0.70
+      median velocities training [ 0.06 -0.16  0.14  0.08  0.08 -0.16 -0.08]
+      median velocities target   [ 0.03 -0.11  0.06  0.02  0.07 -0.11 -0.08]  target/0.71 [ 0.04 -0.16  0.09  0.02  0.1  -0.16 -0.11]
+carry_y0     : training n=82 median joint-speed norm 0.384 | target n=11 median 0.263 | ratio 0.69
+      median velocities training [ 0.16 -0.16  0.15 -0.13 -0.14 -0.15  0.17]
+      median velocities target   [ 0.12 -0.11  0.11 -0.08 -0.1  -0.11  0.12]  target/0.71 [ 0.16 -0.15  0.15 -0.11 -0.14 -0.15  0.17]
+
+```

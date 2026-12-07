@@ -1,0 +1,28 @@
+OUTPUT of code run 52 of at most 150:
+```
+mean |opening - integrator target| in free motion (mm) by assumed speed: [(0.1, np.float64(2.88)), (0.15, np.float64(2.87)), (0.2, np.float64(2.87)), (0.25, np.float64(2.88)), (0.3, np.float64(2.87)), (0.5, np.float64(2.87)), (1.0, np.float64(2.94))]
+train ep1 t=78..100: a7 sign [-1 -1 -1 -1 -1 -1 -1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1]
+   integrator c         [-1.  -1.  -1.  -1.  -1.  -1.  -1.  -0.8 -0.6 -0.4 -0.2 -0.   0.2  0.4  0.6  0.8  1.   1.   1.   1.   1.   1. ]
+   opening target mm    [80. 80. 80. 80. 80. 80. 80. 72. 64. 56. 48. 40. 32. 24. 16.  8.  0.  0.  0.  0.  0.  0.]
+   opening observed mm  [80. 80. 80. 80. 80. 80. 80. 78. 73. 67. 61. 53. 47. 43. 43. 42. 42. 42. 42. 42. 42. 42.]
+train holds: P(c=1) 0.799  P(c<=0.6) 0.000  P(c<=0.2) 0.0000  P(c<=0) 0.0000  min 0.6
+target holds: P(c=1) 0.791  P(c<=0.6) 0.001  P(c<=0.2) 0.0000  P(c<=0) 0.0000  min 0.4
+
+drop events: env ep t_drop | c in the 12 steps before the cube leaves z>0.84 | a7 mean over 20 steps before | opening before | tilt before | g2c xy before
+  train  ep  8 t=459 | c: +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 | a7 mean +0.84 frac>0 1.00 | open  14.9 | tilt  16.7 | g2c xy  32.3 z  -0.5
+  train  ep 15 t=300 | c: +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 | a7 mean +0.70 frac>0 1.00 | open  14.1 | tilt  17.7 | g2c xy  30.8 z  -8.3
+  train  ep 15 t=372 | c: +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 | a7 mean +0.72 frac>0 1.00 | open   8.7 | tilt   9.1 | g2c xy  34.5 z  -1.0
+  train  ep 23 t=127 | c: +0.8 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 | a7 mean +0.57 frac>0 0.90 | open  45.3 | tilt   4.7 | g2c xy  17.6 z  +6.1
+  train  ep 23 t=350 | c: +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 | a7 mean +0.86 frac>0 1.00 | open  43.6 | tilt   6.1 | g2c xy  21.1 z  -7.3
+  train  ep 37 t=162 | c: +1.0 +1.0 +1.0 +1.0 +0.8 +1.0 +0.8 +1.0 +1.0 +0.8 +1.0 +0.8 | a7 mean +0.33 frac>0 0.65 | open  54.2 | tilt  36.9 | g2c xy   6.4 z -18.4
+  train  ep 54 t=430 | c: +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 | a7 mean +0.59 frac>0 1.00 | open  12.0 | tilt  20.5 | g2c xy  28.4 z -15.6
+  train  ep 57 t=190 | c: +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +0.8 +1.0 +1.0 +1.0 +1.0 +1.0 | a7 mean +0.63 frac>0 0.85 | open  41.7 | tilt   3.6 | g2c xy   5.5 z -25.1
+  train  ep 65 t=184 | c: +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +0.8 +1.0 +1.0 | a7 mean +0.63 frac>0 0.85 | open  39.8 | tilt   2.0 | g2c xy   6.5 z -24.5
+  train  ep 84 t=137 | c: +0.8 +0.6 +0.8 +0.6 +0.8 +1.0 +1.0 +1.0 +0.8 +1.0 +0.8 +1.0 | a7 mean +0.16 frac>0 0.60 | open  44.5 | tilt  22.2 | g2c xy   9.0 z -23.3
+  train  ep 86 t=232 | c: +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 | a7 mean +0.84 frac>0 1.00 | open  14.4 | tilt  15.6 | g2c xy  31.9 z  +1.1
+  target ep  0 t=149 | c: +1.0 +1.0 +1.0 +1.0 +0.8 +1.0 +0.8 +1.0 +0.8 +1.0 +1.0 +1.0 | a7 mean +0.50 frac>0 0.75 | open  54.8 | tilt   1.4 | g2c xy  12.7 z  +3.1
+  target ep  0 t=260 | c: +1.0 +1.0 +0.8 +1.0 +0.8 +1.0 +0.8 +1.0 +0.8 +1.0 +0.8 +1.0 | a7 mean +0.33 frac>0 0.65 | open  48.3 | tilt   3.2 | g2c xy  15.5 z  -1.2
+  target ep  8 t=118 | c: +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 | a7 mean +0.74 frac>0 1.00 | open  49.2 | tilt   9.0 | g2c xy  16.9 z  +4.9
+  target ep  8 t=296 | c: +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 +1.0 | a7 mean +0.59 frac>0 1.00 | open  49.9 | tilt   6.3 | g2c xy  15.4 z  +3.1
+
+```

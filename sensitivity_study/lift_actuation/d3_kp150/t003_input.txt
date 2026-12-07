@@ -1,0 +1,66 @@
+OUTPUT of code run 2 of at most 150:
+```
+t 1
+   joint_pos train mean [ 0.0006  0.1932 -0.0062 -2.6248 -0.0084  2.9453  0.7825]  target mean [ 0.0019  0.1906 -0.0051 -2.6229 -0.0071  2.9429  0.7825]  maxabsdiff 0.00258331
+   joint_vel train mean [-0.0441  0.0878 -0.0386 -0.0672 -0.0426  0.0833 -0.0022]  target mean [-0. -0. -0. -0.  0.  0.  0.]  maxabsdiff 0.08806392
+   joint_acc train mean [-0.5738  1.1454 -0.495  -0.8717 -0.5671  1.105  -0.0633]  target mean [ 0.  0. -0.  0. -0. -0. -0.]  maxabsdiff 1.1478544
+   eef_pos train mean [-0.1053 -0.0024  1.0112]  target mean [-0.1042 -0.0014  1.0127]  maxabsdiff 0.0024147741
+   gripper_qpos train mean [ 0.0212 -0.0213]  target mean [ 0.0208 -0.0208]  maxabsdiff 0.0013391916
+   gripper_qvel train mean [ 0.0088 -0.0098]  target mean [-0.0007  0.0007]  maxabsdiff 0.028270708
+   cube_pos train mean [-0.0033 -0.001   0.8195]  target mean [-0.0033 -0.001   0.8195]  maxabsdiff 0.0
+t 2
+   joint_pos train mean [-0.002   0.1988 -0.009  -2.6286 -0.011   2.95    0.783 ]  target mean [ 0.0019  0.1906 -0.0051 -2.6229 -0.0071  2.9429  0.7825]  maxabsdiff 0.008172069
+   joint_vel train mean [-0.057   0.1271 -0.0658 -0.0785 -0.0586  0.1009  0.0183]  target mean [ 0.  0. -0.  0. -0. -0. -0.]  maxabsdiff 0.12737933
+   joint_acc train mean [-0.1182  0.4141 -0.3076 -0.071  -0.1747  0.1564  0.2416]  target mean [ 0.  0.  0. -0.  0. -0.  0.]  maxabsdiff 1.1280764
+   eef_pos train mean [-0.1076 -0.0047  1.0081]  target mean [-0.1042 -0.0014  1.0127]  maxabsdiff 0.007827313
+   gripper_qpos train mean [ 0.0227 -0.0228]  target mean [ 0.0208 -0.0208]  maxabsdiff 0.0037889797
+   gripper_qvel train mean [ 0.0283 -0.0285]  target mean [-0.0007  0.0007]  maxabsdiff 0.045414332
+   cube_pos train mean [-0.0033 -0.001   0.8183]  target mean [-0.0033 -0.001   0.8183]  maxabsdiff 0.0
+t 3
+   joint_pos train mean [-0.0049  0.2057 -0.0118 -2.6327 -0.0144  2.9548  0.7846]  target mean [ 0.0019  0.1906 -0.0051 -2.6229 -0.0071  2.9429  0.7825]  maxabsdiff 0.015124708
+   joint_vel train mean [-0.0585  0.1445 -0.049  -0.0831 -0.0741  0.0892  0.0404]  target mean [ 0.  0. -0.  0. -0. -0. -0.]  maxabsdiff 0.14511521
+   joint_acc train mean [ 0.0408  0.0863  0.2887  0.0332 -0.1261 -0.2354  0.2842]  target mean [ 0.  0.  0. -0.  0. -0.  0.]  maxabsdiff 0.8848938
+   eef_pos train mean [-0.1105 -0.0072  1.0042]  target mean [-0.1042 -0.0014  1.0127]  maxabsdiff 0.013511277
+   gripper_qpos train mean [ 0.025  -0.0251]  target mean [ 0.0207 -0.0207]  maxabsdiff 0.0068504633
+   gripper_qvel train mean [ 0.043  -0.0424]  target mean [-0.0006  0.0006]  maxabsdiff 0.056148194
+   cube_pos train mean [-0.0033 -0.001   0.8196]  target mean [-0.0033 -0.001   0.8196]  maxabsdiff 0.0
+t 4
+   joint_pos train mean [-0.0074  0.2133 -0.0141 -2.6369 -0.0184  2.9587  0.7872]  target mean [ 0.0001  0.1943 -0.0067 -2.6257 -0.0089  2.9464  0.7825]  maxabsdiff 0.019011706
+   joint_vel train mean [-0.0425  0.1521 -0.0445 -0.0855 -0.0842  0.0694  0.0597]  target mean [-0.0613  0.1221 -0.0536 -0.0938 -0.06    0.1176 -0.0034]  maxabsdiff 0.14677718
+   joint_acc train mean [ 0.2722 -0.0612  0.1065  0.0639 -0.0438 -0.3279  0.2091]  target mean [-0.6991  1.3967 -0.5998 -1.0652 -0.7122  1.3783 -0.1006]  maxabsdiff 2.2781436
+   eef_pos train mean [-0.1138 -0.0092  0.9999]  target mean [-0.1057 -0.0028  1.0106]  maxabsdiff 0.015117804
+   gripper_qpos train mean [ 0.028 -0.028]  target mean [ 0.0212 -0.0212]  maxabsdiff 0.008401964
+   gripper_qvel train mean [ 0.0537 -0.0534]  target mean [ 0.0094 -0.0107]  maxabsdiff 0.073659375
+   cube_pos train mean [-0.0033 -0.001   0.8203]  target mean [-0.0033 -0.001   0.8203]  maxabsdiff 0.0
+t 5
+   joint_pos train mean [-0.0091  0.221  -0.0162 -2.6412 -0.0224  2.9619  0.7905]  target mean [-0.005   0.2018 -0.0096 -2.6314 -0.0117  2.9525  0.7849]  maxabsdiff 0.020667076
+   joint_vel train mean [-0.0284  0.1554 -0.037  -0.0827 -0.0732  0.0598  0.0709]  target mean [-0.126   0.1659 -0.0597 -0.1241 -0.0538  0.1226  0.0809]  maxabsdiff 0.17673793
+   joint_acc train mean [ 0.2298 -0.1239  0.145   0.131   0.2366 -0.1958  0.0865]  target mean [-0.6365  0.3008  0.0402 -0.1814  0.0858 -0.0884  0.7918]  maxabsdiff 1.707643
+   eef_pos train mean [-0.1174 -0.0107  0.9955]  target mean [-0.1093 -0.0063  1.0061]  maxabsdiff 0.014924526
+   gripper_qpos train mean [ 0.0314 -0.0314]  target mean [ 0.0228 -0.023 ]  maxabsdiff 0.010073336
+   gripper_qvel train mean [ 0.0597 -0.0595]  target mean [ 0.0331 -0.0335]  maxabsdiff 0.05551997
+   cube_pos train mean [-0.0033 -0.001   0.8205]  target mean [-0.0033 -0.001   0.8205]  maxabsdiff 0.0
+act0 [-0.5023  1.     -0.4438 -0.7794 -0.493   0.9786 -0.0083 -0.47  ]
+train g2c-(cube-eef) 8.940697e-08 0.43380165 cos 1.1920929e-07 sin 1.7881393e-07
+  vel consistency rms [0.0037 0.0035 0.0064 0.0043 0.0038 0.0038 0.0045]  vel rms [0.0271 0.0764 0.042  0.071  0.0322 0.0401 0.0302] slope [1.01   1.0107 1.0089 1.0104 1.0083 1.0091 1.0057]
+  grip vel consistency [0.0024 0.0023] [0.0094 0.0096]
+target g2c-(cube-eef) 8.940697e-08 0.43845508 cos 1.1920929e-07 sin 1.4901161e-07
+  vel consistency rms [0.0057 0.0044 0.0078 0.0043 0.0064 0.0047 0.0062]  vel rms [0.1122 0.1142 0.1287 0.0994 0.1243 0.0849 0.1107] slope [1.0158 1.0169 1.0176 1.0163 1.0171 1.0166 1.0176]
+  grip vel consistency [0.0064 0.0063] [0.024  0.0241]
+seed 0 succ 0 TARGET near,first,n,flips,gmin,zmax,final (np.int64(80), np.int64(110), np.int64(54), np.int64(4), np.float32(0.007659483), np.float32(0.8675509), array([-0.0056, -0.0667,  0.8266], dtype=float32)) | TRAIN (np.int64(79), np.int64(105), np.int64(395), np.int64(1), np.float32(0.0042066863), np.float32(0.86588526))
+seed 1 succ 0 TARGET near,first,n,flips,gmin,zmax,final (np.int64(79), np.int64(98), np.int64(39), np.int64(2), np.float32(0.0073746694), np.float32(0.8748821), array([ 0.0216, -0.0266,  0.8207], dtype=float32)) | TRAIN (np.int64(88), np.int64(100), np.int64(400), np.int64(1), np.float32(0.023319561), np.float32(0.8614425))
+seed 2 succ 0 TARGET near,first,n,flips,gmin,zmax,final (np.int64(79), np.int64(96), np.int64(316), np.int64(2), np.float32(0.018418051), np.float32(0.8997365), array([ 0.0405, -0.0145,  0.8203], dtype=float32)) | TRAIN (np.int64(82), np.int64(97), np.int64(403), np.int64(1), np.float32(0.016830532), np.float32(0.8567676))
+seed 3 succ 0 TARGET near,first,n,flips,gmin,zmax,final (np.int64(78), np.int64(145), np.int64(203), np.int64(2), np.float32(0.0013880566), np.float32(0.87372345), array([-0.0254, -0.0706,  0.8203], dtype=float32)) | TRAIN (np.int64(78), np.int64(99), np.int64(401), np.int64(1), np.float32(0.0044578724), np.float32(0.8654628))
+seed 4 succ 1 TARGET near,first,n,flips,gmin,zmax,final (np.int64(79), np.int64(97), np.int64(65), np.int64(5), np.float32(0.017551284), np.float32(0.8776693), array([ 0.0241, -0.0145,  0.8526], dtype=float32)) | TRAIN (np.int64(75), np.int64(90), np.int64(410), np.int64(1), np.float32(0.010961709), np.float32(0.8654125))
+seed 5 succ 0 TARGET near,first,n,flips,gmin,zmax,final (np.int64(77), np.int64(212), np.int64(30), np.int64(4), np.float32(0.009340536), np.float32(0.8533239), array([ 0.0099, -0.044 ,  0.8214], dtype=float32)) | TRAIN (np.int64(83), np.int64(103), np.int64(397), np.int64(1), np.float32(0.014314171), np.float32(0.86822766))
+seed 6 succ 0 TARGET near,first,n,flips,gmin,zmax,final (np.int64(75), np.int64(196), np.int64(15), np.int64(2), np.float32(0.013406424), np.float32(0.85579836), array([ 0.0197, -0.0614,  0.8209], dtype=float32)) | TRAIN (np.int64(85), np.int64(107), np.int64(393), np.int64(1), np.float32(0.010863414), np.float32(0.86958855))
+seed 7 succ 0 TARGET near,first,n,flips,gmin,zmax,final (np.int64(78), np.int64(95), np.int64(216), np.int64(4), np.float32(0.0063213627), np.float32(0.8793886), array([-0.0041,  0.0099,  0.8216], dtype=float32)) | TRAIN (np.int64(78), np.int64(102), np.int64(398), np.int64(1), np.float32(0.0035925768), np.float32(0.87289757))
+seed 8 succ 0 TARGET near,first,n,flips,gmin,zmax,final (np.int64(80), np.int64(96), np.int64(378), np.int64(12), np.float32(0.010765961), np.float32(0.8695904), array([-0.0149, -0.0187,  0.8276], dtype=float32)) | TRAIN (np.int64(80), np.int64(108), np.int64(352), np.int64(2), np.float32(0.0014736668), np.float32(0.8678943))
+seed 9 succ 0 TARGET near,first,n,flips,gmin,zmax,final (np.int64(79), np.int64(99), np.int64(6), np.int64(2), np.float32(0.024086947), np.float32(0.8623107), array([ 0.0767, -0.0363,  0.821 ], dtype=float32)) | TRAIN (np.int64(80), np.int64(98), np.int64(402), np.int64(1), np.float32(0.013541174), np.float32(0.8603735))
+seed 10 succ 0 TARGET near,first,n,flips,gmin,zmax,final (np.int64(142), np.int64(158), np.int64(187), np.int64(6), np.float32(0.010439017), np.float32(0.87179846), array([ 0.014 , -0.0231,  0.8214], dtype=float32)) | TRAIN (np.int64(76), np.int64(97), np.int64(403), np.int64(1), np.float32(0.011742814), np.float32(0.8607817))
+seed 15 succ 1 TARGET near,first,n,flips,gmin,zmax,final (np.int64(73), np.int64(164), np.int64(249), np.int64(3), np.float32(0.009913109), np.float32(0.86730033), array([ 0.0181, -0.028 ,  0.8592], dtype=float32)) | TRAIN (np.int64(75), np.int64(101), np.int64(254), np.int64(5), np.float32(0.013336549), np.float32(0.8687464))
+seed 19 succ 1 TARGET near,first,n,flips,gmin,zmax,final (np.int64(76), np.int64(204), np.int64(296), np.int64(1), np.float32(0.0062522627), np.float32(0.8755612), array([-0.0024, -0.0242,  0.8628], dtype=float32)) | TRAIN (np.int64(80), np.int64(104), np.int64(396), np.int64(1), np.float32(0.0031198582), np.float32(0.86474395))
+seed 27 succ 1 TARGET near,first,n,flips,gmin,zmax,final (np.int64(74), np.int64(92), np.int64(210), np.int64(7), np.float32(0.0047208555), np.float32(0.8803272), array([-0.0329, -0.0205,  0.8667], dtype=float32)) | TRAIN (np.int64(78), np.int64(97), np.int64(403), np.int64(1), np.float32(0.0017576735), np.float32(0.8731355))
+seed 29 succ 1 TARGET near,first,n,flips,gmin,zmax,final (np.int64(70), np.int64(92), np.int64(84), np.int64(7), np.float32(0.
+[output cut at 10,000 characters]
+```

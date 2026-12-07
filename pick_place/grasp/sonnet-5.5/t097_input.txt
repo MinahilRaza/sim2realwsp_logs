@@ -1,0 +1,9 @@
+OUTPUT of code run 95 of at most 150:
+```
+TARGET carry-window flips:
+  seed 4: 14 flips, to-open 14, carton y range -0.048..+0.104 x +0.024..+0.110
+  seed 17: 8 flips, to-open 8, carton y range -0.001..+0.067 x +0.038..+0.077
+TRAIN: post-release flips to-open 13356, to-close 84 (of which hand<6cm from carton 0) | pre-close flips to-close 114, to-open 218, steps p10/50/90 [ 5.  15.5 62. ]
+TARGET: post-release flips to-open 934, to-close 0 (of which hand<6cm from carton 0) | pre-close flips to-close 4, to-open 0, steps p10/50/90 [29.1 55.5 79.8]
+
+```

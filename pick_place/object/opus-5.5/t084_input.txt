@@ -1,0 +1,61 @@
+OUTPUT of code run 83 of at most 150:
+```
+s 0.0 max diff vs WE b0 0.22946285618971354 W0 0.0
+s 0.0185 max diff vs WE b0 0.0012470807401614437 W0 0.0
+s 0.0185 max diff vs WE b0 0.0012470807401614437 W0 0.0
+s 0.0175 max diff vs WE b0 0.011223726661453381 W0 0.0
+s 0.019 max diff vs WE b0 0.0074824844409689395 W0 0.0
+==== fdepth
+def fdepth(O): return O[...,51]-(2*O[...,9]-0.80)
+
+==== summarize
+def summarize(res,lab):
+    d=res[:,1]; ok=d>=0.015
+    print(f'{lab:40s} cross rate {np.mean(~np.isnan(d)):.2f} depth median {np.nanmedian(d):+.4f} p10 {np.nanpercentile(d,10):+.4f} p90 {np.nanpercentile(d,90):+.4f} | frac depth>=1.5cm {np.nanmean(np.where(np.isnan(d),0,ok)):.2f} | frac above top {np.mean(d<0):.2f} | median step {np.nanmedian(res[:,0]):.0f}')
+    return d
+
+==== closure_stats
+def closure_stats(d, eps, W, t0=30, N=140):
+    out=[]
+    for e in eps:
+        o=d['obs'][e]; a=d['actions'][e]; g=o[:,60]-o[:,61]; tc=np.argmax((g<0.06)&(np.arange(500)>30))
+        Zr,GOr,Ar=rollout(W,o,a,t0,N,shift=1); k=np.argmax((GOr<0.06)&(np.arange(N)>0))
+        zc=o[t0,9]
+        out.append((e, tc, o[tc,51]-zc if tc>0 else np.nan, t0+k if k>0 else -1, (Zr[k]-zc) if k>0 else np.nan, (Zr[k:k+10].min()-zc) if k>0 else np.nan))
+    return np.array(out)
+
+==== grasp_depth
+def grasp_depth(d, eps, W, top, t0=30, N=150, thr=0.047):
+    out=[]
+    for e in eps:
+        o=d['obs'][e]; a=d['actions'][e]
+        Zr,GOr,Ar=rollout(W,o,a,t0,N,shift=1); k=np.argmax((GOr<thr)&(np.arange(N)>0))
+        out.append((t0+k if k>0 else -1, (Zr[k]-o[t0,9]-top) if k>0 else np.nan))
+    return np.array(out)
+
+==== to_target_world
+def to_target_world(O, Delta, s):
+    """map real training states to target-world states: hand down by Delta (exact IK), carton centre down by s."""
+    O2=O.copy()
+    for n in range(len(O)):
+        q=O[n,14:21]; qn=q+dq_up(q,-Delta)
+        O2[n,14:21]=qn; O2[n,21:28]=np.cos(qn); O2[n,28:35]=np.sin(qn)
+        T=fk_flange(qn); p=fk_eef(qn); O2[n,49:52]=p
+        Rn=Rot.from_matrix(T[:3,:3])*Rfl2eef; qq=Rn.as_quat()
+        if np.dot(qq,O[n,52:56])<0: qq=-qq
+        O2[n,52:56]=qq; qs=(Rn*Rsite).as_quat()
+        if np.dot(qs,O[n,56:60])<0: qs=-qs
+        O2[n,56:60]=qs
+        O2[n,9]-=s; mp=O2[n,7:10]
+        O2[n,0:3]=Rn.inv().apply(mp-p)
+        rq=(Rn.inv()*Rot.from_quat(O[n,10:14])).as_quat()
+        if np.dot(rq,O[n,3:7])<0: rq=-rq
+        O2[n,3:7]=rq
+    return O2
+
+==== dq_up
+def dq_up(q, dz=0.01):
+    J=jac6(q); return np.linalg.lstsq(J, np.r_[0,0,dz,0,0,0], rcond=None)[0]
+
+
+```

@@ -1,0 +1,18 @@
+OUTPUT of code run 29 of at most 150:
+```
+train rot range 0.859 1.104
+train FAIL eps rot: {9: np.float32(0.88), 11: np.float32(0.89), 34: np.float32(0.957), 49: np.float32(0.919), 56: np.float32(1.063), 78: np.float32(1.08)}
+(0.8, 0.9) n 21 train succ 0.9
+(0.9, 0.95) n 25 train succ 0.96
+(0.95, 1.0) n 15 train succ 0.93
+(1.0, 1.2) n 39 train succ 0.95
+(0.8, 0.9) n 6 target succ 0.0
+(0.9, 0.95) n 5 target succ 0.4
+(0.95, 1.0) n 3 target succ 1.0
+(1.0, 1.2) n 6 target succ 1.0
+train kp50 d0 spectral radius [(0.0, np.float64(0.454)), (0.25, np.float64(0.446)), (0.5, np.float64(0.438)), (1.0, np.float64(0.422)), (1.5, np.float64(0.406)), (2.0, np.float64(0.656))]
+target kp25 d2 spectral radius [(0.0, np.float64(0.584)), (0.25, np.float64(0.57)), (0.5, np.float64(0.642)), (1.0, np.float64(0.78)), (1.5, np.float64(0.877)), (2.0, np.float64(0.954))]
+target kp32 d2 spectral radius [(0.0, np.float64(0.54)), (0.25, np.float64(0.556)), (0.5, np.float64(0.673)), (1.0, np.float64(0.821)), (1.5, np.float64(0.926)), (2.0, np.float64(1.009))]
+kp50 d2 spectral radius [(0.0, np.float64(0.454)), (0.25, np.float64(0.599)), (0.5, np.float64(0.733)), (1.0, np.float64(0.901)), (1.5, np.float64(1.02)), (2.0, np.float64(1.114))]
+
+```

@@ -1,0 +1,28 @@
+OUTPUT of code run 32 of at most 150:
+```
+NEAR APPROACH by yaw tercile
+  yaw [-0.130,-0.045):  exactJ+lin(w=0.0) s*  -36.1 res  7.8 |  exactJ+lin(w=0.5) s*  -39.7 res  5.0 |  exactJ+lin(w=1.0) s*  -45.0 res  3.2 |
+        T6c weights w=0.0: s*  -37.1 res  8.4 d_normal  -0.9 d_up   0.9 a7 diff -0.20
+        T6c weights w=0.5: s*  -39.2 res  7.2 d_normal  -1.0 d_up  -0.0 a7 diff -0.15
+        T6c weights w=1.0: s*  -42.5 res  6.3 d_normal  -0.9 d_up  -0.5 a7 diff -0.10
+  yaw [-0.045,+0.045):  exactJ+lin(w=0.0) s*  -44.2 res  4.2 |  exactJ+lin(w=0.5) s*  -44.9 res  3.6 |  exactJ+lin(w=1.0) s*  -45.3 res  3.4 |
+        T6c weights w=0.0: s*  -44.2 res  6.0 d_normal  -0.8 d_up  -0.2 a7 diff -0.08
+        T6c weights w=0.5: s*  -44.6 res  5.8 d_normal  -0.8 d_up  -0.3 a7 diff -0.07
+        T6c weights w=1.0: s*  -45.1 res  5.7 d_normal  -0.8 d_up  -0.4 a7 diff -0.06
+  yaw [+0.045,+0.130):  exactJ+lin(w=0.0) s*  -55.0 res  6.8 |  exactJ+lin(w=0.5) s*  -50.5 res  4.6 |  exactJ+lin(w=1.0) s*  -45.6 res  3.5 |
+        T6c weights w=0.0: s*  -56.1 res  6.6 d_normal   0.4 d_up   0.3 a7 diff -0.00
+        T6c weights w=0.5: s*  -51.6 res  5.7 d_normal   0.4 d_up   0.0 a7 diff -0.01
+        T6c weights w=1.0: s*  -47.5 res  5.1 d_normal   0.2 d_up  -0.0 a7 diff -0.03
+
+OTHER PHASES (all yaw)
+  turn (0.1<q<1.4,h<0.05)    T6c w=0.0: s*  -41.0 res  7.6 d_normal  -2.5 d_up  -0.6 a7 diff +0.20 (abs 0.23)
+  turn (0.1<q<1.4,h<0.05)    T6c w=0.5: s*  -40.2 res  8.1 d_normal  -2.2 d_up  -0.7 a7 diff +0.27 (abs 0.27)
+  turn (0.1<q<1.4,h<0.05)    T6c w=1.0: s*  -38.7 res  9.2 d_normal  -1.7 d_up  -0.7 a7 diff +0.32 (abs 0.33)
+  pull (0.05<h<0.3)          T6c w=0.0: s*  -70.3 res  6.5 d_normal   0.6 d_up  -2.3 a7 diff -0.20 (abs 0.22)
+  pull (0.05<h<0.3)          T6c w=0.5: s*  -71.7 res  6.5 d_normal  -0.1 d_up  -2.6 a7 diff -0.26 (abs 0.27)
+  pull (0.05<h<0.3)          T6c w=1.0: s*  -72.7 res  7.8 d_normal   1.0 d_up  -2.1 a7 diff -0.30 (abs 0.39)
+  hold (h>0.3)               T6c w=0.0: s*    nan res 12.0 d_normal  -5.0 d_up  -7.5 a7 diff -0.41 (abs 0.41)
+  hold (h>0.3)               T6c w=0.5: s*    nan res 12.1 d_normal  -4.8 d_up  -6.9 a7 diff -0.44 (abs 0.44)
+  hold (h>0.3)               T6c w=1.0: s*    nan res 11.5 d_normal  -4.7 d_up  -5.4 a7 diff -0.44 (abs 0.45)
+
+```

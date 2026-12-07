@@ -1,0 +1,11 @@
+OUTPUT of code run 59 of at most 150:
+```
+train  orig: frac hold steps a_grip<=0 = 0.2027; runs: n=6976, len>=2: 54, len>=3: 39, len>=5: 24, max len 360; mean a_grip hold +0.539
+train  edit: frac hold steps a_grip<=0 = 0.2149; runs: n=7394, len>=2: 55, len>=3: 37, len>=5: 29, max len 360; mean a_grip hold +0.514
+   last-step a_grip<=0 episodes: orig 17 edit 18 of 100
+target orig: frac hold steps a_grip<=0 = 0.2740; runs: n=1760, len>=2: 38, len>=3: 23, len>=5: 18, max len 36; mean a_grip hold +0.422
+target edit: frac hold steps a_grip<=0 = 0.2897; runs: n=1858, len>=2: 36, len>=3: 23, len>=5: 18, max len 36; mean a_grip hold +0.391
+   last-step a_grip<=0 episodes: orig 9 edit 9 of 20
+recorded target hold: frac a_grip<=0 0.2740007711091119
+
+```

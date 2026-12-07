@@ -1,0 +1,15 @@
+OUTPUT of code run 23 of at most 150:
+```
+eef_quat t=160 [ 0.957 -0.03   0.196  0.21 ] norm 1.0 | site [ 0.698  0.655 -0.01   0.288]
+ep 0: slip 178->183  world d=[-0.0007 -0.0088  0.0042]  gripper-frame d (x,y,z)=[ 0.0011  0.0097 -0.0002]  |d|=0.0098  dq0=0.0101  gripper y-axis in world=[-0.17 -0.91  0.37] z-axis=[ 0.36 -0.4  -0.84]
+ep 3: slip 152->157  world d=[-0.0011 -0.0087  0.0047]  gripper-frame d (x,y,z)=[ 0.0013  0.0098 -0.0007]  |d|=0.0099  dq0=0.0098  gripper y-axis in world=[-0.21 -0.91  0.37] z-axis=[ 0.33 -0.42 -0.85]
+ep 4: slip 160->165  world d=[-0.0004 -0.0075  0.0037]  gripper-frame d (x,y,z)=[ 0.0009  0.0083 -0.0001]  |d|=0.0083  dq0=0.0089  gripper y-axis in world=[-0.14 -0.91  0.39] z-axis=[ 0.36 -0.41 -0.83]
+ep 6: slip 163->170  world d=[-0.001  -0.0086  0.0041]  gripper-frame d (x,y,z)=[ 0.0011  0.0095 -0.0005]  |d|=0.0096  dq0=0.0103  gripper y-axis in world=[-0.19 -0.92  0.34] z-axis=[ 0.34 -0.39 -0.86]
+ep 8: slip 162->168  world d=[-0.0009 -0.0081  0.0036]  gripper-frame d (x,y,z)=[ 0.001   0.0088 -0.0003]  |d|=0.0089  dq0=0.0093  gripper y-axis in world=[-0.2  -0.92  0.33] z-axis=[ 0.35 -0.38 -0.86]
+ep 10: slip 156->161  world d=[-0.0011 -0.0088  0.0042]  gripper-frame d (x,y,z)=[ 0.0012  0.0097 -0.0004]  |d|=0.0098  dq0=0.0099  gripper y-axis in world=[-0.21 -0.91  0.35] z-axis=[ 0.34 -0.41 -0.85]
+ep 12: slip 162->167  world d=[-0.0005 -0.0082  0.004 ]  gripper-frame d (x,y,z)=[ 0.0009  0.0091 -0.0001]  |d|=0.0091  dq0=0.0097  gripper y-axis in world=[-0.14 -0.91  0.39] z-axis=[ 0.37 -0.42 -0.83]
+ep 15: slip 153->158  world d=[-0.0008 -0.008   0.004 ]  gripper-frame d (x,y,z)=[ 0.001   0.0089 -0.0003]  |d|=0.0090  dq0=0.0095  gripper y-axis in world=[-0.18 -0.91  0.38] z-axis=[ 0.34 -0.42 -0.84]
+ep 18: slip 152->158  world d=[-0.0009 -0.0093  0.0046]  gripper-frame d (x,y,z)=[ 0.0015  0.0103 -0.0006]  |d|=0.0104  dq0=0.0105  gripper y-axis in world=[-0.2  -0.92  0.34] z-axis=[ 0.34 -0.39 -0.85]
+ep 19: slip 160->165  world d=[-0.001  -0.0095  0.0047]  gripper-frame d (x,y,z)=[ 0.0012  0.0105 -0.0003]  |d|=0.0106  dq0=0.0108  gripper y-axis in world=[-0.19 -0.91  0.37] z-axis=[ 0.35 -0.41 -0.84]
+
+```

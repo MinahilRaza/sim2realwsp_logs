@@ -1,0 +1,26 @@
+OUTPUT of code run 22 of at most 150:
+```
+held-out training episodes 66
+orig  HO calm reach        n 198 d3 med 1.167 p95 1.228 unstable 1.000 | 1.3x 1.000 | d4 1.000
+orig  HO calm hold         n 396 d3 med 1.309 p95 1.362 unstable 1.000 | 1.3x 1.000 | d4 1.000
+orig  HO dithered hold     n 198 d3 med 1.185 p95 1.254 unstable 1.000 | 1.3x 1.000 | d4 1.000
+orig  HO tgt (odd times)   n 200 d3 med 1.084 p95 1.196 unstable 0.860 | 1.3x 0.950 | d4 0.910
+v1    HO calm reach        n 198 d3 med 0.900 p95 0.928 unstable 0.000 | 1.3x 0.000 | d4 0.000
+v1    HO calm hold         n 396 d3 med 0.940 p95 0.973 unstable 0.000 | 1.3x 0.141 | d4 0.025
+v1    HO dithered hold     n 198 d3 med 0.882 p95 0.970 unstable 0.000 | 1.3x 0.000 | d4 0.000
+v1    HO tgt (odd times)   n 200 d3 med 0.859 p95 0.923 unstable 0.000 | 1.3x 0.000 | d4 0.000
+v2a   HO calm reach        n 198 d3 med 0.788 p95 0.897 unstable 0.000 | 1.3x 0.000 | d4 0.000
+v2a   HO calm hold         n 396 d3 med 0.894 p95 0.923 unstable 0.000 | 1.3x 0.008 | d4 0.000
+v2a   HO dithered hold     n 198 d3 med 0.812 p95 0.905 unstable 0.000 | 1.3x 0.000 | d4 0.000
+v2a   HO tgt (odd times)   n 200 d3 med 0.736 p95 0.885 unstable 0.000 | 1.3x 0.000 | d4 0.000
+v2b   HO calm reach        n 198 d3 med 0.741 p95 0.943 unstable 0.000 | 1.3x 0.000 | d4 0.000
+v2b   HO calm hold         n 396 d3 med 0.873 p95 0.908 unstable 0.000 | 1.3x 0.000 | d4 0.000
+v2b   HO dithered hold     n 198 d3 med 0.779 p95 0.853 unstable 0.000 | 1.3x 0.000 | d4 0.000
+v2b   HO tgt (odd times)   n 200 d3 med 0.718 p95 0.867 unstable 0.000 | 1.3x 0.000 | d4 0.000
+v2b held-out criterion met: True
+saved W2: 1792 entries differ from the original saved b2: 7 entries differ from the original
+gripper row diff 0.0 b2[7] diff 0.0
+max |new - S*orig| on all training obs 1.5543122344752192e-15  gripper diff 0.0
+507
+
+```

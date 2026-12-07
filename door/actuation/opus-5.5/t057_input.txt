@@ -1,0 +1,16 @@
+OUTPUT of code run 51 of at most 150:
+```
+mean turn rate train 0.014 target 0.0045
+train fit R2 0.252 coef x1e3 [ 0.011  0.261 -0.079 -0.022  0.038  0.052  0.11 ] icpt 0.003
+targ  fit R2 0.844 coef x1e3 [ 0.071  0.171 -0.12  -0.04   0.036  0.048  0.198] icpt 0.0042
+pooled R2 0.849 coef x1e3 [ 0.04   0.239 -0.08  -0.013  0.041  0.054  0.134] icpt 0.0023
+pooled model: R2 on train part 0.24  on target part 0.811
+pooled model mean pred: train 0.0139  target 0.0047
+orig                 pred rate pooled 0.0046  target-fit 0.0044
+k=sqrt2+vel.5        pred rate pooled 0.0049  target-fit 0.0049
+k=2(j0-3,5)+vel.5    pred rate pooled 0.0052  target-fit 0.0053
+k=2+vel.5            pred rate pooled 0.0047  target-fit 0.0047
+vel.5                pred rate pooled 0.0049  target-fit 0.0048
+orig policy on train states, kp=45 (pooled) 0.0139
+
+```

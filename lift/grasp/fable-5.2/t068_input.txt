@@ -1,0 +1,21 @@
+OUTPUT of code run 67 of at most 150:
+```
+files in /work/edited: ['b0.npy', 'W0.npy', 'b2.npy', 'W2.npy']
+type of load now: <class 'float'>
+----- current_weights
+no source via inspect for current_weights : could not get source code
+linecache lines: 0 | first line no 332 | names used: ('NAMES', 'load')
+----- save_edit
+no source via inspect for save_edit : could not get source code
+linecache lines: 0 | first line no 294 | names used: ('NAMES', 'ValueError', 'np', 'asarray', 'float64', 'shape', 'SHAPES', 'isfinite', 'all', '_wsp_audit', 'opt_depth', 'RuntimeError', '_P', '_RULES', 'get', 'allclose', 'abs', 'any', 'ptp', 'isclose', 'fitted_matches', 'events', 'append', 'dict', 'int', 'sum', 'save', '_EDIT_DIR')
+----- load_original
+no source via inspect for load_original : could not get source code
+linecache lines: 0 | first line no 283 | names used: ('_P', 'copy')
+----- edited
+no source via inspect for edited : could not get source code
+linecache lines: 0 | first line no 327 | names used: ('sorted', '_os', 'listdir', '_EDIT_DIR')
+----- drop_edit
+no source via inspect for drop_edit : could not get source code
+linecache lines: 0 | first line no 319 | names used: ('_EDIT_DIR', '_os', 'path', 'exists', 'remove')
+
+```

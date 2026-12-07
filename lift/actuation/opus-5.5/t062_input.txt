@@ -1,0 +1,9 @@
+OUTPUT of code run 61 of at most 150:
+```
+<prelude>:33: ComplexWarning: Casting complex values to real discards the imaginary part
+diag-only pre: train: rho 0.980 osc - slow 0.98 a7lf 1.9335 | target: rho 0.986 osc (np.float64(0.927), np.float64(0.81)) slow 0.986 a7lf 3.1316
+diag-only hold: train: rho 0.947 osc - slow 0.947 a7lf 4.8064 | target: rho 0.963 osc (np.float64(0.905), np.float64(1.73)) slow 0.963 a7lf 5.7232
+per-episode map diag mean [0.825 0.961 0.745 0.916 0.862 0.89  0.805]  sd [0.011 0.01  0.014 0.009 0.015 0.014 0.02 ]  min [0.804 0.949 0.72  0.898 0.838 0.872 0.782]  max [0.846 0.977 0.775 0.934 0.888 0.91  0.847]
+target-state map diag mean [0.807 0.968 0.716 0.904 0.852 0.886 0.796]  sd [0.008 0.007 0.017 0.007 0.015 0.008 0.014]
+
+```

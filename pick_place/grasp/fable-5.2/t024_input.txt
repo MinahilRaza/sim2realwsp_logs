@@ -1,0 +1,13 @@
+OUTPUT of code run 23 of at most 150:
+```
+orig weights / TRAIN gripper      | grip delay med  +0.0 [10-90: -2,+1] nogrip 0 | deficit@lift med   0.0 p90  11.6 min    0.0 | early margin min -14.6 p10 -12.7 | release delay med  +0.0 [10-90: +0,+0] min -64 max +0 | hold a7 min -2.00
+orig weights / TARGET gripper     | grip delay med  +7.0 [10-90: +3,+12] nogrip 2 | deficit@lift med  15.5 p90  24.0 min    0.0 | early margin min -14.6 p10 -12.7 | release delay med +13.3 [10-90: +11,+16] min +8 max +16 | hold a7 min -0.47
+
+context offsets of the gripper pre-activation (training means):
+ approach feature alone (alpha=1, c=0.5): {'A0': -0.45, 'A1': 0.49, 'G': 1.08, 'H': 1.13, 'C0': 0.46, 'C1': -0.14, 'R': -0.2, 'P': 0.11, 'E': 0.08}
+ release feature alone  (beta=1, c=0.75): {'A0': 0.11, 'A1': 0.08, 'G': 0.11, 'H': -0.01, 'C0': -0.63, 'C1': -1.43, 'R': -1.32, 'P': -0.97, 'E': -0.82}
+ original mean a7 per context           : {'A0': -0.76, 'A1': -0.04, 'G': 2.68, 'H': 4.84, 'C0': 3.82, 'C1': 1.53, 'R': -0.47, 'P': -0.29, 'E': -0.3}
+ arm-output weights of the chosen units (rows 0-6 of W2), to show they are ordinary shared units:
+  approach units [ 20 179  51] [[0.06, 0.13, 0.03], [0.09, 0.04, -0.03], [-0.08, 0.04, 0.05], [-0.01, -0.03, 0.06], [-0.0, -0.1, 0.18], [0.0, 0.08, -0.07], [-0.19, -0.11, 0.12]]
+
+```

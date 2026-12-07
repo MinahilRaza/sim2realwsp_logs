@@ -1,0 +1,11 @@
+OUTPUT of code run 66 of at most 150:
+```
+gate levels/gain: [-0.894  0.976 -0.294] | W2[7,202],W2[7,31] delta: [-0.147 -0.147] | b2[7] delta 0.2871
+           edit  lead_hover_med  lead_norm_p25  lead_norm_med  closed_lift_trT  closed_lift_tgT  early   late   good  retry_tg  hold_open_tr  tg_lag_vs_twin  early_dz_p10
+0  F1g amp 0.55            20.0            3.0            5.0             0.93             0.95  0.189  0.032  0.779     0.222         0.001             1.5        -0.021
+saved ok: True ['W2', 'b2']
+max |change| of any non-a7 action (train, target): 0.0 0.0
+seed: t_closed0 twin(train) / target orig / target edit, lift start
+[(0, 47, 56, 41, 57), (1, 69, 74, 32, 77), (2, 33, 41, 35, 42), (3, 38, 45, 41, 44), (4, 69, 78, 65, 84), (5, 45, 52, 40, 43), (6, 52, 59, 30, 62), (7, 33, 43, 35, 39), (8, 31, 35, 33, 39), (9, 37, 43, 38, 40), (11, 32, 41, 34, 34), (14, 47, 68, 43, 92), (28, 51, 55, 46, 89), (53, 29, 78, 60, 86), (56, 32, 40, 37, 36), (65, 48, 55, 48, 51), (68, 28, 33, 30, 36), (72, 30, 39, 33, 37), (73, 41, 45, 43, 47), (79, 48, 52, 47, 48)]
+
+```

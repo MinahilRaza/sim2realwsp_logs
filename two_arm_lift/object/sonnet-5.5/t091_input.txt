@@ -1,0 +1,21 @@
+OUTPUT of code run 90 of at most 150:
+```
+   new[13:16] = new[7:10]-new[54:57]; new[16:19] = new[10:13]-new[104:107]
+        obs = new
+    return np.array(traj), np.array(acts)
+
+orig TR r0 t@x 24.3 rad@x -0.016 Pst 0.09 hov 0.00 | rad20 -0.032 z20 +0.040 rad40 +0.013 z40 -0.002 || r1 t@x 24.9 rad@x -0.027 Pst 0.13 hov 0.00 | rad20 -0.037 z20 +0.042 rad40 +0.008 z40 -0.018
+z amp 1.0 TG r0 t@x 12.1 rad@x -0.060 Pst 0.32 hov 0.00 | rad20 -0.040 z20 +0.007 rad40 -0.036 z40 +0.012 || r1 t@x 16.3 rad@x -0.056 Pst 0.26 hov 0.00 | rad20 -0.048 z20 +0.017 rad40 -0.013 z40 -0.014
+z amp 1.0 TR r0 t@x 23.8 rad@x -0.020 Pst 0.10 hov 0.00 | rad20 -0.032 z20 +0.039 rad40 +0.002 z40 +0.005 || r1 t@x 25.2 rad@x -0.027 Pst 0.14 hov 0.00 | rad20 -0.038 z20 +0.044 rad40 -0.001 z40 -0.007
+z amp 2.0 TG r0 t@x 13.8 rad@x -0.059 Pst 0.30 hov 0.00 | rad20 -0.041 z20 +0.009 rad40 -0.038 z40 +0.015 || r1 t@x 21.2 rad@x -0.052 Pst 0.25 hov 0.00 | rad20 -0.057 z20 +0.032 rad40 -0.031 z40 +0.010
+z amp 2.0 TR r0 t@x 24.1 rad@x -0.025 Pst 0.10 hov 0.00 | rad20 -0.033 z20 +0.038 rad40 -0.005 z40 +0.015 || r1 t@x 26.0 rad@x -0.027 Pst 0.18 hov 0.00 | rad20 -0.039 z20 +0.046 rad40 -0.014 z40 +0.010
+z amp 3.0 TG r0 t@x 20.3 rad@x -0.043 Pst 0.17 hov 0.15 | rad20 -0.048 z20 +0.030 rad40 -0.028 z40 +0.033 || r1 t@x 27.0 rad@x -0.026 Pst 0.10 hov 0.65 | rad20 -0.074 z20 +0.059 rad40 -0.053 z40 +0.048
+z amp 3.0 TR r0 t@x 27.9 rad@x -0.016 Pst 0.08 hov 0.23 | rad20 -0.039 z20 +0.047 rad40 -0.014 z40 +0.035 || r1 t@x 28.7 rad@x -0.006 Pst 0.07 hov 0.40 | rad20 -0.046 z20 +0.055 rad40 -0.029 z40 +0.036
+upout amp 1.0 TG r0 t@x 11.1 rad@x -0.057 Pst 0.29 hov 0.00 | rad20 -0.022 z20 +0.001 rad40 -0.010 z40 +0.023 || r1 t@x 13.9 rad@x -0.052 Pst 0.26 hov 0.00 | rad20 -0.029 z20 +0.006 rad40 +0.009 z40 -0.010
+upout amp 1.0 TR r0 t@x 23.1 rad@x -0.017 Pst 0.08 hov 0.00 | rad20 -0.024 z20 +0.036 rad40 +0.018 z40 +0.015 || r1 t@x 23.4 rad@x -0.022 Pst 0.11 hov 0.00 | rad20 -0.032 z20 +0.039 rad40 +0.014 z40 -0.009
+upout amp 2.0 TG r0 t@x 13.7 rad@x -0.051 Pst 0.24 hov 0.00 | rad20 -0.016 z20 +0.010 rad40 -0.007 z40 +0.033 || r1 t@x 16.8 rad@x -0.046 Pst 0.22 hov 0.00 | rad20 -0.026 z20 +0.015 rad40 +0.002 z40 +0.016
+upout amp 2.0 TR r0 t@x 24.7 rad@x -0.016 Pst 0.07 hov 0.00 | rad20 -0.019 z20 +0.036 rad40 +0.010 z40 +0.034 || r1 t@x 23.9 rad@x -0.022 Pst 0.11 hov 0.03 | rad20 -0.027 z20 +0.039 rad40 +0.009 z40 +0.015
+upout amp 3.0 TG r0 t@x 21.6 rad@x -0.040 Pst 0.15 hov 0.05 | rad20 -0.025 z20 +0.032 rad40 -0.007 z40 +0.043 || r1 t@x 21.2 rad@x -0.029 Pst 0.13 hov 0.20 | rad20 -0.034 z20 +0.035 rad40 +0.006 z40 +0.036
+upout amp 3.0 TR r0 t@x 31.1 rad@x -0.015 Pst 0.08 hov 0.20 | rad20 -0.022 z20 +0.047 rad40 +0.003 z40 +0.044 || r1 t@x 25.4 rad@x -0.008 Pst 0.06 hov 0.35 | rad20 -0.030 z20 +0.049 rad40 +0.007 z40 +0.036
+
+```

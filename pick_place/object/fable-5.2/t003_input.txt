@@ -1,0 +1,43 @@
+OUTPUT of code run 2 of at most 150:
+```
+initial obs diff (target - train matched), max abs per field:
+  milk_to_eef_pos    0.00000
+  milk_to_eef_quat   0.00000
+  milk_pos           0.02550
+  milk_quat          0.00000
+  joint_pos          0.00000
+  joint_pos_cos      0.00000
+  joint_pos_sin      0.00000
+  joint_vel          0.00000
+  joint_acc          0.00000
+  eef_pos            0.00000
+  eef_quat           0.00000
+  eef_quat_site      0.00000
+  gripper_qpos       0.00000
+  gripper_qvel       0.00000
+t 0 jointpos diff mean [0. 0. 0. 0. 0. 0. 0.] eef diff [0. 0. 0.] grip [0. 0.]
+t 1 jointpos diff mean [ 0.  0. -0.  0.  0.  0. -0.] eef diff [0. 0. 0.] grip [0. 0.]
+t 2 jointpos diff mean [ 0.  0.  0.  0.  0.  0. -0.] eef diff [-0.  0. -0.] grip [0. 0.]
+t 3 jointpos diff mean [ 0.  0.  0.  0.  0.  0. -0.] eef diff [-0.  0. -0.] grip [-0. -0.]
+t 5 jointpos diff mean [-0.  0.  0.  0.  0.  0. -0.] eef diff [-0.  0. -0.] grip [0. 0.]
+t 10 jointpos diff mean [ 0.     0.     0.001  0.     0.001  0.    -0.   ] eef diff [ 0.  0. -0.] grip [ 0. -0.]
+t 20 jointpos diff mean [-0.001  0.     0.001  0.     0.001 -0.    -0.   ] eef diff [ 0. -0. -0.] grip [ 0. -0.]
+t 40 jointpos diff mean [-0.002  0.     0.002 -0.     0.007  0.    -0.001] eef diff [-0. -0. -0.] grip [ 0. -0.]
+train
+  joint 0: slope dq/(0.05a) 0.032 corr 0.515  mean|a| 0.864 mean|dq| 0.0017
+  joint 1: slope dq/(0.05a) 0.127 corr 0.910  mean|a| 0.422 mean|dq| 0.0027
+  joint 2: slope dq/(0.05a) 0.031 corr 0.525  mean|a| 0.848 mean|dq| 0.0016
+  joint 3: slope dq/(0.05a) 0.120 corr 0.884  mean|a| 0.387 mean|dq| 0.0024
+  joint 4: slope dq/(0.05a) 0.040 corr 0.579  mean|a| 0.906 mean|dq| 0.0021
+  joint 5: slope dq/(0.05a) 0.059 corr 0.669  mean|a| 0.789 mean|dq| 0.0024
+  joint 6: slope dq/(0.05a) 0.050 corr 0.613  mean|a| 0.959 mean|dq| 0.0025
+target
+  joint 0: slope dq/(0.05a) 0.039 corr 0.552  mean|a| 0.776 mean|dq| 0.0019
+  joint 1: slope dq/(0.05a) 0.118 corr 0.875  mean|a| 0.643 mean|dq| 0.0039
+  joint 2: slope dq/(0.05a) 0.040 corr 0.558  mean|a| 0.756 mean|dq| 0.0020
+  joint 3: slope dq/(0.05a) 0.116 corr 0.868  mean|a| 0.552 mean|dq| 0.0034
+  joint 4: slope dq/(0.05a) 0.063 corr 0.686  mean|a| 0.839 mean|dq| 0.0030
+  joint 5: slope dq/(0.05a) 0.078 corr 0.755  mean|a| 0.765 mean|dq| 0.0031
+  joint 6: slope dq/(0.05a) 0.078 corr 0.763  mean|a| 0.942 mean|dq| 0.0039
+
+```

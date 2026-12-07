@@ -1,0 +1,15 @@
+OUTPUT of code run 55 of at most 150:
+```
+F_size (target carry, median): [ 0.0614 -0.0344  0.1262 -0.0713 -0.0248  0.0579 -0.0949]  Jz.F 0.0018
+same response in train carry  : [ 0.0802 -0.0682  0.1526 -0.1055 -0.0194  0.095  -0.1386]
+E1         train  disp mm median dx -0.2 dy -0.2 dz +3.1 [dz min 2.9] | pred final z <0.84: 4/95, min 0.8243, 5th pct 0.8545
+E1         target disp mm median dx -0.4 dy -0.1 dz +3.5 [dz min 2.9] | pred final z <0.84: 0/19, min 0.8413, 5th pct 0.8418
+E2         train  disp mm median dx -0.3 dy -0.3 dz +4.5 [dz min 4.2] | pred final z <0.84: 3/95, min 0.8260, 5th pct 0.8560
+E2         target disp mm median dx -0.6 dy -0.2 dz +5.0 [dz min 4.2] | pred final z <0.84: 0/19, min 0.8433, 5th pct 0.8440
+E1+F_size  train  disp mm median dx -3.9 dy +1.4 dz +4.5 [dz min 3.8] | pred final z <0.84: 3/95, min 0.8261, 5th pct 0.8556
+E1+F_size  target disp mm median dx -4.0 dy +1.2 dz +5.2 [dz min 4.1] | pred final z <0.84: 0/19, min 0.8443, 5th pct 0.8444
+E1+F_size
+   train: appr mean|da| 0.0001 p99 0.004 | close-step shift med +0 |>3| 0.00 | carry a7>0 0.817->0.817 | rise mm med 4.5 [3.8,7.8]
+   target: appr mean|da| 0.0002 p99 0.005 | close-step shift med +0 |>3| 0.00 | carry a7>0 0.857->0.857 | rise mm med 5.2 [4.1,7.7]
+
+```

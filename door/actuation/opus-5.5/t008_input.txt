@@ -1,0 +1,14 @@
+OUTPUT of code run 7 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-7>", line 17, in <module>
+    X=np.stack([tg['actions'][:20,t0-k:t1-k,j].ravel() for k in range(K)],1)
+  File "/opt/python/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 458, in stack
+    raise ValueError('all input arrays must have the same shape')
+ValueError: all input arrays must have the same shape
+
+```

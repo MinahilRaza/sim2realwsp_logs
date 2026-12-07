@@ -1,0 +1,20 @@
+OUTPUT of code run 26 of at most 150:
+```
+target ep5 t44-60            n=  17 f0 0.023 f1 -0.034 lag +10.9mm gate 0.86 | base adv  +32.7 a7 -0.19 | c=0.015: adv  +25.1 a7 -0.81 | c=0.03: adv   -0.1 a7 -1.39 | reroute: adv  +24.9
+target ep5 t60-150           n=  90 f0 0.020 f1 -0.038 lag +19.0mm gate 1.00 | base adv  +35.0 a7 -0.26 | c=0.015: adv  +25.0 a7 -1.11 | c=0.03: adv   -8.2 a7 -1.97 | reroute: adv  +17.5
+target ep14 t48-60           n=  13 f0 0.030 f1 -0.035 lag  +4.9mm gate 0.53 | base adv  +31.8 a7 -0.10 | c=0.015: adv  +28.6 a7 -0.47 | c=0.03: adv  +15.1 a7 -0.87 | reroute: adv  +29.4
+target ep14 t60-125          n=  65 f0 0.035 f1 -0.039 lag  +4.8mm gate 0.58 | base adv  +32.7 a7 -0.41 | c=0.015: adv  +28.7 a7 -0.86 | c=0.03: adv  +19.2 a7 -1.38 | reroute: adv  +30.7
+target ep7 t34-60            n=  27 f0 0.000 f1 -0.027 lag +26.7mm gate 0.99 | base adv  +25.7 a7 -0.07 | c=0.015: adv   +2.3 a7 -0.64 | c=0.03: adv  -15.9 a7 -1.08 | reroute: adv  -25.3
+target ep7 t60-100           n=  40 f0 0.006 f1 -0.038 lag +32.2mm gate 0.98 | base adv  +25.5 a7 -0.27 | c=0.015: adv   +2.8 a7 -0.83 | c=0.03: adv  -18.6 a7 -1.38 | reroute: adv  -17.5
+target ep9 t30-60            n=  31 f0 -0.000 f1 -0.017 lag +16.9mm gate 0.91 | base adv   -2.3 a7 -0.19 | c=0.015: adv  -23.6 a7 -0.58 | c=0.03: adv  -28.3 a7 -0.67 | reroute: adv  -30.0
+target ep9 t60-290           n= 230 f0 -0.000 f1 -0.025 lag +25.0mm gate 1.00 | base adv   -1.9 a7 -0.14 | c=0.015: adv  -28.3 a7 -0.75 | c=0.03: adv  -34.5 a7 -1.11 | reroute: adv  -34.1
+train ep9 t30-60             n=  31 f0 -0.000 f1 -0.014 lag +14.4mm gate 0.91 | base adv  -12.3 a7 -0.05 | c=0.015: adv  -28.4 a7 -0.49 | c=0.03: adv  -29.0 a7 -0.54 | reroute: adv  -31.1
+train ep9 t60-120            n=  60 f0 0.003 f1 -0.019 lag +16.3mm gate 0.92 | base adv  -12.3 a7 -0.07 | c=0.015: adv  -26.0 a7 -0.54 | c=0.03: adv  -27.2 a7 -0.63 | reroute: adv  -25.8
+train ep11 t35-60            n=  26 f0 0.025 f1 -0.027 lag  +1.7mm gate 0.14 | base adv  +19.6 a7 -0.30 | c=0.015: adv  +18.7 a7 -0.38 | c=0.03: adv  +17.7 a7 -0.47 | reroute: adv  +19.6
+train ep11 t60-115           n=  55 f0 0.035 f1 -0.040 lag  +4.6mm gate 0.42 | base adv  +33.6 a7 -0.36 | c=0.015: adv  +30.9 a7 -0.66 | c=0.03: adv  +27.9 a7 -1.03 | reroute: adv  +31.7
+train ep5 t44-58 (ok)        n=  15 f0 0.031 f1 -0.032 lag  +1.6mm gate 0.08 | base adv  +27.1 a7 -0.10 | c=0.015: adv  +26.6 a7 -0.14 | c=0.03: adv  +25.7 a7 -0.18 | reroute: adv  +26.7
+train ep14 t48-60 (ok)       n=  13 f0 0.034 f1 -0.033 lag  -0.6mm gate 0.01 | base adv  +25.7 a7 -0.15 | c=0.015: adv  +25.6 a7 -0.16 | c=0.03: adv  +25.5 a7 -0.16 | reroute: adv  +26.3
+train: gate>0.1 in 0.89% of steps, gate>0.5 in 0.38%; max|d action|>0.1 in 0.89% of steps; episodes with any gate>0.5: 15/100
+target: gate>0.1 in 9.81% of steps, gate>0.5 in 9.37%; max|d action|>0.1 in 9.90% of steps; episodes with any gate>0.5: 7/20
+
+```

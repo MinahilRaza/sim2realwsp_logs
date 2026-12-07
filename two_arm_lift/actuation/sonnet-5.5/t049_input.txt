@@ -1,0 +1,50 @@
+OUTPUT of code run 48 of at most 150:
+```
+REF_O (100, 40, 119) float64
+REF_A (100, 40, 16) float64
+TGO (100, 25, 119) float64
+TGA (100, 25, 16) float64
+O0_all (100, 119) float32
+SO (100, 40, 119) float64
+SA (100, 40, 16) float64
+Zall (100, 500, 16) float64
+allO (60000, 119) float64
+A_orig (60000, 16) float64
+Wbase dict ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+sel0 list 8
+sel1 list 7
+mh0 (256,) float64
+mh1 (256,) float64
+mu (119,) float64
+sd (119,) float64
+fits dict [0, 1, (0, 'eef_quat'), (0, 'eef_quat_site'), (1, 'eef_quat'), (1, 'eef_quat_site'), ('grip', 'train', 0), ('grip', 'train', 1), ('grip', 'target', 0), ('grip', 'target', 1)]
+sel0 [np.int64(7), np.int64(20), np.int64(230), np.int64(17), np.int64(221), np.int64(223), np.int64(88), np.int64(101)] sel1 [np.int64(150), np.int64(107), np.int64(155), np.int64(71), np.int64(76), np.int64(166), np.int64(70)]
+===== zfun
+def zfun(W,o):
+    x,p0,h0,p1,h1,out=[np.asarray(z) for z in policy_forward(W,o)]
+    return h1@np.asarray(W['W2']).T+np.asarray(W['b2'])
+
+===== preclip_batch
+def preclip_batch(W,O):
+    x,p0,h0,p1,h1,out=[np.asarray(z) for z in policy_forward(W,O.reshape(-1,119))]
+    return (np.asarray(W['W2'])@h1.T+np.asarray(W['b2'])[:,None]).T.reshape(O.shape[0],O.shape[1],16)
+
+===== mixed
+def mixed(o, ideal_joints, s=0.851, c=-1.93):
+    z=zfun(W0,o); a=np.clip(z,-1,1)
+    for j in range(7):
+        if j in ideal_joints: a[:,j]=np.clip(s*np.clip(z[:,j],-1,1)+c*o[:,40+j],-1,1)
+        else: a[:,j]=np.clip(s*z[:,j]+c*o[:,40+j],-1,1)
+    return a
+
+===== variant
+def variant(o, s=0.851, c=-1.93, s1=None, damp=True):
+    z=zfun(W0,o); a=np.clip(z,-1,1)
+    sv=np.full(7,s); 
+    if s1 is not None: sv[1]=s1
+    a[:,0:7]=np.clip(sv*z[:,0:7]+(c*o[:,40:47] if damp else 0),-1,1); return a
+
+dict ['C s=0.85', 'C s=0.7', 'C s=0.55', 'B m=1.2 s=0.85', 'B m=1.44 s=0.85', 'B m=1.8 s=0.85', 'B m=1.44 s=1']
+dict ['C s=0.85', 'C s=0.7', 'C s=0.55', 'B m=1.2 s=0.85', 'B m=1.44 s=0.85', 'B m=1.8 s=0.85', 'B m=1.44 s=1']
+
+```

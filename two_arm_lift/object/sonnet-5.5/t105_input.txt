@@ -1,0 +1,8 @@
+OUTPUT of code run 104 of at most 150:
+```
+h0 best: [(7, np.float64(0.0089)), (124, np.float64(0.0096)), (20, np.float64(0.0098)), (223, np.float64(0.0105)), (41, np.float64(0.0108)), (88, np.float64(0.0108)), (35, np.float64(0.0112)), (171, np.float64(0.0113)), (73, np.float64(0.0114)), (17, np.float64(0.0115))]
+h1 best: [(150, np.float64(0.0073)), (71, np.float64(0.0085)), (224, np.float64(0.0092)), (157, np.float64(0.0094)), (155, np.float64(0.0096)), (217, np.float64(0.0098))]
+current units imp0: {7: np.float64(0.0089), 20: np.float64(0.0098), 17: np.float64(0.0115), 144: np.float64(0.0196), 88: np.float64(0.0108), 230: np.float64(0.0117)} imp1: {150: np.float64(0.0073), 70: np.float64(0.0107), 155: np.float64(0.0096)}
+cum current 0.0376 | cum best 0.0325
+
+```

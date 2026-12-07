@@ -1,0 +1,17 @@
+OUTPUT of code run 69 of at most 150:
+```
+train grasp0-grasp1 in [-100,-10): n= 10 success 1.00
+train grasp0-grasp1 in [-10,-3): n= 22 success 0.82
+train grasp0-grasp1 in [-3,3): n= 28 success 0.96
+train grasp0-grasp1 in [3,10): n=  3 success 1.00
+train grasp0-grasp1 in [10,25): n= 19 success 0.95
+train grasp0-grasp1 in [25,500): n=  8 success 0.88
+train orig     moving-finger states n= 267: away-from-handle drive mean -0.092 mm/step, frac >0.5: 0.25 | xyz [-0.09  0.07 -0.75]
+target orig    moving-finger states n= 123: away-from-handle drive mean +0.368 mm/step, frac >0.5: 0.46 | xyz [-0.01  0.84  0.87]
+target F2 1.9  moving-finger states n= 123: away-from-handle drive mean +0.413 mm/step, frac >0.5: 0.45 | xyz [-0.39  0.5  -0.01]
+target F2 1.5  moving-finger states n= 123: away-from-handle drive mean +0.400 mm/step, frac >0.5: 0.45 | xyz [-0.23  0.65  0.38]
+train orig     closing window n=1098: away drive mean -0.204
+target orig    closing window n= 431: away drive mean +0.097
+target F2 1.9  closing window n= 431: away drive mean +0.221
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 35 of at most 150:
+```
+synthetic plunge states (fingers open), by rel z bin after lowering: n, mean dz (mm/step), frac dz<-1mm, frac dz>+1mm, mean clipped j2/j4/j6, frac a7>0 (edited)
+  relz [0.030,0.040) n= 248: dz -2.80 frac<-1 0.88 frac>+1 0.08 | j2 +0.76 j4 +0.80 j6 -0.76 | a7>0 0.81 | orig-policy dz -2.79
+  relz [0.040,0.045) n= 122: dz -2.84 frac<-1 0.88 frac>+1 0.08 | j2 +0.76 j4 +0.82 j6 -0.69 | a7>0 0.00 | orig-policy dz -2.83
+  relz [0.045,0.050) n= 100: dz -2.59 frac<-1 0.89 frac>+1 0.09 | j2 +0.76 j4 +0.81 j6 -0.60 | a7>0 0.00 | orig-policy dz -2.60
+  relz [0.050,0.055) n=  56: dz -2.84 frac<-1 0.88 frac>+1 0.05 | j2 +0.89 j4 +0.97 j6 -0.60 | a7>0 0.00 | orig-policy dz -2.86
+  relz [0.055,0.060) n=  31: dz -3.16 frac<-1 0.90 frac>+1 0.00 | j2 +0.96 j4 +1.00 j6 -0.67 | a7>0 0.00 | orig-policy dz -3.17
+  relz [0.060,0.070) n=  31: dz -3.55 frac<-1 0.97 frac>+1 0.00 | j2 +0.98 j4 +0.99 j6 -0.67 | a7>0 0.00 | orig-policy dz -3.56
+  relz [0.070,0.090) n=   3: dz -3.47 frac<-1 1.00 frac>+1 0.00 | j2 +1.00 j4 +1.00 j6 -0.61 | a7>0 0.00 | orig-policy dz -3.53
+approach (aligned, pre-plunge) states: dz edited -1.91 mm/step vs orig -1.97; frac desc edited 0.89 orig 0.91
+
+```

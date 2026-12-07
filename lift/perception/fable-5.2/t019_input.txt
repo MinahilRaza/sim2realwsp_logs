@@ -1,0 +1,14 @@
+OUTPUT of code run 18 of at most 150:
+```
+reward-based bias estimate on late, not-lifted steps (cube back on the table):
+  steps   0-110: n=1981  bias estimate [mm] [ 9.9 -0.4 -0.4] | mean(d_true - d_read) -4.63 mm uncorrected, -0.30 mm with 10 mm removed | spread of readings [mm] [47.2  9.  55.7]
+  steps 240-370: n= 458  bias estimate [mm] [8.2 2.8 0. ] | mean(d_true - d_read) 3.85 mm uncorrected, -1.07 mm with 10 mm removed | spread of readings [mm] [19.4  6.6 22. ]
+  steps 370-500: n= 428  bias estimate [mm] [ 9.9 -1.6  0.9] | mean(d_true - d_read) 3.67 mm uncorrected, -1.73 mm with 10 mm removed | spread of readings [mm] [17.3  7.6 16.1]
+  steps 240-500: n= 889  bias estimate [mm] [8.7 1.3 0.3] | mean(d_true - d_read) 3.75 mm uncorrected, -1.41 mm with 10 mm removed | spread of readings [mm] [18.6  7.2 19.5]
+episodes contributing late steps: [0, 10, 11, 18]
+  all not-lifted steps (n=3263): x correction  0.0 mm -> rms(d_true - d_corrected) 6.560 mm
+  all not-lifted steps (n=3263): x correction  8.0 mm -> rms(d_true - d_corrected) 4.352 mm
+  all not-lifted steps (n=3263): x correction 10.0 mm -> rms(d_true - d_corrected) 4.419 mm
+  all not-lifted steps (n=3263): x correction 12.0 mm -> rms(d_true - d_corrected) 4.772 mm
+
+```

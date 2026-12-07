@@ -1,0 +1,19 @@
+OUTPUT of code run 86 of at most 150:
+```
+grid: [0.7  0.72 0.74] ... [1.1  1.12 1.14] n 23 | c0_, c1_, kappa: 0.029 0.079 0.2
+a_s_list: [0.434 0.414 0.511 0.411 0.359 0.488 0.354]
+ep  2: handle at q1=0.70: 0.936 | observed final 1.094 | a_s 0.43 | model original 1.094 | row1 x2.5 1.196 | submitted 1.214  (a_s+0.1: 1.150, a_s-0.1: 1.280)
+ep  4: handle at q1=0.70: 0.951 | observed final 1.093 | a_s 0.41 | model original 1.093 | row1 x2.5 1.200 | submitted 1.214  (a_s+0.1: 1.161, a_s-0.1: 1.272)
+ep  5: handle at q1=0.70: 0.945 | observed final 1.029 | a_s 0.51 | model original 1.029 | row1 x2.5 1.136 | submitted 1.149  (a_s+0.1: 1.100, a_s-0.1: 1.201)
+ep 11: handle at q1=0.70: 0.990 | observed final 1.109 | a_s 0.43 | model original 1.109 | row1 x2.5 1.223 | submitted 1.236  (a_s+0.1: 1.184, a_s-0.1: 1.295)
+ep 12: handle at q1=0.70: 0.961 | observed final 1.098 | a_s 0.41 | model original 1.098 | row1 x2.5 1.219 | submitted 1.232  (a_s+0.1: 1.176, a_s-0.1: 1.295)
+ep 13: handle at q1=0.70: 1.002 | observed final 1.134 | a_s 0.36 | model original 1.134 | row1 x2.5 1.248 | submitted 1.260  (a_s+0.1: 1.211, a_s-0.1: 1.320)
+ep 14: handle at q1=0.70: 0.911 | observed final 1.036 | a_s 0.49 | model original 1.036 | row1 x2.5 1.142 | submitted 1.153  (a_s+0.1: 1.098, a_s-0.1: 1.207)
+ep 15: handle at q1=0.70: 0.984 | observed final 1.161 | a_s 0.35 | model original 1.161 | row1 x2.5 1.295 | submitted 1.307  (a_s+0.1: 1.247, a_s-0.1: 1.374)
+
+mean predicted final handle: original 1.094 | x2.5 1.207 | submitted 1.221
+release angle 1.15: converted of 8 -> x2.5: 6, submitted: 7, submitted with a_s+0.1: 5
+release angle 1.2: converted of 8 -> x2.5: 5, submitted: 6, submitted with a_s+0.1: 2
+release angle 1.25: converted of 8 -> x2.5: 1, submitted: 2, submitted with a_s+0.1: 0
+
+```

@@ -1,0 +1,26 @@
+OUTPUT of code run 28 of at most 150:
+```
+steady speed per unit command by joint: [0.133 0.133 0.133 0.133 0.133 0.133 0.133] | velocity carry-over: [0.345 0.345 0.236 0.236 0.345 0.345 0.345] | command leaves saturation at cruise when raw < [2.1 2.1 2.1 2.1 2.1 2.1 2.1]
+compression info: {'corr': np.float64(0.976), 'slope': np.float64(0.978), 'icpt': np.float64(-0.273), 'centres': array([1.474, 2.721]), 'width': np.float64(0.519), 'amp': np.float64(1.091)}
+max |diff| to second version, outputs other than joints 2,3: train 0.00e+00 target 0.00e+00
+train joint 2: network vs 1.000*raw - 3.93*v : rms 0.04098 max 0.0995
+train joint 3: network vs 1.000*raw - 3.93*v : rms 0.02312 max 0.0463
+target joint 2: network vs 1.000*raw - 3.93*v : rms 0.03971 max 0.0997
+target joint 3: network vs 1.000*raw - 3.93*v : rms 0.02468 max 0.0460
+/opt/python/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+resting states (n=3752): median ratio edited/original raw where |original raw|>0.3, per joint: [0.787   nan 1.068 1.015 0.842 0.763 0.907]
+hold states, joint 2: mean executed command original 0.574 | second version 0.536 | third version 0.583
+hold states, joint 3: mean executed command original 0.725 | second version 0.671 | third version 0.725
+pace by joint, third version:
+  reach 0-25      [0.93 1.03 0.87 0.87 0.9  1.14 1.42]  all joints 1.06
+  approach 25-40  [1.18 1.05 1.17 0.9  1.04 0.93 1.2 ]  all joints 1.08
+  lift 40-80      [1.31 1.09 1.22 1.16 1.03 1.1  1.18]  all joints 1.16
+  hold 150+       [1.09 0.84 1.05 0.98 0.93 0.95 0.77]  all joints 0.98
+second version (network)                 train: unsat rms 0.0077 sat rms 0.0145 sat overspeed +0.0092 | target: unsat rms 0.0097 sat rms 0.0159 sat overspeed +0.0071
+third version (network)                  train: unsat rms 0.0093 sat rms 0.0151 sat overspeed +0.0100 | target: unsat rms 0.0116 sat rms 0.0163 sat overspeed +0.0076
+rms change of executed gripper and robot1 actions vs original: train 0.0562 target 0.0700
+
+```

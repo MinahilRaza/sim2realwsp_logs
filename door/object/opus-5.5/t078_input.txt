@@ -1,0 +1,7 @@
+OUTPUT of code run 77 of at most 150:
+```
+A248_0.6  TG turn 0.93 (per-ep min 0.78) pull 1.25 | TRAIN appr flips max/ep 0.033 mean 0.0032 | TRAIN |da| {'approach': 0.036, 'engage': 0.092, 'turn': 0.108, 'pull': 0.157, 'open': 0.148}
+split     TG turn 0.96 (per-ep min 0.84) pull 1.21 | TRAIN appr flips max/ep 0.200 mean 0.0608 | TRAIN |da| {'approach': 0.033, 'engage': 0.09, 'turn': 0.109, 'pull': 0.155, 'open': 0.099}
+unit 2 pre-contact max per ep 0.8
+
+```

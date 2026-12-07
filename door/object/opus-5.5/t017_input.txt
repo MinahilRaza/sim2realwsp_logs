@@ -1,0 +1,8 @@
+OUTPUT of code run 16 of at most 150:
+```
+singular [0.2134 0.0218 0.0008] normal [ 0.048  0.999 -0.004]
+radius 0.1258 pivot rel door [ 0.1833  0.0898 -0.0256] residual 0.0006
+angle vs q slope [-0.989  0.053]
+handle vec at q~0: [-0.1251  0.0057 -0.0061] q 0.054
+
+```

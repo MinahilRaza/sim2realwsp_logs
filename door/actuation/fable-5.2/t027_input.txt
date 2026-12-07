@@ -1,0 +1,21 @@
+OUTPUT of code run 26 of at most 150:
+```
+TARGET plant, delay 2 (linearised free-arm loop)
+original                                       approach: vel-mode: med 0.94 p90 1.00 >=1: 0.12 | pos-mode: med 0.86 p90 0.93 >=1: 0.00 | chatter: med 0.80 p90 0.87 | unsat 5.8
+                                               turn    : vel-mode: med 0.96 p90 1.04 >=1: 0.28 | pos-mode: med 0.90 p90 0.98 >=1: 0.07 | chatter: med 0.78 p90 0.88 | unsat 4.8
+P1 + wrist vel x0.6                            approach: vel-mode: med 0.94 p90 1.00 >=1: 0.12 | pos-mode: med 0.92 p90 1.00 >=1: 0.14 | chatter: med 0.86 p90 0.93 | unsat 4.7
+                                               turn    : vel-mode: med 0.89 p90 1.00 >=1: 0.12 | pos-mode: med 0.88 p90 1.04 >=1: 0.21 | chatter: med 0.72 p90 0.91 | unsat 3.2
+P1 + wrist x0.6 + lookahead 0.05 (j0-3,5)      approach: vel-mode: med 0.95 p90 1.02 >=1: 0.19 | pos-mode: med 0.89 p90 0.99 >=1: 0.07 | chatter: med 0.86 p90 0.96 | unsat 4.7
+                                               turn    : vel-mode: med 0.90 p90 1.02 >=1: 0.14 | pos-mode: med 0.87 p90 1.03 >=1: 0.17 | chatter: med 0.73 p90 0.91 | unsat 3.2
+P1 + wrist x0.6 + lookahead 0.10 (j0-3,5)      approach: vel-mode: med 0.96 p90 1.03 >=1: 0.30 | pos-mode: med 0.87 p90 0.98 >=1: 0.05 | chatter: med 0.87 p90 0.97 | unsat 4.7
+                                               turn    : vel-mode: med 0.90 p90 1.05 >=1: 0.17 | pos-mode: med 0.87 p90 1.02 >=1: 0.13 | chatter: med 0.72 p90 0.92 | unsat 3.2
+lookahead 0.10 (j0-3,5) + wrist x0.6, no gain  approach: vel-mode: med 0.89 p90 0.93 >=1: 0.00 | pos-mode: med 0.86 p90 0.94 >=1: 0.00 | chatter: med 0.79 p90 0.84 | unsat 5.8
+                                               turn    : vel-mode: med 0.90 p90 0.99 >=1: 0.07 | pos-mode: med 0.91 p90 1.00 >=1: 0.10 | chatter: med 0.78 p90 0.88 | unsat 4.9
+lookahead 0.10 (j0-3,5) only                   approach: vel-mode: med 0.93 p90 1.01 >=1: 0.12 | pos-mode: med 0.84 p90 0.92 >=1: 0.00 | chatter: med 0.81 p90 0.87 | unsat 5.8
+                                               turn    : vel-mode: med 0.97 p90 1.04 >=1: 0.29 | pos-mode: med 0.88 p90 0.97 >=1: 0.07 | chatter: med 0.79 p90 0.89 | unsat 4.9
+original               approach: states with position-type root > 0.97:   2; joint participation (position components) [0.1  0.   0.38 0.14 0.19 0.06 0.13]
+original               turn    : states with position-type root > 0.97:  15; joint participation (position components) [0.09 0.01 0.28 0.25 0.16 0.11 0.09]
+P1 + wrist vel x0.6    approach: states with position-type root > 0.97:  37; joint participation (position components) [0.1  0.17 0.25 0.08 0.15 0.11 0.14]
+P1 + wrist vel x0.6    turn    : states with position-type root > 0.97:  33; joint participation (position components) [0.03 0.   0.39 0.11 0.26 0.05 0.16]
+
+```

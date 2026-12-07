@@ -1,0 +1,10 @@
+OUTPUT of code run 60 of at most 150:
+```
+train  E1 only | appr: dC(x,y,z) [-0.05  0.32 -0.03] | near: dC(x,y,z) [-0.27  0.73 -0.17] | hold: dC(x,y,z) [-0.08  0.88  0.07]
+train  E2 only | appr: dC(x,y,z) [ 0.03 -0.    0.02] | near: dC(x,y,z) [ 2.28 -0.02  2.22] | hold: dC(x,y,z) [ 4.57 -0.04  4.81]
+train  E1+E2   | appr: dC(x,y,z) [-0.02  0.32 -0.01] | near: dC(x,y,z) [1.98 0.72 2.02] | hold: dC(x,y,z) [4.49 0.85 4.87]
+target E1 only | appr: dC(x,y,z) [-0.04  0.29 -0.03] | near: dC(x,y,z) [-0.25  0.72 -0.19] | hold: dC(x,y,z) [-0.17  0.93 -0.09]
+target E2 only | appr: dC(x,y,z) [ 0.03 -0.    0.02] | near: dC(x,y,z) [ 2.32 -0.01  2.32] | hold: dC(x,y,z) [ 4.52 -0.01  4.79]
+target E1+E2   | appr: dC(x,y,z) [-0.02  0.29 -0.01] | near: dC(x,y,z) [2.04 0.71 2.1 ] | hold: dC(x,y,z) [4.32 0.92 4.67]
+
+```

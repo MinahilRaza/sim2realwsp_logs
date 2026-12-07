@@ -1,0 +1,8 @@
+OUTPUT of code run 110 of at most 150:
+```
+TARGET fresh n=600 orig : r0: touch 1.000 at step 16 (p90 23), opening mm p10 76 med 78, share <60 mm 0.018, close cmds in last 10 steps 0.02, straddle 0.73, clean 0.223, clean and straddling 0.202 | r1: touch 1.000 at step 15 (p90 23), opening mm p10 59 med 78, share <60 mm 0.130, close cmds in last 10 steps 0.09, straddle 0.90, clean 0.477, clean and straddling 0.428
+TARGET fresh n=600 saved: r0: touch 0.998 at step 38 (p90 68), opening mm p10 75 med 78, share <60 mm 0.003, close cmds in last 10 steps 0.06, straddle 1.00, clean 0.830, clean and straddling 0.830 | r1: touch 1.000 at step 27 (p90 43), opening mm p10 66 med 78, share <60 mm 0.070, close cmds in last 10 steps 0.11, straddle 0.98, clean 0.772, clean and straddling 0.755
+TRAIN  fresh n=600 orig : r0: touch 1.000 at step 25 (p90 32), opening mm p10 76 med 78, share <60 mm 0.003, close cmds in last 10 steps 0.05, straddle 0.96, clean 0.733, clean and straddling 0.722 | r1: touch 1.000 at step 25 (p90 32), opening mm p10 69 med 78, share <60 mm 0.060, close cmds in last 10 steps 0.09, straddle 1.00, clean 0.893, clean and straddling 0.893
+TRAIN  fresh n=600 saved: r0: touch 1.000 at step 45 (p90 57), opening mm p10 71 med 78, share <60 mm 0.003, close cmds in last 10 steps 0.11, straddle 0.99, clean 0.767, clean and straddling 0.763 | r1: touch 1.000 at step 34 (p90 48), opening mm p10 66 med 78, share <60 mm 0.075, close cmds in last 10 steps 0.10, straddle 1.00, clean 0.905, clean and straddling 0.905
+
+```

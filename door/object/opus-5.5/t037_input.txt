@@ -1,0 +1,10 @@
+OUTPUT of code run 36 of at most 150:
+```
+tr approach  n  257 set point median 0.0010 (p25 0.0000 p75 0.0210) | shift -0.4: median 0.0170 (p25 0.0030 p75 0.0340)
+tr turning   n  509 set point median 0.0320 (p25 0.0170 p75 0.0400) | shift -0.4: median 0.0400 (p25 0.0290 p75 0.0400)
+tr pulling   n  659 set point median 0.0000 (p25 0.0000 p75 0.0000) | shift -0.4: median 0.0040 (p25 0.0000 p75 0.0190)
+tg approach  n  277 set point median 0.0050 (p25 0.0000 p75 0.0270) | shift -0.4: median 0.0210 (p25 0.0040 p75 0.0400)
+tg turning   n 1759 set point median 0.0200 (p25 0.0050 p75 0.0340) | shift -0.4: median 0.0320 (p25 0.0150 p75 0.0400)
+tg pulling   n  142 set point median 0.0000 (p25 0.0000 p75 0.0010) | shift -0.4: median 0.0030 (p25 0.0000 p75 0.0168)
+
+```

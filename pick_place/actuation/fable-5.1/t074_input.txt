@@ -1,0 +1,12 @@
+OUTPUT of code run 73 of at most 150:
+```
+train delay 0: kp 49.8 kd 15.58 (2*sqrt(kp)=14.12) | R2 v 0.9639 rmse q 0.00043 rmse v 0.0150
+train delay 1: kp 1.0 kd 17.13 (2*sqrt(kp)=2.00) | R2 v 0.2185 rmse q 0.00206 rmse v 0.0696
+train delay 2: kp 46.4 kd 12.08 (2*sqrt(kp)=13.62) | R2 v 0.8401 rmse q 0.00093 rmse v 0.0315
+train delay 3: kp 1.0 kd 17.31 (2*sqrt(kp)=2.00) | R2 v 0.2110 rmse q 0.00206 rmse v 0.0697
+target delay 0: kp 3.9 kd 2.67 (2*sqrt(kp)=3.94) | R2 v 0.8650 rmse q 0.00072 rmse v 0.0253
+target delay 1: kp 10.2 kd 4.15 (2*sqrt(kp)=6.40) | R2 v 0.8999 rmse q 0.00062 rmse v 0.0217
+target delay 2: kp 19.8 kd 7.41 (2*sqrt(kp)=8.90) | R2 v 0.9771 rmse q 0.00030 rmse v 0.0104
+target delay 3: kp 7.4 kd 4.42 (2*sqrt(kp)=5.43) | R2 v 0.8639 rmse q 0.00073 rmse v 0.0254
+
+```

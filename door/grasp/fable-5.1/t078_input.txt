@@ -1,0 +1,14 @@
+OUTPUT of code run 77 of at most 150:
+```
+          ep  t_on148  t_fingers_open  t_contact  d_at_on  f2_at_on
+mean  49.500      0.0          50.810     47.060    0.257     0.021
+std   29.011      0.0           8.551     13.577    0.015     0.000
+min    0.000      0.0          44.000     -1.000    0.217     0.021
+max   99.000      0.0         118.000     75.000    0.298     0.021
+t_on - t_fingers_open: {'count': 100.0, 'mean': -50.81, 'std': 8.55, 'min': -118.0, '25%': -51.0, '50%': -48.5, '75%': -47.0, 'max': -44.0}
+alpha 0.3: opening-window sign flips 198/2081 (0.095); turn-phase open->close flips 830/5948 (0.14)
+alpha 0.5: opening-window sign flips 282/2081 (0.136); turn-phase open->close flips 1354/5948 (0.23)
+alpha 0.8: opening-window sign flips 370/2081 (0.178); turn-phase open->close flips 1983/5948 (0.33)
+alpha 1.0: opening-window sign flips 419/2081 (0.201); turn-phase open->close flips 2341/5948 (0.39)
+
+```

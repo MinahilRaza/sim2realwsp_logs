@@ -1,0 +1,27 @@
+OUTPUT of code run 73 of at most 150:
+```
+stall states with rel_up<-3.0cm: n=21
+  seed 7 t=140 arm0 rel(out,side,up) mm [ 62.  26. -30.] eef z 0.988 grip qpos 0.040
+  seed 7 t=143 arm0 rel(out,side,up) mm [ 62.  27. -31.] eef z 0.988 grip qpos 0.040
+  seed 7 t=146 arm0 rel(out,side,up) mm [ 62.  28. -31.] eef z 0.989 grip qpos 0.040
+  seed 7 t=161 arm0 rel(out,side,up) mm [ 65.  35. -33.] eef z 0.991 grip qpos 0.040
+  seed 7 t=164 arm0 rel(out,side,up) mm [ 66.  36. -34.] eef z 0.991 grip qpos 0.040
+  seed 7 t=167 arm0 rel(out,side,up) mm [ 66.  37. -34.] eef z 0.992 grip qpos 0.040
+  seed 7 t=170 arm0 rel(out,side,up) mm [ 67.  39. -34.] eef z 0.992 grip qpos 0.040
+  seed 7 t=173 arm0 rel(out,side,up) mm [ 67.  40. -35.] eef z 0.993 grip qpos 0.040
+  seed 8 t=80 arm0 rel(out,side,up) mm [ 89. -15. -31.] eef z 0.979 grip qpos 0.037
+  seed 8 t=89 arm0 rel(out,side,up) mm [ 89. -21. -34.] eef z 0.978 grip qpos 0.037
+  seed 8 t=122 arm0 rel(out,side,up) mm [ 74. -29. -31.] eef z 0.972 grip qpos 0.039
+  seed 8 t=128 arm0 rel(out,side,up) mm [ 72. -30. -30.] eef z 0.972 grip qpos 0.039
+  seed 8 t=131 arm0 rel(out,side,up) mm [ 72. -30. -30.] eef z 0.971 grip qpos 0.038
+  seed 8 t=134 arm0 rel(out,side,up) mm [ 71. -30. -31.] eef z 0.971 grip qpos 0.038
+  seed 8 t=140 arm0 rel(out,side,up) mm [ 67. -31. -30.] eef z 0.971 grip qpos 0.039
+  seed 9 t=125 arm0 rel(out,side,up) mm [ 52.  57. -32.] eef z 0.990 grip qpos 0.040
+  seed 9 t=128 arm0 rel(out,side,up) mm [ 53.  58. -33.] eef z 0.991 grip qpos 0.040
+  seed 9 t=131 arm0 rel(out,side,up) mm [ 53.  60. -33.] eef z 0.991 grip qpos 0.040
+  seed 9 t=134 arm0 rel(out,side,up) mm [ 53.  61. -34.] eef z 0.992 grip qpos 0.040
+  seed 9 t=137 arm0 rel(out,side,up) mm [ 54.  62. -34.] eef z 0.992 grip qpos 0.040
+  seed 9 t=140 arm0 rel(out,side,up) mm [ 54.  64. -35.] eef z 0.992 grip qpos 0.040
+median stall rel_up (mm) per (seed,arm): {(np.int64(0), 0): -26.0, (np.int64(0), 1): -18.0, (np.int64(1), 0): -15.0, (np.int64(2), 0): -19.0, (np.int64(3), 0): 3.0, (np.int64(3), 1): -21.0, (np.int64(4), 0): -14.0, (np.int64(4), 1): -3.0, (np.int64(5), 0): -20.0, (np.int64(7), 0): -31.0, (np.int64(7), 1): -19.0, (np.int64(8), 0): -27.0, (np.int64(8), 1): 19.0, (np.int64(9), 0): -29.0, (np.int64(9), 1): -20.0, (np.int64(10), 0): -23.0, (np.int64(10), 1): -17.0, (np.int64(17), 1): 18.0, (np.int64(21), 0): -19.0, (np.int64(21), 1): 21.0, (np.int64(22), 0): -18.0, (np.int64(22), 1): -18.0, (np.int64(30), 0): -24.0, (np.int64(30), 1): -19.0}
+
+```

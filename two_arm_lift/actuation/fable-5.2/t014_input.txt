@@ -1,0 +1,16 @@
+OUTPUT of code run 13 of at most 150:
+```
+units freed: layer0 [221  20 124   7  88  35 177]  layer1 [150 224  71 155 203  70 166]
+freeing units only: rms change of executed action per output (train): [0.044 0.058 0.045 0.034 0.068 0.049 0.066 0.042 0.073 0.05  0.055 0.055 0.059 0.047 0.07  0.048]
+freeing units only: rms change of executed action per output (target): [0.061 0.076 0.048 0.046 0.095 0.059 0.083 0.072 0.091 0.06  0.081 0.07  0.069 0.084 0.086 0.062]
+   overall rms: train 0.0551 target 0.0729 ; max abs change train 0.477 ; executed action rms itself 0.680
+   gripper command sign flips: train 0.0064 / 0.0185, target 0.0133 / 0.0310
+train: edited robot0 raw vs 0.856*raw(freed) - 1.93*v : rms diff 0.00024, max 0.0038 | robot0 gripper / robot1 rows identical to freed-units network: max diff 0.00e+00
+target: edited robot0 raw vs 0.856*raw(freed) - 1.93*v : rms diff 0.00114, max 0.0188 | robot0 gripper / robot1 rows identical to freed-units network: max diff 0.00e+00
+no edit                                  train: unsat rms 0.0109 sat rms 0.0203 sat overspeed +0.0153 | target: unsat rms 0.0161 sat rms 0.0267 sat overspeed +0.0176
+units freed only                         train: unsat rms 0.0118 sat rms 0.0201 sat overspeed +0.0150 | target: unsat rms 0.0173 sat rms 0.0264 sat overspeed +0.0172
+candidate C (network)                    train: unsat rms 0.0054 sat rms 0.0170 sat overspeed +0.0116 | target: unsat rms 0.0071 sat rms 0.0206 sat overspeed +0.0118
+law 0.856 r - 1.93 v (reference)         train: unsat rms 0.0001 sat rms 0.0172 sat overspeed +0.0122 | target: unsat rms 0.0005 sat rms 0.0209 sat overspeed +0.0126
+{'train': (np.float64(0.00014841139853488973), np.float64(0.017175150891697258), np.float64(0.01215057858566518)), 'target': (np.float64(0.0004837809395194016), np.float64(0.020851923346030404), np.float64(0.012645909627570315))}
+
+```

@@ -1,0 +1,22 @@
+OUTPUT of code run 4 of at most 150:
+```
+milk z first 12 steps train ep0: [0.885 0.88  0.881 0.881 0.881 0.881 0.881 0.881 0.881 0.881 0.881 0.881]
+milk z first 12 steps target ep0: [0.859 0.862 0.862 0.862 0.862 0.862 0.862 0.862 0.862 0.862 0.862 0.862]
+final milk z train successes: mean/min/max 0.8725076 0.8373375 0.8848841
+final milk z target successes: [0.862 0.862 0.862 0.87  0.862 0.862 0.869 0.851 0.862 0.865]
+train milk_to_eef consistency: mean err [-0. -0. -0.] max abs 0.013068022895960617
+   with eef_quat_site: mean err [-0.002 -0.081 -0.   ] max abs 0.5427713902533363
+target milk_to_eef consistency: mean err [ 0. -0.  0.] max abs 0.012243529682452847
+   with eef_quat_site: mean err [-0.001 -0.048  0.   ] max abs 0.5215485722529574
+train n grasp steps 5102
+  gripper_qpos mean [ 0.023 -0.023] std [0.004 0.006]
+  milk_to_eef_pos (lagged) mean [-0.016  0.01   0.041] std [0.017 0.012 0.019]
+  eef z - milk z mean 0.043250926 std 0.02328971
+target n grasp steps 1037
+  gripper_qpos mean [ 0.018 -0.02 ] std [0.008 0.007]
+  milk_to_eef_pos (lagged) mean [ 0.    -0.001  0.023] std [0.024 0.017 0.013]
+  eef z - milk z mean 0.013899783 std 0.026811056
+gripper qpos range train -0.000490477 0.04074585 -0.040420808 0.00036753775
+gripper qpos range target 0.0007432947 0.040598966 -0.039893184 7.08486e-05
+
+```

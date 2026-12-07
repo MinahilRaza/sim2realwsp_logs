@@ -1,0 +1,15 @@
+OUTPUT of code run 36 of at most 150:
+```
+osc |eig| (kp25,kp35): approach | grasp | hold
+A [.6,1,.6,1,.6,.6,.6]             [(0.885, 0.934), (0.952, 0.951), (0.963, 0.967)]
+A5 j5 orig [.6,1,.6,1,.6,1,.6]     [(0.91, 0.955), (0.943, 0.943), (0.95, 0.967)]
+A5b j5 0.8                         [(0.899, 0.945), (0.945, 0.945), (0.956, 0.961)]
+A6 [.6,1,.6,1,.6,.8,.5]            [(0.888, 0.917), (0.945, 0.945), (0.956, 0.961)]
+A7 j0 .8, others .6                [(0.919, 0.95), (0.945, 0.945), (0.956, 0.974)]
+joint 0: closing-phase unclipped |a|: mean 0.41; frac in (1,1.67): 0.05; frac >1.67: 0.00
+joint 2: closing-phase unclipped |a|: mean 0.68; frac in (1,1.67): 0.20; frac >1.67: 0.04
+joint 4: closing-phase unclipped |a|: mean 0.53; frac in (1,1.67): 0.11; frac >1.67: 0.01
+joint 5: closing-phase unclipped |a|: mean 0.64; frac in (1,1.67): 0.20; frac >1.67: 0.01
+joint 6: closing-phase unclipped |a|: mean 0.55; frac in (1,1.67): 0.15; frac >1.67: 0.01
+
+```

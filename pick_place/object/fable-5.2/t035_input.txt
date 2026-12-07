@@ -1,0 +1,14 @@
+OUTPUT of code run 34 of at most 150:
+```
+TARGET arrived states (height 0.05) n=140; base rel (gripper frame) mean [-0.024  0.001  0.046]
+   displace along gripper-x (horizontal): [-0.02: along  -0.5, perp +19.3, dz  -9.4, rel_x -0.008 rel_y +0.005] [-0.01: along  -2.9, perp +19.3, dz -12.2, rel_x -0.016 rel_y +0.003] [+0.00: along  -5.8, perp +19.2, dz -15.3, rel_x -0.024 rel_y +0.001] [+0.01: along  -8.9, perp +19.2, dz -18.5, rel_x -0.033 rel_y -0.000] [+0.02: along -11.7, perp +19.3, dz -21.3, rel_x -0.041 rel_y -0.002] 
+   displace perpendicular: [-0.02: along +31.7, perp -12.3, dz -16.4, rel_x -0.024 rel_y -0.017] [-0.01: along +25.8, perp  -9.5, dz -16.0, rel_x -0.024 rel_y -0.008] [+0.00: along +19.2, perp  -5.8, dz -15.3, rel_x -0.024 rel_y +0.001] [+0.01: along +12.2, perp  -1.5, dz -14.5, rel_x -0.024 rel_y +0.011] [+0.02: along  +5.3, perp  +3.1, dz -13.6, rel_x -0.024 rel_y +0.020] 
+TARGET arrived states (height 0.04) n=140; base rel (gripper frame) mean [-0.019 -0.001  0.038]
+   displace along gripper-x (horizontal): [-0.02: along  +0.2, perp +17.8, dz  -9.6, rel_x -0.002 rel_y +0.002] [-0.01: along  -2.1, perp +17.8, dz -12.2, rel_x -0.011 rel_y +0.001] [+0.00: along  -4.9, perp +17.7, dz -15.2, rel_x -0.019 rel_y -0.001] [+0.01: along  -7.9, perp +17.6, dz -18.3, rel_x -0.028 rel_y -0.003] [+0.02: along -10.6, perp +17.7, dz -21.0, rel_x -0.036 rel_y -0.004] 
+   displace perpendicular: [-0.02: along +30.1, perp -11.5, dz -16.4, rel_x -0.019 rel_y -0.020] [-0.01: along +24.3, perp  -8.6, dz -15.9, rel_x -0.019 rel_y -0.010] [+0.00: along +17.7, perp  -4.9, dz -15.2, rel_x -0.019 rel_y -0.001] [+0.01: along +10.8, perp  -0.7, dz -14.4, rel_x -0.019 rel_y +0.008] [+0.02: along  +4.2, perp  +3.7, dz -13.5, rel_x -0.019 rel_y +0.018] 
+TRAIN arrived states (height 0.05) n=379; base rel (gripper frame) mean [-0.023  0.006  0.044]
+   displace along gripper-x (horizontal): [-0.02: along  +3.5, perp +18.5, dz  -7.0, rel_x -0.006 rel_y +0.008] [-0.01: along  +0.9, perp +18.2, dz  -9.3, rel_x -0.015 rel_y +0.007] [+0.00: along  -2.1, perp +18.0, dz -11.8, rel_x -0.023 rel_y +0.006] [+0.01: along  -5.6, perp +17.9, dz -14.6, rel_x -0.032 rel_y +0.005] [+0.02: along  -9.1, perp +17.9, dz -17.2, rel_x -0.041 rel_y +0.004] 
+   displace perpendicular: [-0.02: along +32.5, perp  -7.4, dz -12.4, rel_x -0.023 rel_y -0.013] [-0.01: along +25.7, perp  -5.1, dz -12.1, rel_x -0.023 rel_y -0.003] [+0.00: along +18.0, perp  -2.1, dz -11.8, rel_x -0.023 rel_y +0.006] [+0.01: along  +9.7, perp  +1.6, dz -11.4, rel_x -0.023 rel_y +0.016] [+0.02: along  +1.3, perp  +5.7, dz -10.9, rel_x -0.023 rel_y +0.025] 
+recorded target: hand displacement (mm) between first close+2 and contact-1: mean |dx| 4.3 |dy| 6.0 dz -49.8 over mean 17.8 steps; rel_x, rel_y at contact-1 (mm): mean -24.0 1.2 std 7.0 4.6
+
+```

@@ -1,0 +1,36 @@
+OUTPUT of code run 18 of at most 150:
+```
+TARGET h=2, carton static (no contact, carton not moving): n=5411
+    milk_to_eef_pos    rms change 0.00343  rms error after advance 0.00008
+    milk_to_eef_quat   rms change 0.00335  rms error after advance 0.00044
+    milk_pos           rms change 0.00002  rms error after advance 0.00002
+    milk_quat          rms change 0.00026  rms error after advance 0.00026
+    eef_pos            rms change 0.00307  rms error after advance 0.00004
+    eef_quat           rms change 0.00332  rms error after advance 0.00005
+    eef_quat_site      rms change 0.14957  rms error after advance 0.01359
+TARGET h=2, carton held (grasp): n=1416
+    milk_to_eef_pos    rms change 0.00064  rms error after advance 0.00064
+    milk_to_eef_quat   rms change 0.02664  rms error after advance 0.02664
+    milk_pos           rms change 0.00539  rms error after advance 0.00030
+    milk_quat          rms change 0.00431  rms error after advance 0.00176
+    eef_pos            rms change 0.00526  rms error after advance 0.00002
+    eef_quat           rms change 0.00406  rms error after advance 0.00003
+    eef_quat_site      rms change 0.05330  rms error after advance 0.00003
+TRAIN h=2, carton static (no contact, carton not moving): n=11170
+    milk_to_eef_pos    rms change 0.00280  rms error after advance 0.00007
+    milk_to_eef_quat   rms change 0.01370  rms error after advance 0.00947
+    milk_pos           rms change 0.00002  rms error after advance 0.00002
+    milk_quat          rms change 0.00018  rms error after advance 0.00018
+    eef_pos            rms change 0.00247  rms error after advance 0.00004
+    eef_quat           rms change 0.00291  rms error after advance 0.00003
+    eef_quat_site      rms change 0.16635  rms error after advance 0.02839
+TRAIN h=2, carton held (grasp): n=1420
+    milk_to_eef_pos    rms change 0.00141  rms error after advance 0.00141
+    milk_to_eef_quat   rms change 0.02666  rms error after advance 0.02666
+    milk_pos           rms change 0.00960  rms error after advance 0.00045
+    milk_quat          rms change 0.00676  rms error after advance 0.00197
+    eef_pos            rms change 0.00941  rms error after advance 0.00005
+    eef_quat           rms change 0.00662  rms error after advance 0.00005
+    eef_quat_site      rms change 0.03810  rms error after advance 0.00005
+
+```

@@ -1,0 +1,23 @@
+OUTPUT of code run 13 of at most 150:
+```
+baseline discrepancy: arm 0.326  a7 0.467  a7 sign dis 0.233
+swap milk_to_eef_pos  arm 0.319  a7 0.453  a7 sign dis 0.233
+swap milk_to_eef_quat arm 0.325  a7 0.466  a7 sign dis 0.234
+swap milk_pos         arm 0.325  a7 0.465  a7 sign dis 0.233
+swap milk_quat        arm 0.325  a7 0.470  a7 sign dis 0.240
+swap joint_pos        arm 0.327  a7 0.464  a7 sign dis 0.232
+swap joint_pos_cos    arm 0.326  a7 0.467  a7 sign dis 0.236
+swap joint_pos_sin    arm 0.327  a7 0.466  a7 sign dis 0.233
+swap joint_vel        arm 0.222  a7 0.227  a7 sign dis 0.068
+swap joint_acc        arm 0.268  a7 0.479  a7 sign dis 0.256
+swap eef_pos          arm 0.326  a7 0.468  a7 sign dis 0.235
+swap eef_quat         arm 0.326  a7 0.470  a7 sign dis 0.240
+swap eef_quat_site    arm 0.325  a7 0.466  a7 sign dis 0.232
+swap gripper_qpos     arm 0.326  a7 0.515  a7 sign dis 0.292
+swap gripper_qvel     arm 0.294  a7 0.449  a7 sign dis 0.232
+swap vel+acc                                  arm 0.168  a7 0.154  a7 sign dis 0.047
+swap vel+acc+gripper_qvel                     arm 0.100  a7 0.119  a7 sign dis 0.037
+swap vel+acc+gripper_qvel+gripper_qpos        arm 0.093  a7 0.084  a7 sign dis 0.036
+swap all dynamic + gripper                    arm 0.055  a7 0.038  a7 sign dis 0.015
+
+```

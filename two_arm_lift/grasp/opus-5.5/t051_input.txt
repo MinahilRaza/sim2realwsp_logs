@@ -1,0 +1,15 @@
+OUTPUT of code run 49 of at most 150:
+```
+train  robot0: early: n=  0 succ=nan  good: n= 87 succ=0.89  late: n=  6 succ=1.00  none: n=  7 succ=0.29 | dt med -1.0, h med 0.4 mm
+train  robot1: early: n=  1 succ=0.00  good: n= 68 succ=0.90  late: n= 24 succ=0.88  none: n=  7 succ=0.43 | dt med 0.0, h med 1.5 mm
+target robot0: early: n=  1 succ=0.00  good: n=  9 succ=0.67  late: n=  9 succ=0.44  none: n=  1 succ=0.00 | dt med 8.0, h med 5.3 mm
+target robot1: early: n=  0 succ=nan  good: n= 16 succ=0.50  late: n=  3 succ=0.67  none: n=  1 succ=0.00 | dt med -1.0, h med 0.9 mm
+signed height -100.. -10 mm: n=  5 success 0.60
+signed height  -10..  -5 mm: n=  2 success 0.00
+signed height   -5..  -2 mm: n= 13 success 0.85
+signed height   -2..   2 mm: n=150 success 0.85
+signed height    2..   5 mm: n= 12 success 0.83
+signed height    5..  10 mm: n= 14 success 0.71
+signed height   10.. 100 mm: n= 28 success 0.82
+
+```

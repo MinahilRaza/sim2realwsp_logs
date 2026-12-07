@@ -1,0 +1,12 @@
+OUTPUT of code run 11 of at most 150:
+```
+Jz [-0.047 -0.552 -0.001  0.271  0.006  0.101  0.006] R2 0.989148933587403
+TRAIN hold: lift 0.0196 grip 0.557  frac grip<0 0.197
+TARGET hold: lift 0.0883 grip 0.485  frac grip<0 0.241
+target fingers -0.0035: lift 0.1051 grip 0.459 frac<0 0.248
+target fingers -0.0070: lift 0.1193 grip 0.427 frac<0 0.262
+target fingers -0.0105: lift 0.1313 grip 0.392 frac<0 0.277
+train fingers +0.0035: lift 0.0041 grip 0.581 frac<0 0.181
+train fingers +0.0070: lift -0.0125 grip 0.602 frac<0 0.164
+
+```

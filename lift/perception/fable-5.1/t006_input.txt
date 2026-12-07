@@ -1,0 +1,10 @@
+OUTPUT of code run 5 of at most 150:
+```
+train implied grasp term (should be 0 or 0.25): quantiles [-0.   -0.   -0.    0.    0.    0.25  0.25]
+   fraction within 0.005 of {0,0.25}: 1.0  median abs residual 0.0
+target implied grasp term (should be 0 or 0.25): quantiles [-0.1772 -0.0794 -0.0211  0.0061  0.0255  0.1696  0.3496]
+   fraction within 0.005 of {0,0.25}: 0.147  median abs residual 0.0231
+target-debiased implied grasp term (should be 0 or 0.25): quantiles [-0.091  -0.031  -0.0069  0.0013  0.0154  0.2372  0.3364]
+   fraction within 0.005 of {0,0.25}: 0.33  median abs residual 0.0102
+
+```

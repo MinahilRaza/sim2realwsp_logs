@@ -1,0 +1,24 @@
+OUTPUT of code run 73 of at most 150:
+```
+NEAR recorded side offset in these states: mean -0.002 | roll (z of closing axis) mean -0.16
+   h 0.070 open static     : side offset -> cmd side: -0.019: -39.3 -0.009: -27.5 +0.001: -14.2 +0.011:  -0.9 +0.021: +11.1 | zero at side +1.17 cm, slope 1.27/step
+   h 0.070 gap .07 closing : side offset -> cmd side: -0.019:  +3.9 -0.009: +11.5 +0.001: +19.1 +0.011: +26.8 +0.021: +34.2 | zero at side -2.46 cm, slope 0.76/step
+   h 0.070 gap .06 closing : side offset -> cmd side: -0.019:  +4.9 -0.009: +12.4 +0.001: +20.0 +0.011: +27.5 +0.021: +34.5 | zero at side -2.62 cm, slope 0.74/step
+   h 0.055 open static     : side offset -> cmd side: -0.019: -36.9 -0.009: -25.4 +0.001: -12.3 +0.011:  +0.6 +0.021: +12.0 | zero at side +1.06 cm, slope 1.24/step
+   h 0.055 gap .07 closing : side offset -> cmd side: -0.019:  +5.9 -0.009: +13.7 +0.001: +21.5 +0.011: +29.4 +0.021: +36.5 | zero at side -2.73 cm, slope 0.77/step
+   h 0.055 gap .06 closing : side offset -> cmd side: -0.019:  +7.2 -0.009: +14.6 +0.001: +22.3 +0.011: +29.8 +0.021: +36.7 | zero at side -2.93 cm, slope 0.74/step
+   h 0.045 open static     : side offset -> cmd side: -0.019: -34.6 -0.009: -23.3 +0.001: -10.6 +0.011:  +1.9 +0.021: +12.8 | zero at side +0.95 cm, slope 1.20/step
+   h 0.045 gap .07 closing : side offset -> cmd side: -0.019:  +7.4 -0.009: +15.3 +0.001: +23.3 +0.011: +31.2 +0.021: +37.9 | zero at side -2.93 cm, slope 0.77/step
+   h 0.045 gap .06 closing : side offset -> cmd side: -0.019:  +8.8 -0.009: +16.2 +0.001: +23.9 +0.011: +31.5 +0.021: +38.1 | zero at side -3.15 cm, slope 0.74/step
+FAR recorded side offset in these states: mean -0.016 | roll (z of closing axis) mean -0.33
+   h 0.070 open static     : side offset -> cmd side: -0.015: -15.7 -0.005:  -7.2 +0.005:  +1.5 +0.015:  +8.6 +0.025: +14.0 | zero at side +0.45 cm, slope 0.75/step
+   h 0.070 gap .07 closing : side offset -> cmd side: -0.015: +26.3 -0.005: +35.3 +0.005: +43.1 +0.015: +49.3 +0.025: +53.7 | zero at side -5.55 cm, slope 0.69/step
+   h 0.070 gap .06 closing : side offset -> cmd side: -0.015: +26.9 -0.005: +35.9 +0.005: +43.7 +0.015: +50.1 +0.025: +54.8 | zero at side -5.55 cm, slope 0.70/step
+   h 0.055 open static     : side offset -> cmd side: -0.015: -13.8 -0.005:  -5.9 +0.005:  +2.0 +0.015:  +8.1 +0.025: +12.7 | zero at side +0.40 cm, slope 0.67/step
+   h 0.055 gap .07 closing : side offset -> cmd side: -0.015: +26.3 -0.005: +35.2 +0.005: +42.5 +0.015: +48.3 +0.025: +52.4 | zero at side -5.77 cm, slope 0.65/step
+   h 0.055 gap .06 closing : side offset -> cmd side: -0.015: +27.4 -0.005: +36.1 +0.005: +43.5 +0.015: +49.4 +0.025: +53.7 | zero at side -5.88 cm, slope 0.66/step
+   h 0.045 open static     : side offset -> cmd side: -0.015: -12.3 -0.005:  -5.0 +0.005:  +2.2 +0.015:  +7.7 +0.025: +11.8 | zero at side +0.35 cm, slope 0.61/step
+   h 0.045 gap .07 closing : side offset -> cmd side: -0.015: +26.2 -0.005: +35.2 +0.005: +42.2 +0.015: +47.8 +0.025: +51.7 | zero at side -5.90 cm, slope 0.64/step
+   h 0.045 gap .06 closing : side offset -> cmd side: -0.015: +27.7 -0.005: +36.3 +0.005: +43.4 +0.015: +49.0 +0.025: +53.0 | zero at side -6.13 cm, slope 0.63/step
+
+```

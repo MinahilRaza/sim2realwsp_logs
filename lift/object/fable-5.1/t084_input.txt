@@ -1,0 +1,10 @@
+OUTPUT of code run 83 of at most 150:
+```
+train  orig       : hover a7<0 frac mean 0.181 max 0.454 | runs: n=6900 mean 1.00 p95 1 max 2 | eps with max run>=5: 0/96 >=7: 0
+train  F recorded : hover a7<0 frac mean 0.248 max 0.473 | runs: n=9358 mean 1.01 p95 1 max 3 | eps with max run>=5: 0/96 >=7: 0
+train  F +1cm     : hover a7<0 frac mean 0.231 max 0.472 | runs: n=8745 mean 1.01 p95 1 max 3 | eps with max run>=5: 0/96 >=7: 0
+target orig       : hover a7<0 frac mean 0.236 max 0.316 | runs: n=1219 mean 1.01 p95 1 max 5 | eps with max run>=5: 1/15 >=7: 0
+target F recorded : hover a7<0 frac mean 0.296 max 0.353 | runs: n=1531 mean 1.01 p95 1 max 6 | eps with max run>=5: 2/15 >=7: 0
+target F +1cm     : hover a7<0 frac mean 0.274 max 0.350 | runs: n=1415 mean 1.01 p95 1 max 6 | eps with max run>=5: 2/15 >=7: 0
+
+```

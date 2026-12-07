@@ -1,0 +1,21 @@
+OUTPUT of code run 87 of at most 150:
+```
+TRAIN approach      : n=13037 mean|da|=0.287 sat frac=0.62 frac changed>0.02=0.94 opposing-v among changed=0.51 corr(da,v)=-0.100
+TRAIN grasp/lift    : n= 4643 mean|da|=0.273 sat frac=0.66 frac changed>0.02=0.93 opposing-v among changed=0.45 corr(da,v)=+0.032
+TRAIN carry         : n=  462 mean|da|=0.252 sat frac=0.68 frac changed>0.02=0.93 opposing-v among changed=0.43 corr(da,v)=+0.065
+TRAIN place/backoff : n=31858 mean|da|=0.116 sat frac=0.50 frac changed>0.02=0.85 opposing-v among changed=0.64 corr(da,v)=-0.444
+TARGET approach      : n= 5560 mean|da|=0.253 sat frac=0.59 frac changed>0.02=0.93 opposing-v among changed=0.50 corr(da,v)=-0.022
+TARGET grasp/lift    : n= 1396 mean|da|=0.299 sat frac=0.62 frac changed>0.02=0.95 opposing-v among changed=0.45 corr(da,v)=-0.030
+TARGET carry         : n=   71 mean|da|=0.206 sat frac=0.67 frac changed>0.02=0.95 opposing-v among changed=0.42 corr(da,v)=+0.155
+TARGET place/backoff : n= 2973 mean|da|=0.122 sat frac=0.37 frac changed>0.02=0.85 opposing-v among changed=0.59 corr(da,v)=-0.264
+
+own-velocity sensitivity d a_j / d v_j(norm) on approach states (median over states, unsaturated only):
+  j0: -0.284  (n uns 1657)
+  j1: +0.426  (n uns 496)
+  j2: -0.095  (n uns 2062)
+  j3: +0.074  (n uns 876)
+  j4: -0.233  (n uns 1344)
+  j5: +0.048  (n uns 930)
+  j6: +0.162  (n uns 258)
+
+```

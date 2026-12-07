@@ -1,0 +1,37 @@
+OUTPUT of code run 25 of at most 150:
+```
+units for compression: [ 84 197] | proxy corr with base command: train 0.976 | calibration proxy = 0.978*raw -0.273 | ramp centres 1.47, 2.72 width 0.519 amplitude 1.091 | max |proxy weight| 0.120, weight on velocity units [0. 0. 0. 0. 0. 0. 0.]
+train : base raw bin | n | static joint-1 command median (10-90%) | intended | steady speed median (10-90%)
+   [-3.0,-1.00) |  2506 | -1.12 (-1.77..-0.90) | -1.12 | -0.174 (-0.274..-0.140)
+   [-1.0,0.50) | 40144 | -0.09 (-0.50..0.20) | -0.09 | -0.014 (-0.077..0.031)
+   [ 0.5,0.80) |  1885 | 0.50 (0.42..0.61) | 0.53 | 0.078 (0.066..0.095)
+   [ 0.8,1.15) |  1190 | 0.75 (0.66..0.88) | 0.82 | 0.116 (0.102..0.136)
+   [ 1.1,1.50) |   816 | 0.98 (0.84..1.09) | 0.98 | 0.152 (0.131..0.170)
+   [ 1.5,2.50) |  1384 | 1.07 (0.81..1.26) | 0.98 | 0.165 (0.125..0.195)
+   [ 2.5,3.50) |  1617 | 0.99 (0.74..1.32) | 0.98 | 0.153 (0.116..0.205)
+   [ 3.5,4.50) |   458 | 1.22 (1.02..1.38) | 0.98 | 0.189 (0.159..0.214)
+target : base raw bin | n | static joint-1 command median (10-90%) | intended | steady speed median (10-90%)
+   [-3.0,-1.00) |   743 | -1.16 (-1.81..-0.90) | -1.16 | -0.180 (-0.279..-0.140)
+   [-1.0,0.50) |  6372 | -0.09 (-0.60..0.28) | -0.08 | -0.013 (-0.094..0.043)
+   [ 0.5,0.80) |  1152 | 0.51 (0.44..0.62) | 0.52 | 0.078 (0.068..0.096)
+   [ 0.8,1.15) |   664 | 0.76 (0.67..0.87) | 0.81 | 0.119 (0.104..0.135)
+   [ 1.1,1.50) |   319 | 0.97 (0.83..1.10) | 0.98 | 0.151 (0.129..0.170)
+   [ 1.5,2.50) |   453 | 1.03 (0.83..1.24) | 0.98 | 0.160 (0.129..0.193)
+   [ 2.5,3.50) |   293 | 1.12 (0.88..1.31) | 0.98 | 0.174 (0.136..0.204)
+train: rms change of executed action vs first version, outputs other than joint 1: 0.0218 | vs original network, all outputs except robot0 arm: 0.0562
+target: rms change of executed action vs first version, outputs other than joint 1: 0.0249 | vs original network, all outputs except robot0 arm: 0.0700
+joint 1 pace with compression: reach 0-25 1.03 | approach 25-40 1.05 | lift 40-80 1.09 | hold 150+ 0.84
+first version (network)                  train: unsat rms 0.0072 sat rms 0.0162 sat overspeed +0.0107 | target: unsat rms 0.0094 sat rms 0.0188 sat overspeed +0.0094
+second version (network)                 train: unsat rms 0.0077 sat rms 0.0145 sat overspeed +0.0092 | target: unsat rms 0.0097 sat rms 0.0159 sat overspeed +0.0071
+joint 1 only, no edit         train states: unsat rms 0.0090, sat rms 0.0365, sat overspeed +0.0347 | target states: unsat rms 0.0171, sat rms 0.0497, sat overspeed +0.0453
+joint 1 only, first version   train states: unsat rms 0.0059, sat rms 0.0322, sat overspeed +0.0264 | target states: unsat rms 0.0088, sat rms 0.0369, sat overspeed +0.0249
+joint 1 only, second version  train states: unsat rms 0.0067, sat rms 0.0201, sat overspeed +0.0086 | target states: unsat rms 0.0096, sat rms 0.0216, sat overspeed +0.0049
+gap bin | n | v1 | cmd unedited, first, second version (median) | predicted next v1: unedited, first, second
+[-7.0,-4.0) | 132 | 0.287 | 1.00 1.00 0.30 | 0.284 0.284 0.209
+[-4.0,-3.0) |  50 | 0.292 | 1.00 1.00 0.30 | 0.287 0.287 0.213
+[-3.0,-2.0) |  95 | 0.193 | 1.00 0.93 0.31 | 0.224 0.190 0.172
+[-2.0,-1.0) |  98 | 0.066 | 1.00 0.79 0.30 | 0.129 0.116 0.098
+[-1.0, 0.0) |  49 | 0.251 | 1.00 0.72 0.32 | 0.261 0.203 0.188
+[ 0.0, 1.0) |  70 | 0.148 | 0.93 0.30 0.19 | 0.180 0.144 0.134
+
+```

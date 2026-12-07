@@ -1,0 +1,52 @@
+OUTPUT of code run 2 of at most 150:
+```
+    seed    trS    trR  reach0  reach1  grasp0  grasp1  lift  success  |    tgS    tgR  reach0  reach1  grasp0  grasp1  lift  success
+0      0   True  432.3      19      -1      47      36    60      117  |   True  424.2      19      -1      48      30    61      127
+1      1   True  411.6      31      -1      70      37    81      136  |   True  417.9      31      -1      52      36    76      134
+2      2   True  430.2      -1      40      34      42    50       91  |   True  442.3      -1      38      34      38    45       83
+3      3   True  452.2      19      24      41      43    48       71  |   True  449.2      19      24      43      43    51       72
+4      4   True  414.3      42      -1      69      46    83      135  |   True  417.7      44      -1      63      47    77      125
+5      5   True  404.0      24      21     110      40   118      141  |  False   76.6      24      21      -1      40    -1       -1
+6      6   True  424.3      21      -1      51      40    71      128  |   True  425.3      20      -1      52      41    66      127
+7      7   True  446.3      15      21      49      50    46       70  |  False   60.0      15      22      -1      46   280       -1
+8      8   True  447.6      37      21      33      50    46       77  |   True  438.3      13      23      33      46    47       83
+9      9   True  444.3      18      21      40      41    47       71  |   True  449.9      19      22      43      36    46       66
+10    10   True  444.4      21      25      41      41    49       70  |   True  441.4      21      25      40      43    49       71
+11    11  False  322.6      20      35      34      41    45       82  |  False   93.1      19      72      -1      34    48       83
+12    12   True  415.4      26      -1      53      41    65      121  |  False  113.5      26      -1      57      45    69       -1
+13    13   True  446.7      21      27      45      52    51       73  |   True  438.2      22      28      45      77    52       75
+14    28   True  163.4      26      -1      59     362   379      456  |  False  113.9      25     355      80     382   407       -1
+15    30  False  336.9      28      -1      52      40    63      124  |  False  294.3      27     449      55      42    67      122
+16    33  False  122.4      13      19      -1      95    -1       -1  |  False   90.1      14      19     146      -1   225       -1
+17    36  False  248.0     273      30      36      40    47       84  |  False  173.6      36      38      32      39    47       89
+18    37   True  448.2      20      16      38      37    47       69  |  False  132.1      19      17      -1      42    -1       -1
+19    43   True  446.3      25      25      56      33    49       71  |  False  124.3      24      27      -1      41    -1       -1
+max abs diff obs at step 0 per field:
+pot_pos 0.01612
+pot_quat 0.0
+handle0_xpos 0.01612
+handle1_xpos 0.01612
+gripper0_to_handle0 0.01612
+gripper1_to_handle1 0.01612
+robot0_joint_pos 0.0
+robot0_joint_pos_cos 0.0
+robot0_joint_pos_sin 0.0
+robot0_joint_vel 0.0
+robot0_joint_acc 0.0
+robot0_eef_pos 0.0
+robot0_eef_quat 0.0
+robot0_eef_quat_site 0.0
+robot0_gripper_qpos 0.0
+robot0_gripper_qvel 0.0
+robot1_joint_pos 0.0
+robot1_joint_pos_cos 0.0
+robot1_joint_pos_sin 0.0
+robot1_joint_vel 0.0
+robot1_joint_acc 0.0
+robot1_eef_pos 0.0
+robot1_eef_quat 0.0
+robot1_eef_quat_site 0.0
+robot1_gripper_qpos 0.0
+robot1_gripper_qvel 0.0
+
+```

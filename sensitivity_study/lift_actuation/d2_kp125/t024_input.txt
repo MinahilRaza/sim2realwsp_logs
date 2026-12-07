@@ -1,0 +1,22 @@
+OUTPUT of code run 22 of at most 150:
+```
+W0 saved W0: 3072 entries differ from the original
+b0 saved b0: 256 entries differ from the original
+W2 saved W2: 1792 entries differ from the original
+b2 saved b2: 7 entries differ from the original
+['W0', 'W2', 'b0', 'b2'] W1,b1 unchanged True
+saved == M1 max diff 0.0
+train episodes (target dynamics d2) reach n episodes 100 orig median 1.153 max 1.219 frac<1 0.00 | M1 median 0.799 max 0.857 frac<1 1.00
+train episodes (target dynamics d2) pregrasp n episodes 100 orig median 1.218 max 1.315 frac<1 0.00 | M1 median 0.863 max 0.950 frac<1 1.00
+train episodes (target dynamics d2) hold n episodes 97 orig median 1.390 max 1.481 frac<1 0.00 | M1 median 0.970 max 1.048 frac<1 0.88
+target episodes reach n episodes 20 orig median 1.015 max 1.084 frac<1 0.40 | M1 median 0.749 max 0.783 frac<1 1.00
+target episodes pregrasp n episodes 20 orig median 1.049 max 1.185 frac<1 0.10 | M1 median 0.879 max 0.949 frac<1 1.00
+target episodes hold n episodes 14 orig median 1.016 max 1.090 frac<1 0.43 | M1 median 0.958 max 0.966 frac<1 1.00
+train action change early rms [0.2149 0.     0.1905 0.1807 0.2159 0.403  0.1906 0.161 ] | mean [-0.0659  0.      0.0013  0.1022  0.1589 -0.3583 -0.0034 -0.1074]
+train action change reach rms [0.0907 0.     0.0957 0.051  0.0642 0.1234 0.0492 0.0582] | mean [-0.056   0.     -0.0032 -0.0255  0.0133 -0.0471 -0.0246 -0.0173]
+train action change pre rms [0.1997 0.0324 0.3029 0.0665 0.1491 0.2374 0.0889 0.1289] | mean [-0.0357 -0.0041  0.0051 -0.0247  0.0072 -0.018   0.0266 -0.0176]
+train action change grasp rms [0.2521 0.1954 0.3981 0.2892 0.2744 0.3953 0.2817 0.3212] | mean [-0.0083  0.022   0.0264 -0.1198  0.0155 -0.148   0.0838 -0.0146]
+train action change hold rms [0.3194 0.2502 0.5737 0.4474 0.3516 0.342  0.3575 0.391 ] | mean [-0.0234  0.0422  0.0012  0.001  -0.0243 -0.0265  0.0061  0.1554]
+620
+
+```

@@ -1,0 +1,20 @@
+OUTPUT of code run 66 of at most 150:
+```
+TRAIN near(d<3cm,turning) grip in [0.0,0.02): n=  647  dgrip|a7>0: -0.131 mm  dgrip|a7<0: +0.702 mm  (n+ 522, n- 125)
+TRAIN near(d<3cm,turning) grip in [0.02,0.035): n= 7162  dgrip|a7>0: -0.178 mm  dgrip|a7<0: -0.050 mm  (n+ 4005, n- 3157)
+TRAIN near(d<3cm,turning) grip in [0.035,0.05): n= 2714  dgrip|a7>0: -0.136 mm  dgrip|a7<0: -0.009 mm  (n+ 1457, n- 1257)
+TARGET near(d<4.5cm,turning) grip in [0.0,0.02): n= 2078  dgrip|a7>0: -0.375 mm  dgrip|a7<0: +0.284 mm  (n+ 1113, n- 965)
+TARGET near(d<4.5cm,turning) grip in [0.02,0.035): n= 1542  dgrip|a7>0: -0.646 mm  dgrip|a7<0: +0.206 mm  (n+ 849, n- 693)
+TARGET near(d<4.5cm,turning) grip in [0.035,0.05): n=  112  dgrip|a7>0: -0.591 mm  dgrip|a7<0: +0.125 mm  (n+ 61, n- 51)
+train turn-phase grip qpos percentiles 5/25/50/75/95: [0.027 0.031 0.034 0.036 0.04 ]
+<cell-66>:12: RuntimeWarning: Mean of empty slice
+  print('fraction of train turn steps with grip<0.03: %.2f ; episodes with mean turn grip<0.03: %s'%((g<0.03).mean(), [e for e in range(100) if Otr[e][mtr[e]][:,60].mean()<0.03]))
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+fraction of train turn steps with grip<0.03: 0.18 ; episodes with mean turn grip<0.03: [0, 57, 59, 64]
+train ep0 turn: t [ 76  84  92 100 108 116 124 132 140 148] 
+ grip [0.036 0.035 0.034 0.032 0.03  0.028 0.026 0.023 0.022 0.021] 
+ a7   [ 0.05 -0.87 -0.35 -0.4   1.   -0.19  0.24  0.2   0.2   0.21] 
+ dy [-0.009 -0.009 -0.008 -0.007 -0.006 -0.006 -0.005 -0.004 -0.003 -0.002]  dz [ 0.006  0.007  0.003  0.    -0.002 -0.004 -0.005 -0.005 -0.006 -0.006]
+
+```

@@ -1,0 +1,61 @@
+OUTPUT of code run 11 of at most 150:
+```
+train steps: reach 0, on-table-after-contact 11784, transition 686, carry 37530
+target steps: reach 0, on-table-after-contact 2617, transition 247, carry 7136
+<cell-11>:31: RuntimeWarning: Mean of empty slice
+  rows.append(dict(u=u, carry_tr=c_tr.mean(), carry_tg=c_tg.mean(), reach_tr=r_tr.mean(), reach_tg=r_tg.mean(), table_tr=t_tr.mean(), table_tg=t_tg.mean(),
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:178: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:211: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+<cell-11>:35: RuntimeWarning: Mean of empty slice
+  frac_reach=(sgn * np.concatenate([r_tr, r_tg]) > -0.5).mean(), frac_table=(sgn * np.concatenate([t_tr, t_tg]) > -0.5).mean()))
+
+Layer-1 (h1) units best separating CARRY from reach and on-table (score = min frac carry-side - max frac wrong-side):
+ u  carry_tr  carry_tg  reach_tr  reach_tg  table_tr  table_tg  carry_sd_tr  carry_sd_tg  reach_sd  table_sd_tr  table_sd_tg  frac_carry_tr  frac_carry_tg  frac_reach  frac_table  score
+ 0    -0.197    -0.336       NaN       NaN     0.026    -0.084        0.570        0.552       NaN        0.793        0.798          0.397          0.495         NaN       0.605    NaN
+ 1    -0.155    -0.248       NaN       NaN    -0.147    -0.202        0.794        0.790       NaN        0.650        0.696          0.487          0.541         NaN       0.762    NaN
+ 2     0.458     0.412       NaN       NaN     0.637     0.586        0.656        0.643       NaN        0.557        0.542          0.640          0.607         NaN       0.925    NaN
+ 3    -0.243    -0.056       NaN       NaN    -0.151    -0.235        0.592        0.576       NaN        0.547        0.577          0.416          0.274         NaN       0.838    NaN
+ 4     0.055    -0.226       NaN       NaN    -0.634    -0.579        0.803        0.791       NaN        0.667        0.679          0.426          0.286         NaN       0.218    NaN
+ 5     0.182    -0.093       NaN       NaN    -0.402    -0.543        0.615        0.599       NaN        0.758        0.644          0.399          0.221         NaN       0.344    NaN
+ 6    -0.273    -0.180       NaN       NaN     0.603     0.566        0.685        0.672       NaN        0.677        0.639          0.507          0.439         NaN       0.232    NaN
+ 7    -0.199    -0.001       NaN       NaN     0.391     0.422        0.585        0.618       NaN        0.640        0.594          0.392          0.298         NaN       0.409    NaN
+ 8     0.262    -0.282       NaN       NaN     0.078     0.006        0.667        0.688       NaN        0.800        0.812          0.483          0.212         NaN       0.639    NaN
+ 9    -0.047    -0.015       NaN       NaN     0.117     0.055        0.658        0.693       NaN        0.486        0.559          0.350          0.370         NaN       0.740    NaN
+10    -0.004    -0.074       NaN       NaN     0.404     0.264        0.876        0.853       NaN        0.601        0.641          0.442          0.470         NaN       0.446    NaN
+11     0.384     0.094       NaN       NaN    -0.424    -0.382        0.625        0.736       NaN        0.656        0.686          0.587          0.429         NaN       0.367    NaN
+12     0.223    -0.150       NaN       NaN     0.368     0.443        0.789        0.798       NaN        0.704        0.643          0.520          0.323         NaN       0.810    NaN
+13     0.848     0.791       NaN       NaN    -0.646    -0.696        0.232        0.251       NaN        0.687        0.602          0.914          0.866         NaN       0.188    NaN
+14    -0.210    -0.036       NaN       NaN     0.620     0.594        0.831        0.858       NaN        0.648        0.677          0.537          0.456         NaN       0.202    NaN
+<cell-11>:31: RuntimeWarning: Mean of empty slice
+  rows.append(dict(u=u, carry_tr=c_tr.mean(), carry_tg=c_tg.mean(), reach_tr=r_tr.mean(), reach_tg=r_tg.mean(), table_tr=t_tr.mean(), table_tg=t_tg.mean(),
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:178: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:211: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+<cell-11>:35: RuntimeWarning: Mean of empty slice
+  frac_reach=(sgn * np.concatenate([r_tr, r_tg]) > -0.5).mean(), frac_table=(sgn * np.concatenate([t_tr, t_tg]) > -0.5).mean()))
+
+Layer-0 (h0) units:
+ u  carry_tr  carry_tg  reach_tr  reach_tg  table_tr  table_tg  carry_sd_tr  carry_sd_tg  reach_sd  table_sd_tr  table_sd_tg  frac_carry_tr  frac_carry_tg  frac_reach  frac_table  score
+ 0     0.054    -0.124       NaN       NaN    -0.031    -0.114        0.538        0.516       NaN        0.450        0.444          0.252          0.128         NaN       0.855    NaN
+ 1    -0.016    -0.066       NaN       NaN     0.046     0.039        0.393        0.356       NaN        0.396        0.439          0.169          0.158         NaN       0.875    NaN
+ 2     0.191    -0.028       NaN       NaN    -0.605    -0.601        0.542        0.517       NaN        0.556        0.568          0.332          0.182         NaN       0.204    NaN
+ 3     0.020     0.322       NaN       NaN    -0.517    -0.553        0.439        0.388       NaN        0.592        0.546          0.180          0.381         NaN       0.360    NaN
+ 4     0.552     0.502       NaN       NaN    -0.496    -0.484        0.259        0.285       NaN        0.541        0.461          0.637          0.621         NaN       0.327    NaN
+ 5     0.585     0.328       NaN       NaN    -0.201    -0.205        0.306        0.401       NaN        0.519        0.511          0.689          0.423         NaN       0.678    NaN
+ 6    -0.190     0.315       NaN       NaN     0.105     0.192        0.465        0.439       NaN        0.591        0.577          0.321          0.050         NaN       0.650    NaN
+ 7    -0.143    -0.226       NaN       NaN    -0.334    -0.312        0.468        0.451       NaN        0.513        0.493          0.307          0.345         NaN       0.892    NaN
+ 8    -0.020    -0.003       NaN       NaN    -0.122    -0.207        0.320        0.305       NaN        0.460        0.504          0.071          0.069         NaN       0.895    NaN
+ 9    -0.178    -0.049       NaN       NaN     0.396     0.327        0.419        0.436       NaN        0.444        0.439          0.270          0.191         NaN       0.477    NaN
+
+```

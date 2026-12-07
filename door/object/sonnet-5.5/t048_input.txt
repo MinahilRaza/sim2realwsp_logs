@@ -1,0 +1,60 @@
+OUTPUT of code run 28 of at most 150:
+```
+--- ep 0, t0=19
+18 hinge TR/TG 0.0 0.0 | door_pos TR [-0.1901  -0.33955  1.1    ] TG [-0.1901  -0.33955  1.1    ] | hq TR/TG -0.00091 -0.00091 | d2e TR [-0.08  -0.211  0.047] | eef [-0.111 -0.129  1.053]
+19 hinge TR/TG -0.001488 0.0 | door_pos TR [-0.19013 -0.33992  1.1    ] TG [-0.1901  -0.33955  1.1    ] | hq TR/TG -0.01016 -0.00096 | d2e TR [-0.079 -0.206  0.044] | eef [-0.111 -0.134  1.056]
+20 hinge TR/TG -0.000778 0.0 | door_pos TR [-0.19012 -0.33975  1.1    ] TG [-0.1901  -0.33955  1.1    ] | hq TR/TG -0.02703 -0.00101 | d2e TR [-0.08  -0.207  0.042] | eef [-0.11  -0.133  1.058]
+21 hinge TR/TG -0.000559 0.0 | door_pos TR [-0.19011 -0.33969  1.1    ] TG [-0.1901  -0.33955  1.1    ] | hq TR/TG -0.0417 -0.00105 | d2e TR [-0.08  -0.207  0.039] | eef [-0.11  -0.133  1.061]
+22 hinge TR/TG -0.000529 0.0 | door_pos TR [-0.19011 -0.33968  1.1    ] TG [-0.1901  -0.33955  1.1    ] | hq TR/TG -0.05461 -0.0011 | d2e TR [-0.08  -0.207  0.037] | eef [-0.11  -0.133  1.063]
+23 hinge TR/TG -0.000333 0.0 | door_pos TR [-0.19011 -0.33963  1.1    ] TG [-0.1901  -0.33955  1.1    ] | hq TR/TG -0.06246 -0.00115 | d2e TR [-0.08  -0.207  0.035] | eef [-0.11  -0.133  1.065]
+24 hinge TR/TG -0.000505 0.0 | door_pos TR [-0.19011 -0.33968  1.1    ] TG [-0.1901  -0.33955  1.1    ] | hq TR/TG -0.06468 -0.0012 | d2e TR [-0.079 -0.206  0.034] | eef [-0.111 -0.134  1.066]
+25 hinge TR/TG -0.000324 0.0 | door_pos TR [-0.19011 -0.33963  1.1    ] TG [-0.1901  -0.33955  1.1    ] | hq TR/TG -0.06257 -0.00125 | d2e TR [-0.077 -0.205  0.032] | eef [-0.113 -0.134  1.068]
+--- ep 7, t0=17
+16 hinge TR/TG 0.0 0.0 | door_pos TR [-0.1911  -0.33796  1.1    ] TG [-0.1911  -0.33796  1.1    ] | hq TR/TG -0.00081 -0.00081 | d2e TR [-0.082 -0.206  0.041] | eef [-0.109 -0.132  1.059]
+17 hinge TR/TG -0.000955 0.0 | door_pos TR [-0.19112 -0.33818  1.1    ] TG [-0.1911  -0.33796  1.1    ] | hq TR/TG 0.00057 -0.00086 | d2e TR [-0.08  -0.2    0.038] | eef [-0.111 -0.138  1.062]
+18 hinge TR/TG -0.00053 0.0 | door_pos TR [-0.19111 -0.3381   1.1    ] TG [-0.1911  -0.33796  1.1    ] | hq TR/TG 0.00571 -0.00091 | d2e TR [-0.079 -0.196  0.035] | eef [-0.112 -0.142  1.065]
+19 hinge TR/TG 5.2e-05 0.0 | door_pos TR [-0.1911  -0.33795  1.1    ] TG [-0.1911  -0.33796  1.1    ] | hq TR/TG 0.00738 -0.00096 | d2e TR [-0.078 -0.192  0.032] | eef [-0.113 -0.146  1.068]
+20 hinge TR/TG 0.000621 0.0 | door_pos TR [-0.19108 -0.33781  1.1    ] TG [-0.1911  -0.33796  1.1    ] | hq TR/TG 0.00731 -0.00101 | d2e TR [-0.076 -0.186  0.03 ] | eef [-0.115 -0.151  1.07 ]
+21 hinge TR/TG 0.001178 0.0 | door_pos TR [-0.19106 -0.33767  1.1    ] TG [-0.1911  -0.33796  1.1    ] | hq TR/TG 0.00724 -0.00105 | d2e TR [-0.074 -0.181  0.027] | eef [-0.117 -0.157  1.073]
+22 hinge TR/TG 0.001724 0.0 | door_pos TR [-0.19104 -0.33753  1.1    ] TG [-0.1911  -0.33796  1.1    ] | hq TR/TG 0.00717 -0.0011 | d2e TR [-0.072 -0.176  0.025] | eef [-0.119 -0.162  1.075]
+23 hinge TR/TG 0.002257 0.0 | door_pos TR [-0.19103 -0.33739  1.1    ] TG [-0.1911  -0.33796  1.1    ] | hq TR/TG 0.00709 -0.00115 | d2e TR [-0.069 -0.17   0.023] | eef [-0.122 -0.167  1.077]
+--- ep 1, t0=61
+60 hinge TR/TG 0.000283 0.000283 | door_pos TR [-0.20446 -0.35635  1.1    ] TG [-0.20446 -0.35635  1.1    ] | hq TR/TG -0.00286 -0.00286 | d2e TR [-0.06  -0.106  0.03 ] | eef [-0.145 -0.25   1.07 ]
+61 hinge TR/TG 0.0004 0.000441 | door_pos TR [-0.20446 -0.35632  1.1    ] TG [-0.20446 -0.35631  1.1    ] | hq TR/TG -0.00153 -0.0029 | d2e TR [-0.063 -0.107  0.031] | eef [-0.142 -0.249  1.069]
+62 hinge TR/TG 0.000171 0.000596 | door_pos TR [-0.20446 -0.35638  1.1    ] TG [-0.20446 -0.35627  1.1    ] | hq TR/TG 0.00456 -0.00295 | d2e TR [-0.066 -0.108  0.032] | eef [-0.139 -0.249  1.068]
+63 hinge TR/TG 0.000119 0.000747 | door_pos TR [-0.20446 -0.35641  1.1    ] TG [-0.20446 -0.35624  1.1    ] | hq TR/TG 0.00893 -0.00299 | d2e TR [-0.069 -0.108  0.032] | eef [-0.136 -0.248  1.068]
+64 hinge TR/TG 0.003218 0.000898 | door_pos TR [-0.20446 -0.35564  1.1    ] TG [-0.20446 -0.3562   1.1    ] | hq TR/TG 0.01912 -0.00113 | d2e TR [-0.07  -0.108  0.034] | eef [-0.134 -0.248  1.066]
+65 hinge TR/TG 0.006047 0.001083 | door_pos TR [-0.20446 -0.3549   1.1    ] TG [-0.20446 -0.35615  1.1    ] | hq TR/TG 0.03627 0.00686 | d2e TR [-0.071 -0.108  0.036] | eef [-0.134 -0.247  1.064]
+66 hinge TR/TG 0.007597 0.001072 | door_pos TR [-0.20446 -0.3545   1.1    ] TG [-0.20446 -0.35615  1.1    ] | hq TR/TG 0.04874 0.01514 | d2e TR [-0.072 -0.107  0.038] | eef [-0.133 -0.248  1.062]
+67 hinge TR/TG 0.007663 0.001102 | door_pos TR [-0.20446 -0.35447  1.1    ] TG [-0.20446 -0.35614  1.1    ] | hq TR/TG 0.06142 0.02682 | d2e TR [-0.073 -0.107  0.039] | eef [-0.131 -0.248  1.061]
+--- ep 12, t0=48
+47 hinge TR/TG 5e-06 5e-06 | door_pos TR [-0.1911  -0.33656  1.1    ] TG [-0.1911  -0.33656  1.1    ] | hq TR/TG -0.00228 -0.00228 | d2e TR [-0.047 -0.109  0.035] | eef [-0.145 -0.227  1.065]
+48 hinge TR/TG -0.000478 -0.000468 | door_pos TR [-0.19112 -0.33667  1.1    ] TG [-0.19112 -0.33666  1.1    ] | hq TR/TG 0.0006 -0.00233 | d2e TR [-0.049 -0.109  0.036] | eef [-0.142 -0.228  1.064]
+49 hinge TR/TG -0.000445 -0.000273 | door_pos TR [-0.19112 -0.33667  1.1    ] TG [-0.19111 -0.33663  1.1    ] | hq TR/TG 0.01098 -0.00237 | d2e TR [-0.049 -0.109  0.038] | eef [-0.142 -0.228  1.062]
+50 hinge TR/TG -0.000479 -0.000214 | door_pos TR [-0.19112 -0.33668  1.1    ] TG [-0.19111 -0.33661  1.1    ] | hq TR/TG 0.01832 -0.00242 | d2e TR [-0.049 -0.11   0.039] | eef [-0.142 -0.227  1.061]
+51 hinge TR/TG -0.00045 -0.000274 | door_pos TR [-0.19112 -0.33667  1.1    ] TG [-0.19111 -0.33663  1.1    ] | hq TR/TG 0.02803 -0.00246 | d2e TR [-0.049 -0.109  0.04 ] | eef [-0.142 -0.227  1.06 ]
+52 hinge TR/TG -0.000483 -0.000101 | door_pos TR [-0.19112 -0.33668  1.1    ] TG [-0.1911  -0.33659  1.1    ] | hq TR/TG 0.03848 0.00203 | d2e TR [-0.049 -0.109  0.042] | eef [-0.142 -0.227  1.058]
+53 hinge TR/TG -0.000292 -0.000206 | door_pos TR [-0.19111 -0.33664  1.1    ] TG [-0.19111 -0.33661  1.1    ] | hq TR/TG 0.04655 0.00921 | d2e TR [-0.05  -0.109  0.043] | eef [-0.141 -0.228  1.057]
+54 hinge TR/TG -0.000592 -0.000129 | door_pos TR [-0.19113 -0.33671  1.1    ] TG [-0.1911  -0.33659  1.1    ] | hq TR/TG 0.05093 0.01593 | d2e TR [-0.051 -0.108  0.044] | eef [-0.14  -0.229  1.056]
+0 first hinge diff>1e-5: 19  first hq diff>1e-4: 19  first door_pos diff>1e-5: 19  max door_pos diff at 5 steps pre-contact 0.0
+1 first hinge diff>1e-5: 61  first hq diff>1e-4: 61  first door_pos diff>1e-5: 62  max door_pos diff at 5 steps pre-contact 0.0
+2 first hinge diff>1e-5: 43  first hq diff>1e-4: 43  first door_pos diff>1e-5: 43  max door_pos diff at 5 steps pre-contact 0.0
+3 first hinge diff>1e-5: 24  first hq diff>1e-4: 24  first door_pos diff>1e-5: 24  max door_pos diff at 5 steps pre-contact 0.0
+4 first hinge diff>1e-5: 51  first hq diff>1e-4: 51  first door_pos diff>1e-5: 51  max door_pos diff at 5 steps pre-contact 0.0
+5 first hinge diff>1e-5: 18  first hq diff>1e-4: 18  first door_pos diff>1e-5: 18  max door_pos diff at 5 steps pre-contact 0.0
+6 first hinge diff>1e-5: 35  first hq diff>1e-4: 35  first door_pos diff>1e-5: 35  max door_pos diff at 5 steps pre-contact 0.0
+7 first hinge diff>1e-5: 17  first hq diff>1e-4: 17  first door_pos diff>1e-5: 17  max door_pos diff at 5 steps pre-contact 0.0
+8 first hinge diff>1e-5: 19  first hq diff>1e-4: 19  first door_pos diff>1e-5: 19  max door_pos diff at 5 steps pre-contact 0.0
+9 first hinge diff>1e-5: 30  first hq diff>1e-4: 30  first door_pos diff>1e-5: 30  max door_pos diff at 5 steps pre-contact 0.0
+10 first hinge diff>1e-5: 43  first hq diff>1e-4: 43  first door_pos diff>1e-5: 43  max door_pos diff at 5 steps pre-contact 0.0
+11 first hinge diff>1e-5: 34  first hq diff>1e-4: 34  first door_pos diff>1e-5: 34  max door_pos diff at 5 steps pre-contact 0.0
+12 first hinge diff>1e-5: 49  first hq diff>1e-4: 48  first door_pos diff>1e-5: 49  max door_pos diff at 5 steps pre-contact 0.0
+13 first hinge diff>1e-5: 44  first hq diff>1e-4: 44  first door_pos diff>1e-5: 44  max door_pos diff at 5 steps pre-contact 0.0
+14 first hinge diff>1e-5: 48  first hq diff>1e-4: 48  first door_pos diff>1e-5: 48  max door_pos diff at 5 steps pre-contact 0.0
+15 first hinge diff>1e-5: 44  first hq diff>1e-4: 44  first door_pos diff>1e-5: 46  max door_pos diff at 5 steps pre-contact 0.0
+16 first hinge diff>1e-5: 37  first hq diff>1e-4: 37  first door_pos diff>1e-5: 37  max door_pos diff at 5 steps pre-contact 0.0
+17 first hinge diff>1e-5: 20  first hq diff>1e-4: 20  first door_pos diff>1e-5: 20  max door_pos diff at 5 steps pre-contact 0.0
+18 first hinge diff>1e-5: 20  first hq diff>1e-4: 20  first door_pos diff>1e-5: 20  max door_pos diff at 5 steps pre-contact 0.0
+19 first hinge diff>1e-5: 21  first hq diff>1e-4: 21  first door_pos diff>1e-5: 21  max door_pos diff at 5 steps pre-contact 0.0
+
+```

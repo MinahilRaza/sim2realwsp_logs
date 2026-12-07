@@ -1,0 +1,7 @@
+OUTPUT of code run 78 of at most 150:
+```
+edited-net vs remap-reference: max |da| per output [0.1807 0.2458 0.2479 0.495  0.2986 0.5286 0.1599 0.3186]  mean [0.0094 0.0052 0.013  0.0127 0.0052 0.0126 0.0019 0.0054]
+fraction frames with any |da|>0.05: 0.1815
+changes: W0 cols changed [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]  |db0| max 0.596  W2 changed entries [[7, 25], [7, 53], [7, 70], [7, 102], [7, 130], [7, 139], [7, 214]]  db2 [ 0.   0.   0.   0.   0.   0.   0.  -0.4]
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of code run 62 of at most 150:
+```
+TRAIN r0: n=11  pot max displacement cm med 0.30 (max 4.56) | max tilt deg med 1.50 (max 9.4) | joint sat frac 0.35 | eef speed mm/step 2.40
+TARGET r0: n=14  pot max displacement cm med 0.12 (max 3.98) | max tilt deg med 0.58 (max 10.2) | joint sat frac 0.39 | eef speed mm/step 1.52
+TARGET r1: n=4  pot max displacement cm med 0.08 (max 0.83) | max tilt deg med 0.21 (max 4.0) | joint sat frac 0.35 | eef speed mm/step 0.29
+TRAIN r0 wedge states n 428 per-joint sat frac [0.5  0.36 0.49 0.04 0.12 0.37 0.32]  mean a [-0.2   0.55 -0.03 -0.06  0.15  0.09  0.31]
+TARGET r0 wedge states n 912 per-joint sat frac [0.5  0.46 0.54 0.14 0.17 0.37 0.48]  mean a [-0.08  0.6   0.01 -0.17  0.13  0.17  0.1 ]
+
+```

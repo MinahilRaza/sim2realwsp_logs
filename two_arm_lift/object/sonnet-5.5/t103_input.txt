@@ -1,0 +1,15 @@
+OUTPUT of code run 102 of at most 150:
+```
+TR: pot-bottom formula err p50/p99 0.04/0.99 cm; e_lin on lifted p5 4.0cm
+TG: pot-bottom formula err p50/p99 0.02/0.26 cm; e_lin on lifted p5 3.3cm
+TG r0: E2 gate lifted 0.000 | stalled 0.959
+TG r1: E2 gate lifted 0.000 | stalled 0.894
+E2             TR: mean|da| 0.027 hold dh r0 -0.2cm r1 -0.1cm || TG: mean|da| 0.202 hold dh r0 +2.1cm r1 +2.1cm
+ r0 gate-on aligned<2cm: n 763 cmd z orig -34.7 E2 -7.7 mm/step
+ r0 gate-on inward>2.5cm: n 2387 cmd z orig -20.5 E2 +0.1 mm/step
+ r0 gate-on other: n 308 cmd z orig -35.6 E2 -0.0 mm/step
+ r1 gate-on aligned<2cm: n 16 cmd z orig -20.7 E2 -6.8 mm/step
+ r1 gate-on inward>2.5cm: n 2838 cmd z orig -19.1 E2 +9.0 mm/step
+ r1 gate-on other: n 5 cmd z orig -17.3 E2 -9.1 mm/step
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 20 of at most 150:
+```
+target-states Taylor RMS err [0.0008 0.0013 0.0017] max [0.0035 0.0062 0.0077]  const RMS [0.0092 0.0044 0.0028]
+none window bias [0.093 0.059] sign agree 0.9698
+A window bias [0.019 0.016] bias+noise [0.029 0.023] sign agree bias 0.9896 b+n 0.9827
+B window bias [0.003 0.002] bias+noise [0.02  0.016] sign agree bias 0.9976 b+n 0.9892
+noise-only original window [0.02  0.016]
+B with q_home [0.998 0.001 0.065 0.   ] window bias [0.011 0.013] pre pre arm 0.008 grip 0.011 | hold arm 0.006 grip 0.004 | post arm 0.002 grip 0.000
+B with q_pre [ 0.952 -0.223  0.21  -0.01 ] window bias [0.003 0.003] pre pre arm 0.004 grip 0.004 | hold arm 0.002 grip 0.002 | post arm 0.004 grip 0.001
+true bias x 0.8 -> B window [0.021 0.014]  none [0.075 0.047]
+true bias x 1.2 -> B window [0.017 0.01 ]  none [0.111 0.07 ]
+
+```

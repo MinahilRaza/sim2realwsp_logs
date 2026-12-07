@@ -1,0 +1,14 @@
+OUTPUT of code run 59 of at most 150:
+```
+TRAIN hold: n=1500, mean commanded v_up (mm/step) r0 18.86 r1 8.52
+   d v_up / d z [robots  ]  r0  -0.660  r1  -0.526   (per m; negative = restoring)
+   d v_up / d z [potonly ]  r0   0.008  r1   0.009   (per m; negative = restoring)
+   d v_up / d z [handles ]  r0   0.418  r1   0.215   (per m; negative = restoring)
+   d v_up / d z [scene   ]  r0  -0.247  r1  -0.318   (per m; negative = restoring)
+TARGET hold: n=949, mean commanded v_up (mm/step) r0 22.63 r1 6.76
+   d v_up / d z [robots  ]  r0  -0.652  r1  -0.476   (per m; negative = restoring)
+   d v_up / d z [potonly ]  r0   0.010  r1   0.008   (per m; negative = restoring)
+   d v_up / d z [handles ]  r0   0.414  r1   0.211   (per m; negative = restoring)
+   d v_up / d z [scene   ]  r0  -0.226  r1  -0.303   (per m; negative = restoring)
+
+```

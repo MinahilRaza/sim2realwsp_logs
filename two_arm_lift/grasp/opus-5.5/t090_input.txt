@@ -1,0 +1,13 @@
+OUTPUT of code run 88 of at most 150:
+```
+VALIDATION target traj, orig: real hz [-0.003000000026077032, -0.003000000026077032, 0.013000000268220901, 0.014000000432133675, 0.00800000037997961, -0.02800000086426735, -0.0, 0.0010000000474974513, 0.017999999225139618, 0.009999999776482582, -0.026000000536441803, 0.01600000075995922, 0.004999999888241291, -0.023000000044703484, -0.00800000037997961, 0.004000000189989805, 0.004000000189989805, -0.006000000052154064, -0.012000000104308128, 0.006000000052154064]
+                         model hz [-0.003, -0.003, 0.017, 0.014, 0.006, -0.027, -0.0, 0.004, 0.017, 0.01, -0.023, 0.016, 0.004, -0.02, -0.005, 0.009, 0.001, 0.004, -0.011, 0.008]
+corr 0.98
+orig    TRAIN-traj high(<-1.2cm) 0.03  mid(-1.2..-0.5) 0.08  ok 0.86  nan 0.03 | hover eps high 0.08 nonhover high 0.01 || TARGET-traj high 0.15 ok 0.80
+best3   TRAIN-traj high(<-1.2cm) 0.12  mid(-1.2..-0.5) 0.15  ok 0.73  nan 0.00 | hover eps high 0.21 nonhover high 0.09 || TARGET-traj high 0.10 ok 0.65
+F1g.35  TRAIN-traj high(<-1.2cm) 0.09  mid(-1.2..-0.5) 0.10  ok 0.79  nan 0.02 | hover eps high 0.21 nonhover high 0.05 || TARGET-traj high 0.15 ok 0.65
+F1g.45  TRAIN-traj high(<-1.2cm) 0.18  mid(-1.2..-0.5) 0.12  ok 0.70  nan 0.00 | hover eps high 0.46 nonhover high 0.09 || TARGET-traj high 0.25 ok 0.60
+F1g.50  TRAIN-traj high(<-1.2cm) 0.20  mid(-1.2..-0.5) 0.12  ok 0.68  nan 0.00 | hover eps high 0.50 nonhover high 0.11 || TARGET-traj high 0.25 ok 0.55
+B17.20  TRAIN-traj high(<-1.2cm) 0.03  mid(-1.2..-0.5) 0.09  ok 0.85  nan 0.03 | hover eps high 0.08 nonhover high 0.01 || TARGET-traj high 0.15 ok 0.80
+
+```

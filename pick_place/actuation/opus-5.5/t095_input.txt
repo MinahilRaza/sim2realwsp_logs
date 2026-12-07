@@ -1,0 +1,22 @@
+OUTPUT of code run 94 of at most 150:
+```
+best_1 tg
+        frac_close12  switches12  relz_runstart  relz_close  runlen   vel   n
+cls                                                                          
+good            0.50         2.0           6.30        5.99     0.0  0.21  42
+high            0.46         2.0           8.88        8.81     0.0  0.20  53
+offset          0.54         3.0           6.83        6.70     0.0  0.20   5
+orig tg
+        frac_close12  switches12  relz_runstart  relz_close  runlen   vel   n
+cls                                                                          
+good            0.54         2.0           7.60        7.07     7.0  0.22   3
+high            0.46         2.0          10.62       10.20     0.0  0.21  72
+offset          0.54         2.0           6.05        5.37     1.0  0.21  24
+orig train
+        frac_close12  switches12  relz_runstart  relz_close  runlen   vel   n
+cls                                                                          
+good            0.54         5.0           4.53        4.01     2.0  0.26  77
+high            0.46         3.0           9.47        8.08     4.0  0.28   4
+offset          0.54         2.0           5.53        4.11     6.0  0.29  13
+
+```

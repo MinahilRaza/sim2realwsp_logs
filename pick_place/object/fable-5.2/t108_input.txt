@@ -1,0 +1,90 @@
+OUTPUT of code run 107 of at most 150:
+```
+['file', 'episode', 'seed', 'label', 'episode_return', 'reach', 'grasp', 'lift', 'carry', 'place', 'back_off']
+                    file  episode  seed    label  episode_return reach grasp lift carry place back_off
+100  target_rollouts.npz        0     0  success          367.71    81   121  121   140   153      153
+101  target_rollouts.npz        1     1  failure           12.68   332    no   no    no    no       no
+102  target_rollouts.npz        2     2  success          411.73    55    62   74   102   112      112
+103  target_rollouts.npz        3     3  success          332.06   102   110  158   186   212      212
+104  target_rollouts.npz        4     4  failure           15.46   109    no   no    no    no       no
+105  target_rollouts.npz        5     5  failure           15.11    94   281   no    no    no       no
+106  target_rollouts.npz        6     6  success          376.10    79    91  114   134   154      154
+107  target_rollouts.npz        7     7  success          380.61    75    82  106   136   151      151
+108  target_rollouts.npz        8     8  success          398.77    63    73   84   114   130      130
+109  target_rollouts.npz        9     9  success          388.69    74    83  102   123   138      138
+110  target_rollouts.npz       10    10  success          395.09    66    76   90   121   132      132
+111  target_rollouts.npz       11    11  success          345.71   101   113  145   176   186      186
+112  target_rollouts.npz       12    12  success          391.35    71    75   95   122   139      139
+113  target_rollouts.npz       13    15  failure           18.94   150    72   88    no    no       no
+114  target_rollouts.npz       14    24  failure           24.15   107   112   no    no    no       no
+115  target_rollouts.npz       15    25  failure           17.16    91   275  293    no    no       no
+116  target_rollouts.npz       16    35  failure           14.90    no    no   no    no    no       no
+117  target_rollouts.npz       17    37  failure           47.47   201   304   no    no    no       no
+118  target_rollouts.npz       18    39  failure           19.08   134    no   no    no    no       no
+119  target_rollouts.npz       19    40  failure           77.02   258   222   no    no    no       no
+seed 25 (fm=93): step | site depth vs initial top | carton rise cm | carton tilt deg | half-gap | grasp lift carry place | carton xy
+    91 |   0.81 |  -0.00 |   0.0 |  26.5 | 0 0 0 0 | 0.128 -0.350 | eef-carton dist 0.051
+    93 |   1.47 |  -0.29 |   2.1 |  23.5 | 0 0 0 0 | 0.127 -0.351 | eef-carton dist 0.048
+    95 |   1.12 |  -0.04 |   3.6 |  20.5 | 0 0 0 0 | 0.126 -0.353 | eef-carton dist 0.049
+    97 |   0.48 |   0.38 |   8.2 |  16.2 | 0 0 0 0 | 0.125 -0.351 | eef-carton dist 0.050
+    99 |   0.29 |   0.55 |   9.1 |  15.6 | 0 0 0 0 | 0.125 -0.338 | eef-carton dist 0.051
+   101 |   0.18 |   0.65 |   9.1 |  15.4 | 0 0 0 0 | 0.127 -0.318 | eef-carton dist 0.051
+   103 |   0.07 |   0.74 |   9.3 |  15.3 | 0 0 0 0 | 0.128 -0.297 | eef-carton dist 0.051
+   105 |  -0.05 |   0.85 |   9.6 |  15.2 | 0 0 0 0 | 0.128 -0.275 | eef-carton dist 0.051
+   107 |  -0.19 |   0.98 |   9.9 |  15.0 | 0 0 0 0 | 0.128 -0.253 | eef-carton dist 0.051
+   109 |  -0.33 |   1.12 |  10.4 |  14.9 | 0 0 0 0 | 0.127 -0.231 | eef-carton dist 0.051
+   111 |  -0.49 |   1.28 |  10.9 |  14.8 | 0 0 0 0 | 0.126 -0.209 | eef-carton dist 0.052
+   113 |  -0.67 |   1.45 |  11.5 |  14.7 | 0 0 0 0 | 0.123 -0.187 | eef-carton dist 0.052
+   115 |  -0.85 |   1.63 |  12.0 |  14.5 | 0 0 0 0 | 0.120 -0.165 | eef-carton dist 0.052
+   117 |  -1.05 |   1.83 |  12.6 |  14.4 | 0 0 0 0 | 0.116 -0.143 | eef-carton dist 0.052
+   119 |  -1.26 |   2.03 |  13.2 |  14.3 | 0 0 0 0 | 0.112 -0.123 | eef-carton dist 0.052
+   121 |  -1.47 |   2.25 |  13.9 |  14.2 | 0 0 0 0 | 0.106 -0.104 | eef-carton dist 0.052
+   123 |  -1.71 |   2.49 |  14.5 |  14.0 | 0 0 0 0 | 0.100 -0.085 | eef-carton dist 0.053
+   135 |  -3.70 |   3.73 |  16.5 |  10.7 | 0 0 0 0 | 0.068 -0.035 | eef-carton dist 0.060
+   147 |  -5.67 |   0.08 |   1.6 |   1.1 | 0 0 0 0 | 0.048 -0.051 | eef-carton dist 0.128
+   159 |  -7.49 |   0.00 |   0.1 |   1.5 | 0 0 0 0 | 0.049 -0.052 | eef-carton dist 0.161
+   171 |  -6.45 |  -0.00 |   0.0 |  30.5 | 0 0 0 0 | 0.049 -0.052 | eef-carton dist 0.128
+   183 |  -2.96 |  -0.00 |   0.0 |  31.4 | 0 0 0 0 | 0.049 -0.052 | eef-carton dist 0.088
+   195 |   0.81 |  -0.10 |   0.1 |  20.1 | 0 0 0 0 | 0.049 -0.052 | eef-carton dist 0.051
+   207 |  -1.50 |   1.34 |   2.3 |  11.4 | 0 0 0 0 | 0.030 -0.037 | eef-carton dist 0.060
+   219 |  -3.85 |   0.06 |   0.9 |   1.1 | 0 0 0 0 | 0.026 -0.055 | eef-carton dist 0.104
+   231 |  -6.58 |  -0.00 |   0.0 |  13.5 | 0 0 0 0 | 0.026 -0.056 | eef-carton dist 0.145
+   243 |  -5.83 |  -0.00 |   0.0 |  32.3 | 0 0 0 0 | 0.026 -0.056 | eef-carton dist 0.118
+   255 |  -2.30 |  -0.00 |   0.0 |  29.2 | 0 0 0 0 | 0.026 -0.056 | eef-carton dist 0.081
+   267 |   0.97 |  -0.00 |   0.0 |  28.4 | 0 0 0 0 | 0.026 -0.056 | eef-carton dist 0.050
+   279 |   2.40 |   0.65 |   1.5 |  24.2 | 1 0 0 0 | 0.021 -0.052 | eef-carton dist 0.031
+   291 |  -0.96 |   3.84 |   1.2 |  23.3 | 1 0 0 0 | 0.024 -0.038 | eef-carton dist 0.033
+seed 15 (fm=72): step | site depth vs initial top | carton rise cm | carton tilt deg | half-gap | grasp lift carry place | carton xy
+    70 |   0.23 |  -0.00 |   0.1 |  29.1 | 0 0 0 0 | 0.092 -0.081 | eef-carton dist 0.057
+    72 |  -0.15 |   0.12 |   3.6 |  22.6 | 0 0 0 0 | 0.090 -0.083 | eef-carton dist 0.059
+    74 |  -0.47 |   0.39 |   4.6 |  20.7 | 1 0 0 0 | 0.087 -0.083 | eef-carton dist 0.059
+    76 |  -0.91 |   0.83 |   4.7 |  20.5 | 1 0 0 0 | 0.084 -0.078 | eef-carton dist 0.059
+    78 |  -1.53 |   1.45 |   4.9 |  20.5 | 1 0 0 0 | 0.085 -0.069 | eef-carton dist 0.059
+    80 |  -2.25 |   2.17 |   5.2 |  20.5 | 1 0 0 0 | 0.087 -0.061 | eef-carton dist 0.060
+    82 |  -2.90 |   2.82 |   5.4 |  20.5 | 1 0 0 0 | 0.087 -0.054 | eef-carton dist 0.060
+    84 |  -3.50 |   3.42 |   5.6 |  20.5 | 1 0 0 0 | 0.086 -0.046 | eef-carton dist 0.060
+    86 |  -4.18 |   4.06 |   5.3 |  20.5 | 1 0 0 0 | 0.087 -0.040 | eef-carton dist 0.060
+    88 |  -4.60 |   4.45 |   4.9 |  20.5 | 1 0 0 0 | 0.084 -0.040 | eef-carton dist 0.060
+    90 |  -5.30 |   5.08 |   4.0 |  20.5 | 1 1 0 0 | 0.086 -0.039 | eef-carton dist 0.061
+    92 |  -5.95 |   5.69 |   3.2 |  20.5 | 1 1 0 0 | 0.087 -0.038 | eef-carton dist 0.061
+    94 |  -6.72 |   6.36 |   1.3 |  20.5 | 0 0 0 0 | 0.090 -0.037 | eef-carton dist 0.062
+    96 |  -7.26 |   6.87 |   0.6 |  19.8 | 0 0 0 0 | 0.090 -0.036 | eef-carton dist 0.062
+    98 |  -7.96 |   7.49 |   2.4 |  20.0 | 0 0 0 0 | 0.091 -0.035 | eef-carton dist 0.063
+   100 |  -8.85 |   6.55 |  20.1 |  12.6 | 0 0 0 0 | 0.089 -0.037 | eef-carton dist 0.082
+   102 |  -9.32 |  -0.11 |   4.4 |   4.7 | 0 0 0 0 | 0.088 -0.050 | eef-carton dist 0.154
+   114 |  -9.21 |  -2.45 |  90.1 |  25.1 | 0 0 0 0 | 0.066 -0.111 | eef-carton dist 0.200
+   126 |  -5.66 |  -2.45 |  89.9 |  34.3 | 0 0 0 0 | 0.066 -0.111 | eef-carton dist 0.143
+   138 |  -0.95 |  -2.45 |  90.0 |  36.4 | 0 0 0 0 | 0.066 -0.111 | eef-carton dist 0.095
+   150 |   3.53 |  -2.45 |  90.0 |  34.5 | 0 0 0 0 | 0.066 -0.111 | eef-carton dist 0.053
+   162 |   4.30 |  -2.46 |  90.1 |   6.9 | 0 0 0 0 | 0.066 -0.111 | eef-carton dist 0.047
+   174 |   2.17 |  -2.45 |  90.1 |   2.1 | 0 0 0 0 | 0.066 -0.111 | eef-carton dist 0.077
+   186 |   0.82 |  -2.45 |  90.0 |  14.0 | 0 0 0 0 | 0.066 -0.111 | eef-carton dist 0.086
+   198 |   2.76 |  -2.46 |  90.0 |  38.2 | 0 0 0 0 | 0.066 -0.111 | eef-carton dist 0.058
+   210 |   6.35 |  -3.35 |  90.0 |  28.1 | 0 0 0 0 | 0.069 -0.106 | eef-carton dist 0.046
+   222 |   3.63 |  -2.46 |  90.1 |   2.3 | 0 0 0 0 | 0.079 -0.110 | eef-carton dist 0.062
+   234 |   0.84 |  -2.46 |  90.0 |   1.8 | 0 0 0 0 | 0.079 -0.110 | eef-carton dist 0.090
+   246 |  -3.13 |  -2.46 |  90.0 |   2.2 | 0 0 0 0 | 0.079 -0.110 | eef-carton dist 0.119
+   258 |  -6.66 |  -2.45 |  89.9 |   2.2 | 0 0 0 0 | 0.079 -0.110 | eef-carton dist 0.155
+   270 |  -6.63 |  -2.45 |  90.0 |  13.5 | 0 0 0 0 | 0.079 -0.110 | eef-carton dist 0.154
+
+```

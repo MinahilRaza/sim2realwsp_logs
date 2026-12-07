@@ -1,0 +1,58 @@
+[The harness was restarted: the Python kernel is new and its variables are lost; files in /work are kept.]
+
+OUTPUT of code run 2 of at most 150:
+```
+{'pot_pos': (0, 3), 'pot_quat': (3, 7), 'handle0_xpos': (7, 10), 'handle1_xpos': (10, 13), 'gripper0_to_handle0': (13, 16), 'gripper1_to_handle1': (16, 19), 'robot0_joint_pos': (19, 26), 'robot0_joint_pos_cos': (26, 33), 'robot0_joint_pos_sin': (33, 40), 'robot0_joint_vel': (40, 47), 'robot0_joint_acc': (47, 54), 'robot0_eef_pos': (54, 57), 'robot0_eef_quat': (57, 61), 'robot0_eef_quat_site': (61, 65), 'robot0_gripper_qpos': (65, 67), 'robot0_gripper_qvel': (67, 69), 'robot1_joint_pos': (69, 76), 'robot1_joint_pos_cos': (76, 83), 'robot1_joint_pos_sin': (83, 90), 'robot1_joint_vel': (90, 97), 'robot1_joint_acc': (97, 104), 'robot1_eef_pos': (104, 107), 'robot1_eef_quat': (107, 111), 'robot1_eef_quat_site': (111, 115), 'robot1_gripper_qpos': (115, 117), 'robot1_gripper_qvel': (117, 119)}
+max |obs diff| at t=0 per field:
+  pot_pos                  0.01612
+  pot_quat                 0.00000
+  handle0_xpos             0.01612
+  handle1_xpos             0.01612
+  gripper0_to_handle0      0.01612
+  gripper1_to_handle1      0.01612
+  robot0_joint_pos         0.00000
+  robot0_joint_pos_cos     0.00000
+  robot0_joint_pos_sin     0.00000
+  robot0_joint_vel         0.00000
+  robot0_joint_acc         0.00000
+  robot0_eef_pos           0.00000
+  robot0_eef_quat          0.00000
+  robot0_eef_quat_site     0.00000
+  robot0_gripper_qpos      0.00000
+  robot0_gripper_qvel      0.00000
+  robot1_joint_pos         0.00000
+  robot1_joint_pos_cos     0.00000
+  robot1_joint_pos_sin     0.00000
+  robot1_joint_vel         0.00000
+  robot1_joint_acc         0.00000
+  robot1_eef_pos           0.00000
+  robot1_eef_quat          0.00000
+  robot1_eef_quat_site     0.00000
+  robot1_gripper_qpos      0.00000
+  robot1_gripper_qvel      0.00000
+robot0 dq/action slope (train | target) and corr:
+   joint 0: train 0.00166 (r 0.52) | target 0.00182 (r 0.55)
+   joint 1: train 0.00394 (r 0.77) | target 0.00342 (r 0.68)
+   joint 2: train 0.00067 (r 0.37) | target 0.00111 (r 0.44)
+   joint 3: train 0.00092 (r 0.35) | target 0.00130 (r 0.42)
+   joint 4: train 0.00227 (r 0.63) | target 0.00221 (r 0.62)
+   joint 5: train 0.00152 (r 0.45) | target 0.00166 (r 0.49)
+   joint 6: train 0.00410 (r 0.75) | target 0.00403 (r 0.78)
+robot1 dq/action slope (train | target) and corr:
+   joint 0: train 0.00116 (r 0.48) | target 0.00153 (r 0.52)
+   joint 1: train 0.00551 (r 0.88) | target 0.00492 (r 0.84)
+   joint 2: train 0.00095 (r 0.35) | target 0.00125 (r 0.41)
+   joint 3: train 0.00093 (r 0.41) | target 0.00136 (r 0.45)
+   joint 4: train 0.00097 (r 0.47) | target 0.00100 (r 0.49)
+   joint 5: train 0.00092 (r 0.48) | target 0.00101 (r 0.43)
+   joint 6: train 0.00141 (r 0.44) | target 0.00186 (r 0.54)
+robot0 early free-space slope train: [0.0063  0.00736 0.00617 0.0062  0.00528 0.00717 0.00496]
+robot0 early free-space slope target: [0.00629 0.00736 0.00614 0.00616 0.00532 0.00717 0.00506]
+robot1 early free-space slope train: [0.00611 0.00732 0.00692 0.00678 0.00508 0.00579 0.00591]
+robot1 early free-space slope target: [0.00606 0.00732 0.00692 0.00679 0.0049  0.00571 0.00587]
+robot0 train: gripper qpos range finger0 [0.0006,0.0404] finger1 [-0.0408,0.0000]  mean cmd 0.515  qpos at t=0 [ 0.02083301 -0.02083301]  mean qpos t>=100 [ 0.02123343 -0.00977318]
+robot0 target: gripper qpos range finger0 [0.0006,0.0408] finger1 [-0.0411,0.0000]  mean cmd 0.306  qpos at t=0 [ 0.02083301 -0.02083301]  mean qpos t>=100 [ 0.02211192 -0.01570584]
+robot1 train: gripper qpos range finger0 [-0.0003,0.0406] finger1 [-0.0398,-0.0011]  mean cmd 0.370  qpos at t=0 [ 0.02083301 -0.02083301]  mean qpos t>=100 [ 0.02187767 -0.01341406]
+robot1 target: gripper qpos range finger0 [0.0012,0.0405] finger1 [-0.0406,-0.0004]  mean cmd 0.261  qpos at t=0 [ 0.02083301 -0.02083301]  mean qpos t>=100 [ 0.02169063 -0.0170787 ]
+
+```

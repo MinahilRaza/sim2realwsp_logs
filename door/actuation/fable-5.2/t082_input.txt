@@ -1,0 +1,34 @@
+OUTPUT of code run 81 of at most 150:
+```
+edited tensors: ['W0', 'W2', 'b0', 'b2']
+W0: changed rows 256, changed cols [39, 41, 43]
+b0: changed entries 256
+W1: unchanged
+b1: unchanged
+W2: changed rows [1], changed cols 256
+b2: changed entries [1]
+W2 row 1 ratio: [3.]
+b2[1] ratio: 3.0
+W0 col 39 ratio: min 0.650000 max 0.650000
+W0 col 41 ratio: min 0.650000 max 0.650000
+W0 col 43 ratio: min 0.333333 max 0.333333
+W0.npy identical to best_3: True
+W2.npy identical to best_3: True
+b0.npy identical to best_3: True
+b2.npy identical to best_3: True
+
+target: mean |clipped action change| per action dim, and mean a1 original -> edited
+  approach  n=  1099 | [0.028 0.133 0.003 0.052 0.11  0.03  0.058 0.029] | a1 -0.56 -> -0.59 | gripper sign flips 0.016
+  near      n=  1482 | [0.027 0.131 0.034 0.025 0.073 0.029 0.036 0.03 ] | a1 +0.67 -> +0.77 | gripper sign flips 0.026
+  turn      n=  3806 | [0.014 0.168 0.015 0.011 0.048 0.012 0.017 0.017] | a1 +0.53 -> +0.50 | gripper sign flips 0.012
+  opening   n=  1200 | [0.004 0.277 0.001 0.002 0.017 0.009 0.011 0.009] | a1 +0.17 -> +0.19 | gripper sign flips 0.007
+  hold      n=  2413 | [0.001 0.122 0.002 0.    0.002 0.001 0.002 0.001] | a1 -0.04 -> -0.12 | gripper sign flips 0.000
+
+train: mean |clipped action change| per action dim, and mean a1 original -> edited
+  approach  n=  3804 | [0.039 0.15  0.    0.072 0.152 0.039 0.07  0.038] | a1 -0.66 -> -0.71 | gripper sign flips 0.028
+  near      n=  5068 | [0.024 0.176 0.028 0.029 0.066 0.022 0.031 0.033] | a1 +0.62 -> +0.79 | gripper sign flips 0.027
+  turn      n=  7195 | [0.014 0.077 0.028 0.026 0.044 0.021 0.021 0.035] | a1 +0.85 -> +0.89 | gripper sign flips 0.025
+  opening   n=  4676 | [0.008 0.19  0.015 0.009 0.026 0.016 0.017 0.023] | a1 +0.47 -> +0.60 | gripper sign flips 0.031
+  hold      n= 29257 | [0.001 0.159 0.002 0.001 0.002 0.001 0.002 0.001] | a1 -0.05 -> -0.14 | gripper sign flips 0.000
+
+```

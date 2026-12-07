@@ -1,0 +1,13 @@
+OUTPUT of code run 31 of at most 150:
+```
+orig             train v-mis 0.0147 target v-mis 0.0202 | train qv8 tgt 0.744 trn 0.000 | target qv8 tgt 0.738 trn 0.000 | tgt mean|dA| r0arm 0.000 grip0 0.000 r1 0.000
+A s.87 K2        train v-mis 0.0110 target v-mis 0.0132 | train qv8 tgt 0.550 trn 0.417 | target qv8 tgt 0.491 trn 0.401 | tgt mean|dA| r0arm 0.111 grip0 0.035 r1 0.045
+B c=1.33         train v-mis 0.0150 target v-mis 0.0206 | train qv8 tgt 1.010 trn 0.249 | target qv8 tgt 0.898 trn 0.214 | tgt mean|dA| r0arm 0.056 grip0 0.040 r1 0.053
+B c=1.33 s.87    train v-mis 0.0127 target v-mis 0.0183 | train qv8 tgt 0.875 trn 0.267 | target qv8 tgt 0.786 trn 0.260 | tgt mean|dA| r0arm 0.067 grip0 0.040 r1 0.053
+B c=1.67         train v-mis 0.0173 target v-mis 0.0238 | train qv8 tgt 1.373 trn 0.563 | target qv8 tgt 1.093 trn 0.503 | tgt mean|dA| r0arm 0.106 grip0 0.078 r1 0.102
+B c=1.67 s.87    train v-mis 0.0149 target v-mis 0.0213 | train qv8 tgt 1.136 trn 0.452 | target qv8 tgt 0.964 trn 0.426 | tgt mean|dA| r0arm 0.109 grip0 0.078 r1 0.102
+B c=2.00         train v-mis 0.0203 target v-mis 0.0277 | train qv8 tgt 1.779 trn 0.739 | target qv8 tgt 1.290 trn 0.642 | tgt mean|dA| r0arm 0.149 grip0 0.112 r1 0.144
+B c=2.00 s.87    train v-mis 0.0179 target v-mis 0.0251 | train qv8 tgt 1.451 trn 0.642 | target qv8 tgt 1.168 trn 0.589 | tgt mean|dA| r0arm 0.147 grip0 0.112 r1 0.144
+B c=1.67 mean Jv (target free, unsat rows) diag: [-5.9   1.44 -2.6  -6.46 -6.68 -3.25 -3.02]
+
+```

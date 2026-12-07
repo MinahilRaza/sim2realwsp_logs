@@ -1,0 +1,29 @@
+OUTPUT of code run 36 of at most 150:
+```
+effect of a shifted forward reading (cube x and g2c x together, as for a displaced cube) on recorded states
+ states           | shift mm | d forward drive mm/step | d vertical drive mm/step | d a1     d a3     d a5     d a7   | frac a7>0
+ pre-lift         | -12.0 | -0.768 | -0.413 | +0.0081 -0.1608 -0.0219 +0.0370 | 0.980
+ pre-lift         |  -6.0 | -0.382 | -0.204 | +0.0035 -0.0805 -0.0103 +0.0205 | 0.980
+ pre-lift         |  +6.0 | +0.375 | +0.197 | -0.0024 +0.0802 +0.0091 -0.0255 | 0.960
+ pre-lift         | +12.0 | +0.742 | +0.386 | -0.0036 +0.1598 +0.0168 -0.0570 | 0.957
+ early hold       | -12.0 | -0.559 | -0.290 | -0.0055 -0.1064 -0.0737 +0.0671 | 0.901
+ early hold       |  -6.0 | -0.287 | -0.149 | -0.0028 -0.0550 -0.0371 +0.0349 | 0.894
+ early hold       |  +6.0 | +0.301 | +0.155 | +0.0029 +0.0583 +0.0369 -0.0377 | 0.884
+ early hold       | +12.0 | +0.609 | +0.311 | +0.0062 +0.1184 +0.0731 -0.0779 | 0.861
+ steady hold      | -12.0 | -0.478 | -0.245 | -0.0069 -0.0848 -0.0867 +0.0534 | 0.835
+ steady hold      |  -6.0 | -0.238 | -0.122 | -0.0034 -0.0420 -0.0436 +0.0282 | 0.805
+ steady hold      |  +6.0 | +0.235 | +0.120 | +0.0035 +0.0415 +0.0432 -0.0312 | 0.758
+ steady hold      | +12.0 | +0.466 | +0.239 | +0.0072 +0.0828 +0.0855 -0.0658 | 0.745
+
+steady hold, rigid displacement of hand and cube along x: forward and vertical drive (mm/step)
+  dx -20.0 mm: forward drive -1.340, vertical drive -1.206
+  dx -10.0 mm: forward drive -0.546, vertical drive -0.490
+  dx  +0.0 mm: forward drive +0.228, vertical drive +0.226
+  dx +10.0 mm: forward drive +0.955, vertical drive +0.911
+  dx +20.0 mm: forward drive +1.630, vertical drive +1.549
+
+late approach: g2c x +6 mm -> forward drive +0.027 mm/step (sum of unit effects +0.028), a7 -0.0085
+pre-lift: g2c x +10 mm -> a1 -0.0069 a3 +0.0340 a5 +0.0004 a7 -0.0077
+correlation between unit forward effect and unit lift effect: -0.165 ; top-20 forward units carry 1.41 of forward effect and 0.18 of sum|lift effect|
+
+```

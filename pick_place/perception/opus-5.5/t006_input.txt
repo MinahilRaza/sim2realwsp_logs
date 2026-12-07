@@ -1,0 +1,16 @@
+OUTPUT of code run 5 of at most 150:
+```
+0 train |dtrue-dobs| max 0.0 fit [ 0.1193 -0.3185  0.8809] obs [ 0.1193 -0.3184  0.8808]
+   target |dtrue-dobs| mean 0.0024 fit true [ 0.1193 -0.3185  0.8809] obs mean [ 0.1338 -0.3032  0.8814] obs-true [0.0145 0.0153 0.0005] train true [ 0.1193 -0.3184  0.885 ]
+1 train |dtrue-dobs| max 0.0 fit [ 0.1805 -0.3243  0.8809] obs [ 0.1805 -0.3242  0.8808]
+   target |dtrue-dobs| mean 0.0033 fit true [ 0.1805 -0.3243  0.8809] obs mean [ 0.1955 -0.3091  0.8801] obs-true [ 0.015   0.0151 -0.0008] train true [ 0.1805 -0.3242  0.885 ]
+2 train |dtrue-dobs| max 0.0 fit [ 0.0212 -0.2157  0.8809] obs [ 0.0235 -0.2148  0.8807]
+   target |dtrue-dobs| mean 0.0043 fit true [ 0.0227 -0.2154  0.8811] obs mean [ 0.0372 -0.1986  0.8812] obs-true [0.0145 0.0168 0.0001] train true [ 0.0235 -0.2147  0.885 ]
+3 train |dtrue-dobs| max 0.0 fit [ 0.2115 -0.2081  0.881 ] obs [ 0.2114 -0.2079  0.8808]
+   target |dtrue-dobs| mean 0.0056 fit true [ 0.2115 -0.2079  0.8808] obs mean [ 0.2265 -0.1926  0.8808] obs-true [ 0.015   0.0153 -0.0001] train true [ 0.2114 -0.2079  0.885 ]
+4 train |dtrue-dobs| max 0.0 fit [ 0.1737 -0.3835  0.8809] obs [ 0.1737 -0.3835  0.8808]
+   target |dtrue-dobs| mean 0.0026 fit true [ 0.1737 -0.3835  0.8809] obs mean [ 0.1891 -0.3683  0.8807] obs-true [ 0.0154  0.0152 -0.0002] train true [ 0.1737 -0.3835  0.885 ]
+5 train |dtrue-dobs| max 0.0 fit [ 0.1338 -0.3836  0.8809] obs [ 0.1338 -0.3836  0.8808]
+   target |dtrue-dobs| mean 0.0037 fit true [ 0.1338 -0.3836  0.8809] obs mean [ 0.1485 -0.3687  0.8803] obs-true [ 0.0148  0.015  -0.0005] train true [ 0.1338 -0.3836  0.885 ]
+
+```

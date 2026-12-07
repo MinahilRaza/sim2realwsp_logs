@@ -1,0 +1,9 @@
+OUTPUT of code run 67 of at most 150:
+```
+orig {'tr_approach': (0.0, -1.304), 'tr_engage': (0.04, 0.769), 'tr_turn': (0.026, 1.279), 'tr_pull': (0.012, 1.22), 'tg_turn': (0.018, 0.255), 'tg_pull': (0.004, 0.294), 'tg_engage': (0.04, 0.887)}
+unit 2 delta 0.3 {'tr_approach': (0.0, -1.305), 'tr_engage': (0.04, 0.776), 'tr_turn': (0.034, 1.566), 'tr_pull': (0.03, 1.466), 'tg_turn': (0.028, 0.603), 'tg_pull': (0.018, 0.62), 'tg_engage': (0.04, 0.919)}
+unit 2 delta 0.6 {'tr_approach': (0.0, -1.305), 'tr_engage': (0.04, 0.776), 'tr_turn': (0.04, 1.702), 'tr_pull': (0.04, 1.548), 'tg_turn': (0.04, 0.829), 'tg_pull': (0.03, 0.816), 'tg_engage': (0.04, 0.923)}
+unit 248 delta 0.3 {'tr_approach': (0.0, -1.304), 'tr_engage': (0.04, 0.78), 'tr_turn': (0.034, 1.587), 'tr_pull': (0.036, 1.516), 'tg_turn': (0.032, 0.665), 'tg_pull': (0.024, 0.774), 'tg_engage': (0.04, 0.935)}
+unit 248 delta 0.6 {'tr_approach': (0.0, -1.305), 'tr_engage': (0.04, 0.786), 'tr_turn': (0.04, 1.719), 'tr_pull': (0.04, 1.582), 'tg_turn': (0.04, 0.901), 'tg_pull': (0.04, 0.981), 'tg_engage': (0.04, 0.948)}
+
+```

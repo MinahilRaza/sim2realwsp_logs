@@ -1,0 +1,14 @@
+OUTPUT of code run 55 of at most 150:
+```
+std eef_z 0.0494 cube_z 0.0275; eef_z norm mean 0.8614
+shift +0.000: TG hold dz +0.196 a7>0 0.75 | TR hold dz +0.098 a7>0 0.78 | approach mean|da| 0.000 a7flip 0.0000 | descent dz cmd -1.471 (base -1.471) lat|dcmd| 0.000 | lift dz cmd +0.638 (base +0.638) | recovery mean|da| 0.000 a7flip 0.000
+shift -0.010: TG hold dz +0.271 a7>0 0.76 | TR hold dz +0.176 a7>0 0.78 | approach mean|da| 0.010 a7flip 0.0022 | descent dz cmd -1.464 (base -1.471) lat|dcmd| 0.015 | lift dz cmd +0.708 (base +0.638) | recovery mean|da| 0.013 a7flip 0.008
+shift -0.015: TG hold dz +0.308 a7>0 0.76 | TR hold dz +0.215 a7>0 0.78 | approach mean|da| 0.014 a7flip 0.0037 | descent dz cmd -1.460 (base -1.471) lat|dcmd| 0.022 | lift dz cmd +0.743 (base +0.638) | recovery mean|da| 0.020 a7flip 0.008
+shift -0.020: TG hold dz +0.344 a7>0 0.76 | TR hold dz +0.254 a7>0 0.78 | approach mean|da| 0.019 a7flip 0.0055 | descent dz cmd -1.455 (base -1.471) lat|dcmd| 0.029 | lift dz cmd +0.777 (base +0.638) | recovery mean|da| 0.026 a7flip 0.008
+shift -0.030: TG hold dz +0.415 a7>0 0.76 | TR hold dz +0.330 a7>0 0.78 | approach mean|da| 0.029 a7flip 0.0081 | descent dz cmd -1.444 (base -1.471) lat|dcmd| 0.043 | lift dz cmd +0.843 (base +0.638) | recovery mean|da| 0.040 a7flip 0.017
+mean|da| vs t (every 10 steps) for -2cm: [0.006 0.014 0.014 0.017 0.018 0.018 0.018 0.019 0.023 0.031 0.03  0.036 0.041 0.04  0.037 0.039 0.037 0.037 0.039 0.037 0.037 0.038 0.038 0.037 0.038 0.037
+ 0.037 0.037 0.038 0.038 0.037 0.037 0.037 0.037 0.037 0.037 0.037 0.037 0.037 0.036 0.037 0.037 0.038 0.038 0.037 0.036 0.037 0.038 0.037 0.037]
+at t_close-1: dz cmd -1.750 mm/step, a7 -0.12 (shift +0.000)
+at t_close-1: dz cmd -1.708 mm/step, a7 -0.08 (shift -0.020)
+
+```

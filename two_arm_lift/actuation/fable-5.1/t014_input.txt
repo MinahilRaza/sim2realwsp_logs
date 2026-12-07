@@ -1,0 +1,13 @@
+OUTPUT of code run 13 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-13>", line 7, in <module>
+    cost1 = np.array([np.abs(np.clip((H1c - m1[m])[:,None]*W['W2'][:,m][None,:] + (H1c@W['W2'].T + W['b2']) , -1,1) - A_ref).mean() for m in range(256)])
+                                     ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+ValueError: operands could not be broadcast together with shapes (8572,1,256) (1,16) 
+
+```

@@ -1,0 +1,43 @@
+OUTPUT of code run 1 of at most 150:
+```
+train keys: {'env': (), 'seed': (100,), 'success': (100,), 'episode_return': (100,), 'obs': (100, 500, 119), 'actions': (100, 500, 16), 'rewards': (100, 500), 'is_success': (100, 500), 'obs_fields': (26,), 'phases': (100, 500, 6), 'phase_names': (6,), 'phase_first_step': (100, 6)}
+target keys: {'env': (), 'seed': (20,), 'success': (20,), 'episode_return': (20,), 'obs': (20, 500, 119), 'actions': (20, 500, 16), 'rewards': (20, 500), 'is_success': (20, 500), 'obs_fields': (26,), 'phases': (20, 500, 6), 'phase_names': (6,), 'phase_first_step': (20, 6)}
+phase_names: [np.str_('reach0'), np.str_('reach1'), np.str_('grasp0'), np.str_('grasp1'), np.str_('lift'), np.str_('success')]
+NAMES: ['W0', 'b0', 'W1', 'b1', 'W2', 'b2'] SHAPES: {'W0': (256, 119), 'b0': (256,), 'W1': (256, 256), 'b1': (256,), 'W2': (16, 256), 'b2': (16,)}
+NORM keys: {'obs_mean': (119,), 'obs_var': (119,), 'epsilon': (), 'clip_obs': ()}
+target seeds: [ 0  1  2  3  4  5  6  7  8  9 10 11 13 17 19 21 22 26 30 36]
+train success rate: 0.85  target (selected) success: 0.5
+ seed  tr_succ  tg_succ  tr_ret  tg_ret  tr_reach0  tr_reach1  tr_grasp0  tr_grasp1  tr_lift  tr_success  tg_reach0  tg_reach1  tg_grasp0  tg_grasp1  tg_lift  tg_success
+    0        1        0   432.3    37.9         19         -1         47         36       60         117         12         -1         -1         -1       -1          -1
+    1        1        0   411.6   101.3         31         -1         70         37       81         136         56         -1         -1         47       45          -1
+    2        1        1   430.2   314.6         -1         40         34         42       50          91         67         -1         80         31      165         275
+    3        1        0   452.2    47.2         19         24         41         43       48          71         -1         20         -1         -1       -1          -1
+    4        1        0   414.3    75.6         42         -1         69         46       83         135        210         -1         -1        269       -1          -1
+    5        1        0   404.0    91.2         24         21        110         40      118         141         20         15         -1         31      409          -1
+    6        1        1   424.3   386.8         21         -1         51         40       71         128         24         -1         49         27       69         149
+    7        1        0   446.3    37.3         15         21         49         50       46          70         12         -1         -1         -1       -1          -1
+    8        1        0   447.6   116.8         37         21         33         50       46          77         -1         25         -1         32       -1          -1
+    9        1        0   444.3    36.9         18         21         40         41       47          71         -1         -1         -1         -1       -1          -1
+   10        1        0   444.4    45.3         21         25         41         41       49          70         -1         22         -1         -1       -1          -1
+   11        0        0   322.6   372.5         20         35         34         41       45          82         -1         42         31         45       54         135
+   13        1        1   446.7   447.8         21         27         45         52       51          73         17         21         47         46       51          77
+   17        1        1   447.0   428.9         22         25         32         47       45          82         -1         -1         28         27       38         103
+   19        1        1   447.9   445.8         20         23         43         47       53          74         17         16         51         30       59          82
+   21        1        1   442.8   240.8         -1         36         33         40       48          88         65        265         80         32      255         431
+   22        1        1   424.7   371.5          8         37         55         34       66         132          2         -1        374         48       87         165
+   26        1        1   410.0   389.8         20         34         58         33       70         154         23         -1        378         31       60         142
+   30        0        1   336.9   274.8         28         -1         52         40       63         124         87         -1        148        151      172         269
+   36        0        1   248.0   447.5        273         30         36         40       47          84         -1         23         27         32       42          86
+
+fraction of steps in each phase
+target fail : [0.15  0.303 0.094 0.351 0.108 0.044]
+target succ : [0.739 0.211 0.422 0.742 0.793 0.639]
+train matched: [0.677 0.463 0.622 0.682 0.871 0.752]
+                 file  episode  seed    label  episode_return reach0 reach1 grasp0 grasp1 lift success
+0  train_rollouts.npz        0     0  success          432.32     19     no     47     36   60     117
+1  train_rollouts.npz        1     1  success          411.58     31     no     70     37   81     136
+2  train_rollouts.npz        2     2  success          430.19     no     40     34     42   50      91
+3  train_rollouts.npz        3     3  success          452.19     19     24     41     43   48      71
+4  train_rollouts.npz        4     4  success          414.32     42     no     69     46   83     135
+
+```

@@ -1,0 +1,23 @@
+OUTPUT of code run 32 of at most 150:
+```
+target ep5 t44-60          n= 17 gate 0.93 | adv: base  +32.7 reread  +31.7 ideal  -17.6 EDIT  -12.3 | a7: base -0.19 ideal -1.46 EDIT -1.39 | EDIT arm mean [ 0.15  0.61 -0.96 -0.14  0.43 -0.09 -0.57]
+target ep5 t60-150         n= 90 gate 1.00 | adv: base  +35.0 reread  +32.6 ideal  -21.0 EDIT  -16.3 | a7: base -0.26 ideal -2.02 EDIT -1.85 | EDIT arm mean [-0.09  0.33 -0.99 -0.29  0.42 -0.3  -0.63]
+target ep5 t150-499        n=350 gate 1.00 | adv: base  +33.4 reread  +31.1 ideal  -18.9 EDIT  -14.6 | a7: base -0.24 ideal -2.11 EDIT -1.86 | EDIT arm mean [-0.32  0.28 -0.79 -0.2   0.3  -0.45 -0.62]
+target ep14 t48-60         n= 13 gate 0.69 | adv: base  +31.8 reread  +31.4 ideal   -8.5 EDIT   +0.4 | a7: base -0.10 ideal -1.14 EDIT -1.04 | EDIT arm mean [ 0.22  0.73 -0.85  0.25  0.34  0.19 -0.44]
+target ep14 t60-112        n= 52 gate 0.80 | adv: base  +33.3 reread  +32.6 ideal   -5.4 EDIT   +8.0 | a7: base -0.44 ideal -1.94 EDIT -1.72 | EDIT arm mean [ 0.21  0.68 -0.7   0.6   0.4   0.06 -0.64]
+target ep7 t34-60          n= 27 gate 1.00 | adv: base  +25.7 reread  +14.8 ideal  -16.9 EDIT  -36.0 | a7: base -0.07 ideal -1.11 EDIT -1.33 | EDIT arm mean [-0.11  0.38 -1.   -0.93  0.55 -0.43 -0.5 ]
+target ep7 t60-100         n= 40 gate 1.00 | adv: base  +25.5 reread  +12.1 ideal  -23.1 EDIT  -35.5 | a7: base -0.27 ideal -1.44 EDIT -1.58 | EDIT arm mean [-0.09  0.45 -1.   -0.93  0.46 -0.4  -0.58]
+target ep9 t31-60          n= 30 gate 0.98 | adv: base   -2.2 reread  -10.9 ideal  -29.0 EDIT  -39.2 | a7: base -0.19 ideal -0.69 EDIT -0.98 | EDIT arm mean [-0.25  0.36 -1.   -1.    0.28 -0.71 -0.43]
+target ep9 t60-350         n=290 gate 1.00 | adv: base   +1.3 reread  -13.6 ideal  -34.2 EDIT  -39.1 | a7: base -0.12 ideal -1.14 EDIT -1.36 | EDIT arm mean [-0.36  0.25 -1.   -1.    0.28 -0.78 -0.38]
+target ep16 t38-60         n= 23 gate 0.95 | adv: base  +25.1 reread  +21.0 ideal  -21.2 EDIT  -30.7 | a7: base -0.33 ideal -1.15 EDIT -1.24 | EDIT arm mean [ 0.01  0.61 -0.94 -0.77  0.53 -0.16 -0.55]
+target ep6 t41-59          n= 19 gate 0.96 | adv: base  +27.6 reread  +25.9 ideal  -23.3 EDIT  -26.0 | a7: base -0.36 ideal -1.29 EDIT -1.29 | EDIT arm mean [ 0.16  0.71 -0.85 -0.63  0.47 -0.02 -0.54]
+train ep9 t31-115          n= 85 gate 0.99 | adv: base  -14.3 reread  -22.4 ideal  -30.9 EDIT  -37.5 | a7: base -0.06 ideal -0.63 EDIT -1.00 | EDIT arm mean [-0.32  0.16 -1.   -0.99  0.44 -0.66 -0.41]
+train ep11 t53-128         n= 76 gate 0.32 | adv: base  +33.4 reread  +32.9 ideal  +21.4 EDIT  +25.9 | a7: base -0.36 ideal -1.03 EDIT -0.91 | EDIT arm mean [ 0.32  0.6  -0.43  0.93 -0.    0.55 -0.49]
+train ep56 t36-62          n= 27 gate 0.99 | adv: base   +1.4 reread   -6.8 ideal  -26.7 EDIT  -36.7 | a7: base -0.13 ideal -0.75 EDIT -1.06 | EDIT arm mean [-0.3   0.22 -1.   -0.98  0.5  -0.53 -0.51]
+train ep53 t34-66          n= 33 gate 0.64 | adv: base  +17.8 reread  +16.5 ideal   -7.3 EDIT   -8.8 | a7: base -0.18 ideal -0.79 EDIT -0.88 | EDIT arm mean [ 0.05  0.62 -0.84 -0.09  0.33  0.08 -0.37]
+train ep5 t44-58 (ok)      n= 15 gate 0.04 | adv: base  +27.1 reread  +27.0 ideal  +25.9 EDIT  +25.9 | a7: base -0.10 ideal -0.16 EDIT -0.16 | EDIT arm mean [ 0.38  0.75 -0.36  0.9  -0.08  0.72 -0.16]
+train ep14 t48-60 (ok)     n= 13 gate 0.00 | adv: base  +25.7 reread  +25.8 ideal  +25.8 EDIT  +25.8 | a7: base -0.15 ideal -0.15 EDIT -0.15 | EDIT arm mean [ 0.45  0.86 -0.25  0.98 -0.05  0.67 -0.1 ]
+train: gate<0.05 in 98.67% of steps; there max|EDIT - reread| = 0.092, mean 0.0029; gate>0.5 in 0.37% (episodes: 16/100); mean|EDIT - original| all steps 0.0367
+target: gate<0.05 in 90.13% of steps; there max|EDIT - reread| = 0.096, mean 0.0035; gate>0.5 in 9.46% (episodes: 8/20); mean|EDIT - original| all steps 0.1135
+
+```

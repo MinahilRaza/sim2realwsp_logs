@@ -1,0 +1,27 @@
+OUTPUT of code run 42 of at most 150:
+```
+env tr: train
+env tg: target
+0 t0 5 cube z 0.82 g2c [ 0.133  0.005 -0.166] fingers [ 0.033 -0.033] a7 [-1. -1.] fields {'joint_acc': 1e-05, 'gripper_qpos': 1e-05, 'gripper_qvel': 4e-05}
+1 t0 2 cube z 0.818 g2c [ 0.073  0.019 -0.212] fingers [ 0.024 -0.024] a7 [-0.36 -0.93] fields {'joint_acc': 0.0}
+2 t0 2 cube z 0.819 g2c [ 0.07   0.017 -0.206] fingers [ 0.023 -0.024] a7 [-0.1 -1. ] fields {'joint_acc': 0.0}
+3 t0 2 cube z 0.819 g2c [ 0.08  -0.019 -0.2  ] fingers [ 0.023 -0.024] a7 [-0.7 -1. ] fields {'joint_acc': 0.0}
+4 t0 2 cube z 0.819 g2c [ 0.111  0.025 -0.176] fingers [ 0.024 -0.024] a7 [-0.73 -1.  ] fields {'joint_acc': 0.0}
+5 t0 2 cube z 0.818 g2c [ 0.141 -0.027 -0.174] fingers [ 0.024 -0.024] a7 [-1. -1.] fields {'joint_acc': 0.0}
+6 t0 2 cube z 0.818 g2c [ 0.087  0.034 -0.208] fingers [ 0.019 -0.019] a7 [-0.24 -0.59] fields {'joint_acc': 0.0}
+7 t0 5 cube z 0.821 g2c [ 0.134 -0.001 -0.163] fingers [ 0.033 -0.033] a7 [-1. -1.] fields {'joint_acc': 1e-05, 'gripper_qpos': 1e-05, 'gripper_qvel': 4e-05}
+8 t0 3 cube z 0.819 g2c [ 0.124 -0.008 -0.18 ] fingers [ 0.026 -0.026] a7 [-1. -1.] fields {'joint_acc': 0.0}
+9 t0 3 cube z 0.82 g2c [ 0.091  0.001 -0.19 ] fingers [ 0.026 -0.027] a7 [-1. -1.] fields {'joint_acc': 0.0}
+10 t0 2 cube z 0.819 g2c [ 0.087  0.001 -0.188] fingers [ 0.024 -0.024] a7 [-0.65 -0.87] fields {'joint_acc': 0.0}
+11 t0 2 cube z 0.819 g2c [ 0.107  0.002 -0.198] fingers [ 0.024 -0.024] a7 [-0.5 -1. ] fields {'joint_acc': 0.0}
+12 t0 2 cube z 0.818 g2c [ 0.121  0.02  -0.194] fingers [ 0.024 -0.024] a7 [-0.42 -1.  ] fields {'joint_acc': 0.0}
+13 t0 2 cube z 0.819 g2c [ 0.137 -0.017 -0.176] fingers [ 0.023 -0.024] a7 [-1. -1.] fields {'joint_acc': 0.0}
+14 t0 2 cube z 0.819 g2c [ 0.125  0.014 -0.189] fingers [ 0.024 -0.024] a7 [-0.45 -1.  ] fields {'joint_acc': 0.0}
+15 t0 3 cube z 0.819 g2c [ 0.071 -0.001 -0.19 ] fingers [ 0.014 -0.014] a7 [ 0.13 -0.06] fields {'joint_acc': 0.0}
+16 t0 2 cube z 0.818 g2c [ 0.104  0.023 -0.195] fingers [ 0.024 -0.024] a7 [-0.35 -1.  ] fields {'joint_acc': 0.0}
+17 t0 5 cube z 0.821 g2c [ 0.168  0.015 -0.16 ] fingers [ 0.033 -0.033] a7 [-1. -1.] fields {'gripper_qpos': 0.0, 'gripper_qvel': 3e-05}
+18 t0 3 cube z 0.819 g2c [ 0.107  0.023 -0.18 ] fingers [ 0.026 -0.026] a7 [-1. -1.] fields {'joint_acc': 0.0}
+19 t0 2 cube z 0.818 g2c [ 0.13  -0.011 -0.179] fingers [ 0.024 -0.024] a7 [-0.85 -1.  ] fields {'joint_acc': 0.0}
+[np.int64(5), np.int64(2), np.int64(2), np.int64(2), np.int64(2), np.int64(2), np.int64(2), np.int64(5), np.int64(3), np.int64(3), np.int64(2), np.int64(2), np.int64(2), np.int64(2), np.int64(2), np.int64(3), np.int64(2), np.int64(5), np.int64(3), np.int64(2)]
+
+```

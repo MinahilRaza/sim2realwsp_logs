@@ -1,0 +1,28 @@
+OUTPUT of code run 44 of at most 150:
+```
+train |policy_act - recorded| mean per dim [0. 0. 0. 0. 0. 0. 0. 0.]  max 0.0
+   slope recorded/policy [1. 1. 1. 1. 1. 1. 1. 1.]
+target |policy_act - recorded| mean per dim [0. 0. 0. 0. 0. 0. 0. 0.]  max 0.0
+   slope recorded/policy [1. 1. 1. 1. 1. 1. 1. 1.]
+TRAIN20
+   v_t vs fd(t->t+1) [0.993 0.997 0.986 0.98  0.915 0.979 0.86 ]
+   v_t vs fd(t->t+1) slope [0.988 0.988 0.986 0.982 0.967 0.986 0.941]
+   v_{t+1} vs fd(t->t+1) [0.996 0.998 0.99  0.989 0.959 0.99  0.925]
+   v_{t+1} vs fd(t->t+1) slope [0.991 0.989 0.989 0.991 1.007 0.993 1.012]
+   acc_{t+1} vs fd(v) [0.8   0.61  0.382 0.434 0.893 0.81  0.578]
+   acc slope [0.655 0.677 0.668 0.593 0.643 0.641 0.623]
+   handle_to_eef - (handle_pos-eef_pos): mean [-0.  0.  0.] sd [0. 0. 0.]
+   door_to_eef - (door_pos-eef_pos): mean [-0. -0. -0.] sd [0. 0. 0.]
+   cos/sin consistency max err 0.0 0.0
+TARGET
+   v_t vs fd(t->t+1) [0.989 0.997 0.983 0.978 0.898 0.983 0.778]
+   v_t vs fd(t->t+1) slope [0.987 0.988 0.985 0.982 0.961 0.986 0.906]
+   v_{t+1} vs fd(t->t+1) [0.995 0.998 0.987 0.987 0.951 0.991 0.891]
+   v_{t+1} vs fd(t->t+1) slope [0.992 0.99  0.988 0.991 1.011 0.992 1.036]
+   acc_{t+1} vs fd(v) [0.822 0.553 0.4   0.387 0.883 0.754 0.633]
+   acc slope [0.633 0.701 0.709 0.573 0.641 0.677 0.666]
+   handle_to_eef - (handle_pos-eef_pos): mean [-0.  0. -0.] sd [0. 0. 0.]
+   door_to_eef - (door_pos-eef_pos): mean [ 0. -0. -0.] sd [0. 0. 0.]
+   cos/sin consistency max err 0.0 0.0
+
+```

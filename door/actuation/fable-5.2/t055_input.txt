@@ -1,0 +1,206 @@
+OUTPUT of code run 54 of at most 150:
+```
+==================== make_edit4
+def make_edit4(rows_scale=None, vel_scale=None, tau=0.0, tau_joints=(0, 1, 2, 3, 5)):
+    Wd = {n: load_original(n).copy() for n in NAMES}
+    W0o = load_original('W0')
+    if tau != 0.0:
+        for j in tau_joints:                       # channel k reads obs_k + tau * d(obs_k)/d(q_j) * v_j  (validated kinematics at the reference posture)
+            col = (W0o / sig[None, :]) @ G_ref[:, j]
+            Wd['W0'][:, VEL[j]] += tau * col * sig[VEL[j]]
+            Wd['b0'] += tau * col * muv[VEL[j]]
+    if vel_scale:
+        for j, g in vel_scale.items():
+            direct = W0o[:, VEL[j]]
+            Wd['W0'][:, VEL[j]] += (g - 1.0) * direct
+            Wd['b0'] += (g - 1.0) * direct * muv[VEL[j]] / sig[VEL[j]]
+    if rows_scale:
+        for r, sc in rows_scale.items():
+            Wd['W2'][r] *= sc; Wd['b2'][r] *= sc
+    return Wd
+
+==================== make_edit3
+def make_edit3(rows_scale, vel_scale=None, tau=0.0):
+    # rows_scale: {row: factor} on W2/b2 ; vel_scale: {joint: gamma} on the joint_vel reading (about zero velocity)
+    Wd = {n: load_original(n).copy() for n in NAMES}
+    W0o = load_original('W0')
+    if vel_scale:
+        for j, g in vel_scale.items():
+            direct = W0o[:, VEL[j]]
+            Wd['W0'][:, VEL[j]] += (g - 1.0) * direct
+            Wd['b0'] += (g - 1.0) * direct * muv[VEL[j]] / sig[VEL[j]]
+    for r, sc in rows_scale.items():
+        Wd['W2'][r] *= sc; Wd['b2'][r] *= sc
+    return Wd
+
+==================== loop_modes
+def loop_modes(Wd, o_ref, PL, delay):
+    a0, Kq, Kv, Ka = policy_gains(Wd, o_ref)
+    unsat = (np.abs(a0[:7]) < 1.0).astype(float)[:, None]
+    Kq, Kv, Ka = Kq * unsat, Kv * unsat, Ka * unsat
+    A, B, C, E, kp, kd = PL['A'], PL['B'], PL['C'], PL['E'], PL['kp'], PL['kd']
+    nb = 4 + delay; n = 7 * nb; I = np.eye(7)
+    def blk(i):
+        M = np.zeros((7, n)); M[:, 7 * i:7 * i + 7] = I; return M
+    q_, v_, qp_, up_ = blk(0), blk(1), blk(2), blk(3)
+    acc = kp * (0.05 * up_ - (q_ - qp_)) - kd * v_
+    a = Kq @ q_ + Kv @ v_ + Ka @ acc
+    u = a if delay == 0 else blk(4)
+    rows = [q_ + C * v_ + E * u, A * v_ + B * u, q_, u]
+    for i in range(delay):
+        rows.append(blk(5 + i) if i < delay - 1 else a)
+    ev = np.linalg.eigvals(np.concatenate(rows))
+    ang = np.abs(np.angle(ev)); mag = np.abs(ev)
+    slow = (ang > 2 * np.pi / 40) & (ang < 2 * np.pi / 3); fast = ang >= 2 * np.pi / 3
+    real_pos = ang <= 2 * np.pi / 40
+    out = {}
+    out['slow_mag'] = mag[slow].max() if slow.any() else 0.0
+    out['slow_period'] = 2 * np.pi / ang[slow][np.argmax(mag[slow])] if slow.any() else np.nan
+    out['fast_mag'] = mag[fast].max() if fast.any() else 0.0
+    out['drift_mag'] = mag[real_pos].max() if real_pos.any() else 0.0
+    return out
+
+==================== loop_eigs
+def loop_eigs(Wd, o_ref, PL, delay):
+    a0, Kq, Kv, Ka = policy_gains(Wd, o_ref)
+    unsat = (np.abs(a0[:7]) < 1.0).astype(float)[:, None]
+    Kq, Kv, Ka = Kq * unsat, Kv * unsat, Ka * unsat
+    A, B, C, E, kp, kd = PL['A'], PL['B'], PL['C'], PL['E'], PL['kp'], PL['kd']
+    nb = 4 + delay; n = 7 * nb; I = np.eye(7)
+    def blk(i):
+        M = np.zeros((7, n)); M[:, 7 * i:7 * i + 7] = I; return M
+    q_, v_, qp_, up_ = blk(0), blk(1), blk(2), blk(3)
+    acc = kp * (0.05 * up_ - (q_ - qp_)) - kd * v_
+    a = Kq @ q_ + Kv @ v_ + Ka @ acc
+    u = a if delay == 0 else blk(4)
+    rows = [q_ + C * v_ + E * u, A * v_ + B * u, q_, u]
+    for i in range(delay):
+        rows.append(blk(5 + i) if i < delay - 1 else a)
+    return np.linalg.eigvals(np.concatenate(rows)), unsat.sum()
+
+==================== mode_table
+def mode_table(Wd, S, PL, delay):
+    velm, posm, chat, uns = [], [], [], []
+    for o in S:
+        ev, nu = loop_eigs(Wd, o, PL, delay); ang = np.abs(np.angle(ev)); mag = np.abs(ev)
+        per = 2 * np.pi / np.maximum(ang, 1e-9)
+        m1 = (per >= 3) & (per < 12); m2 = (per >= 12) & (per < 40); m3 = per < 3
+        velm.append(mag[m1].max() if m1.any() else 0); posm.append(mag[m2].max() if m2.any() else 0); chat.append(mag[m3].max() if m3.any() else 0); uns.append(nu)
+    velm, posm, chat = np.array(velm), np.array(posm), np.array(chat)
+    return 'vel-mode: med %.2f p90 %.2f >=1: %.2f | pos-mode: med %.2f p90 %.2f >=1: %.2f | chatter: med %.2f p90 %.2f | unsat %.1f' % (
+        np.median(velm), np.percentile(velm, 90), (velm >= 1).mean(), np.median(posm), np.percentile(posm, 90), (posm >= 1).mean(), np.median(chat), np.percentile(chat, 90), np.mean(uns))
+
+==================== summarize2
+def summarize2(Wd, S, PL, delay):
+    R = [loop_modes(Wd, o, PL, delay) for o in S]
+    sm = np.array([r['slow_mag'] for r in R]); sp = np.array([r['slow_period'] for r in R]); fm = np.array([r['fast_mag'] for r in R]); dm = np.array([r['drift_mag'] for r in R])
+    return 'slow-osc root: median %.2f p90 %.2f frac>=1 %.2f (period %.1f) | chatter root: median %.2f p90 %.2f | drift root p90 %.3f' % (
+        np.median(sm), np.percentile(sm, 90), (sm >= 1).mean(), np.nanmedian(sp), np.median(fm), np.percentile(fm, 90), np.percentile(dm, 90))
+
+==================== phase_sets
+def phase_sets():
+    out = {}
+    for nm, D, n in (('train', tr, 100), ('target', tg, 20)):
+        O = D['obs'][:n]; d = np.linalg.norm(O[..., 10:13], axis=-1); h = np.abs(O[..., 13]); hg = O[..., 6]
+        out[nm + ' reach'] = O[(h < 0.03) & (d > 0.02)]
+        out[nm + ' turn'] = O[(h > 0.3) & (h < 1.0) & (hg < 0.1)]
+        out[nm + ' pull'] = O[(hg > 0.1) & (hg < 0.3)]
+        out[nm + ' hold'] = O[hg > 0.3]
+    return out
+
+==================== policy_gains
+def policy_gains(Wd, o_ref, eps=1e-4):
+    # Jacobian of pre-clip arm actions wrt raw obs (8x64), then total derivative wrt q, v, acc
+    base_a = policy_forward(Wd, o_ref[None])[-1][0]
+    Jo = np.zeros((8, 64))
+    Op = np.repeat(o_ref[None], 64, 0) + np.diag(eps * sig); Om = np.repeat(o_ref[None], 64, 0) - np.diag(eps * sig)
+    Jo = ((policy_forward(Wd, Op)[-1] - policy_forward(Wd, Om)[-1]) / (2 * eps * sig[:, None])).T
+    Kq = Jo @ obs_jac_q(o_ref); Kv = Jo[:, 35:42]; Ka = Jo[:, 42:49]
+    return base_a, Kq[:7], Kv[:7], Ka[:7]
+
+==================== closed_loop_root
+def closed_loop_root(Wd, o_ref, PL, delay):
+    a0, Kq, Kv, Ka = policy_gains(Wd, o_ref)
+    unsat = (np.abs(a0[:7]) < 1.0).astype(float)[:, None]
+    Kq, Kv, Ka = Kq * unsat, Kv * unsat, Ka * unsat
+    A, B, C, E, kp, kd = PL['A'], PL['B'], PL['C'], PL['E'], PL['kp'], PL['kd']
+    nb = 4 + delay; n = 7 * nb; I = np.eye(7); Z = np.zeros((7, 7))
+    def blk(i): 
+        M = np.zeros((7, n)); M[:, 7 * i:7 * i + 7] = I; return M
+    q_, v_, qp_, up_ = blk(0), blk(1), blk(2), blk(3)
+    acc = kp * (0.05 * up_ - (q_ - qp_)) - kd * v_
+    a = Kq @ q_ + Kv @ v_ + Ka @ acc
+    u = a if delay == 0 else blk(4)
+    rows = [q_ + C * v_ + E * u, A * v_ + B * u, q_, u]
+    for i in range(delay):
+        rows.append(blk(5 + i) if i < delay - 1 else a)
+    F = np.concatenate(rows)
+    ev = np.linalg.eigvals(F); k = np.argmax(np.abs(ev)); lam = ev[k]
+    period = 2 * np.pi / abs(np.angle(lam)) if abs(np.angle(lam)) > 1e-6 else np.inf
+    return abs(lam), period, unsat.sum()
+
+==================== plant_consts
+def plant_consts(kp, T=0.05):
+    w = np.sqrt(kp); e = np.exp(-w * T)
+    return dict(A=(1 - w * T) * e, B=0.05 * w * w * T * e, C=T * e, E=0.05 * (1 - (1 + w * T) * e), kp=kp, kd=2 * w)
+
+==================== mode_participation
+def mode_participation(Wd, S, PL, delay):
+    part = []; mags = []
+    for o in S:
+        a0, Kq, Kv, Ka = policy_gains(Wd, o)
+        unsat = (np.abs(a0[:7]) < 1.0).astype(float)[:, None]
+        Kq2, Kv2, Ka2 = Kq * unsat, Kv * unsat, Ka * unsat
+        A, B, C, E, kp, kd = PL['A'], PL['B'], PL['C'], PL['E'], PL['kp'], PL['kd']
+        nb = 4 + delay; n = 7 * nb; I = np.eye(7)
+        def blk(i):
+            M = np.zeros((7, n)); M[:, 7 * i:7 * i + 7] = I; return M
+        q_, v_, qp_, up_ = blk(0), blk(1), blk(2), blk(3)
+        acc = kp * (0.05 * up_ - (q_ - qp_)) - kd * v_
+        a = Kq2 @ q_ + Kv2 @ v_ + Ka2 @ acc
+        u = a if delay == 0 else blk(4)
+        rows = [q_ + C * v_ + E * u, A * v_ + B * u, q_, u]
+        for i in range(delay):
+            rows.append(blk(5 + i) if i < delay - 1 else a)
+        ev, vec = np.linalg.eig(np.concatenate(rows))
+        per = 2 * np.pi / np.maximum(np.abs(np.angle(ev)), 1e-9); m = (per >= 3) & (per < 12)
+        if not m.any(): continue
+        k = np.where(m)[0][np.argmax(np.abs(ev[m]))]
+        vv = np.abs(vec[7:14, k]); part.append(vv / vv.sum()); mags.append(abs(ev[k]))
+    return np.array(part).mean(0), np.mean(mags)
+
+==================== pos_mode_participation
+def pos_mode_participation(Wd, S, PL, delay):
+    part = []
+    for o in S:
+        a0, Kq, Kv, Ka = policy_gains(Wd, o)
+        unsat = (np.abs(a0[:7]) < 1.0).astype(float)[:, None]
+        Kq2, Kv2, Ka2 = Kq * unsat, Kv * unsat, Ka * unsat
+        A, B, C, E, kp, kd = PL['A'], PL['B'], PL['C'], PL['E'], PL['kp'], PL['kd']
+        nb = 4 + delay; n = 7 * nb; I = np.eye(7)
+        def blk(i):
+            M = np.zeros((7, n)); M[:, 7 * i:7 * i + 7] = I; return M
+        q_, v_, qp_, up_ = blk(0), blk(1), blk(2), blk(3)
+        acc = kp * (0.05 * up_ - (q_ - qp_)) - kd * v_
+        a = Kq2 @ q_ + Kv2 @ v_ + Ka2 @ acc
+        u = blk(4)
+        rows = [q_ + C * v_ + E * u, A * v_ + B * u, q_, u, blk(5), a]
+        ev, vec = np.linalg.eig(np.concatenate(rows))
+        per = 2 * np.pi / np.maximum(np.abs(np.angle(ev)), 1e-9); m = (per >= 12) & (per < 40)
+        if not m.any(): continue
+        k = np.where(m)[0][np.argmax(np.abs(ev[m]))]
+        if abs(ev[k]) < 0.97: continue
+        vv = np.abs(vec[0:7, k]); part.append(vv / vv.sum())
+    return np.array(part).mean(0), len(part)
+
+==================== obs_jac_q
+def obs_jac_q(o_ref, eps=1e-5):
+    q0 = o_ref[14:21]; G = np.zeros((64, 7))
+    for j in range(7):
+        dq = np.zeros(7); dq[j] = eps
+        G[:, j] = (obs_from_q(o_ref, q0 + dq) - obs_from_q(o_ref, q0 - dq)) / (2 * eps)
+    return G
+
+==================== obs_
+[output cut at 10,000 characters]
+```

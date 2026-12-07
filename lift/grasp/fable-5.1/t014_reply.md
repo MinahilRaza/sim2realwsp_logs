@@ -1,0 +1,9 @@
+HYPOTHESIS: the target cube–finger contact is stiff (no impalement), so grasps are held only by pad friction; the policy's learned habits (diagonal/off-centre grasps, lifting only when both fingers read "closed", chattering gripper sign) are fragile there: cubes pop out of diagonal grasps, off-centre closes push the cube away, asymmetric finger readings suppress the lift, and after a loss the policy sometimes keeps the fingers closed and never re-approaches.
+
+The yaw tracking confirms the mechanism: in training the cube keeps its ~54° yaw while the fingers sink 4 cm into it (impaled), whereas in the target the fingers stop at the surface, the yaw drifts under the squeeze and the cube pops out (ep0 t=150, ep8 t=120). I still need to catalogue the remaining failures: ep16 (target, never held) and ep18 (held only from step 421), and the no-recovery behaviour of ep15 (fingers stayed closed at 0.0005, eef hovering at 0.87 with the cube 5 cm away, while in training ep16 the same kind of state led to re-opening and a successful regrasp). I will print compact timelines for target ep16 and ep18 and compare the post-loss states of target ep15 and training ep16 to see which observation differences lead to re-opening versus not.
+
+```python
+print('ep16 TARGET'); df=timeline(tg,16,list(range(80,500,20))); df['gb']=grasp_bonus(tg,16)[list(range(80,500,20))].round(2); print(df.to_string(index=False))
+print('ep18 TARGET'); df=timeline(tg,18,list(range(80,500,25))); df['gb']=grasp_bonus(tg,18)[list(range(80,500,25))].round(2); print(df.to_string(index=False))
+print('ep18 TRAIN'); df=timeline(tr,18,list(range(80,300,20))); print(df.to_string(index=False))
+```

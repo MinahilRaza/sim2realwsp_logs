@@ -1,0 +1,32 @@
+OUTPUT of code run 64 of at most 150:
+```
+TARGET ep1 t359-500: tilt mean 14.3 deg (quat x,y mean [-0.074  0.099]), asym 0.0061, cube z 0.846, eef z 0.865
+   orig   a7 mean +0.65 frac>0 1.00 | pred dz +0.09 | lateral cmd [ 0.14 -0.06]
+   A      a7 mean +0.48 frac>0 0.55 | pred dz +0.37 | lateral cmd [-0.01 -0.26]
+   A+B    a7 mean +0.47 frac>0 0.53 | pred dz +0.61 | lateral cmd [ 0.01 -0.39]
+   A+B+C  a7 mean +0.47 frac>0 0.53 | pred dz +0.71 | lateral cmd [ 0.02 -0.39]
+TARGET ep2 t377-500: tilt mean 10.3 deg (quat x,y mean [-0.061  0.066]), asym 0.0067, cube z 0.844, eef z 0.857
+   orig   a7 mean +0.79 frac>0 1.00 | pred dz +0.10 | lateral cmd [ 0.11 -0.05]
+   A      a7 mean +0.68 frac>0 1.00 | pred dz +0.31 | lateral cmd [ 0.01 -0.15]
+   A+B    a7 mean +0.69 frac>0 1.00 | pred dz +0.59 | lateral cmd [ 0.02 -0.3 ]
+   A+B+C  a7 mean +0.69 frac>0 1.00 | pred dz +0.70 | lateral cmd [ 0.04 -0.3 ]
+TARGET ep19 t297-500: tilt mean 10.6 deg (quat x,y mean [-0.075 -0.055]), asym 0.0017, cube z 0.856, eef z 0.854
+   orig   a7 mean +0.52 frac>0 0.79 | pred dz +0.11 | lateral cmd [ 0.11 -0.06]
+   A      a7 mean +0.42 frac>0 0.75 | pred dz +0.26 | lateral cmd [0.07 0.18]
+   A+B    a7 mean +0.42 frac>0 0.75 | pred dz +0.20 | lateral cmd [0.07 0.21]
+   A+B+C  a7 mean +0.43 frac>0 0.75 | pred dz +0.38 | lateral cmd [0.09 0.18]
+TARGET ep12 t200-500: tilt mean 2.6 deg (quat x,y mean [0.017 0.015]), asym 0.0008, cube z 0.866, eef z 0.869
+   orig   a7 mean +0.44 frac>0 0.50 | pred dz +0.10 | lateral cmd [ 0.12 -0.06]
+   A      a7 mean +0.46 frac>0 0.50 | pred dz +0.07 | lateral cmd [ 0.12 -0.08]
+   A+B    a7 mean +0.46 frac>0 0.50 | pred dz +0.05 | lateral cmd [ 0.13 -0.07]
+   A+B+C  a7 mean +0.46 frac>0 0.50 | pred dz +0.21 | lateral cmd [ 0.13 -0.09]
+TARGET lift-phase steps n=340: tilt mean 3.6 deg, asym 0.0032
+   orig   pred dz +1.52 a7 0.57
+   A      pred dz +1.55 a7 0.54 | mean|da| vs prev 0.033
+   A+B    pred dz +1.54 a7 0.54 | mean|da| vs prev 0.018
+   A+B+C  pred dz +1.62 a7 0.54 | mean|da| vs prev 0.035
+TRAIN hold tilt pct 50/90/99:  [ 3.7 11.  90. ]
+   orig   train hold a7 mean +0.54 frac>0 0.79 ; in tilt>10deg steps: a7 +0.45 frac>0 0.73 (n=3611)
+   A      train hold a7 mean +0.50 frac>0 0.78 ; in tilt>10deg steps: a7 +0.31 frac>0 0.75 (n=3611)
+
+```

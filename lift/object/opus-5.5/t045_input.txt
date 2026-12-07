@@ -1,0 +1,13 @@
+OUTPUT of code run 44 of at most 150:
+```
+train eps with all events 100 / 100
+  gate - first contact (steps): pct 0/10/50/90 [-142.   -99.   -83.5    0. ]
+  liftoff - gate (steps): pct 0/10/50/90 [-101.   -96.1    0.     0. ]
+  gate-on steps with cube on table & no contact: 1480 of 39969 (3.70%)
+target eps with all events 19 / 20
+  gate - first contact (steps): pct 0/10/50/90 [-205.  -141.6  -86.     2. ]
+  liftoff - gate (steps): pct 0/10/50/90 [-97. -95.  -1.   0.]
+  gate-on steps with cube on table & no contact: 316 of 7739 (4.08%)
+  per ep (contact, gate, liftoff): [[93, 95, 0], [89, 0, 0], [-1, 0, 0], [86, 0, 0], [81, 0, 0], [96, 93, 0], [139, 1, 0], [93, 91, 0], [93, 95, 0], [88, 0, 0], [82, 95, 0], [101, 0, 0], [93, 0, 0], [94, 93, 0], [87, 0, 0], [87, 0, 0], [156, 0, 0], [99, 97, 0], [285, 80, 0], [95, 95, 0]]
+
+```

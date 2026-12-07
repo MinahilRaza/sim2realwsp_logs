@@ -1,0 +1,27 @@
+OUTPUT of code run 7 of at most 150:
+```
+NORM keys: ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+clip_obs 10.0 epsilon 1e-08
+joint_vel mean [ 0.0011  0.0252 -0.0019  0.0197 -0.0037  0.0072  0.0009] 
+joint_vel std  [0.0411 0.0685 0.0393 0.0656 0.043  0.0451 0.0414]
+joint_acc mean [-0.0019 -0.0358 -0.0008 -0.0246  0.0037  0.0002 -0.0008] 
+joint_acc std  [0.7572 0.5948 0.7652 0.5602 0.6718 0.5647 0.7396]
+joint_pos std  [0.0236 0.1965 0.0203 0.1955 0.0324 0.0458 0.0216] 
+g2c std [0.0414 0.0084 0.0494] eef std [0.0452 0.0135 0.0494]
+
+mean a7 at target trigger obs: 0.119 ; train obs same offset: -0.106
+mean a7 after swapping velocity of joint j only: [0.164 0.046 0.032 0.166 0.138 0.109 0.082]
+mean target/train velocity ratio at these states, per joint: [-18.684   0.66    2.036   0.642  -1.386   0.199   5.466]
+target descent steps 60..100: pre-clip output mean joints 1,3: 2.24 1.46 ; frac >1: 1.00 0.89
+
+training trigger offset g2c_z: matched mean -0.0093 sd 0.0112 ; all-100 mean -0.0087 sd 0.0110
+k=1.0 target trigger offset mean -0.0212 sd 0.0114 | mean (target - matched train) -0.0118 | mean trigger step 118.4 | per-ep z: [-0.021 -0.042 -0.032 -0.026 -0.037 -0.004 -0.01  -0.025 -0.02  -0.016 -0.027 -0.026 -0.009 -0.006 -0.039 -0.021 -0.024  0.001 -0.023 -0.015]
+k=1.2 target trigger offset mean -0.0252 sd 0.0113 | mean (target - matched train) -0.0158 | mean trigger step 115.1 | per-ep z: [-0.023 -0.042 -0.032 -0.028 -0.037 -0.017 -0.01  -0.038 -0.035 -0.016 -0.027 -0.042 -0.027 -0.006 -0.024 -0.021 -0.024  0.001 -0.025 -0.03 ]
+k=1.3 target trigger offset mean -0.0266 sd 0.0129 | mean (target - matched train) -0.0173 | mean trigger step 114.3 | per-ep z: [-0.037 -0.042 -0.022 -0.043 -0.048 -0.017 -0.01  -0.04  -0.035 -0.014 -0.027 -0.042 -0.027 -0.006 -0.024 -0.021 -0.024  0.001 -0.025 -0.03 ]
+k=1.4 target trigger offset mean -0.0267 sd 0.0130 | mean (target - matched train) -0.0173 | mean trigger step 114.2 | per-ep z: [-0.037 -0.042 -0.022 -0.043 -0.048 -0.017 -0.01  -0.04  -0.035 -0.014 -0.027 -0.043 -0.027 -0.006 -0.024 -0.021 -0.024  0.001 -0.025 -0.03 ]
+k=1.5 target trigger offset mean -0.0290 sd 0.0160 | mean (target - matched train) -0.0197 | mean trigger step 112.8 | per-ep z: [-0.053 -0.042 -0.022 -0.043 -0.048 -0.017 -0.01  -0.04  -0.052 -0.014 -0.027 -0.058 -0.027 -0.006 -0.024 -0.021 -0.024  0.001 -0.025 -0.03 ]
+k=1.7 target trigger offset mean -0.0380 sd 0.0298 | mean (target - matched train) -0.0286 | mean trigger step 106.7 | per-ep z: [-0.053 -0.145 -0.022 -0.044 -0.048 -0.019 -0.01  -0.053 -0.052 -0.012 -0.027 -0.058 -0.048 -0.007 -0.047 -0.035 -0.024  0.001 -0.025 -0.032]
+k=2.0 target trigger offset mean -0.0519 sd 0.0400 | mean (target - matched train) -0.0426 | mean trigger step 96.8 | per-ep z: [-0.053 -0.148 -0.133 -0.044 -0.05  -0.034 -0.021 -0.055 -0.066 -0.012 -0.132 -0.058 -0.048 -0.007 -0.048 -0.035 -0.024  0.001 -0.025 -0.047]
+train matched per-ep z: [ 0.007 -0.03  -0.022 -0.01  -0.021  0.006 -0.007 -0.001  0.005 -0.018 -0.017  0.001 -0.012  0.001 -0.021 -0.013 -0.018  0.004 -0.023  0.001]
+
+```

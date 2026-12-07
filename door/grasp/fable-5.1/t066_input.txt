@@ -1,0 +1,12 @@
+OUTPUT of code run 65 of at most 150:
+```
+quat [ 0.962 -0.214  0.129  0.111] hand y axis [-0.44  -0.884  0.159] hand x [ 0.875 -0.382  0.296] hand z [ 0.201 -0.269 -0.942]
+door in-plane dir (door->handle) [0.523 0.852 0.   ]
+train turn lateral offset mean 0.0141 std 0.0074
+train pull lateral offset mean 0.0070 std 0.0086
+train open lateral offset mean 0.0106 std 0.0056
+target turn lateral offset mean 0.0147 std 0.0083
+target pull lateral offset mean 0.0187 std 0.0136
+target open lateral offset mean 0.0233 std 0.0033
+
+```

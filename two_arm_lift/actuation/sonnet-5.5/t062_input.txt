@@ -1,0 +1,15 @@
+OUTPUT of code run 61 of at most 150:
+```
+original       target states 1step |dv| succ eps [30.0, 18.6, 13.9, 7.4] | fail eps [31.7, 17.8, 17.1, 11.3]
+G1 functional  target states 1step |dv| succ eps [18.5, 14.8, 9.9, 4.9] | fail eps [18.8, 12.3, 12.0, 7.4]
+G1 saved       target states 1step |dv| succ eps [22.6, 17.5, 12.0, 7.3] | fail eps [22.7, 15.8, 15.2, 11.6]
+G1 saved           train  grip0 sign flips 0.0066 |dgrip|>0.2 0.0005
+G1 saved           train  grip1 sign flips 0.0144 |dgrip|>0.2 0.0002
+G1 saved           target grip0 sign flips 0.0133 |dgrip|>0.2 0.0034
+G1 saved           target grip1 sign flips 0.0192 |dgrip|>0.2 0.0005
+mean-replace only  train  grip0 sign flips 0.0066 |dgrip|>0.2 0.0005
+mean-replace only  train  grip1 sign flips 0.0144 |dgrip|>0.2 0.0002
+mean-replace only  target grip0 sign flips 0.0133 |dgrip|>0.2 0.0034
+mean-replace only  target grip1 sign flips 0.0192 |dgrip|>0.2 0.0005
+
+```

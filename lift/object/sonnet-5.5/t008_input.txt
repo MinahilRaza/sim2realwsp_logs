@@ -1,0 +1,12 @@
+OUTPUT of code run 7 of at most 150:
+```
+{'W0': (256, 60), 'b0': (256,), 'W1': (256, 256), 'b1': (256,), 'W2': (8, 256), 'b2': (8,)}
+tr hold-phase n 34440 a_grip mean 0.559 frac<0 0.193 frac>0.5 0.643
+tg hold-phase n 5982 a_grip mean 0.487 frac<0 0.239 frac>0.5 0.608
+base mean action [ 0.001 -0.128 -0.004  0.04   0.     0.063 -0.001  0.487]
+cube z -3.5mm (cube_pos z only) mean d action [ 0.035 -0.01  -0.002  0.002  0.017 -0.018  0.01  -0.021]
+g2c z -3.5mm only mean d action [ 0.003  0.008  0.    -0.004  0.003 -0.004  0.003 -0.008]
+cube z & g2c z -3.5mm mean d action [ 0.038 -0.002 -0.001 -0.002  0.02  -0.022  0.013 -0.029]
+finger q1 -4mm, q2 +4mm (width -8mm) mean d action [ 0.095 -0.078  0.131 -0.102 -0.029  0.081 -0.135 -0.029]
+
+```

@@ -1,0 +1,44 @@
+OUTPUT of code run 3 of at most 150:
+```
+initial milk_pos diff per episode (target - train):
+0 [ 0.     0.    -0.025] train milk_pos [ 0.119 -0.318  0.885] target [ 0.119 -0.318  0.859] succ True
+1 [ 0.     0.    -0.025] train milk_pos [ 0.181 -0.324  0.885] target [ 0.181 -0.324  0.859] succ False
+2 [ 0.     0.    -0.025] train milk_pos [ 0.023 -0.215  0.885] target [ 0.023 -0.215  0.859] succ True
+3 [ 0.     0.    -0.025] train milk_pos [ 0.211 -0.208  0.885] target [ 0.211 -0.208  0.859] succ True
+4 [ 0.     0.    -0.025] train milk_pos [ 0.174 -0.383  0.885] target [ 0.174 -0.383  0.859] succ False
+5 [ 0.     0.    -0.025] train milk_pos [ 0.134 -0.384  0.885] target [ 0.134 -0.384  0.859] succ False
+6 [ 0.     0.    -0.025] train milk_pos [ 0.132 -0.198  0.885] target [ 0.132 -0.198  0.859] succ True
+7 [ 0.     0.    -0.025] train milk_pos [ 0.086 -0.339  0.885] target [ 0.086 -0.339  0.859] succ True
+8 [ 0.     0.    -0.025] train milk_pos [ 0.077 -0.254  0.885] target [ 0.077 -0.254  0.859] succ True
+9 [ 0.     0.    -0.025] train milk_pos [ 0.11  -0.21   0.885] target [ 0.11  -0.21   0.859] succ True
+10 [ 0.     0.    -0.025] train milk_pos [ 0.062 -0.243  0.885] target [ 0.062 -0.243  0.859] succ True
+11 [ 0.     0.    -0.025] train milk_pos [ 0.181 -0.261  0.885] target [ 0.181 -0.261  0.859] succ True
+12 [ 0.     0.    -0.025] train milk_pos [ 0.1   -0.267  0.885] target [ 0.1   -0.267  0.859] succ True
+15 [ 0.     0.    -0.025] train milk_pos [ 0.092 -0.081  0.885] target [ 0.092 -0.081  0.859] succ False
+24 [ 0.     0.    -0.025] train milk_pos [ 0.167 -0.372  0.885] target [ 0.167 -0.372  0.859] succ False
+25 [ 0.     0.    -0.025] train milk_pos [ 0.128 -0.35   0.885] target [ 0.128 -0.35   0.859] succ False
+35 [ 0.     0.    -0.025] train milk_pos [ 0.186 -0.308  0.885] target [ 0.186 -0.308  0.859] succ False
+37 [ 0.     0.    -0.025] train milk_pos [ 0.19  -0.212  0.885] target [ 0.19  -0.212  0.859] succ False
+39 [ 0.     0.    -0.025] train milk_pos [ 0.214 -0.388  0.885] target [ 0.214 -0.388  0.859] succ False
+40 [ 0.     0.    -0.025] train milk_pos [ 0.192 -0.391  0.885] target [ 0.192 -0.391  0.859] succ False
+milk z at t=0 train: min/max 0.885 0.885
+milk z at t=0 target: min/max 0.8595 0.8595
+milk z at t=5 train:  [0.881 0.881 0.881 0.881 0.881 0.881]  target [0.862 0.862 0.862 0.862 0.862 0.862]
+milk quat t=0 train [[ 0.     0.     0.858 -0.514]
+ [ 0.     0.     0.626  0.78 ]
+ [ 0.     0.     0.347  0.938]
+ [ 0.     0.     0.944 -0.33 ]]
+target [[ 0.     0.     0.858 -0.514]
+ [ 0.     0.     0.626  0.78 ]
+ [ 0.     0.     0.347  0.938]
+ [ 0.     0.     0.944 -0.33 ]]
+milk quat t=5 train [[ 0.    -0.     0.858 -0.514]
+ [ 0.     0.     0.626  0.78 ]
+ [ 0.     0.     0.347  0.938]
+ [-0.     0.     0.944 -0.33 ]]
+target [[ 0.     0.     0.858 -0.514]
+ [ 0.     0.     0.626  0.78 ]
+ [ 0.    -0.     0.347  0.938]
+ [ 0.     0.     0.944 -0.33 ]]
+
+```

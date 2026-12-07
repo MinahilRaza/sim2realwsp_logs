@@ -1,0 +1,20 @@
+OUTPUT of code run 118 of at most 150:
+```
+0.54, E1 +0.27 (peak +0.9 @t30-60), WG4 +0.29, WG5 +0.09 (peak +0.94 @t30).
+  Policy hold height feedback is weak (d up-cmd / d perceived lift = -0.05/-0.20 mm/step per mm).
+- Uncovered stalls (gate off) lie at rh 13.2-14.3cm (seed 8 r0, seed 3 r1), overlapping side-bar grasps (rh ~13.3-14) -> rho kept 0.13.
+- Gate fired in 6% of TRAIN r0 lifted steps -> added shared 'pot resting' unit (pot_z < 0.91) -> WG5.
+- WG5 = E1 + band gate (k2=4, k4=.5, rho .13, band 1.2-3.5cm, pot_z<.91), 13 layer-0 units L0U3=[88,35,198,101,7,129,116,223,124,224,17,78,20], 2 layer-1 units [150,71].
+  built-vs-ideal corr .979/.996; gate off in lifted steps; surrogate TG P(no wedge both) 0.791 (orig .612), TR .844 (orig .743).
+- CURRENT EDIT = WG5 (saved run 115, backup /work/best_3).
+
+## FINAL (runs 116-118)
+- Submitted check (run 116): target stall states gate-on 59%/67%; where on, cmd r0 [23,0,-22] -> [17,4,+7] mm, r1 [8,-30,-12] -> [2,-28,+21]; up>0 99-100%.
+  Hold up-cmd submitted = E1 (target 26.1/16.0 vs orig 22.5/8.4). Gate-on train t<80 7%/6%, t>=100 2%; target t<80 44%/35%.
+- Per-failure coverage (recorded target failures): addressed seeds 4,5 (r0), 7 (r1 + r0 partial), 8 (r0 partial), 0/9 (r1 only);
+  not addressed: 1 (r0 far sideways side +7), 3 (r0 below band, r1 rh 13.2-14), 10 (r1 rh~13.2-14); 11 = hold failure (E1 helps).
+- Expected target success: orig ~27% -> ~40-55% (uncertain; contact behaviour after unloading not modelled).
+- FINAL SUBMISSION = WG5 (/work/edited == /work/best_3).
+
+
+```

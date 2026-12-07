@@ -1,0 +1,9 @@
+OUTPUT of code run 16 of at most 150:
+```
+hold phase (train, n=35925): grip0 cmd mean 0.707 p5 0.372 frac<0 0.0001 | with noise: mean 0.706 frac<0 0.0005, sign flips 0.0004
+                          grip1 cmd mean 0.450 p5 0.028 frac<0 0.0363 | with noise: frac<0 0.0376, sign flips 0.0074
+  robot0 hold-phase cmd disp rms (mm) clean [30. 20. 30.]  noise-induced change rms [0. 0. 0.]
+  robot1 hold-phase cmd disp rms (mm) clean [30. 20. 20.]  noise-induced change rms [0. 0. 0.]
+hold phase (target, n=4407): grip0 frac<0 0.0036 p5 0.329 | grip1 frac<0 0.0356 p5 0.041
+
+```

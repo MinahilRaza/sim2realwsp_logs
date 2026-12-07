@@ -1,0 +1,7 @@
+OUTPUT of code run 34 of at most 150:
+```
+edited tensors: ['W0']
+['W0.npy']
+check cols zero: 0.0  other cols unchanged: 0.0
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 36 of at most 150:
+```
+TRAIN approach window (25..5 steps before sustained close):
+recorded: mean finger 0.0384, frac<0.037 0.20, a7 flip rate 0.17
+surrogate: mean finger 0.0345, frac<0.037 0.55, a7 flip rate 0.27
+TARGET:
+recorded: mean finger 0.0360, frac<0.037 0.33, a7 flip rate 0.13
+surrogate: mean finger 0.0356, frac<0.037 0.30, a7 flip rate 0.21
+rec ep1 t=60..95 a7 [-0.7 -0.7 -0.7 -0.7 -0.7 -0.6 -0.6 -0.6 -0.6 -0.6 -0.7 -0.7 -0.7 -0.7 -0.8 -0.8 -0.8 -0.9 -0.9 -0.9 -0.9 -0.9 -0.9 -0.8 -0.8 -0.7 -0.7 -0.6 -0.5 -0.5 -0.4 -0.3 -0.2 -0.2 -0.1]
+fingers [0.0398 0.0398 0.0398 0.0398 0.0398 0.0399 0.0399 0.0399 0.0399 0.0399 0.0399 0.0399 0.0399 0.04   0.04   0.04   0.04   0.04   0.04   0.04   0.04   0.04   0.04   0.04   0.04   0.04   0.04   0.04
+ 0.04   0.04   0.04   0.04   0.04   0.04   0.04  ]
+
+```

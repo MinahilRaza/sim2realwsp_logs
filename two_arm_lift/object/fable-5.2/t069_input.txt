@@ -1,0 +1,60 @@
+OUTPUT of code run 68 of at most 150:
+```
+===== virt_zonly =====
+def virt_zonly(obs, db=DB):
+    """exact vertical-only virtual shift: handles -2db, pot centre -db (upright approx via axis), grippers perceived 2db lower (min-norm IK, orientation kept); g2h unchanged"""
+    o = obs.copy(); ez = np.array([0, 0, 1.0])
+    h0 = obs[..., F['handle0_xpos']]; h1 = obs[..., F['handle1_xpos']]; c = obs[..., F['pot_pos']]
+    axis = ((h0 + h1) / 2 - c); axis = axis / np.linalg.norm(axis, axis=-1, keepdims=True)
+    o[..., F['pot_pos']] = c + db * axis - 2 * db * ez
+    o[..., F['handle0_xpos']] = h0 - 2 * db * ez; o[..., F['handle1_xpos']] = h1 - 2 * db * ez
+    for r in (0, 1):
+        q = obs[..., F[f'robot{r}_joint_pos']]; qn = ik_shift(q, r, np.broadcast_to(-2 * db * ez, q.shape[:-1] + (3,)))
+        o[..., F[f'robot{r}_joint_pos']] = qn; o[..., F[f'robot{r}_joint_pos_cos']] = np.cos(qn); o[..., F[f'robot{r}_joint_pos_sin']] = np.sin(qn)
+        o[..., F[f'robot{r}_eef_pos']] = obs[..., F[f'robot{r}_eef_pos']] - 2 * db * ez
+    return o
+
+
+===== virt_exact =====
+def virt_exact(obs, db=DB):
+    """exact virtual 'training-pot' observation for a target observation: handles/grippers shifted by -D_i,
+    D0 = +db*u + 2db*ez, D1 = -db*u + 2db*ez, u = unit vector handle1->handle0; joints by exact IK (orientation kept)"""
+    o = obs.copy()
+    h0 = obs[..., F['handle0_xpos']]; h1 = obs[..., F['handle1_xpos']]; c = obs[..., F['pot_pos']]
+    u = (h0 - h1) / np.linalg.norm(h0 - h1, axis=-1, keepdims=True)
+    ez = np.array([0, 0, 1.0])
+    D0 = db * u + 2 * db * ez; D1 = -db * u + 2 * db * ez
+    axis = ((h0 + h1) / 2 - c); axis = axis / np.linalg.norm(axis, axis=-1, keepdims=True)   # pot up axis
+    o[..., F['pot_pos']] = c + db * axis - 2 * db * ez
+    o[..., F['handle0_xpos']] = h0 - D0; o[..., F['handle1_xpos']] = h1 - D1
+    for r, D in ((0, D0), (1, D1)):
+        q = obs[..., F[f'robot{r}_joint_pos']]
+        qn = ik_shift(q, r, -D)
+        o[..., F[f'robot{r}_joint_pos']] = qn; o[..., F[f'robot{r}_joint_pos_cos']] = np.cos(qn); o[..., F[f'robot{r}_joint_pos_sin']] = np.sin(qn)
+        o[..., F[f'robot{r}_eef_pos']] = obs[..., F[f'robot{r}_eef_pos']] - D
+    return o
+
+
+early approach t3-12 (n=200, s median 1.00):
+    median pre-clip   orig: sh0 +3.15 grip0 -0.97 sh1 +2.13 grip1 -0.95 | B: sh0 +2.81 grip0 -0.88 sh1 +1.67 grip1 -0.88 | exact virtual (s-matched): sh0 +2.98 grip0 -0.87 sh1 +1.84 grip1 -0.92
+    B minus exact (s-matched): sh0 med -0.16 rms 0.19 grip0 med -0.03 rms 0.08 sh1 med -0.04 rms 0.16 grip1 med +0.06 rms 0.10 | all 16 outputs rms 0.26; orig minus exact rms 0.34
+near handle, r0 ungrasped (|z|<8mm) (n=500, s median 0.99):
+    median pre-clip   orig: sh0 +0.22 grip0 +0.68 sh1 -0.15 grip1 +0.24 | B: sh0 -0.36 grip0 +0.68 sh1 -0.89 grip1 +0.45 | exact virtual (s-matched): sh0 -0.18 grip0 +0.53 sh1 -0.43 grip1 +0.34
+    B minus exact (s-matched): sh0 med +0.03 rms 0.22 grip0 med +0.08 rms 0.20 sh1 med -0.10 rms 0.29 grip1 med +0.10 rms 0.13 | all 16 outputs rms 0.36; orig minus exact rms 0.61
+near handle, r1 ungrasped (|z|<8mm) (n=500, s median 0.96):
+    median pre-clip   orig: sh0 -0.17 grip0 +0.69 sh1 -0.13 grip1 +0.40 | B: sh0 -1.07 grip0 +0.59 sh1 -1.15 grip1 +0.63 | exact virtual (s-matched): sh0 -1.12 grip0 +0.47 sh1 -1.09 grip1 +0.72
+    B minus exact (s-matched): sh0 med +0.00 rms 0.15 grip0 med +0.12 rms 0.13 sh1 med -0.06 rms 0.33 grip1 med -0.08 rms 0.13 | all 16 outputs rms 0.31; orig minus exact rms 0.64
+both grasped, pot on table (n=246, s median 0.89):
+    median pre-clip   orig: sh0 +0.28 grip0 +0.77 sh1 -0.56 grip1 +0.65 | B: sh0 -0.38 grip0 +0.87 sh1 -1.16 grip1 +0.80 | exact virtual (s-matched): sh0 -0.35 grip0 +0.84 sh1 -1.07 grip1 +0.69
+    B minus exact (s-matched): sh0 med -0.01 rms 0.12 grip0 med +0.02 rms 0.07 sh1 med -0.03 rms 0.19 grip1 med +0.10 rms 0.14 | all 16 outputs rms 0.21; orig minus exact rms 0.49
+lift (n=500, s median 0.90):
+    median pre-clip   orig: sh0 -0.51 grip0 +1.12 sh1 -0.79 grip1 +0.67 | B: sh0 -0.94 grip0 +1.15 sh1 -1.47 grip1 +0.80 | exact virtual (s-matched): sh0 -0.96 grip0 +0.97 sh1 -1.42 grip1 +0.73
+    B minus exact (s-matched): sh0 med +0.02 rms 0.17 grip0 med +0.12 rms 0.40 sh1 med -0.01 rms 0.16 grip1 med +0.04 rms 0.18 | all 16 outputs rms 0.57; orig minus exact rms 0.88
+hold (n=500, s median 0.94):
+    median pre-clip   orig: sh0 -0.27 grip0 +1.01 sh1 -0.36 grip1 +0.55 | B: sh0 -0.86 grip0 +1.13 sh1 -1.13 grip1 +0.59 | exact virtual (s-matched): sh0 -0.93 grip0 +0.66 sh1 -0.78 grip1 +0.45
+    B minus exact (s-matched): sh0 med +0.09 rms 0.21 grip0 med +0.36 rms 0.52 sh1 med -0.29 rms 0.40 grip1 med +0.10 rms 0.22 | all 16 outputs rms 0.62; orig minus exact rms 0.90
+stalled on rim (r0 ungrasped, z 15-25mm, t>40) (n=500, s median 0.99):
+    median pre-clip   orig: sh0 +0.46 grip0 -0.32 sh1 +0.17 grip1 +0.39 | B: sh0 -0.21 grip0 -0.19 sh1 -0.62 grip1 +0.51 | exact virtual (s-matched): sh0 -0.13 grip0 -0.19 sh1 -0.28 grip1 +0.41
+    B minus exact (s-matched): sh0 med +0.04 rms 0.15 grip0 med +0.09 rms 0.13 sh1 med -0.13 rms 0.29 grip1 med +0.10 rms 0.13 | all 16 outputs rms 0.28; orig minus exact rms 0.50
+
+```

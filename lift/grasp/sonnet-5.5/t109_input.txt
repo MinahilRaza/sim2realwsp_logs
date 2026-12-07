@@ -1,0 +1,15 @@
+OUTPUT of code run 107 of at most 150:
+```
+thr | TRAIN: touched, failures covered / total failures, pre-lift eps, post-lift eps, successes touched, steps || TARGET: same
+ -2.0 |  40, 9/9, pre 37, post 12, succ touched 31, steps  1795 || 13, 3/3, pre 11, post  3, succ touched 10, steps  817
+ -2.5 |  26, 9/9, pre 16, post 12, succ touched 17, steps  1536 ||  7, 3/3, pre  5, post  2, succ touched  4, steps  542
+ -3.0 |  18, 9/9, pre  8, post 12, succ touched  9, steps  1412 ||  5, 2/3, pre  3, post  2, succ touched  3, steps  446
+ -3.5 |  15, 8/9, pre  6, post 11, succ touched  7, steps  1253 ||  5, 2/3, pre  3, post  2, succ touched  3, steps  416
+ -4.0 |  13, 7/9, pre  4, post 10, succ touched  6, steps   974 ||  5, 2/3, pre  3, post  2, succ touched  3, steps  402
+ -5.0 |   8, 5/9, pre  3, post  6, succ touched  3, steps   535 ||  5, 2/3, pre  3, post  2, succ touched  3, steps  349
+TRAIN failing episodes (e, first gate t, gate steps): [(8, 461, 33), (22, 320, 179), (37, 164, 120), (38, 492, 7), (57, 70, 346), (65, 74, 317), (84, 138, 2), (86, 234, 125), (89, 314, 158)]
+   steps left for a retry at first activation: [39, 180, 336, 8, 430, 426, 362, 266, 186]
+TARGET failing episodes (e, first gate t, gate steps): [(6, -1, 0), (15, 116, 384), (16, 79, 4)]
+   steps left for a retry at first activation: [384, 421]
+
+```

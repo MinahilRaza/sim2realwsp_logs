@@ -1,0 +1,28 @@
+OUTPUT of code run 9 of at most 150:
+```
+clip_obs 10.0 epsilon 1e-08
+door_pos           mean [-0.1993 -0.3258  1.1   ]  std [0.0065 0.0302 0.0001]
+handle_pos         mean [-0.1131 -0.2282  1.0273]  std [0.0357 0.0431 0.0495]
+door_to_eef_pos    mean [-0.079  -0.1289  0.0779]  std [0.0333 0.0537 0.0549]
+handle_to_eef_pos  mean [ 0.0072 -0.0313  0.0053]  std [0.0177 0.0538 0.0183]
+eef_pos            mean [-0.1203 -0.1969  1.0221]  std [0.0337 0.0619 0.0549]
+hinge_qpos         mean [0.0571]  std [0.1144]
+handle_qpos        mean [0.4948]  std [0.5699]
+
+normalised range of handle fields: train [-1.2509 -0.696  -1.5615 -4.028  -4.792  -1.3244] [3.0173 3.3143 2.0944 1.7314 0.6418 4.2731]
+                                  target [-1.089  -0.8607 -1.7763 -3.3832 -4.495  -1.6946] [3.407  3.4084 1.5372 2.1288 0.6678 4.174 ]
+fraction of clipped entries overall: train [0. 0. 0. 0. 0. 0.]  any field train: 7.8125e-06  target: 4.6875e-06
+bias 0.01 m in normalised units: handle_pos x 0.28042353788371566  handle_to_eef x 0.5639912153860326  ; noise 0.003 m -> [0.0841 0.0696 0.0606] [0.1692 0.0558 0.1637]
+
+noise-induced action std (rms over all train steps), per action dim: [0.0157 0.0233 0.0093 0.0404 0.0134 0.0139 0.0237 0.0409]
+noise-induced MEAN action shift, mean over all steps: [-0.0001 -0.0001  0.0001 -0.0014  0.0003  0.0001 -0.0001 -0.0004]
+noise-induced MEAN action shift, rms over steps (includes MC error ~std/4): [0.004  0.006  0.0024 0.0108 0.0034 0.0035 0.0059 0.0103]
+typical action magnitude rms: [0.4836 0.5227 0.7213 0.8632 0.3351 0.3768 0.1666 0.5642]
+steps   0- 30: noise std [0.014 0.02  0.    0.044 0.008 0.01  0.022 0.047]  mean shift [ 0.     0.     0.     0.     0.    -0.    -0.    -0.001]
+steps  30- 60: noise std [0.023 0.034 0.014 0.052 0.015 0.014 0.028 0.058]  mean shift [-0.    -0.001  0.    -0.002  0.    -0.     0.001  0.001]
+steps  60- 90: noise std [0.025 0.024 0.017 0.073 0.022 0.015 0.037 0.077]  mean shift [-0.001 -0.001  0.    -0.002  0.    -0.    -0.    -0.001]
+steps  90-130: noise std [0.025 0.018 0.014 0.065 0.014 0.014 0.026 0.057]  mean shift [-0.001 -0.001 -0.    -0.003  0.    -0.    -0.    -0.001]
+steps 130-200: noise std [0.016 0.024 0.01  0.036 0.015 0.016 0.023 0.038]  mean shift [-0.    -0.    -0.    -0.001  0.    -0.    -0.    -0.   ]
+steps 200-500: noise std [0.012 0.023 0.007 0.029 0.012 0.013 0.022 0.029]  mean shift [ 0.     0.     0.    -0.001  0.     0.    -0.    -0.   ]
+
+```

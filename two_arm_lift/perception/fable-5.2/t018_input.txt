@@ -1,0 +1,11 @@
+OUTPUT of code run 17 of at most 150:
+```
+edited tensors: ['b0']  files: ['b0.npy']
+stored b0 equals formula: max diff 0.00e+00
+shapes ok: True  other tensors untouched: True
+best_1 copy identical: True
+finite: True  b0 change: rms 0.0721, max 0.2012, units changed by >0.1: 40 of 256
+real target obs: rms(orig - intended) 0.0628 -> rms(edit - intended) 2.10e-16
+689
+
+```

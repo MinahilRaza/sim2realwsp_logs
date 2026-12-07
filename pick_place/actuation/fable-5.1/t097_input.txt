@@ -1,0 +1,24 @@
+OUTPUT of code run 95 of at most 150:
+```
+train max early change ep3 t=2 joint6: orig +4.26 edit +5.59; |v| at t: 0.127 rad/s
+train mean |da| at steps 0,1,2,3,5,10: [np.float64(0.032), np.float64(0.313), np.float64(0.342), np.float64(0.328), np.float64(0.312), np.float64(0.434)]
+target mean |da| at steps 0,1,2,3,5,10: [np.float64(0.031), np.float64(0.057), np.float64(0.057), np.float64(0.126), np.float64(0.228), np.float64(0.19)]
+normalised |v| 99.9th pct: train [2.4  2.18 2.49 2.63 3.13 2.12 2.68] 
+                 target*1.39 [2.42 2.25 2.49 2.79 2.7  2.23 2.78]
+fraction of target*1.39 velocity entries beyond the training per-joint max: 0.00013
+
+ep9: carton xy at t=0 [ 0.11 -0.21]  at grasp (121) [ 0.122 -0.217]  at t=300 [ 0.151 -0.335]  tilt at 121: 7.2 deg
+  t= 60 dz=+0.106 dxy=0.043 milk z=0.881 eef z=0.987 gripq=0.039 a7=-0.36 grasp=0 tilt=  0.0
+  t= 70 dz=+0.101 dxy=0.024 milk z=0.881 eef z=0.982 gripq=0.039 a7=+0.48 grasp=0 tilt=  0.0
+  t= 80 dz=+0.078 dxy=0.022 milk z=0.881 eef z=0.959 gripq=0.030 a7=+1.01 grasp=0 tilt=  0.0
+  t= 90 dz=+0.064 dxy=0.016 milk z=0.881 eef z=0.946 gripq=0.018 a7=-1.16 grasp=0 tilt=  2.8
+  t=100 dz=+0.043 dxy=0.022 milk z=0.883 eef z=0.926 gripq=0.014 a7=-1.94 grasp=0 tilt=  9.5
+  t=110 dz=+0.024 dxy=0.029 milk z=0.883 eef z=0.907 gripq=0.035 a7=+2.53 grasp=0 tilt=  6.4
+  t=121 dz=+0.018 dxy=0.022 milk z=0.882 eef z=0.900 gripq=0.019 a7=+1.04 grasp=1 tilt=  7.2
+  t=130 dz=+0.018 dxy=0.026 milk z=0.889 eef z=0.907 gripq=0.014 a7=+1.94 grasp=0 tilt=  7.9
+  t=150 dz=+0.038 dxy=0.050 milk z=0.881 eef z=0.919 gripq=0.007 a7=-0.21 grasp=0 tilt=  0.1
+  t=200 dz=+0.043 dxy=0.053 milk z=0.881 eef z=0.924 gripq=0.007 a7=-0.48 grasp=0 tilt=  0.1
+  t=300 dz=+0.008 dxy=0.019 milk z=0.838 eef z=0.846 gripq=0.020 a7=+1.58 grasp=1 tilt= 90.0
+  t=499 dz=-0.005 dxy=0.007 milk z=0.857 eef z=0.852 gripq=0.014 a7=+0.76 grasp=1 tilt=104.2
+
+```

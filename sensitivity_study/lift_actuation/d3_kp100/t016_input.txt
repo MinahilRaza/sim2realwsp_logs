@@ -1,0 +1,13 @@
+OUTPUT of code run 15 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-15>", line 14, in <module>
+    tl=np.array([(e,t) for e in range(100) for t in range(tA[e]-6,tA[e]+14,4) if tA[e]>40]); sets['train grasp/lift']=(T['obs'][tl[:,0],tl[:,1]],True)
+                                                                                                                       ~~~~~~~~^^^^^^^^^^^^^^^^^
+IndexError: index 501 is out of bounds for axis 1 with size 500
+
+```

@@ -1,0 +1,15 @@
+OUTPUT of code run 76 of at most 150:
+```
+target t=45..80: push with recorded fingers 1.09 -> fingers open 1.42 ; train same window recorded push 1.22
+H4 a7 in that window: mean -0.99, p(a7<0) 1.00
+d
+- h1[29] = clean 'within 10 cm' detector (+0.97 far, -0.6 at 8-10 cm, +1.00 door open). H4+W2[7,29]+=0.2 (b2 comp.) opens fingers
+  before first touch in 90-95% eps (H4: 60-75%) but doubles final-approach perturbation (mean |dA| 0.16-0.18 vs 0.08, peak 0.30 at t~35).
+- Recorded data: straddle geometry (dy~-0.022, fingers>=0.025) is reached at t~55 in BOTH envs; failure develops afterwards as fingers close.
+  H4 already gives a7=-1 at saturation in t=40-60 for all 20 target eps and p(a7<0)>=0.87 for the whole near phase -> keep minimal H4.
+- Door opens TOWARD the robot (door y +0.085 m while opening): the policy pulls by hooking the door-side finger behind the handle,
+  so the handle must be between the pads for the pull too -> finger caging is needed for both turn and pull.
+- Final: H4 = W2[7,79]+=0.8, W2[7,65]+=0.3, b2[7]-=1.1 (saved in run 65, verified run 71, copy in /work/best_1).
+
+
+```

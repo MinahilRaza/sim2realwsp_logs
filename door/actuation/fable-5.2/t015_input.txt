@@ -1,0 +1,16 @@
+OUTPUT of code run 14 of at most 150:
+```
+train plant {'A': np.float64(0.4539), 'B': np.float64(0.0878), 'C': np.float64(0.0351), 'E': np.float64(0.0025), 'kp': 50.0, 'kd': np.float64(14.1421)}
+target plant {'A': np.float64(0.5522), 'B': np.float64(0.057), 'C': np.float64(0.038), 'E': np.float64(0.0016), 'kp': 30.0, 'kd': np.float64(10.9545)}
+train fitted C, E = [0.034 0.002]  theory 0.0351 0.0025
+   joint_acc obs vs model: corr 0.860, slope 0.908
+target fitted C, E = [0.038 0.002]  theory 0.038 0.0016
+   joint_acc obs vs model: corr 0.883, slope 0.959
+n near states 47084  qbar [ 0.37  0.59 -0.52 -2.57  0.14  3.45  0.79]
+eef_pos Jacobian (m/rad), R2 [0.991 0.997 0.984]
+[[ 0.119 -0.077  0.128  0.396 -0.143  0.063  0.1  ]
+ [ 0.49  -0.099  0.51  -0.031 -0.085 -0.022 -0.238]
+ [-0.029 -0.167 -0.123 -0.004  0.053 -0.047  0.581]]
+eef_quat Jacobian R2 [0.623 0.995 0.981 0.992]  eef_quat_site R2 [0.99  0.998 0.989 0.989]
+
+```

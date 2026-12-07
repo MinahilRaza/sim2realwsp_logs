@@ -1,0 +1,36 @@
+OUTPUT of code run 85 of at most 150:
+```
+<class 'list'> 100
+[('offset', 94, np.float64(39.598176672404946), np.float32(3.7682261)), ('offset', 135, np.float64(39.60267597744323), np.float32(3.6675713)), ('offset', 59, np.float64(38.524030137816446), np.float32(3.2674863)), ('offset', 136, np.float64(53.47896566578785), np.float32(3.0952857)), ('offset', 136, np.float64(20.680978883785233), np.float32(3.9606788)), ('offset', 113, np.float64(21.994679440191476), np.float32(3.4406345)), ('offset', 94, np.float64(29.020938814210414), np.float32(2.8766167)), ('offset', 87, np.float64(39.6026805247695), np.float32(3.1373394)), ('offset', 67, np.float64(48.39
+('orig', 'tg d2') [('offset', 94, np.float64(39.598176672404946), np.float32(3.7682261)), ('offset', 135, np.float64(39.60267597744323), np.float32(3.6675713)), ('offset', 59, np
+('orig', 'tg d1') [('offset', 96, np.float64(48.73897732150926), np.float32(3.7828858)), ('offset', 137, np.float64(44.56881332305114), np.float32(3.979789)), ('offset', 58, np.f
+('orig', 'tg d3') [('offset', 98, np.float64(36.15964712821305), np.float32(3.8833387)), ('offset', 133, np.float64(20.680978042269857), np.float32(3.8003466)), ('narrow', 57, np
+('orig', 'mid d2') [('offset', 88, np.float64(65.52874984640809), np.float32(3.9827578)), ('narrow', 124, np.float64(21.99467944018619), np.float32(1.7903802)), ('narrow', 52, np.
+('orig', 'train') [('offset', 77, np.float64(64.3229455926569), np.float32(3.3566177)), ('narrow', 110, np.float64(41.05532433724626), np.float32(0.9722827)), ('clean', 49, np.fl
+('vel1.2+QP', 'tg d2') [('offset', 104, np.float64(77.90304087549234), np.float32(3.8713913)), ('offset', 144, np.float64(39.602681775329344), np.float32(3.957514)), ('narrow', 62, np
+('vel1.2+QP', 'tg d1') [('offset', 103, np.float64(68.08701707552031), np.float32(3.953833)), ('offset', 142, np.float64(48.739847599662355), np.float32(3.8501449)), ('narrow', 62, np
+('vel1.2+QP', 'tg d3') [('offset', 104, np.float64(79.90162861936969), np.float32(3.7673328)), ('offset', 145, np.float64(36.312691851259544), np.float32(3.8920686)), ('narrow', 60, n
+('vel1.2+QP', 'mid d2') [('offset', 89, np.float64(73.78642212593029), np.float32(3.91731)), ('narrow', 125, np.float64(53.478965666678704), np.float32(0.4898833)), ('narrow', 52, np.f
+('vel1.2+QP', 'train') [('offset', 79, np.float64(65.17308565724002), np.float32(2.6615458)), ('offset', 110, np.float64(52.71863792581581), np.float32(2.7509794)), ('offset', 51, np.
+('vel1.4', 'tg d2') [('offset', 104, np.float64(79.99999999924071), np.float32(3.9408543)), ('offset', 146, np.float64(73.78642212600991), np.float32(3.9079204)), ('offset', 59, np
+('vel1.4', 'tg d1') [('offset', 104, np.float64(77.90304116085423), np.float32(3.9386404)), ('offset', 145, np.float64(68.0870171300252), np.float32(3.7821617)), ('clean', 59, np.f
+('vel1.4', 'tg d3') [('offset', 105, np.float64(79.99999999910182), np.float32(3.843177)), ('offset', 146, np.float64(79.99999999999596), np.float32(3.876935)), ('clean', 58, np.fl
+('vel1.4', 'mid d2') [('offset', 90, np.float64(77.90304116079683), np.float32(3.8037121)), ('offset', 124, np.float64(53.478965666678704), np.float32(3.703059)), ('offset', 52, np.
+('vel1.4', 'train') [('clean', 81, np.float64(58.07997020585093), np.float32(2.2262053)), ('stall', -1, nan, nan), ('offset', 52, np.float64(67.98778485782806), np.float32(3.586566
+('vel1.4+QP', 'tg d2') [('offset', 104, np.float64(79.99999999924071), np.float32(3.941137)), ('offset', 146, np.float64(73.78642212600991), np.float32(3.9140236)), ('offset', 59, np.
+('vel1.4+QP', 'tg d1') [('offset', 104, np.float64(77.90304116085423), np.float32(3.939186)), ('offset', 145, np.float64(68.0870171300252), np.float32(3.7826219)), ('clean', 59, np.fl
+('vel1.4+QP', 'tg d3') [('offset', 105, np.float64(79.99999999910182), np.float32(3.8437512)), ('offset', 146, np.float64(79.99999999999596), np.float32(3.8910131)), ('clean', 59, np.
+('vel1.4+QP', 'mid d2') [('offset', 90, np.float64(77.90304116079683), np.float32(3.8040414)), ('offset', 124, np.float64(53.478965666678704), np.float32(3.7050664)), ('offset', 53, np
+('vel1.4+QP', 'train') [('clean', 81, np.float64(60.661893441788024), np.float32(2.2264943)), ('stall', -1, nan, nan), ('offset', 52, np.float64(67.98778485782806), np.float32(3.55540
+('vel1.6+QP', 'tg d2') [('offset', 106, np.float64(79.99999999924071), np.float32(3.8848584)), ('offset', 146, np.float64(79.99999999999999), np.float32(3.776637)), ('offset', 60, np.
+('vel1.6+QP', 'tg d1') [('offset', 105, np.float64(79.99999999960623), np.float32(3.8772638)), ('offset', 145, np.float64(73.78642212600991), np.float32(3.8152947)), ('offset', 60, np
+('vel1.6+QP', 'tg d3') [('offset', 107, np.float64(79.99999999910182), np.float32(3.8521457)), ('offset', 147, np.float64(79.99999999999999), np.float32(3.976534)), ('offset', 60, np.
+('vel1.6+QP', 'mid d2') [('offset', 103, np.float64(48.74840659309508), np.float32(2.7635162)), ('offset', 133, np.float64(69.42208254865758), np.float32(3.9769015)), ('offset', 54, np
+('vel1.6+QP', 'train') [('stall', -1, nan, nan), ('stall', -1, nan, nan), ('offset', 106, np.float64(60.966562278025805), np.float32(3.9534707)), ('offset', 101, np.float64(58.6511095
+('b7 -0.3', 'tg d2') [('offset', 101, np.float64(73.78642179785813), np.float32(3.8203576)), ('offset', 143, np.float64(31.369443705640766), np.float32(3.91021)), ('offset', 60, np.
+('b7 -0.3', 'tg d1') [('offset', 100, np.float64(61.212236220671535), np.float32(3.7753117)), ('offset', 141, np.float64(48.73984759966174), np.float32(3.9768796)), ('offset', 61, n
+('b7 -0.3', 'tg d3') [('offset', 102, np.float64(72.14128767282654), np.float32(3.8663414)), ('offset', 146, np.float64(20.68097888497814), np.float32(3.9687202)), ('narrow', 62, np
+('b7 -0.3', 'mid d2') [('offset', 87, np.float64(73.78642212585824), np.float32(3.9229114)), ('narrow', 125, np.float64(45.12199516332834), np.float32(1.9549651)), ('narrow', 52, np.
+('b7 -0.3', 'train') [('offset', 77, np.float64(65.17308565724002), np.float32(3.3566177)), ('narrow', 112, np.float64(44.147032500675934), np.float32(0.9737377)), ('clean', 47, np.
+
+```

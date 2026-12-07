@@ -1,0 +1,7 @@
+OUTPUT of code run 29 of at most 150:
+```
+orig robot0 [mean cos, frac restoring] (array([0.191, 0.369]), 517)  robot1 (array([0.129, 0.398]), 517)
+fixA robot0 [mean cos, frac restoring] (array([-0.217,  0.689]), 517)  robot1 (array([-0.321,  0.772]), 517)
+fixB robot0 [mean cos, frac restoring] (array([-0.138,  0.623]), 517)  robot1 (array([-0.244,  0.712]), 517)
+
+```

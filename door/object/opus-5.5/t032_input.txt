@@ -1,0 +1,10 @@
+OUTPUT of code run 31 of at most 150:
+```
+tr approach  n   8012 a7 pct5/25/50/75/95 [-0.94 -0.48 -0.09  0.3   0.72]  frac>0 0.44  frac>0.3 0.25 frac>0.5 0.13 | fing median 0.0181
+tr turning   n   8255 a7 pct5/25/50/75/95 [-1.   -0.38 -0.01  0.46  1.  ]  frac>0 0.49  frac>0.3 0.33 frac>0.5 0.23 | fing median 0.0344
+tr pulling   n  33733 a7 pct5/25/50/75/95 [-0.01  0.26  0.54  0.76  0.88]  frac>0 0.95  frac>0.3 0.71 frac>0.5 0.54 | fing median 0.0245
+tg approach  n   1578 a7 pct5/25/50/75/95 [-1.   -0.39  0.05  0.34  0.65]  frac>0 0.54  frac>0.3 0.29 frac>0.5 0.13 | fing median 0.0140
+tg turning   n   7015 a7 pct5/25/50/75/95 [-0.9  -0.46  0.02  0.65  1.  ]  frac>0 0.51  frac>0.3 0.39 frac>0.5 0.31 | fing median 0.0180
+tg pulling   n   1407 a7 pct5/25/50/75/95 [-0.51  0.09  0.39  0.54  1.  ]  frac>0 0.79  frac>0.3 0.62 frac>0.5 0.26 | fing median 0.0104
+
+```

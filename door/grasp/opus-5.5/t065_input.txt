@@ -1,0 +1,12 @@
+OUTPUT of code run 64 of at most 150:
+```
+  TRAIN  grasp: n=  292 slope d(asym)/d(lat) = -0.069 mm per 10mm push (p=3.3e-02), mean asym-rate +0.424 mm/step
+  TRAIN  turn : n= 6543 slope d(asym)/d(lat) = -0.039 mm per 10mm push (p=3.1e-09), mean asym-rate +0.037 mm/step
+  TRAIN  pull : n= 4676 slope d(asym)/d(lat) = +0.006 mm per 10mm push (p=4.6e-01), mean asym-rate +0.115 mm/step
+  TRAIN  hold : n=29163 slope d(asym)/d(lat) = +0.028 mm per 10mm push (p=6.8e-147), mean asym-rate +0.007 mm/step
+  TARGET grasp: n=   64 slope d(asym)/d(lat) = -0.162 mm per 10mm push (p=5.4e-03), mean asym-rate +0.421 mm/step
+  TARGET turn : n= 1578 slope d(asym)/d(lat) = -0.032 mm per 10mm push (p=3.5e-04), mean asym-rate +0.044 mm/step
+  TARGET pull : n= 1085 slope d(asym)/d(lat) = +0.002 mm per 10mm push (p=9.3e-01), mean asym-rate +0.350 mm/step
+  TARGET hold : n= 5024 slope d(asym)/d(lat) = -0.002 mm per 10mm push (p=5.1e-01), mean asym-rate +0.028 mm/step
+
+```

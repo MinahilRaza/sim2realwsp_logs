@@ -1,0 +1,27 @@
+OUTPUT of code run 59 of at most 150:
+```
+TG G1 full             r0 dev mm @10/20/30/39:   6.5  12.0  15.0  19.0 | r1@39  10.1 | pk spd 0.380 spd30+ 0.197 | d0@20/39 0.059 0.073 | dq/j mrad [12. 13.  5.  4.  4. 26. 12.]
+TR G1 full             r0 dev mm @10/20/30/39:   6.3  16.2  24.7  32.9 | r1@39   8.7 | pk spd 0.281 spd30+ 0.176 | d0@20/39 0.064 0.050 | dq/j mrad [18. 16. 10.  7.  8. 12.  4.]
+    reach0-25   per-joint 1step [ 5.9 29.2  4.   0.5  6.3 26.8 11.4] mean 12.01
+    grasp25-60  per-joint 1step [ 8.3 28.   6.1  6.   6.4  3.1 11.6] mean 9.93
+    lift60-120  per-joint 1step [ 5.8 22.4  3.1 13.2  4.   4.7  9. ] mean 8.87
+    hold150+    per-joint 1step [1.8 9.5 4.2 5.8 1.2 1.4 2.4] mean 3.75
+TG no wrist damp s=1   r0 dev mm @10/20/30/39:   7.0  13.6  15.4  19.4 | r1@39  10.3 | pk spd 0.390 spd30+ 0.208 | d0@20/39 0.059 0.073 | dq/j mrad [13. 14.  6.  5. 10. 26. 14.]
+TR no wrist damp s=1   r0 dev mm @10/20/30/39:   6.0  15.0  24.5  34.0 | r1@39   8.8 | pk spd 0.286 spd30+ 0.183 | d0@20/39 0.063 0.051 | dq/j mrad [18. 16. 10.  7.  3. 12.  4.]
+    reach0-25   per-joint 1step [ 5.9 29.2  4.   0.5 12.8 26.8 13.2] mean 13.20
+    grasp25-60  per-joint 1step [ 8.3 28.   6.1  6.  10.8  3.1 15.1] mean 11.06
+    lift60-120  per-joint 1step [ 5.8 22.4  3.1 13.2  6.7  4.7 14.1] mean 9.98
+    hold150+    per-joint 1step [1.8 9.5 4.2 5.8 2.5 1.4 3.6] mean 4.11
+TG no wrist damp s=.9  r0 dev mm @10/20/30/39:   6.9  13.1  15.1  19.6 | r1@39  10.0 | pk spd 0.388 spd30+ 0.205 | d0@20/39 0.059 0.072 | dq/j mrad [13. 13.  5.  4.  8. 26. 13.]
+TR no wrist damp s=.9  r0 dev mm @10/20/30/39:   6.0  15.2  24.3  33.6 | r1@39   8.8 | pk spd 0.285 spd30+ 0.181 | d0@20/39 0.064 0.050 | dq/j mrad [18. 16. 10.  7.  3. 12.  4.]
+    reach0-25   per-joint 1step [ 5.9 29.2  4.   0.5  8.9 26.8 12. ] mean 12.47
+    grasp25-60  per-joint 1step [ 8.3 28.   6.1  6.   9.2  3.1 13.6] mean 10.61
+    lift60-120  per-joint 1step [ 5.8 22.4  3.1 13.2  6.2  4.7 11.5] mean 9.54
+    hold150+    per-joint 1step [1.8 9.5 4.2 5.8 1.8 1.4 2.2] mean 3.81
+sel0 joint map [(0, 7), (1, 20), (2, 230), (3, 17), (4, 221), (5, 223), (6, 88)] gov 101
+11 units r0 arm   train mean|da| 0.0305 frac>0.1 0.070 | target 0.0444 0.144
+11 units r0 grip  train mean|da| 0.0233 frac>0.1 0.016 | target 0.0351 0.051
+11 units r1 arm   train mean|da| 0.0328 frac>0.1 0.078 | target 0.0425 0.129
+11 units r1 grip  train mean|da| 0.0278 frac>0.1 0.030 | target 0.0356 0.057
+
+```

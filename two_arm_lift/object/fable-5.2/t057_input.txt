@@ -1,0 +1,27 @@
+OUTPUT of code run 56 of at most 150:
+```
+class grasp: n train 644, n target 246
+class lift: n train 2734, n target 581
+class hold: n train 16573, n target 1157
+|d_B| 0.106 (old d_n 0.089); cos(d_B, d_n) +0.88; raw contrast kept 0.80
+early t3-12: train [0.87 0.97 1.04 1.12 1.21] | target [0.65 0.86 0.97 1.1  1.19]
+grasp : train [-0.21 -0.11 -0.    0.11  0.22] | target [-0.15 -0.07 -0.01  0.08  0.19]
+lift  : train [-0.18 -0.1  -0.    0.09  0.22] | target [-0.18 -0.07  0.01  0.08  0.16]
+hold  : train [-0.12 -0.07 -0.    0.07  0.14] | target [-0.13 -0.06  0.    0.06  0.14]
+train recorded t13-20    [0.49 0.68 0.82 0.9  0.97] | target succ [0.19 0.38 0.53 0.69 0.84] | target fail [0.33 0.47 0.64 0.81 0.93]
+train recorded t21-30    [-0.1   0.2   0.39  0.54  0.74] | target succ [-0.29 -0.1   0.08  0.29  0.44] | target fail [-0.03  0.21  0.36  0.57  0.78]
+train recorded t31-40    [-0.26 -0.14 -0.    0.17  0.37] | target succ [-0.17  0.02  0.13  0.21  0.32] | target fail [-0.03  0.16  0.26  0.49  0.7 ]
+train recorded t41-50    [-0.29 -0.13 -0.01  0.13  0.32] | target succ [-0.31 -0.    0.1   0.16  0.29] | target fail [-0.1   0.09  0.23  0.51  0.67]
+train recorded t51-90    [-0.2  -0.11 -0.02  0.09  0.25] | target succ [-0.15 -0.09  0.04  0.13  0.24] | target fail [-0.06  0.1   0.26  0.51  0.61]
+train recorded t91-150   [-0.17 -0.1  -0.03  0.09  0.23] | target succ [-0.13 -0.07 -0.01  0.11  0.21] | target fail [-0.03  0.09  0.28  0.45  0.56]
+train recorded t151-499  [-0.13 -0.1  -0.04  0.07  0.26] | target succ [-0.15 -0.07 -0.04  0.04  0.18] | target fail [0.01 0.12 0.26 0.36 0.46]
+  synthetic height sweep TRAIN hold: -4.2cm +0.034 -2.8cm +0.039 -1.4cm +0.021 +0.0cm +0.015 +1.4cm +0.012 +2.8cm +0.022 +4.2cm +0.011
+  synthetic height sweep TARGET hold: -4.2cm +0.012 -2.8cm +0.013 -1.4cm +0.003 +0.0cm +0.002 +1.4cm -0.000 +2.8cm -0.013 +4.2cm -0.029
+  misaligned_moving    [0.87 0.97 1.04 1.12 1.21]
+  misaligned_hover     [0.71 0.78 0.83 0.88 0.94]
+  raised4cm            [0.86 0.93 1.   1.07 1.15]
+  lowered3cm           [0.8  0.9  0.99 1.08 1.18]
+  both_aligned         [0.49 0.61 0.69 0.77 0.91]
+  both_aligned_hover   [0.32 0.37 0.46 0.54 0.61]
+
+```

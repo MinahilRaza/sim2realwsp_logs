@@ -1,0 +1,16 @@
+OUTPUT of code run 5 of at most 150:
+```
+train milk z step0 vs step 20-40 mean: [0.885 0.885 0.885 0.885 0.885] [0.8809 0.8809 0.8809 0.8809 0.8809]
+train first grasp steps [ 80 103  53 107 100  85  79  79  58  73  63  99  71  63  82  -1  60 115  98  59]
+bias vs settled pos [ 0.0149  0.015  -0.0001] noise std [0.0031 0.003  0.0029]
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-5>", line 17, in <module>
+    agree_obs.append(((d_obs<0.05)==flag).mean()); agree_deb.append(((d_deb<0.05)==flag).mean()); agree_true.append(((d_true<0.05)==flag).mean())
+                      ^^^^^^^^^^^^^^^^^^
+ValueError: operands could not be broadcast together with shapes (499,) (500,) 
+
+```

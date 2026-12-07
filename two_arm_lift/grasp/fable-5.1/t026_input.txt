@@ -1,0 +1,30 @@
+OUTPUT of code run 25 of at most 150:
+```
+train: hold-phase steps with |qvel0|>0.02: n=609, mean|da| 0.236, max|da| 1.89, mean da per comp [ 0.02 -0.03  0.03  0.02  0.07 -0.03 -0.02  0.02 -0.04 -0.04  0.01 -0.    0.09 -0.04  0.05  0.01]
+   gripper0 sign flips at those steps: 0.030; orig a0grip mean 0.09 edited 0.11; joint1 orig 0.29 edited 0.26
+   quiet hold steps: n=29218, mean|da| 0.0102, frac any>0.3 0.0145
+target: hold-phase steps with |qvel0|>0.02: n=948, mean|da| 0.235, max|da| 2.00, mean da per comp [-0.   -0.01  0.05  0.03  0.06 -0.03 -0.05  0.   -0.03 -0.06  0.   -0.03  0.03 -0.04  0.01  0.03]
+   gripper0 sign flips at those steps: 0.024; orig a0grip mean -0.05 edited -0.05; joint1 orig 0.33 edited 0.31
+   quiet hold steps: n=5692, mean|da| 0.0174, frac any>0.3 0.0466
+seed  0 succ=1 close0= 42 contact= -1: n steps |da|>0.5:  26; first 12: [ 1  4  5  6  7  8  9 10 11 12 13 27]
+seed  1 succ=1 close0= 61 contact= -1: n steps |da|>0.5:  26; first 12: [ 4  5  6  7  8  9 10 11 12 13 27 29]
+seed  2 succ=1 close0= 28 contact= 47: n steps |da|>0.5:  22; first 12: [ 3  4  5  6  7  8  9 10 11 28 30 31]
+seed  3 succ=1 close0= 31 contact= 48: n steps |da|>0.5:  15; first 12: [ 9 10 34 35 36 37 38 39 41 42 43 44]
+seed  4 succ=1 close0= 66 contact= 81: n steps |da|>0.5:  33; first 12: [ 3  4  5  6  7  8  9 10 11 29 34 36]
+seed  5 succ=1 close0= 38 contact= 53: n steps |da|>0.5:  68; first 12: [ 7  8  9 10 35 39 40 41 42 43 44 46]
+seed  6 succ=1 close0= 45 contact= -1: n steps |da|>0.5:  26; first 12: [ 3  4  5  6  7  8  9 10 11 31 34 36]
+seed  7 succ=1 close0= 31 contact= -1: n steps |da|>0.5:  22; first 12: [ 3  5  6  7  8  9 10 11 30 32 33 34]
+seed  8 succ=1 close0= 21 contact= -1: n steps |da|>0.5:  22; first 12: [ 3  4  5  6  7  8  9 10 11 23 24 25]
+seed  9 succ=1 close0= 29 contact= 50: n steps |da|>0.5:  19; first 12: [ 5  6  7  8  9 10 11 31 33 34 35 37]
+seed 11 succ=0 close0= 28 contact= 42: n steps |da|>0.5: 101; first 12: [ 3  4  5  6  7  8  9 10 11 27 30 31]
+seed 14 succ=0 close0= 55 contact= 90: n steps |da|>0.5:  44; first 12: [ 4  5  6  7  8  9 10 11 12 13 29 30]
+seed 28 succ=0 close0= 42 contact= 62: n steps |da|>0.5: 217; first 12: [ 4  5  6  7  8  9 10 11 12 13 44 45]
+seed 53 succ=0 close0= 22 contact= 82: n steps |da|>0.5: 256; first 12: [ 4  5  6  7  8  9 10 11 12 13 25 26]
+seed 56 succ=0 close0= 26 contact= 42: n steps |da|>0.5: 109; first 12: [ 3  4  5  6  7  8  9 10 11 29 30 31]
+seed 65 succ=0 close0= 41 contact= 56: n steps |da|>0.5:  88; first 12: [ 4  5  6  7  8  9 10 44 46 47 48 49]
+seed 68 succ=0 close0= 19 contact= 36: n steps |da|>0.5:  77; first 12: [ 4  5  6  7  8  9 10 11 12 13 14 23]
+seed 72 succ=0 close0= 24 contact= 41: n steps |da|>0.5:  88; first 12: [ 3  5  6  7  8  9 10 11 12 26 27 28]
+seed 73 succ=0 close0= 31 contact= 47: n steps |da|>0.5:  28; first 12: [ 3  4  5  6  7  8  9 10 11 34 35 36]
+seed 79 succ=0 close0= 38 contact= 53: n steps |da|>0.5:  25; first 12: [ 5  6  7  8  9 10 41 42 44 45 46 47]
+
+```

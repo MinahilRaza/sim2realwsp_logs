@@ -1,0 +1,24 @@
+OUTPUT of code run 24 of at most 150:
+```
+grip target before action (np.float64(0.2834824833800738), np.float64(0.5082981537682953)) after action (np.float64(0.2880756521545271), np.float64(0.9433257380447782))
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-24>", line 29, in <module>
+    Z,GO,A=rollout(W_orig,o,a,tc-25,40)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "<cell-24>", line 22, in rollout
+    o_n=synth_obs(o_t, qn, q, qprev, o_t[35:42], gn, g, mp, mq)
+  File "<cell-23>", line 31, in synth_obs
+    T=fk_flange(q); p=T[:3,3]+sol[:3]+T[:3,2]*sol[3]
+  File "<cell-9>", line 7, in fk_flange
+    for i in range(7): T=T@dh(A[i],D[i],AL[i],q[i])
+                           ~~^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell-9>", line 3, in dh
+    return np.array([[ct, -st, 0, a],[st*ca, ct*ca, -sa, -d*sa],[st*sa, ct*sa, ca, d*ca],[0,0,0,1]])
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: setting an array element with a sequence. The requested array has an inhomogeneous shape after 2 dimensions. The detected shape was (4, 4) + inhomogeneous part.
+
+```

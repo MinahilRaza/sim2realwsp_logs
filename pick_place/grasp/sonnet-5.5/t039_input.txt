@@ -1,0 +1,6 @@
+OUTPUT of code run 38 of at most 150:
+```
+train fitted r (ramp/step) 0.1744 alpha 0.259 rmse gap 0.00441
+target fitted r (ramp/step) 0.0639 alpha 0.202 rmse gap 0.00085
+
+```

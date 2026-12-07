@@ -1,0 +1,23 @@
+OUTPUT of code run 26 of at most 150:
+```
+pairs: 200
+joint position difference target - train on pairs (rad): mean abs [0.   0.01 0.01 0.   0.   0.   0.01]
+joint velocity: train median |v| [0.15 0.16 0.06 0.16 0.15 0.15 0.14]  target median |v|/0.71 [0.15 0.16 0.05 0.16 0.15 0.15 0.14]
+joint acc: train median [ 0.15 -0.16 -0.07 -0.16  0.14 -0.16 -0.14]  target median [ 0.05 -0.05 -0.04 -0.06  0.05 -0.05 -0.05]
+outputs on target start states vs training outputs at the corresponding slowed-time step (fingers set open/still in both):
+  unchanged reading          mean |pre-clip diff| arm 0.334 per joint [0.36 0.12 0.26 0.27 0.37 0.23 0.74] | gripper 0.443 (mean signed +0.441) | clipped arm diff 0.049
+  vel/0.71                   mean |pre-clip diff| arm 0.211 per joint [0.36 0.09 0.17 0.15 0.21 0.21 0.29] | gripper 0.148 (mean signed +0.063) | clipped arm diff 0.043
+  vel/0.71, acc/0.71         mean |pre-clip diff| arm 0.218 per joint [0.37 0.09 0.18 0.16 0.21 0.21 0.31] | gripper 0.148 (mean signed +0.066) | clipped arm diff 0.045
+  vel/0.71, acc/0.5          mean |pre-clip diff| arm 0.230 per joint [0.38 0.1  0.19 0.16 0.22 0.23 0.33] | gripper 0.151 (mean signed +0.067) | clipped arm diff 0.047
+  acc/0.5 only               mean |pre-clip diff| arm 0.343 per joint [0.38 0.12 0.26 0.27 0.37 0.27 0.73] | gripper 0.445 (mean signed +0.438) | clipped arm diff 0.049
+   train steps 3-5: unchanged    arm 0.298 gripper 0.447 signed +0.447
+   train steps 3-5: vel          arm 0.195 gripper 0.186 signed +0.154
+   train steps 3-5: vel+acc/0.5  arm 0.203 gripper 0.156 signed +0.108
+   train steps 6-8: unchanged    arm 0.286 gripper 0.391 signed +0.388
+   train steps 6-8: vel          arm 0.200 gripper 0.142 signed +0.020
+   train steps 6-8: vel+acc/0.5  arm 0.222 gripper 0.155 signed +0.029
+   train steps 9-12: unchanged    arm 0.398 gripper 0.479 signed +0.476
+   train steps 9-12: vel          arm 0.233 gripper 0.124 signed +0.026
+   train steps 9-12: vel+acc/0.5  arm 0.255 gripper 0.144 signed +0.065
+
+```

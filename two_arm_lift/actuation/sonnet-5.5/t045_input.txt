@@ -1,0 +1,104 @@
+OUTPUT of code run 44 of at most 150:
+```
+===== build_G1
+def build_G1(sel0, sel1, s=0.851, s1=0.5, c=-1.93, v0=0.154, K=12.0, k0=0.2, damp_joints=range(7)):
+    W={n:np.asarray(W0[n]).astype(np.float64).copy() for n in NAMES}
+    L=list(sel0[:7]); S=sel0[7]; Rr=list(sel1[:7])
+    # fold mean contributions of repurposed units
+    W['b1']+=W['W1'][:,sel0]@mh0[sel0]; W['W1'][:,sel0]=0
+    W['b2']+=W['W2'][:,sel1]@mh1[sel1]; W['W2'][:,sel1]=0
+    # scale robot0 arm rows (policy's own command)
+    sv=np.full(7,s); sv[1]=s1
+    W['W2'][0:7,:]*=sv[:,None]; W['b2'][0:7]*=sv
+    # layer-0 relays: linear velocity channels and joint-1 saturating channel
+    for j,u in enumerate(L):
+        W['W0'][u,:]=0; W['W0'][u,40+j]=k0*sd[40+j]; W['b0'][u]=k0*mu[40+j]
+    W['W0'][S,:]=0; W['W0'][S,41]=sd[41]/v0; W['b0'][S]=mu[41]/v0
+    # layer-1 relays
+    for j,u in enumerate(Rr):
+        eps=0.02 if j==1 else 0.1
+        W['W1'][u,:]=0; W['b1'][u]=0
+        if j in damp_joints:
+            W['W1'][u,L[j]]=eps*(c/k0) if j!=1 else eps*((c-K)/k0)
+        if j==1: W['W1'][u,S]=eps*K*v0
+        W['W2'][:,u]=0; W['W2'][j,u]=1.0/eps
+    return W
+
+===== mean_replace
+def mean_replace(W, units0, units1):
+    W={n:np.asarray(W[n]).copy() for n in NAMES}
+    W['b1']=W['b1']+W['W1'][:,units0]@h0.mean(0)[units0]; W['W1'][:,units0]=0
+    W['b2']=W['b2']+W['W2'][:,units1]@h1.mean(0)[units1]; W['W2'][:,units1]=0
+    return W
+
+===== candG
+def candG(o, s1, gov_joints, v0=0.154, K=12.0):
+    z=zfun(W0,o); a=np.clip(z,-1,1); v=o[:,40:47]; s=np.full(7,0.851); s[1]=s1
+    f=-1.93*v
+    for j in gov_joints: f[:,j]+=lim(v[:,j],v0,K)
+    a[:,0:7]=np.clip(s*z[:,0:7]+f,-1,1); return a
+
+===== candG1sub
+def candG1sub(o, damp_joints, s_other=0.851, s1=0.5, v0=0.154, K=12.0):
+    z=zfun(W0,o); a=np.clip(z,-1,1); v=o[:,40:47]; s=np.full(7,s_other); s[1]=s1
+    for j in damp_joints: s[j]=0.851 if j!=1 else s1
+    f=np.zeros_like(v)
+    for j in damp_joints: f[:,j]=-1.93*v[:,j]
+    f[:,1]+=lim(v[:,1],v0,K)
+    a[:,0:7]=np.clip(s*z[:,0:7]+f,-1,1); return a
+
+===== sim_batch_f
+def sim_batch_f(actfn, O0, zetas, nsteps=25):
+    N=O0.shape[0]; o=O0.astype(np.float64).copy()
+    Es=[disc(50,zetas[0]),disc(50,zetas[1])]
+    q=[o[:,19:26].copy(),o[:,69:76].copy()]; v=[o[:,40:47].copy(),o[:,90:97].copy()]; gs=[o[:,65:69].copy(),o[:,115:119].copy()]
+    prev=[o[:,57:61].copy(),o[:,107:111].copy()]
+    OBS=[];ACT=[]
+    for t in range(nsteps):
+        OBS.append(o.copy()); a=actfn(o); ACT.append(a); o=o.copy()
+        for arm in [0,1]:
+            off=0 if arm==0 else 50; E=Es[arm]; aa=a[:,0:7] if arm==0 else a[:,8:15]; ga=a[:,7:8] if arm==0 else a[:,15:16]
+            g=q[arm]+0.05*aa
+            qn=E[0,0]*q[arm]+E[0,1]*v[arm]+E[0,2]*g; vn=E[1,0]*q[arm]+E[1,1]*v[arm]+E[1,2]*g
+            acc=50*(g-qn)-2*np.sqrt(50)*zetas[arm]*vn; q[arm]=qn; v[arm]=vn
+            gs[arm]=np.concatenate([gs[arm],ga,np.ones((N,1))],1)@fits[('grip','train',arm)]
+            pos,Rw=fk_pos_rot(arm,qn)
+            qa=R.from_matrix(np.einsum('nij,jk->nik',Rw,fits[(arm,'eef_quat')])).as_quat(); flip=(qa*prev[arm]).sum(1)<0; qa[flip]*=-1; prev[arm]=qa
+            qs=R.from_matrix(np.einsum('nij,jk->nik',Rw,fits[(arm,'eef_quat_site')])).as_quat(); qs[qs[:,3]<0]*=-1
+            o[:,19+off:26+off]=qn; o[:,26+off:33+off]=np.cos(qn); o[:,33+off:40+off]=np.sin(qn); o[:,40+off:47+off]=vn; o[:,47+off:54+off]=acc
+            o[:,54+off:57+off]=pos; o[:,57+off:61+off]=qa; o[:,61+off:65+off]=qs; o[:,65+off:69+off]=gs[arm]
+            if arm==0: o[:,13:16]=o[:,7:10]-pos
+            else: o[:,16:19]=o[:,10:13]-pos
+    return np.array(OBS).transpose(1,0,2), np.array(ACT).transpose(1,0,2)
+
+===== metrics2
+def metrics2(SO,name):
+    dev0=np.linalg.norm(SO[:,:,54:57]-REF_O[:,:,54:57],axis=2); dev1=np.linalg.norm(SO[:,:,104:107]-REF_O[:,:,104:107],axis=2)
+    d0=np.linalg.norm(SO[:,:,13:16],axis=2); sp0=np.linalg.norm(SO[:,:,40:47],axis=2)
+    print('%-26s r0 dev mm @10/20/30/39: %5.1f %5.1f %5.1f %5.1f | r1 dev@39 %5.1f | r0 peak spd %.3f, spd 30-39 %.3f | d0@20/30/39 %.3f %.3f %.3f'%(
+        name,*(dev0[:,[10,20,30,39]].mean(0)*1000),dev1[:,39].mean()*1000,sp0.max(1).mean(),sp0[:,30:].mean(),*d0[:,[20,30,39]].mean(0)))
+
+===== intended
+def intended(o, s=0.851, s1=0.5):
+    z=zfun(Wbase,o); a=np.clip(z,-1,1); v=o[:,40:47]; sv=np.full(7,s); sv[1]=s1
+    f=-1.93*v; f[:,1]+=lim(v[:,1],0.154,12.0); a[:,0:7]=np.clip(sv*z[:,0:7]+f,-1,1); return a
+
+===== phi
+def phi(Hx): return (Hx-m_rest)@dvec/(dvec@dvec)
+
+===== lim
+def lim(v,v0,K): return -K*(v-v0*np.tanh(v/v0))
+
+===== cand_act
+def cand_act(o, kind):
+    z=zfun(W0,o); a=np.clip(z,-1,1); v=o[:,40:47]; z0=z[:,0:7]
+    if kind=='R0': return a
+    if kind=='ideal': a[:,0:7]=np.clip(0.851*np.clip(z0,-1,1)-1.93*v,-1,1); return a
+    s=np.full(7,0.851); f=-1.93*v
+    if kind=='V2': s[1]=0.28
+    if kind=='D1': s[1]=0.5; f[:,1]+=lim(v[:,1],0.06,8)
+    if kind=='D2': f[:,1]+=lim(v[:,1],0.03,12)
+    a[:,0:7]=np.clip(s*z0+f,-1,1); return a
+
+
+```

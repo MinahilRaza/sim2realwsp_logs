@@ -1,0 +1,21 @@
+OUTPUT of code run 49 of at most 150:
+```
+alpha=1 equals W_A1: True | clip check: max |x60|,|x61| train 2.66 target 2.66
+orig      jam push: ep7[-22,+36,-14] ep5[-16,+38,-13] ep16[-16,+33,-10] ep9[-27,-2,+1]
+alpha 0.50 jam push: ep7[-24,+4,+3] ep5[-20,+33,-8] ep16[-20,+25,-5] ep9[-28,-27,+15]
+alpha 0.75 jam push: ep7[-26,-12,+11] ep5[-21,+28,-5] ep16[-22,+18,-2] ep9[-29,-34,+19]
+alpha 1.00 jam push: ep7[-27,-26,+19] ep5[-22,+21,-1] ep16[-24,+10,+2] ep9[-29,-38,+22]
+train orig  {'turn': (np.float64(16.76), np.float64(0.022), np.float64(0.49)), 'pull': (np.float64(51.74), np.float64(0.053), np.float64(0.631)), 'hold': (np.float64(39.23), np.float64(0.551), np.float64(0.996))}
+train a0.50 {'turn': (np.float64(16.17), np.float64(0.144), np.float64(0.582)), 'pull': (np.float64(54.26), np.float64(0.213), np.float64(0.8)), 'hold': (np.float64(43.41), np.float64(0.725), np.float64(0.999))}
+train a0.75 {'turn': (np.float64(15.95), np.float64(0.204), np.float64(0.622)), 'pull': (np.float64(55.18), np.float64(0.289), np.float64(0.851)), 'hold': (np.float64(45.02), np.float64(0.797), np.float64(1.0))}
+train a1.00 {'turn': (np.float64(15.76), np.float64(0.261), np.float64(0.66)), 'pull': (np.float64(55.95), np.float64(0.362), np.float64(0.885)), 'hold': (np.float64(46.52), np.float64(0.86), np.float64(1.0))}
+target orig  {'turn': (np.float64(13.87), np.float64(-0.087), np.float64(0.409)), 'pull': (np.float64(44.7), np.float64(0.169), np.float64(0.694)), 'hold': (np.float64(33.72), np.float64(0.358), np.float64(0.997))}
+target a0.50 {'turn': (np.float64(13.36), np.float64(0.024), np.float64(0.49)), 'pull': (np.float64(51.29), np.float64(0.442), np.float64(0.903)), 'hold': (np.float64(44.93), np.float64(0.701), np.float64(1.0))}
+target a0.75 {'turn': (np.float64(13.17), np.float64(0.077), np.float64(0.528)), 'pull': (np.float64(53.24), np.float64(0.529), np.float64(0.936)), 'hold': (np.float64(49.72), np.float64(0.833), np.float64(1.0))}
+target a1.00 {'turn': (np.float64(13.0), np.float64(0.128), np.float64(0.562)), 'pull': (np.float64(55.03), np.float64(0.608), np.float64(0.948)), 'hold': (np.float64(53.81), np.float64(0.926), np.float64(1.0))}
+  alpha0.5 train: |da_arm| by phase [np.float64(0.0052), np.float64(0.0389), np.float64(0.0412), np.float64(0.0566)]  a7 sign agree [np.float64(0.988), np.float64(0.908), np.float64(0.825), np.float64(0.997)]
+  alpha0.5 target: |da_arm| by phase [np.float64(0.0543), np.float64(0.0366), np.float64(0.091), np.float64(0.1247)]  a7 sign agree [np.float64(0.93), np.float64(0.919), np.float64(0.791), np.float64(0.997)]
+  alpha1.0 train: |da_arm| by phase [np.float64(0.0097), np.float64(0.0697), np.float64(0.0727), np.float64(0.0915)]  a7 sign agree [np.float64(0.98), np.float64(0.83), np.float64(0.732), np.float64(0.996)]
+  alpha1.0 target: |da_arm| by phase [np.float64(0.0996), np.float64(0.0652), np.float64(0.1465), np.float64(0.2081)]  a7 sign agree [np.float64(0.894), np.float64(0.847), np.float64(0.746), np.float64(0.997)]
+
+```

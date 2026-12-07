@@ -1,0 +1,18 @@
+OUTPUT of code run 7 of at most 150:
+```
+robot0: base yaw 90 deg, tool offset t = [-0.      0.      0.2035], base pos = [ 0.    -0.56   0.912], rms residual = 0.085 mm, max 0.396 mm
+robot1: base yaw -90 deg, tool offset t = [ 0.     -0.      0.2034], base pos = [-0.      0.56    0.9119], rms residual = 0.074 mm, max 0.269 mm
+robot0: jacobian one-step prediction rms err 0.0754 mm vs rms motion 2.062 mm
+   tool rotation (R7^T Re) mean:
+ [[ 0.7067  0.7075 -0.    ]
+ [-0.7075  0.7067  0.    ]
+ [ 0.     -0.      1.    ]] 
+   std max 0.00010079417801512156
+robot1: jacobian one-step prediction rms err 0.0672 mm vs rms motion 1.754 mm
+   tool rotation (R7^T Re) mean:
+ [[ 0.7068  0.7074 -0.    ]
+ [-0.7074  0.7068 -0.    ]
+ [-0.      0.      1.    ]] 
+   std max 8.703216457799171e-05
+
+```

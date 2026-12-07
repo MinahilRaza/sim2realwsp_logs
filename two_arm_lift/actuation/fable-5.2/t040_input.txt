@@ -1,0 +1,20 @@
+OUTPUT of code run 39 of at most 150:
+```
+per-episode pace, 100 training episodes (states visited by the original policy):
+  reach 0-25      all joints: median 1.08, 10-90% 0.99..1.15, min 0.96 max 1.18 | joint 1: median 1.03, 10-90% 0.94..1.17, min 0.81 max 1.26
+  approach 25-40  all joints: median 1.07, 10-90% 0.99..1.15, min 0.95 max 1.23 | joint 1: median 1.05, 10-90% 0.92..1.14, min 0.82 max 1.18
+  lift 40-80      all joints: median 1.14, 10-90% 1.05..1.26, min 1.00 max 1.31 | joint 1: median 1.03, 10-90% 0.87..1.31, min 0.81 max 1.46
+  hold 150+       all joints: median 1.00, 10-90% 0.87..1.04, min 0.85 max 1.19 | joint 1: median 0.88, 10-90% 0.78..2.49, min 0.74 max 7.88
+  joint-1 reach pace vs initial conditions: corr with handle0 lateral offset -0.42, with |lateral offset| -0.34, pot x -0.46, pot y 0.32
+    handle0 lateral offset [-20, -8) cm: n=26, joint-1 reach pace median 1.06 (min 0.81, max 1.20), all-joint reach pace 1.12, lift pace 1.14
+    handle0 lateral offset [ -8,  0) cm: n=28, joint-1 reach pace median 1.11 (min 0.94, max 1.26), all-joint reach pace 1.11, lift pace 1.21
+    handle0 lateral offset [  0,  8) cm: n=26, joint-1 reach pace median 1.01 (min 0.95, max 1.17), all-joint reach pace 1.03, lift pace 1.21
+    handle0 lateral offset [  8, 20) cm: n=20, joint-1 reach pace median 0.96 (min 0.85, max 1.08), all-joint reach pace 0.99, lift pace 1.06
+per-episode pace on the 20 target episodes (recorded states; robot0 was running ahead there):
+  reach 0-25      all joints: median 1.07, 10-90% 1.00..1.12 | joint 1: median 1.04, 10-90% 0.95..1.13
+  approach 25-40  all joints: median 1.11, 10-90% 1.01..1.18 | joint 1: median 0.99, 10-90% 0.84..1.08
+  lift 40-80      all joints: median 1.07, 10-90% 1.03..1.24 | joint 1: median 0.97, 10-90% 0.85..1.21
+  hold 150+       all joints: median 1.00, 10-90% 0.90..1.05 | joint 1: median 0.83, 10-90% 0.79..1.16
+unedited reference, training episodes: reach pace all joints median 1.79 (10-90% 1.79..1.79)
+
+```

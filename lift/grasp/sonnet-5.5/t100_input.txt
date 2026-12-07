@@ -1,0 +1,23 @@
+OUTPUT of code run 98 of at most 150:
+```
+TRAIN: steps early 25  pre-lift 88  post-lift 1324
+   pre-lift: 8 episodes; success among them 0.75
+     (e, nsteps, first t, fs at first, success): [(16, 11, 79, 80, 1), (18, 21, 117, 24, 1), (28, 1, 77, 80, 1), (57, 37, 70, 80, 0), (59, 1, 80, 80, 1), (65, 3, 74, 80, 0), (67, 12, 99, 24, 1), (90, 2, 78, 80, 1)]
+   post-lift: 12 episodes; success among them 0.25
+     (e, nsteps, first t, fs at first, success): [(8, 33, 461, 7, 0), (15, 19, 315, 2, 1), (22, 179, 320, 7, 0), (23, 55, 129, 17, 1), (37, 120, 164, 38, 0), (38, 7, 492, 7, 0), (54, 3, 432, 7, 1), (57, 309, 191, 31, 0), (65, 314, 186, 25, 0), (84, 2, 138, 40, 0), (86, 125, 234, 8, 0), (89, 158, 314, 7, 0)]
+TARGET: steps early 4  pre-lift 396  post-lift 50
+   pre-lift: 3 episodes; success among them 0.33
+     (e, nsteps, first t, fs at first, success): [(15, 384, 116, 2, 0), (16, 4, 79, 80, 0), (18, 8, 355, 15, 1)]
+   post-lift: 2 episodes; success among them 1.00
+     (e, nsteps, first t, fs at first, success): [(0, 24, 151, 37, 1), (8, 26, 121, 30, 1)]
+pre-lift train eps: gz at first active step and 10 steps later; fs 10 steps later
+16 -3.01 -1.64 76.2 1
+18 -3.02 -3.8 8.6 1
+28 -3.22 -0.66 76.3 1
+57 -4.84 -3.04 25.9 0
+59 -3.33 -0.74 76.3 1
+65 -3.6 -2.2 43.5 0
+67 -3.03 -4.84 2.7 1
+90 -3.81 -1.26 76.3 1
+
+```

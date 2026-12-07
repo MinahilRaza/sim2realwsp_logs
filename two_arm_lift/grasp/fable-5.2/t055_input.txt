@@ -1,0 +1,15 @@
+OUTPUT of code run 54 of at most 150:
+```
+states: robot0 at handle, fingers travelling, hand not yet risen.  train n=446  target n=178
+train  orig (reference)  r0 cmd xyz [-24.6, -6.5, -16.9]  r1 cmd xyz [-1.1, 10.8, -13.1] | grip0 raw mean  0.72 frac>0 0.933 | grip1 raw mean  0.42 frac>0 0.888
+target orig              r0 cmd xyz [-16.0, -2.3, -7.0]  r1 cmd xyz [2.8, 6.6, -4.7] | grip0 raw mean  0.74 frac>0 0.949 | grip1 raw mean  0.48 frac>0 0.831
+target A1.5              r0 cmd xyz [-22.1, -4.9, -11.8]  r1 cmd xyz [2.9, 6.3, -4.7] | grip0 raw mean  0.73 frac>0 0.955 | grip1 raw mean  0.47 frac>0 0.831
+target A2                r0 cmd xyz [-27.4, -7.1, -15.8]  r1 cmd xyz [2.8, 6.1, -4.7] | grip0 raw mean  0.71 frac>0 0.955 | grip1 raw mean  0.46 frac>0 0.831
+target A2.5              r0 cmd xyz [-31.9, -8.8, -18.8]  r1 cmd xyz [2.4, 6.1, -5.0] | grip0 raw mean  0.69 frac>0 0.944 | grip1 raw mean  0.44 frac>0 0.848
+target A3                r0 cmd xyz [-35.4, -10.2, -21.1]  r1 cmd xyz [1.8, 6.2, -5.5] | grip0 raw mean  0.68 frac>0 0.949 | grip1 raw mean  0.43 frac>0 0.865
+train  A2                r0 cmd xyz [-38.3, -8.7, -22.4]  r1 cmd xyz [-3.9, 11.4, -15.0] | grip0 raw mean  0.62 frac>0 0.919 | grip1 raw mean  0.36 frac>0 0.872
+per target episode (seed: n, lift0 orig -> A2):
+0: n=9, -6 -> -16  1: n=9, -1 -> -13  2: n=2, -17 -> -28  3: n=8, -5 -> -13  4: n=12, -13 -> -23  5: n=10, -5 -> -19  6: n=9, -8 -> -19  7: n=3, 12 -> -3  8: n=7, -2 -> -9  9: n=6, -8 -> -16  11: n=13, -3 -> -11  14: n=12, -27 -> -31  28: n=11, -10 -> -17  53: n=11, -8 -> -18  56: n=5, 4 -> -9  65: n=8, -0 -> -9  68: n=11, -12 -> -19  72: n=17, -4 -> -12  73: n=11, -0 -> -7  79: n=4, -10 -> -14
+grip0 sign flips, all target states: 0.0045 ; among finger-travelling states (n=1636): 0.0183 (close->open 0.0110, open->close 0.0073)
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 103 of at most 150:
+```
+E3             TR: mean|da| 0.027 hold dh r0 -0.2cm r1 -0.1cm || TG: mean|da| 0.196 hold dh r0 +2.1cm r1 +2.1cm
+ r0 stalled orig: z -23.2 out +15.7; r0 stalled E2: z -4.9 out +17.6; r0 stalled E3: z -4.9 out +17.6;
+ r1 stalled orig: z -19.0 out +8.6; r1 stalled E2: z +4.8 out +11.1; r1 stalled E3: z +1.2 out +10.9;
+TR approach t<40 no grasp   n   3691 mean|da| arm 0.033 grip 0.028 p95 0.116
+TR grasped not lifted       n   4423 mean|da| arm 0.055 grip 0.040 p95 0.187
+TR lifted                   n  41004 mean|da| arm 0.024 grip 0.020 p95 0.085
+TR other                    n    882 mean|da| arm 0.063 grip 0.052 p95 0.201
+E3 TG r0 t@x 15.3 rad@x -0.052 Pst 0.26 hov 0.00 | rad20 -0.035 z20 +0.008 rad40 -0.024 z40 +0.013 || r1 t@x 15.8 rad@x -0.053 Pst 0.27 hov 0.00 | rad20 -0.040 z20 +0.015 rad40 -0.002 z40 -0.005
+E3 TR r0 t@x 24.4 rad@x -0.016 Pst 0.09 hov 0.00 | rad20 -0.032 z20 +0.040 rad40 +0.015 z40 -0.002 || r1 t@x 25.1 rad@x -0.026 Pst 0.13 hov 0.00 | rad20 -0.038 z20 +0.043 rad40 +0.011 z40 -0.018
+
+```

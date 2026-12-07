@@ -1,0 +1,16 @@
+OUTPUT of code run 25 of at most 150:
+```
+TARGET n 6495
+  dhq    R2 0.38 hq:+0.0024 fing:+0.0030 rad:-0.0012 tang:+0.0013 ax:-0.0031 Frad:-0.0010 Ftang:-0.0033 Fax:+0.0003 a7:+0.0005
+  dfing  R2 0.25 hq:-0.0000 fing:-0.0001 rad:+0.0001 tang:-0.0001 ax:-0.0001 Frad:-0.0001 Ftang:-0.0000 Fax:-0.0000 a7:-0.0002
+  drad   R2 0.33 hq:+0.0633 fing:-0.0016 rad:-0.0232 tang:-0.0689 ax:-0.0240 Frad:+0.0302 Ftang:-0.0189 Fax:-0.0031 a7:-0.0087
+  dtang  R2 0.10 hq:+0.0367 fing:+0.0416 rad:+0.0102 tang:+0.0075 ax:-0.0182 Frad:-0.0020 Ftang:+0.0194 Fax:+0.0052 a7:+0.0008
+  dax    R2 0.35 hq:+0.0003 fing:+0.0203 rad:+0.0062 tang:+0.0091 ax:+0.0109 Frad:-0.0121 Ftang:-0.0083 Fax:+0.0179 a7:+0.0042
+TRAIN n 1954
+  dhq    R2 0.76 hq:+0.0032 fing:+0.0026 rad:-0.0054 tang:+0.0006 ax:-0.0007 Frad:+0.0002 Ftang:-0.0003 Fax:-0.0026 a7:-0.0000
+  dfing  R2 0.34 hq:-0.0006 fing:-0.0000 rad:+0.0003 tang:+0.0004 ax:+0.0001 Frad:-0.0000 Ftang:-0.0000 Fax:+0.0001 a7:-0.0000
+  drad   R2 0.58 hq:+0.1661 fing:-0.0034 rad:-0.0408 tang:-0.1152 ax:-0.0044 Frad:+0.0100 Ftang:-0.0239 Fax:-0.0587 a7:-0.0016
+  dtang  R2 0.45 hq:+0.0271 fing:-0.0055 rad:-0.0117 tang:-0.0040 ax:-0.0069 Frad:-0.0010 Ftang:+0.0175 Fax:+0.0036 a7:-0.0027
+  dax    R2 0.13 hq:+0.0098 fing:+0.0003 rad:-0.0129 tang:-0.0022 ax:+0.0024 Frad:-0.0025 Ftang:+0.0074 Fax:+0.0144 a7:-0.0004
+
+```

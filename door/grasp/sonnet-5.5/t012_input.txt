@@ -1,0 +1,25 @@
+OUTPUT of code run 11 of at most 150:
+```
+train {'h2e': 0.0, 'd2e': 0.0, 'cos': 0.0, 'sin': 0.0, 'vel~fwd diff': 0.9888, 'vel~bwd diff': 0.9939, 'vel/fwd slope': 0.986, 'vel/bwd slope': 0.991, 'acc~fwd dv': -0.1541, 'acc~bwd dv': 0.5248, 'acc/bwd slope': 0.648, 'gvel~fwd': 0.6071, 'gvel~bwd': 0.964, 'gvel/bwd slope': 0.9363}
+target {'h2e': 0.0, 'd2e': 0.0, 'cos': 0.0, 'sin': 0.0, 'vel~fwd diff': 0.9861, 'vel~bwd diff': 0.9922, 'vel/fwd slope': 0.9853, 'vel/bwd slope': 0.9914, 'acc~fwd dv': -0.2091, 'acc~bwd dv': 0.5536, 'acc/bwd slope': 0.6564, 'gvel~fwd': 0.6576, 'gvel~bwd': 0.97, 'gvel/bwd slope': 0.9914}
+train20 {'h2e': 0.0, 'd2e': 0.0, 'cos': 0.0, 'sin': 0.0, 'vel~fwd diff': 0.9886, 'vel~bwd diff': 0.9936, 'vel/fwd slope': 0.9861, 'vel/bwd slope': 0.9909, 'acc~fwd dv': -0.1592, 'acc~bwd dv': 0.5619, 'acc/bwd slope': 0.642, 'gvel~fwd': 0.6061, 'gvel~bwd': 0.9623, 'gvel/bwd slope': 0.9403}
+quat norm tr/tg 1.0 1.0
+                field  max|dmean|  std_tr  std_tg
+0            door_pos      0.0054  0.0450  0.0451
+1          handle_pos      0.0082  0.0678  0.0682
+2          hinge_qpos      0.0215  0.1805  0.1806
+3     door_to_eef_pos      0.0054  0.0491  0.0531
+4   handle_to_eef_pos      0.0082  0.0373  0.0355
+5         handle_qpos      0.0644  0.6294  0.6429
+6           joint_pos      0.0408  0.2887  0.2929
+7       joint_pos_cos      0.0124  0.1199  0.1227
+8       joint_pos_sin      0.0386  0.2775  0.2838
+9           joint_vel      0.0008  0.0657  0.0667
+10          joint_acc      0.0041  0.4545  0.5128
+11            eef_pos      0.0027  0.0617  0.0679
+12           eef_quat      0.0102  0.1150  0.1182
+13      eef_quat_site      0.0141  0.0865  0.0859
+14       gripper_qpos      0.0063  0.0116  0.0142
+15       gripper_qvel      0.0006  0.0121  0.0128
+
+```

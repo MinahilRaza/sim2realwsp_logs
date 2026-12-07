@@ -1,0 +1,20 @@
+OUTPUT of code run 59 of at most 150:
+```
+TRAIN recorded r0: touchdown found 1.00, t med 25 | P(grasp within 100 steps of touchdown) by clearance bin (mm): [-1000,-15) n=0 p=nan [-15,-8) n=9 p=0.89 [-8,-3) n=11 p=0.82 [-3,4) n=10 p=0.80 [4,10) n=9 p=1.00 [10,1000) n=61 p=1.00 
+TRAIN recorded r1: touchdown found 1.00, t med 24 | P(grasp within 100 steps of touchdown) by clearance bin (mm): [-1000,-15) n=0 p=nan [-15,-8) n=0 p=nan [-8,-3) n=1 p=0.00 [-3,4) n=7 p=0.57 [4,10) n=21 p=1.00 [10,1000) n=71 p=0.99 
+TARGET recorded r0: touchdown found 1.00, t med 15 | P(grasp within 100 steps of touchdown) by clearance bin (mm): [-1000,-15) n=1 p=0.00 [-15,-8) n=6 p=0.33 [-8,-3) n=4 p=0.00 [-3,4) n=5 p=0.40 [4,10) n=1 p=1.00 [10,1000) n=3 p=1.00 
+TARGET recorded r1: touchdown found 1.00, t med 16 | P(grasp within 100 steps of touchdown) by clearance bin (mm): [-1000,-15) n=0 p=nan [-15,-8) n=0 p=nan [-8,-3) n=3 p=0.33 [-3,4) n=7 p=0.29 [4,10) n=3 p=1.00 [10,1000) n=7 p=1.00 
+
+predicted clearance at touchdown (mm) percentiles 5/25/50/75/95 and expected grasp rate using each calibration
+orig        TARGET: r0 sd [-18.  -8.  -3.   2.  13.] E[grasp] train-cal 0.81 / target-cal 0.39 | r1 sd [-9. -4.  3. 12. 22.] E[grasp] train-cal 0.68 / target-cal 0.62 | 
+orig        TRAIN : r0 sd [-8.  3. 15. 21. 25.] E[grasp] train-cal 0.93 / target-cal 0.70 | r1 sd [ 1.  8. 14. 19. 25.] E[grasp] train-cal 0.93 / target-cal 0.85 | 
+B           TARGET: r0 sd [-22.  -7.  -3.   3.  15.] E[grasp] train-cal 0.80 / target-cal 0.38 | r1 sd [-10.  -4.   3.  12.  21.] E[grasp] train-cal 0.67 / target-cal 0.61 | 
+B           TRAIN : r0 sd [-8.  3. 15. 21. 25.] E[grasp] train-cal 0.93 / target-cal 0.70 | r1 sd [ 1.  8. 14. 19. 25.] E[grasp] train-cal 0.93 / target-cal 0.85 | 
+AB_new_085  TARGET: r0 sd [-6.  3. 12. 20. 25.] E[grasp] train-cal 0.93 / target-cal 0.69 | r1 sd [-9.  4. 13. 21. 27.] E[grasp] train-cal 0.85 / target-cal 0.79 | 
+AB_new_085  TRAIN : r0 sd [-5.  7. 15. 19. 23.] E[grasp] train-cal 0.94 / target-cal 0.73 | r1 sd [-0.  7. 13. 15. 20.] E[grasp] train-cal 0.91 / target-cal 0.83 | 
+AB_new_100  TARGET: r0 sd [-2.  8. 14. 18. 25.] E[grasp] train-cal 0.95 / target-cal 0.77 | r1 sd [-9.  4. 14. 19. 24.] E[grasp] train-cal 0.84 / target-cal 0.78 | 
+AB_new_100  TRAIN : r0 sd [-7.  5. 16. 21. 24.] E[grasp] train-cal 0.94 / target-cal 0.73 | r1 sd [ 1.  8. 12. 15. 23.] E[grasp] train-cal 0.93 / target-cal 0.86 | 
+AB_new_115  TARGET: r0 sd [-6.  5. 13. 17. 25.] E[grasp] train-cal 0.92 / target-cal 0.72 | r1 sd [-12.   6.  16.  19.  23.] E[grasp] train-cal 0.86 / target-cal 0.80 | 
+AB_new_115  TRAIN : r0 sd [-6.  1. 11. 20. 27.] E[grasp] train-cal 0.90 / target-cal 0.67 | r1 sd [ 5.  9. 13. 19. 24.] E[grasp] train-cal 0.96 / target-cal 0.90 | 
+
+```

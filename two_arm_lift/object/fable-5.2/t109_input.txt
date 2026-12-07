@@ -1,0 +1,58 @@
+OUTPUT of code run 108 of at most 150:
+```
+loaded saved weights; max diff to W_SUBMIT: 0.0
+  saved edit                 TARGET clean r0 0.84 r1 0.74 both 0.59 | t_touch med 37/27 p90 66/45 | not down 0.00/0.00 | rise mm 32/16
+  saved edit                 TRAIN  clean r0 0.75 r1 0.90 both 0.66 | t_touch med 44/34 p90 57/50 | not down 0.00/0.00 | rise mm 24/12
+seed yaw   recorded | orig: r0 r1 clean | saved edit: r0 r1 clean (touch step r0/r1)
+    0  +34.5 FAILURE | 1 0 | 1 0 (60/14)
+    1  +34.5 FAILURE | 0 1 | 1 0 (61/19)
+    2  +24.2 success | 0 1 | 0 1 (38/25)
+    3  -42.4 FAILURE | 0 1 | 1 1 (41/46)
+    4  +49.8 FAILURE | 0 1 | 1 0 (74/25)
+    5  -49.7 FAILURE | 0 1 | 1 1 (40/42)
+    6  +36.0 success | 1 0 | 1 0 (46/18)
+    7  -16.6 FAILURE | 0 0 | 1 1 (32/32)
+    8   -6.1 FAILURE | 0 1 | 1 1 (25/28)
+    9  -27.9 FAILURE | 0 0 | 1 0 (33/36)
+   10  -32.0 FAILURE | 0 0 | 0 0 (32/42)
+   11   -4.8 FAILURE | 1 0 | 0 1 (35/24)
+   13  -59.8 success | 0 0 | 1 1 (38/51)
+   17   -1.3 success | 1 1 | 1 1 (32/25)
+   19  -42.9 success | 1 0 | 1 1 (38/40)
+   21  +17.5 success | 0 1 | 0 1 (39/25)
+   22  +23.9 success | 0 1 | 0 1 (34/17)
+   26  +22.0 success | 0 1 | 1 1 (44/19)
+   30  +47.5 success | 0 0 | 1 0 (77/20)
+   36   +5.9 success | 1 1 | 1 1 (34/25)
+recorded failures with both touchdowns clean under the saved edit: 4 of 10 | recorded successes: 5 of 10
+on the 20 recorded starts: orig r0 0.30 r1 0.55 both 0.10 | saved edit r0 0.75 r1 0.65 both 0.45
+--- TRAIN hold: n=945 states; pot bottom above table (cm) median 13.9
+   system raised -1.4 cm: | orig: intended dz mm/step r0 +20.32 r1 +7.55, grip>0 share 0.99/0.93 | B: intended dz mm/step r0 +19.32 r1 +6.33, grip>0 share 0.99/0.93 | saved: intended dz mm/step r0 +20.59 r1 +6.97, grip>0 share 0.99/0.93 
+   system raised +0.0 cm: | orig: intended dz mm/step r0 +15.63 r1 +6.43, grip>0 share 1.00/0.96 | B: intended dz mm/step r0 +13.95 r1 +5.43, grip>0 share 1.00/0.96 | saved: intended dz mm/step r0 +15.93 r1 +7.35, grip>0 share 1.00/0.96 
+   system raised +1.4 cm: | orig: intended dz mm/step r0 +13.61 r1 +3.70, grip>0 share 1.00/0.97 | B: intended dz mm/step r0 +12.93 r1 +2.43, grip>0 share 0.99/0.96 | saved: intended dz mm/step r0 +13.42 r1 +4.39, grip>0 share 0.99/0.96 
+   system raised +2.8 cm: | orig: intended dz mm/step r0 +14.62 r1 -3.97, grip>0 share 0.98/0.96 | B: intended dz mm/step r0 +14.18 r1 -4.68, grip>0 share 0.97/0.95 | saved: intended dz mm/step r0 +14.78 r1 -2.77, grip>0 share 0.97/0.95 
+   system raised +4.2 cm: | orig: intended dz mm/step r0 +16.51 r1 -11.62, grip>0 share 0.96/0.93 | B: intended dz mm/step r0 +16.18 r1 -12.24, grip>0 share 0.94/0.92 | saved: intended dz mm/step r0 +15.52 r1 -10.75, grip>0 share 0.94/0.92 
+--- TARGET hold: n=265 states; pot bottom above table (cm) median 11.5
+   system raised -1.4 cm: | orig: intended dz mm/step r0 +21.64 r1 +5.49, grip>0 share 1.00/0.95 | B: intended dz mm/step r0 +20.88 r1 +11.20, grip>0 share 1.00/1.00 | saved: intended dz mm/step r0 +21.35 r1 +11.20, grip>0 share 1.00/1.00 
+   system raised +0.0 cm: | orig: intended dz mm/step r0 +19.38 r1 +1.62, grip>0 share 1.00/1.00 | B: intended dz mm/step r0 +26.04 r1 +8.75, grip>0 share 1.00/1.00 | saved: intended dz mm/step r0 +24.29 r1 +8.75, grip>0 share 1.00/1.00 
+   system raised +1.4 cm: | orig: intended dz mm/step r0 +19.27 r1 -5.18, grip>0 share 1.00/1.00 | B: intended dz mm/step r0 +28.16 r1 +4.21, grip>0 share 1.00/1.00 | saved: intended dz mm/step r0 +22.88 r1 +4.02, grip>0 share 1.00/1.00 
+   system raised +2.8 cm: | orig: intended dz mm/step r0 +19.99 r1 -9.82, grip>0 share 1.00/1.00 | B: intended dz mm/step r0 +26.73 r1 -0.22, grip>0 share 1.00/1.00 | saved: intended dz mm/step r0 +21.09 r1 -2.84, grip>0 share 1.00/1.00 
+   system raised +4.2 cm: | orig: intended dz mm/step r0 +21.15 r1 -13.11, grip>0 share 1.00/1.00 | B: intended dz mm/step r0 +26.71 r1 -3.96, grip>0 share 1.00/1.00 | saved: intended dz mm/step r0 +20.21 r1 -7.07, grip>0 share 1.00/1.00 
+  TRAIN  approach t<15          n=  1500: post-clip action change rms: shoulders 1.002 (mean r0 -0.857, r1 -0.785) | other joints 0.000 | grippers 0.000, gripper sign flips 0.000
+  TRAIN  approach t15-40 no grasp n=  2231: post-clip action change rms: shoulders 0.299 (mean r0 -0.178, r1 -0.080) | other joints 0.002 | grippers 0.001, gripper sign flips 0.000
+  TRAIN  no grasp t>40 (stall)  n=   842: post-clip action change rms: shoulders 0.543 (mean r0 -0.291, r1 -0.032) | other joints 0.299 | grippers 0.290, gripper sign flips 0.056
+  TRAIN  one grasped            n=  3849: post-clip action change rms: shoulders 0.532 (mean r0 -0.392, r1 -0.217) | other joints 0.026 | grippers 0.009, gripper sign flips 0.001
+  TRAIN  both grasped, on table n=   574: post-clip action change rms: shoulders 0.241 (mean r0 -0.057, r1 +0.026) | other joints 0.004 | grippers 0.002, gripper sign flips 0.000
+  TRAIN  lifting                n=  2737: post-clip action change rms: shoulders 0.216 (mean r0 -0.043, r1 +0.010) | other joints 0.011 | grippers 0.004, gripper sign flips 0.000
+  TRAIN  holding (success)      n= 16640: post-clip action change rms: shoulders 0.225 (mean r0 +0.045, r1 +0.056) | other joints 0.045 | grippers 0.019, gripper sign flips 0.001
+  TARGET approach t<15          n=   300: post-clip action change rms: shoulders 1.246 (mean r0 -1.143, r1 -1.028) | other joints 0.390 | grippers 0.119, gripper sign flips 0.027
+  TARGET approach t15-40 no grasp n=   412: post-clip action change rms: shoulders 0.822 (mean r0 -0.710, r1 -0.624) | other joints 0.448 | grippers 0.228, gripper sign flips 0.155
+  TARGET no grasp t>40 (stall)  n=  2885: post-clip action change rms: shoulders 1.115 (mean r0 -1.123, r1 -0.907) | other joints 0.452 | grippers 0.232, gripper sign flips 0.097
+  TARGET one grasped            n=  1653: post-clip action change rms: shoulders 0.988 (mean r0 -0.948, r1 -0.844) | other joints 0.461 | grippers 0.239, gripper sign flips 0.169
+  TARGET both grasped, on table n=   242: post-clip action change rms: shoulders 0.662 (mean r0 -0.594, r1 -0.425) | other joints 0.422 | grippers 0.154, gripper sign flips 0.012
+  TARGET lifting                n=   579: post-clip action change rms: shoulders 0.503 (mean r0 -0.364, r1 -0.321) | other joints 0.371 | grippers 0.127, gripper sign flips 0.028
+  TARGET holding (success)      n=  1163: post-clip action change rms: shoulders 0.653 (mean r0 -0.549, r1 -0.618) | other joints 0.367 | grippers 0.119, gripper sign flips 0.018
+TRAIN  first 5 steps after both grasped n=395: | orig dz r0 +27.6 r1 +14.4 grip closed 0.98/0.97 | B dz r0 +27.7 r1 +14.4 grip closed 0.98/0.97 | saved dz r0 +27.1 r1 +13.9 grip closed 0.98/0.97 
+TARGET first 5 steps after both grasped n=37: | orig dz r0 +27.7 r1 +12.4 grip closed 0.95/1.00 | B dz r0 +21.2 r1 +13.1 grip closed 1.00/1.00 | saved dz r0 +21.6 r1 +13.1 grip closed 1.00/1.00 
+
+```

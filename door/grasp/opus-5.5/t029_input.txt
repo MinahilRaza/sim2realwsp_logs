@@ -1,0 +1,10 @@
+OUTPUT of code run 28 of at most 150:
+```
+col norms (normalized-input weights): q1 1.556  q2 1.979  qv1 1.926  qv2 2.037
+corr(c1, c2) -0.115  corr(c1,-c2)
+norm aperture sens 259.2  norm offset sens 234.4
+layer0 units with std<0.02: []  layer1 std<0.02: []
+layer1 units with tiny output weight norm: [164 112 201  99  86] [0.022  0.0255 0.0271 0.0313 0.0342]
+min std layer0 [0.237 0.242 0.246 0.252 0.26  0.267]  layer1 [0.346 0.354 0.361 0.363 0.365 0.37 ]
+
+```

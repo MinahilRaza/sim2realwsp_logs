@@ -1,0 +1,10 @@
+OUTPUT of code run 11 of at most 150:
+```
+max |h2e - (handle - eef)| target: 1.7369166e-07  train: 1.13621354e-07
+check1 max |edited(biased obs) - original(clean obs)|: 7.532946827426557e-08
+sanity: recorded target actions == original policy on target obs: 2.979164170913151e-08
+RMS diff to training actions, original: [0.136 0.077 0.    0.135 0.143 0.221 0.143 0.272]
+RMS diff to training actions, edited  : [0.132 0.072 0.    0.126 0.144 0.222 0.158 0.281]
+eef pos RMS difference train vs target t<25: 0.0025
+
+```

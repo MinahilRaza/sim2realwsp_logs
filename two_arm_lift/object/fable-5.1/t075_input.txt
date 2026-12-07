@@ -1,0 +1,10 @@
+OUTPUT of code run 74 of at most 150:
+```
+arm0: gate on frac 0.59; gate-on net (out,side,up) [-1.1 -8.5 25. ], up pct10/50/90 [ 9.3 23.  41.2]
+arm1: gate on frac 0.93; gate-on net (out,side,up) [ -5.2 -29.7  27. ], up pct10/50/90 [13.4 28.7 37.4]
+train: gate on frac approach 0.018 grasping 0.000 holding 0.000 all 0.045 ; mean|da| gate-off: approach 0.0358 grasp 0.0386 hold 0.0268 ; gate-on mean|da| 0.196
+train eps: mean gate-on steps succ 3.9 fail 126.6; succ eps with >15 on-steps: [(28, 190), (47, 27)]
+off-state residual contribution joint1 arm0: -0.0015
+saved candidate 2 -> ['W0', 'W1', 'W2', 'b0', 'b1', 'b2']
+
+```

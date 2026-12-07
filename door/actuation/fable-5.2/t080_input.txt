@@ -1,0 +1,58 @@
+OUTPUT of code run 79 of at most 150:
+```
+==================== obs_from_q
+def obs_from_q(o_ref, q):
+    o = o_ref.copy(); T = fk_flange(q)
+    eef = base + T[:3, 3] + T[:3, :3] @ tool
+    o[14:21] = q; o[21:28] = np.cos(q); o[28:35] = np.sin(q)
+    o[49:52] = eef; o[7:10] = o_ref[0:3] - eef; o[10:13] = o_ref[3:6] - eef
+    o[52:56] = R_to_quat_xyzw(T[:3, :3] @ Rtool['eef_quat'], o_ref[52:56]); o[56:60] = R_to_quat_xyzw(T[:3, :3] @ Rtool['eef_quat_site'], o_ref[56:60])
+    return o
+
+==================== handle_tangents
+def handle_tangents(D, e):
+    o = D['obs'][e]; m = (np.abs(o[:, 13]) > 0.05)
+    X = np.c_[o[m, 13], o[m, 6], np.ones(m.sum())]; Y = o[m, 3:6]
+    c, *_ = np.linalg.lstsq(X, Y, rcond=None)
+    res = np.sqrt(((X @ c - Y) ** 2).mean())
+    return c[0], c[1], res
+
+==================== quat_xyzw_to_R
+def quat_xyzw_to_R(qv):
+    x, y, z, w = qv
+    return np.array([[1 - 2 * (y * y + z * z), 2 * (x * y - z * w), 2 * (x * z + y * w)],
+                     [2 * (x * y + z * w), 1 - 2 * (x * x + z * z), 2 * (y * z - x * w)],
+                     [2 * (x * z - y * w), 2 * (y * z + x * w), 1 - 2 * (x * x + y * y)]])
+
+==================== R_to_quat_xyzw
+def R_to_quat_xyzw(R, ref):
+    w = np.sqrt(max(0, 1 + R[0, 0] + R[1, 1] + R[2, 2])) / 2
+    x = np.sqrt(max(0, 1 + R[0, 0] - R[1, 1] - R[2, 2])) / 2
+    y = np.sqrt(max(0, 1 - R[0, 0] + R[1, 1] - R[2, 2])) / 2
+    z = np.sqrt(max(0, 1 - R[0, 0] - R[1, 1] + R[2, 2])) / 2
+    x = np.copysign(x, R[2, 1] - R[1, 2]); y = np.copysign(y, R[0, 2] - R[2, 0]); z = np.copysign(z, R[1, 0] - R[0, 1])
+    qv = np.array([x, y, z, w])
+    return qv if qv @ ref >= 0 else -qv
+
+==================== dh_T
+def dh_T(a, d, alpha, theta):
+    ca, sa, ct, st = np.cos(alpha), np.sin(alpha), np.cos(theta), np.sin(theta)
+    return np.array([[ct, -st, 0, a], [st * ca, ct * ca, -sa, -d * sa], [st * sa, ct * sa, ca, d * ca], [0, 0, 0, 1.0]])
+
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-79>", line 6, in <module>
+    print("tool:", tool, " Rtool:\n", np.round(Rtool, 4) if 'Rtool' in globals() else None)
+                                      ~~~~~~~~^^^^^^^^^^
+  File "/opt/python/lib/python3.13/site-packages/numpy/_core/fromnumeric.py", line 3674, in round
+    return _wrapfunc(a, 'round', decimals=decimals, out=out)
+  File "/opt/python/lib/python3.13/site-packages/numpy/_core/fromnumeric.py", line 51, in _wrapfunc
+    return _wrapit(obj, method, *args, **kwds)
+  File "/opt/python/lib/python3.13/site-packages/numpy/_core/fromnumeric.py", line 43, in _wrapit
+    result = getattr(arr, method)(*args, **kwds)
+TypeError: unsupported operand type(s) for *: 'dict' and 'float'
+
+```

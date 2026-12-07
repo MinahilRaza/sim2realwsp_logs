@@ -1,0 +1,10 @@
+OUTPUT of code run 15 of at most 150:
+```
+acc coeffs [a_app, v_prev, v_now] train [  0.13 -12.96  11.19] target [  0.06 -12.9   11.16]
+s 1.0 hold d3 1.192 app d3 1.172 tgstates d3 1.033 || train d0 hold 1.025 app 1.0
+s 0.82 hold d3 1.148 app d3 1.119 tgstates d3 1.015 || train d0 hold 0.962 app 1.0
+s 0.6 hold d3 1.088 app d3 1.04 tgstates d3 1.0 || train d0 hold 0.967 app 1.0
+s 0.45 hold d3 1.023 app d3 1.0 tgstates d3 0.997 || train d0 hold 0.977 app 1.0
+s 0.3 hold d3 0.984 app d3 0.998 tgstates d3 0.997 || train d0 hold 0.985 app 0.998
+
+```

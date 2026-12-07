@@ -1,0 +1,15 @@
+OUTPUT of code run 24 of at most 150:
+```
+top 20 units by bias-induced action effect: [164 255 246 194  34  46 196  37  75  53 216  57 154 192 157  35  79  22
+ 143  78]
+their effect [0.1518 0.1233 0.0782 0.0685 0.0644 0.0635 0.0621 0.0579 0.0576 0.0544
+ 0.0537 0.0515 0.0503 0.0502 0.0468 0.0458 0.0452 0.044  0.0432 0.0431]
+cumulative share top 10/20/40/80: [np.float64(0.167), np.float64(0.268), np.float64(0.417), np.float64(0.624)]
+m2e column norm (per m) top units [23.6 23.9 23.5 18.9 16.  19.9 13.8 20.4 13.1 12. ] median all 7.4
+Fix B on top  10 units: window dev [0.0648 0.0523]  pre pre arm 0.065 grip 0.058 | hold arm 0.03
+Fix B on top  20 units: window dev [0.052  0.0331]  pre pre arm 0.053 grip 0.041 | hold arm 0.02
+Fix B on top  40 units: window dev [0.0348 0.0202]  pre pre arm 0.034 grip 0.034 | hold arm 0.02
+Fix B on top  80 units: window dev [0.02   0.0125]  pre pre arm 0.016 grip 0.019 | hold arm 0.01
+Fix B on top 256 units: window dev [0.0025 0.0022]  pre pre arm 0.004 grip 0.004 | hold arm 0.00
+
+```

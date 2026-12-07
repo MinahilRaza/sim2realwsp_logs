@@ -1,0 +1,12 @@
+OUTPUT of code run 65 of at most 150:
+```
+target failures n starts 193 | ref (orig, train plant): overshoot med 4.89 p90 8.32 cm, peak|v| med 0.167
+   orig    target plant: overshoot med 5.32 p90 8.82 cm | excess over ref med 0.02 cm | peak|v| med 0.273 | path dist to ref med 1.82 cm
+   A K2    target plant: overshoot med 4.89 p90 8.43 cm | excess over ref med 0.00 cm | peak|v| med 0.232 | path dist to ref med 0.59 cm
+   A K2.5  target plant: overshoot med 4.96 p90 8.38 cm | excess over ref med 0.00 cm | peak|v| med 0.221 | path dist to ref med 0.54 cm
+all target n starts 316 | ref (orig, train plant): overshoot med 5.90 p90 8.26 cm, peak|v| med 0.180
+   orig    target plant: overshoot med 6.13 p90 8.80 cm | excess over ref med 0.04 cm | peak|v| med 0.279 | path dist to ref med 1.78 cm
+   A K2    target plant: overshoot med 5.93 p90 8.31 cm | excess over ref med 0.00 cm | peak|v| med 0.233 | path dist to ref med 0.65 cm
+   A K2.5  target plant: overshoot med 5.87 p90 8.28 cm | excess over ref med 0.00 cm | peak|v| med 0.223 | path dist to ref med 0.59 cm
+
+```

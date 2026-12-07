@@ -1,0 +1,26 @@
+OUTPUT of code run 13 of at most 150:
+```
+TRAIN close events 47
+  rel z pct 10/50/90       : [0.043  0.053  0.0695]
+  eefz-milkz pct           : [0.0505 0.0628 0.0842]
+  eef z pct                : [0.9314 0.9436 0.965 ]
+  hand vz (m/step) pct     : [-0.0032 -0.0021 -0.0014]
+TARGET close events 15 episodes: [ 0  1  3  4  5  6 11 12 13 14 15 16 17 18 19] success: [ True False  True False False  True  True  True False False False False False False False]
+  rel z                    : [0.072 0.063 0.048 0.072 0.09  0.07  0.072 0.056 0.044 0.085 0.053 0.067 0.078 0.069 0.092]
+  eefz-milkz               : [0.086 0.081 0.06  0.09  0.107 0.081 0.096 0.063 0.042 0.101 0.062 0.073 0.099 0.064 0.101]
+  eef z                    : [0.949 0.944 0.922 0.952 0.97  0.943 0.958 0.926 0.88  0.963 0.925 0.935 0.962 0.926 0.964]
+  hand vz                  : [-0.0017 -0.0021 -0.0032 -0.0021 -0.002  -0.0024 -0.0021 -0.0023 -0.0029 -0.0026 -0.0016 -0.0025 -0.0019 -0.0013 -0.0024]
+  step                     : [ 72  95 100  93  75  73  88  67 203  89  87  93  85 112  99]
+seed  0: train close t=73 relz=0.054 eefz=0.947 vz=-2.0mm | target t=72 relz=0.072 eefz=0.949 vz=-1.7mm succ=True
+seed  1: train close t=96 relz=0.048 eefz=0.944 vz=-1.9mm | target t=95 relz=0.063 eefz=0.944 vz=-2.1mm succ=False
+seed  3: train close t=98 relz=0.040 eefz=0.929 vz=-3.0mm | target t=100 relz=0.048 eefz=0.922 vz=-3.2mm succ=True
+seed  4: train close t=95 relz=0.056 eefz=0.951 vz=-1.9mm | target t=93 relz=0.072 eefz=0.952 vz=-2.1mm succ=False
+seed  5: train close t=77 relz=0.072 eefz=0.968 vz=-2.2mm | target t=75 relz=0.090 eefz=0.970 vz=-2.0mm succ=False
+seed 24: train close t=90 relz=0.069 eefz=0.963 vz=-2.6mm | target t=89 relz=0.085 eefz=0.963 vz=-2.6mm succ=False
+seed 25: train close t=82 relz=0.050 eefz=0.938 vz=-2.4mm | target t=87 relz=0.053 eefz=0.925 vz=-1.6mm succ=False
+seed 35: train close t=95 relz=0.050 eefz=0.934 vz=-2.4mm | target t=93 relz=0.067 eefz=0.935 vz=-2.5mm succ=False
+seed 37: train close t=86 relz=0.063 eefz=0.962 vz=-1.8mm | target t=85 relz=0.078 eefz=0.962 vz=-1.9mm succ=False
+seed 39: train close t=112 relz=0.059 eefz=0.927 vz=-1.2mm | target t=112 relz=0.069 eefz=0.926 vz=-1.3mm succ=False
+seed 40: train close t=101 relz=0.077 eefz=0.964 vz=-2.1mm | target t=99 relz=0.092 eefz=0.964 vz=-2.4mm succ=False
+
+```

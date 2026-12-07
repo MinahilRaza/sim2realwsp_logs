@@ -1,0 +1,17 @@
+OUTPUT of code run 25 of at most 150:
+```
+recorded-check target: 2.9732427742068523e-08
+train end: {'arm_norm': np.float64(1.239), 'a7': np.float64(0.577), 'arm_mean': [0.14, -0.04, 0.7, 0.91, -0.35, 0.17, -0.03]}
+target end: {'arm_norm': np.float64(1.052), 'a7': np.float64(0.387), 'arm_mean': [0.12, -0.05, 0.55, 0.79, -0.31, 0.19, -0.05]}
+finger pos (60,61)                  1.175 0.56
+finger vel (62,63)                  1.053 0.386
+handle_to_eef                       1.051 0.392
+h2e+d2e+eef                         1.07 0.384
+handle_qpos                         1.055 0.39
+hinge                               1.056 0.392
+fingers+h2e                         1.171 0.567
+all gripper+h2e+d2e+eef+handle_q    1.19 0.565
+joint stuff                         1.147 0.345
+eef_quat                            1.079 0.384
+
+```

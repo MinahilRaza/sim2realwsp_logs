@@ -1,0 +1,16 @@
+OUTPUT of code run 42 of at most 150:
+```
+norm cols 65-68 mean [ 0.0189 -0.0146 -0.      0.0003] std [0.0088 0.0099 0.0144 0.0142] clip 10.0
+train closing gap-vel median -0.0565 p10 -0.1269 n 1382 | per-finger qvel67 median -0.034
+target closing gap-vel median -0.0575 p10 -0.0766 n 480 | per-finger qvel67 median -0.0305
+robot0 eef-disp R2 per axis [0.392 0.612 0.794]
+robot1 eef-disp R2 per axis [0.384 0.378 0.743]
+window steps target 779 train 3090
+orig drive mm/step in window  target r0 z,y: 0.476 0.442  r1 z,y: 0.4 0.325
+orig drive mm/step in window  train  r0 z,y: 0.478 0.504  r1 z,y: 0.393 0.173
+k=1.0: target window r0 z 0.476 y 0.442 | r1 z 0.400 y 0.325 | train window r0 z 0.478 r1 z 0.393 | hold mean|da| tg 0.0000 tr 0.0000 | a7>0 window tg 0.95
+k=1.5: target window r0 z 0.355 y 0.407 | r1 z 0.381 y 0.330 | train window r0 z 0.431 r1 z 0.373 | hold mean|da| tg 0.0052 tr 0.0041 | a7>0 window tg 0.95
+k=1.9: target window r0 z 0.268 y 0.381 | r1 z 0.365 y 0.333 | train window r0 z 0.405 r1 z 0.357 | hold mean|da| tg 0.0094 tr 0.0074 | a7>0 window tg 0.95
+k=2.5: target window r0 z 0.158 y 0.348 | r1 z 0.337 y 0.336 | train window r0 z 0.374 r1 z 0.333 | hold mean|da| tg 0.0155 tr 0.0123 | a7>0 window tg 0.94
+
+```

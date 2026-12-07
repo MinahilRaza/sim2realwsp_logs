@@ -1,0 +1,31 @@
+OUTPUT of code run 68 of at most 150:
+```
+tr phase mean|da| (avg over eps): reach 0.011 turn 0.014 pull 0.028 | max smoothed |da| p50/p90/max: 0.08/0.13/0.55
+tg phase mean|da| (avg over eps): reach 0.010 turn 0.065 pull 0.055 | max smoothed |da| p50/p90/max: 0.24/0.79/0.81
+train: a1-drop time identical in 51% eps; shift mean 0.2, max |shift| 2
+train eps with largest max|da|: [{'ep': 14, 'S': 1, 'maxda': 0.17, 'turn_mda': 0.022, 'pull_mda': 0.063}, {'ep': 35, 'S': 1, 'maxda': 0.17, 'turn_mda': 0.02, 'pull_mda': 0.059}, {'ep': 54, 'S': 1, 'maxda': 0.18, 'turn_mda': 0.025, 'pull_mda': 0.063}, {'ep': 11, 'S': 0, 'maxda': 0.55, 'turn_mda': 0.145, 'pull_mda': nan}]
+ ep  S  maxda  turn_mda  t_drop_o  t_drop_e
+  0  1   0.17     0.025       259       263
+  1  1   0.14     0.008       253       257
+  2  0   0.78     0.167       243       497
+  3  1   0.13     0.021       227       230
+  4  0   0.79     0.160       245       497
+  5  0   0.81     0.165       234       497
+  6  1   0.27     0.026       238       244
+  7  1   0.28     0.033       259       265
+  8  1   0.16     0.017       232       235
+  9  0   0.05     0.016        -1        -1
+ 10  1   0.12     0.015       228       232
+ 11  0   0.75     0.162       240       497
+ 12  0   0.77     0.162       243       489
+ 13  0   0.71     0.035       239       418
+ 14  0   0.79     0.168       238       497
+ 15  0   0.72     0.044       239       449
+ 16  1   0.10     0.012       225       228
+ 17  1   0.21     0.022       281       284
+ 18  1   0.12     0.014       225       227
+ 19  1   0.14     0.025       226       231
+half A: cos(Du, Dq_u) 1.000, coef [-1.6   2.44  1.8 ], a1 onset (all fails) 0.91, tol@+.4/+.8 [0.93 0.76], |a - a_R1.0| on train turn 0.005
+half B: cos(Du, Dq_u) 1.000, coef [-1.69  2.18  2.74], a1 onset (all fails) 0.94, tol@+.4/+.8 [0.95 0.8 ], |a - a_R1.0| on train turn 0.005
+
+```

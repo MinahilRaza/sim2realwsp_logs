@@ -1,0 +1,7 @@
+OUTPUT of code run 16 of at most 150:
+```
+approach unstable-mode joint participation [0.1289 0.     0.3812 0.0086 0.1892 0.0878 0.2042] n states 59 / 60 mean # modes 3.816666666666667
+grasp unstable-mode joint participation [0.1596 0.0112 0.3193 0.032  0.2024 0.0664 0.2091] n states 58 / 60 mean # modes 4.15
+hold unstable-mode joint participation [0.1517 0.0265 0.2554 0.0624 0.193  0.0905 0.2205] n states 55 / 60 mean # modes 3.9166666666666665
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of code run 38 of at most 150:
+```
+train  : {'acc': 0.0255, 'grip': 0.1879, 'fk': 0.0005}
+target : {'acc': 0.0594, 'grip': 0.191, 'fk': 0.0007}
+train early-step acc model R2 per joint [0.996 0.701 0.939 0.895 0.886 0.972 0.207]  recorded acc std [0.485 0.315 0.516 0.309 0.378 0.305 0.43 ]
+target early-step acc model R2 per joint [ 0.955 -0.223  0.253  0.171  0.775  0.781  0.039]  recorded acc std [0.788 0.994 1.074 0.83  0.643 0.659 0.709]
+gripper qpos range first 15 steps train: 0.0186
+
+```

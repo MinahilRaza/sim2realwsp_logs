@@ -1,0 +1,11 @@
+OUTPUT of code run 19 of at most 150:
+```
+LS linear-in-q floor on task steps: mean abs [0.0003 0.0002 0.0004] rms 0.0005493785668725488
+Taylor (current):            mean abs [0.0006 0.0013 0.0008] rms 0.002301934875693275
+pre-grasp residual quantiles (mm) Taylor: [ 2.6  6.7  7.5 17. ]  LS floor: [0.4 1.1 1.3 2.8]
+24 failure eef euler at grasp [-2.7414 -0.5946 -1.253 ] carton yaw -1.6958806568871445
+40 failure eef euler at grasp [-2.671  -0.6631 -1.3152] carton yaw -0.46319984798335057
+79 failure eef euler at grasp [-2.5035 -0.6452 -1.5504] carton yaw 1.9464448622156267
+97 failure eef euler at grasp [-2.3402 -0.7203 -1.7457] carton yaw 1.4301852312850287
+
+```

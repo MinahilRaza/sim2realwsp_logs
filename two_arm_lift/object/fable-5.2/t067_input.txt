@@ -1,0 +1,11 @@
+OUTPUT of code run 66 of at most 150:
+```
+TRAIN  original                    | r0: reach +20 1.00 (t med 25), reach 0 1.00, reach -8 0.92; steps +20 -> -8 med 11 p90 107; first close cmd t med 26; fingers <25mm t med 0 share 1.00; z at first close cmd med +18 mm | r1: reach +20 1.00 (t med 24), reach 0 1.00, reach -8 1.00; steps +20 -> -8 med 8 p90 10; first close cmd t med 28; fingers <25mm t med 0 share 1.00; z at first close cmd med +8 mm
+TARGET original                    | r0: reach +20 1.00 (t med 15), reach 0 1.00, reach -8 1.00; steps +20 -> -8 med 9 p90 26; first close cmd t med 0; fingers <25mm t med 0 share 1.00; z at first close cmd med +40 mm | r1: reach +20 1.00 (t med 15), reach 0 1.00, reach -8 1.00; steps +20 -> -8 med 8 p90 11; first close cmd t med 20; fingers <25mm t med 0 share 1.00; z at first close cmd med +1 mm
+TARGET saved edit (B + A x1.0)     | r0: reach +20 1.00 (t med 36), reach 0 0.99, reach -8 0.95; steps +20 -> -8 med 11 p90 49; first close cmd t med 0; fingers <25mm t med 0 share 1.00; z at first close cmd med +39 mm | r1: reach +20 1.00 (t med 28), reach 0 1.00, reach -8 1.00; steps +20 -> -8 med 9 p90 12; first close cmd t med 31; fingers <25mm t med 0 share 1.00; z at first close cmd med +13 mm
+TRAIN  saved edit (B + A x1.0)     | r0: reach +20 1.00 (t med 43), reach 0 0.99, reach -8 0.93; steps +20 -> -8 med 12 p90 75; first close cmd t med 42; fingers <25mm t med 0 share 1.00; z at first close cmd med +17 mm | r1: reach +20 1.00 (t med 34), reach 0 1.00, reach -8 1.00; steps +20 -> -8 med 9 p90 10; first close cmd t med 40; fingers <25mm t med 0 share 1.00; z at first close cmd med +16 mm
+TARGET B + A x1.15                 | r0: reach +20 1.00 (t med 50), reach 0 0.96, reach -8 0.91; steps +20 -> -8 med 12 p90 70; first close cmd t med 0; fingers <25mm t med 0 share 1.00; z at first close cmd med +39 mm | r1: reach +20 1.00 (t med 32), reach 0 1.00, reach -8 1.00; steps +20 -> -8 med 10 p90 17; first close cmd t med 39; fingers <25mm t med 0 share 1.00; z at first close cmd med +16 mm
+TRAIN recorded r0: reach +20 at t med 25; reach -5 share 0.51; steps +20 -> -5 med 8 p90 18; final z (t=60) med -3
+TRAIN recorded r1: reach +20 at t med 24; reach -5 share 0.81; steps +20 -> -5 med 8 p90 11; final z (t=60) med -12
+
+```

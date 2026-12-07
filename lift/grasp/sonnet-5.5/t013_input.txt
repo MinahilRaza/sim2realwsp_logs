@@ -1,0 +1,20 @@
+OUTPUT of code run 12 of at most 150:
+```
+t 1 {'joint_pos': 0.0, 'joint_vel': 0.0, 'joint_acc': 0.0, 'gripper_qpos': 0.0, 'gripper_qvel': 0.0}
+t 2 {'joint_pos': 3.725290298461914e-09, 'joint_vel': 2.086162567138672e-07, 'joint_acc': 2.6710331439971924e-06, 'gripper_qpos': 1.862645149230957e-09, 'gripper_qvel': 3.725290298461914e-09}
+t 3 {'joint_pos': 9.313225746154785e-09, 'joint_vel': 2.3096799850463867e-07, 'joint_acc': 2.7939677238464355e-06, 'gripper_qpos': 0.0, 'gripper_qvel': 3.725290298461914e-09}
+t 4 {'joint_pos': 2.384185791015625e-07, 'joint_vel': 3.3527612686157227e-07, 'joint_acc': 4.857778549194336e-06, 'gripper_qpos': 1.862645149230957e-09, 'gripper_qvel': 3.725290298461914e-09}
+t 5 {'joint_pos': 2.384185791015625e-07, 'joint_vel': 5.811452865600586e-07, 'joint_acc': 2.0056962966918945e-05, 'gripper_qpos': 6.765127182006836e-06, 'gripper_qvel': 5.476921796798706e-05}
+t 6 {'joint_pos': 1.9073486328125e-06, 'joint_vel': 6.593018770217896e-05, 'joint_acc': 0.0008362531661987305, 'gripper_qpos': 4.0084123611450195e-06, 'gripper_qvel': 4.5925378799438477e-05}
+t 7 {'joint_pos': 4.0531158447265625e-06, 'joint_vel': 7.328018546104431e-05, 'joint_acc': 0.001471877098083496, 'gripper_qpos': 1.1105090379714966e-05, 'gripper_qvel': 8.869171142578125e-05}
+acc diff per joint, mean over eps [-2.05380e-07 -5.96046e-09  7.91252e-07 -1.79466e-07  5.66267e-07  1.63168e-07  8.69948e-07]  std [4.17421e-07 1.26001e-08 5.86955e-07 4.07425e-07 5.81262e-07 5.60157e-07 7.32308e-07]
+vel diff per joint, mean over eps [ 6.02799e-08 -1.49012e-09  2.43075e-08 -1.12923e-08  8.06525e-08 -5.92008e-08  8.66159e-08]
+joint 0 dvel ~ c_v*vel + c_a*act: [ 5.54780e-04 -8.43167e-05]  |dvel| mean 6.630278e-06
+joint 1 dvel ~ c_v*vel + c_a*act: [ 4.66628e-07 -8.25924e-08]  |dvel| mean 1.1327543e-07
+joint 2 dvel ~ c_v*vel + c_a*act: [ 5.40538e-04 -7.54834e-05]  |dvel| mean 6.9400844e-06
+joint 3 dvel ~ c_v*vel + c_a*act: [ 3.75864e-04 -5.56371e-05]  |dvel| mean 5.2947353e-06
+joint 4 dvel ~ c_v*vel + c_a*act: [ 6.42178e-04 -9.69639e-05]  |dvel| mean 6.908542e-06
+joint 5 dvel ~ c_v*vel + c_a*act: [ 0.00067 -0.0001 ]  |dvel| mean 1.2327524e-05
+joint 6 dvel ~ c_v*vel + c_a*act: [ 2.07994e-04 -3.04302e-05]  |dvel| mean 5.948578e-06
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 12 of at most 150:
+```
+robot0: n=2576 mean cmd disp clean (mm) [ -5.4  -9.4 -13.5]
+   bias +1cm x: mean change (mm) [3.3 2.1 1.2]  rms change [4. 2. 2.]  grip cmd change mean -0.057 rms 0.068
+   noise 3mm   : mean change (mm) [-0.  0.  0.]  rms change [1. 1. 1.]  grip cmd change rms 0.053
+   bias -0.01 x: mean change (mm) [-3.2 -2.  -1.1] grip +0.057
+   bias +0.02 x: mean change (mm) [6.5 4.2 2.5] grip -0.113
+robot1: n=1622 mean cmd disp clean (mm) [  2.    9.2 -12.3]
+   bias +1cm x: mean change (mm) [6.1 0.6 0.4]  rms change [7. 1. 1.]  grip cmd change mean -0.023 rms 0.031
+   noise 3mm   : mean change (mm) [-0.1 -0.  -0. ]  rms change [2. 3. 1.]  grip cmd change rms 0.032
+   bias -0.01 x: mean change (mm) [-6.1 -0.7 -0.4] grip +0.021
+   bias +0.02 x: mean change (mm) [11.9  1.1  0.7] grip -0.047
+
+```

@@ -1,0 +1,21 @@
+OUTPUT of code run 17 of at most 150:
+```
+edited tensors: ['b0']  files: ['b0.npy']
+b0 file shape/dtype (256,) float64  equals best_1 copy: True
+submitted b0 equals formula: True
+W0 unchanged: True
+W1 unchanged: True
+b1 unchanged: True
+W2 unchanged: True
+b2 unchanged: True
+target obs: rms vs intended action  original 0.0974 -> edited 0.0328 ; mean signed error edited [-0.0004 -0.0005  0.     -0.0015  0.0003 -0.0002  0.0004  0.0003]
+train obs : rms change vs original action 0.0754 ; mean signed change [-0.0167 -0.0196 -0.0044 -0.1142  0.0354 -0.0332  0.0642  0.1111]
+fraction of outputs clipped at +-1: original on target 0.144, edited on target 0.118
+stable, spectral radius 3.8) - discarded.
+- x noise dominates action jitter (0.022 rms vs y 0.007, z 0.010). 99th pct per-step std 0.11. No gripper sign flips where |clean cmd|>0.2.
+- Per-joint stable velocity model (R2 0.65-0.99): open-loop gripper drift from noise 1.7 mm rms (max 3.8 mm) over 60-step approach, upper bound (no feedback).
+- No exact linear denoiser: door yaw only observable via noisy handle reading; handle z depends on sin(handle angle). Geometric x/y fusion would cut x noise ~17% only. Left untreated.
+## FINAL: submitted edit = b0 only (run 14), verified run 17. Expect target success near training level (about 90%), train env expected to degrade (mirror-image 1 cm offset).
+
+
+```

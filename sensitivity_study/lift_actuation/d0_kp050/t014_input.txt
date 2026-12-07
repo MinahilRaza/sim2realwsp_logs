@@ -1,0 +1,11 @@
+OUTPUT of code run 13 of at most 150:
+```
+['W2', 'b2']
+max abs change per tensor {'W0': np.float64(0.0), 'b0': np.float64(0.0), 'W1': np.float64(0.0), 'b1': np.float64(0.0), 'W2': np.float64(0.1059597373008728), 'b2': np.float64(0.09)}
+(a) crossing on real target descents: 0.0196 (orig .0235), converted train 0.0080
+(b) train hold steps with open cmd: before 0.1960 after 0.2203 of 10733
+(b) target hold steps with open cmd: before 0.0000 after 0.0043 of 939
+(c) stalled target steps 3998 fraction of joints with command above friction proxy: before [0.3329 0.9045 0.6573 0.3684 0.6683 0.906  0.8084] after [0.6801 0.9765 0.8389 0.5323 0.8772 0.953  0.9002]
+saved
+
+```

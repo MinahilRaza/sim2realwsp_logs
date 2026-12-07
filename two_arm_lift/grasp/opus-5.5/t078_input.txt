@@ -1,0 +1,36 @@
+OUTPUT of code run 76 of at most 150:
+```
+== train: offset p10/50/90
+   approach d0>=.06             n=  3007 [-0.    0.38  0.56]
+   near pre-onset               n=  2873 [0.31 0.5  0.56]
+   closing window               n=  1098 [0.18 0.33 0.49]
+   grasp0 & !lift               n=  2256 [0.14 0.28 0.43]
+   hold                         n= 26680 [-0.    0.    0.05]
+   closed on nothing            n=   864 [-0.    0.    0.13]
+   post-onset open, no grasp    n=   861 [0.15 0.34 0.52]
+== target: offset p10/50/90
+   approach d0>=.06             n=   411 [0.32 0.5  0.57]
+   near pre-onset               n=   305 [0.28 0.36 0.56]
+   closing window               n=   431 [0.17 0.31 0.46]
+   grasp0 & !lift               n=  1095 [0.18 0.3  0.44]
+   hold                         n=  3603 [-0.    0.    0.06]
+   closed on nothing            n=   378 [-0.    0.05  0.33]
+   post-onset open, no grasp    n=  1075 [0.21 0.32 0.48]
+hover windows offset p10/50/90: [0.24 0.34 0.37] | normal lead windows: [0.3  0.49 0.55]
+== TRAIN rollouts, F1g0.35+u17 0.2
+  approach (pre-onset)                   n=  3007  a7 sign flips 0.045  open-cmd frac orig 0.655 -> edit 0.610  max|da other| 0.0e+00
+  near, pre-onset                        n=  2873  a7 sign flips 0.461  open-cmd frac orig 0.918 -> edit 0.457  max|da other| 0.0e+00
+  post-onset, no grasp0                  n= 16084  a7 sign flips 0.016  open-cmd frac orig 0.039 -> edit 0.023  max|da other| 0.0e+00
+  grasp0 & not lift                      n=  2256  a7 sign flips 0.067  open-cmd frac orig 0.103 -> edit 0.036  max|da other| 0.0e+00
+  grasp0 & lift                          n= 26680  a7 sign flips 0.002  open-cmd frac orig 0.003 -> edit 0.001  max|da other| 0.0e+00
+  closed on nothing (gap<.01,no grasp)   n=   864  a7 sign flips 0.019  open-cmd frac orig 0.061 -> edit 0.043  max|da other| 0.0e+00
+== TARGET rollouts, F1g0.35+u17 0.2
+  approach (pre-onset)                   n=   411  a7 sign flips 0.080  open-cmd frac orig 0.981 -> edit 0.900  max|da other| 0.0e+00
+  near, pre-onset                        n=   305  a7 sign flips 0.344  open-cmd frac orig 0.856 -> edit 0.511  max|da other| 0.0e+00
+  post-onset, no grasp0                  n=  4586  a7 sign flips 0.067  open-cmd frac orig 0.246 -> edit 0.179  max|da other| 0.0e+00
+  grasp0 & not lift                      n=  1095  a7 sign flips 0.072  open-cmd frac orig 0.180 -> edit 0.108  max|da other| 0.0e+00
+  grasp0 & lift                          n=  3603  a7 sign flips 0.001  open-cmd frac orig 0.001 -> edit 0.000  max|da other| 0.0e+00
+  closed on nothing (gap<.01,no grasp)   n=   378  a7 sign flips 0.061  open-cmd frac orig 0.275 -> edit 0.214  max|da other| 0.0e+00
+W2 row 7 changed entries: [[7, 17], [7, 31], [7, 202]] [ 0.1024 -0.0936 -0.0936] b2[7] delta 0.2836
+
+```

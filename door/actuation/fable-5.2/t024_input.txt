@@ -1,0 +1,38 @@
+OUTPUT of code run 23 of at most 150:
+```
+TARGET plant, delay 2 (linearised free-arm loop)
+original                     approach: vel-mode: med 0.94 p90 1.00 >=1: 0.12 | pos-mode: med 0.86 p90 0.93 >=1: 0.00 | chatter: med 0.80 p90 0.87 | unsat 5.8
+                             turn    : vel-mode: med 0.96 p90 1.04 >=1: 0.28 | pos-mode: med 0.90 p90 0.98 >=1: 0.07 | chatter: med 0.78 p90 0.88 | unsat 4.8
+all 7 rows x5/3              approach: vel-mode: med 1.08 p90 1.17 >=1: 0.82 | pos-mode: med 0.88 p90 0.99 >=1: 0.08 | chatter: med 0.95 p90 1.03 | unsat 4.6
+                             turn    : vel-mode: med 1.10 p90 1.19 >=1: 0.96 | pos-mode: med 0.00 p90 1.03 >=1: 0.16 | chatter: med 0.88 p90 0.99 | unsat 3.1
+all 7 rows x5/3, g=0.48      approach: vel-mode: med 0.94 p90 1.02 >=1: 0.20 | pos-mode: med 0.92 p90 1.01 >=1: 0.12 | chatter: med 0.87 p90 0.94 | unsat 4.0
+                             turn    : vel-mode: med 1.01 p90 1.09 >=1: 0.52 | pos-mode: med 0.92 p90 1.03 >=1: 0.28 | chatter: med 0.81 p90 0.90 | unsat 2.8
+rows 0,1,2,3,5 x5/3          approach: vel-mode: med 0.97 p90 1.02 >=1: 0.30 | pos-mode: med 0.89 p90 1.00 >=1: 0.12 | chatter: med 0.88 p90 0.95 | unsat 4.7
+                             turn    : vel-mode: med 0.96 p90 1.08 >=1: 0.29 | pos-mode: med 0.72 p90 1.05 >=1: 0.15 | chatter: med 0.76 p90 0.91 | unsat 3.2
+rows 0,1,2,3,5 x5/3, g=0.8   approach: vel-mode: med 0.93 p90 0.99 >=1: 0.05 | pos-mode: med 0.92 p90 1.00 >=1: 0.13 | chatter: med 0.86 p90 0.93 | unsat 4.6
+                             turn    : vel-mode: med 0.93 p90 1.03 >=1: 0.19 | pos-mode: med 0.85 p90 1.04 >=1: 0.17 | chatter: med 0.74 p90 0.88 | unsat 3.1
+rows 0,1,2,3,5 x5/3, g=0.6   approach: vel-mode: med 0.88 p90 0.95 >=1: 0.00 | pos-mode: med 0.91 p90 0.98 >=1: 0.07 | chatter: med 0.83 p90 0.93 | unsat 4.3
+                             turn    : vel-mode: med 0.89 p90 0.99 >=1: 0.07 | pos-mode: med 0.89 p90 1.01 >=1: 0.17 | chatter: med 0.73 p90 0.84 | unsat 3.0
+rows 0,2,5 x5/3              approach: vel-mode: med 0.96 p90 1.01 >=1: 0.22 | pos-mode: med 0.89 p90 0.98 >=1: 0.03 | chatter: med 0.87 p90 0.92 | unsat 5.2
+                             turn    : vel-mode: med 0.96 p90 1.06 >=1: 0.31 | pos-mode: med 0.77 p90 1.05 >=1: 0.20 | chatter: med 0.77 p90 0.91 | unsat 3.6
+
+Delivered force in the turn phase (mean, accel units): training reference [ 1.7   2.16  1.31  1.91 -0.16  1.3   0.29]
+original                     [ 1.08  1.47  1.02  1.3  -0.17  0.79  0.14]  ratio to training [0.63 0.68 0.78 0.68 0.61]
+all 7 rows x5/3              [ 1.36  1.5   1.22  1.41 -0.27  0.97  0.24]  ratio to training [0.8  0.69 0.94 0.74 0.74]
+all 7 rows x5/3, g=0.48      [ 1.49  1.5   0.98  1.29 -0.84  1.19  0.23]  ratio to training [0.88 0.69 0.75 0.67 0.91]
+rows 0,1,2,3,5 x5/3          [ 1.36  1.5   1.22  1.41 -0.17  0.97  0.14]  ratio to training [0.8  0.69 0.94 0.74 0.74]
+rows 0,1,2,3,5 x5/3, g=0.8   [ 1.45  1.5   1.14  1.38 -0.31  1.05  0.14]  ratio to training [0.85 0.69 0.87 0.72 0.8 ]
+rows 0,1,2,3,5 x5/3, g=0.6   [ 1.49  1.5   1.04  1.33 -0.46  1.14  0.14]  ratio to training [0.88 0.69 0.79 0.7  0.87]
+rows 0,2,5 x5/3              [ 1.36  1.47  1.22  1.3  -0.17  0.97  0.14]  ratio to training [0.8  0.68 0.94 0.68 0.74]
+
+Delivered force at the recorded stall states (target failures, t>=300)
+same state in training env   [ 1.16 -0.37  2.5   2.5  -1.26  1.66 -0.55]
+original                     [ 0.7  -0.22  1.5   1.5  -0.76  1.   -0.33]
+all 7 rows x5/3              [ 1.15 -0.37  1.5   1.5  -1.26  1.44 -0.55]
+all 7 rows x5/3, g=0.48      [ 1.19 -0.38  1.5   1.5  -1.3   1.46 -0.54]
+rows 0,1,2,3,5 x5/3          [ 1.15 -0.37  1.5   1.5  -0.76  1.44 -0.33]
+rows 0,1,2,3,5 x5/3, g=0.8   [ 1.17 -0.37  1.5   1.5  -0.77  1.45 -0.33]
+rows 0,1,2,3,5 x5/3, g=0.6   [ 1.18 -0.38  1.5   1.5  -0.77  1.46 -0.33]
+rows 0,2,5 x5/3              [ 1.15 -0.22  1.5   1.5  -0.76  1.44 -0.33]
+
+```

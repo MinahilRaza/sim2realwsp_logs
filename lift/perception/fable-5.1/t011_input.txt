@@ -1,0 +1,11 @@
+OUTPUT of code run 10 of at most 150:
+```
+bias estimate xyz: [ 0.01 -0.    0.  ]  sem: [0.0001 0.0001 0.0001]  noise std per axis: [0.003  0.0029 0.0029]
+max |edited(target obs) - original(target obs - 1cm)|: 1.3322676295501878e-15
+max |recorded target actions - original forward|: 2.9799614109649042e-08
+t=0: mean|orig-train|=[0.046 0.    0.036 0.033 0.035 0.003 0.037 0.042]  mean|edit-train|=[0.046 0.    0.041 0.006 0.036 0.005 0.018 0.029]
+t=1: mean|orig-train|=[0.038 0.    0.101 0.044 0.045 0.015 0.02  0.04 ]  mean|edit-train|=[0.04  0.    0.109 0.026 0.047 0.008 0.025 0.032]
+t=2: mean|orig-train|=[0.033 0.    0.096 0.054 0.054 0.024 0.032 0.007]  mean|edit-train|=[0.038 0.    0.101 0.037 0.054 0.026 0.027 0.006]
+hold a7 mean: train/orig 0.542  target/orig 0.488  target/edited 0.541
+
+```

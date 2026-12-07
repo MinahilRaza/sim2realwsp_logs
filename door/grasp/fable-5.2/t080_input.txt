@@ -1,0 +1,19 @@
+OUTPUT of code run 79 of at most 150:
+```
+
+tg7 post-release start t=88 hl(mm) [35.6 -0.5  6.8] f0 0.0066 f1 -0.0385 | recorded: hl 8 steps later [34.1 -0.6  2.6], 16 steps later [26.   3.3 -2.4]
+   original     max depth  35.8 at step  1 (y  -0.7 z  +5.8) | reaches entry depth (25 mm) at step 8 with y  -9.9 z  +1.1 f0 0.024
+   reread-only  max depth  36.2 at step  1 (y  -0.8 z  +5.5) | reaches entry depth (25 mm) at step 10 with y -15.7 z  -3.4 f0 0.029
+   saved edit   max depth  53.0 at step 15 (y -11.2 z +11.4) | reaches entry depth (25 mm) at step 26 with y -19.3 z +11.5 f0 0.040
+
+tg9 post-release start t=342 hl(mm) [38.4 10.1  7. ] f0 0.0074 f1 -0.0379 | recorded: hl 8 steps later [33.3 11.8 17.9], 16 steps later [24.5 13.8 15.6]
+   original     max depth  38.5 at step  1 (y +10.4 z  +6.3) | reaches entry depth (25 mm) at step 11 with y  -1.0 z  -1.6 f0 0.032
+   reread-only  max depth  39.3 at step  2 (y +10.0 z  +4.5) | reaches entry depth (25 mm) at step 14 with y  -9.1 z  -6.9 f0 0.040
+   saved edit   max depth  65.1 at step 15 (y  +6.6 z +14.4) | reaches entry depth (25 mm) at step 30 with y  -6.8 z +23.5 f0 0.040
+
+tg16 from onset start t=38 hl(mm) [40.6 10.9 -6.7] f0 0.0105 f1 -0.0145 | recorded: hl 8 steps later [40.4  8.9 -7.3], 16 steps later [27.2 -1.3 -4.8]
+   original     max depth  40.6 at step  0 (y +10.9 z  -6.7) | does not reach entry depth; final hl [41 +11 -7] f0 0.010
+   reread-only  max depth  40.6 at step  0 (y +10.9 z  -6.7) | does not reach entry depth; final hl [41 +11 -7] f0 0.010
+   saved edit   max depth  77.3 at step 14 (y  +5.0 z  +2.8) | reaches entry depth (25 mm) at step 31 with y  -6.1 z +14.3 f0 0.040
+
+```

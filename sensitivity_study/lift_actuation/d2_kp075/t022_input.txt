@@ -1,0 +1,14 @@
+OUTPUT of code run 21 of at most 150:
+```
+edited ['W2', 'b2'] {'W0': np.float64(0.0), 'b0': np.float64(0.0), 'W1': np.float64(0.0), 'b1': np.float64(0.0), 'W2': np.float64(0.07191620171070098), 'b2': np.float64(0.065)}
+train max dev from spec: arm 1.5543122344752192e-15 gripper 1.6653345369377348e-16 | grip sign flips 0.0193
+target max dev from spec: arm 1.9984014443252818e-15 gripper 1.6653345369377348e-16 | grip sign flips 0.0229
+  approach 0-60        train  mean|da| per action [0.0764 0.     0.073  0.     0.1371 0.1484 0.0919 0.0545]
+  approach 0-60        target mean|da| per action [0.1623 0.     0.2475 0.     0.2424 0.2248 0.1934 0.0488]
+  grasp 60-120         train  mean|da| per action [0.1164 0.     0.1634 0.     0.1252 0.1431 0.1132 0.0528]
+  grasp 60-120         target mean|da| per action [0.2058 0.     0.3304 0.     0.2914 0.1905 0.2899 0.0518]
+  hold/later 120-500   train  mean|da| per action [0.1957 0.     0.3532 0.     0.2057 0.1739 0.2264 0.0366]
+  hold/later 120-500   target mean|da| per action [0.2332 0.     0.3192 0.     0.3149 0.1554 0.302  0.0461]
+['b2.npy', 'W2.npy'] ['b2.npy', 'W2.npy']
+
+```

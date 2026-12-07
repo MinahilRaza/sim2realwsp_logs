@@ -1,0 +1,6 @@
+OUTPUT of code run 18 of at most 150:
+```
+['b0.npy'] ['b0.npy']
+['b0']
+
+```

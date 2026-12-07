@@ -1,0 +1,21 @@
+OUTPUT of code run 24 of at most 150:
+```
+   env   phase        fingers     n  mean|da_arm|  a7 sign flips
+ train     pre         static  7230         0.026          0.009
+ train     pre fingers moving  5807         0.292          0.132
+ train grasped         static  4016         0.018          0.003
+ train grasped fingers moving   627         0.206          0.011
+ train   carry         static   361         0.013          0.014
+ train   carry fingers moving   101         0.112          0.109
+ train  placed         static   924         0.041          0.009
+ train  placed fingers moving 30934         0.127          0.010
+target     pre         static  3187         0.032          0.009
+target     pre fingers moving  2657         0.253          0.055
+target grasped         static   384         0.022          0.000
+target grasped fingers moving    73         0.161          0.000
+target   carry         static   127         0.014          0.016
+target   carry fingers moving    23         0.075          0.000
+target  placed         static  3370         0.011          0.000
+target  placed fingers moving   179         0.450          0.162
+
+```

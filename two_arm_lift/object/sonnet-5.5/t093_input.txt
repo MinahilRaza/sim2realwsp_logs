@@ -1,0 +1,12 @@
+OUTPUT of code run 92 of at most 150:
+```
+r0 mean|pre| [0.74 3.05 0.78 0.36 0.68 1.57 1.51] free [0 2 3 4]; up-dir (free joints) [-1.    0.    0.9  -0.   -0.16  0.    0.  ]; Jz-check dz per unit [-0. -0.  0.]
+r1 mean|pre| [0.56 2.12 1.13 0.73 0.69 0.58 1.51] free [0 3 4 5]; up-dir (free joints) [ 0.    0.    0.    0.38 -0.03 -1.    0.  ]; Jz-check dz per unit [-0.  0.  0.]
+free-up amp 0.5 TG r0 t@x 12.6 rad@x -0.062 Pst 0.32 hov 0.00 | rad20 -0.044 z20 +0.009 rad40 -0.025 z40 +0.003 || r1 t@x 13.8 rad@x -0.062 Pst 0.38 hov 0.00 | rad20 -0.050 z20 +0.010 rad40 +0.001 z40 -0.036
+free-up amp 0.5 TR r0 t@x 24.4 rad@x -0.019 Pst 0.11 hov 0.00 | rad20 -0.035 z20 +0.040 rad40 +0.014 z40 +0.000 || r1 t@x 25.1 rad@x -0.028 Pst 0.14 hov 0.00 | rad20 -0.039 z20 +0.042 rad40 +0.007 z40 -0.017
+free-up amp 1.0 TG r0 t@x 12.7 rad@x -0.066 Pst 0.35 hov 0.00 | rad20 -0.050 z20 +0.009 rad40 -0.027 z40 +0.007 || r1 t@x 13.9 rad@x -0.064 Pst 0.39 hov 0.00 | rad20 -0.053 z20 +0.012 rad40 -0.002 z40 -0.033
+free-up amp 1.0 TR r0 t@x 24.4 rad@x -0.024 Pst 0.11 hov 0.00 | rad20 -0.041 z20 +0.040 rad40 +0.014 z40 +0.002 || r1 t@x 25.4 rad@x -0.030 Pst 0.20 hov 0.00 | rad20 -0.041 z20 +0.043 rad40 +0.008 z40 -0.017
+free-up amp 1.5 TG r0 t@x 12.6 rad@x -0.071 Pst 0.39 hov 0.00 | rad20 -0.057 z20 +0.009 rad40 -0.028 z40 +0.008 || r1 t@x 14.2 rad@x -0.065 Pst 0.39 hov 0.00 | rad20 -0.057 z20 +0.013 rad40 -0.003 z40 -0.033
+free-up amp 1.5 TR r0 t@x 24.2 rad@x -0.030 Pst 0.15 hov 0.00 | rad20 -0.047 z20 +0.040 rad40 +0.011 z40 +0.005 || r1 t@x 25.6 rad@x -0.032 Pst 0.21 hov 0.00 | rad20 -0.042 z20 +0.043 rad40 +0.007 z40 -0.017
+
+```

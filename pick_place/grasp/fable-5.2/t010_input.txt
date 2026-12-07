@@ -1,0 +1,37 @@
+OUTPUT of code run 9 of at most 150:
+```
+train: firm close step median 64.0  open cmd step median 107.5  release lag (open cmd -> fingers moving 3mm) median 7.0  10-90 pct [5.5 8. ]
+target (episodes that lifted): release lag [23 13 20 22 19 19 17 12 22 19]  success [ True  True False  True  True  True  True  True  True False]
+
+train: opening at firm close (mm): percentiles 10/25/50/75/90 [54.9624 58.1284 66.1037 79.6677 79.7692]
+target per episode: seed, opening at firm close, grasp step, success
+  seed  0 open  79.8 mm  firm close  72  grasp   -1 lift   -1 carry   -1 place   -1  F
+  seed  1 open  79.8 mm  firm close  95  grasp  117 lift  145 carry  173 place  196  S
+  seed  2 open  78.6 mm  firm close  33  grasp   69 lift   69 carry   -1 place   99  S
+  seed  3 open  79.7 mm  firm close  99  grasp   -1 lift   -1 carry   -1 place   -1  F
+  seed  4 open  79.8 mm  firm close  94  grasp  110 lift  174 carry  198 place   -1  F
+  seed  5 open  79.8 mm  firm close  76  grasp  104 lift  125 carry  146 place  169  S
+  seed  6 open  67.2 mm  firm close  71  grasp   -1 lift   -1 carry   -1 place  133  S
+  seed  7 open  79.5 mm  firm close  67  grasp   82 lift   94 carry  124 place  145  S
+  seed  8 open  74.8 mm  firm close  55  grasp   -1 lift   -1 carry   -1 place  117  S
+  seed  9 open  76.8 mm  firm close  61  grasp   -1 lift   -1 carry   -1 place   -1  F
+  seed 10 open  61.7 mm  firm close  60  grasp   -1 lift   -1 carry   -1 place   -1  F
+  seed 11 open  79.6 mm  firm close  80  grasp  100 lift  123 carry  149 place  165  S
+  seed 12 open  79.2 mm  firm close  52  grasp   84 lift   84 carry  106 place  134  S
+  seed 13 open  79.7 mm  firm close  89  grasp  107 lift  135 carry   -1 place  177  S
+  seed 14 open  79.5 mm  firm close  69  grasp   -1 lift   -1 carry   -1 place   -1  F
+  seed 15 open  77.8 mm  firm close  44  grasp   69 lift   80 carry   97 place  116  S
+  seed 17 open  79.8 mm  firm close  92  grasp  112 lift  161 carry  181 place   -1  F
+  seed 18 open  79.8 mm  firm close  78  grasp   -1 lift   -1 carry   -1 place   -1  F
+  seed 21 open  73.3 mm  firm close  47  grasp   -1 lift   -1 carry   -1 place   -1  F
+  seed 22 open  79.1 mm  firm close  64  grasp   -1 lift   -1 carry   -1 place   -1  F
+
+offsets            : [-30 -28 -26 -24 -22 -20 -18 -16 -14 -12 -10  -8  -6  -4  -2   0   2   4   6   8]
+train a7 pre, aligned on firm close: median [-0.76 -0.79 -0.64 -0.71 -0.64 -0.6  -0.33 -0.5  -0.37 -0.48  0.09 -0.33 -0.2  -0.26 -0.06  1.08  1.85  3.76  4.37  5.1 ]
+                                 10th pct [-1.43 -1.39 -1.31 -1.29 -1.26 -1.21 -1.02 -1.03 -1.06 -1.06 -0.92 -0.95 -1.01 -0.97 -0.95  0.08  0.37  1.18  1.06  1.7 ]
+                                 90th pct [ 0.03 -0.41  0.02  0.04  0.43  0.05  1.02  0.52  1.3   0.42  1.3   0.96  1.69  1.27  1.75  2.89  5.27  5.32  5.84  5.8 ]
+train a7 pre, aligned on open cmd  : median [ 5.13  4.97  4.83  4.64  4.57  4.1   3.77  2.94  2.6   2.31  1.97  1.72  1.42  0.92  0.44 -0.14 -0.55 -0.77 -0.77 -0.01]
+                                 10th pct [ 1.71  3.22  3.35  3.28  2.67  2.73  2.52  1.97  1.77  1.45  1.06  0.78  0.53  0.28  0.17 -0.47 -1.02 -1.61 -1.78 -0.94]
+                                 90th pct [ 6.03  5.91  5.85  5.66  5.54  5.31  5.17  4.53  4.23  3.92  3.37  2.67  2.12  1.71  0.99 -0.03 -0.27 -0.3  -0.22  0.85]
+
+```

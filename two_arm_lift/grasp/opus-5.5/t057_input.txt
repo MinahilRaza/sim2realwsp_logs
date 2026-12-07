@@ -1,0 +1,9 @@
+OUTPUT of code run 55 of at most 150:
+```
+gate open/closed levels, gain: [-0.894  0.976 -0.267]
+hold offset median train/target: 0.0 -0.0 | near-open offset median: 0.501 0.494
+orig     : far-approach sim gap<0.07 frac 0.454 | closed@lift 0.30 early 0.00 late 0.84 | retryOpen_tg 0.275 | holdOpen tr 0.0031 tg 0.0006
+F1 const : far-approach sim gap<0.07 frac 0.476 | closed@lift 0.93 early 0.20 late 0.04 | retryOpen_tg 0.077 | holdOpen tr 0.0000 tg 0.0000
+F1g v2   : far-approach sim gap<0.07 frac 0.470 | closed@lift 0.92 early 0.15 late 0.04 | retryOpen_tg 0.233 | holdOpen tr 0.0009 tg 0.0000
+
+```

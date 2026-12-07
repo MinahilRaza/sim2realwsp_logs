@@ -1,0 +1,19 @@
+OUTPUT of code run 47 of at most 150:
+```
+n=80 target pre-a7 mean -0.228, matched-train pre-a7 mean -0.218, gap +0.010
+                     mean_change     sd
+cube_pos                   0.001  0.003
+cube_quat                  0.016  0.058
+gripper_to_cube_pos        0.027  0.034
+joint_pos                  0.003  0.026
+joint_pos_cos              0.014  0.032
+joint_pos_sin             -0.006  0.025
+joint_vel                  0.012  0.363
+joint_acc                  0.010  0.238
+eef_pos                    0.013  0.017
+eef_quat                  -0.058  0.064
+eef_quat_site             -0.043  0.055
+gripper_qpos               0.010  0.021
+gripper_qvel               0.039  0.217
+
+```

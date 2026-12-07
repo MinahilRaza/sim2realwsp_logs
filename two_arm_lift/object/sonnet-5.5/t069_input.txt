@@ -1,0 +1,14 @@
+OUTPUT of code run 68 of at most 150:
+```
+logit P(stuck|rad): coef -5.8 intercept -2.00 | acc 0.858
+  rad -0.08: P(stuck) 0.18
+  rad -0.06: P(stuck) 0.16
+  rad -0.05: P(stuck) 0.15
+  rad -0.04: P(stuck) 0.15
+  rad -0.03: P(stuck) 0.14
+  rad -0.02: P(stuck) 0.13
+  rad -0.01: P(stuck) 0.13
+TRAIN orig model: r0: P(stuck) 0.13 rad@cross -0.016 t@cross 24.3 | r1: P(stuck) 0.14 rad@cross -0.027 t@cross 24.9
+TARGET orig model: r0: P(stuck) 0.16 rad@cross -0.058 t@cross 12.6 | r1: P(stuck) 0.16 rad@cross -0.061 t@cross 13.8
+
+```

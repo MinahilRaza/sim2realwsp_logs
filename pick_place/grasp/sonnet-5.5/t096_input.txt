@@ -1,0 +1,7 @@
+OUTPUT of code run 94 of at most 150:
+```
+edited: ['W0', 'W2', 'b0', 'b2']
+TRAIN pre-close: |darm| 0.073 a7flip 0.048 (n=6951) | closing: |darm| 0.173 a7flip 0.109 (n=2176) | carry: |darm| 0.032 a7flip 0.005 (n=1508) | release: |darm| 0.063 a7flip 0.247 (n=2022) | post: |darm| 0.096 a7flip 0.431 (n=37343)
+TARGET pre-close: |darm| 0.037 a7flip 0.003 (n=1347) | closing: |darm| 0.174 a7flip 0.038 (n=582) | carry: |darm| 0.037 a7flip 0.086 (n=257) | release: |darm| 0.069 a7flip 0.172 (n=314) | post: |darm| 0.071 a7flip 0.306 (n=7500)
+
+```

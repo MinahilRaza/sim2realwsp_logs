@@ -1,0 +1,10 @@
+OUTPUT of code run 57 of at most 150:
+```
+phase-wise |da| of E2 (arm joints mean / p99 of per-step max) and gripper a7 change:
+ train: approach: n 7848 mean 0.0000 p99 0.0039 | gate transition: n 881 mean 0.0241 p99 0.1282 | carry (lifted, gate>0.9): n 37590 mean 0.0403 p99 0.1350 | gate on, cube on table: n 1681 mean 0.0402 p99 0.1350 | max|da7| 0.0e+00
+   lifted states with gate<0.9: 0.0038, gate<0: 0.0002
+ target: approach: n 1724 mean 0.0001 p99 0.0051 | gate transition: n 1675 mean 0.0327 p99 0.1282 | carry (lifted, gate>0.9): n 5826 mean 0.0400 p99 0.1350 | gate on, cube on table: n 375 mean 0.0401 p99 0.1350 | max|da7| 0.0e+00
+   lifted states with gate<0.9: 0.1808, gate<0: 0.0008
+edited: ['W2', 'b2'] | ff on joints: [ 0.     -0.135  -0.0087  0.0697  0.      0.0668 -0.0029]
+
+```

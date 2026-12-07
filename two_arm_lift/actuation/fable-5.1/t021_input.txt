@@ -1,0 +1,8 @@
+OUTPUT of code run 20 of at most 150:
+```
+edited: ['W0', 'W1', 'W2', 'b0', 'b1', 'b2']
+max diff saved vs built: 0.0
+max action diff policy_act vs my forward: 0.0
+notes written
+
+```

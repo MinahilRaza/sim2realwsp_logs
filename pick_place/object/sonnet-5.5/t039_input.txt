@@ -1,0 +1,9 @@
+OUTPUT of code run 38 of at most 150:
+```
+early     signed da per joint [-0.004  0.     0.002  0.005 -0.023  0.001 -0.007] | hand dp bias mm/step [0.11 0.01 0.08] | orig hand dp mean mm/step [ 17.42 -22.6   -2.85]
+approach  signed da per joint [-0.011 -0.01   0.022 -0.01  -0.001  0.005 -0.005] | hand dp bias mm/step [-0.12  0.28 -0.03] | orig hand dp mean mm/step [ -6.64  -3.6  -12.21]
+grasp     signed da per joint [-0.007 -0.01   0.009 -0.007  0.004 -0.007 -0.016] | hand dp bias mm/step [-0.04  0.1   0.  ] | orig hand dp mean mm/step [-6.18 10.52  5.41]
+lift      signed da per joint [-0.001 -0.001 -0.    -0.011  0.003 -0.001  0.005] | hand dp bias mm/step [-0.24 -0.09 -0.23] | orig hand dp mean mm/step [-12.7   52.24  14.23]
+carry     signed da per joint [ 0.001 -0.    -0.    -0.001  0.002  0.001  0.006] | hand dp bias mm/step [ 0.01 -0.01 -0.05] | orig hand dp mean mm/step [-41.12  48.4  -10.89]
+
+```

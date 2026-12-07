@@ -1,0 +1,32 @@
+OUTPUT of code run 25 of at most 150:
+```
+TRAIN descent
+  orig           posfrac [np.float64(0.02), np.float64(0.02), np.float64(0.03), np.float64(0.15), np.float64(0.32), np.float64(0.53), np.float64(0.74)] | mean|da1|,|da3| 0.000 0.000 | sat a2,a4,a6 0.07 0.00 0.00
+  A              posfrac [np.float64(0.02), np.float64(0.02), np.float64(0.01), np.float64(0.08), np.float64(0.21), np.float64(0.46), np.float64(0.75)] | mean|da1|,|da3| 0.006 0.022 | sat a2,a4,a6 0.00 0.00 0.00
+  A+A2(1.39)     posfrac [np.float64(0.02), np.float64(0.01), np.float64(0.01), np.float64(0.04), np.float64(0.17), np.float64(0.36), np.float64(0.68)] | mean|da1|,|da3| 0.007 0.021 | sat a2,a4,a6 0.00 0.00 0.00
+  A+A3(acc=0)    posfrac [np.float64(0.02), np.float64(0.01), np.float64(0.01), np.float64(0.03), np.float64(0.14), np.float64(0.33), np.float64(0.71)] | mean|da1|,|da3| 0.016 0.029 | sat a2,a4,a6 0.00 0.00 0.00
+  A+A2+A3        posfrac [np.float64(0.02), np.float64(0.01), np.float64(0.01), np.float64(0.02), np.float64(0.08), np.float64(0.22), np.float64(0.6)] | mean|da1|,|da3| 0.014 0.028 | sat a2,a4,a6 0.00 0.00 0.00
+  A+A2+acc0.5    posfrac [np.float64(0.02), np.float64(0.01), np.float64(0.01), np.float64(0.03), np.float64(0.11), np.float64(0.27), np.float64(0.68)] | mean|da1|,|da3| 0.010 0.024 | sat a2,a4,a6 0.00 0.00 0.00
+TARGET descent
+  orig           posfrac [np.float64(0.03), np.float64(0.07), np.float64(0.16), np.float64(0.3), np.float64(0.41), np.float64(0.58), np.float64(1.0)] | mean|da1|,|da3| 0.000 0.000 | sat a2,a4,a6 0.13 0.03 0.04
+  A              posfrac [np.float64(0.02), np.float64(0.07), np.float64(0.13), np.float64(0.21), np.float64(0.29), np.float64(0.46), np.float64(1.0)] | mean|da1|,|da3| 0.011 0.022 | sat a2,a4,a6 0.07 0.01 0.04
+  A+A2(1.39)     posfrac [np.float64(0.01), np.float64(0.05), np.float64(0.07), np.float64(0.18), np.float64(0.24), np.float64(0.42), np.float64(0.86)] | mean|da1|,|da3| 0.011 0.023 | sat a2,a4,a6 0.06 0.01 0.03
+  A+A3(acc=0)    posfrac [np.float64(0.01), np.float64(0.05), np.float64(0.09), np.float64(0.17), np.float64(0.27), np.float64(0.38), np.float64(0.86)] | mean|da1|,|da3| 0.012 0.027 | sat a2,a4,a6 0.08 0.00 0.01
+  A+A2+A3        posfrac [np.float64(0.01), np.float64(0.05), np.float64(0.08), np.float64(0.16), np.float64(0.25), np.float64(0.33), np.float64(0.71)] | mean|da1|,|da3| 0.011 0.027 | sat a2,a4,a6 0.06 0.00 0.01
+  A+A2+acc0.5    posfrac [np.float64(0.01), np.float64(0.05), np.float64(0.07), np.float64(0.16), np.float64(0.24), np.float64(0.33), np.float64(0.71)] | mean|da1|,|da3| 0.011 0.025 | sat a2,a4,a6 0.06 0.00 0.01
+TRAIN hold
+  orig           a7 mean 0.56 open-votes 0.197 | sat a0,a2,a4,a5,a6 [0.03 0.4  0.04 0.01 0.07] | mean|a1|,|a3| 0.37 0.40
+  A              a7 mean 0.62 open-votes 0.146 | sat a0,a2,a4,a5,a6 [0.   0.01 0.02 0.01 0.01] | mean|a1|,|a3| 0.40 0.40
+  A+A2(1.39)     a7 mean 0.63 open-votes 0.144 | sat a0,a2,a4,a5,a6 [0.   0.01 0.02 0.01 0.02] | mean|a1|,|a3| 0.39 0.42
+  A+A3(acc=0)    a7 mean 0.88 open-votes 0.000 | sat a0,a2,a4,a5,a6 [0. 0. 0. 0. 0.] | mean|a1|,|a3| 0.14 0.14
+  A+A2+A3        a7 mean 0.87 open-votes 0.000 | sat a0,a2,a4,a5,a6 [0. 0. 0. 0. 0.] | mean|a1|,|a3| 0.15 0.15
+  A+A2+acc0.5    a7 mean 0.78 open-votes 0.005 | sat a0,a2,a4,a5,a6 [0. 0. 0. 0. 0.] | mean|a1|,|a3| 0.25 0.28
+TARGET hold
+  orig           a7 mean 0.50 open-votes 0.220 | sat a0,a2,a4,a5,a6 [0.04 0.23 0.44 0.02 0.39] | mean|a1|,|a3| 0.16 0.16
+  A              a7 mean 0.68 open-votes 0.012 | sat a0,a2,a4,a5,a6 [0.   0.02 0.44 0.04 0.46] | mean|a1|,|a3| 0.17 0.18
+  A+A2(1.39)     a7 mean 0.68 open-votes 0.013 | sat a0,a2,a4,a5,a6 [0.   0.02 0.44 0.03 0.45] | mean|a1|,|a3| 0.17 0.18
+  A+A3(acc=0)    a7 mean 0.65 open-votes 0.010 | sat a0,a2,a4,a5,a6 [0.01 0.01 0.1  0.04 0.21] | mean|a1|,|a3| 0.14 0.14
+  A+A2+A3        a7 mean 0.64 open-votes 0.012 | sat a0,a2,a4,a5,a6 [0.02 0.01 0.11 0.04 0.2 ] | mean|a1|,|a3| 0.15 0.15
+  A+A2+acc0.5    a7 mean 0.66 open-votes 0.006 | sat a0,a2,a4,a5,a6 [0.01 0.01 0.32 0.04 0.36] | mean|a1|,|a3| 0.15 0.15
+
+```

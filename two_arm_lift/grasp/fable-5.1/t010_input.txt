@@ -1,0 +1,11 @@
+OUTPUT of code run 9 of at most 150:
+```
+['W0', 'b0', 'W1', 'b1', 'W2', 'b2'] {'W0': (256, 119), 'b0': (256,), 'W1': (256, 256), 'b1': (256,), 'W2': (16, 256), 'b2': (16,)}
+NORM keys ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+lift_dir [ 0.01 -1.61  0.25  0.71  0.47 -0.23  1.04  0.99  0.15 -1.6   0.36  0.25 -0.06 -0.37  0.13  0.76]
+mean lift action [ 0.15 -0.72  0.19  0.64  0.37  0.19  0.86  0.72  0.18 -0.84  0.22 -0.01 -0.06 -0.23 -0.09  0.64]
+cols: g0open->r0arm.lift, g0open->r1arm.lift, g1open->r0arm.lift, g1open->r1arm.lift, g0open->a0grip, g1open->a1grip, base r0 lift proj, base r1 lift proj
+mean [-0.533 -0.264 -0.285 -0.099 -0.173 -0.123  2.237  1.126]
+std [0.478 0.414 0.509 0.383 0.143 0.126 1.661 1.163]
+
+```

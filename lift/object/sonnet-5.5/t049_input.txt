@@ -1,0 +1,19 @@
+OUTPUT of code run 48 of at most 150:
+```
+<cell-48>:8: RankWarning: Polyfit may be poorly conditioned
+  sl,ic=np.polyfit(x,y,1); out.append((i,round(sl,3),round(np.corrcoef(x,y)[0,1],2), round(np.abs(x).mean(),4)))
+/opt/python/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/opt/python/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+train per-joint (i, realised/commanded slope, corr, mean|0.05a|): [(0, np.float64(0.072), np.float64(0.66), np.float32(0.0054)), (1, np.float64(0.08), np.float64(nan), np.float32(0.05)), (2, np.float64(0.044), np.float64(0.52), np.float32(0.005)), (3, np.float64(0.175), np.float64(0.99), np.float32(0.0443)), (4, np.float64(0.122), np.float64(0.86), np.float32(0.0095)), (5, np.float64(0.139), np.float64(0.94), np.float32(0.0145)), (6, np.float64(0.137), np.float64(0.91), np.float32(0.0055))]
+<cell-48>:8: RankWarning: Polyfit may be poorly conditioned
+  sl,ic=np.polyfit(x,y,1); out.append((i,round(sl,3),round(np.corrcoef(x,y)[0,1],2), round(np.abs(x).mean(),4)))
+target per-joint (i, realised/commanded slope, corr, mean|0.05a|): [(0, np.float64(0.046), np.float64(0.56), np.float32(0.0063)), (1, np.float64(0.08), np.float64(nan), np.float32(0.05)), (2, np.float64(0.025), np.float64(0.46), np.float32(0.0068)), (3, np.float64(0.174), np.float64(0.99), np.float32(0.0442)), (4, np.float64(0.088), np.float64(0.75), np.float32(0.0102)), (5, np.float64(0.128), np.float64(0.91), np.float32(0.0166)), (6, np.float64(0.137), np.float64(0.91), np.float32(0.0057))]
+mean |J1i*0.05a_i| (mm): [2.603 0.158 2.847 0.409 0.642 0.118 0.   ]
+mean |J1i*dq_i|  (mm): [0.321 0.025 0.246 0.063 0.08  0.014 0.   ]
+mean J1i*0.05 a_i (signed, mm): [ 1.577 -0.052 -1.457 -0.324  0.584  0.071  0.   ]
+mean J1i*dq_i (signed, mm): [ 0.219 -0.008 -0.189 -0.048  0.08   0.011  0.   ]
+sum commanded y mean 0.4000719011443736  realised y mean 0.065256976  sum J dq 0.06457838301788632
+
+```

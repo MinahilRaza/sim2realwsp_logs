@@ -1,0 +1,65 @@
+OUTPUT of code run 7 of at most 150:
+```
+per matched episode: divergence step t0, and motion of handle/hinge inside the identical prefix
+ep  0 t0= 19 prefix: handle range [-0.00091,0.00000] hinge max 0.00000 | at t0: d(handle q) tr -0.00926 tg -0.00005 | eef(latch frame) [-0.011 -0.117 -0.023]
+ep  1 t0= 61 prefix: handle range [-0.00286,0.00000] hinge max 0.00042 | at t0: d(handle q) tr +0.00133 tg -0.00004 | eef(latch frame) [-0.009 -0.007 -0.006]
+ep  2 t0= 43 prefix: handle range [-0.00205,0.00000] hinge max 0.00000 | at t0: d(handle q) tr +0.00163 tg -0.00005 | eef(latch frame) [ 0.033 -0.02  -0.014]
+ep  3 t0= 24 prefix: handle range [-0.00115,0.00000] hinge max 0.00000 | at t0: d(handle q) tr +0.00682 tg -0.00005 | eef(latch frame) [-0.012 -0.104 -0.01 ]
+ep  4 t0= 51 prefix: handle range [-0.00242,0.00000] hinge max 0.00062 | at t0: d(handle q) tr +0.00860 tg -0.00004 | eef(latch frame) [ 0.018 -0.016 -0.01 ]
+ep  5 t0= 18 prefix: handle range [-0.00086,0.00000] hinge max 0.00000 | at t0: d(handle q) tr +0.00007 tg -0.00005 | eef(latch frame) [ 0.015 -0.117 -0.017]
+ep  6 t0= 35 prefix: handle range [-0.00168,0.00000] hinge max 0.00000 | at t0: d(handle q) tr +0.00528 tg -0.00005 | eef(latch frame) [ 0.026 -0.038 -0.004]
+ep  7 t0= 17 prefix: handle range [-0.00081,0.00000] hinge max 0.00000 | at t0: d(handle q) tr +0.00138 tg -0.00005 | eef(latch frame) [-0.006 -0.114 -0.016]
+ep  8 t0= 19 prefix: handle range [-0.00091,0.00000] hinge max 0.00000 | at t0: d(handle q) tr -0.00416 tg -0.00005 | eef(latch frame) [-0.01  -0.114 -0.016]
+ep  9 t0= 30 prefix: handle range [-0.00144,0.00000] hinge max 0.00000 | at t0: d(handle q) tr +0.01315 tg -0.00005 | eef(latch frame) [ 0.015 -0.045 -0.01 ]
+ep 10 t0= 43 prefix: handle range [-0.00205,0.00000] hinge max 0.00000 | at t0: d(handle q) tr +0.00096 tg -0.00005 | eef(latch frame) [ 0.024 -0.012 -0.01 ]
+ep 11 t0= 34 prefix: handle range [-0.00163,0.00000] hinge max 0.00000 | at t0: d(handle q) tr +0.00705 tg -0.00005 | eef(latch frame) [ 0.028 -0.038  0.009]
+ep 12 t0= 48 prefix: handle range [-0.00228,0.00000] hinge max 0.00104 | at t0: d(handle q) tr +0.00288 tg -0.00005 | eef(latch frame) [ 0.025 -0.016 -0.011]
+ep 13 t0= 44 prefix: handle range [-0.00210,0.00000] hinge max 0.00105 | at t0: d(handle q) tr +0.01297 tg -0.00005 | eef(latch frame) [ 0.033 -0.018 -0.015]
+ep 14 t0= 48 prefix: handle range [-0.00228,0.00000] hinge max 0.00107 | at t0: d(handle q) tr +0.01103 tg -0.00005 | eef(latch frame) [ 0.033 -0.018 -0.015]
+ep 15 t0= 44 prefix: handle range [-0.00210,0.00000] hinge max 0.00073 | at t0: d(handle q) tr +0.00477 tg -0.00005 | eef(latch frame) [ 0.027 -0.015 -0.011]
+ep 16 t0= 37 prefix: handle range [-0.00177,0.00000] hinge max 0.00000 | at t0: d(handle q) tr +0.00006 tg -0.00005 | eef(latch frame) [ 0.026 -0.036 -0.013]
+ep 17 t0= 20 prefix: handle range [-0.00096,0.00000] hinge max 0.00000 | at t0: d(handle q) tr -0.01403 tg -0.00005 | eef(latch frame) [-0.    -0.116 -0.024]
+ep 18 t0= 20 prefix: handle range [-0.00096,0.00000] hinge max 0.00000 | at t0: d(handle q) tr +0.00588 tg -0.00005 | eef(latch frame) [-0.011 -0.111 -0.012]
+ep 19 t0= 21 prefix: handle range [-0.00101,0.00000] hinge max 0.00000 | at t0: d(handle q) tr -0.00441 tg -0.00005 | eef(latch frame) [-0.007 -0.112 -0.017]
+
+ep 2: t | env | eef in handle frame | gripper y-axis (finger slide) | gripper z-axis (approach) | f1 f2 | q | hinge
+ 45 tr rel [ 0.03  -0.017 -0.012] yax [ 0.356  0.934 -0.016] zax [-0.198  0.059 -0.978] f 0.0226 -0.0225 q 0.017 hinge -0.000
+ 45 tg rel [ 0.03  -0.017 -0.016] yax [ 0.354  0.935 -0.021] zax [-0.213  0.059 -0.975] f 0.0203 -0.0203 q -0.002 hinge 0.000
+ 55 tr rel [ 0.014 -0.02  -0.01 ] yax [0.329 0.944 0.033] zax [-0.137  0.082 -0.987] f 0.0372 -0.0355 q 0.095 hinge -0.000
+ 55 tg rel [ 0.007 -0.021 -0.01 ] yax [0.322 0.947 0.022] zax [-0.179  0.083 -0.98 ] f 0.0335 -0.0335 q 0.064 hinge 0.000
+ 65 tr rel [ 0.006 -0.019 -0.011] yax [0.303 0.949 0.09 ] zax [-0.048  0.109 -0.993] f 0.0400 -0.0359 q 0.187 hinge -0.000
+ 65 tg rel [-0.01  -0.025 -0.013] yax [0.295 0.953 0.068] zax [-0.124  0.109 -0.986] f 0.0283 -0.0283 q 0.129 hinge 0.000
+ 80 tr rel [ 0.01  -0.018 -0.01 ] yax [0.238 0.952 0.193] zax [ 0.163  0.157 -0.974] f 0.0401 -0.0383 q 0.396 hinge 0.015
+ 80 tg rel [-0.003 -0.027 -0.017] yax [0.237 0.955 0.177] zax [ 0.134  0.149 -0.98 ] f 0.0240 -0.0242 q 0.361 hinge 0.015
+100 tr rel [ 0.015 -0.017 -0.007] yax [0.107 0.954 0.279] zax [ 0.35   0.227 -0.909] f 0.0380 -0.0281 q 0.625 hinge 0.015
+100 tg rel [ 0.007 -0.031 -0.016] yax [0.11  0.96  0.257] zax [ 0.335  0.207 -0.919] f 0.0217 -0.0220 q 0.586 hinge 0.015
+120 tr rel [ 0.019 -0.018 -0.003] yax [-0.045  0.949  0.312] zax [ 0.472  0.295 -0.83 ] f 0.0392 -0.0287 q 0.830 hinge 0.020
+120 tg rel [ 0.015 -0.031 -0.013] yax [-0.021  0.956  0.293] zax [ 0.462  0.269 -0.845] f 0.0179 -0.0184 q 0.768 hinge 0.018
+140 tr rel [ 0.024 -0.017  0.002] yax [-0.217  0.93   0.297] zax [ 0.568  0.367 -0.737] f 0.0393 -0.0285 q 1.038 hinge 0.036
+140 tg rel [ 0.023 -0.039 -0.013] yax [-0.149  0.948  0.282] zax [ 0.532  0.317 -0.785] f 0.0115 -0.0121 q 0.907 hinge 0.024
+160 tr rel [ 0.03  -0.015  0.014] yax [-0.372  0.909  0.189] zax [ 0.754  0.415 -0.509] f 0.0390 -0.0222 q 1.411 hinge 0.178
+160 tg rel [ 0.028 -0.048 -0.016] yax [-0.207  0.941  0.267] zax [ 0.501  0.336 -0.798] f 0.0098 -0.0105 q 0.913 hinge 0.025
+180 tr rel [ 0.031 -0.015  0.02 ] yax [-0.391  0.902  0.186] zax [ 0.824  0.433 -0.367] f 0.0349 -0.0015 q 1.572 hinge 0.356
+180 tg rel [ 0.025 -0.054 -0.022] yax [-0.189  0.942  0.277] zax [ 0.373  0.33  -0.867] f 0.0055 -0.0063 q 0.788 hinge 0.008
+
+ep 6: t | env | eef in handle frame | gripper y-axis (finger slide) | gripper z-axis (approach) | f1 f2 | q | hinge
+ 45 tr rel [ 0.023 -0.016 -0.011] yax [ 0.404  0.915 -0.014] zax [-0.171  0.061 -0.983] f 0.0297 -0.0301 q 0.032 hinge -0.000
+ 45 tg rel [ 0.025 -0.016 -0.017] yax [ 0.41   0.912 -0.03 ] zax [-0.203  0.059 -0.977] f 0.0269 -0.0268 q -0.002 hinge 0.000
+ 55 tr rel [ 0.001 -0.015 -0.009] yax [0.383 0.923 0.033] zax [-0.13   0.089 -0.988] f 0.0376 -0.0362 q 0.098 hinge -0.000
+ 55 tg rel [-0.003 -0.016 -0.011] yax [0.379 0.925 0.015] zax [-0.176  0.088 -0.98 ] f 0.0341 -0.0341 q 0.057 hinge 0.002
+ 65 tr rel [-0.013 -0.014 -0.011] yax [0.363 0.926 0.1  ] zax [-0.026  0.117 -0.993] f 0.0368 -0.0309 q 0.206 hinge 0.013
+ 65 tg rel [-0.017 -0.022 -0.014] yax [0.348 0.935 0.072] zax [-0.092  0.111 -0.99 ] f 0.0301 -0.0302 q 0.148 hinge 0.000
+ 80 tr rel [-0.007 -0.013 -0.008] yax [0.282 0.933 0.224] zax [ 0.22   0.164 -0.961] f 0.0359 -0.0273 q 0.455 hinge 0.015
+ 80 tg rel [-0.009 -0.026 -0.016] yax [0.287 0.939 0.191] zax [ 0.169  0.147 -0.975] f 0.0258 -0.0259 q 0.391 hinge 0.014
+100 tr rel [-0.002 -0.011 -0.003] yax [0.137 0.938 0.317] zax [ 0.412  0.237 -0.88 ] f 0.0330 -0.0267 q 0.703 hinge 0.016
+100 tg rel [ 0.001 -0.034 -0.017] yax [0.175 0.949 0.261] zax [ 0.332  0.193 -0.923] f 0.0200 -0.0202 q 0.577 hinge 0.015
+120 tr rel [ 0.002 -0.011  0.004] yax [-0.049  0.936  0.348] zax [ 0.59   0.309 -0.746] f 0.0311 -0.0232 q 0.976 hinge 0.029
+120 tg rel [ 0.01  -0.036 -0.017] yax [0.087 0.952 0.292] zax [ 0.402  0.235 -0.885] f 0.0177 -0.0180 q 0.682 hinge 0.016
+140 tr rel [ 0.006 -0.008  0.016] yax [-0.252  0.921  0.298] zax [ 0.785  0.375 -0.494] f 0.0268 -0.0172 q 1.357 hinge 0.121
+140 tg rel [ 0.016 -0.039 -0.017] yax [0.016 0.953 0.304] zax [ 0.431  0.268 -0.861] f 0.0140 -0.0144 q 0.747 hinge 0.017
+160 tr rel [ 0.007 -0.007  0.023] yax [-0.346  0.905  0.247] zax [ 0.848  0.414 -0.329] f 0.0219 -0.0133 q 1.572 hinge 0.256
+160 tg rel [ 0.02  -0.04  -0.018] yax [-0.036  0.95   0.31 ] zax [ 0.436  0.294 -0.85 ] f 0.0135 -0.0140 q 0.783 hinge 0.018
+180 tr rel [ 0.007 -0.007  0.023] yax [-0.343  0.9    0.27 ] zax [ 0.849  0.42  -0.322] f 0.0213 -0.0134 q 1.571 hinge 0.353
+180 tg rel [ 0.023 -0.046 -0.02 ] yax [-0.07   0.95   0.306] zax [ 0.423  0.306 -0.853] f 0.0139 -0.0144 q 0.793 hinge 0.019
+
+```

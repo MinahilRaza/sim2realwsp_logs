@@ -1,0 +1,11 @@
+OUTPUT of code run 15 of at most 150:
+```
+grip 0 0 [1.01074 0.00012 0.00026] R2 0.792
+grip 0 1 [ 1.00977 -0.00012 -0.00026] R2 0.79
+grip 1 0 [ 0.99999 -0.00035 -0.00013] R2 0.825
+grip 1 1 [1.00216 0.00032 0.00011] R2 0.823
+acc scale 0.653
+robot 0 eef err cm at steps 5,10,15,20,25 (median, max) [(np.float32(0.44), np.float32(0.72)), (np.float32(0.75), np.float32(2.38)), (np.float32(1.17), np.float32(4.54)), (np.float32(1.86), np.float32(6.82)), (np.float32(3.69), np.float32(8.99))]
+robot 1 eef err cm at steps 5,10,15,20,25 (median, max) [(np.float32(0.34), np.float32(0.61)), (np.float32(0.82), np.float32(2.74)), (np.float32(0.96), np.float32(4.1)), (np.float32(1.21), np.float32(4.98)), (np.float32(1.39), np.float32(6.64))]
+
+```

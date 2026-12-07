@@ -1,0 +1,14 @@
+OUTPUT of code run 57 of at most 150:
+```
+bias 0.0: TRAIN r0: clean 0.63 land 0.37 hover 0.00 r1: clean 0.43 land 0.57 hover 0.00 | both clean 0.40
+bias 0.0: TARGET r0: clean 0.10 land 0.90 hover 0.00 r1: clean 0.05 land 0.95 hover 0.00 | both clean 0.05
+bias 0.15: TRAIN r0: clean 0.70 land 0.30 hover 0.00 r1: clean 0.43 land 0.57 hover 0.00 | both clean 0.40
+bias 0.15: TARGET r0: clean 0.15 land 0.85 hover 0.00 r1: clean 0.15 land 0.85 hover 0.00 | both clean 0.10
+bias 0.3: TRAIN r0: clean 0.73 land 0.27 hover 0.00 r1: clean 0.43 land 0.57 hover 0.00 | both clean 0.40
+bias 0.3: TARGET r0: clean 0.20 land 0.80 hover 0.00 r1: clean 0.25 land 0.75 hover 0.00 | both clean 0.15
+bias 0.45: TRAIN r0: clean 0.77 land 0.20 hover 0.03 r1: clean 0.50 land 0.50 hover 0.00 | both clean 0.47
+bias 0.45: TARGET r0: clean 0.40 land 0.60 hover 0.00 r1: clean 0.25 land 0.75 hover 0.00 | both clean 0.20
+robot 0 recorded stuck vs model land: agree 0.7 | model land among stuck 1.0 among not stuck 0.75
+robot 1 recorded stuck vs model land: agree 0.4 | model land among stuck 1.0 among not stuck 0.92
+
+```

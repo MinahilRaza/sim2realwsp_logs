@@ -1,0 +1,13 @@
+OUTPUT of code run 21 of at most 150:
+```
+closed-form check (should be ~0): 2.0942348723240745e-09
+analytic constrained linearisation: mean abs [0.0006 0.0002 0.0005] rms 0.0013904611760252193
+pre-grasp residual quantiles (mm): analytic [ 1.   3.5  4.8 11.6]  | Taylor [ 2.6  6.7  7.5 17. ]  | LS floor [0.4 1.1 1.3 2.8]
+S (slopes)
+ [[ 0.0552  0.0287 -0.0023  0.0007]
+ [-0.0596  0.0287 -0.0083 -0.0053]
+ [ 0.0075  0.003   0.0265 -0.0309]] 
+k [-0.0401  0.045  -0.007 ]
+target all-steps rms analytic 0.002142578812856974
+
+```

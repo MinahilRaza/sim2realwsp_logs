@@ -1,0 +1,11 @@
+OUTPUT of code run 24 of at most 150:
+```
+kin map R2 (approach) by field: {'cube_pos': 0.21, 'cube_quat': 0.22, 'gripper_to_cube_pos': 0.88, 'joint_pos': 1.0, 'eef_pos': 0.91, 'eef_quat': 0.95}
+kin map R2 (hold) by field: {'cube_pos': 0.81, 'cube_quat': 0.06, 'gripper_to_cube_pos': 0.07, 'joint_pos': 1.0, 'eef_pos': 0.98, 'eef_quat': 0.98}
+state counts 4453 27864 1236 4960
+app_tr mean |Jq| 11.14 mean |Jv| 1.67 mean |Ja| 0.111
+app_tg mean |Jq| 11.79 mean |Jv| 1.76 mean |Ja| 0.121
+hold_tr mean |Jq| 13.86 mean |Jv| 2.0 mean |Ja| 0.133
+hold_tg mean |Jq| 14.2 mean |Jv| 2.12 mean |Ja| 0.152
+
+```

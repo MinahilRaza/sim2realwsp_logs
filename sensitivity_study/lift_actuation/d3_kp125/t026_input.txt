@@ -1,0 +1,29 @@
+OUTPUT of code run 24 of at most 150:
+```
+orig | x/z closing ratio vs orig (bands 10-15,7-10,5-7cm) [1.0, 1.0, 1.0] | cos far/near/held 1.0 1.0 1.0 | speed ratio far/near/held 1.22 1.22 1.22
+B | x/z closing ratio vs orig (bands 10-15,7-10,5-7cm) [-0.12, -0.11, -0.05] | cos far/near/held 0.67 0.938 0.967 | speed ratio far/near/held 1.32 0.47 0.43
+C (0.175,0.82) | x/z closing ratio vs orig (bands 10-15,7-10,5-7cm) [0.64, 0.76, 0.76] | cos far/near/held 0.97 0.904 0.899 | speed ratio far/near/held 1.2 0.87 0.79
+D (0.175,0.6) | x/z closing ratio vs orig (bands 10-15,7-10,5-7cm) [0.18, 0.33, 0.31] | cos far/near/held 0.828 0.903 0.935 | speed ratio far/near/held 1.21 0.65 0.59
+B
+     train far stable d3 0.95 fails at d3 but OK at d0: 0 / 80  d4 0.95 gain1.2 0.91
+     train near stable d3 1.0 fails at d3 but OK at d0: 0 / 80  d4 1.0 gain1.2 1.0
+     train held stable d3 1.0 fails at d3 but OK at d0: 0 / 80  d4 1.0 gain1.2 1.0
+     target far stable d3 1.0 fails at d3 but OK at d0: 0 / 80  d4 1.0 gain1.2 1.0
+     target near stable d3 1.0 fails at d3 but OK at d0: 0 / 80  d4 1.0 gain1.2 1.0
+     target held stable d3 0.99 fails at d3 but OK at d0: 0 / 80  d4 0.99 gain1.2 0.97
+C (0.175,0.82)
+     train far stable d3 0.86 fails at d3 but OK at d0: 1 / 80  d4 0.75 gain1.2 0.82
+     train near stable d3 1.0 fails at d3 but OK at d0: 0 / 80  d4 0.91 gain1.2 0.86
+     train held stable d3 0.94 fails at d3 but OK at d0: 4 / 80  d4 0.88 gain1.2 0.72
+     target far stable d3 0.96 fails at d3 but OK at d0: 2 / 80  d4 0.96 gain1.2 0.93
+     target near stable d3 0.96 fails at d3 but OK at d0: 3 / 80  d4 0.91 gain1.2 0.88
+     target held stable d3 0.93 fails at d3 but OK at d0: 2 / 80  d4 0.91 gain1.2 0.9
+D (0.175,0.6)
+     train far stable d3 0.88 fails at d3 but OK at d0: 1 / 80  d4 0.88 gain1.2 0.88
+     train near stable d3 1.0 fails at d3 but OK at d0: 0 / 80  d4 1.0 gain1.2 1.0
+     train held stable d3 1.0 fails at d3 but OK at d0: 0 / 80  d4 0.99 gain1.2 0.97
+     target far stable d3 0.99 fails at d3 but OK at d0: 1 / 80  d4 0.99 gain1.2 0.97
+     target near stable d3 1.0 fails at d3 but OK at d0: 0 / 80  d4 1.0 gain1.2 0.99
+     target held stable d3 0.97 fails at d3 but OK at d0: 1 / 80  d4 0.96 gain1.2 0.94
+
+```

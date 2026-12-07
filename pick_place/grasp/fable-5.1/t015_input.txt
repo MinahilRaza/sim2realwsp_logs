@@ -1,0 +1,14 @@
+OUTPUT of code run 14 of at most 150:
+```
+joint 6 pos range -0.029 2.057  |vel| median 0.059  90pct 0.144
+other joints |vel| median [0.061 0.02  0.061 0.017 0.06  0.051 0.059]  90pct [0.121 0.159 0.114 0.156 0.139 0.149 0.144]
+joint_acc |.| median [1.59 0.16 1.58 0.17 1.58 1.04 1.5 ]  90pct [1.64 0.38 1.63 0.55 1.58 1.42 1.52]
+corr(acc, dv/dt) 0.985  ratio median 
+acc vs dv/dt sample [0.17 0.17 0.17 0.17 0.17] [-0. -0. -0. -0. -0.]
+median |v| when |a|=1 (per joint): [np.float32(0.061), np.float32(0.158), np.float32(0.061), np.float32(0.155), np.float32(0.06), np.float32(0.141), np.float32(0.059)]
+s=0.33: fraction of training place times exceeding 500*s=165: 0.14
+s=0.4: fraction of training place times exceeding 500*s=200: 0.01
+s=0.5: fraction of training place times exceeding 500*s=250: 0.01
+NORM keys ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+
+```

@@ -1,0 +1,26 @@
+OUTPUT of code run 22 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-22>", line 2, in <module>
+    trR['rot']=np.arctan2(off_tr[:,1],off_tr[:,0]); trR['door_x']=o_tr[:,0,0]; trR['door_y']=o_tr[:,0,1]
+    ~~~^^^^^^^
+  File "/opt/sandbox_venv/lib/python3.13/site-packages/pandas/core/frame.py", line 4659, in __setitem__
+    self._set_item(key, value)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/opt/sandbox_venv/lib/python3.13/site-packages/pandas/core/frame.py", line 4895, in _set_item
+    value, refs = self._sanitize_column(value)
+                  ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/sandbox_venv/lib/python3.13/site-packages/pandas/core/frame.py", line 6406, in _sanitize_column
+    com.require_length_match(value, self.index)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/opt/sandbox_venv/lib/python3.13/site-packages/pandas/core/common.py", line 612, in require_length_match
+    raise ValueError(
+    ...<4 lines>...
+    )
+ValueError: Length of values (500) does not match length of index (100)
+
+```

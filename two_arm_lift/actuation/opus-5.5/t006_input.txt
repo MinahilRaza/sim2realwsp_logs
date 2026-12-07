@@ -1,0 +1,37 @@
+OUTPUT of code run 5 of at most 150:
+```
+theory kp50 crit: [0.0496 0.0351 1.7555 0.4539]
+train robot 0
+   j0 alpha=0.0513 beta=0.0339 gamma=1.740 delta=0.434 relres=0.032
+   j1 alpha=0.0177 beta=0.0441 gamma=0.581 delta=0.786 relres=0.122
+   j2 alpha=0.0423 beta=0.0359 gamma=1.409 delta=0.513 relres=0.190
+   j3 alpha=0.0355 beta=0.0376 gamma=1.175 delta=0.565 relres=0.224
+   j4 alpha=0.0483 beta=0.0318 gamma=1.634 delta=0.367 relres=0.046
+   j5 alpha=0.0435 beta=0.0360 gamma=1.463 delta=0.511 relres=0.130
+   j6 alpha=0.0445 beta=0.0323 gamma=1.500 delta=0.385 relres=0.086
+train robot 1
+   j0 alpha=0.0514 beta=0.0340 gamma=1.746 delta=0.436 relres=0.039
+   j1 alpha=0.0204 beta=0.0434 gamma=0.678 delta=0.760 relres=0.109
+   j2 alpha=0.0455 beta=0.0355 gamma=1.512 delta=0.498 relres=0.116
+   j3 alpha=0.0306 beta=0.0390 gamma=1.034 delta=0.610 relres=0.217
+   j4 alpha=0.0486 beta=0.0326 gamma=1.642 delta=0.400 relres=0.086
+   j5 alpha=0.0487 beta=0.0357 gamma=1.651 delta=0.499 relres=0.179
+   j6 alpha=0.0468 beta=0.0327 gamma=1.569 delta=0.402 relres=0.077
+target robot 0
+   j0 alpha=0.0549 beta=0.0400 gamma=1.961 delta=0.622 relres=0.062
+   j1 alpha=0.0125 beta=0.0472 gamma=0.452 delta=0.872 relres=0.140
+   j2 alpha=0.0286 beta=0.0425 gamma=0.994 delta=0.710 relres=0.290
+   j3 alpha=0.0287 beta=0.0430 gamma=1.005 delta=0.722 relres=0.250
+   j4 alpha=0.0499 beta=0.0377 gamma=1.777 delta=0.542 relres=0.108
+   j5 alpha=0.0447 beta=0.0429 gamma=1.584 delta=0.729 relres=0.136
+   j6 alpha=0.0299 beta=0.0407 gamma=1.060 delta=0.650 relres=0.157
+target robot 1
+   j0 alpha=0.0507 beta=0.0336 gamma=1.725 delta=0.424 relres=0.083
+   j1 alpha=0.0283 beta=0.0396 gamma=0.945 delta=0.628 relres=0.182
+   j2 alpha=0.0394 beta=0.0355 gamma=1.318 delta=0.497 relres=0.238
+   j3 alpha=0.0368 beta=0.0365 gamma=1.241 delta=0.525 relres=0.219
+   j4 alpha=0.0484 beta=0.0327 gamma=1.634 delta=0.400 relres=0.112
+   j5 alpha=0.0506 beta=0.0350 gamma=1.715 delta=0.478 relres=0.160
+   j6 alpha=0.0475 beta=0.0327 gamma=1.598 delta=0.401 relres=0.116
+
+```

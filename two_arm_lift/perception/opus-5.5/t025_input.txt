@@ -1,0 +1,10 @@
+OUTPUT of code run 24 of at most 150:
+```
+    fix  tg_appr_rms  tg_appr_|mean|  tg_held_rms  tg_held_|mean|  tr_appr_rms_change  tr_held_rms_change  grip_sign_flip_tg_%
+0  none       0.0700          0.0353       0.0592          0.0344              0.0000              0.0000                0.915
+1     A       0.0000          0.0000       0.0000          0.0000              0.0702              0.0586                0.000
+2     D       0.0192          0.0105       0.0166          0.0097              0.0567              0.0491                0.265
+3     B       0.0483          0.0187       0.0366          0.0116              0.0331              0.0325                0.525
+4     C       0.0334          0.0098       0.0340          0.0160              0.0710              0.0578                0.870
+
+```

@@ -1,0 +1,19 @@
+OUTPUT of code run 24 of at most 150:
+```
+obs[6] mean +0.0571 sd 0.1144  train range [-0.002,+0.401]  normalized train range [-0.52,+3.01]
+obs[10] mean +0.0072 sd 0.0177  train range [-0.064,+0.038]  normalized train range [-4.03,+1.73]
+obs[11] mean -0.0313 sd 0.0538  train range [-0.289,+0.003]  normalized train range [-4.79,+0.64]
+obs[12] mean +0.0053 sd 0.0183  train range [-0.019,+0.084]  normalized train range [-1.32,+4.27]
+obs[13] mean +0.4948 sd 0.5699  train range [-0.465,+1.575]  normalized train range [-1.68,+1.90]
+obs[60] mean +0.0269 sd 0.0103  train range [-0.001,+0.041]  normalized train range [-2.66,+1.32]
+obs[61] mean -0.0158 sd 0.0101  train range [-0.040,-0.001]  normalized train range [-2.39,+1.51]
+obs[62] mean +0.0005 sd 0.0153  train range [-0.085,+0.157]  normalized train range [-5.60,+10.21]
+obs[63] mean +0.0002 sd 0.0188  train range [-0.067,+0.080]  normalized train range [-3.59,+4.23]
+clip_obs 10.0
+|W0| column norms for obs 13 (hq), 12 (h2e z), 11, 60, 61, 6 (hinge): [np.float64(1.65), np.float64(1.5), np.float64(1.51), np.float64(1.56), np.float64(1.98), np.float64(1.7)]  median col norm 1.66
+orig: {'tg_turn': np.float64(0.085), 'tr_turn': np.float64(0.018), 'tr_appr': np.float64(0.278), 'tr_pull': np.float64(0.494), 'tg_pull': np.float64(0.336)}
+b2[7]-0.3: {'tg_turn': np.float64(-0.167), 'tr_turn': np.float64(-0.241), 'tr_appr': np.float64(-0.01), 'tr_pull': np.float64(0.194), 'tg_pull': np.float64(0.075)}
+b2[7]-0.5: {'tg_turn': np.float64(-0.324), 'tr_turn': np.float64(-0.405), 'tr_appr': np.float64(-0.205), 'tr_pull': np.float64(-0.006), 'tg_pull': np.float64(-0.116)}
+b2[7]-0.7: {'tg_turn': np.float64(-0.467), 'tr_turn': np.float64(-0.553), 'tr_appr': np.float64(-0.396), 'tr_pull': np.float64(-0.204), 'tg_pull': np.float64(-0.302)}
+
+```

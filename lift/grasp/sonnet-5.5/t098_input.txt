@@ -1,0 +1,13 @@
+OUTPUT of code run 96 of at most 150:
+```
+fs=  1 mm: |a_arm| 0.031  a7 +0.80  frac a7>0 1.00  proj on approach dir +0.010
+fs= 20 mm: |a_arm| 0.237  a7 +0.91  frac a7>0 1.00  proj on approach dir +0.344
+fs= 40 mm: |a_arm| 0.507  a7 +0.98  frac a7>0 1.00  proj on approach dir +0.707
+fs= 55 mm: |a_arm| 0.696  a7 +0.99  frac a7>0 1.00  proj on approach dir +0.916
+fs= 62 mm: |a_arm| 0.765  a7 +0.99  frac a7>0 1.00  proj on approach dir +0.992
+fs= 70 mm: |a_arm| 0.822  a7 +0.98  frac a7>0 1.00  proj on approach dir +1.076
+fs= 80 mm: |a_arm| 0.865  a7 +0.97  frac a7>0 1.00  proj on approach dir +1.163
+reference approach-phase mean |a_arm| 0.39008164
+frozen gx,gy,gz (cm) mean: [-1.36  -0.948 -4.729]  sd: [0.885 0.417 0.629]
+
+```

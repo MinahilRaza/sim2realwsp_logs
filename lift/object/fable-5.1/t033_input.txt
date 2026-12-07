@@ -1,0 +1,8 @@
+OUTPUT of code run 32 of at most 150:
+```
+edited tensors: ['W0', 'b0']  reproduce candidate: max diff 0.0
+W0 change norm 2.372 (of 13.693), b0 change norm 1.617 (of 1.089)
+backup: ['b0.npy', 'W0.npy']
+notes written
+
+```

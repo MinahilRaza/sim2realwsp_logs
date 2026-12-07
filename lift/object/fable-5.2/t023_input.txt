@@ -1,0 +1,31 @@
+OUTPUT of code run 22 of at most 150:
+```
+reach Jacobian r2 [0.757 0.953 0.829]
+[[ 0.334 -0.372 -0.074  0.533 -0.25   0.192  0.354]
+ [ 0.429  0.021  0.49  -0.02   0.038  0.06   0.032]
+ [ 0.23  -0.55  -0.083  0.266 -0.185  0.149  0.295]]
+
+reach states (t>=30, before contact), train: n=6108
+lateral command c_y = Jy.a : regression on g2c_y: slope -0.29 per m (corr -0.010); mean a0 vs g2c_y slope -0.22 (corr -0.009)
+steady-state rad/step per unit action per joint: [0.008  0.0042 0.0079 0.008  0.0082 0.008  0.0073]
+
+counterfactual lateral response on train reach states (change in mean c_y, a0, a2 and descent command Jz.a for +-10 mm):
+  g2c_y                            d c_y/dm  +43.61 | d a0/dm  +21.60 d a2/dm  +69.55 | d(Jz.a)/dm  +7.11 d(Jx.a)/dm +12.58 | d a7/dm +15.98
+  cube_y                           d c_y/dm   +6.43 | d a0/dm   +1.71 d a2/dm  +10.30 | d(Jz.a)/dm  +2.75 d(Jx.a)/dm  +3.61 | d a7/dm  +3.22
+  eef_y                            d c_y/dm  -15.05 | d a0/dm  -14.13 d a2/dm  -19.36 | d(Jz.a)/dm  -1.98 d(Jx.a)/dm  -4.18 | d a7/dm  -4.47
+  cube displaced (cube_y+g2c_y)    d c_y/dm  +49.27 | d a0/dm  +23.23 d a2/dm  +78.36 | d(Jz.a)/dm  +9.87 d(Jx.a)/dm +16.17 | d a7/dm +18.75
+  hand displaced (eef_y, -g2c_y)   d c_y/dm  -56.82 | d a0/dm  -35.38 d a2/dm  -85.47 | d(Jz.a)/dm  -9.05 d(Jx.a)/dm -16.61 | d a7/dm -20.45
+  hand displaced + joints          d c_y/dm  -67.91 | d a0/dm  -48.77 d a2/dm  -97.47 | d(Jz.a)/dm  -9.73 d(Jx.a)/dm -18.34 | d a7/dm -31.42
+
+mean g2c_y by time for train episodes grouped by cube_y sign (|cube_y|>0.015):
+  t= 0  cube_y>+1.5cm: g2c_y 0.0256 (eef_y -0.0042) | cube_y<-1.5cm: g2c_y -0.0211 (eef_y -0.0007) | a0 pos group -0.082 neg group -0.649
+  t=10  cube_y>+1.5cm: g2c_y 0.0234 (eef_y -0.0020) | cube_y<-1.5cm: g2c_y +0.0027 (eef_y -0.0246) | a0 pos group +0.184 neg group +0.166
+  t=20  cube_y>+1.5cm: g2c_y 0.0200 (eef_y 0.0014) | cube_y<-1.5cm: g2c_y +0.0002 (eef_y -0.0220) | a0 pos group -0.086 neg group +0.063
+  t=30  cube_y>+1.5cm: g2c_y 0.0219 (eef_y -0.0005) | cube_y<-1.5cm: g2c_y +0.0010 (eef_y -0.0229) | a0 pos group +0.078 neg group +0.109
+  t=40  cube_y>+1.5cm: g2c_y 0.0201 (eef_y 0.0013) | cube_y<-1.5cm: g2c_y -0.0003 (eef_y -0.0216) | a0 pos group +0.081 neg group +0.068
+  t=50  cube_y>+1.5cm: g2c_y 0.0183 (eef_y 0.0031) | cube_y<-1.5cm: g2c_y -0.0016 (eef_y -0.0202) | a0 pos group +0.079 neg group +0.027
+  t=60  cube_y>+1.5cm: g2c_y 0.0166 (eef_y 0.0048) | cube_y<-1.5cm: g2c_y -0.0027 (eef_y -0.0192) | a0 pos group +0.066 neg group -0.034
+  t=70  cube_y>+1.5cm: g2c_y 0.0150 (eef_y 0.0064) | cube_y<-1.5cm: g2c_y -0.0030 (eef_y -0.0189) | a0 pos group +0.050 neg group -0.060
+  t=75  cube_y>+1.5cm: g2c_y 0.0142 (eef_y 0.0072) | cube_y<-1.5cm: g2c_y -0.0030 (eef_y -0.0189) | a0 pos group +0.064 neg group +0.155
+
+```

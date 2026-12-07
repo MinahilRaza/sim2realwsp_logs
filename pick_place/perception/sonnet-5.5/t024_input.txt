@@ -1,0 +1,13 @@
+OUTPUT of code run 23 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-23>", line 9, in <module>
+    print('R2 of eef-step model', lm.score(Xs,Ys).round(3))
+                                  ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'float' object has no attribute 'round'
+
+```

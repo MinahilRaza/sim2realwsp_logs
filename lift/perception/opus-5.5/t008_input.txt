@@ -1,0 +1,6 @@
+OUTPUT of code run 7 of at most 150:
+```
+train frac match no-grasp 0.933 match grasp 0.067 median min err 9.313226e-09
+target frac match no-grasp 0.048 match grasp 0.001 median min err 0.010259807
+
+```

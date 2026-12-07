@@ -1,0 +1,58 @@
+OUTPUT of code run 5 of at most 150:
+```
+TARGET success
+s 1 | first d<3cm [77] first close cmd [57] first lift [99] n lifted 401 last lift [499] zmax 0.880 zfin 0.868 cube moved>1cm [96] final cube [-0.01  -0.014  0.868] dfin 0.006 grip fin 0.041
+s 2 | first d<3cm [73] first close cmd [41] first lift [93] n lifted 140 last lift [499] zmax 0.871 zfin 0.869 cube moved>1cm [77] final cube [-0.008 -0.012  0.869] dfin 0.018 grip fin 0.045
+s 3 | first d<3cm [76] first close cmd [67] first lift [95] n lifted 405 last lift [499] zmax 0.865 zfin 0.859 cube moved>1cm [91] final cube [ 0.007 -0.016  0.859] dfin 0.013 grip fin 0.040
+s 4 | first d<3cm [71] first close cmd [41] first lift [92] n lifted 326 last lift [499] zmax 0.878 zfin 0.871 cube moved>1cm [78] final cube [-0.037 -0.004  0.871] dfin 0.024 grip fin 0.042
+s 5 | first d<3cm [81] first close cmd [77] first lift [111] n lifted 389 last lift [499] zmax 0.859 zfin 0.845 cube moved>1cm [103] final cube [-0.007 -0.01   0.845] dfin 0.018 grip fin 0.043
+s 6 | first d<3cm [80] first close cmd [63] first lift [108] n lifted 392 last lift [499] zmax 0.868 zfin 0.860 cube moved>1cm [88] final cube [ 0.025 -0.022  0.86 ] dfin 0.019 grip fin 0.041
+s 7 | first d<3cm [73] first close cmd [64] first lift [94] n lifted 406 last lift [499] zmax 0.873 zfin 0.864 cube moved>1cm [92] final cube [ 0.007 -0.006  0.864] dfin 0.006 grip fin 0.042
+s 8 | first d<3cm [77] first close cmd [52] first lift [243] n lifted 257 last lift [499] zmax 0.869 zfin 0.862 cube moved>1cm [90] final cube [ 0.006 -0.014  0.862] dfin 0.012 grip fin 0.043
+s 9 | first d<3cm [73] first close cmd [64] first lift [103] n lifted 397 last lift [499] zmax 0.876 zfin 0.864 cube moved>1cm [96] final cube [-0.009 -0.017  0.864] dfin 0.008 grip fin 0.040
+s 11 | first d<3cm [78] first close cmd [60] first lift [101] n lifted 399 last lift [499] zmax 0.872 zfin 0.866 cube moved>1cm [97] final cube [ 0.002 -0.019  0.866] dfin 0.003 grip fin 0.041
+TARGET failure
+f 0 | first d<3cm [75] first close cmd [65] first lift [104] n lifted 32 last lift [137] zmax 0.849 zfin 0.820 cube moved>1cm [89] final cube [0.008 0.007 0.82 ] dfin 0.058 grip fin 0.001
+f 10 | first d<3cm [71] first close cmd [64] first lift [] n lifted 0 last lift [] zmax 0.836 zfin 0.820 cube moved>1cm [78] final cube [ 0.05  -0.016  0.82 ] dfin 0.051 grip fin 0.079
+f 12 | first d<3cm [81] first close cmd [73] first lift [] n lifted 0 last lift [] zmax 0.834 zfin 0.821 cube moved>1cm [88] final cube [ 0.036 -0.042  0.821] dfin 0.026 grip fin 0.078
+f 13 | first d<3cm [152] first close cmd [35] first lift [240] n lifted 128 last lift [367] zmax 0.881 zfin 0.821 cube moved>1cm [86] final cube [ 0.036 -0.012  0.821] dfin 0.056 grip fin 0.080
+f 14 | first d<3cm [71] first close cmd [63] first lift [175] n lifted 14 last lift [188] zmax 0.866 zfin 0.821 cube moved>1cm [74] final cube [ 0.007 -0.002  0.821] dfin 0.056 grip fin 0.080
+f 15 | first d<3cm [77] first close cmd [74] first lift [113] n lifted 66 last lift [215] zmax 0.852 zfin 0.828 cube moved>1cm [99] final cube [-0.012 -0.01   0.828] dfin 0.030 grip fin 0.039
+f 16 | first d<3cm [85] first close cmd [65] first lift [106] n lifted 81 last lift [311] zmax 0.863 zfin 0.837 cube moved>1cm [92] final cube [-0.003 -0.018  0.837] dfin 0.027 grip fin 0.041
+f 17 | first d<3cm [70] first close cmd [47] first lift [180] n lifted 4 last lift [183] zmax 0.847 zfin 0.821 cube moved>1cm [82] final cube [ 0.009 -0.024  0.821] dfin 0.052 grip fin 0.001
+f 18 | first d<3cm [77] first close cmd [52] first lift [96] n lifted 156 last lift [251] zmax 0.884 zfin 0.821 cube moved>1cm [87] final cube [0.03  0.021 0.821] dfin 0.081 grip fin 0.020
+f 19 | first d<3cm [78] first close cmd [64] first lift [94] n lifted 156 last lift [321] zmax 0.871 zfin 0.826 cube moved>1cm [91] final cube [-0.015 -0.028  0.826] dfin 0.019 grip fin 0.079
+TRAIN matched
+m 0 | first d<3cm [79] first close cmd [82] first lift [106] n lifted 394 last lift [499] zmax 0.866 zfin 0.866 cube moved>1cm [102] final cube [-0.06  -0.022  0.866] dfin 0.030 grip fin 0.015
+m 1 | first d<3cm [88] first close cmd [85] first lift [101] n lifted 399 last lift [499] zmax 0.861 zfin 0.854 cube moved>1cm [97] final cube [-0.028 -0.016  0.854] dfin 0.024 grip fin 0.042
+m 2 | first d<3cm [82] first close cmd [83] first lift [98] n lifted 402 last lift [499] zmax 0.857 zfin 0.856 cube moved>1cm [94] final cube [-0.026 -0.009  0.856] dfin 0.022 grip fin 0.040
+m 3 | first d<3cm [78] first close cmd [85] first lift [100] n lifted 400 last lift [499] zmax 0.865 zfin 0.865 cube moved>1cm [94] final cube [-0.008 -0.012  0.865] dfin 0.004 grip fin 0.040
+m 4 | first d<3cm [75] first close cmd [78] first lift [91] n lifted 409 last lift [499] zmax 0.865 zfin 0.864 cube moved>1cm [88] final cube [-0.006 -0.01   0.864] dfin 0.011 grip fin 0.041
+m 5 | first d<3cm [83] first close cmd [90] first lift [104] n lifted 396 last lift [499] zmax 0.868 zfin 0.866 cube moved>1cm [96] final cube [ 0.016 -0.011  0.866] dfin 0.014 grip fin 0.043
+m 6 | first d<3cm [85] first close cmd [89] first lift [108] n lifted 392 last lift [499] zmax 0.870 zfin 0.868 cube moved>1cm [105] final cube [-0.014 -0.012  0.868] dfin 0.011 grip fin 0.040
+m 7 | first d<3cm [78] first close cmd [80] first lift [103] n lifted 397 last lift [499] zmax 0.873 zfin 0.865 cube moved>1cm [100] final cube [-0.017 -0.014  0.865] dfin 0.014 grip fin 0.043
+m 8 | first d<3cm [80] first close cmd [83] first lift [109] n lifted 352 last lift [460] zmax 0.868 zfin 0.820 cube moved>1cm [103] final cube [-0.083 -0.04   0.82 ] dfin 0.071 grip fin 0.020
+m 9 | first d<3cm [80] first close cmd [84] first lift [99] n lifted 401 last lift [499] zmax 0.860 zfin 0.857 cube moved>1cm [96] final cube [-0.021 -0.015  0.857] dfin 0.014 grip fin 0.040
+m 10 | first d<3cm [76] first close cmd [81] first lift [98] n lifted 402 last lift [499] zmax 0.861 zfin 0.861 cube moved>1cm [92] final cube [-0.013 -0.017  0.861] dfin 0.013 grip fin 0.045
+m 11 | first d<3cm [83] first close cmd [86] first lift [109] n lifted 391 last lift [499] zmax 0.876 zfin 0.869 cube moved>1cm [108] final cube [-0.037 -0.017  0.869] dfin 0.022 grip fin 0.041
+m 12 | first d<3cm [81] first close cmd [90] first lift [101] n lifted 399 last lift [499] zmax 0.872 zfin 0.868 cube moved>1cm [99] final cube [ 0.001 -0.013  0.868] dfin 0.007 grip fin 0.042
+m 13 | first d<3cm [82] first close cmd [83] first lift [96] n lifted 404 last lift [499] zmax 0.872 zfin 0.867 cube moved>1cm [93] final cube [ 0.009 -0.011  0.867] dfin 0.015 grip fin 0.041
+m 14 | first d<3cm [75] first close cmd [82] first lift [102] n lifted 253 last lift [499] zmax 0.869 zfin 0.866 cube moved>1cm [102] final cube [-0.056 -0.015  0.866] dfin 0.031 grip fin 0.015
+m 15 | first d<3cm [80] first close cmd [88] first lift [102] n lifted 398 last lift [499] zmax 0.865 zfin 0.863 cube moved>1cm [99] final cube [-0.013 -0.017  0.863] dfin 0.011 grip fin 0.039
+m 16 | first d<3cm [82] first close cmd [82] first lift [104] n lifted 396 last lift [499] zmax 0.870 zfin 0.867 cube moved>1cm [101] final cube [ 0.006 -0.014  0.867] dfin 0.009 grip fin 0.040
+m 17 | first d<3cm [78] first close cmd [74] first lift [90] n lifted 96 last lift [185] zmax 0.858 zfin 0.821 cube moved>1cm [86] final cube [-0.007 -0.031  0.821] dfin 0.052 grip fin 0.001
+m 18 | first d<3cm [80] first close cmd [79] first lift [160] n lifted 340 last lift [499] zmax 0.868 zfin 0.866 cube moved>1cm [108] final cube [-0.003 -0.012  0.866] dfin 0.005 grip fin 0.041
+m 19 | first d<3cm [81] first close cmd [86] first lift [99] n lifted 401 last lift [499] zmax 0.863 zfin 0.860 cube moved>1cm [95] final cube [-0.006 -0.011  0.86 ] dfin 0.008 grip fin 0.041
+abs vel mean per joint, t 0-60: train [0.018  0.1537 0.0164 0.1268 0.0297 0.0511 0.0175] tgt [0.0494 0.165  0.0788 0.1322 0.0622 0.0836 0.056 ]
+0 30 action change/step train [0.0578 0.     0.0706 0.0711 0.0722 0.087  0.0648 0.0459] 
+        tgt [0.2092 0.     0.3495 0.1008 0.2528 0.2092 0.2533 0.1172]
+30 60 action change/step train [0.0964 0.     0.141  0.0005 0.0985 0.1324 0.0255 0.0476] 
+        tgt [0.2414 0.0004 0.4906 0.0528 0.2908 0.3859 0.3092 0.1782]
+60 100 action change/step train [0.3093 0.0959 0.5285 0.1066 0.2867 0.2981 0.2003 0.2568] 
+        tgt [0.3152 0.1855 0.458  0.2054 0.3389 0.3174 0.3504 0.3072]
+100 200 action change/step train [0.4753 0.4738 1.0844 0.7499 0.5354 0.5038 0.6855 0.6998] 
+        tgt [0.3345 0.2209 0.4787 0.2786 0.3425 0.3128 0.3629 0.3051]
+200 500 action change/step train [0.4599 0.6122 1.2835 0.737  0.5883 0.6021 0.6827 0.7501] 
+        tgt [0.3739 0.2335 0.5021 0.3079 0.3619 0.3372 0.3932 0.2895]
+
+```

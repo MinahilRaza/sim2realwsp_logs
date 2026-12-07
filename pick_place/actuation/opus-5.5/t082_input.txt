@@ -1,0 +1,22 @@
+OUTPUT of code run 81 of at most 150:
+```
+['OrderedDict', 'a7_and_arm', 'a7_stats', 'acc_model', 'accfit', 'acf', 'add_jointpos_predictor', 'add_open_offset', 'add_qpos_predictor', 'after_release_check', 'alt_score', 'approach_open', 'approach_profile', 'approach_trace', 'arr_metrics', 'arrival_from_record', 'arrival_probe', 'arrival_probe2', 'arrival_probe3', 'arrival_summary', 'arrival_trace', 'carry_eval', 'carry_map', 'carry_probe', 'carry_trace', 'cf_actions', 'close_stats', 'close_stats2', 'close_window_states', 'closure_probe', 'closure_summary', 'closure_trace', 'cross_top', 'crossing_probe', 'crossing_summary', 'current_weights', 'decision_stats', 'descent_decomp', 'descent_rate_probe', 'descent_stats_rec', 'dither_mask', 'drop_edit', 'drop_trace', 'edited', 'episode_lag', 'equiv_readings', 'expm', 'finger_fit', 'finger_model_data', 'fit_joint_maps', 'fit_kpkd', 'fit_models', 'fitdyn', 'fitdyn_lag', 'flip_rate', 'fn', 'full_trace', 'fwd', 'fwd_x', 'gq_scale', 'grip_onsets', 'grip_trace', 'gripcorr', 'gripfit', 'gripper_fit', 'group_attrib', 'in_x', 'jac_group', 'kin_map', 'kin_map_global', 'km_trainonly', 'lagcorr', 'least_squares', 'load', 'load_original', 'make_edit', 'multilag', 'ncycles', 'normalize', 'opening', 'phase_change', 'phase_windows', 'physfit', 'plant_summary', 'policy_act', 'policy_forward', 'policy_x', 'probe', 'probe100', 'probe_full', 'probe_trace', 'r2', 'reachmatch', 'rec_closure', 'rec_first_closure', 'rec_stats', 'recon_c', 'release_info', 'release_xy', 'resp', 'run_probe', 'sat_vel', 'save_edit', 'seg_labels', 'seq_stats', 'step_map', 'summ100', 'summarize', 'tilt', 'tiltdeg', 'topple_stats', 'uniform_filter1d', 'valid_starts', 'window_stats', 'with_b7', 'wobble']
+['W0', 'b0']
+# Notes (policy repair, PickPlace milk, target env)
+## Findings
+- Target success 11/20 vs 18/20 on same seeds; phases delayed 30-50 steps.
+- Target env = (1) 2-step action delay on ALL 8 action channels (joints: lag-2 fit R2 0.99 vs lag0 0.80; gripper: finger starts moving at t=2 not t=0),
+  (2) arm joint servo about half as stiff: fitted kp ~18-24 (train ~50), critically damped; target/train response per action: vel 0.52, acc 0.6, dq 0.5.
+  Observations are NOT delayed (reach flag matches obs at offset 0, 100%).
+- Failure mechanism: carton toppled before grasp in 7/20 target eps (7/100 train); fingers partly closed (35-45mm < 5cm carton) while hand still
+  misaligned (e.g. ep2 2.8cm y offset, 9cm above centre). Also drops after lift (eps 9, 13).
+- Policy uses fast derivative inputs (joint_vel, joint_acc, gripper_qvel) for step-to-step action changes (attribution ~all of 2-step action change);
+  joint_vel magnitude acts as 'still travelling -> keep gripper open' cue: scaling vel input x0.5 raises far-approach closing cmds 22%->69%.
+  Target |joint_vel| ~0.7x, |acc| ~0.5-0.6x of train at the same distance; far-approach a7>0 0.24-0.43 vs 0.20.
+- Loop probe (data-fitted: per-joint linear step maps, gripper sign-integrator + fitted finger model, local kinematic map; 30 steps from pre-grasp states)
+  reproduces recorded stats: target min opening 55.5mm (rec 56.6), frac a7>0 0.258 (0.242); train 72.2 (73.0), 0.085 (0.087).
+
+## Session 2 findings (runs 41-61)
+- Kernel candidates: ma
+
+```

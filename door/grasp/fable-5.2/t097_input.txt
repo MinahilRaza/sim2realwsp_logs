@@ -1,0 +1,31 @@
+OUTPUT of code run 96 of at most 150:
+```
+handle-turn direction (rad handle per rad joint): [ 2.67  2.23  1.83 -2.31 -0.75 -0.64 -1.43] | R2 train 0.740 target 0.668 (n 5026, 1033)
+
+target (successful episodes): handle-angle band | n | fingers f0, f1 median (mm) | commanded turn original, reread-only, Q3 (mrad/step) | commanded door opening original, Q3 | a7>0 share original, Q3
+   |hq| 0.15-0.50 |   435 |  36.5 -30.0 |   83.3   81.9   77.7 |   30.9   38.8 | 0.53 0.57
+   |hq| 0.50-1.00 |   421 |  33.1 -25.3 |  141.2  133.0  131.4 |   76.3   84.3 | 0.50 0.57
+/opt/python/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+<cell-96>:22: RuntimeWarning: Mean of empty slice
+  % (lo, hi, m.sum(), np.median(obs[m][:, 60]) * 1000, np.median(obs[m][:, 61]) * 1000, turn(a_o[m]).mean(), turn(a_r[m]).mean(), turn(a_q3[m]).mean(),
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+<cell-96>:23: RuntimeWarning: Mean of empty slice
+  pull(a_o[m]).mean(), pull(a_q3[m]).mean(), (a_o[m][:, 7] > 0).mean(), (a_q3[m][:, 7] > 0).mean()))
+   |hq| 1.00-1.40 |     0 |   nan  +nan |    nan    nan    nan |    nan    nan | nan nan
+   |hq| 1.40-1.60 |     0 |   nan  +nan |    nan    nan    nan |    nan    nan | nan nan
+   per-episode ratio Q3/original of commanded turn over the turn phase: min 0.85 median 0.94 max 1.05 (n 17)
+
+train (successful episodes): handle-angle band | n | fingers f0, f1 median (mm) | commanded turn original, reread-only, Q3 (mrad/step) | commanded door opening original, Q3 | a7>0 share original, Q3
+   |hq| 0.15-0.50 |  2132 |  36.2 -28.3 |  106.3   95.3   97.2 |   43.8   53.5 | 0.53 0.60
+   |hq| 0.50-1.00 |  2335 |  32.9 -26.1 |  148.8  142.0  140.7 |   80.3   86.5 | 0.51 0.56
+   |hq| 1.00-1.40 |     0 |   nan  +nan |    nan    nan    nan |    nan    nan | nan nan
+   |hq| 1.40-1.60 |     0 |   nan  +nan |    nan    nan    nan |    nan    nan | nan nan
+   per-episode ratio Q3/original of commanded turn over the turn phase: min 0.72 median 0.93 max 1.02 (n 94)
+
+best_3 (saved Q) vs kernel WQ: differing entries {'W0': 0, 'b0': 0, 'W1': 0, 'b1': 0, 'W2': 1, 'b2': 1} | best_3 W2[7,164] -0.750, WQ W2[7,164] -0.300
+
+```

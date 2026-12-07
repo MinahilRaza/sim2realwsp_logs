@@ -1,0 +1,54 @@
+OUTPUT of code run 10 of at most 150:
+```
+physical constants: alpha_v=phi^2 0.126 | position lead tau_v 0.0423 s | pending action displacement 0.0108 rad/unit
+Kq diag reach [-43.3 -10.5 -88.3 -21.4 -34.3 -26.  -52.4] std [ 8.2  3.  15.   4.3  6.9  6.2 11.7]  Kq*pend diag [-0.47 -0.11 -0.95 -0.23 -0.37 -0.28 -0.57]
+Kq diag grasp [-52.2  -7.1 -99.9 -20.1 -40.1 -25.6 -60.6] std [ 8.5  5.1 17.4  4.1  7.3  6.8 11.5]  Kq*pend diag [-0.56 -0.08 -1.08 -0.22 -0.43 -0.28 -0.65]
+Kq diag late [ -57.9   -6.4 -121.7  -23.9  -44.4  -29.5  -66.8] std [10.6  3.2 19.5  4.9  7.3  5.8 12.5]  Kq*pend diag [-0.62 -0.07 -1.31 -0.26 -0.48 -0.32 -0.72]
+
+== original
+original                     rms err vs rho*intended: reach 0.121 grasp 0.265 late 0.439 | gripper sign agree 1.000 | action step-change target reach 0.266 (train reach 0.057)
+original                   train states: target plant+delay radius median 1.274 p90 1.326 frac>1 1.00 | train plant, no delay median 1.156 frac>1 0.74
+original                   target states: target plant+delay radius median 1.112 p90 1.220 frac>1 0.93 | train plant, no delay median 0.846 frac>1 0.16
+  reach per-joint rms err [0.1  0.15 0.15 0.14 0.1  0.13 0.05] | gripper sign agree 1.000, vs 5-step averaged sign 0.999
+  grasp per-joint rms err [0.23 0.2  0.38 0.22 0.28 0.24 0.26] | gripper sign agree 1.000, vs 5-step averaged sign 0.920
+  late  per-joint rms err [0.37 0.34 0.64 0.43 0.43 0.36 0.44] | gripper sign agree 1.000, vs 5-step averaged sign 0.821
+  sustained-close step, orig vs edited (train obs): median shift 0.0, 10/90 pct [0. 0.], missing 0 (orig missing 0)
+
+== alpha0.25 comp (run 9)
+alpha0.25 comp (run 9)       rms err vs rho*intended: reach 0.156 grasp 0.154 late 0.131 | gripper sign agree 0.852 | action step-change target reach 0.113 (train reach 0.020)
+alpha0.25 comp (run 9)     train states: target plant+delay radius median 0.992 p90 1.053 frac>1 0.45 | train plant, no delay median 0.750 frac>1 0.00
+alpha0.25 comp (run 9)     target states: target plant+delay radius median 0.961 p90 1.025 frac>1 0.21 | train plant, no delay median 0.737 frac>1 0.00
+  reach per-joint rms err [0.17 0.15 0.05 0.2  0.17 0.21 0.07] | gripper sign agree 0.998, vs 5-step averaged sign 0.999
+  grasp per-joint rms err [0.1  0.21 0.13 0.15 0.11 0.21 0.11] | gripper sign agree 0.896, vs 5-step averaged sign 0.942
+  late  per-joint rms err [0.12 0.14 0.09 0.13 0.14 0.16 0.13] | gripper sign agree 0.820, vs 5-step averaged sign 0.996
+  sustained-close step, orig vs edited (train obs): median shift 0.5, 10/90 pct [-4.1  1. ], missing 0 (orig missing 0)
+
+== phys, no lead, no pending
+phys, no lead, no pending    rms err vs rho*intended: reach 0.179 grasp 0.169 late 0.124 | gripper sign agree 0.849 | action step-change target reach 0.097 (train reach 0.014)
+phys, no lead, no pending  train states: target plant+delay radius median 0.994 p90 1.057 frac>1 0.44 | train plant, no delay median 0.742 frac>1 0.00
+phys, no lead, no pending  target states: target plant+delay radius median 0.961 p90 1.041 frac>1 0.29 | train plant, no delay median 0.733 frac>1 0.00
+  reach per-joint rms err [0.2  0.15 0.06 0.22 0.19 0.26 0.08] | gripper sign agree 0.998, vs 5-step averaged sign 0.999
+  grasp per-joint rms err [0.12 0.22 0.14 0.16 0.1  0.25 0.12] | gripper sign agree 0.867, vs 5-step averaged sign 0.919
+  late  per-joint rms err [0.11 0.14 0.09 0.13 0.12 0.16 0.11] | gripper sign agree 0.819, vs 5-step averaged sign 0.995
+  sustained-close step, orig vs edited (train obs): median shift 1.0, 10/90 pct [-3.  1.], missing 0 (orig missing 0)
+
+== phys, lead, no pending
+phys, lead, no pending       rms err vs rho*intended: reach 0.183 grasp 0.178 late 0.147 | gripper sign agree 0.849 | action step-change target reach 0.119 (train reach 0.019)
+phys, lead, no pending     train states: target plant+delay radius median 0.944 p90 1.042 frac>1 0.24 | train plant, no delay median 0.609 frac>1 0.00
+phys, lead, no pending     target states: target plant+delay radius median 0.910 p90 1.010 frac>1 0.12 | train plant, no delay median 0.605 frac>1 0.00
+  reach per-joint rms err [0.2  0.15 0.07 0.23 0.19 0.27 0.09] | gripper sign agree 0.998, vs 5-step averaged sign 0.999
+  grasp per-joint rms err [0.13 0.24 0.13 0.19 0.11 0.26 0.14] | gripper sign agree 0.870, vs 5-step averaged sign 0.923
+  late  per-joint rms err [0.14 0.15 0.13 0.14 0.15 0.17 0.15] | gripper sign agree 0.819, vs 5-step averaged sign 0.995
+  sustained-close step, orig vs edited (train obs): median shift 1.0, 10/90 pct [-3.  1.], missing 0 (orig missing 0)
+
+== phys, lead + pending
+phys, lead + pending         rms err vs rho*intended: reach 0.164 grasp 0.163 late 0.119 | gripper sign agree 0.849 | action step-change target reach 0.085 (train reach 0.014)
+phys, lead + pending       train states: target plant+delay radius median 0.844 p90 0.923 frac>1 0.00 | train plant, no delay median 0.603 frac>1 0.00
+phys, lead + pending       target states: target plant+delay radius median 0.812 p90 0.895 frac>1 0.00 | train plant, no delay median 0.000 frac>1 0.00
+  reach per-joint rms err [0.12 0.15 0.09 0.29 0.12 0.19 0.08] | gripper sign agree 0.998, vs 5-step averaged sign 0.999
+  grasp per-joint rms err [0.1  0.23 0.12 0.2  0.09 0.21 0.11] | gripper sign agree 0.870, vs 5-step averaged sign 0.923
+  late  per-joint rms err [0.1  0.15 0.09 0.13 0.12 0.13 0.11] | gripper sign agree 0.819, vs 5-step averaged sign 0.995
+  sustained-close step, orig vs edited (train obs): median shift 1.0, 10/90 pct [-3.  1.], missing 0 (orig missing 0)
+716
+
+```

@@ -1,0 +1,20 @@
+OUTPUT of code run 17 of at most 150:
+```
+own-joint action gain on next joint velocity [rad/s per unit action]:
+  train  [0.0872 0.0105 0.087  0.0861 0.0848 0.082  0.0714]
+  target [0.0874 0.0187 0.0862 0.087  0.085  0.0839 0.0791]
+own-joint velocity carry-over (next velocity per current velocity):
+  train  [0.439 0.894 0.427 0.445 0.44  0.447 0.477]
+  target [0.438 0.783 0.432 0.437 0.433 0.435 0.424]
+
+creep of true x offset over the first 150 held steps (episodes holding continuously):
+  start offset in (-0.035, -0.015]: train n=21 mean -1.91 mm (sd 2.10) | target n= 4 mean -2.77 mm (sd 2.81)
+  start offset in (-0.015, -0.005]: train n=32 mean -0.99 mm (sd 1.74) | target n= 7 mean -0.57 mm (sd 1.17)
+  start offset in (-0.005, 0.020]: train n=40 mean +0.97 mm (sd 1.52) | target n= 4 mean -0.06 mm (sd 0.82)
+  all: train mean -0.36 mm, mean |creep| 1.32 mm (n=93) | target mean -1.02 mm, mean |creep| 1.53 mm (n=15)
+
+saved edits: ['b0'] | b0 matches formula: True | shapes/dtypes ok: True | other tensors untouched: True
+best_1 identical to edited: True
+notes updated
+
+```

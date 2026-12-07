@@ -1,0 +1,8 @@
+OUTPUT of code run 29 of at most 150:
+```
+robot0 train r=0.211 alpha=0.318 rmse=0.00052
+robot0 target r=0.111 alpha=0.263 rmse=0.00029
+robot1 train r=0.213 alpha=0.314 rmse=0.00053
+robot1 target r=0.214 alpha=0.313 rmse=0.00054
+
+```

@@ -1,0 +1,34 @@
+OUTPUT of code run 48 of at most 150:
+```
+train: contact lag mean 3.1 steps; offset at contact mean (x,y) [-4.2  2.4] mm, std [9.5 6.3], |off| mean 11.3
+train: offset at t_close mean [-0.4  5.2] std [9.4 5.7] ; eef lateral velocity at contact mean [1.19 0.89] mm/step
+train: eef z - cube z at contact mean 0.0026 std 0.0091
+off_x = 0.435*cube_x + 0.046*cube_y + -4.56 ; R2 0.59 ; resid std 6.1 mm
+off_y = 0.007*cube_x + 0.340*cube_y + 2.12 ; R2 0.80 ; resid std 2.9 mm
+train cube init pos std (x,y) mm: [16.6 16.6]
+target: lag 4.0; offset at contact mean [-4.3  0.3] std [9.4 4.7]
+ ep  tc  tk  offx offy relyaw succ
+  0  94  98  -10.6   -1.0   44.1 1
+  1  88  90  -17.0    1.8    4.5 1
+  2  83  89  -13.1    3.1  -30.8 1
+  3  85  88   -1.7   -5.6  -36.0 1
+  4  78  83   -1.6    0.8  -27.3 1
+  5  90  93   15.7   -9.2   -2.8 1
+  6  88  92   -2.4    4.7  -21.2 0
+  7  90  96  -14.0   -3.8    0.3 1
+  8  95  97  -11.0    0.0   44.2 1
+  9  84  90  -12.8   -0.0  -12.9 1
+ 10  81  84   -5.8   -3.1   38.8 1
+ 11  96 100  -14.1    0.1   25.6 1
+ 12  89  95   -0.3   -1.4    4.8 1
+ 13  90  93    3.1    3.3   12.9 1
+ 14  83  89   11.6    0.9  -13.9 1
+ 15  82  89  -19.3   -2.9   34.8 0
+ 16  87  87    6.8   10.6  -40.8 0
+ 17  93  99    4.1   -1.4   -8.8 1
+ 18  82  82    1.1   10.9  -41.4 1
+ 19  92  95   -4.3   -2.5  -33.5 1
+train fails: off_y [ 0.  -4.4  9.8  1.1  5.9  4.6 11.4  1.7  0.2]  off_x [-11.  -24.   -2.3 -11.   -5.2  -6.4   4.8 -16.8 -17.5]  relyaw [ 44.  34.  44.  41. -16.  -9. -43. -35.  36.]
+train succ |off_y| pct50/90: [ 3.489 12.337]
+
+```

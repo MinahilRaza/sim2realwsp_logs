@@ -1,0 +1,12 @@
+OUTPUT of code run 91 of at most 150:
+```
+c=0.00 proxy(train traj, target gripper) n=75 inside 75 in2cm 75 x p10/50/90 [-0.035  0.015  0.05 ] y p10 +0.127  release-after-train-release med +356 (#>8: 72) open<carry 0
+c=0.75 proxy(train traj, target gripper) n=75 inside 70 in2cm 67 x p10/50/90 [-0.032  0.026  0.07 ] y p10 +0.106  release-after-train-release med +9 (#>8: 43) open<carry 5
+c=1.00 proxy(train traj, target gripper) n=75 inside 70 in2cm 67 x p10/50/90 [-0.034  0.023  0.068] y p10 +0.104  release-after-train-release med +8 (#>8: 33) open<carry 4
+c=1.25 proxy(train traj, target gripper) n=75 inside 69 in2cm 66 x p10/50/90 [-0.033  0.024  0.069] y p10 +0.101  release-after-train-release med +7 (#>8: 30) open<carry 5
+c=1.50 proxy(train traj, target gripper) n=75 inside 70 in2cm 68 x p10/50/90 [-0.034  0.026  0.064] y p10 +0.103  release-after-train-release med +7 (#>8: 28) open<carry 4
+train norm qvel p1/p50/p99 f0 [-3.79 -0.05  2.86] f1 [-2.81  0.07  3.8 ] clip 10.0
+target norm qvel p1/p50/p99 f0 [-1.24 -0.95  0.03] f1 [-0.58  0.85  1.99] clip 10.0
+target x2.5 norm qvel p1/p50/p99 f0 [-3.1  -2.36  0.08] f1 [-1.45  2.13  4.96] clip 10.0
+
+```

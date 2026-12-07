@@ -1,0 +1,22 @@
+OUTPUT of code run 100 of at most 150:
+```
+===== cand2 (saved)
+ early (t<10) gate-on steps: target 12 6  train 0 0
+ train arm0: on frac pre-grasp 0.2564, grasped 0.0001, lifted 0.0010, total on steps 1838, eps with any on 36
+ train arm1: on frac pre-grasp 0.1516, grasped 0.0006, lifted 0.0002, total on steps 1121, eps with any on 12
+ target stall onsets covered (mean gate>0 over burst): 21 / 21
+ train: gate-off states 0.943; mean|da| 0.0309, 95% 0.106, max 1.814
+    arm0 on: mean new a[1] -1.00 (orig 0.67), a[5] 0.52 (orig -0.34)
+ target: gate-off states 0.567; mean|da| 0.0325, 95% 0.109, max 2.000
+    arm0 on: mean new a[1] -1.00 (orig 0.75), a[5] 0.55 (orig -0.30)
+===== cand3 gq>0.025
+ early (t<10) gate-on steps: target 5 5  train 0 0
+ train arm0: on frac pre-grasp 0.2513, grasped 0.0000, lifted 0.0008, total on steps 1744, eps with any on 35
+ train arm1: on frac pre-grasp 0.1362, grasped 0.0000, lifted 0.0000, total on steps 930, eps with any on 9
+ target stall onsets covered (mean gate>0 over burst): 20 / 21
+ train: gate-off states 0.947; mean|da| 0.0340, 95% 0.118, max 1.836
+    arm0 on: mean new a[1] -1.00 (orig 0.70), a[5] 0.51 (orig -0.36)
+ target: gate-off states 0.638; mean|da| 0.0369, 95% 0.124, max 1.792
+    arm0 on: mean new a[1] -1.00 (orig 0.79), a[5] 0.52 (orig -0.26)
+
+```

@@ -1,0 +1,17 @@
+OUTPUT of code run 10 of at most 150:
+```
+late-phase diff (handle-door) n=14 mean [ 0.0109 -0.      0.0001] SE [0.0005 0.0004 0.0001]
+  handle_q diff 0.0052 hinge diff -0.0025
+early slope train [0.0075 0.0076 0.0069 0.0049 0.0051 0.0043 0.0032]
+early slope target [0.0076 0.0076 0.0072 0.0047 0.005  0.0044 0.0032]
+door-based model coef [c,g_hinge,k_hq] per axis:
+ [[ 0.0619  0.0904 -0.0278]
+ [-0.0149  0.1253  0.0757]
+ [ 0.0567  0.0002 -0.0966]]
+residual std (m) per axis [0.0093 0.0093 0.0056]  (noise std was 0.0028)
+FIX2 pre-contact err vs intended [0.026 0.03  0.008 0.126 0.023 0.021 0.064 0.127]
+FIX2 all-phase corrupted train err [0.035 0.03  0.03  0.151 0.044 0.035 0.093 0.147]  (clean-train err equal since sensor ignored)
+FIX3 (b2 shift) pre-contact err [0.035 0.035 0.017 0.071 0.028 0.029 0.031 0.066]  all-phase corrupted train err [0.045 0.025 0.02  0.068 0.027 0.039 0.033 0.075]
+EDIT B for reference: pre-contact [0.02  0.033 0.006 0.051 0.012 0.012 0.024 0.054]  all-phase [0.015 0.022 0.009 0.037 0.012 0.013 0.022 0.038]
+
+```

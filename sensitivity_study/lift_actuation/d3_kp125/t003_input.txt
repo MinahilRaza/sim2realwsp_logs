@@ -1,0 +1,30 @@
+OUTPUT of code run 2 of at most 150:
+```
+joint 0 a0 mean -0.42 dq train -0.00108 dq target 0.0
+joint 1 a0 mean 1.0 dq train 0.00257 dq target 0.0
+joint 2 a0 mean -0.297 dq train -0.00076 dq target 0.0
+joint 3 a0 mean -0.814 dq train -0.00206 dq target 0.0
+joint 4 a0 mean -0.68 dq train -0.00171 dq target -0.0
+joint 5 a0 mean 0.971 dq train 0.00241 dq target 0.0
+joint 6 a0 mean -0.149 dq train -0.00037 dq target 0.0
+joint 0 train fit [a, qvel, const] [ 0.0026  0.034  -0.    ] target [ 0.0016  0.0508 -0.    ]
+joint 1 train fit [a, qvel, const] [0.0025 0.034  0.0001] target [ 0.0008  0.0464 -0.    ]
+joint 2 train fit [a, qvel, const] [0.0025 0.0334 0.    ] target [0.0017 0.0519 0.    ]
+joint 3 train fit [a, qvel, const] [ 0.0025  0.0343 -0.    ] target [ 0.0008  0.0465 -0.    ]
+joint 4 train fit [a, qvel, const] [0.0025 0.033  0.    ] target [0.0015 0.05   0.    ]
+joint 5 train fit [a, qvel, const] [ 0.0025  0.0338 -0.    ] target [ 0.0009  0.0473 -0.    ]
+joint 6 train fit [a, qvel, const] [0.0024 0.0317 0.    ] target [0.0014 0.0496 0.    ]
+finger opening at steps 0,5,10,20,30,40,50:
+[0.0417 0.0627 0.0762 0.0784 0.079  0.0793 0.0796]
+[0.0417 0.0453 0.0723 0.0782 0.0784 0.0788 0.0767]
+|eef diff| per step matched (mean over 20)
+[[0.0011 0.0014 0.0015]
+ [0.0036 0.0046 0.0048]
+ [0.0066 0.0078 0.0088]
+ [0.0093 0.0073 0.0119]
+ [0.0035 0.0083 0.0058]
+ [0.0205 0.0085 0.0069]
+ [0.0179 0.0071 0.0078]
+ [0.0205 0.0079 0.0119]]
+
+```

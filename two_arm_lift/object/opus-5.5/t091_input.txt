@@ -1,0 +1,8 @@
+OUTPUT of code run 90 of at most 150:
+```
+r0 TG stall                   n= 621 relpos med [-5.   3.3  2.2] cmd mm/step out 30.92 side  2.27 up -24.92 | a j1..j7 [-0.01  0.81 -0.3  -0.46  0.08 -1.   -0.06] grip -0.34
+r0 TR approach same rel pos   n= 266 relpos med [-4.  -2.4  2.1] cmd mm/step out 15.87 side  0.84 up -17.58 | a j1..j7 [-0.58  1.    0.02 -0.17  0.34  0.77  0.72] grip -0.46
+r1 TG stall                   n=1378 relpos med [-5.2 -2.   2. ] cmd mm/step out 10.31 side -25.19 up -12.70 | a j1..j7 [ 0.22  1.    1.    0.53  0.06  0.49 -0.06] grip -0.83
+r1 TR approach same rel pos   n= 107 relpos med [-6.4 -4.3  2. ] cmd mm/step out 15.51 side -13.30 up -24.54 | a j1..j7 [ 0.07  1.    0.02 -0.32 -0.19  0.33 -0.57] grip -0.49
+
+```

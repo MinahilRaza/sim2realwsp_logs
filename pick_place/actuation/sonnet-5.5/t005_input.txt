@@ -1,0 +1,16 @@
+OUTPUT of code run 3 of at most 150:
+```
+lag  train(slope,corr)   target(slope,corr)
+0 [0.072 0.695] [0.055 0.589]
+1 [0.063 0.58 ] [0.063 0.686]
+2 [0.069 0.669] [0.076 0.842]
+3 [0.057 0.517] [0.082 0.911]
+4 [0.065 0.625] [0.076 0.848]
+gripper corr by lag train  [-0.477  0.049 -0.421  0.138 -0.364]
+gripper corr by lag target [ 0.    -0.196 -0.463 -0.503 -0.382]
+first joint move step train [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+first joint move step target [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+first gripper move train [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+first gripper move target [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+```

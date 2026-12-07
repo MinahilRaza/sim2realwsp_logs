@@ -1,0 +1,15 @@
+OUTPUT of code run 17 of at most 150:
+```
+residual |err| by time window (mean, 95%, max) over 100 train eps:
+  steps   0-  5: mean 1.0 mm, 95% 1.4 mm, max 1.7 mm
+  steps   5- 20: mean 0.7 mm, 95% 1.0 mm, max 1.5 mm
+  steps  20- 40: mean 0.6 mm, 95% 1.3 mm, max 2.9 mm
+  steps  40- 80: mean 1.4 mm, 95% 3.9 mm, max 6.9 mm
+  steps  80-150: mean 2.3 mm, 95% 8.0 mm, max 14.7 mm
+  steps 150-500: mean 2.0 mm, 95% 13.0 mm, max 29.1 mm
+steps with residual >8mm:  2898 of 50000 ; hand-carton distance at those steps: median 0.051500235 min 0.012930288
+residual in 10 steps before grasp: mean 3.333126283416253 mm, max 16.979688536348828 mm
+train frac eef_quat x<0: 0.0  min x 0.4851945 | target frac x<0: 0.0  min x 0.5083253
+eef_quat_site x sign train/target min -0.93386066 -0.9453005
+
+```

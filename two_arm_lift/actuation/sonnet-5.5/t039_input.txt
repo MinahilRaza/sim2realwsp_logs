@@ -1,0 +1,16 @@
+OUTPUT of code run 38 of at most 150:
+```
+['W0', 'W1', 'W2', 'b0', 'b1', 'b2']
+saved == built: True
+train
+  reach0-25   mean|da| r0 arm 0.184 (j1 0.236) r0 grip 0.036 | r1 arm 0.047 r1 grip 0.032
+  grasp25-60  mean|da| r0 arm 0.180 (j1 0.541) r0 grip 0.047 | r1 arm 0.051 r1 grip 0.049
+  lift60-120  mean|da| r0 arm 0.145 (j1 0.407) r0 grip 0.033 | r1 arm 0.038 r1 grip 0.048
+  hold150+    mean|da| r0 arm 0.078 (j1 0.136) r0 grip 0.024 | r1 arm 0.035 r1 grip 0.028
+target
+  reach0-25   mean|da| r0 arm 0.387 (j1 1.334) r0 grip 0.053 | r1 arm 0.045 r1 grip 0.035
+  grasp25-60  mean|da| r0 arm 0.235 (j1 0.827) r0 grip 0.050 | r1 arm 0.046 r1 grip 0.055
+  lift60-120  mean|da| r0 arm 0.201 (j1 0.645) r0 grip 0.043 | r1 arm 0.045 r1 grip 0.038
+  hold150+    mean|da| r0 arm 0.136 (j1 0.359) r0 grip 0.039 | r1 arm 0.050 r1 grip 0.040
+
+```

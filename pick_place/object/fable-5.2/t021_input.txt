@@ -1,0 +1,32 @@
+OUTPUT of code run 20 of at most 150:
+```
+k=4: target grip +0.94 (close 0.75) a1 +0.81 a3 +0.60 | train grip +1.18 (close 0.80) a1 +0.77 a3 +0.60
+     target q0 0.030 qvel0 -0.036 tilt 0.2 | train q0 0.031 qvel0 -0.032 tilt 1.1
+       target<-train joint_vel         : d a1 -0.04 d a3 -0.13 d grip +0.18
+       target<-train joint_acc         : d a1 -0.02 d a3 -0.07 d grip +0.21
+k=6: target grip +0.34 (close 0.40) a1 +0.80 a3 +0.42 | train grip +1.37 (close 0.65) a1 +0.66 a3 +0.44
+     target q0 0.026 qvel0 -0.034 tilt 0.2 | train q0 0.027 qvel0 -0.031 tilt 1.9
+       target<-train joint_vel         : d a1 -0.45 d a3 -0.39 d grip +0.61
+       target<-train joint_acc         : d a1 +0.03 d a3 +0.12 d grip +0.17
+k=8: target grip -0.11 (close 0.35) a1 +0.77 a3 +0.62 | train grip +1.12 (close 0.55) a1 +0.29 a3 +0.36
+     target q0 0.025 qvel0 +0.000 tilt 0.5 | train q0 0.025 qvel0 -0.010 tilt 2.7
+       target<-train joint_vel         : d a1 -0.83 d a3 -0.56 d grip +0.88
+       target<-train joint_acc         : d a1 +0.05 d a3 -0.27 d grip +0.19
+       target<-train gripper_qvel      : d a1 -0.01 d a3 -0.29 d grip +0.26
+k=10: target grip +0.19 (close 0.45) a1 +0.72 a3 +0.55 | train grip +2.02 (close 0.80) a1 +0.10 a3 +0.46
+     target q0 0.027 qvel0 +0.014 tilt 0.9 | train q0 0.026 qvel0 +0.009 tilt 3.4
+       target<-train joint_vel         : d a1 -1.34 d a3 -0.87 d grip +1.47
+       target<-train gripper_qvel      : d a1 +0.13 d a3 +0.01 d grip +0.24
+k=12: target grip +0.60 (close 0.50) a1 +0.65 a3 +0.74 | train grip +2.79 (close 0.75) a1 -0.06 a3 +0.16
+     target q0 0.028 qvel0 +0.016 tilt 1.4 | train q0 0.026 qvel0 +0.002 tilt 4.0
+       target<-train joint_vel         : d a1 -1.70 d a3 -1.37 d grip +1.81
+       target<-train joint_acc         : d a1 +0.04 d a3 +0.02 d grip +0.25
+       target<-train gripper_qvel      : d a1 -0.26 d a3 -0.38 d grip +0.47
+k=14: target grip +1.28 (close 0.60) a1 +0.52 a3 +0.58 | train grip +3.22 (close 0.85) a1 -0.10 a3 -0.22
+     target q0 0.029 qvel0 +0.001 tilt 2.0 | train q0 0.026 qvel0 +0.000 tilt 4.9
+       target<-train joint_vel         : d a1 -1.89 d a3 -1.52 d grip +1.82
+       target<-train joint_acc         : d a1 -0.03 d a3 +0.17 d grip +0.32
+       target<-train gripper_qpos      : d a1 -0.01 d a3 -0.24 d grip -0.17
+       target<-train gripper_qvel      : d a1 -0.23 d a3 -0.13 d grip -0.02
+
+```

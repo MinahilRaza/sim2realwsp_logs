@@ -1,0 +1,34 @@
+OUTPUT of code run 11 of at most 150:
+```
+fwd check 0.0
+mean lift proj at l-8 [-0.44 -1.09] at l [2.24 1.13]
+                      r0_lift_change  r1_lift_change
+robot0_gripper_qvel           -0.804          -0.464
+robot0_joint_vel              -0.598          -0.361
+robot1_joint_vel              -0.419          -0.196
+robot0_gripper_qpos           -0.210          -0.033
+robot1_gripper_qvel           -0.062          -0.317
+robot1_gripper_qpos           -0.061          -0.123
+robot0_joint_pos_sin          -0.021          -0.039
+gripper1_to_handle1           -0.016          -0.034
+robot1_eef_quat_site          -0.013           0.001
+handle1_xpos                  -0.012          -0.003
+robot0_joint_pos              -0.011          -0.036
+pot_pos                       -0.008          -0.004
+robot1_joint_acc              -0.005          -0.032
+handle0_xpos                  -0.003          -0.014
+gripper0_to_handle0           -0.003          -0.026
+pot_quat                      -0.001          -0.003
+robot0_eef_pos                 0.001          -0.002
+robot1_joint_pos_cos           0.001          -0.026
+robot0_eef_quat                0.004          -0.006
+robot0_eef_quat_site           0.005          -0.007
+robot1_eef_pos                 0.005           0.004
+robot0_joint_pos_cos           0.011          -0.006
+robot1_joint_pos_sin           0.011          -0.035
+robot1_eef_quat                0.013           0.024
+robot1_joint_pos               0.017          -0.030
+robot0_joint_acc               0.021          -0.240
+912
+
+```

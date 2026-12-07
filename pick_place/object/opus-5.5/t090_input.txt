@@ -1,0 +1,55 @@
+OUTPUT of code run 89 of at most 150:
+```
+==== remap_h
+def remap_h(obs, dzh, dzm=None, parts=('j','e','m')):
+    dzm = dzh*DZ_M/DZ_H if dzm is None else dzm
+    o=obs.copy().reshape(-1,64)
+    dq=dq_mn.mean(0)*dzh/0.01
+    if 'j' in parts:
+        o[:,14:21]+=dq; c,s=o[:,21:28].copy(),o[:,28:35].copy()
+        o[:,21:28]=c*np.cos(dq)-s*np.sin(dq); o[:,28:35]=s*np.cos(dq)+c*np.sin(dq)
+    R=Rr.from_quat(o[:,52:56]).as_matrix(); first=np.all(o[:,0:3]==0,axis=1)
+    if 'e' in parts: o[:,51]+=dzh; o[:,0:3]+=np.einsum('nji,j->ni',R,np.array([0,0,-dzh]))
+    if 'm' in parts: o[:,9]+=dzm; o[:,0:3]+=np.einsum('nji,j->ni',R,np.array([0,0,dzm]))
+    o[first,0:3]=0
+    return o.reshape(obs.shape)
+
+==== remap_norel
+def remap_norel(obs): 
+    o=remap_h(obs,DZH,dzm=DZM,parts=('j',)).reshape(-1,64).copy(); o[:,51]+=DZH; o[:,9]+=DZM; return o.reshape(obs.shape)
+
+==== remap
+def remap(obs, dq=DQC, dzh=DZ_H, dzm=DZ_M):
+    o=obs.copy(); sh=o.shape; o=o.reshape(-1,64)
+    q=o[:,14:21]+dq
+    o[:,14:21]=q
+    c,s=o[:,21:28].copy(),o[:,28:35].copy()
+    o[:,21:28]=c*np.cos(dq)-s*np.sin(dq); o[:,28:35]=s*np.cos(dq)+c*np.sin(dq)
+    o[:,51]+=dzh; o[:,9]+=dzm
+    R=Rr.from_quat(o[:,52:56]).as_matrix()
+    first=np.all(o[:,0:3]==0,axis=1)
+    o[:,0:3]+=np.einsum('nji,j->ni',R,np.array([0,0,dzm-dzh]))
+    o[first,0:3]=0
+    return o.reshape(sh)
+
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-89>", line 6, in <module>
+    dqs = np.array([dq_up(q, DZH) for q in Oap[:,14:21]])
+                    ~~~~~^^^^^^^^
+  File "<cell-15>", line 9, in dq_up
+    J=jac6(q); return np.linalg.lstsq(J, np.r_[0,0,dz,0,0,0], rcond=None)[0]
+  File "<cell-49>", line 2, in jac6
+    p0,R0=fk_pos(q); N=q.shape[0]; J=np.zeros((N,6,7))
+          ~~~~~~^^^
+  File "<cell-48>", line 24, in fk_pos
+    T=fk_T(q); return BASE+np.einsum('nij,j->ni',T[:,:3,:3],TOOL)+T[:,:3,3], T[:,:3,:3]
+  File "<cell-48>", line 6, in fk_T
+    a,d,al=DH[j]; ct,st=np.cos(q[:,j]),np.sin(q[:,j]); ca,sa=np.cos(al),np.sin(al)
+                               ~^^^^^
+IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed
+
+```

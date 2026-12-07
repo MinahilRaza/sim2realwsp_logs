@@ -1,0 +1,37 @@
+OUTPUT of code run 28 of at most 150:
+```
+TRAIN after_place: q0 mean 0.0360; arm action change with fingers forced open: mean|d| 0.120, mean signed per joint [-0.163  0.081  0.06   0.043 -0.006  0.133  0.169]; cmd xyz mm orig [-1.27  0.44  1.58] -> [ 2.08 -1.55  2.13]
+TRAIN approach: q0 mean 0.0373; arm action change with fingers forced open: mean|d| 0.046, mean signed per joint [ 0.013 -0.004  0.028  0.031 -0.003  0.027  0.004]; cmd xyz mm orig [ 15.37 -14.51  -4.68] -> [ 16.46 -13.69  -3.96]
+TARGET after_place: q0 mean 0.0377; arm action change with fingers forced open: mean|d| 0.106, mean signed per joint [-0.184  0.092  0.045  0.021 -0.007  0.123  0.148]; cmd xyz mm orig [-0.67 -0.01  1.04] -> [ 1.67 -2.46  0.1 ]
+TARGET approach: q0 mean 0.0379; arm action change with fingers forced open: mean|d| 0.025, mean signed per joint [ 0.01  -0.002  0.01   0.021 -0.     0.016  0.004]; cmd xyz mm orig [ 15.19 -16.33  -4.25] -> [ 16.02 -15.89  -3.73]
+TARGET per episode: closing steps before contact, by height band (eef-milk): orig close count -> C2 close count
+ seed  0 succ 1 contact h 0.036 | above 4.6cm:  6 ->  0 of 12 | 4.2-4.6: 1 -> 0 of 2 | below 4.2cm:  7 ->  7 of  7 | final closing steps (start h 0.040): 7 -> 7 of 7
+ seed  1 succ 0 contact h 0.055 | above 4.6cm: 10 ->  0 of 12 | 4.2-4.6: 0 -> 0 of 0 | below 4.2cm:  0 ->  0 of  0 | final closing steps (start h 0.079): 8 -> 0 of 10
+ seed  2 succ 1 contact h 0.032 | above 4.6cm:  0 ->  0 of  0 | 4.2-4.6: 0 -> 0 of 0 | below 4.2cm:  5 ->  5 of  5 | final closing steps (start h 0.032): 2 -> 2 of 2
+ seed  3 succ 1 contact h 0.038 | above 4.6cm:  5 ->  0 of  5 | 4.2-4.6: 1 -> 0 of 1 | below 4.2cm:  8 ->  5 of 10 | final closing steps (start h 0.038): 1 -> 1 of 1
+ seed  4 succ 0 contact h 0.053 | above 4.6cm:  6 ->  0 of 12 | 4.2-4.6: 0 -> 0 of 0 | below 4.2cm:  0 ->  0 of  0 | final closing steps (start h 0.053): 0 -> 0 of 1
+ seed  5 succ 0 contact h 0.046 | above 4.6cm: 13 ->  0 of 22 | 4.2-4.6: 1 -> 0 of 1 | below 4.2cm:  0 ->  0 of  0 | final closing steps (start h 0.054): 6 -> 0 of 6
+ seed  6 succ 1 contact h 0.029 | above 4.6cm: 12 ->  0 of 25 | 4.2-4.6: 0 -> 0 of 1 | below 4.2cm:  9 ->  9 of 10 | final closing steps (start h 0.037): 8 -> 8 of 8
+ seed  7 succ 1 contact h 0.034 | above 4.6cm:  9 ->  0 of 13 | 4.2-4.6: 0 -> 0 of 1 | below 4.2cm:  1 ->  1 of  2 | final closing steps (start h 0.034): 1 -> 1 of 1
+ seed  8 succ 1 contact h 0.028 | above 4.6cm:  0 ->  0 of  0 | 4.2-4.6: 0 -> 0 of 0 | below 4.2cm:  8 ->  8 of  8 | final closing steps (start h 0.029): 7 -> 7 of 7
+ seed  9 succ 1 contact h 0.029 | above 4.6cm:  8 ->  0 of 16 | 4.2-4.6: 2 -> 0 of 2 | below 4.2cm:  8 ->  8 of  9 | final closing steps (start h 0.045): 10 -> 8 of 11
+ seed 10 succ 1 contact h 0.039 | above 4.6cm:  3 ->  0 of  5 | 4.2-4.6: 1 -> 0 of 1 | below 4.2cm:  1 ->  1 of  2 | final closing steps (start h 0.043): 2 -> 1 of 3
+ seed 11 succ 1 contact h 0.033 | above 4.6cm: 13 ->  0 of 26 | 4.2-4.6: 1 -> 0 of 1 | below 4.2cm: 10 -> 10 of 13 | final closing steps (start h 0.033): 6 -> 6 of 6
+ seed 12 succ 1 contact h 0.032 | above 4.6cm: 11 ->  0 of 19 | 4.2-4.6: 0 -> 0 of 1 | below 4.2cm:  3 ->  3 of  4 | final closing steps (start h 0.038): 3 -> 3 of 3
+ seed 15 succ 0 contact h 0.058 | above 4.6cm: 16 ->  0 of 26 | 4.2-4.6: 0 -> 0 of 0 | below 4.2cm:  0 ->  0 of  0 | final closing steps (start h 0.061): 6 -> 0 of 7
+ seed 24 succ 0 contact h 0.044 | above 4.6cm: 10 ->  0 of 20 | 4.2-4.6: 8 -> 3 of 8 | below 4.2cm:  0 ->  0 of  0 | final closing steps (start h 0.052): 10 -> 3 of 10
+ seed 25 succ 0 contact h 0.046 | above 4.6cm: 13 ->  0 of 24 | 4.2-4.6: 0 -> 0 of 0 | below 4.2cm:  0 ->  0 of  0 | final closing steps (start h 0.061): 5 -> 0 of 6
+ seed 35 succ 0 contact h 0.053 | above 4.6cm:  9 ->  0 of  9 | 4.2-4.6: 0 -> 0 of 0 | below 4.2cm:  0 ->  0 of  0 | final closing steps (start h 0.070): 7 -> 0 of 7
+ seed 37 succ 0 contact h 0.051 | above 4.6cm: 18 ->  1 of 25 | 4.2-4.6: 0 -> 0 of 0 | below 4.2cm:  0 ->  0 of  0 | final closing steps (start h 0.051): 2 -> 1 of 2
+ seed 39 succ 0 contact h 0.050 | above 4.6cm:  7 ->  0 of 10 | 4.2-4.6: 0 -> 0 of 0 | below 4.2cm:  0 ->  0 of  0 | final closing steps (start h 0.064): 5 -> 0 of 8
+ seed 40 succ 0 contact h 0.052 | above 4.6cm: 14 ->  0 of 21 | 4.2-4.6: 0 -> 0 of 0 | below 4.2cm:  0 ->  0 of  0 | final closing steps (start h 0.063): 7 -> 0 of 7
+TARGET carton heights (0.09, 0.08, 0.07, 0.06, 0.055, 0.05, 0.045, 0.04, 0.035, 0.03, 0.02)
+   orig close frac [0.62 0.63 0.65 0.66 0.66 0.67 0.68 0.69 0.7  0.71 0.75]
+   C2   close frac [0.03 0.03 0.02 0.02 0.02 0.02 0.03 0.5  0.7  0.73 0.75]
+   C2 cmd dz [-11.3 -11.2 -11.2 -11.3 -11.4 -11.4 -11.5 -11.6 -11.7 -11.8 -12. ]
+TRAIN carton heights (0.09, 0.08, 0.07, 0.06, 0.055, 0.05, 0.045, 0.04, 0.035, 0.03, 0.02)
+   orig close frac [0.57 0.58 0.6  0.62 0.63 0.64 0.65 0.66 0.67 0.69 0.72]
+   C2   close frac [0.01 0.01 0.01 0.1  0.55 0.64 0.66 0.67 0.69 0.7  0.74]
+   C2 cmd dz [-10.1 -10.  -10.  -10.  -10.  -10.  -10.  -10.1 -10.2 -10.2 -10.5]
+
+```

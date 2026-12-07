@@ -1,0 +1,67 @@
+OUTPUT of code run 5 of at most 150:
+```
+train pot max displacement in first 15 steps: 0.00014
+bias (mean err) x,y,z: [ 0.00979 -0.00026 -0.00012]  +- se [0.00017 0.00016 0.00016]
+noise std x,y,z (after removing global mean): [0.00293 0.00281 0.00282]
+per-episode mean err (x,y,z):
+ [[ 0.0101 -0.0003  0.0002]
+ [ 0.0096 -0.0005  0.0003]
+ [ 0.0089  0.0003  0.0008]
+ [ 0.0098 -0.0005  0.0003]
+ [ 0.0105 -0.001  -0.0006]
+ [ 0.0085 -0.0002 -0.0011]
+ [ 0.0098  0.0013  0.0005]
+ [ 0.0086 -0.0003 -0.0014]
+ [ 0.0097 -0.0017  0.0001]
+ [ 0.0096 -0.0002  0.0003]
+ [ 0.0096 -0.0007 -0.0006]
+ [ 0.0093  0.0005 -0.0006]
+ [ 0.0103  0.0003 -0.0004]
+ [ 0.0117 -0.0001  0.0002]
+ [ 0.0093  0.0005  0.0002]
+ [ 0.0101 -0.0001  0.0008]
+ [ 0.0113 -0.0012  0.    ]
+ [ 0.0091  0.0005 -0.0002]
+ [ 0.0104 -0.0009 -0.0005]
+ [ 0.0098 -0.001  -0.0009]]
+std across episodes of per-episode mean: [0.00078 0.0007  0.00058]  expected if iid per step: [0.00076 0.00073 0.00073]
+lag-1 autocorrelation of noise x,y,z: [-0.026 -0.031 -0.065]
+noise kurtosis (0 = gaussian): [ 0.28 -0.22 -0.16]  max |noise|: [0.0102 0.009  0.0075]
+pot yaw (deg) per target episode: [214.5 214.5 204.2 137.6 229.8 130.3 216.  163.4 173.9 152.1 148.  175.2 228.7 120.2 235.5 227.5 155.9 185.9 150.7 158.5]
+corr(per-ep x err, cos yaw)=0.34  corr(x err, sin yaw)=0.06  corr(y err, sin yaw)=-0.36
+train: max |handle0 - eef0 - g0_to_h0| = 1.19e-07; robot1: 1.19e-07
+   robot0: max|cos(q)-cos_obs| 1.22e-07  max|sin(q)-sin_obs| 1.30e-07
+   robot1: max|cos(q)-cos_obs| 1.23e-07  max|sin(q)-sin_obs| 1.31e-07
+target: max |handle0 - eef0 - g0_to_h0| = 1.71e-07; robot1: 1.77e-07
+   robot0: max|cos(q)-cos_obs| 1.22e-07  max|sin(q)-sin_obs| 1.31e-07
+   robot1: max|cos(q)-cos_obs| 1.27e-07  max|sin(q)-sin_obs| 1.28e-07
+
+mean |2nd difference| over t<15, train(matched) vs target, per field:
+  pot_pos                  train 0.000006  target 0.005675  ratio 927.62
+  pot_quat                 train 0.000000  target 0.000000  ratio 0.00
+  handle0_xpos             train 0.000006  target 0.005675  ratio 927.62
+  handle1_xpos             train 0.000006  target 0.005675  ratio 927.62
+  gripper0_to_handle0      train 0.000441  target 0.005727  ratio 12.98
+  gripper1_to_handle1      train 0.000453  target 0.005708  ratio 12.60
+  robot0_joint_pos         train 0.000711  target 0.000711  ratio 1.00
+  robot0_joint_pos_cos     train 0.000165  target 0.000165  ratio 1.00
+  robot0_joint_pos_sin     train 0.000668  target 0.000667  ratio 1.00
+  robot0_joint_vel         train 0.020370  target 0.021124  ratio 1.04
+  robot0_joint_acc         train 0.508846  target 0.531019  ratio 1.04
+  robot0_eef_pos           train 0.000437  target 0.000430  ratio 0.98
+  robot0_eef_quat          train 0.000476  target 0.000468  ratio 0.98
+  robot0_eef_quat_site     train 0.096518  target 0.109323  ratio 1.13
+  robot0_gripper_qpos      train 0.000530  target 0.000522  ratio 0.98
+  robot0_gripper_qvel      train 0.007389  target 0.007172  ratio 0.97
+  robot1_joint_pos         train 0.000730  target 0.000737  ratio 1.01
+  robot1_joint_pos_cos     train 0.000157  target 0.000159  ratio 1.01
+  robot1_joint_pos_sin     train 0.000695  target 0.000701  ratio 1.01
+  robot1_joint_vel         train 0.020552  target 0.021987  ratio 1.07
+  robot1_joint_acc         train 0.496689  target 0.529792  ratio 1.07
+  robot1_eef_pos           train 0.000448  target 0.000459  ratio 1.02
+  robot1_eef_quat          train 0.000492  target 0.000511  ratio 1.04
+  robot1_eef_quat_site     train 0.006447  target 0.006463  ratio 1.00
+  robot1_gripper_qpos      train 0.000500  target 0.000500  ratio 1.00
+  robot1_gripper_qvel      train 0.006437  target 0.006435  ratio 1.00
+
+```

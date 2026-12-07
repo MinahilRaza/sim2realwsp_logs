@@ -1,0 +1,24 @@
+OUTPUT of code run 41 of at most 150:
+```
+edited tensors: ['W0', 'b0']
+max |W0 saved - recomputed| = 0.0  max |b0 saved - recomputed| = 5.551115123125783e-17
+other tensors changed: []
+W0 columns changed: [35, 36, 37, 38, 39, 40, 41]
+best_1 W0.npy equal to edited: True
+best_1 b0.npy equal to edited: True
+success: target 11/20, training(first 20) 18/20, training all 86/100
+target pre-grasp steps 4173 | close share (a7>0) original 0.380 edited 0.271 | median a7 original -0.29 edited -0.79
+   holding (grasp&lift) steps 467 close share original 0.874 edited 0.919
+   mean |clipped action change| arm 0.088 gripper 0.172
+training pre-grasp steps 10495 | close share (a7>0) original 0.321 edited 0.231 | median a7 original -0.46 edited -1.17
+   holding (grasp&lift) steps 2494 close share original 0.870 edited 0.902
+   mean |clipped action change| arm 0.061 gripper 0.089
+edited(obs) vs original(obs with vel/0.71): max abs diff 4.26e-07 (differences only where the normalised velocity is clipped)
+scale 0.60: target pre-grasp close share 0.256
+scale 0.65: target pre-grasp close share 0.261
+scale 0.71: target pre-grasp close share 0.271
+scale 0.78: target pre-grasp close share 0.289
+scale 0.85: target pre-grasp close share 0.314
+scale 1.00: target pre-grasp close share 0.380
+
+```

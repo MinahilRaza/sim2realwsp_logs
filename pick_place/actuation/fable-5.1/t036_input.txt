@@ -1,0 +1,25 @@
+OUTPUT of code run 35 of at most 150:
+```
+recorded close at t=95 eefz=0.946 a7=0.16 | surrogate same height at t=98 eefz=0.944 a7=0.92
+fields with largest normalised diff: [('gripper_qvel', 63, 3.28), ('gripper_qvel', 62, -3.23), ('joint_vel', 37, 2.72), ('joint_vel', 40, -2.1), ('joint_acc', 45, 1.63), ('joint_vel', 35, -1.37), ('joint_acc', 44, 1.03), ('gripper_qpos', 60, -0.91)]
+milk_to_eef_pos    sur<-rec a7=+0.79   rec<-sur a7=+0.27
+milk_to_eef_quat   sur<-rec a7=+0.87   rec<-sur a7=+0.21
+milk_pos           sur<-rec a7=+0.90   rec<-sur a7=+0.18
+milk_quat          sur<-rec a7=+0.92   rec<-sur a7=+0.16
+joint_pos          sur<-rec a7=+0.90   rec<-sur a7=+0.20
+joint_pos_cos      sur<-rec a7=+0.90   rec<-sur a7=+0.17
+joint_pos_sin      sur<-rec a7=+0.91   rec<-sur a7=+0.16
+joint_vel          sur<-rec a7=+1.00   rec<-sur a7=+0.09
+joint_acc          sur<-rec a7=+0.18   rec<-sur a7=-0.29
+eef_pos            sur<-rec a7=+0.91   rec<-sur a7=+0.16
+eef_quat           sur<-rec a7=+0.98   rec<-sur a7=+0.14
+eef_quat_site      sur<-rec a7=+0.90   rec<-sur a7=+0.17
+gripper_qpos       sur<-rec a7=+1.00   rec<-sur a7=-0.36
+gripper_qvel       sur<-rec a7=-0.02   rec<-sur a7=+1.00
+rec v [ 0.108  0.159 -0.076  0.157  0.15   0.029  0.141]
+sur v [ 0.016  0.161  0.095  0.12   0.107 -0.129  0.161]
+rec acc [ 0.02 -0.18  0.17 -0.16 -0.15 -0.42 -0.14]
+sur acc [ 0.8   0.    1.09  0.68 -0.73 -0.16  0.  ]
+rec grip [ 0.04 -0.04  0.    0.  ] sur grip [ 0.03  -0.03  -0.057  0.057]
+
+```

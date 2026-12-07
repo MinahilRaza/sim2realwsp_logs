@@ -1,0 +1,72 @@
+OUTPUT of code run 45 of at most 150:
+```
+def build_gate(Wd, c=CRED, centre=CENTRE, width=WIDTH, beta=BETA, ref_states=None, unit=U):
+    Wn = {k:v.copy() for k,v in Wd.items()}
+    # 1) free the unit: fold its mean activation (over all recorded data) into b1
+    mean_act = h0_of(Wd, Sall[::5])[:,unit].mean()
+    Wn['b1'] = Wn['b1'] + Wd['W1'][:,unit]*mean_act
+    # 2) response direction: hidden shift produced by the network itself when both fingers read c less open
+    S = ref_states; S2 = S.copy(); S2[:,60] = np.maximum(S[:,60]-c, 0.0); S2[:,61] = np.minimum(S[:,61]+c, 0.0)
+    dh0 = (h0_of(Wd,S2)-h0_of(Wd,S)).mean(0); dh0[unit] = 0.0
+    v = Wd['W1']@dh0
+    # 3) detector: pre = (lag - centre)/width - beta*handle_q , lag = -(f0+f1)
+    Wn['W0'][unit,:] = 0.0
+    Wn['W0'][unit,60] = -s60/width; Wn['W0'][unit,61] = -s61/width; Wn['W0'][unit,13] = -beta*s13
+    Wn['b0'][unit] = -centre/width - (m60+m61)/width - beta*m13
+    # 4) inject: gate=(1+h)/2 times v
+    Wn['W1'][:,unit] = v/2; Wn['b1'] = Wn['b1'] + v/2
+    return Wn, v, mean_act
+
+-----
+def with_fingers(S, f0, f1, v0=0.0, v1=0.0):
+    S2 = S.copy(); S2[:,60]=f0; S2[:,61]=f1; S2[:,62]=v0; S2[:,63]=v1; return S2
+
+-----
+def ref_entry(O):
+    t = np.arange(500)[None,:].repeat(O.shape[0],0); d = np.linalg.norm(O[:,:,10:13],axis=2)
+    return O[(t>=38)&(t<70)&(O[:,:,13]<0.15)&(O[:,:,60]>0.02)&(O[:,:,61]<-0.02)&(d<0.06)]
+
+-----
+def gate_val(Wd,S): return 0.5*(1+h0_of(Wd,S)[:,U])
+
+-----
+def ideal_obs(S, Wgate, c=CRED):
+    g = gate_val(Wgate, S)
+    S2 = S.copy(); S2[:,60] = np.maximum(S[:,60]-c*g, 0.0); S2[:,61] = np.minimum(S[:,61]+c*g, 0.0)
+    return S2
+
+-----
+def cmp_disp(name, S):
+    b = a_out(W,S); e = a_out(WFULL,S); g = gate_val(WFULL,S)
+    db = local_disp(b).mean(0); de = local_disp(e).mean(0)
+    print(f'{name:22s} gate {g.mean():.2f} | base d[x y z] {db.round(1)} arm {np.clip(b[:,:7],-1,1).mean(0).round(2)} | EDIT d[x y z] {de.round(1)} arm {np.clip(e[:,:7],-1,1).mean(0).round(2)} | a7 {b[:,7].mean():+.2f}->{e[:,7].mean():+.2f}')
+
+-----
+def fit_dir(O, mask_fn, col):
+    X=[];Y=[]
+    for e in range(O.shape[0]):
+        m = mask_fn(O[e])
+        idx = np.where(m[:-1]&m[1:])[0]
+        X.append(O[e,idx+1,14:21]-O[e,idx,14:21]); Y.append(O[e,idx+1,col]-O[e,idx,col])
+    X=np.concatenate(X);Y=np.concatenate(Y)
+    g = np.linalg.lstsq(X,Y,rcond=None)[0]; r2 = 1-((Y-X@g)**2).sum()/((Y-Y.mean())**2).sum()
+    return g, r2, len(X)
+
+-----
+def lag_gate(S, centre=0.005, width=0.0025):
+    lag = -(S[:,60]+S[:,61])                 # >0 when finger0 is less open than finger1
+    return 0.5*(1+np.tanh((lag-centre)/width)), lag
+
+-----
+J (7x3) local disp per rad:
+ [[-0.014  0.466 -0.017]
+ [ 0.206 -0.072 -0.425]
+ [ 0.023  0.492 -0.018]
+ [-0.525  0.043  0.29 ]
+ [ 0.138 -0.084  0.003]
+ [-0.241  0.009  0.131]
+ [ 0.012 -0.032  0.002]]
+adv_dir [ 0.014 -0.206 -0.023  0.525 -0.138  0.241 -0.012] g_pull [ 1.225 -1.579  0.809  1.026 -0.127  0.763  0.426]
+U 61
+
+```

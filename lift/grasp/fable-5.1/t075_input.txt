@@ -1,0 +1,26 @@
+OUTPUT of code run 74 of at most 150:
+```
+cumulative predicted dz (mm) over t_close..t_close+12 and min a7 there, orig vs edit
+ep 0: cum dz orig +12.7 edit +13.6 | a7 min orig -0.30 edit -0.30 | steps with |da|>0.3: 0
+ep 1: cum dz orig +5.0 edit +6.6 | a7 min orig +0.44 edit +0.46 | steps with |da|>0.3: 0
+ep 2: cum dz orig -8.5 edit -7.5 | a7 min orig +0.01 edit +0.04 | steps with |da|>0.3: 0
+ep 3: cum dz orig +0.8 edit -0.5 | a7 min orig -0.38 edit -0.30 | steps with |da|>0.3: 0
+ep 4: cum dz orig -0.8 edit -0.0 | a7 min orig +0.03 edit +0.06 | steps with |da|>0.3: 0
+ep 5: cum dz orig +2.0 edit +3.2 | a7 min orig -0.93 edit -0.91 | steps with |da|>0.3: 0
+ep 6: cum dz orig -20.9 edit -15.5 | a7 min orig +0.27 edit +0.32 | steps with |da|>0.3: 5
+ep 7: cum dz orig +6.6 edit +7.1 | a7 min orig +0.24 edit +0.23 | steps with |da|>0.3: 0
+ep 8: cum dz orig +7.1 edit +8.0 | a7 min orig +0.03 edit +0.08 | steps with |da|>0.3: 0
+ep 9: cum dz orig -3.3 edit -3.0 | a7 min orig +0.00 edit +0.03 | steps with |da|>0.3: 0
+ep10: cum dz orig -5.6 edit -5.6 | a7 min orig +0.01 edit +0.04 | steps with |da|>0.3: 0
+ep11: cum dz orig +3.8 edit +4.7 | a7 min orig +0.22 edit +0.27 | steps with |da|>0.3: 0
+ep12: cum dz orig +1.4 edit +1.8 | a7 min orig +0.05 edit +0.10 | steps with |da|>0.3: 0
+ep13: cum dz orig +6.7 edit +7.0 | a7 min orig +0.07 edit +0.12 | steps with |da|>0.3: 0
+ep14: cum dz orig -1.8 edit -0.5 | a7 min orig +0.06 edit +0.10 | steps with |da|>0.3: 0
+ep15: cum dz orig -13.6 edit -12.6 | a7 min orig +0.01 edit +0.05 | steps with |da|>0.3: 0
+ep16: cum dz orig -25.0 edit -17.3 | a7 min orig +0.14 edit +0.03 | steps with |da|>0.3: 6
+ep17: cum dz orig +8.4 edit +9.1 | a7 min orig +0.06 edit +0.09 | steps with |da|>0.3: 0
+ep18: cum dz orig -25.1 edit -19.0 | a7 min orig +0.17 edit +0.17 | steps with |da|>0.3: 5
+ep19: cum dz orig +6.3 edit +6.1 | a7 min orig -0.32 edit -0.33 | steps with |da|>0.3: 0
+TRAIN cum dz change after closing: mean +1.09 mm, min -1.03, max +7.13, frac < -1mm 0.01
+
+```

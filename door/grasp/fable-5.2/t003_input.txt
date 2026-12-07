@@ -1,0 +1,37 @@
+OUTPUT of code run 2 of at most 150:
+```
+first step where obs diverge (matched eps): [np.int64(4), np.int64(4), np.int64(2), np.int64(2), np.int64(4), np.int64(5), np.int64(4), np.int64(5), np.int64(4), np.int64(2), np.int64(4), np.int64(5), np.int64(4), np.int64(2), np.int64(4), np.int64(4), np.int64(4), np.int64(5), np.int64(4), np.int64(5)]
+first step where actions diverge: [4, 4, 2, 2, 4, 6, 4, 6, 4, 2, 4, 5, 4, 2, 4, 4, 4, 6, 4, 6]
+t 1 {'door_pos': 0.0, 'handle_pos': 0.0, 'hinge_qpos': 0.0, 'door_to_eef_pos': 0.0, 'handle_to_eef_pos': 0.0, 'handle_qpos': 0.0, 'joint_pos': 0.0, 'joint_pos_cos': 0.0, 'joint_pos_sin': 0.0, 'joint_vel': 0.0, 'joint_acc': 0.0, 'eef_pos': 0.0, 'eef_quat': 0.0, 'eef_quat_site': 0.0, 'gripper_qpos': 0.0, 'gripper_qvel': 0.0}
+t 2 {'door_pos': 0.0, 'handle_pos': 0.0, 'hinge_qpos': 0.0, 'door_to_eef_pos': 0.0, 'handle_to_eef_pos': 0.0, 'handle_qpos': 0.0, 'joint_pos': 0.0, 'joint_pos_cos': 0.0, 'joint_pos_sin': 0.0, 'joint_vel': 9.999999747378752e-06, 'joint_acc': 0.0014600000577047467, 'eef_pos': 0.0, 'eef_quat': 0.0, 'eef_quat_site': 0.0, 'gripper_qpos': 0.00026000000070780516, 'gripper_qvel': 0.0007399999885819852}
+t 3 {'door_pos': 0.0, 'handle_pos': 0.0, 'hinge_qpos': 0.0, 'door_to_eef_pos': 9.999999747378752e-06, 'handle_to_eef_pos': 9.999999747378752e-06, 'handle_qpos': 0.0, 'joint_pos': 2.9999999242136255e-05, 'joint_pos_cos': 1.9999999494757503e-05, 'joint_pos_sin': 2.9999999242136255e-05, 'joint_vel': 0.0010999999940395355, 'joint_acc': 0.014340000227093697, 'eef_pos': 9.999999747378752e-06, 'eef_quat': 9.999999747378752e-06, 'eef_quat_site': 9.999999747378752e-06, 'gripper_qpos': 0.0009899999713525176, 'gripper_qvel': 0.007439999841153622}
+t 5 {'door_pos': 0.0, 'handle_pos': 0.0, 'hinge_qpos': 0.0, 'door_to_eef_pos': 0.0005200000014156103, 'handle_to_eef_pos': 0.0005200000014156103, 'handle_qpos': 0.0, 'joint_pos': 0.001120000029914081, 'joint_pos_cos': 0.0003000000142492354, 'joint_pos_sin': 0.0010900000343099236, 'joint_vel': 0.022789999842643738, 'joint_acc': 0.16099999845027924, 'eef_pos': 0.0005200000014156103, 'eef_quat': 0.0008299999753944576, 'eef_quat_site': 0.000590000010561198, 'gripper_qpos': 0.003379999892786145, 'gripper_qvel': 0.04430999979376793}
+t 10 {'door_pos': 0.0, 'handle_pos': 0.0, 'hinge_qpos': 0.0, 'door_to_eef_pos': 0.0011500000255182385, 'handle_to_eef_pos': 0.0011500000255182385, 'handle_qpos': 0.0, 'joint_pos': 0.0030700000934302807, 'joint_pos_cos': 0.0012700000079348683, 'joint_pos_sin': 0.003010000102221966, 'joint_vel': 0.04236000031232834, 'joint_acc': 1.0074000358581543, 'eef_pos': 0.0011500000255182385, 'eef_quat': 0.0017800000496208668, 'eef_quat_site': 0.0014199999859556556, 'gripper_qpos': 0.0021299999207258224, 'gripper_qvel': 0.033980000764131546}
+
+mean |dq| per joint, first 30 steps: train [0.006 0.007 0.007 0.002 0.002 0.001 0.001] 
+ target [0.006 0.007 0.007 0.002 0.002 0.001 0.001]
+mean |a| per joint, first 30 steps: train [0.803 0.837 1.    0.303 0.467 0.237 0.282] 
+ target [0.807 0.839 1.    0.305 0.465 0.228 0.282]
+ ep  tr_t_d05  tg_t_d05  tr_t_h1  tg_t_h1  tr_t_hinge01  tg_t_hinge01  tr_t_hinge03  tg_t_hinge03
+  0        43        48      138      144           157           160           195           209
+  1        40        40      119      121           151           168           226           242
+  2        37        37      137      132           154           149           173           168
+  3        36        37      120      118           138           137           190           192
+  4        36        36      125      129           144           144           167           173
+  5        31        32      129       -1           144            -1           163            -1
+  6        33        33      122      131           138           146           168           181
+  7        30        30      118      181           134           196           171           238
+  8        37        38      124      129           140           145           176           184
+  9        29        29       -1      462            -1           479            -1           497
+ 10        33        33      117      123           138           140           193           194
+ 11        32        32       -1      130            -1           147            -1           168
+ 12        35        35      131      133           147           148           170           175
+ 13        37        37      134      131           151           147           171           167
+ 14        38        38      138       -1           154            -1           172            -1
+ 15        36        35      125      123           140           138           170           171
+ 16        34        34      113      128           133           148           194           204
+ 17        52        57      154      158           170           172           200           202
+ 18        32        33      115      118           132           134           178           182
+ 19        37        38      123      128           142           143           185           194
+
+```

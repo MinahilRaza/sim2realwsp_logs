@@ -1,0 +1,12 @@
+OUTPUT of code run 18 of at most 150:
+```
+kinematic observation model: max abs reconstruction error over 300 states: 0.00056
+ORIGINAL policy
+  train plant, no delay, approach states (train): root median 1.00, 90th pct 1.11, frac>=1: 0.93, median period 2.0, unsat joints 6.0
+  train plant, no delay, turn states (train):     root median 1.00, 90th pct 1.15, frac>=1: 0.91, median period 2.0, unsat joints 5.5
+  target plant, delay 2, approach states (target): root median 1.00, 90th pct 1.00, frac>=1: 0.98, median period 7.8, unsat joints 5.8
+  target plant, delay 2, turn states (target):     root median 1.00, 90th pct 1.05, frac>=1: 0.96, median period 8.7, unsat joints 4.8
+  target plant, delay 0 (gain change only), turn states: root median 1.00, 90th pct 1.00, frac>=1: 0.93, median period 2118.7, unsat joints 4.8
+  train plant, delay 2 (delay only), turn states:       root median 1.08, 90th pct 1.17, frac>=1: 1.00, median period 7.7, unsat joints 4.8
+
+```

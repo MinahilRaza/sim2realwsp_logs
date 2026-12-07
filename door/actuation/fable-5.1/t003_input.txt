@@ -1,0 +1,42 @@
+OUTPUT of code run 2 of at most 150:
+```
+max abs init obs diff per field:
+door_pos 0.0
+handle_pos 0.0
+hinge_qpos 0.0
+door_to_eef_pos 0.0
+handle_to_eef_pos 0.0
+handle_qpos 0.0
+joint_pos 0.0
+joint_pos_cos 0.0
+joint_pos_sin 0.0
+joint_vel 0.0
+joint_acc 0.0
+eef_pos 0.0
+eef_quat 0.0
+eef_quat_site 0.0
+gripper_qpos 0.0
+gripper_qvel 0.0
+ep | train: t_reach t_open maxhinge maxhandle minhandle finalhinge finalhandle | target same
+0 (np.int64(43), np.int64(195), np.float32(0.4), np.float32(1.573), np.float32(-0.065), np.float32(0.4), np.float32(1.571)) (np.int64(73), np.int64(292), np.float32(0.4), np.float32(1.562), np.float32(-0.129), np.float32(0.398), np.float32(1.521))
+1 (np.int64(40), np.int64(226), np.float32(0.377), np.float32(1.572), np.float32(-0.003), np.float32(0.377), np.float32(1.571)) (np.int64(57), np.int64(355), np.float32(0.369), np.float32(1.55), np.float32(-0.004), np.float32(0.369), np.float32(1.538))
+2 (np.int64(37), np.int64(173), np.float32(0.401), np.float32(1.574), np.float32(-0.002), np.float32(0.401), np.float32(1.54)) (np.int64(58), -1, np.float32(0.044), np.float32(1.094), np.float32(-0.003), np.float32(0.044), np.float32(1.094))
+3 (np.int64(36), np.int64(190), np.float32(0.4), np.float32(1.573), np.float32(-0.001), np.float32(0.4), np.float32(1.571)) (np.int64(54), np.int64(262), np.float32(0.4), np.float32(1.57), np.float32(-0.001), np.float32(0.389), np.float32(1.51))
+4 (np.int64(36), np.int64(167), np.float32(0.401), np.float32(1.575), np.float32(-0.002), np.float32(0.401), np.float32(1.57)) (np.int64(51), -1, np.float32(0.044), np.float32(1.093), np.float32(-0.003), np.float32(0.044), np.float32(1.093))
+5 (np.int64(31), np.int64(163), np.float32(0.401), np.float32(1.573), np.float32(-0.001), np.float32(0.401), np.float32(1.499)) (np.int64(44), -1, np.float32(0.035), np.float32(1.029), np.float32(-0.002), np.float32(0.035), np.float32(1.029))
+6 (np.int64(33), np.int64(168), np.float32(0.4), np.float32(1.575), np.float32(-0.002), np.float32(0.4), np.float32(1.57)) (np.int64(47), np.int64(270), np.float32(0.4), np.float32(1.47), np.float32(-0.003), np.float32(0.4), np.float32(1.423))
+7 (np.int64(30), np.int64(171), np.float32(0.4), np.float32(1.573), np.float32(-0.001), np.float32(0.4), np.float32(1.571)) (np.int64(60), np.int64(290), np.float32(0.4), np.float32(1.525), np.float32(-0.121), np.float32(0.4), np.float32(1.473))
+8 (np.int64(37), np.int64(176), np.float32(0.4), np.float32(1.574), np.float32(-0.017), np.float32(0.399), np.float32(1.571)) (np.int64(55), np.int64(260), np.float32(0.4), np.float32(1.554), np.float32(-0.023), np.float32(0.4), np.float32(1.509))
+9 (np.int64(29), -1, np.float32(0.0), np.float32(0.086), np.float32(-0.265), np.float32(-0.001), np.float32(-0.265)) (np.int64(41), -1, np.float32(0.009), np.float32(0.099), np.float32(-0.002), np.float32(-0.0), np.float32(-0.0))
+10 (np.int64(33), np.int64(193), np.float32(0.387), np.float32(1.572), np.float32(-0.002), np.float32(0.38), np.float32(1.571)) (np.int64(50), np.int64(267), np.float32(0.389), np.float32(1.545), np.float32(-0.003), np.float32(0.389), np.float32(1.518))
+11 (np.int64(32), -1, np.float32(0.019), np.float32(0.78), np.float32(-0.002), np.float32(0.019), np.float32(0.779)) (np.int64(44), -1, np.float32(0.047), np.float32(1.109), np.float32(-0.003), np.float32(0.047), np.float32(1.109))
+12 (np.int64(35), np.int64(170), np.float32(0.401), np.float32(1.574), np.float32(-0.002), np.float32(0.401), np.float32(1.568)) (np.int64(52), -1, np.float32(0.045), np.float32(1.098), np.float32(-0.003), np.float32(0.045), np.float32(1.098))
+13 (np.int64(37), np.int64(171), np.float32(0.401), np.float32(1.574), np.float32(-0.002), np.float32(0.401), np.float32(1.531)) (np.int64(59), -1, np.float32(0.053), np.float32(1.134), np.float32(-0.003), np.float32(0.053), np.float32(1.134))
+14 (np.int64(38), np.int64(172), np.float32(0.401), np.float32(1.575), np.float32(-0.002), np.float32(0.401), np.float32(1.51)) (np.int64(58), -1, np.float32(0.036), np.float32(1.036), np.float32(-0.003), np.float32(0.036), np.float32(1.036))
+15 (np.int64(36), np.int64(170), np.float32(0.401), np.float32(1.575), np.float32(-0.002), np.float32(0.401), np.float32(1.57)) (np.int64(53), -1, np.float32(0.061), np.float32(1.161), np.float32(-0.003), np.float32(0.061), np.float32(1.161))
+16 (np.int64(34), np.int64(194), np.float32(0.386), np.float32(1.573), np.float32(-0.002), np.float32(0.382), np.float32(1.571)) (np.int64(54), np.int64(267), np.float32(0.4), np.float32(1.558), np.float32(-0.001), np.float32(0.393), np.float32(1.519))
+17 (np.int64(52), np.int64(200), np.float32(0.4), np.float32(1.574), np.float32(-0.147), np.float32(0.4), np.float32(1.57)) (np.int64(84), np.int64(308), np.float32(0.4), np.float32(1.515), np.float32(-0.209), np.float32(0.4), np.float32(1.468))
+18 (np.int64(32), np.int64(178), np.float32(0.397), np.float32(1.573), np.float32(-0.001), np.float32(0.394), np.float32(1.571)) (np.int64(52), np.int64(256), np.float32(0.399), np.float32(1.571), np.float32(-0.002), np.float32(0.387), np.float32(1.501))
+19 (np.int64(37), np.int64(185), np.float32(0.4), np.float32(1.573), np.float32(-0.013), np.float32(0.4), np.float32(1.571)) (np.int64(53), np.int64(260), np.float32(0.4), np.float32(1.561), np.float32(-0.03), np.float32(0.396), np.float32(1.497))
+
+```

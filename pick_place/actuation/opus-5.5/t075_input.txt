@@ -1,0 +1,14 @@
+OUTPUT of code run 74 of at most 150:
+```
+train recorded first-closure: {'good': 78, 'high': 6, 'offset': 4, 'none': 12}
+    good   n=78 success 0.87
+    high   n= 6 success 1.00
+    offset n= 4 success 0.00
+target recorded first-closure: {'good': 6, 'high': 12, 'offset': 1, 'none': 1}
+    good   n= 6 success 0.67
+    high   n=12 success 0.50
+    offset n= 1 success 0.00
+target per ep: [(0, 'good', 1), (1, 'offset', 0), (2, 'high', 0), (3, 'good', 1), (4, 'good', 1), (5, 'good', 0), (6, 'high', 1), (7, 'high', 1), (8, 'none', 1), (9, 'high', 0), (10, 'high', 0), (11, 'high', 1), (12, 'high', 1), (13, 'high', 0), (14, 'high', 1), (15, 'high', 1), (16, 'high', 0), (17, 'good', 1), (18, 'good', 0), (19, 'high', 0)]
+probe orig train plant: {'good': 77, 'high': 4, 'offset': 13, 'none': 6}  probe orig target plant: {'good': 3, 'high': 72, 'offset': 24, 'none': 1}
+
+```

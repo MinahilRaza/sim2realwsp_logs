@@ -1,0 +1,5 @@
+OUTPUT of code run 36 of at most 150:
+```
+edited vs intended: mean 0.00001 max 0.0064 per-dim max [0.001 0.006 0.001 0.001 0.001 0.002 0.001 0.    0.    0.    0.    0.    0.    0.    0.    0.   ]
+
+```

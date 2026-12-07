@@ -1,0 +1,5 @@
+OUTPUT of code run 100 of at most 150:
+```
+['W0', 'b0'] True True
+
+```

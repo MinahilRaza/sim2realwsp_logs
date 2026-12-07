@@ -1,0 +1,107 @@
+OUTPUT of code run 83 of at most 150:
+```
+===== planar_dq 693
+def planar_dq(qn, r, dz=-0.028):
+    J = jac6(qn[None], r)[0]                       # rows: x,y,z, wx,wy,wz
+    p, Rm = fk(qn[None], r); bp, _ = BASE[r]
+    rad = (p[0] - bp)[:2]; rad = rad/np.linalg.norm(rad)              # horizontal radial direction of arm plane
+    perp = np.array([-rad[1], rad[0], 0.0])                            # axis normal to arm plane (pitch axis)
+    rows = np.stack([np.r_[rad, 0, 0, 0, 0] @ np.eye(6), [0,0,1,0,0,0], np.r_[0,0,0, perp]])   # radial pos, z pos, pitch rot
+    Jr = rows @ J                                  # (3,7)
+    idx = [1, 3, 5]
+    sol = np.linalg.solve(Jr[:, idx], np.array([0.0, dz, 0.0]))
+    dq = np.zeros(7); dq[idx] = sol; return dq
+
+===== perceive_affine 49
+def perceive_affine(O, A, c): return O @ A.T + c
+
+===== affine_raw 600
+def affine_raw(dq, dz_robot=-0.028, dz_pot=-0.014):
+    A = np.eye(119); c = np.zeros(119)
+    for r in (0,1):
+        jp, jc, js, ep = cs[r]
+        jpi = np.arange(119)[jp]; jci = np.arange(119)[jc]; jsi = np.arange(119)[js]
+        for j in range(7):
+            d = dq[r][j]; cd, sd = np.cos(d), np.sin(d)
+            c[jpi[j]] += d
+            A[jci[j], jci[j]] = cd; A[jci[j], jsi[j]] = -sd
+            A[jsi[j], jsi[j]] = cd; A[jsi[j], jci[j]] = sd
+        c[np.arange(119)[ep][2]] += dz_robot
+        c[np.arange(119)[sl('handle%d_xpos'%r)][2]] += dz_robot
+    c[2] += dz_pot
+    return A, c
+
+===== fold_into_W0 237
+def fold_into_W0(W, A, c):
+    W = {k: v.copy() for k, v in W.items()}
+    M = (A * s_[None, :]) / s_[:, None]            # D^-1 A D
+    v = (A @ m_ + c - m_)/s_
+    W['b0'] = W['b0'] + W['W0'] @ v
+    W['W0'] = W['W0'] @ M
+    return W
+
+===== make_clearance_tf 670
+def make_clearance_tf(K=1.0, zc=0.03, oc=-0.025, vmax=0.03, need_open=True):
+    def f(O, a):
+        a = a.copy()
+        for r in (0,1):
+            R = potframe(O, r); g = O[:, sl('robot%d_gripper_qpos'%r)][:, 0]
+            act = (R[:, 0] < oc) & (R[:, 2] < zc + 0.02)
+            if need_open: act &= (g > 0.025)
+            vadd = np.clip(K*(zc - R[:, 2]), 0, vmax) * act      # commanded up offset (m per step)
+            q = O[:, cs[r][0]]; J = jac6(q, r)
+            dv6 = np.zeros((len(O), 6)); dv6[:, 2] = vadd
+            a[:, 8*r:8*r+7] = np.clip(a[:, 8*r:8*r+7] + np.einsum('nij,nj->ni', np.linalg.pinv(J), dv6)/0.05, -1, 1)
+        return a
+    return f
+
+===== make_gate_tf_pre 456
+def make_gate_tf_pre(k2=3.0, k4=0.5, zc=0.035, rho=0.135, ramp=0.01):
+    # operates on PRE-CLIP outputs, as a weight edit would
+    def gate(O, r):
+        e = O[:, cs[r][3]]; p = O[:, 0:3]; rh = np.linalg.norm((e-p)[:, :2], axis=1)
+        rel_up = -O[:, sl('gripper%d_to_handle%d'%(r,r))][:, 2]
+        g = O[:, sl('robot%d_gripper_qpos'%r)][:, 0]
+        return np.clip((zc - rel_up)/ramp + 0.5, 0, 1) * (rh < rho) * (g > 0.03)
+    return gate, k2, k4
+
+===== surrogate_pre 583
+def surrogate_pre(W, O0, T=61, gate_spec=None, perceive=None):
+    global policy_act
+    pa = policy_act
+    def new_pa(W_, O_):
+        Oin = perceive(O_) if perceive is not None else O_
+        x, pre0, h0, pre1, h1, out = policy_forward(W_, Oin); out = np.asarray(out).copy()
+        if gate_spec is not None:
+            gate, k2, k4 = gate_spec
+            for r in (0,1):
+                G = gate(O_, r); out[:, 8*r+1] -= k2*G; out[:, 8*r+3] -= k4*G
+        return np.clip(out, -1, 1)
+    policy_act = new_pa
+    try: return _surr_core(W, O0, T=T)
+    finally: policy_act = pa
+
+===== summarize4 391
+def summarize4(name, TR):
+    s = f"{name:26s}"; pb = np.ones(len(TR))
+    for r in (0,1):
+        p, w = wedge_prob(TR, r); pb *= (1-p)
+        cl, co, re, tz = clean_metric(TR, r)
+        s += f"| r{r} P(wedge) {p.mean():.3f} wall<2.5 {np.mean(w<0.025):.2f} zone {re.mean():.2f} @t{int(np.median(tz[tz>=0])) if (tz>=0).any() else -1} "
+    print(s + f"| P(no wedge both) {pb.mean():.3f}")
+
+===== wedge_prob 173
+def wedge_prob(TR, r):
+    f = traj_features(TR, r, T=TR.shape[1]); w = f['wall_minup']
+    p = np.where(np.isnan(w), 0.02, np.where(w < 0.025, 0.29, 0.09))
+    return p, w
+
+===== approach_metrics 310
+def approach_metrics(TR, r, thr=0.025):
+    R = np.stack([potframe(TR[:, t], r) for t in range(TR.shape[1])], 1)
+    below = R[:, :, 2] < thr; first = np.where(below.any(1), below.argmax(1), -1)
+    oc = np.array([R[e, first[e], 0] if first[e] >= 0 else np.nan for e in range(len(R))])
+    return oc, first, R
+
+
+```

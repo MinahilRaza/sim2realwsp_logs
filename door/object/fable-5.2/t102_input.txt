@@ -1,0 +1,14 @@
+OUTPUT of code run 101 of at most 150:
+```
+1; early pull 4.9 vs 8.0; late pull 7.7 both; hold 7-9 both (commands themselves 35-58 mm/step). Pull direction preserved (d_n 0.25 of -30).
+  own resting state (run 99): mismatch 0.02-0.10 both; V10 rests at -41.7/-43.9/-48.3 in turn vs -39.0/-37.3/-41.1.
+- Target recorded states (run 100): V10 commands inward along lever in 97-100% of near-handle states (-21..-34 mm/step, orig -17..+2), gripper open, lift, toward door = re-approach over the lever.
+- Training failures (run 94): 5 of 6 never turn handle; fingertip 17.2-19.7 mm BELOW lever centreline at crossing (successes all > -16.4, median -9.8), finger then stays beyond tip. Crossing clearance fine (4.6-11 mm).
+  6th failure (ep 11): hook overlap only 1.1 mm, loses handle at q=0.78 -> hook depth is the margin to protect.
+  Edit raises hand +5.1..5.4 mm (sd 1.5, min 2) at crossing -> 0 of 100 train start states below -17 threshold (run 95). Predicted crossing clearance to short tip: V10 1.5/2.5/7.0 (train 1.0/1.8/6.0).
+- Base cylinder (assumed r 25 mm, unverified) (runs 92-93): only the PALM corner comes near (fingers >=24 mm). V4: pull p05 -4.7 / median -0.2, hold p05 -2.3; V10 additionally turn p05 ~-0.1, min -4.7.
+  Box-corner model is conservative (real hand rounded); contact with a part on the handle axis cannot turn handle or move door. Decided to keep nominal 45 mm (kappa=1), not reduce.
+- Still open: nothing essential. Possible extra checks: far-field/initial transient for V10 (expected same as V4), final write-up.
+
+
+```

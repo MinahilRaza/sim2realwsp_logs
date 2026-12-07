@@ -1,0 +1,18 @@
+OUTPUT of code run 53 of at most 150:
+```
+mean dq t8-25 target [-0.12  -0.124 -0.115 -0.03   0.04   0.     0.004]  train [-0.134 -0.147 -0.139 -0.04   0.054 -0.016 -0.009]
+ratio target/train   [ 0.89  0.84  0.82  0.76  0.74 -0.   -0.4 ]
+mean action train [-0.83 -0.88 -1.   -0.3   0.5  -0.12  0.15]  target(delay-2 aligned) [-0.97 -1.   -1.   -0.31  0.55  0.04  0.25]
+
+critical frames (failing eps, h in [0.95,1.15] up to plateau+10): 311
+ g=1.00: mean clipped a j0..j6 [ 0.7   0.77  1.    1.   -0.41  0.59 -0.05]   frac j1==1: 0.29
+ g=1.40: mean clipped a j0..j6 [ 0.91  0.9   1.    1.   -0.57  0.78 -0.07]   frac j1==1: 0.63
+ g=1.75: mean clipped a j0..j6 [ 0.99  0.95  1.    1.   -0.71  0.85 -0.08]   frac j1==1: 0.81
+ g=2.20: mean clipped a j0..j6 [ 1.    0.97  1.    1.   -0.84  0.9  -0.11]   frac j1==1: 0.89
+ g=3.00: mean clipped a j0..j6 [ 1.    0.99  1.    1.   -0.94  0.93 -0.14]   frac j1==1: 0.95
+ successes (orig policy):   mean clipped a [ 0.78  0.97  0.91  0.95 -0.26  0.43  0.01] frac j1==1: 0.79
+g=1.4: mean |delta a| by phase: approach (d>0.05,h<.15): 0.088 (n=1102), at handle, h<.15: 0.093 (n=1381), handle turning/pulling: 0.102 (n=4557), door opened (hinge>0.1): 0.073 (n=2960)
+g=1.75: mean |delta a| by phase: approach (d>0.05,h<.15): 0.143 (n=1102), at handle, h<.15: 0.152 (n=1381), handle turning/pulling: 0.162 (n=4557), door opened (hinge>0.1): 0.113 (n=2960)
+g=2.2: mean |delta a| by phase: approach (d>0.05,h<.15): 0.195 (n=1102), at handle, h<.15: 0.210 (n=1381), handle turning/pulling: 0.212 (n=4557), door opened (hinge>0.1): 0.159 (n=2960)
+
+```

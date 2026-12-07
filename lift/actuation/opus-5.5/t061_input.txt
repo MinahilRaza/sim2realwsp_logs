@@ -1,0 +1,19 @@
+OUTPUT of code run 60 of at most 150:
+```
+corrected map diag [0.82  0.963 0.762 0.917 0.847 0.888 0.803]  max|diff vs earlier| 0.0067
+  pre: train: rho 0.979 osc - slow 0.979 a7lf 1.8254 | target: rho 0.985 osc (np.float64(0.907), np.float64(0.81)) slow 0.985 a7lf 2.6995
+  hold: train: rho 0.941 osc - slow 0.941 a7lf 4.4651 | target: rho 0.959 osc (np.float64(0.916), np.float64(1.8)) slow 0.959 a7lf 4.965
+TARGET
+            cos  norm_ratio  sat_old  sat_new  d_a7
+phase                                              
+approach  0.995       0.953    0.218    0.199   0.0
+hold      0.993       0.878    0.136    0.080   0.0
+reach     0.994       0.983    0.292    0.293   0.0
+TRAIN
+            cos  norm_ratio  sat_old  sat_new  d_a7
+phase                                              
+approach  0.994       0.922    0.113    0.097   0.0
+hold      0.993       0.869    0.058    0.024   0.0
+reach     0.995       0.992    0.263    0.273   0.0
+
+```

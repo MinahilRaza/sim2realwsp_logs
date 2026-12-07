@@ -1,0 +1,16 @@
+OUTPUT of code run 37 of at most 150:
+```
+edited network on emulated slow-arm states vs original network on true training states: max |diff| = 5.092150321406308e-07
+approach close-command share per episode (n=100 training rollouts):
+   original network, true training states      : mean 0.178  median 0.129  90th pct 0.410
+   original network, emulated slow-arm states  : mean 0.617  median 0.625  90th pct 0.842   episodes with higher share than true: 1.00
+   edited network, emulated slow-arm states    : mean 0.178  (identical to the first row by construction)
+mid-approach (step 15 on): median a7 true -0.66 -> emulated slow arm +0.10; close share 0.221 -> 0.559; mean shift +0.65
+mean a7 shift (emulated - true) in mid-approach by carton start region:
+   x<0.10,y<-0.25     episodes  20  shift +0.61  close share 0.32 -> 0.62
+   x<0.10,y>=-0.25    episodes  31  shift +1.08  close share 0.27 -> 0.74
+   x>=0.10,y<-0.25    episodes  25  shift +0.50  close share 0.17 -> 0.42
+   x>=0.10,y>=-0.25   episodes  24  shift +0.66  close share 0.18 -> 0.60
+target (recorded) mid-approach for comparison: close share 0.304
+
+```

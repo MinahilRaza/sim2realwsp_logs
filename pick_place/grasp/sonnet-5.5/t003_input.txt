@@ -1,0 +1,38 @@
+OUTPUT of code run 2 of at most 150:
+```
+milk_to_eef_pos step0 max diff 0.0
+milk_to_eef_quat step0 max diff 0.0
+milk_pos step0 max diff 0.0
+milk_quat step0 max diff 0.0
+joint_pos step0 max diff 0.0
+joint_pos_cos step0 max diff 0.0
+joint_pos_sin step0 max diff 0.0
+joint_vel step0 max diff 0.0
+joint_acc step0 max diff 0.0
+eef_pos step0 max diff 0.0
+eef_quat step0 max diff 0.0
+eef_quat_site step0 max diff 0.0
+gripper_qpos step0 max diff 0.0
+gripper_qvel step0 max diff 0.0
+0 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0157), ('gripper_qvel', np.int64(63), 0.0156), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+1 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0157), ('gripper_qvel', np.int64(63), 0.0157), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+2 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0158), ('gripper_qvel', np.int64(63), 0.0155), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+3 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(63), 0.0157), ('gripper_qvel', np.int64(62), 0.0156), ('gripper_qpos', np.int64(61), 0.0007), ('gripper_qpos', np.int64(60), 0.0007)]
+4 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0157), ('gripper_qvel', np.int64(63), 0.0156), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+5 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0159), ('gripper_qvel', np.int64(63), 0.0155), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+6 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0157), ('gripper_qvel', np.int64(63), 0.0156), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+7 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0158), ('gripper_qvel', np.int64(63), 0.0155), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+8 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0158), ('gripper_qvel', np.int64(63), 0.0155), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+9 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0158), ('gripper_qvel', np.int64(63), 0.0156), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+10 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0157), ('gripper_qvel', np.int64(63), 0.0157), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+11 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(63), 0.0157), ('gripper_qvel', np.int64(62), 0.0157), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+12 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0159), ('gripper_qvel', np.int64(63), 0.0155), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+13 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0158), ('gripper_qvel', np.int64(63), 0.0155), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+14 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0157), ('gripper_qvel', np.int64(63), 0.0156), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+15 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0158), ('gripper_qvel', np.int64(63), 0.0156), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+17 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0157), ('gripper_qvel', np.int64(63), 0.0156), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+18 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0157), ('gripper_qvel', np.int64(63), 0.0156), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+21 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0157), ('gripper_qvel', np.int64(63), 0.0156), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+22 first obs diff step 1 first act diff 1 [('gripper_qvel', np.int64(62), 0.0157), ('gripper_qvel', np.int64(63), 0.0156), ('gripper_qpos', np.int64(60), 0.0007), ('gripper_qpos', np.int64(61), 0.0007)]
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 55 of at most 150:
+```
+a7 in [-1.00,-0.50): n=  3214  mean dwidth (mid-range) +0.0048  (n mid 707)
+a7 in [-0.50,-0.10): n=  1849  mean dwidth (mid-range) +0.0010  (n mid 353)
+a7 in [-0.10, 0.00): n=   483  mean dwidth (mid-range) +0.0003  (n mid 222)
+a7 in [ 0.00, 0.10): n=   652  mean dwidth (mid-range) -0.0003  (n mid 429)
+a7 in [ 0.10, 0.50): n=  6836  mean dwidth (mid-range) -0.0001  (n mid 5977)
+a7 in [ 0.50, 1.01): n= 36866  mean dwidth (mid-range) -0.0001  (n mid 36552)
+target grip0 flips 107: |orig a| q50 0.036 q90 0.084 max 0.168 | mean change (all) -0.0004, while grasped -0.0047, flips to open while grasped 11 / to close 8
+target grip1 flips 184: |orig a| q50 0.026 q90 0.084 max 0.158 | mean change (all) +0.0042, while grasped +0.0036, flips to open while grasped 30 / to close 36
+train  grip0 flips 323: |orig a| q50 0.038 q90 0.092 max 0.158 | mean change (all) +0.0075, while grasped +0.0066, flips to open while grasped 51 / to close 36
+train  grip1 flips 685: |orig a| q50 0.023 q90 0.065 max 0.144 | mean change (all) -0.0004, while grasped -0.0020, flips to open while grasped 93 / to close 389
+
+```

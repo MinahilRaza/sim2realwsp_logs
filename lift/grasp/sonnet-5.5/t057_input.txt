@@ -1,0 +1,14 @@
+OUTPUT of code run 56 of at most 150:
+```
+window n 1500
+sd gz(m) 0.049438660097951996 gx 0.041400379449668 gy 0.008409228139987807
+dgz=-0.010 m  mean da7=-0.036  mean|da arm|=0.007  signed da arm= [ 0.006  0.008  0.    -0.001  0.004 -0.011  0.007]
+dgz=-0.005 m  mean da7=-0.018  mean|da arm|=0.004  signed da arm= [ 0.003  0.004  0.    -0.     0.002 -0.006  0.004]
+dgz=+0.005 m  mean da7=+0.018  mean|da arm|=0.004  signed da arm= [-0.003 -0.004 -0.     0.    -0.002  0.006 -0.004]
+dgz=+0.010 m  mean da7=+0.037  mean|da arm|=0.007  signed da arm= [-0.006 -0.008 -0.001  0.001 -0.004  0.012 -0.007]
+a7 by gz bin (window): [(-6, -0.31, 0.19, 230), (-3, -0.2, 0.29, 315), (-2, -0.08, 0.39, 188), (-1.5, 0.03, 0.45, 177), (-1, 0.13, 0.48, 171), (-0.5, 0.28, 0.51, 156), (0, 0.41, 0.47, 133), (0.5, 0.63, 0.42, 125)]
+top a7-sensitive inputs (per +1sigma): [('cube_pos[0]', 0.28), ('joint_acc[3]', 0.277), ('joint_vel[2]', 0.229), ('joint_acc[2]', 0.2), ('eef_quat[0]', 0.188), ('gripper_to_cube_pos[2]', 0.181), ('cube_pos[2]', 0.173), ('cube_quat[0]', 0.158), ('joint_vel[5]', 0.151), ('joint_pos_cos[3]', 0.147), ('gripper_to_cube_pos[1]', 0.139), ('gripper_to_cube_pos[0]', 0.135)]
+frac of a7 weight mass in top 20 h1 units 0.218  median ratio a7/arm weight 0.263
+b2 [-0.022  0.095 -0.012  0.043  0.01   0.058 -0.032 -0.035]
+
+```

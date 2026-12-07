@@ -1,0 +1,16 @@
+OUTPUT of code run 62 of at most 150:
+```
+corr(a7 pre-activation, tau): -0.078  corr(a7, vz): -0.011
+top units vs tau: [(241, -0.477), (205, 0.461), (17, -0.451), (21, -0.451), (77, 0.446), (186, -0.445), (7, 0.441), (10, 0.44)]
+top units vs vz : [(140, 0.815), (89, 0.801), (117, 0.77), (24, 0.764), (199, -0.76), (172, -0.76), (152, 0.751), (241, -0.745)]
+unit 241: hover(tau 8-25) -0.68  fast-desc(tau 1-7) +0.67  normal-eps tau 8-20 +0.68  hold +0.08  closed-nothing -0.81
+unit 205: hover(tau 8-25) +0.79  fast-desc(tau 1-7) -0.45  normal-eps tau 8-20 -0.63  hold -0.37  closed-nothing +0.80
+unit  17: hover(tau 8-25) -0.75  fast-desc(tau 1-7) +0.50  normal-eps tau 8-20 +0.75  hold -0.93  closed-nothing -0.82
+unit  21: hover(tau 8-25) -0.58  fast-desc(tau 1-7) +0.67  normal-eps tau 8-20 +0.02  hold -0.46  closed-nothing +0.58
+unit  77: hover(tau 8-25) +0.65  fast-desc(tau 1-7) -0.60  normal-eps tau 8-20 -0.48  hold -0.21  closed-nothing +0.71
+unit 140: hover(tau 8-25) +0.04  fast-desc(tau 1-7) -0.69  normal-eps tau 8-20 -0.82  hold +0.47  closed-nothing -0.21
+unit  89: hover(tau 8-25) -0.32  fast-desc(tau 1-7) -0.81  normal-eps tau 8-20 -0.87  hold -0.57  closed-nothing +0.09
+unit 117: hover(tau 8-25) +0.36  fast-desc(tau 1-7) -0.62  normal-eps tau 8-20 -0.73  hold -0.01  closed-nothing +0.64
+mean vz mm/step: hover -1.36  fast -2.98  normal far -2.52
+
+```

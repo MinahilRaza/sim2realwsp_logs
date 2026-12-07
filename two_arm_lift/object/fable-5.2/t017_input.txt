@@ -1,0 +1,24 @@
+OUTPUT of code run 16 of at most 150:
+```
+gripper qpos at t=0,1,2,3,5,8 (train mean) r0: [np.float32(0.0208), np.float32(0.021), np.float32(0.0223), np.float32(0.0248), np.float32(0.0313), np.float32(0.0374)]  qvel: [np.float32(0.0), np.float32(0.0036), np.float32(0.0276), np.float32(0.045), np.float32(0.061), np.float32(0.0191)]
+gripper cmd r0 t=0..5: [-0.14 -0.72 -0.85 -0.91 -0.96 -0.98]  r1: [-0.99 -0.92 -0.92 -0.98 -0.99 -0.99]
+
+teacher-forced action error (rms over joints/episodes, in action units) by substitution; rec = TRAIN
+ t= 1  rec/rec: 0.001 | pred/rec: 0.017 | zero/rec: 0.198 | rec/frozen: 0.158 | rec/qvel0: 0.157  | pot moved since t=0 (max mm): 0.14
+ t= 3  rec/rec: 0.028 | pred/rec: 0.034 | zero/rec: 0.148 | rec/frozen: 0.375 | rec/qvel0: 0.373  | pot moved since t=0 (max mm): 0.07
+ t= 6  rec/rec: 0.001 | pred/rec: 0.016 | zero/rec: 0.069 | rec/frozen: 0.374 | rec/qvel0: 0.350  | pot moved since t=0 (max mm): 0.05
+ t=10  rec/rec: 0.037 | pred/rec: 0.041 | zero/rec: 0.101 | rec/frozen: 0.232 | rec/qvel0: 0.070  | pot moved since t=0 (max mm): 0.04
+ t=15  rec/rec: 0.023 | pred/rec: 0.032 | zero/rec: 0.111 | rec/frozen: 0.280 | rec/qvel0: 0.026  | pot moved since t=0 (max mm): 0.04
+ t=20  rec/rec: 0.019 | pred/rec: 0.076 | zero/rec: 0.201 | rec/frozen: 0.312 | rec/qvel0: 0.049  | pot moved since t=0 (max mm): 27.71
+robot0 t=0: one-step q err rms 0.00009 rad, v err rms 0.0032; acc rec rms 0.966
+robot0 t=5: one-step q err rms 0.00014 rad, v err rms 0.0046; acc rec rms 0.219
+robot0 t=10: one-step q err rms 0.00017 rad, v err rms 0.0058; acc rec rms 0.218
+robot0 t=15: one-step q err rms 0.00016 rad, v err rms 0.0052; acc rec rms 0.283
+robot0 t=20: one-step q err rms 0.00023 rad, v err rms 0.0082; acc rec rms 0.477
+robot1 t=0: one-step q err rms 0.00017 rad, v err rms 0.0058; acc rec rms 0.878
+robot1 t=5: one-step q err rms 0.00013 rad, v err rms 0.0043; acc rec rms 0.247
+robot1 t=10: one-step q err rms 0.00013 rad, v err rms 0.0042; acc rec rms 0.271
+robot1 t=15: one-step q err rms 0.00010 rad, v err rms 0.0035; acc rec rms 0.344
+robot1 t=20: one-step q err rms 0.00024 rad, v err rms 0.0090; acc rec rms 0.578
+
+```

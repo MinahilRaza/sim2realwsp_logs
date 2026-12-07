@@ -1,0 +1,21 @@
+OUTPUT of code run 79 of at most 150:
+```
+[0.004 0.329] 0.0024754045340613013
+ep3 sim vs real f1, t=30..57:
+[[30.     0.     0.001 -0.06 ]
+ [33.     0.002  0.002 -0.16 ]
+ [36.     0.005  0.005 -0.54 ]
+ [39.     0.011  0.011 -1.   ]
+ [42.     0.018  0.018  0.11 ]
+ [45.     0.023  0.023 -0.17 ]
+ [48.     0.029  0.027  0.21 ]
+ [51.     0.032  0.031  0.33 ]
+ [54.     0.033  0.033 -0.23 ]
+ [57.     0.034  0.034 -0.26 ]]
+bias 0.0: predicted f1 at contact mean 0.0307 p10 0.0234 min 0.0185
+bias 0.15: predicted f1 at contact mean 0.0200 p10 0.0101 min 0.0016
+bias 0.3: predicted f1 at contact mean 0.0094 p10 0.0027 min 0.0000
+bias 0.5: predicted f1 at contact mean 0.0045 p10 0.0011 min 0.0000
+actual f1 at contact mean 0.0302
+
+```

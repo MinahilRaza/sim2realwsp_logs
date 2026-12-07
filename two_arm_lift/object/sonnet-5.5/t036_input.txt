@@ -1,0 +1,12 @@
+OUTPUT of code run 35 of at most 150:
+```
+g2h-lat x1.5 | TARGET: cross step median 14; radial median r0 -4.4cm r1 -4.4cm; frac |inboard|<3cm r0 0.25 r1 0.33 both 0.14; no-cross frac 0.00
+g2h-lat x1.5 | TRAIN : cross step median 24; radial median r0 -1.0cm r1 -1.6cm; frac |inboard|<3cm r0 0.83 r1 0.67 both 0.55; no-cross frac 0.00
+g2h-lat x2 | TARGET: cross step median 14; radial median r0 -3.9cm r1 -4.0cm; frac |inboard|<3cm r0 0.37 r1 0.34 both 0.16; no-cross frac 0.00
+g2h-lat x2 | TRAIN : cross step median 24; radial median r0 -0.8cm r1 -1.1cm; frac |inboard|<3cm r0 0.89 r1 0.73 both 0.64; no-cross frac 0.00
+g2h-lat x3 | TARGET: cross step median 14; radial median r0 -3.2cm r1 -3.1cm; frac |inboard|<3cm r0 0.44 r1 0.47 both 0.21; no-cross frac 0.00
+g2h-lat x3 | TRAIN : cross step median 23; radial median r0 -0.5cm r1 -0.6cm; frac |inboard|<3cm r0 0.93 r1 0.82 both 0.76; no-cross frac 0.00
+g2h-lat x4 | TARGET: cross step median 14; radial median r0 -2.9cm r1 -2.7cm; frac |inboard|<3cm r0 0.52 r1 0.57 both 0.26; no-cross frac 0.00
+g2h-lat x4 | TRAIN : cross step median 24; radial median r0 -0.3cm r1 -0.5cm; frac |inboard|<3cm r0 0.98 r1 0.85 both 0.83; no-cross frac 0.00
+
+```

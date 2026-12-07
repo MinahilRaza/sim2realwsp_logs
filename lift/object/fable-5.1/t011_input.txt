@@ -1,0 +1,28 @@
+OUTPUT of code run 10 of at most 150:
+```
+norm sd of cube z, dz, eef z, gripper_qpos: 0.0275 0.0494 0.0494 [0.0083 0.0083]
+baseline vz: target 0.00043 train 0.00009
+--- target hover counterfactuals ---
+gripper_qpos -> train hold (+-0.0205)         vz=0.00077  (delta +0.00034)
+gripper_qvel -> 0                             vz=0.00044  (delta +0.00001)
+cube z -0.005                                 vz=0.00046  (delta +0.00002)
+eef z -0.005                                  vz=0.00052  (delta +0.00008)
+g2c z -0.005                                  vz=0.00039  (delta -0.00004)
+cube z & eef z -0.005                         vz=0.00054  (delta +0.00011)
+cube z -0.010                                 vz=0.00048  (delta +0.00004)
+eef z -0.010                                  vz=0.00060  (delta +0.00017)
+g2c z -0.010                                  vz=0.00035  (delta -0.00008)
+cube z & eef z -0.010                         vz=0.00064  (delta +0.00021)
+cube z -0.020                                 vz=0.00050  (delta +0.00006)
+eef z -0.020                                  vz=0.00076  (delta +0.00033)
+g2c z -0.020                                  vz=0.00026  (delta -0.00017)
+cube z & eef z -0.020                         vz=0.00082  (delta +0.00039)
+--- train hover counterfactuals ---
+gripper_qpos -> target hold (+-0.025)         vz=-0.00000  (delta -0.00009)
+gripper_qpos -> target diag hold (+-0.035)    vz=-0.00033  (delta -0.00042)
+cube z -0.010                                 vz=0.00018  (delta +0.00009)
+eef z -0.010                                  vz=0.00025  (delta +0.00016)
+cube z +0.010                                 vz=-0.00001  (delta -0.00010)
+eef z +0.010                                  vz=-0.00007  (delta -0.00016)
+
+```

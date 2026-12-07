@@ -1,0 +1,56 @@
+OUTPUT of code run 82 of at most 150:
+```
+pool size 988 orig P(close) in pool region incl. closes: 0.36503856041131105
+
+== target ep10 t=60: pre7 orig 1.64 edited 0.88; dz=0.106 dxy=0.013
+  nearest train pool: pre7 edited mean -1.59 (orig -0.62)
+  swap rel_pos       : pre7 edited -> +0.80  (orig -> +1.58)
+  swap rel_quat      : pre7 edited -> +0.94  (orig -> +1.60)
+  swap milk_pos      : pre7 edited -> +0.92  (orig -> +1.64)
+  swap milk_quat     : pre7 edited -> +0.51  (orig -> +1.31)
+  swap joint_pos     : pre7 edited -> +0.90  (orig -> +1.65)
+  swap jp_cos        : pre7 edited -> +0.89  (orig -> +1.63)
+  swap jp_sin        : pre7 edited -> +0.91  (orig -> +1.65)
+  swap joint_vel     : pre7 edited -> -2.48  (orig -> -1.49)
+  swap joint_acc     : pre7 edited -> -0.23  (orig -> +1.01)
+  swap eef_pos       : pre7 edited -> +0.88  (orig -> +1.63)
+  swap eef_quat      : pre7 edited -> +0.92  (orig -> +1.66)
+  swap eef_quat_site : pre7 edited -> +0.92  (orig -> +1.66)
+  swap grip_qpos     : pre7 edited -> +1.18  (orig -> +1.82)
+  swap grip_qvel     : pre7 edited -> +0.49  (orig -> +1.74)
+
+== target ep15 t=55: pre7 orig 1.17 edited 0.30; dz=0.122 dxy=0.014
+  nearest train pool: pre7 edited mean -1.65 (orig -0.66)
+  swap rel_pos       : pre7 edited -> +0.34  (orig -> +1.16)
+  swap rel_quat      : pre7 edited -> +0.34  (orig -> +1.21)
+  swap milk_pos      : pre7 edited -> +0.40  (orig -> +1.27)
+  swap milk_quat     : pre7 edited -> +0.19  (orig -> +1.03)
+  swap joint_pos     : pre7 edited -> +0.33  (orig -> +1.23)
+  swap jp_cos        : pre7 edited -> +0.37  (orig -> +1.21)
+  swap jp_sin        : pre7 edited -> +0.31  (orig -> +1.23)
+  swap joint_vel     : pre7 edited -> -1.88  (orig -> -0.79)
+  swap joint_acc     : pre7 edited -> -0.07  (orig -> +0.70)
+  swap eef_pos       : pre7 edited -> +0.30  (orig -> +1.18)
+  swap eef_quat      : pre7 edited -> +0.38  (orig -> +1.25)
+  swap eef_quat_site : pre7 edited -> +0.32  (orig -> +1.19)
+  swap grip_qpos     : pre7 edited -> +0.71  (orig -> +1.53)
+  swap grip_qvel     : pre7 edited -> -0.51  (orig -> +0.91)
+
+== target ep2 t=48: pre7 orig 2.07 edited 0.87; dz=0.089 dxy=0.028
+  nearest train pool: pre7 edited mean -1.46 (orig -0.74)
+  swap rel_pos       : pre7 edited -> +0.89  (orig -> +1.91)
+  swap rel_quat      : pre7 edited -> +0.67  (orig -> +1.93)
+  swap milk_pos      : pre7 edited -> +0.75  (orig -> +1.94)
+  swap milk_quat     : pre7 edited -> +1.05  (orig -> +2.15)
+  swap joint_pos     : pre7 edited -> +0.84  (orig -> +2.05)
+  swap jp_cos        : pre7 edited -> +0.83  (orig -> +2.05)
+  swap jp_sin        : pre7 edited -> +0.89  (orig -> +2.11)
+  swap joint_vel     : pre7 edited -> -2.20  (orig -> -0.98)
+  swap joint_acc     : pre7 edited -> -0.50  (orig -> +0.20)
+  swap eef_pos       : pre7 edited -> +0.84  (orig -> +2.03)
+  swap eef_quat      : pre7 edited -> +0.78  (orig -> +2.00)
+  swap eef_quat_site : pre7 edited -> +0.79  (orig -> +2.04)
+  swap grip_qpos     : pre7 edited -> +1.97  (orig -> +2.70)
+  swap grip_qvel     : pre7 edited -> +0.49  (orig -> +1.78)
+
+```

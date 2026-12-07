@@ -1,0 +1,36 @@
+OUTPUT of code run 1 of at most 150:
+```
+['env', 'seed', 'success', 'episode_return', 'obs', 'actions', 'rewards', 'is_success', 'obs_fields', 'phases', 'phase_names', 'phase_first_step']
+{'env': (), 'seed': (100,), 'success': (100,), 'episode_return': (100,), 'obs': (100, 500, 119), 'actions': (100, 500, 16), 'rewards': (100, 500), 'is_success': (100, 500), 'obs_fields': (26,), 'phases': (100, 500, 6), 'phase_names': (6,), 'phase_first_step': (100, 6)}
+{'env': (), 'seed': (20,), 'success': (20,), 'episode_return': (20,), 'obs': (20, 500, 119), 'actions': (20, 500, 16), 'rewards': (20, 500), 'is_success': (20, 500), 'obs_fields': (26,), 'phases': (20, 500, 6), 'phase_names': (6,), 'phase_first_step': (20, 6)}
+[np.str_('reach0'), np.str_('reach1'), np.str_('grasp0'), np.str_('grasp1'), np.str_('lift'), np.str_('success')]
+                 file  episode  seed    label  ... grasp0 grasp1 lift success
+0  train_rollouts.npz        0     0  success  ...     47     36   60     117
+1  train_rollouts.npz        1     1  success  ...     70     37   81     136
+2  train_rollouts.npz        2     2  success  ...     34     42   50      91
+
+[3 rows x 11 columns]
+    seed  tg_succ  tr_succ  tg_ret  tr_ret                      tg_first                     tr_first
+0      0    False     True    37.9   432.3      [12, -1, -1, -1, -1, -1]    [19, -1, 47, 36, 60, 117]
+1      1    False     True   101.3   411.6      [56, -1, -1, 47, 45, -1]    [31, -1, 70, 37, 81, 136]
+2      2     True     True   314.6   430.2    [67, -1, 80, 31, 165, 275]     [-1, 40, 34, 42, 50, 91]
+3      3    False     True    47.2   452.2      [-1, 20, -1, -1, -1, -1]     [19, 24, 41, 43, 48, 71]
+4      4    False     True    75.6   414.3    [210, -1, -1, 269, -1, -1]    [42, -1, 69, 46, 83, 135]
+5      5    False     True    91.2   404.0     [20, 15, -1, 31, 409, -1]  [24, 21, 110, 40, 118, 141]
+6      6     True     True   386.8   424.3     [24, -1, 49, 27, 69, 149]    [21, -1, 51, 40, 71, 128]
+7      7    False     True    37.3   446.3      [12, -1, -1, -1, -1, -1]     [15, 21, 49, 50, 46, 70]
+8      8    False     True   116.8   447.6      [-1, 25, -1, 32, -1, -1]     [37, 21, 33, 50, 46, 77]
+9      9    False     True    36.9   444.3      [-1, -1, -1, -1, -1, -1]     [18, 21, 40, 41, 47, 71]
+10    10    False     True    45.3   444.4      [-1, 22, -1, -1, -1, -1]     [21, 25, 41, 41, 49, 70]
+11    11    False    False   372.5   322.6     [-1, 42, 31, 45, 54, 135]     [20, 35, 34, 41, 45, 82]
+12    13     True     True   447.8   446.7      [17, 21, 47, 46, 51, 77]     [21, 27, 45, 52, 51, 73]
+13    17     True     True   428.9   447.0     [-1, -1, 28, 27, 38, 103]     [22, 25, 32, 47, 45, 82]
+14    19     True     True   445.8   447.9      [17, 16, 51, 30, 59, 82]     [20, 23, 43, 47, 53, 74]
+15    21     True     True   240.8   442.8   [65, 265, 80, 32, 255, 431]     [-1, 36, 33, 40, 48, 88]
+16    22     True     True   371.5   424.7     [2, -1, 374, 48, 87, 165]     [8, 37, 55, 34, 66, 132]
+17    26     True     True   389.8   410.0    [23, -1, 378, 31, 60, 142]    [20, 34, 58, 33, 70, 154]
+18    30     True    False   274.8   336.9  [87, -1, 148, 151, 172, 269]    [28, -1, 52, 40, 63, 124]
+19    36     True    False   447.5   248.0      [-1, 23, 27, 32, 42, 86]    [273, 30, 36, 40, 47, 84]
+train success 0.85 mean return 398.63073896577066
+
+```

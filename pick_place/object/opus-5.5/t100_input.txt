@@ -1,0 +1,25 @@
+OUTPUT of code run 99 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-99>", line 13, in <module>
+    print('TARGET:', vz_by_depth(tg)); print('TRAIN :', vz_by_depth(tr))
+                     ~~~~~~~~~~~^^^^
+  File "<cell-99>", line 9, in vz_by_depth
+    vo = cmd_disp(o[m], policy_act(W_orig,o[m]))[:,2]; ve = cmd_disp(o[m], policy_act(W_sel,o[m]))[:,2]
+         ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell-10>", line 5, in cmd_disp
+    q=obs[...,14:21]; return fk_batch(q+0.05*np.clip(act[...,:7],-1,1)) - fk_batch(q)
+                             ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell-10>", line 3, in fk_batch
+    def fk_batch(Q): return np.array([fk_eef(q) for q in Q])
+                                      ~~~~~~^^^
+  File "<cell-10>", line 2, in fk_eef
+    T=fk_flange(q); return T[:3,3]+sol[:3]+T[:3,2]*sol[3]
+                                   ~~~^^^^
+KeyError: slice(None, 3, None)
+
+```

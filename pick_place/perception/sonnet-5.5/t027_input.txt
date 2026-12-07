@@ -1,0 +1,14 @@
+OUTPUT of code run 26 of at most 150:
+```
+W0 changed; max |d| 0.1656 changed columns [52 53 54 55]
+b0 changed; max |d| 0.531 changed columns vector
+W1 unchanged
+b1 unchanged
+W2 unchanged
+b2 unchanged
+W0 eef_quat columns [52, 53, 54, 55]
+best_1 identical: True
+mean signed action shift from noise, pre-grasp [-0.006  -0.0001 -0.0096 -0.0009  0.0023 -0.0018 -0.      0.004 ]  near [-0.0023  0.     -0.0064 -0.0014  0.0013 -0.0043 -0.0002  0.0035]
+notes updated
+
+```

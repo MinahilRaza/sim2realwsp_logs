@@ -1,0 +1,9 @@
+OUTPUT of code run 53 of at most 150:
+```
+overridden states 2291 intended dz mm: recorded [-30.5  -4.6   8.8]  fingers-open [-19.8  -3.6  38. ]  frac descending 0.717
+surviving train closes: episodes (array([21, 43]), array([197, 149]))
+carton y pct [0.08  0.086 0.2  ] mz pct [0.869 0.88  0.886] s pct [0.053 0.119 0.142] steps [103. 326. 498.]
+L0 importance: 88 0.0761 222 0.0628 median 0.1039 lowest [(137, 0.0603), (229, 0.061), (109, 0.0624), (222, 0.0628), (29, 0.0649), (201, 0.0656), (165, 0.0684), (75, 0.0689)]
+L1 importance: 82 0.074 median 0.1486 lowest [(225, 0.0448), (72, 0.048), (228, 0.0488), (190, 0.0492), (243, 0.0536), (18, 0.0558), (220, 0.0583), (184, 0.0595)]
+
+```

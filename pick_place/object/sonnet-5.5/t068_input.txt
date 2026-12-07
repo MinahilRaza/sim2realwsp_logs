@@ -1,0 +1,10 @@
+OUTPUT of code run 67 of at most 150:
+```
+tr G2: closes within probe 1.00; close s pct10/50/90 [-0.03  -0.025 -0.022]; frac closing in gable zone (s>-0.02) 0.00
+tr WB: closes within probe 0.47; close s pct10/50/90 [-0.058 -0.027 -0.022]; frac closing in gable zone (s>-0.02) 0.04
+tr original onset s pct10/50/90 [-0.03  -0.023  0.001]; frac in gable zone 0.44
+tg G2: closes within probe 0.95; close s pct10/50/90 [-0.031 -0.024 -0.022]; frac closing in gable zone (s>-0.02) 0.00
+tg WB: closes within probe 0.30; close s pct10/50/90 [-0.03  -0.017  0.021]; frac closing in gable zone (s>-0.02) 0.15
+tg original onset s pct10/50/90 [-0.031  0.007  0.041]; frac in gable zone 0.70
+
+```

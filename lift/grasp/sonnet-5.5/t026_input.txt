@@ -1,0 +1,20 @@
+OUTPUT of code run 25 of at most 150:
+```
+91 14
+       chat    amp  acc_sd  zdrift  xdrift  gapdrift  drop_after
+mean  0.941  0.477   0.728  -0.474  -0.312    -2.858       0.066
+std   0.071  0.030   0.049   0.322   1.613     3.129       0.250
+min   0.840  0.393   0.619  -1.300  -5.765   -14.130       0.000
+50%   0.932  0.472   0.718  -0.453   0.009    -1.821       0.000
+max   1.233  0.564   0.888   0.247   6.134     0.091       1.000
+corr (train) chat vs zdrift 0.05, vs |xdrift| -0.08, vs gapdrift 0.11, vs drop -0.05
+corr acc_sd vs zdrift 0.10 ; amp vs zdrift 0.11
+         chat  zdrift  xdrift  gapdrift  drop_after
+chat_q                                             
+0       0.876  -0.450  -0.036    -2.805       0.043
+1       0.912  -0.483  -0.540    -3.170       0.130
+2       0.947  -0.508  -0.350    -3.351       0.045
+3       1.030  -0.456  -0.323    -2.129       0.043
+target: chat mean 0.957 zdrift -0.849 drop_after 0.00  train: 0.941 -0.474 0.07
+
+```

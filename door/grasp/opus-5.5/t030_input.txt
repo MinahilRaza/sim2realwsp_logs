@@ -1,0 +1,12 @@
+OUTPUT of code run 29 of at most 150:
+```
+R2 turn [np.float32(0.987), np.float32(0.974), np.float32(0.86)]  pull [np.float32(0.992), np.float32(0.998), np.float32(0.987)]
+turn dir [ 0.6   0.07 -0.8 ]  pull dir [ 0.22  0.97 -0.11]
+alpha 0.0 train {'turn': (np.float64(16.76), np.float64(0.022), np.float64(0.49)), 'pull': (np.float64(51.74), np.float64(0.053), np.float64(0.631)), 'hold': (np.float64(39.23), np.float64(0.551), np.float64(0.996))}
+alpha 0.0 target {'turn': (np.float64(13.87), np.float64(-0.087), np.float64(0.409)), 'pull': (np.float64(44.7), np.float64(0.169), np.float64(0.694)), 'hold': (np.float64(33.72), np.float64(0.358), np.float64(0.997))}
+alpha 0.5 train {'turn': (np.float64(16.17), np.float64(0.144), np.float64(0.582)), 'pull': (np.float64(54.26), np.float64(0.213), np.float64(0.8)), 'hold': (np.float64(43.41), np.float64(0.725), np.float64(0.999))}
+alpha 0.5 target {'turn': (np.float64(13.36), np.float64(0.024), np.float64(0.49)), 'pull': (np.float64(51.29), np.float64(0.442), np.float64(0.903)), 'hold': (np.float64(44.93), np.float64(0.701), np.float64(1.0))}
+alpha 1.0 train {'turn': (np.float64(15.76), np.float64(0.261), np.float64(0.66)), 'pull': (np.float64(55.95), np.float64(0.362), np.float64(0.885)), 'hold': (np.float64(46.52), np.float64(0.86), np.float64(1.0))}
+alpha 1.0 target {'turn': (np.float64(13.0), np.float64(0.128), np.float64(0.562)), 'pull': (np.float64(55.03), np.float64(0.608), np.float64(0.948)), 'hold': (np.float64(53.81), np.float64(0.926), np.float64(1.0))}
+
+```

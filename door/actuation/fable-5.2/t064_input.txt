@@ -1,0 +1,35 @@
+OUTPUT of code run 63 of at most 150:
+```
+episode 1 (least rotated door): opening, target | train.  hinge, handle, q1, pre-clip a0 a1 a2 a3 a5
+ t200 | TGT hg 0.047 hd 1.11 q1 0.574 a [0.76 1.26 0.98 0.87 0.22] | TRN hg 0.233 hd 1.57 q1 0.723 a [ 0.26 -0.24  1.09  1.15  0.38]
+ t220 | TGT hg 0.088 hd 1.32 q1 0.651 a [0.71 1.   0.91 0.9  0.24] | TRN hg 0.290 hd 1.57 q1 0.687 a [ 0.09 -0.13  0.9   0.83  0.19]
+ t240 | TGT hg 0.127 hd 1.47 q1 0.720 a [0.66 0.75 1.24 1.25 0.13] | TRN hg 0.322 hd 1.57 q1 0.665 a [ 0.01 -0.13  0.8   0.79  0.21]
+ t260 | TGT hg 0.168 hd 1.54 q1 0.760 a [0.53 0.32 1.57 1.4  0.2 ] | TRN hg 0.340 hd 1.57 q1 0.649 a [-0.   -0.11  0.73  0.79  0.2 ]
+ t280 | TGT hg 0.211 hd 1.55 q1 0.767 a [0.34 0.06 1.46 1.14 0.1 ] | TRN hg 0.350 hd 1.57 q1 0.639 a [-0.   -0.08  0.7   0.79  0.18]
+ t300 | TGT hg 0.242 hd 1.55 q1 0.760 a [ 0.15 -0.06  1.34  0.95  0.07] | TRN hg 0.356 hd 1.57 q1 0.631 a [ 0.   -0.07  0.68  0.78  0.15]
+ t320 | TGT hg 0.266 hd 1.55 q1 0.745 a [ 0.09 -0.11  1.22  0.95  0.04] | TRN hg 0.360 hd 1.57 q1 0.625 a [ 0.02 -0.05  0.66  0.77  0.13]
+ t340 | TGT hg 0.286 hd 1.55 q1 0.729 a [ 0.06 -0.1   1.13  0.95  0.01] | TRN hg 0.363 hd 1.57 q1 0.621 a [ 0.03 -0.04  0.65  0.77  0.11]
+ t360 | TGT hg 0.305 hd 1.55 q1 0.714 a [ 0.07 -0.03  1.11  1.05 -0.01] | TRN hg 0.365 hd 1.57 q1 0.617 a [ 0.04 -0.03  0.64  0.76  0.1 ]
+ t380 | TGT hg 0.321 hd 1.54 q1 0.701 a [ 0.05 -0.02  1.06  1.07 -0.02] | TRN hg 0.367 hd 1.57 q1 0.613 a [ 0.04 -0.02  0.63  0.75  0.09]
+ t400 | TGT hg 0.335 hd 1.54 q1 0.688 a [ 0.04 -0.02  1.02  1.08 -0.03] | TRN hg 0.369 hd 1.57 q1 0.610 a [ 0.05 -0.02  0.62  0.74  0.08]
+ t420 | TGT hg 0.347 hd 1.54 q1 0.677 a [ 0.03 -0.02  0.98  1.08 -0.03] | TRN hg 0.370 hd 1.57 q1 0.607 a [ 0.05 -0.02  0.61  0.74  0.07]
+ t440 | TGT hg 0.356 hd 1.54 q1 0.666 a [ 0.02 -0.01  0.96  1.08 -0.03] | TRN hg 0.372 hd 1.57 q1 0.605 a [ 0.06 -0.01  0.6   0.73  0.07]
+ t460 | TGT hg 0.363 hd 1.54 q1 0.658 a [ 0.02 -0.01  0.93  1.06 -0.03] | TRN hg 0.374 hd 1.57 q1 0.603 a [ 0.06 -0.01  0.6   0.73  0.06]
+ t480 | TGT hg 0.367 hd 1.54 q1 0.650 a [ 0.03 -0.    0.91  1.04 -0.04] | TRN hg 0.375 hd 1.57 q1 0.601 a [ 0.07 -0.01  0.59  0.72  0.06]
+ t499 | TGT hg 0.369 hd 1.54 q1 0.644 a [ 0.03  0.    0.9   1.02 -0.05] | TRN hg 0.377 hd 1.57 q1 0.599 a [ 0.07 -0.01  0.59  0.72  0.06]
+
+identified hinge response g (a0..a6): [ 0.44 -0.49  1.1   0.3   0.1   0.14 -0.11]
+opening phase (hinge 0.08-0.3), target successes: executed commands and predicted opening drive g.u per candidate
+  ep  0 (proxy 0.0585, n= 43): original a0 0.72 a1 +0.26 drive 1.61 | saved a0 0.95 a1 +0.35 drive 1.67 | E0 a0 0.72 a1 +0.36 drive 1.55 | E2 a0 0.72 a1 +0.42 drive 1.53 | E3 a0 0.72 a1 +0.44 drive 1.52 |
+  ep  1 (proxy 0.0507, n=142): original a0 0.35 a1 +0.24 drive 1.35 | saved a0 0.49 a1 +0.29 drive 1.42 | E0 a0 0.35 a1 +0.29 drive 1.34 | E2 a0 0.35 a1 +0.30 drive 1.33 | E3 a0 0.35 a1 +0.30 drive 1.33 |
+  ep  3 (proxy 0.0571, n= 53): original a0 0.71 a1 +0.31 drive 1.55 | saved a0 0.92 a1 +0.39 drive 1.63 | E0 a0 0.70 a1 +0.41 drive 1.50 | E2 a0 0.70 a1 +0.46 drive 1.48 | E3 a0 0.70 a1 +0.47 drive 1.47 |
+  ep  6 (proxy 0.0661, n= 34): original a0 0.70 a1 +0.01 drive 1.69 | saved a0 0.95 a1 -0.00 drive 1.80 | E0 a0 0.70 a1 -0.00 drive 1.69 | E2 a0 0.70 a1 -0.01 drive 1.69 | E3 a0 0.70 a1 -0.04 drive 1.71 |
+  ep  7 (proxy 0.0617, n= 34): original a0 0.72 a1 +0.06 drive 1.70 | saved a0 0.97 a1 +0.09 drive 1.80 | E0 a0 0.72 a1 +0.09 drive 1.68 | E2 a0 0.72 a1 +0.11 drive 1.67 | E3 a0 0.72 a1 +0.10 drive 1.68 |
+  ep  8 (proxy 0.0631, n= 38): original a0 0.72 a1 +0.23 drive 1.59 | saved a0 0.96 a1 +0.31 drive 1.66 | E0 a0 0.72 a1 +0.33 drive 1.54 | E2 a0 0.72 a1 +0.36 drive 1.53 | E3 a0 0.72 a1 +0.37 drive 1.52 |
+  ep 10 (proxy 0.0578, n= 58): original a0 0.64 a1 +0.31 drive 1.50 | saved a0 0.85 a1 +0.40 drive 1.57 | E0 a0 0.64 a1 +0.41 drive 1.46 | E2 a0 0.64 a1 +0.46 drive 1.43 | E3 a0 0.64 a1 +0.48 drive 1.42 |
+  ep 16 (proxy 0.0566, n= 67): original a0 0.64 a1 +0.34 drive 1.45 | saved a0 0.84 a1 +0.43 drive 1.55 | E0 a0 0.64 a1 +0.44 drive 1.42 | E2 a0 0.64 a1 +0.49 drive 1.39 | E3 a0 0.64 a1 +0.50 drive 1.39 |
+  ep 17 (proxy 0.0655, n= 35): original a0 0.73 a1 +0.18 drive 1.61 | saved a0 0.97 a1 +0.26 drive 1.68 | E0 a0 0.73 a1 +0.27 drive 1.57 | E2 a0 0.73 a1 +0.29 drive 1.56 | E3 a0 0.73 a1 +0.29 drive 1.56 |
+  ep 18 (proxy 0.0608, n= 43): original a0 0.73 a1 +0.28 drive 1.58 | saved a0 0.94 a1 +0.37 drive 1.64 | E0 a0 0.73 a1 +0.38 drive 1.52 | E2 a0 0.73 a1 +0.43 drive 1.50 | E3 a0 0.73 a1 +0.45 drive 1.49 |
+  ep 19 (proxy 0.0585, n= 44): original a0 0.75 a1 +0.24 drive 1.61 | saved a0 0.96 a1 +0.34 drive 1.68 | E0 a0 0.74 a1 +0.36 drive 1.55 | E2 a0 0.74 a1 +0.42 drive 1.52 | E3 a0 0.74 a1 +0.45 drive 1.51 |
+
+```

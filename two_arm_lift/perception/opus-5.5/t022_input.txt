@@ -1,0 +1,23 @@
+OUTPUT of code run 21 of at most 150:
+```
+t 0-10: |mean diff| orig 0.0143 fixA 0.0076 | rms orig 0.0881 fixA 0.0827
+    mean diff orig [-0.035  0.    -0.034  0.005  0.013  0.002  0.01  -0.021  0.014  0.001
+  0.057  0.01   0.024  0.001  0.    -0.002]
+    mean diff fixA [ 0.004  0.     0.017 -0.003  0.002 -0.001 -0.004 -0.001 -0.027 -0.
+ -0.024  0.001 -0.018 -0.014  0.    -0.004]
+t 10-20: |mean diff| orig 0.0175 fixA 0.0269 | rms orig 0.2001 fixA 0.2025
+    mean diff orig [-0.064  0.    -0.019  0.007 -0.007 -0.004  0.006 -0.033  0.007  0.
+  0.06   0.022  0.013  0.01  -0.007 -0.02 ]
+    mean diff fixA [ 0.008  0.     0.084 -0.012 -0.025 -0.007 -0.026  0.01  -0.076  0.
+ -0.07   0.017 -0.06  -0.014 -0.005 -0.016]
+t 20-26: |mean diff| orig 0.0266 fixA 0.0427 | rms orig 0.4726 fixA 0.4751
+    mean diff orig [-0.061 -0.001  0.013 -0.029  0.006 -0.042 -0.004 -0.064  0.009 -0.001
+  0.052  0.054  0.029 -0.022  0.022  0.016]
+    mean diff fixA [-0.002 -0.001  0.134 -0.053 -0.002 -0.071 -0.045  0.003 -0.083 -0.001
+ -0.141  0.04  -0.029 -0.028  0.023  0.027]
+alpha 1.0: distortion vs trained (noise-free) 0.0000 | noise-induced rms 0.0342
+alpha 0.9: distortion vs trained (noise-free) 0.0336 | noise-induced rms 0.0314
+alpha 0.8: distortion vs trained (noise-free) 0.0683 | noise-induced rms 0.0284
+alpha 0.7: distortion vs trained (noise-free) 0.1042 | noise-induced rms 0.0253
+
+```

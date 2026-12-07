@@ -1,0 +1,20 @@
+OUTPUT of code run 112 of at most 150:
+```
+train episodes 100 | window decisive: old mean 0.45 new mean 0.83  min new 0.33  #eps new<0.6: 3  #eps improved: 99 / 100
+   far(t<25) open-frac: old mean 0.16 new mean 0.09  max new 0.56  | turn sign agreement mean 0.77  turn open-frac new 0.48
+target episodes 20 | window decisive: old mean 0.38 new mean 0.8  min new 0.64  #eps new<0.6: 0  #eps improved: 20 / 20
+   far(t<25) open-frac: old mean 0.17 new mean 0.13  max new 0.48  | turn sign agreement mean 0.77  turn open-frac new 0.5
+      env  ep  nwin  ...  far_open_new  turn_sign_agree  turn_open_new
+9   train   9    76  ...           0.0             1.00           1.00
+22  train  22    12  ...           0.0             0.75           0.45
+98  train  98    15  ...           0.0             0.75           0.41
+
+[3 rows x 9 columns]
+target (non-jammed) mid-opening finger speed by #negative commands in last 3 steps:
+         n  qvel_mean  qvel_q75
+nneg3                          
+1        5     0.0028    0.0027
+2      138     0.0278    0.0424
+3       82     0.0464    0.0504
+
+```

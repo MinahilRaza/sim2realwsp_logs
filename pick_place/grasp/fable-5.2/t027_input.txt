@@ -1,0 +1,16 @@
+OUTPUT of code run 26 of at most 150:
+```
+orig / TARGET gripper         | grip delay med  +7.0 [+3,+12] nogrip 2 | deficit@lift med  15.5 p90  24.0 | early margin min  10.4 p10  19.8 | release delay med +13.3 [+11,+16] min +8 max +16 | n(rel<-8) 0
+orig / TRAIN gripper          | grip delay med  +0.0 [-2,+1] nogrip 0 | deficit@lift med   0.0 p90  11.6 | early margin min -10.2 p10  10.6 | release delay med  +0.0 [+0,+0] min -64 max +0 | n(rel<-8) 4
+--- release feature only (beta), target gripper
+beta=1.5 / TARGET             | grip delay med  +6.0 [+2,+10] nogrip 1 | deficit@lift med  12.3 p90  22.2 | early margin min   4.0 p10  14.0 | release delay med  +1.8 [-5,+7] min -21 max +16 | n(rel<-8) 2
+beta=2.5 / TARGET             | grip delay med  +5.0 [+1,+10] nogrip 0 | deficit@lift med  10.2 p90  22.3 | early margin min   2.1 p10  12.1 | release delay med  -1.0 [-11,+6] min -33 max +14 | n(rel<-8) 14
+beta=4.0 / TARGET             | grip delay med  +4.0 [-4,+11] nogrip 0 | deficit@lift med   6.5 p90  23.3 | early margin min -31.5 p10   3.3 | release delay med  -3.0 [-14,+3] min -38 max +12 | n(rel<-8) 22
+beta=6.0 / TARGET             | grip delay med  +1.0 [-11,+10] nogrip 0 | deficit@lift med   2.3 p90  24.0 | early margin min -32.5 p10  -8.8 | release delay med  -5.0 [-20,+1] min -84 max +15 | n(rel<-8) 33
+--- approach feature only (alpha), target gripper
+alpha=0.6 / TARGET            | grip delay med  +5.0 [+2,+9] nogrip 1 | deficit@lift med   8.8 p90  22.9 | early margin min  12.1 p10  17.4 | release delay med +12.1 [+10,+15] min +0 max +16 | n(rel<-8) 0
+alpha=1.0 / TARGET            | grip delay med  +4.0 [-1,+9] nogrip 0 | deficit@lift med   7.6 p90  23.6 | early margin min   7.9 p10  15.6 | release delay med +11.1 [+9,+14] min +3 max +17 | n(rel<-8) 0
+alpha=1.5 / TARGET            | grip delay med  +4.0 [-3,+9] nogrip 0 | deficit@lift med   7.6 p90  22.9 | early margin min   5.5 p10  15.6 | release delay med +10.9 [+8,+14] min +6 max +18 | n(rel<-8) 0
+alpha=2.0 / TARGET            | grip delay med  +5.0 [-4,+9] nogrip 0 | deficit@lift med   8.3 p90  23.5 | early margin min   0.6 p10  15.3 | release delay med +10.1 [+7,+13] min +4 max +18 | n(rel<-8) 0
+
+```

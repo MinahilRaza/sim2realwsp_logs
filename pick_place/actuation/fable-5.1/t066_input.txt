@@ -1,0 +1,23 @@
+OUTPUT of code run 65 of at most 150:
+```
+episodes with >=3 consecutive open commands during hold/carry (recorded, edited): train (np.int64(12), np.int64(11))  target (np.int64(5), np.int64(3))
+train transit: frac of saturated joint commands whose sign flips under edit: 0.0015  mean |da| on saturated: 0.021
+target transit: frac of saturated joint commands whose sign flips under edit: 0.0  mean |da| on saturated: 0.011
+target ep 0 succ 1: hold/carry steps 70, mean|da| joints 0.110, a7 sign agreement 0.971
+target ep 1 succ 0: hold/carry steps 110, mean|da| joints 0.053, a7 sign agreement 1.000
+target ep 3 succ 1: hold/carry steps 119, mean|da| joints 0.146, a7 sign agreement 1.000
+target ep 4 succ 1: hold/carry steps 125, mean|da| joints 0.142, a7 sign agreement 1.000
+target ep 5 succ 0: hold/carry steps 94, mean|da| joints 0.148, a7 sign agreement 1.000
+target ep 6 succ 1: hold/carry steps 57, mean|da| joints 0.096, a7 sign agreement 0.982
+target ep 7 succ 1: hold/carry steps 72, mean|da| joints 0.091, a7 sign agreement 1.000
+target ep 8 succ 1: hold/carry steps 63, mean|da| joints 0.094, a7 sign agreement 0.952
+target ep 9 succ 0: hold/carry steps 65, mean|da| joints 0.151, a7 sign agreement 0.908
+target ep 10 succ 0: hold/carry steps 91, mean|da| joints 0.100, a7 sign agreement 0.989
+target ep 12 succ 1: hold/carry steps 60, mean|da| joints 0.103, a7 sign agreement 0.983
+target ep 13 succ 0: hold/carry steps 85, mean|da| joints 0.170, a7 sign agreement 1.000
+target ep 14 succ 1: hold/carry steps 60, mean|da| joints 0.082, a7 sign agreement 0.967
+target ep 15 succ 1: hold/carry steps 123, mean|da| joints 0.099, a7 sign agreement 1.000
+target ep 17 succ 1: hold/carry steps 102, mean|da| joints 0.149, a7 sign agreement 1.000
+target ep 19 succ 0: hold/carry steps 52, mean|da| joints 0.145, a7 sign agreement 1.000
+
+```

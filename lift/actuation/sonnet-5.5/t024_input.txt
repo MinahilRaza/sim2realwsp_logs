@@ -1,0 +1,18 @@
+OUTPUT of code run 23 of at most 150:
+```
+check network out ~ recorded actions (clipped): 2.9800920953171328e-08
+lag 0: corr(dA_j[t], a_j[t-k]) train [0.43 0.89 0.38 0.91 0.34 0.78 0.37]  target [-0.1   0.16  0.15  0.21  0.82  0.05  0.73]
+lag 1: corr(dA_j[t], a_j[t-k]) train [-0.3  -0.79 -0.13 -0.7   0.58 -0.63  0.19]  target [-0.02  0.04 -0.23  0.02  0.79 -0.16  0.65]
+lag 2: corr(dA_j[t], a_j[t-k]) train [ 0.26  0.63 -0.    0.54 -0.27  0.45 -0.19]  target [ 0.15 -0.12 -0.4  -0.1   0.6  -0.34  0.43]
+lag 3: corr(dA_j[t], a_j[t-k]) train [-0.15 -0.48  0.15 -0.4  -0.35 -0.33  0.19]  target [ 0.31 -0.22 -0.26 -0.17  0.29 -0.41  0.12]
+lag 4: corr(dA_j[t], a_j[t-k]) train [ 0.08  0.33 -0.25  0.14 -0.05  0.19 -0.5 ]  target [ 0.37 -0.18  0.11 -0.14 -0.1  -0.29 -0.2 ]
+lag 5: corr(dA_j[t], a_j[t-k]) train [-0.1  -0.18  0.24  0.08  0.48 -0.    0.56]  target [ 0.29 -0.06  0.38 -0.1  -0.47 -0.12 -0.46]
+std of acc-pathway contribution (hold phase t>=150): train [0.33 0.38 0.29 0.41 0.26 0.4  0.25] target [0.1  0.13 0.17 0.14 0.26 0.12 0.22]
+target joint 2 acc-contribution top periods [(np.float64(14.0), np.float64(0.06)), (np.float64(14.6), np.float64(0.06)), (np.float64(7.6), np.float64(0.06))]
+train  joint 2 acc-contribution top periods [(np.float64(2.0), np.float64(0.26)), (np.float64(2.3), np.float64(0.07)), (np.float64(2.3), np.float64(0.06))]
+target joint 4 acc-contribution top periods [(np.float64(14.6), np.float64(0.22)), (np.float64(14.0), np.float64(0.19)), (np.float64(15.2), np.float64(0.12))]
+train  joint 4 acc-contribution top periods [(np.float64(2.0), np.float64(0.1)), (np.float64(4.0), np.float64(0.08)), (np.float64(4.0), np.float64(0.07))]
+target joint 6 acc-contribution top periods [(np.float64(14.0), np.float64(0.16)), (np.float64(14.6), np.float64(0.16)), (np.float64(15.2), np.float64(0.07))]
+train  joint 6 acc-contribution top periods [(np.float64(2.0), np.float64(0.08)), (np.float64(2.3), np.float64(0.07)), (np.float64(2.3), np.float64(0.07))]
+
+```

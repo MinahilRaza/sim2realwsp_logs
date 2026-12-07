@@ -1,0 +1,24 @@
+OUTPUT of code run 67 of at most 150:
+```
+                t    rad    lat        ang     vz   vrad
+env stuck                                               
+tg  False  12.381 -0.053  0.021  31.421000 -0.003  0.003
+    True   11.000 -0.065  0.017  37.334000 -0.003  0.003
+tr  False  22.492 -0.027  0.031  38.701000 -0.003  0.003
+    True   21.400 -0.038  0.026  39.851002 -0.003  0.002
+env  stuck
+tg   False     21
+     True      19
+tr   False    185
+     True      15
+dtype: int64
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 39, in <module>
+    v = eval(compile(last, _fname, "eval"), G)
+  File "<prelude>", line 163, in _eval
+  File "<cell-67>", line 30, in <module>
+    lr = LogisticRegression(C=1.0).fit(Xs,y); print('logit coefs (std units) rad,lat,ang,vz,vrad:', lr.coef_.round(2), 'acc', lr.score(Xs,y).round(3), 'base', 1-y.mean())
+                                                                                                                              ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'float' object has no attribute 'round'
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of code run 19 of at most 150:
+```
+train servo [0.0025 0.0351 0.0878 0.454 ]  target servo [0.0013 0.0389 0.0487 0.5841]
+train model (kp50,d0): {'rho_med': np.float64(1.0), 'rho_p90': np.float64(1.024), 'frac_unstable': np.float64(0.12), 'osc_mod_med': np.float64(0.977), 'osc_period_med': np.float64(516.0)}
+target model (kp25,d2): {'rho_med': np.float64(1.0), 'rho_p90': np.float64(1.0), 'frac_unstable': np.float64(0.06), 'osc_mod_med': np.float64(0.982), 'osc_period_med': np.float64(472.3)}
+kp50,d2: {'rho_med': np.float64(1.041), 'rho_p90': np.float64(1.133), 'frac_unstable': np.float64(0.74), 'osc_mod_med': np.float64(1.041), 'osc_period_med': np.float64(7.9)}
+kp25,d0: {'rho_med': np.float64(1.0), 'rho_p90': np.float64(1.0), 'frac_unstable': np.float64(0.01), 'osc_mod_med': np.float64(0.981), 'osc_period_med': np.float64(624.3)}
+
+```

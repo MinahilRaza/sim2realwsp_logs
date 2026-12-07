@@ -1,0 +1,21 @@
+OUTPUT of code run 63 of at most 150:
+```
+TRAIN holding frames 2494 pre-activation pct 1/5/50: [-1.07 -0.66  2.1 ]
+   F1 shift -0.3: frac holding frames flipping to open 0.0465 (orig open frac 0.1612)
+   F1 shift -0.6: frac holding frames flipping to open 0.0902 (orig open frac 0.1612)
+   F1 shift -1.0: frac holding frames flipping to open 0.1419 (orig open frac 0.1612)
+   F1 shift -1.5: frac holding frames flipping to open 0.2157 (orig open frac 0.1612)
+   F2 dzh 0.036: holding open frac 0.1929; mean |d a_joint| 0.071; d vz mean mm/step -0.30
+   F2 dzh 0.05: holding open frac 0.2017; mean |d a_joint| 0.094; d vz mean mm/step -0.42
+   F2 dzh 0.07: holding open frac 0.2165; mean |d a_joint| 0.123; d vz mean mm/step -0.59
+TARGET holding frames 380 pre-activation pct 1/5/50: [-1.65 -0.92  2.79]
+   F1 shift -0.3: frac holding frames flipping to open 0.0211 (orig open frac 0.1289)
+   F1 shift -0.6: frac holding frames flipping to open 0.0526 (orig open frac 0.1289)
+   F1 shift -1.0: frac holding frames flipping to open 0.0947 (orig open frac 0.1289)
+   F1 shift -1.5: frac holding frames flipping to open 0.1658 (orig open frac 0.1289)
+   F2 dzh 0.036: holding open frac 0.1579; mean |d a_joint| 0.099; d vz mean mm/step -0.28
+   F2 dzh 0.05: holding open frac 0.1658; mean |d a_joint| 0.131; d vz mean mm/step -0.41
+   F2 dzh 0.07: holding open frac 0.1789; mean |d a_joint| 0.171; d vz mean mm/step -0.60
+1517
+
+```

@@ -1,0 +1,19 @@
+OUTPUT of code run 30 of at most 150:
+```
+total change row1, row9 (median): [-2.9  -1.46]
+  pot_pos+quat           [-0. -0.]  mean [-0. -0.]
+  handles                [-0. -0.]  mean [ 0. -0.]
+  g2h0                   [-0.43  0.06]  mean [-0.33  0.05]
+  g2h1                   [-0.14 -0.33]  mean [-0.09 -0.29]
+  r0_joints(q,cos,sin)   [-0.44  0.11]  mean [-0.4   0.13]
+  r0_vel+acc             [-0.61 -0.21]  mean [-0.46 -0.25]
+  r0_eefpos              [-0.1  -0.01]  mean [-0.09 -0.02]
+  r0_quats               [-0.03  0.05]  mean [-0.11  0.08]
+  r0_gripper             [ 0.04 -0.1 ]  mean [-0.01 -0.23]
+  r1_joints(q,cos,sin)   [-0.31 -0.51]  mean [-0.34 -0.46]
+  r1_vel+acc             [-0.44 -0.25]  mean [-0.44 -0.26]
+  r1_eefpos              [-0.07 -0.22]  mean [-0.07 -0.21]
+  r1_quats               [-0.18 -0.42]  mean [-0.21 -0.43]
+  r1_gripper             [-0.16  0.4 ]  mean [-0.22  0.38]
+
+```

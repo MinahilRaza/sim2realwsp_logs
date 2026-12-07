@@ -1,0 +1,10 @@
+OUTPUT of code run 66 of at most 150:
+```
+target hold steps 1758 | mean signed change [-0.037  0.037 -0.011 -0.043  0.003 -0.069 -0.075]
+        std of orig cmd in hold   [0.788 0.501 0.815 0.463 0.548 0.651 0.603] | mean|v| [0.053 0.047 0.04  0.019 0.039 0.043 0.04 ]
+        mean|change| / std         [0.07 0.23 0.08 0.12 0.12 0.13 0.2 ]
+train  hold steps 19377 | mean signed change [-0.058  0.045 -0.011 -0.04  -0.02  -0.06  -0.099]
+        std of orig cmd in hold   [0.779 0.431 0.809 0.378 0.47  0.663 0.486] | mean|v| [0.051 0.032 0.038 0.02  0.029 0.036 0.044]
+        mean|change| / std         [0.08 0.22 0.07 0.12 0.16 0.11 0.22]
+
+```

@@ -1,0 +1,18 @@
+OUTPUT of code run 106 of at most 150:
+```
+strengths {0: 3.0348098470707705, 1: 1.9675973100787603}
+  W0: vs stored best_1 max|diff| 0.00e+00 | vs original max|diff| 5.9990 | changed entries 768 of 30464
+  b0: vs stored best_1 max|diff| 0.00e+00 | vs original max|diff| 0.0733 | changed entries 256 of 256
+  W1: vs stored best_1 max|diff| 0.00e+00 | vs original max|diff| 0.0000 | changed entries 0 of 65536
+  b1: vs stored best_1 max|diff| 0.00e+00 | vs original max|diff| 0.0000 | changed entries 0 of 256
+  W2: vs stored best_1 max|diff| 0.00e+00 | vs original max|diff| 0.0594 | changed entries 512 of 4096
+  b2: vs stored best_1 max|diff| 0.00e+00 | vs original max|diff| 0.4883 | changed entries 2 of 16
+  W0: ratio new/orig min -6686.880 max 1666.265 (not a constant factor)
+  b0: ratio new/orig min -8.572 max 97.414 (not a constant factor)
+  W2: ratio new/orig min -341.510 max 2917.098 (not a constant factor)
+  b2: ratio new/orig min -3.071 max 1.000 (not a constant factor)
+edited tensors now: ['W0', 'W2', 'b0', 'b2']
+saved weights vs intended candidate: max action diff 0.0 | vs original (mean abs diff) 0.20270076216311442
+best_3 files ['W0.npy', 'W2.npy', 'b0.npy', 'b2.npy']
+
+```

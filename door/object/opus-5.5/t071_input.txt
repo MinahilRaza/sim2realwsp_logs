@@ -1,0 +1,15 @@
+OUTPUT of code run 70 of at most 150:
+```
+orig      turn: cos to train-NN 0.179 |diff| 0.550 | pull: cos 0.226 |diff| 0.544
+A248_0.6  turn: cos to train-NN 0.596 |diff| 0.386 | pull: cos 0.565 |diff| 0.445
+A2_0.6    turn: cos to train-NN 0.550 |diff| 0.399 | pull: cos 0.506 |diff| 0.453
+B2_k1.0   turn: cos to train-NN 0.587 |diff| 0.404 | pull: cos 0.675 |diff| 0.369
+target near handle hq[-0.01,0.01) n=  471 h1[248] -0.59  h1[2] -0.81
+target near handle hq[0.01,0.05) n=  327 h1[248] +0.60  h1[2] +0.08
+target near handle hq[0.05,0.1) n=  852 h1[248] +0.63  h1[2] +0.25
+target near handle hq[0.1,0.2) n= 1383 h1[248] +0.61  h1[2] +0.51
+target near handle hq[0.2,0.5) n= 1342 h1[248] +0.54  h1[2] +0.76
+target near handle hq[0.5,1.0) n= 3161 h1[248] +0.87  h1[2] +0.96
+target near handle hq[1.0,1.6) n=  153 h1[248] +0.98  h1[2] +0.99
+
+```

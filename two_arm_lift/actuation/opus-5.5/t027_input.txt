@@ -1,0 +1,9 @@
+OUTPUT of code run 26 of at most 150:
+```
+V1 s=0.87 K=2.00  one-step v-mismatch train 0.0096 target 0.0115 | train qv k8 tgt-plant 0.549 trn-plant 0.391 target qv k8 tgt-plant 0.482 trn-plant 0.375
+V1 s=1.00 K=2.83  one-step v-mismatch train 0.0121 target 0.0140 | train qv k8 tgt-plant 0.696 trn-plant 0.441 target qv k8 tgt-plant 0.566 trn-plant 0.399
+V1 s=0.87 K=2.83  one-step v-mismatch train 0.0096 target 0.0117 | train qv k8 tgt-plant 0.598 trn-plant 0.455 target qv k8 tgt-plant 0.508 trn-plant 0.444
+target free saturated 0.369, of which driving 0.735; driving with |pre|>1.6: 0.383; median excess |pre|-1 in sat: 0.61; median |v| when driving 0.144
+target all saturated 0.280, of which driving 0.464; driving with |pre|>1.6: 0.141; median excess |pre|-1 in sat: 0.41; median |v| when driving 0.074
+
+```

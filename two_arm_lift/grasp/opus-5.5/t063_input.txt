@@ -1,0 +1,10 @@
+OUTPUT of code run 61 of at most 150:
+```
+corr(lead, |yaw|): -0.124 | corr(lead, yaw): -0.214
+|yaw| median: lead>10 144.0  lead<=10 156.1
+robot0 |joint vel| per joint, hover part: [0.098 0.074 0.054 0.026 0.063 0.074 0.079]
+robot0 |joint vel| per joint, last 8 steps before orig onset: [0.109 0.062 0.066 0.037 0.055 0.059 0.101]
+eef vz mm/step hover: -0.69  final: -1.08 | dz (handle-eef z) hover -0.022  at orig onset -0.009
+normal-lead eps: eef vz in lead window median -3.07 n 58
+
+```

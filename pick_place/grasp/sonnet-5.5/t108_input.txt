@@ -1,0 +1,12 @@
+OUTPUT of code run 106 of at most 150:
+```
+orig             TARGET landed-in 6/8 | sustained(6) open runs between lift and carry-8: 0 | first sustained close shift: mean +0.0 max +0 (#delayed 0, #earlier 0)
+orig             TRAIN  landed-in 75/75 | sustained(6) open runs between lift and carry-8: 0 | first sustained close shift: mean +0.0 max +0 (#delayed 0, #earlier 0)
+uniform -0.5     TARGET landed-in 6/8 | sustained(6) open runs between lift and carry-8: 0 | first sustained close shift: mean +7.0 max +20 (#delayed 19, #earlier 0)
+uniform -0.5     TRAIN  landed-in 75/75 | sustained(6) open runs between lift and carry-8: 0 | first sustained close shift: mean +3.4 max +145 (#delayed 56, #earlier 0)
+uniform -1.0     TARGET landed-in 6/8 | sustained(6) open runs between lift and carry-8: 0 | first sustained close shift: mean +11.8 max +42 (#delayed 20, #earlier 0)
+uniform -1.0     TRAIN  landed-in 73/75 | sustained(6) open runs between lift and carry-8: 3 | first sustained close shift: mean +9.0 max +324 (#delayed 64, #earlier 0)
+CURRENT E1+R235  TARGET landed-in 8/8 | sustained(6) open runs between lift and carry-8: 0 | first sustained close shift: mean +2.4 max +18 (#delayed 4, #earlier 1)
+CURRENT E1+R235  TRAIN  landed-in 72/75 | sustained(6) open runs between lift and carry-8: 1 | first sustained close shift: mean +2.1 max +49 (#delayed 49, #earlier 9)
+
+```

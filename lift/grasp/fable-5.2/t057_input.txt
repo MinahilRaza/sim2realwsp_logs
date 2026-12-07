@@ -1,0 +1,24 @@
+OUTPUT of code run 56 of at most 150:
+```
+n closed-gripper states 2346 | |u| = 0.2385 | mean cosine of per-state direction with u: 0.782
+readout of u by each output row (action change per mm of g2c y): [ 0.024  0.018  0.089 -0.    -0.025  0.006  0.009  0.018]
+   ep6 stall         : cosine with u +0.869 | a1 response per mm +0.0281
+   ep16 jam          : cosine with u +0.757 | a1 response per mm +0.0340
+   ep18 jam          : cosine with u +0.766 | a1 response per mm +0.0238
+   approach t=30-75  : cosine with u +0.811 | a1 response per mm +0.0070
+   target hold       : cosine with u +0.992 | a1 response per mm +0.0184
+relative change of W2 row 1: |delta|/|row| = 0.142
+
+group: base drive -> F1 drive | a1 mean base -> F1 | mean |d a1| | a1 response to +5 mm g2c y: base -> F1
+  train hold            : drive +0.012 -> +0.014 | a1 -0.025 -> -0.028 | mean|d a1| 0.079 | gy response +0.090 -> -0.004
+  target hold           : drive +0.059 -> +0.062 | a1 -0.078 -> -0.084 | mean|d a1| 0.081 | gy response +0.091 -> -0.003
+  ep6 stall             : drive +0.052 -> +0.095 | a1 -0.072 -> -0.148 | mean|d a1| 0.098 | gy response +0.140 -> +0.055
+  ep16 jam              : drive -0.067 -> -0.015 | a1 +0.189 -> +0.097 | mean|d a1| 0.092 | gy response +0.160 -> +0.066
+  ep18 jam              : drive -0.145 -> -0.108 | a1 +0.169 -> +0.102 | mean|d a1| 0.070 | gy response +0.113 -> +0.033
+  approach t=30-75      : drive -0.245 -> -0.245 | a1 +1.000 -> +1.000 | mean|d a1| 0.000 | gy response +0.000 -> +0.000
+  pre-close t=76-84     : drive -0.286 -> -0.284 | a1 +0.978 -> +0.975 | mean|d a1| 0.006 | gy response +0.004 -> -0.000
+  closing/lift t=85-104 : drive +0.105 -> +0.104 | a1 -0.062 -> -0.060 | mean|d a1| 0.049 | gy response +0.059 -> +0.008
+
+approach raw a1 (before clipping): base min 0.98 median 2.26 | F1 min 0.88 median 2.07
+
+```

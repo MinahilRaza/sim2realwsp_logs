@@ -1,0 +1,11 @@
+OUTPUT of code run 43 of at most 150:
+```
+free-space fit: R2 per joint [1.    0.989 1.    1.    1.    1.    0.997]  resid sd (mrad) [0.007 0.002 0.014 0.011 0.015 0.043 0.053]
+train hold (all)       n= 31520 mean residual dq per step (mrad): [ 0.058 -0.246 -0.317 -0.846 -0.651  4.495  2.425] | mean action [-0.001 -0.033 -0.001 -0.001  0.001  0.014 -0.001]
+train hold (first 20)  n=  6382 mean residual dq per step (mrad): [ 0.058 -0.245 -0.318 -0.849 -0.654  4.512  2.436] | mean action [-0.001 -0.037  0.001 -0.007  0.002  0.016 -0.003]
+target hold            n=  5424 mean residual dq per step (mrad): [ 0.054 -0.232 -0.293 -0.873 -0.616  4.224  2.307] | mean action [-0.    -0.085 -0.003  0.022  0.     0.036 -0.001]
+target free-space residual (mrad): [-0.     0.    -0.001 -0.    -0.002  0.001  0.002]
+ratio target/train residual per joint: [0.94 0.95 0.92 1.03 0.95 0.94 0.95]
+projection ratio (rb.ra / ra.ra): 0.94
+
+```

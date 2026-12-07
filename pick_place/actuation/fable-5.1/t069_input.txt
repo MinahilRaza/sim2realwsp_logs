@@ -1,0 +1,17 @@
+OUTPUT of code run 68 of at most 150:
+```
+mimic target acc on TRAIN states:
+ acc x1.0: close curve [0.74 0.59 0.44 0.28 0.16] | commit shift median +0 (p10 +0, p90 +0), dz median 0.055, frac dz>0.09 0.03, no-commit 1
+ acc x0.7: close curve [0.72 0.58 0.43 0.25 0.14] | commit shift median +0 (p10 +0, p90 +1), dz median 0.055, frac dz>0.09 0.03, no-commit 1
+ acc x0.5: close curve [0.69 0.57 0.42 0.24 0.11] | commit shift median +0 (p10 +0, p90 +3), dz median 0.054, frac dz>0.09 0.03, no-commit 2
+ acc x0.3: close curve [0.68 0.55 0.42 0.24 0.1 ] | commit shift median +0 (p10 +0, p90 +3), dz median 0.054, frac dz>0.09 0.02, no-commit 2
+mimic target vel on TRAIN states (x0.72): [0.87 0.82 0.79 0.82 0.42] | commit shift median -5 (p10 -25, p90 +0), dz median 0.082, frac dz>0.09 0.38, no-commit 0
+both (vel x0.72, acc x0.5): [0.86 0.81 0.81 0.8  0.41] | commit shift median -5 (p10 -23, p90 +0), dz median 0.082, frac dz>0.09 0.34, no-commit 1
+
+TARGET states, candidate edits:
+ vel x1.39 acc x1.0: close curve [0.45 0.61 0.33 0.26 0.  ] | commit shift median +10 (p10 +0, p90 +33), dz median 0.058, frac dz>0.09 0.10, no-commit 0
+ vel x1.39 acc x1.5: close curve [0.5  0.62 0.36 0.32 0.07] | commit shift median +9 (p10 +0, p90 +84), dz median 0.058, frac dz>0.09 0.10, no-commit 0
+ vel x1.39 acc x2.0: close curve [0.51 0.63 0.38 0.34 0.14] | commit shift median +9 (p10 +0, p90 +34), dz median 0.059, frac dz>0.09 0.10, no-commit 0
+ vel x1.39 acc x0.7: close curve [0.43 0.6  0.3  0.26 0.  ] | commit shift median +10 (p10 +0, p90 +33), dz median 0.058, frac dz>0.09 0.10, no-commit 0
+
+```

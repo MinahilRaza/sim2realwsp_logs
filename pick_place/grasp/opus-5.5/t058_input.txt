@@ -1,0 +1,84 @@
+OUTPUT of code run 56 of at most 150:
+```
+train attempts 611 complete 518
+  contact_delay median 2.0  lift_delay median 11.0  frac lift before stop 0.11  corr -0.27
+  slope lift~contact [-1.16 17.03]
+  grasp rate per attempt 0.64
+target attempts 66 complete 63
+  contact_delay median 6.0  lift_delay median 8.0  frac lift before stop 0.51  corr -0.06
+  slope lift~contact [-0.05 10.  ]
+  grasp rate per attempt 0.21
+contact_delay     1      2     3     4     5   ...   11   13   14   15    16
+size           316.0  145.0  43.0  15.0  24.0  ...  6.0  5.0  2.0  1.0   2.0
+median          15.0   12.0   8.0   4.0   5.0  ...  4.5  3.0  2.0  1.0  11.5
+
+[2 rows x 15 columns]
+     e   tc  contact_delay  lift_delay  w_at_stop  grasped_in_60
+0    0   74             33         4.0      0.007          False
+1    0  393              1        19.0      0.076          False
+2    0  395              3        17.0      0.072          False
+3    0  399              3        13.0      0.068          False
+4    0  403              1         9.0      0.067          False
+5    0  410              2         2.0      0.067          False
+6    0  413             27         0.0      0.008          False
+7    1   97              6         9.0      0.067           True
+8    1  104              7         2.0      0.053           True
+9    2   36              8        15.0      0.065           True
+10   2   45              2         6.0      0.063           True
+11   2   48              8         3.0      0.048           True
+12   3  101             15        47.0      0.059          False
+13   3  142              1         6.0      0.075          False
+14   3  144             24         4.0      0.029          False
+15   3  341              7         NaN      0.056          False
+16   4   96             15        18.0      0.048           True
+17   4  357              1         7.0      0.079          False
+18   4  374              1         0.0      0.075          False
+19   4  381              1         0.0      0.073          False
+20   4  384              7         0.0      0.069          False
+21   4  393              1         0.0      0.068          False
+22   5   78             14        13.0      0.053           True
+23   6   55              1        22.0      0.078          False
+24   6   60              2        17.0      0.075          False
+25   6   63              4        14.0      0.070          False
+26   6   69              2         8.0      0.067          False
+27   6   72             12         5.0      0.043          False
+28   7   69             15         7.0      0.047           True
+29   8   52             15         8.0      0.052          False
+30   9   59              2        11.0      0.077          False
+31   9   62             34         8.0      0.006          False
+32   9  152             22        10.0      0.030          False
+33  10   42              3        20.0      0.075          False
+34  10   46              2        16.0      0.072          False
+35  10   49              8        13.0      0.063          False
+36  10   59              1         3.0      0.062          False
+37  10   62             27         0.0      0.003          False
+38  10  407             15         NaN      0.043          False
+39  11   82             20        15.0      0.039           True
+40  12   54             31        13.0      0.042           True
+41  13   91             17         9.0      0.042           True
+42  14   71             12        17.0      0.056          False
+43  14  263              8         0.0      0.057          False
+44  14  286              1         0.0      0.070          False
+45  14  289              2         0.0      0.067          False
+46  14  292              3         0.0      0.062          False
+47  14  296              1         0.0      0.061          False
+48  14  298              1         0.0      0.060          False
+49  15   39              1        24.0      0.078           True
+50  15   46             12        17.0      0.060           True
+51  16   94             20         3.0      0.041           True
+52  16  291              1         NaN      0.079          False
+53  16  363             20         0.0      0.063          False
+54  17   80             38         3.0      0.002          False
+55  17  157             27        11.0      0.004          False
+56  17  466              6        22.0      0.051          False
+57  18   37              5        23.0      0.074          False
+58  18   50              5        10.0      0.065          False
+59  18   58             26         2.0      0.006          False
+60  18  119              2        20.0      0.067          False
+61  18  122              7        17.0      0.057          False
+62  19   66             35        14.0      0.004          False
+63  19  140              2        10.0      0.069          False
+64  19  143              1         7.0      0.068          False
+65  19  147              4         3.0      0.052          False
+
+```

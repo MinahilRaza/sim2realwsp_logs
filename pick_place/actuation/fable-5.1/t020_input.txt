@@ -1,0 +1,17 @@
+OUTPUT of code run 19 of at most 150:
+```
+R_off
+ [[ 0.707  0.707 -0.   ]
+ [-0.707  0.707  0.   ]
+ [ 0.    -0.     1.   ]] 
+R_off_site
+ [[-0.707  0.707 -0.   ]
+ [-0.707 -0.707  0.   ]
+ [ 0.     0.     1.   ]]
+max rotation-matrix error eef_quat 0.0009 site 0.0009
+eef_quat sign agreement frac 0.14 w>0 frac recorded 0.148
+site sign agreement frac 1.0 w>0 frac 1.0
+milk_to_eef_pos lag-1 model max err 0.01102
+no-lag model max err 0.04837
+
+```

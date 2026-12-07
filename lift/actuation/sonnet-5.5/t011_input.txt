@@ -1,0 +1,27 @@
+OUTPUT of code run 10 of at most 150:
+```
+delay=2: (kp, scale, R2, rmse*1e4)
+(30, 0.8, np.float64(0.99775), np.float64(1.1302054134546755))
+(28, 0.9, np.float64(0.99766), np.float64(1.15390222050608))
+(40, 0.7, np.float64(0.99752), np.float64(1.186359514099243))
+(25, 0.9, np.float64(0.99744), np.float64(1.2057263078613316))
+(35, 0.7, np.float64(0.99741), np.float64(1.212129224127101))
+(35, 0.8, np.float64(0.99739), np.float64(1.2180354051771658))
+(28, 0.8, np.float64(0.99727), np.float64(1.2451581518915111))
+(30, 0.9, np.float64(0.9972), np.float64(1.2624532585410868))
+(25, 1.0, np.float64(0.99716), np.float64(1.2697848808568266))
+(22, 1.0, np.float64(0.99713), np.float64(1.2760330964336266))
+(20, 1.1, np.float64(0.99678), np.float64(1.3533698731933324))
+(45, 0.6, np.float64(0.9967), np.float64(1.3693083307439124))
+kp 25 [(0, np.float64(1.784)), (0, np.float64(1.27)), (0.15, np.float64(2.017)), (0.15, np.float64(1.541)), (0.3, np.float64(2.298)), (0.3, np.float64(1.93))]
+kp 35 [(0, np.float64(1.111)), (0, np.float64(2.706)), (0.15, np.float64(1.26)), (0.15, np.float64(2.651)), (0.3, np.float64(1.598)), (0.3, np.float64(2.797))]
+kp 50 [(0, np.float64(2.499)), (0, np.float64(5.628)), (0.15, np.float64(2.279)), (0.15, np.float64(5.368)), (0.3, np.float64(2.304)), (0.3, np.float64(5.295))]
+joint 0 best kp (scale1): (np.float64(0.3821805489514895), 25)
+joint 1 best kp (scale1): (np.float64(1.41183259425317), 20)
+joint 2 best kp (scale1): (np.float64(1.7139196567442792), 25)
+joint 3 best kp (scale1): (np.float64(1.0750288822904497), 20)
+joint 4 best kp (scale1): (np.float64(1.0087510368476549), 25)
+joint 5 best kp (scale1): (np.float64(1.0414611812823809), 20)
+joint 6 best kp (scale1): (np.float64(1.596124546081616), 25)
+
+```

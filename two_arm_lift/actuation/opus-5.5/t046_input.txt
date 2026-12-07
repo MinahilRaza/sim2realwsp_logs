@@ -1,0 +1,71 @@
+OUTPUT of code run 45 of at most 150:
+```
+R_world_flange (q, yaw) | 
+acc_model_series (d, e, r, P, tmax=25) | 
+acc_regress (d, r, tmax=20) | 
+act (Wx, obs) | 
+best_sK (ctr, ctg, w=20.0) | 
+build_A (s=0.87, K=2.0, L0=[7, 20, 230, 221, 17, 223, 101], L1=[150, 107, 155, 76, 71, 166, 203], joints=range(0, 7), g0=0.02, g1=1.0) | 
+build_B (c, s=1.0) | 
+build_C (s) | 
+build_E (dkd=7.07) | 
+closed_loop (Jq, Jv, Ja, kd, kp=50.0) | 
+closed_loop_M (Jq, Jv, Ja, kd, kp=50.0) | 
+coeffs (kp, kd, T=0.05) | 
+cos_sim_rows (Wm, bm) | 
+current_weights () | Dict of all current editable tensors (edited where saved).
+dh (a, d, al, th) | 
+drop_edit (name) | Remove your edit of one tensor (back to the original).
+edited () | Names of tensors that currently have an edit.
+eef_model (q, base, yaw, dtool) | 
+eval_cand (Wx, name) | 
+expm (A) | Compute the matrix exponential of an array.
+fc (g) | 
+fit_dyn (d, robot, mask_fn=None) | 
+fit_kpkd_from_free (d, robot, tmax=15) | 
+fitkp (target_coeffs, w=array([20, 20,  1,  1])) | 
+fk_flange (q) | 
+freeze_effect (L0, L1, obs) | 
+get_offsets (r) | 
+jac_raw (Wx, OB, eps=0.0001) | 
+jac_robot0 (Wx, obs_list, eps=0.0001) | 
+jac_virtual (OB, s=0.87, K=2.0, mode='V2') | 
+jac_virtual_V1 (OB, s, K) | 
+joint_response (d) | 
+law (pre, v) | 
+least_squares (*a, __f=<function least_squares at 0x75710ef6c0e0>, __n='least_squares', **k) | 
+load (name) | Current tensor: your saved edit if there is one, else the original.
+load_original (name) | Original (unedited) tensor as a float64 numpy array.
+mdist (M, Mref, k=1) | 
+mdist_qv (M, Mref, k=1) | 
+mismatch_parts (Wx, d) | 
+mismatch_virtual (d, s=0.87, K=2.0) | 
+model_rollout (Wx, o_start, kd0, kd1=14.14, n=15, kp=50.0, acc_mode='ctrl') | 
+model_rollout_pj (Wx, o_start, P0, P1, n=15) | 
+near_stats (D, name, rmin=0.0, rmax=0.08) | 
+normalize (obs) | Raw observations [..., 119] -> normalised, clipped network input x.
+openloop_err (d, r, kd, n=40, multi=False) | 
+openloop_err_pj (d, r, params, n=40) | 
+per_phase_virtual (d, s=0.87, K=2.0) | 
+plant_mismatch (Wx, d) | 
+policy_act (W, obs) | Deterministic action actually executed: clip(out, -1, 1).
+policy_forward (W, obs) | Forward pass on raw recorded observations [..., 119]. Returns (x, pre0, h0, pre1, h1, out_
+pot_events (d, e, tmax=150) | 
+pre_all (d) | 
+pre_out (W, obs) | 
+preclip (W, obs) | 
+quat_from_R (R) | 
+quat_yaw (q) | 
+recompute (o_, r, q, v, acc) | 
+recompute_robot0 (o_, q, v, acc=None) | 
+report (lab_, names) | 
+rotz (t) | 
+save_edit (name, array) | Save an edited tensor. Checked: editable name, same shape, finite values, not a whole-tens
+spectrum (d, sl, t0=150, t1=500) | 
+summarize (d, e) | 
+teacher_forced (d, params0, params1, t_range=range(1, 20)) | 
+theory (kp, kd, T=0.05, n=25000) | 
+v_mismatch_law (d, law) | 
+277 ['a0', 'a0_', 'a1', 'aA', 'acc', 'acc_mode', 'accm', 'acs', 'al', 'ao', 'b0o', 'b1o', 'b2o', 'bands', 'base', 'best', 'c', 'cands', 'chan', 'cols', 'cost0', 'cost1', 'ctg', 'ctr', 'd', 'd0', 'd0_', 'd1', 'd1_', 'dacc', 'dd', 'dp1', 'drv', 'dtg', 'dtr', 'e', 'e1', 'ee', 'eff0', 'eff1', 'em', 'eps', 'err', 'errs', 'errs_e', 'errs_q', 'es', 'f', 'fd', 'fits', 'fl', 'flips', 'flips0', 'flips1', 'free', 'g0', 'g0A', 'g0o', 'g1', 'g1A', 'g1o', 'ga', 'gi', 'goal', 'h', 'h0', 'h0_', 'h0b', 'h0c', 'h1', 'h1_', 'h1b', 'h1c', 'h1n', 'hA', 'held', 'ideal', 'idx', 'info', 'iu', 'j', 'k', 'k_pos', 'k_vel', 'kd', 'kd0', 'kds', 'kps', 'lab', 'lab_', 'line', 'm', 'm0', 'm1', 'mod', 'mu', 'n', 'n0', 'n1', 'n_', 'name', 'names', 'nm', 'notes', 'o', 'o0', 'o1', 'o2', 'o3', 'o_', 'o_tg', 'o_tr', 'ob', 'obs', 'obs_all', 'offs', 'offs2', 'out', 'outc', 'p', 'p0', 'p0_', 'p1', 'p1_', 'pc', 'ph', 'ph_names', 'phb', 'pname', 'po', 'potz', 'pre', 'pre0', 'pre1', 'pre_tg', 'pre_tr', 'q', 'q0tg', 'q0tr', 'qf', 'qs', 'qsf', 'r', 'r2', 'r_', 'r_tg', 'r_tr', 'rec', 'res', 'res_th', 'resc', 'rng', 'row', 'rows', 's', 's0', 's1', 's_', 's_pos', 's_th', 's_vel', 'samp', 'sat', 'sel', 'selg', 'sig', 'sol', 't_tg', 't_tr', 'tg', 'top', 'tr', 'traj', 'u', 'v', 'v0', 'v1', 'v1_tg', 'v1_tr', 'vA', 'v_tg', 'v_tr', 'vals', 'vm', 'vr', 'vs', 'vsl', 'vss_tg', 'vss_tr', 'x', 'xr', 'xt', 'xx', 'yaw', 'ytg', 'ytr', 'zA']
+
+```

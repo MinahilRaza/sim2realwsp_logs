@@ -1,0 +1,16 @@
+OUTPUT of code run 13 of at most 150:
+```
+milk z -0.0184 abs+rel         dvz_cmd -0.03 mm/step (base -15.64), dgrip -0.082 (base +0.158) |dA| 0.038
+milk z -0.0184 rel only        dvz_cmd -0.58 mm/step (base -15.64), dgrip -0.022 (base +0.158) |dA| 0.027
+milk z -0.0184 abs only        dvz_cmd +0.54 mm/step (base -15.64), dgrip -0.060 (base +0.158) |dA| 0.025
+milk z -0.0370 abs+rel         dvz_cmd -0.05 mm/step (base -15.64), dgrip -0.160 (base +0.158) |dA| 0.074
+milk z -0.0370 rel only        dvz_cmd -1.21 mm/step (base -15.64), dgrip -0.039 (base +0.158) |dA| 0.055
+milk z -0.0370 abs only        dvz_cmd +1.11 mm/step (base -15.64), dgrip -0.119 (base +0.158) |dA| 0.050
+milk z +0.0184 abs+rel         dvz_cmd +0.03 mm/step (base -15.64), dgrip +0.088 (base +0.158) |dA| 0.039
+milk z +0.0184 rel only        dvz_cmd +0.54 mm/step (base -15.64), dgrip +0.026 (base +0.158) |dA| 0.027
+milk z +0.0184 abs only        dvz_cmd -0.52 mm/step (base -15.64), dgrip +0.062 (base +0.158) |dA| 0.026
+eef z +0.0184 only             dvz_cmd -0.01 mm/step (base -15.64), dgrip -0.030 (base +0.158) |dA| 0.017
+eef z +0.0370 only             dvz_cmd -0.02 mm/step (base -15.64), dgrip -0.059 (base +0.158) |dA| 0.035
+dict_keys(['obs_mean', 'obs_var', 'epsilon', 'clip_obs'])
+
+```

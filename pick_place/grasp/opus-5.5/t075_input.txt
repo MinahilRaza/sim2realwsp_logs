@@ -1,0 +1,22 @@
+OUTPUT of code run 73 of at most 150:
+```
+ height ~0.93-0.94 in both envs; lift delay after close onset ~4-8 steps regardless of contact delay
+  (fixed timer). Target fires at width 0.063-0.073 (train 0.053-0.057 ~contact). Clamping 58/19 to -1 turns dz<0 at
+  seeds 7,8,9 init states. Latch driven mainly by joint_vel (2.2 of 3.6 pre-act), closing inhibition only ~1.4.
+- Stall mode: a7 sign blips during closing (driven by joint_vel/joint_acc) stall slow fingers at 0.06-0.075
+  (seeds 3,10,14,21 failures). Fix A does not change blip rate (13.7% vs 12.1%).
+- qvel factor: free-run plateau ratio train/target = 2.63 (median) .. 3.08 (p75) for BOTH opening & closing -> symmetric.
+## Alternatives compared (run 67, offline metrics)
+| fix | hold@premature-init | closing dz med | carry a7 flips tg/tr | static |da| tg/tr |
+| orig | 1/10 | -22.7 | 0/0 | 0/0 |
+| A k=2 | 5/10 | -28.5 | 0/0.002 | .018/.027 |
+| A k=3.05 | 5/10 | -33.2 | .013/.035 | .036/.055 |
+| A k=4 | 6/10 | -35.7 | .013/.043 | .052/.079 |
+| C a7 bias +-0.5 | 1/10 | -22.7 | .07-.08 / .20-.34 | 0 | -> rejected (disrupts hold/release)
+- B (latch inhibition via one-sided closing detectors into 58/19): unit 19 pathway clean (-1.49), unit 58 only -0.19 mixed
+  -> would need cherry-picking; risk of pressing on carton; rejected as override-like.
+- A release timing (run 68): tg shift 0/0/../-1/-1 ; tr 68/75 unchanged. Lift-phase intended motion change ~2 mm/step of 50.
+## Current best: Fix A k=3.05 (W0 cols 62,63 x3.05, b0 mean-corrected) in /work/edited and /work/best_1.
+
+
+```

@@ -1,0 +1,17 @@
+OUTPUT of code run 100 of at most 150:
+```
+lTf matches target states: (10000, 3) (10000, 3) | O_tg equal to target obs: True
+                                      phase     n  orig al  orig n  orig u  orig frac_inward  orig grip  V4 al   V4 n   V4 u  V4 frac_inward  V4 grip  V10 al  V10 n  V10 u  V10 frac_inward  V10 grip
+0                        far (d>0.10, t<30)   440    -3.41   45.92   18.39              0.59       0.28 -11.22  46.47  23.81            0.88    -0.54  -11.48  46.31  23.94             0.88     -0.51
+1  near, handle not turned (d<0.06,|q|<0.1)  1349   -17.33    3.37    5.53              0.86      -0.13 -21.33  18.53  16.49            0.97    -0.93  -21.33  18.46  16.44             0.97     -0.93
+2                         turning q 0.1-0.5  2780    -9.99   -2.47    0.94              0.67       0.08 -26.69  13.39  12.96            1.00    -0.87  -27.80  14.14  15.49             1.00     -0.95
+3                        turning q 0.5-1.13  3324     2.22   -4.12   -4.48              0.45       0.11 -27.46   4.53  -4.33            1.00    -0.38  -33.93   7.32  -0.05             1.00     -0.86
+4                          door open h>0.05  1411    -0.37  -12.23  -16.07              0.50       0.33 -15.23  -3.50 -19.57            0.99     0.44  -18.47  -3.19 -20.13             0.98      0.20
+offline check (V10 commands inward along the lever relative to the original in every near-handle phase): True
+saved dtype float64 | edited tensors: ['W0', 'b0']
+saved vs in-memory V10: max |dW0| 0.00e+00, max |db0| 0.00e+00
+action difference saved vs in-memory on target states: max 0.00e+00
+unchanged tensors identical to original: True
+copied to /work/best_2: ['W0.npy', 'b0.npy']
+
+```

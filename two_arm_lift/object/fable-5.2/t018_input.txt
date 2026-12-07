@@ -1,0 +1,18 @@
+OUTPUT of code run 17 of at most 150:
+```
+speed 0.01: residual qpos r0 0.399 mm, r1 0.255 mm; qvel r0 0.0087, r1 0.0055
+speed 0.05: residual qpos r0 0.399 mm, r1 0.255 mm; qvel r0 0.0087, r1 0.0055
+speed 0.1: residual qpos r0 0.298 mm, r1 0.218 mm; qvel r0 0.0066, r1 0.0047
+speed 0.15: residual qpos r0 0.275 mm, r1 0.286 mm; qvel r0 0.0061, r1 0.0062
+speed 0.2: residual qpos r0 0.090 mm, r1 0.176 mm; qvel r0 0.0026, r1 0.0038
+speed 0.25: residual qpos r0 0.183 mm, r1 0.194 mm; qvel r0 0.0042, r1 0.0042
+speed 0.3: residual qpos r0 0.217 mm, r1 0.208 mm; qvel r0 0.0049, r1 0.0045
+speed 0.5: residual qpos r0 0.275 mm, r1 0.240 mm; qvel r0 0.0061, r1 0.0052
+speed 1.0: residual qpos r0 0.309 mm, r1 0.291 mm; qvel r0 0.0068, r1 0.0063
+best speed 0.2
+robot0: qpos coefs [g, gv, tgt, 1] [0.7005 0.0134 0.2862 0.0002], qvel coefs [-6.404   0.0437  6.1294  0.0046]
+robot1: qpos coefs [g, gv, tgt, 1] [0.7399 0.0196 0.238  0.0006], qvel coefs [-5.5824  0.1757  5.1194  0.0119]
+finger symmetry: max |qpos0 + qpos1| at t<14: 0.0002414193  qvel: 0.003156066
+rms qpos change per step t<14: 1.8572421 mm; rms qvel 0.032440435
+
+```

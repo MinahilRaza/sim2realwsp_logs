@@ -1,0 +1,6 @@
+OUTPUT of code run 70 of at most 150:
+```
+robot0 n=660: d radial cmd for +1.4cm outward shift of: hown +0.0039, g_only +0.0033, habs_only +0.0006, pot +0.0005, potandh +0.0027
+robot1 n=660: d radial cmd for +1.4cm outward shift of: hown +0.0064, g_only +0.0060, habs_only +0.0005, pot +0.0010, potandh +0.0096
+
+```

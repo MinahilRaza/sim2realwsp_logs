@@ -1,0 +1,25 @@
+OUTPUT of code run 77 of at most 150:
+```
+gate unit check: max |pre0[229] - 250*s| = 0.00000
+close fraction on open-fingered dive states vs grip-site depth below the estimated top (cm):
+  C3 saved       TARGET near: 0.4:0.00 0.8:0.00 1.0:0.00 1.2:0.00 1.4:0.02 1.6:0.31 1.8:0.87 2.0:0.98 2.2:1.00 2.5:1.00 3.0:1.00
+  C3 saved       TARGET far : 0.4:0.00 0.8:0.00 1.0:0.00 1.2:0.00 1.4:0.00 1.6:0.05 1.8:0.64 2.0:0.96 2.2:1.00 2.5:1.00 3.0:1.00
+  C3 saved       TRAIN  near: 0.4:0.00 0.8:0.00 1.0:0.00 1.2:0.00 1.4:0.00 1.6:0.24 1.8:0.79 2.0:0.92 2.2:0.97 2.5:0.98 3.0:0.98
+  C3 saved       TRAIN  far : 0.4:0.00 0.8:0.00 1.0:0.00 1.2:0.00 1.4:0.00 1.6:0.00 1.8:0.15 2.0:0.70 2.2:0.88 2.5:0.92 3.0:0.93
+  R2 roll-aware  TARGET near: 0.4:0.00 0.8:0.00 1.0:0.08 1.2:0.33 1.4:0.72 1.6:0.93 1.8:1.00 2.0:1.00 2.2:1.00 2.5:1.00 3.0:1.00
+  R2 roll-aware  TARGET far : 0.4:0.00 0.8:0.00 1.0:0.00 1.2:0.00 1.4:0.03 1.6:0.10 1.8:0.43 2.0:0.73 2.2:0.97 2.5:1.00 3.0:1.00
+  R2 roll-aware  TRAIN  near: 0.4:0.00 0.8:0.18 1.0:0.43 1.2:0.65 1.4:0.85 1.6:0.93 1.8:0.96 2.0:0.97 2.2:0.98 2.5:0.98 3.0:0.98
+  R2 roll-aware  TRAIN  far : 0.4:0.00 0.8:0.00 1.0:0.00 1.2:0.00 1.4:0.02 1.6:0.03 1.8:0.14 2.0:0.45 2.2:0.72 2.5:0.91 3.0:0.93
+linear roll estimate in these groups: target near -0.17 far -0.29 | train near -0.09 far -0.29
+  TRAIN R2 pre-contact        n   7163 | close frac orig 0.168 new 0.025 | arm |d action| mean 0.007 p95 0.039
+  TRAIN R2 hold near floor    n   1700 | close frac orig 0.899 new 0.868 | arm |d action| mean 0.018 p95 0.113
+  TRAIN R2 hold lifted        n   3402 | close frac orig 0.879 new 0.882 | arm |d action| mean 0.005 p95 0.030
+  TRAIN R2 placed, hand free  n  31772 | close frac orig 0.486 new 0.000 | arm |d action| mean 0.005 p95 0.021
+  TRAIN R2 other              n   5963 | close frac orig 0.523 new 0.373 | arm |d action| mean 0.018 p95 0.100
+  TARGET R2 pre-contact        n   1859 | close frac orig 0.160 new 0.015 | arm |d action| mean 0.008 p95 0.040
+  TARGET R2 hold near floor    n    627 | close frac orig 0.900 new 0.888 | arm |d action| mean 0.019 p95 0.116
+  TARGET R2 hold lifted        n    410 | close frac orig 0.880 new 0.885 | arm |d action| mean 0.007 p95 0.038
+  TARGET R2 placed, hand free  n   3483 | close frac orig 0.470 new 0.000 | arm |d action| mean 0.006 p95 0.025
+  TARGET R2 other              n   3624 | close frac orig 0.553 new 0.237 | arm |d action| mean 0.019 p95 0.106
+
+```

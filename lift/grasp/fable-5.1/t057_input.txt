@@ -1,0 +1,13 @@
+OUTPUT of code run 56 of at most 150:
+```
+dq/dz (rad per m): [-0.38 -2.24 -0.46 -0.79 -0.31 -0.62 -0.29]  R2: [0.29 0.8  0.36 0.14 0.11 0.15 0.15]
+virtual raise -0.02 m: hold dz cmd +0.815 (base +0.196) -> G_tot -0.310 mm/step per cm ; a7 0.29
+virtual raise -0.01 m: hold dz cmd +0.530 (base +0.196) -> G_tot -0.335 mm/step per cm ; a7 0.38
+virtual raise +0.01 m: hold dz cmd -0.144 (base +0.196) -> G_tot -0.340 mm/step per cm ; a7 0.55
+virtual raise +0.02 m: hold dz cmd -0.462 (base +0.196) -> G_tot -0.329 mm/step per cm ; a7 0.62
+joints-only raise -0.01: dz cmd +0.419 -> gain -0.224 per cm
+joints-only raise +0.01: dz cmd -0.018 -> gain -0.214 per cm
+TRAIN virtual raise -0.01: G_tot -0.398 per cm
+TRAIN virtual raise +0.01: G_tot -0.384 per cm
+
+```

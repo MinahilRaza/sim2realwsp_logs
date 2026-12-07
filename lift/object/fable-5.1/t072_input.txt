@@ -1,0 +1,13 @@
+OUTPUT of code run 71 of at most 150:
+```
+M0 settle median 0.0028 ; with +0.5cm perceived cube shift -0.0017 -> shift ratio 0.89 per unit
+M0 settle mean train 0.0020 target 0.0020 -> delta = 0.0022 m
+M1 = f0.5 k1.3 + gated 2.2mm | train: valid 300/300 settle g2c_y mean +0.0001 sd 0.0047 max|.| 0.0120 slope 0.175 | target: valid 60/60 settle g2c_y mean +0.0001 sd 0.0059 max|.| 0.0122 slope 0.169
+diff-in-prediction estimate M1 settle (cm): train mean +0.05 sd 0.29 p95|.| 0.56 max|.| 0.66 | target mean +0.05 sd 0.33 max|.| 0.62
+target max offset+extent: 3.99 cm (recorded 4.92; eps>=4.2: 0)
+train |offset|>1.0cm: recorded 0.27, M1 est 0.00 ; >0.7cm: recorded 0.43, M1 est 0.00
+hover profile train [ 0.0301  0.0201  0.0088 -0.0023 -0.0127] | target [ 0.0368  0.026   0.0122 -0.0011 -0.0134]
+tr hover vz base 0.00081 M1 0.00086 | a7 mean base 0.48 M1 0.47 | rel frac base 0.24 M1 0.25
+tg hover vz base 0.00125 M1 0.00118 | a7 mean base 0.42 M1 0.44 | rel frac base 0.27 M1 0.27
+
+```

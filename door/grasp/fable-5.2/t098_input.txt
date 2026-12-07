@@ -1,0 +1,6 @@
+OUTPUT of code run 97 of at most 150:
+```
+submitted edit equals Q3: True | equals best_4: True | changed entries per tensor: {'W0': 698, 'b0': 256, 'W1': 1021, 'b1': 256, 'W2': 8, 'b2': 8} | edited(): ['W0', 'W1', 'W2', 'b0', 'b1', 'b2']
+notes length: 10938
+
+```

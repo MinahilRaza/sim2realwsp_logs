@@ -1,0 +1,35 @@
+OUTPUT of code run 99 of at most 150:
+```
+def R_to_quat_batch(R, ref):
+    # rotation matrices [N,3,3] -> quaternion xyzw, sign aligned with reference quaternions
+    N_ = R.shape[0]; qo = np.zeros((N_, 4))
+    tr_ = np.trace(R, axis1=1, axis2=2)
+    w = np.sqrt(np.maximum(0, 1 + tr_)) / 2; x = np.sqrt(np.maximum(0, 1 + R[:, 0, 0] - R[:, 1, 1] - R[:, 2, 2])) / 2
+    y = np.sqrt(np.maximum(0, 1 - R[:, 0, 0] + R[:, 1, 1] - R[:, 2, 2])) / 2; z = np.sqrt(np.maximum(0, 1 - R[:, 0, 0] - R[:, 1, 1] + R[:, 2, 2])) / 2
+    # choose signs from the largest component
+    cand = np.stack([x, y, z, w], 1); k = np.argmax(cand, 1)
+    for i in range(N_):
+        Ri = R[i]
+        if k[i] == 3: q_ = [(Ri[2, 1] - Ri[1, 2]) / (4 * w[i]), (Ri[0, 2] - R
+def quat_to_R_batch(q):  # xyzw, [N,4] -> [N,3,3]
+    x, y, z, w = q[:, 0], q[:, 1], q[:, 2], q[:, 3]
+    R = np.stack([1-2*(y*y+z*z), 2*(x*y-z*w), 2*(x*z+y*w),
+                  2*(x*y+z*w), 1-2*(x*x+z*z), 2*(y*z-x*w),
+                  2*(x*z-y*w), 2*(y*z+x*w), 1-2*(x*x+y*y)], axis=-1)
+    return R.reshape(-1, 3, 3)
+
+quat round-trip error: 0.0 | fk(eef) vs obs eef error (mm): 0.2319411139197758
+                           joint_rms        grip_abs        along_mm        
+edit                             V10     V4      V10     V4      V10      V4
+phase                                                                       
+t<5                            0.044  0.042    0.033  0.030  -39.298 -39.762
+reach t 5-20                   0.032  0.031    0.025  0.025  -41.861 -42.279
+approach t 20-35               0.045  0.047    0.016  0.019  -43.977 -44.342
+near, |q|<0.1, h<.05, t<90     0.041  0.043    0.038  0.038  -43.882 -44.020
+turn q 0.1-0.5                 0.042  0.068    0.083  0.124  -41.652 -39.034
+turn q 0.5-0.9                 0.061  0.098    0.048  0.124  -43.922 -37.299
+turn q 0.9-1.13                0.074  0.074    0.080  0.052  -48.255 -41.148
+pull .05<h<.3                  0.045  0.037    0.060  0.044  -48.615 -47.376
+hold h>.3                      0.022  0.021    0.033  0.033  -44.724 -44.630
+
+```

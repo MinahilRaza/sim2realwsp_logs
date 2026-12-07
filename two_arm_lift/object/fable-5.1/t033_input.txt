@@ -1,0 +1,18 @@
+OUTPUT of code run 32 of at most 150:
+```
+original                     TARGET: cross t med 15.0, inward med  47.3 (90%  80.2), frac inward>30 0.78, |along| med 25.3, no-cross 0.00, align t med 50.0, frac aligned<45 0.30
+                             TRAIN : cross t med 22.0, inward med  16.0 (90%  55.5), frac inward>30 0.40, |along| med 47.0, no-cross 0.00, align t med 50.0, frac aligned<45 0.20
+lat gain x1.5                TARGET: cross t med 14.0, inward med  40.9 (90%  69.6), frac inward>30 0.70, |along| med 23.4, no-cross 0.00, align t med 50.0, frac aligned<45 0.38
+                             TRAIN : cross t med 21.0, inward med  11.4 (90%  44.4), frac inward>30 0.24, |along| med 41.0, no-cross 0.00, align t med 50.0, frac aligned<45 0.24
+lat gain x2.0                TARGET: cross t med 14.0, inward med  38.0 (90%  63.1), frac inward>30 0.62, |along| med 21.3, no-cross 0.00, align t med 50.0, frac aligned<45 0.35
+                             TRAIN : cross t med 21.0, inward med  11.4 (90%  37.5), frac inward>30 0.16, |along| med 36.6, no-cross 0.00, align t med 50.0, frac aligned<45 0.22
+lat gain x3.0                TARGET: cross t med 13.0, inward med  29.8 (90%  59.3), frac inward>30 0.50, |along| med 19.1, no-cross 0.00, align t med 50.0, frac aligned<45 0.40
+                             TRAIN : cross t med 21.0, inward med   7.4 (90%  30.9), frac inward>30 0.12, |along| med 31.3, no-cross 0.00, align t med 50.0, frac aligned<45 0.34
+shoulder out x0.5            TARGET: cross t med 15.0, inward med  46.8 (90%  75.4), frac inward>30 0.70, |along| med 27.3, no-cross 0.00, align t med 50.0, frac aligned<45 0.28
+                             TRAIN : cross t med 22.5, inward med  15.2 (90%  53.4), frac inward>30 0.38, |along| med 48.4, no-cross 0.00, align t med 50.0, frac aligned<45 0.22
+shoulder out x0.33           TARGET: cross t med 17.0, inward med  40.7 (90%  72.9), frac inward>30 0.62, |along| med 30.9, no-cross 0.03, align t med 50.0, frac aligned<45 0.25
+                             TRAIN : cross t med 24.5, inward med  14.2 (90%  57.0), frac inward>30 0.26, |along| med 51.5, no-cross 0.08, align t med 50.0, frac aligned<45 0.20
+shoulder out x0.25           TARGET: cross t med 20.5, inward med  34.8 (90%  75.5), frac inward>30 0.60, |along| med 36.6, no-cross 0.05, align t med 50.0, frac aligned<45 0.23
+                             TRAIN : cross t med 33.0, inward med  14.2 (90%  59.4), frac inward>30 0.22, |along| med 55.8, no-cross 0.26, align t med 50.0, frac aligned<45 0.18
+
+```

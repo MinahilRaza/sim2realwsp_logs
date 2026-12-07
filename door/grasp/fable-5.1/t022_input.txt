@@ -1,0 +1,11 @@
+OUTPUT of code run 21 of at most 150:
+```
+speed 0.05 ctrl at t=3,6,9,12,15: [0.2  0.25 0.3  0.45 0.6 ] q0: [0.0138 0.0078 0.0034 0.0014 0.001 ]
+speed 0.1 ctrl at t=3,6,9,12,15: [0.4 0.5 0.6 0.9 1. ] q0: [0.0138 0.0078 0.0034 0.0014 0.001 ]
+speed 0.2 ctrl at t=3,6,9,12,15: [0.8 1.  1.  1.  1. ] q0: [0.0138 0.0078 0.0034 0.0014 0.001 ]
+train mean ctrl state turn 0.21 pull 0.65, frac of pull steps saturated closed 0.25
+  per-episode pull ctrl: [ 0.99  0.54  0.6   0.64  0.94  0.46  0.94  0.99  0.85  0.7   0.96  0.89  0.65  0.7   0.62 -0.02  0.77  0.85  0.79  0.95]
+target mean ctrl state turn -0.00 pull 0.58, frac of pull steps saturated closed 0.16
+  per-episode pull ctrl: [ 0.84  0.88  0.86  0.66  0.7  -0.13  0.33  0.34 -0.07  0.72  0.82  0.47  0.89  0.82  0.42  0.36  0.83  0.73]
+
+```

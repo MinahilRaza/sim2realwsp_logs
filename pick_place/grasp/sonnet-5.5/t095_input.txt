@@ -1,0 +1,16 @@
+OUTPUT of code run 93 of at most 150:
+```
+c=0.75 D=14: n=75 releases before train release (valid) 3, landing outside 0 []
+c=0.75 D=16: n=75 releases before train release (valid) 1, landing outside 0 []
+c=0.75 D=18: n=75 releases before train release (valid) 1, landing outside 0 []
+c=1.00 D=14: n=75 releases before train release (valid) 6, landing outside 0 []
+c=1.00 D=16: n=75 releases before train release (valid) 2, landing outside 0 []
+c=1.00 D=18: n=75 releases before train release (valid) 2, landing outside 0 []
+c=1.25 D=14: n=75 releases before train release (valid) 8, landing outside 0 []
+c=1.25 D=16: n=75 releases before train release (valid) 4, landing outside 0 []
+c=1.25 D=18: n=75 releases before train release (valid) 2, landing outside 0 []
+c=1.50 D=14: n=75 releases before train release (valid) 9, landing outside 0 []
+c=1.50 D=16: n=75 releases before train release (valid) 5, landing outside 0 []
+c=1.50 D=18: n=75 releases before train release (valid) 3, landing outside 0 []
+
+```

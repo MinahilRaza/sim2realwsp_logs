@@ -1,0 +1,17 @@
+OUTPUT of code run 18 of at most 150:
+```
+train approach: mean |a_t - a_t-1| = 0.151, per action [0.1  0.07 0.   0.15 0.14 0.22 0.19 0.33]
+train turn: mean |a_t - a_t-1| = 0.306, per action [0.29 0.04 0.23 0.3  0.28 0.31 0.19 0.82]
+train release: mean |a_t - a_t-1| = 0.156, per action [0.11 0.06 0.1  0.13 0.12 0.21 0.12 0.4 ]
+obs sd quats [0.015 0.099 0.059 0.087 0.089 0.083 0.028 0.1  ]
+obs sd joint_pos [0.195 0.316 0.152 0.081 0.052 0.323 0.021]
+obs sd cos [0.045 0.13  0.054 0.045 0.005 0.051 0.014] sin [0.187 0.281 0.14  0.067 0.052 0.312 0.015]
+clip_obs 10.0 eps 1e-08
+target succ early-turn actions [ 0.68  0.98  0.07  0.52  0.03  0.5   0.06 -0.02] jvel [ 0.075  0.09  -0.055  0.016  0.003  0.06  -0.005] grip [ 0.035 -0.027] quat_site2 0.0432
+target fail early-turn actions [ 0.7   0.97 -0.09  0.71  0.02  0.56  0.02  0.02] jvel [ 0.079  0.093 -0.058  0.027  0.003  0.057 -0.003] grip [ 0.036 -0.03 ] quat_site2 0.0415
+train       early-turn actions [ 0.69  0.91 -0.05  0.69  0.04  0.56  0.08  0.03] jvel [ 0.096  0.124 -0.064  0.046  0.005  0.076 -0.   ] grip [ 0.036 -0.031] quat_site2 0.0506
+succ steps in early turn per ep [48 29 41 41 42 35 37 36 41 40 40]
+fail steps in early turn per ep [43 47 50 47 45 48 44 37]
+train steps in early turn per ep (mean) 29.8
+
+```

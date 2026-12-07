@@ -1,0 +1,56 @@
+OUTPUT of code run 83 of at most 150:
+```
+===== make_AB (116 chars) =====
+def make_AB(x=1.0, d=d_B, m=mref_B, g=gamB):
+    return edit_shoulder_dir(W_B, d, m, {r: x * g[r] for r in (0, 1)})
+
+===== edit_shoulder_dir (366 chars) =====
+def edit_shoulder_dir(W, dvec, mref, gammas):
+    """trial edit: shoulder_r' = shoulder_r - gamma_r * dvec.(h1 - mref)   (rows 1 and 9 of W2, and b2)"""
+    Wn = {k: v.copy() for k, v in W.items()}
+    for r in (0, 1):
+        j = 8*r + 1
+        Wn['W2'][j] = W['W2'][j] - gammas[r] * dvec
+        Wn['b2'][j] = W['b2'][j] + gammas[r] * (dvec @ mref)
+    return Wn
+
+===== eval_cand (1123 chars) =====
+def eval_cand(name, Wx, n_steps=300, freeze=True, show=True):
+    fnx = lambda o: policy_act(Wx, o.astype(np.float32))
+    res = {}
+    for env, o_init, b in (('TARGET', init_T, 0.084), ('TRAIN', init_R, 0.07)):
+        P, A_ = free_rollout_freeze(fnx, o_init, n_steps, b, freeze=freeze)
+        tds = [touchdown(P, r, b) for r in (0, 1)]
+        clean = [(td['t'] >= 0) & (td['sd'] > 0.004) for td in tds]
+        tmed = [np.median(td['t'][td['t'] >= 0]) if (td['t'] >= 0).any() else np.nan for td in tds]
+        t90 = [np.percentile(td['t'][td['t'] >= 0], 90) if (td['t'] >= 0).any() else np.nan for td in tds]
+        nd = [np.mean(td['t'] < 0) for td in tds]
+        zmax = [np.median(P[:, :, 56 + 50*r].max(1) - P[:, 0, 56 + 50*r]) * 1000 for r in (0, 1)]
+        res[env] = dict(P=P, A=A_, td=tds, clean=clean)
+        if show: print(f'  {name:26s} {env:6s} clean r0 {clean[0].mean():.2f} r1 {clean[1].mean():.2f} both {(clean[0] & clean[1]).mean():.2f} | t_touch med {tmed[0]:.0f}/{tmed[1]:.0f} p90 {t90[0]:.0f}/{t90[1]:.0f} | not down {nd[0]:.2f}/{nd[1]:.2f} | rise mm {zmax[0]:.0f}/{zmax[1]:.0f}')
+    return res
+
+===== audit (777 chars) =====
+def audit(lab, obs, masks):
+    a_o = policy_act(W_orig, obs.reshape(-1, 119)).reshape(obs.shape[:2] + (16,)); a_f = policy_act(W_fin, obs.reshape(-1, 119)).reshape(obs.shape[:2] + (16,))
+    d = a_f - a_o
+    for k, m_ in masks.items():
+        dd = d[m_]
+        if len(dd) == 0: continue
+        sh = np.sqrt(np.mean(dd[:, [1, 9]]**2)); oth = np.sqrt(np.mean(dd[:, [0, 2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 14]]**2)); gr = np.sqrt(np.mean(dd[:, [7, 15]]**2))
+        flip = np.mean(np.sign(a_f[m_][:, [7, 15]]) != np.sign(a_o[m_][:, [7, 15]]))
+        print(f'  {lab} {k:22s} n={len(dd):6d}: post-clip action change rms: shoulders {sh:.3f} (mean r0 {dd[:, 1].mean():+.3f}, r1 {dd[:, 9].mean():+.3f}) | other joints {oth:.3f} | grippers {gr:.3f}, gripper sign flips {flip:.3f}')
+
+===== td_summary (722 chars) =====
+def td_summary(name, P, b, grasp_first=None, show=True):
+    res = {}
+    for r in (0, 1):
+        td = touchdown(P, r, b); ok = td['t'] >= 0; res[r] = td
+        if show:
+            g = P[np.arange(len(P)), np.maximum(td['t'], 0)]
+            gl = g2h_local(g, r) * (np.array([1, 1, 1]) if r == 0 else np.array([-1, -1, 1]))
+            print(f' {name} r{r}: touch in {ok.mean():.2f}; t_touch 10/50/90 {np.nanpercentile(td["t"][ok], [10, 50, 90])}; sd mm 10/25/50/75 {np.round(np.nanpercentile(td["sd"][ok], [10, 25, 50, 75]) * 1000, 1)}; share sd>4mm {(td["sd"][ok] > 0.004).mean():.2f}; straddle {td["straddle"][ok].mean():.2f}; g2h_local at touch median {np.round(np.median(gl[ok], 0) * 1000, 1)} mm')
+    return res
+
+
+```

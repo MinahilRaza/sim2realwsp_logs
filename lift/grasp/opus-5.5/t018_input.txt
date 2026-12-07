@@ -1,0 +1,22 @@
+OUTPUT of code run 17 of at most 150:
+```
+ep6 target base uz 0.00258 ux 0.00248 a1 -0.08 a3 0.02 a5 0.05
+swap cube_pos             from train-hold -> uz +0.01094 ux +0.00859
+swap cube_quat            from train-hold -> uz +0.00311 ux +0.00266
+swap gripper_to_cube_pos  from train-hold -> uz +0.00890 ux +0.00469
+swap joint_pos            from train-hold -> uz -0.00179 ux -0.00342
+swap joint_pos_cos        from train-hold -> uz +0.00350 ux +0.00492
+swap joint_pos_sin        from train-hold -> uz -0.00288 ux -0.00503
+swap joint_vel            from train-hold -> uz +0.00264 ux +0.00152
+swap joint_acc            from train-hold -> uz +0.00330 ux +0.00307
+swap eef_pos              from train-hold -> uz -0.00274 ux -0.00045
+swap eef_quat             from train-hold -> uz -0.00131 ux +0.00273
+swap eef_quat_site        from train-hold -> uz +0.00372 ux +0.00749
+swap gripper_qpos         from train-hold -> uz +0.00929 ux +0.00574
+swap gripper_qvel         from train-hold -> uz +0.00262 ux +0.00244
+eef obs + 0.01 uz 0.00062
+eef obs + 0.02 uz -0.00133
+eef obs + 0.03 uz -0.00329
+ep6 target g2c mean [-0.0032  0.0104 -0.0114] train-hold g2c [-0.0088  0.0035  0.0075]
+
+```

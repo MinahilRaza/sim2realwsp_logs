@@ -1,0 +1,8 @@
+HYPOTHESIS: The pot body is 1.2× larger so the handle loops/rim are 2.8 cm higher; the policy's descent profile is nearly open-loop in absolute height (hardly reacts to the gripper-to-handle vector), so the fingers land on the handle loop 4–9 cm inboard of the bar and the arm stalls in contact (large down/outward commands, zero motion).
+
+Run 46 confirms the stall is a contact stall, not convergence: in the frozen states the policy commands 10–45 mm/step outward and 10–30 mm/step downward, yet the eef moves <0.5 mm/step, with the eef consistently 17–26 mm above the handle plane (fingertips on the loop/rim). The fix must therefore shift the approach ≈3 cm upward (descend only after passing outside the bar). The most learned-behaviour-preserving way is a "perception shift": tell the network through first-layer biases that everything pot-related is 2.8 cm lower and its own end-effector 2.8 cm lower too (training-consistent fiction: handle z 0.958→0.93, pot z 0.884→0.870, eef z −0.028, relative vector unchanged), so it reproduces its training actions at a true height 2.8 cm higher. I now test how strongly the intended vertical motion responds to each component of that shift on target approach states (t=5–30) and compare with training approach states, for several strengths; if the eef-z/handle-z shift raises the intended motion by several mm/step the pathway exists and the edit is viable, otherwise the network uses joint angles and I need a different lever.
+
+```python
+sd=np.sqrt(NORM['obs_var']+NORM['epsilon']) if isinstance(NORM,dict) else None
+print(type(NORM), (list(NORM.keys()) if isinstance(NORM,dict) else NORM))
+```

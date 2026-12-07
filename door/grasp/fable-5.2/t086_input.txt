@@ -1,0 +1,31 @@
+OUTPUT of code run 85 of at most 150:
+```
+W0: columns changed: [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63] ; rows with changes outside cols 60/61: [ 61 191 215]
+W1: columns fully or partly changed: [(61, 256), (191, 256), (215, 256)] ; rows changed in >1 entries beyond those columns: [164]
+W2: columns changed: [164]  b2 delta: [-0.058 -1.236  0.168 -1.495  0.843 -0.709  0.076 -0.753]
+ L0 unit 61 (A lag): reads obs [ 6 13 60 61], weight per raw unit [ -30.   -5. -800. -800.], bias(raw-equivalent) -2.800
+ L0 unit 191 (B pinned): reads obs [ 6 13 60 61], weight per raw unit [  -30.    -5. -3000. -1000.], bias(raw-equivalent) -4.000
+ L0 unit 215 (V moving): reads obs [62], weight per raw unit [166.7], bias(raw-equivalent) -5.000
+ L1 relay 164: weights from A,B,V = [ 4. -4. -4.], bias -8.000, other inputs max |w| 0.0000
+ W1 outgoing: col A max|w| off relay 0.0000 ; col V max|w| off relay 0.0000 ; col B norm 4.268 (injection)
+closed-form re-read reproduces Q3 on untouched layer-0 rows: max |dW0| 2.78e-17, max |db0| 0.00e+00
+
+target: relay-off deviation of Q3 from reread-only, by phase (mean over 7 arm joints | max | a7 sign flips):
+   approach t<30      n    600 | mean 0.0156 | max 0.097 | a7 sign differs in 0.0033 of states
+   entry |hq|<.15     n   1058 | mean 0.0441 | max 1.349 | a7 sign differs in 0.0425 of states
+   turn               n    982 | mean 0.0153 | max 1.029 | a7 sign differs in 0.0081 of states
+   pull hinge .02-.3  n   1786 | mean 0.0143 | max 0.084 | a7 sign differs in 0.0028 of states
+   hold hinge>.3      n   5041 | mean 0.0069 | max 0.055 | a7 sign differs in 0.0000 of states
+  stalled, non-pinned lag states: n 347 in 4 episodes | depth cmd original median -0.91 (advance<0) | Q3 median +1.88, share >= 0: 1.000 | a7<0 share: orig 0.97, Q3 1.00
+  hold: depth cmd (retreat = pull, >0) original -0.654, reread-only -0.805, Q3 -0.801
+
+train: relay-off deviation of Q3 from reread-only, by phase (mean over 7 arm joints | max | a7 sign flips):
+   approach t<30      n   3000 | mean 0.0163 | max 0.124 | a7 sign differs in 0.0087 of states
+   entry |hq|<.15     n   5237 | mean 0.0177 | max 1.273 | a7 sign differs in 0.0168 of states
+   turn               n   5738 | mean 0.0107 | max 0.996 | a7 sign differs in 0.0042 of states
+   pull hinge .02-.3  n   6742 | mean 0.0107 | max 0.112 | a7 sign differs in 0.0067 of states
+   hold hinge>.3      n  29257 | mean 0.0046 | max 0.054 | a7 sign differs in 0.0002 of states
+  stalled, non-pinned lag states: n 7 in 1 episodes | depth cmd original median -1.32 (advance<0) | Q3 median +1.57, share >= 0: 1.000 | a7<0 share: orig 0.57, Q3 1.00
+  hold: depth cmd (retreat = pull, >0) original -0.725, reread-only -0.786, Q3 -0.783
+
+```

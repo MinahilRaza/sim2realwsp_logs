@@ -1,0 +1,25 @@
+OUTPUT of code run 14 of at most 150:
+```
+stalled target failures: lower finger pad centre height above rim/bar top (local z - 0.084), median over t=40..100; and its (x,y)
+ seed  0 r0: lower pad z-0.084 = +0.0117  xy=(-0.029,+0.157)  other pad xy=(-0.002,+0.096) z-0.084=+0.0214  eef moved 16.1 mm  grasp-phase share 0.00
+ seed  0 r1: lower pad z-0.084 = +0.0064  xy=(+0.101,+0.067)  other pad xy=(+0.035,+0.097) z-0.084=+0.0087  eef moved 4.0 mm  grasp-phase share 0.00
+ seed  1 r0: lower pad z-0.084 = +0.0029  xy=(-0.089,+0.198)  other pad xy=(-0.049,+0.145) z-0.084=+0.0093  eef moved 38.3 mm  grasp-phase share 0.00
+ seed  1 r1: lower pad z-0.084 = -0.0024  xy=(+0.056,+0.104)  other pad xy=(+0.034,+0.103) z-0.084=-0.0021  eef moved 14.0 mm  grasp-phase share 0.64
+ seed  3 r0: lower pad z-0.084 = -0.0078  xy=(+0.009,+0.141)  other pad xy=(-0.001,+0.072) z-0.084=+0.0002  eef moved 42.4 mm  grasp-phase share 0.00
+ seed  3 r1: lower pad z-0.084 = +0.0091  xy=(-0.014,+0.095)  other pad xy=(+0.025,+0.165) z-0.084=+0.0119  eef moved 2.7 mm  grasp-phase share 0.00
+ seed  4 r0: lower pad z-0.084 = -0.0006  xy=(-0.015,+0.145)  other pad xy=(-0.018,+0.075) z-0.084=+0.0096  eef moved 12.7 mm  grasp-phase share 0.00
+ seed  4 r1: lower pad z-0.084 = +0.0090  xy=(+0.079,+0.086)  other pad xy=(+0.021,+0.127) z-0.084=+0.0125  eef moved 19.7 mm  grasp-phase share 0.00
+ seed  5 r0: lower pad z-0.084 = +0.0102  xy=(-0.022,+0.090)  other pad xy=(-0.014,+0.163) z-0.084=+0.0121  eef moved 39.4 mm  grasp-phase share 0.00
+ seed  5 r1: lower pad z-0.084 = -0.0220  xy=(-0.008,+0.163)  other pad xy=(-0.008,+0.185) z-0.084=-0.0217  eef moved 71.9 mm  grasp-phase share 0.93
+ seed  7 r0: lower pad z-0.084 = +0.0111  xy=(+0.029,+0.139)  other pad xy=(-0.023,+0.086) z-0.084=+0.0186  eef moved 11.3 mm  grasp-phase share 0.00
+ seed  7 r1: lower pad z-0.084 = +0.0087  xy=(-0.028,+0.096)  other pad xy=(+0.042,+0.137) z-0.084=+0.0093  eef moved 1.1 mm  grasp-phase share 0.00
+ seed  8 r0: lower pad z-0.084 = +0.0097  xy=(-0.046,+0.087)  other pad xy=(+0.031,+0.076) z-0.084=+0.0128  eef moved 36.3 mm  grasp-phase share 0.00
+ seed  8 r1: lower pad z-0.084 = -0.0273  xy=(+0.058,+0.157)  other pad xy=(+0.032,+0.149) z-0.084=-0.0268  eef moved 35.8 mm  grasp-phase share 1.00
+ seed  9 r0: lower pad z-0.084 = +0.0113  xy=(+0.047,+0.148)  other pad xy=(+0.014,+0.084) z-0.084=+0.0195  eef moved 18.8 mm  grasp-phase share 0.00
+ seed  9 r1: lower pad z-0.084 = +0.0091  xy=(-0.022,+0.095)  other pad xy=(+0.039,+0.148) z-0.084=+0.0111  eef moved 1.3 mm  grasp-phase share 0.00
+ seed 10 r0: lower pad z-0.084 = +0.0108  xy=(+0.053,+0.136)  other pad xy=(+0.019,+0.072) z-0.084=+0.0174  eef moved 8.8 mm  grasp-phase share 0.00
+ seed 10 r1: lower pad z-0.084 = +0.0048  xy=(+0.003,+0.107)  other pad xy=(+0.052,+0.166) z-0.084=+0.0088  eef moved 3.8 mm  grasp-phase share 0.00
+ seed 11 r0: lower pad z-0.084 = -0.0211  xy=(+0.033,+0.136)  other pad xy=(+0.058,+0.141) z-0.084=-0.0196  eef moved 110.3 mm  grasp-phase share 1.00
+ seed 11 r1: lower pad z-0.084 = -0.0101  xy=(+0.031,+0.136)  other pad xy=(+0.059,+0.149) z-0.084=-0.0081  eef moved 68.3 mm  grasp-phase share 0.92
+
+```

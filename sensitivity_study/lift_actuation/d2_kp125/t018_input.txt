@@ -1,0 +1,33 @@
+OUTPUT of code run 16 of at most 150:
+```
+J rows xyz, cols joints (pregrasp)
+ [[ 0.0052 -0.3901 -0.0024  0.5527  0.0072  0.1894 -0.0001]
+ [ 0.5474 -0.0085  0.6616  0.0045 -0.0759  0.023   0.0006]
+ [ 0.     -0.5472 -0.0122  0.2644  0.0034  0.1125 -0.    ]]
+j1 full: mm/step [-3.3939 -0.0739 -4.7609]  j3 full [4.8083 0.0395 2.3006]
+== per-joint lead, gain 1
+  reach    target: d1 0.891/T6.0 d2 1.068/T9.0 d3 1.120/T11.9 | train d0 0.497/T56.3 | per-state d2 median 0.000, frac<1.03 1.00
+  pregrasp target: d1 1.002/T5.8 d2 1.148/T8.7 d3 1.180/T11.6 | train d0 0.492/T28.0 | per-state d2 median 0.000, frac<1.03 1.00
+  hold     target: d1 1.206/T5.3 d2 1.215/T8.3 d3 1.206/T11.2 | train d0 0.919/T66.3 | per-state d2 median 0.000, frac<1.03 1.00
+== per-joint lead; gains wob .4, j1 .6, j3 .85
+  reach    target: d1 0.488/T8.7 d2 0.785/T12.5 d3 0.912/T15.3 | train d0 0.408/T65.5 | per-state d2 median 0.768, frac<1.03 1.00
+  pregrasp target: d1 0.529/T7.0 d2 0.855/T11.0 d3 0.964/T14.0 | train d0 0.512/T100.4 | per-state d2 median 0.861, frac<1.03 1.00
+  hold     target: d1 0.935/T107.9 d2 0.952/T7.5 d3 1.003/T10.0 | train d0 0.526/T74.6 | per-state d2 median 0.994, frac<1.03 0.84
+== per-joint lead; gains wob .4, j1 .6, j3 .6
+  reach    target: d1 0.475/T7.0 d2 0.789/T12.9 d3 0.913/T15.5 | train d0 0.000/Tinf | per-state d2 median 0.752, frac<1.03 1.00
+  pregrasp target: d1 0.622/T6.1 d2 0.833/T10.8 d3 0.960/T13.8 | train d0 0.515/T90.1 | per-state d2 median 0.841, frac<1.03 1.00
+  hold     target: d1 0.929/T103.9 d2 0.934/T96.1 d3 0.976/T12.6 | train d0 0.527/T76.5 | per-state d2 median 0.944, frac<1.03 1.00
+== uniform lead+cut; gains wob .4, j1 .6, j3 .85
+  reach    target: d1 0.492/T8.7 d2 0.784/T12.5 d3 0.911/T15.3 | train d0 0.418/T68.9 | per-state d2 median 0.767, frac<1.03 1.00
+  pregrasp target: d1 0.576/T8.2 d2 0.863/T11.1 d3 0.967/T14.0 | train d0 0.442/T39.4 | per-state d2 median 0.855, frac<1.03 1.00
+  hold     target: d1 0.936/T101.4 d2 0.942/T96.3 d3 0.992/T12.6 | train d0 0.933/T125.0 | per-state d2 median 0.955, frac<1.03 1.00
+== uniform lead, half v cut; gains wob .4, j1 .6, j3 .85
+  reach    target: d1 0.563/T6.8 d2 0.791/T10.1 d3 0.905/T13.6 | train d0 0.362/T32.1 | per-state d2 median 0.783, frac<1.03 1.00
+  pregrasp target: d1 0.657/T6.1 d2 0.876/T9.4 d3 0.972/T12.6 | train d0 0.377/T22.0 | per-state d2 median 0.873, frac<1.03 1.00
+  hold     target: d1 0.943/T108.8 d2 0.969/T8.6 d3 1.016/T11.9 | train d0 0.404/T2.4 | per-state d2 median 0.988, frac<1.03 0.76
+== no lead/cut; gains wob .4, j1 .6, j3 .85
+  reach    target: d1 0.739/T32.0 d2 0.848/T10.1 d3 0.923/T13.3 | train d0 0.443/T6.4 | per-state d2 median 0.857, frac<1.03 1.00
+  pregrasp target: d1 0.808/T7.9 d2 0.888/T10.7 d3 0.932/T13.0 | train d0 0.704/T66.5 | per-state d2 median 0.904, frac<1.03 1.00
+  hold     target: d1 0.963/T4.6 d2 1.000/T6.9 d3 1.023/T12.7 | train d0 0.766/T2.0 | per-state d2 median 1.057, frac<1.03 0.28
+
+```

@@ -1,0 +1,7 @@
+OUTPUT of code run 27 of at most 150:
+```
+free approach (>4cm): v_next = 0.902 v + 0.0157 lift0 + -0.006 ; R2 0.927 n 2336; steady gain 0.161 mm per mm-cmd; zero-motion cmd +0.4
+near handle (<3cm) before full close: v_next = 0.795 v + 0.0255 lift0 + 0.132 ; R2 0.851 n 762; steady gain 0.124 mm per mm-cmd; zero-motion cmd -5.2
+free approach mean dz -2.34 mean cmd -16.89
+
+```

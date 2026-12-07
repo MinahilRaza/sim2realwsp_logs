@@ -1,0 +1,36 @@
+OUTPUT of code run 9 of at most 150:
+```
+max quat step [0.0007 0.0092 0.0085 0.0026 0.0067 0.0063 0.0062 0.0057] [0.0005 0.0074 0.0061 0.003  0.0055 0.0052 0.0048 0.0051]
+quat means [0.9976 0.0145 0.065  0.0135 0.6951 0.7157 0.0364 0.0554]
+tr 30,60 most negative eig Kq lateral -103.72262265734884 sagittal -44.13220170644493
+tr held 110,200 most negative eig Kq lateral -134.73315427589068 sagittal -30.849514535993013
+tg 30,60 most negative eig Kq lateral -89.92339815905825 sagittal -31.433172715885313
+tr 30,60 T=0.00 s=1.0 target lateral rho med 1.059 p90 1.096 per 12.6 | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tr 30,60 T=0.00 s=0.5 target lateral rho med 1.000 p90 1.000 per inf | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tr 30,60 T=0.00 s=0.3 target lateral rho med 1.000 p90 1.000 per inf | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tr 30,60 T=0.09 s=1.0 target lateral rho med 1.138 p90 1.186 per 10.5 | target sagittal med 1.000 p90 1.000 | train lateral med 1.497
+tr 30,60 T=0.09 s=0.5 target lateral rho med 1.000 p90 1.003 per inf | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tr 30,60 T=0.09 s=0.3 target lateral rho med 1.000 p90 1.000 per inf | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tr 30,60 T=0.15 s=1.0 target lateral rho med 1.197 p90 1.247 per 10.0 | target sagittal med 1.000 p90 1.011 | train lateral med 2.111
+tr 30,60 T=0.15 s=0.5 target lateral rho med 1.009 p90 1.057 per 10.8 | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tr 30,60 T=0.15 s=0.3 target lateral rho med 1.000 p90 1.000 per inf | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tr held 110,200 T=0.00 s=1.0 target lateral rho med 1.123 p90 1.160 per 12.5 | target sagittal med 1.000 p90 1.000 | train lateral med 1.057
+tr held 110,200 T=0.00 s=0.5 target lateral rho med 1.000 p90 1.015 per inf | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tr held 110,200 T=0.00 s=0.3 target lateral rho med 1.000 p90 1.000 per inf | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tr held 110,200 T=0.09 s=1.0 target lateral rho med 1.205 p90 1.251 per 10.3 | target sagittal med 1.000 p90 1.000 | train lateral med 1.953
+tr held 110,200 T=0.09 s=0.5 target lateral rho med 1.019 p90 1.058 per 11.1 | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tr held 110,200 T=0.09 s=0.3 target lateral rho med 1.000 p90 1.000 per inf | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tr held 110,200 T=0.15 s=1.0 target lateral rho med 1.269 p90 1.319 per 9.9 | target sagittal med 1.000 p90 1.047 | train lateral med 2.732
+tr held 110,200 T=0.15 s=0.5 target lateral rho med 1.073 p90 1.118 per 10.5 | target sagittal med 1.000 p90 1.000 | train lateral med 1.090
+tr held 110,200 T=0.15 s=0.3 target lateral rho med 1.000 p90 1.000 per inf | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tg 30,60 T=0.00 s=1.0 target lateral rho med 1.036 p90 1.083 per 12.9 | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tg 30,60 T=0.00 s=0.5 target lateral rho med 1.000 p90 1.000 per inf | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tg 30,60 T=0.00 s=0.3 target lateral rho med 1.000 p90 1.000 per inf | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tg 30,60 T=0.09 s=1.0 target lateral rho med 1.104 p90 1.147 per 10.6 | target sagittal med 1.000 p90 1.000 | train lateral med 1.124
+tg 30,60 T=0.09 s=0.5 target lateral rho med 1.000 p90 1.000 per inf | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tg 30,60 T=0.09 s=0.3 target lateral rho med 1.000 p90 1.000 per inf | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tg 30,60 T=0.15 s=1.0 target lateral rho med 1.158 p90 1.209 per 10.1 | target sagittal med 1.000 p90 1.000 | train lateral med 1.619
+tg 30,60 T=0.15 s=0.5 target lateral rho med 1.000 p90 1.022 per inf | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+tg 30,60 T=0.15 s=0.3 target lateral rho med 1.000 p90 1.000 per inf | target sagittal med 1.000 p90 1.000 | train lateral med 1.000
+
+```

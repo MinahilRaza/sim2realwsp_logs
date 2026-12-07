@@ -1,0 +1,22 @@
+OUTPUT of code run 9 of at most 150:
+```
+fraction of arm outputs saturated (|pre-clip|>1): 0.53864
+percentiles of |pre-clip arm output|: [1.1017 1.9323 3.4182 4.7553 7.1748]
+0 pct |pre-clip| [1.14 1.84 2.62]
+1 pct |pre-clip| [0.2  2.15 3.37]
+2 pct |pre-clip| [1.3  2.15 2.75]
+3 pct |pre-clip| [0.19 3.2  4.93]
+4 pct |pre-clip| [1.81 3.08 3.86]
+5 pct |pre-clip| [0.82 2.79 4.53]
+6 pct |pre-clip| [3.45 6.51 8.97]
+7 pct |pre-clip| [1.33 2.36 5.63]
+s=0.5: mean|a_s|/mean|a| = 0.756; sign agreement 1.000
+s=0.33: mean|a_s|/mean|a| = 0.578; sign agreement 1.000
+s=0.25: mean|a_s|/mean|a| = 0.470; sign agreement 1.000
+s=0.2: mean|a_s|/mean|a| = 0.393; sign agreement 1.000
+s=0.15: mean|a_s|/mean|a| = 0.302; sign agreement 1.000
+s=0.1: mean|a_s|/mean|a| = 0.203; sign agreement 1.000
+mean |da| when joint_vel/acc scaled by 1/3: [0.2713 0.2502 0.3852 0.4256 0.4065 0.3476 0.431  0.6238]
+mean |da| when joint_vel/acc zeroed: [0.6504 0.4496 0.7537 0.5872 0.6753 0.5859 0.7024 0.8957]
+
+```

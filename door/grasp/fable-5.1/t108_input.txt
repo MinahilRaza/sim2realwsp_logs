@@ -1,0 +1,9 @@
+OUTPUT of code run 106 of at most 150:
+```
+norm gripper_qpos mean/std [ 0.027 -0.016  0.001  0.   ] [0.01  0.01  0.015 0.019]
+s=0.8: far: arm|da| 0.021 (std 0.63) da7 +0.01 open 0.18->0.15 | preopen: arm|da| 0.005 (std 0.48) da7 -0.00 open 0.20->0.19 | open: arm|da| 0.080 (std 0.51) da7 -0.19 open 0.87->0.93 | turn: arm|da| 0.108 (std 0.45) da7 -0.21 open 0.55->0.67 | pull: arm|da| 0.038 (std 0.47) da7 -0.06 open 0.36->0.46 | done: arm|da| 0.025 (std 0.42) da7 -0.01 open 0.00->0.00 | openwin: arm|da| 0.041 (std 0.52) da7 -0.11 open 0.69->0.82
+s=0.7: far: arm|da| 0.031 (std 0.63) da7 +0.01 open 0.18->0.14 | preopen: arm|da| 0.008 (std 0.48) da7 -0.00 open 0.20->0.20 | open: arm|da| 0.124 (std 0.51) da7 -0.28 open 0.87->0.95 | turn: arm|da| 0.170 (std 0.45) da7 -0.32 open 0.55->0.74 | pull: arm|da| 0.059 (std 0.47) da7 -0.10 open 0.36->0.53 | done: arm|da| 0.039 (std 0.42) da7 -0.02 open 0.00->0.00 | openwin: arm|da| 0.064 (std 0.52) da7 -0.17 open 0.69->0.86
+s=0.6: far: arm|da| 0.042 (std 0.63) da7 +0.02 open 0.18->0.13 | preopen: arm|da| 0.011 (std 0.48) da7 -0.00 open 0.20->0.20 | open: arm|da| 0.177 (std 0.51) da7 -0.34 open 0.87->0.96 | turn: arm|da| 0.236 (std 0.45) da7 -0.42 open 0.55->0.80 | pull: arm|da| 0.081 (std 0.47) da7 -0.13 open 0.36->0.62 | done: arm|da| 0.052 (std 0.42) da7 -0.03 open 0.00->0.00 | openwin: arm|da| 0.086 (std 0.52) da7 -0.24 open 0.69->0.88
+s=0.7 open window: extra eef motion along handle dir per step -0.00046  (baseline +0.0022)
+
+```

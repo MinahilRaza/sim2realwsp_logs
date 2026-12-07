@@ -1,0 +1,15 @@
+OUTPUT of code run 23 of at most 150:
+```
+height above cube (m): |gtc| x/y, mean eef velocity (x,y,z) orig | edited | edited unclipped-row1 | ratio |vx|/|vz| orig/new
+(0.15, 0.3) n 1229 | gtc x,y [0.119 0.015] | orig [-0.195 -0.09  -0.415] | new [-0.308 -0.009 -0.532] | ref [-0.106 -0.017 -0.22 ] | |vx|/|vz| orig 0.7 new 0.58 | cos(orig,new) 0.885 cos(orig,ref) 0.975
+(0.1, 0.15) n 2917 | gtc x,y [0.093 0.012] | orig [ 0.248  0.009 -0.212] | new [-0.059  0.007 -0.45 ] | ref [ 0.177 -0.002 -0.086] | |vx|/|vz| orig 1.17 new 0.16 | cos(orig,new) 0.56 cos(orig,ref) 0.975
+(0.07, 0.1) n 1419 | gtc x,y [0.045 0.01 ] | orig [ 0.187  0.013 -0.245] | new [-0.014  0.003 -0.409] | ref [ 0.204 -0.005 -0.071] | |vx|/|vz| orig 0.78 new 0.21 | cos(orig,new) 0.748 cos(orig,ref) 0.843
+(0.05, 0.07) n 729 | gtc x,y [0.03  0.008] | orig [ 0.167  0.007 -0.243] | new [ 0.013  0.001 -0.356] | ref [ 0.2   -0.006 -0.066] | |vx|/|vz| orig 0.71 new 0.3 | cos(orig,new) 0.802 cos(orig,ref) 0.839
+   rate (1/rad-unit) toward cube: x orig/new -1.93 -2.73  z orig/new 2.39 3.12  x/z ratio orig -0.81 new -0.88
+   rate (1/rad-unit) toward cube: x orig/new 2.64 -0.67  z orig/new 1.73 3.61  x/z ratio orig 1.53 new -0.19
+   rate (1/rad-unit) toward cube: x orig/new 4.01 -0.71  z orig/new 2.91 4.84  x/z ratio orig 1.38 new -0.15
+   rate (1/rad-unit) toward cube: x orig/new 5.54 -0.36  z orig/new 3.96 5.78  x/z ratio orig 1.4 new -0.06
+vertical-plane slow time constants (steps): B target [295.6  11.2   4.7]  original train [161.9   6.    3.8]
+row-1 raw |out| on far states: 10/50/90 pct [1.94 2.33 2.65] frac |raw|>1 0.99
+
+```

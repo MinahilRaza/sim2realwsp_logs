@@ -1,0 +1,11 @@
+OUTPUT of code run 51 of at most 150:
+```
+W0 max |new - current edit| = 2.220446049250313e-16
+b0 max |new - current edit| = 5.551115123125783e-17
+W2 max |new - current edit| = 0.0
+b2 max |new - current edit| = 0.0
+edited: ['W0', 'W2', 'b0', 'b2']
+['W0.npy', 'W2.npy', 'b0.npy', 'b2.npy']
+notes updated
+
+```

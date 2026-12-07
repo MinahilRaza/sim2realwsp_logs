@@ -1,0 +1,18 @@
+OUTPUT of code run 84 of at most 150:
+```
+kinematics check train: rms residual 0.09 mm, max 0.29 mm
+kinematics check target: rms residual 0.09 mm, max 0.23 mm
+fitted base [-0.559 -0.     0.912] tool offset in link-7 frame [-0.001  0.     0.204]
+g2c == cube - eef ? max err 7.4505806e-08 | g2c == eef - cube ? max err 0.41416934
+train normal approach t=20..70                 n= 5000 dist 118.3 mm | hand speed cmd orig 0.82 -> edit 0.82 mm/step | closing speed +0.79 -> +0.79 | cos +0.95 -> +0.95 | vz -0.57 -> -0.57 | a7 -0.66 -> -0.66
+   open hand, tipped cube: episodes (ep, n steps): [(37, 144), (84, 349), (86, 75)]
+train open hand far, cube tipped >45 deg       n=  568 dist  50.7 mm | hand speed cmd orig 0.04 -> edit 2.79 mm/step | closing speed +0.00 -> +0.53 | cos +0.20 -> +0.19 | vz -0.01 -> -0.20 | a7 -0.27 -> -0.43
+   closed hand, tipped cube (frozen): episodes (ep, n steps): [(8, 37), (37, 27), (54, 1), (57, 306), (65, 312), (86, 151), (89, 174)]
+train closed hand far, cube tipped >45 deg     n= 1008 dist  53.2 mm | hand speed cmd orig 0.03 -> edit 0.48 mm/step | closing speed +0.00 -> -0.25 | cos +0.26 -> -0.45 | vz -0.00 -> +0.28 | a7 +0.81 -> +0.31
+train closed hand far, cube upright (<5 deg)   n=   92 dist  59.1 mm | hand speed cmd orig 0.84 -> edit 0.85 mm/step | closing speed -0.57 -> -0.63 | cos -0.67 -> -0.70 | vz +0.63 -> +0.67 | a7 +0.18 -> +0.18
+target normal approach t=20..70                n= 1000 dist 119.4 mm | hand speed cmd orig 0.82 -> edit 0.82 mm/step | closing speed +0.79 -> +0.79 | cos +0.94 -> +0.94 | vz -0.57 -> -0.57 | a7 -0.65 -> -0.65
+   closed hand, tipped cube (frozen): episodes (ep, n steps): [(15, 383)]
+target closed hand far, cube tipped >45 deg    n=  383 dist  52.3 mm | hand speed cmd orig 0.02 -> edit 2.31 mm/step | closing speed -0.01 -> -0.33 | cos -0.76 -> -0.14 | vz +0.01 -> +0.67 | a7 +0.55 -> -0.65
+target closed hand far, cube upright (<5 deg)  n=   65 dist  43.4 mm | hand speed cmd orig 0.92 -> edit 0.97 mm/step | closing speed -0.66 -> -0.69 | cos -0.69 -> -0.70 | vz +0.73 -> +0.76 | a7 +0.07 -> +0.06
+
+```

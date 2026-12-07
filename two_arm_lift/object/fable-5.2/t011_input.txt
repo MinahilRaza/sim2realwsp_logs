@@ -1,0 +1,19 @@
+OUTPUT of code run 10 of at most 150:
+```
+virtual target obs: handle0 local [-0.     0.155  0.06 ] [0. 0. 0.]  handle1 local [-0.    -0.155  0.06 ]
+virtual pot z at t=0: 0.87000006  virtual handle z at t=0: 0.93
+robot0: FK(virtual joints) - virtual eef: max abs 0.0003264156179464267  g2h consistency 1.5925616e-07
+   joint shift (virtual - real) mean [-0.0181  0.0973  0.0131  0.0505  0.0012  0.0469 -0.0123]  std [0.0376 0.0155 0.027  0.0215 0.0135 0.0086 0.0204]
+robot1: FK(virtual joints) - virtual eef: max abs 0.00026870463346592103  g2h consistency 1.7136335e-07
+   joint shift (virtual - real) mean [-0.0165  0.1202 -0.0005  0.0432 -0.0312  0.0763  0.0142]  std [0.0397 0.0373 0.0231 0.0237 0.0405 0.0388 0.0281]
+t=0..12: NN dist to train (median/90%)  held-out train [3.4129 4.8513]  raw target [3.4639 5.4424]  virtual target [4.3427 6.0541]
+t=13..60: NN dist to train (median/90%)  held-out train [3.7911 6.344 ]  raw target [6.3077 9.6501]  virtual target [6.4913 9.9925]
+t=61..499: NN dist to train (median/90%)  held-out train [1.7689 7.487 ]  raw target [ 5.9366 15.3544]  virtual target [ 8.406  17.4332]
+target ALL, t=0..5 robot0: raw obs -> radial-out   +6.1 mm, z  -11.6 mm, grip -0.65 | virtual obs -> radial-out  +12.9 mm, z  -16.9 mm, grip -0.56
+target ALL, t=0..5 robot1: raw obs -> radial-out  +18.6 mm, z  -19.0 mm, grip -1.00 | virtual obs -> radial-out  +22.7 mm, z  -18.7 mm, grip -1.00
+target ALL, t=8..14 robot0: raw obs -> radial-out  +13.4 mm, z  -15.5 mm, grip -0.87 | virtual obs -> radial-out  +29.7 mm, z  -23.8 mm, grip -0.73
+target ALL, t=8..14 robot1: raw obs -> radial-out  +12.3 mm, z  -14.1 mm, grip -0.58 | virtual obs -> radial-out  +18.3 mm, z  -17.3 mm, grip -0.51
+target FAIL stall t=30..100 robot0: raw obs -> radial-out  +13.7 mm, z  -17.3 mm, grip -0.53 | virtual obs -> radial-out  +24.6 mm, z  -19.1 mm, grip -0.32
+target FAIL stall t=30..100 robot1: raw obs -> radial-out  +15.4 mm, z  -15.6 mm, grip -0.14 | virtual obs -> radial-out  +14.6 mm, z  -15.4 mm, grip +0.06
+
+```

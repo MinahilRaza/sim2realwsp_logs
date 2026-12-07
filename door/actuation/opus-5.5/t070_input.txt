@@ -1,0 +1,12 @@
+OUTPUT of code run 64 of at most 150:
+```
+edited: ['W0', 'b0']
+saved == R1.0: True
+n fail states 1782  n succ states 189
+fail states, orig   [ 0.52  0.03  1.    1.   -0.49  0.66 -0.19 -0.11]
+fail states, R1.0   [ 0.59  0.68  1.    1.   -0.97  0.74 -0.45  0.03]
+succ states, orig   [ 0.76  0.97  0.92  0.95 -0.26  0.44  0.01  0.03]
+succ states, R1.0   [ 0.77  1.    0.9   0.93 -0.41  0.45 -0.05  0.08]
+notes updated
+
+```

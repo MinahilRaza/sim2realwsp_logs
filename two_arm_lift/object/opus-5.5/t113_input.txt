@@ -1,0 +1,12 @@
+OUTPUT of code run 112 of at most 150:
+```
+TARGET: 61 hold starts (success & still)
+   orig  mean-arm rise cm t10 -0.03 t30 -0.15 t60 -0.36 t100 -0.54 (p10 -7.09, p90  1.48) | r0-r1 diff t100 -0.45 | late slope -0.0005
+   E1    mean-arm rise cm t10  0.56 t30  0.86 t60  0.87 t100  0.27 (p10 -10.44, p90  3.64) | r0-r1 diff t100 -2.04 | late slope -0.0054
+   WG4   mean-arm rise cm t10  0.78 t30  0.98 t60  0.60 t100  0.29 (p10 -11.26, p90  3.45) | r0-r1 diff t100 -2.98 | late slope -0.0176
+TRAIN: 612 hold starts (success & still)
+   orig  mean-arm rise cm t10  0.01 t30 -0.01 t60 -0.04 t100 -0.09 (p10 -7.36, p90  3.01) | r0-r1 diff t100 -0.26 | late slope -0.0005
+   E1    mean-arm rise cm t10  0.54 t30  1.70 t60  2.09 t100  2.28 (p10 -6.20, p90  3.79) | r0-r1 diff t100 -0.90 | late slope 0.0025
+   WG4   mean-arm rise cm t10  0.65 t30  1.73 t60  1.92 t100  1.90 (p10 -6.35, p90  4.34) | r0-r1 diff t100 -1.03 | late slope -0.0001
+
+```

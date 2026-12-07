@@ -1,0 +1,11 @@
+OUTPUT of code run 60 of at most 150:
+```
+n 2946
+sign a7(t): mean dgrip | +: -0.690 mm  | -: -0.041 mm
+sign a7(t-1): mean dgrip | +: -0.562 mm  | -: -0.708 mm
+sign a7(t-2): mean dgrip | +: -0.471 mm  | -: -1.163 mm
+mid-range only: + -1.783 mm  - -0.957 mm
+corr(dgrip, target-grip) mid: 0.102  corr(dgrip, sign a7(t-1)) mid: -0.37  corr(dgrip, gripvel) mid: 0.392
+corr(#open steps 30-55, grip change 30-55)=0.76  mean grip change 0.032 for mean #open 16.5 of 25
+
+```

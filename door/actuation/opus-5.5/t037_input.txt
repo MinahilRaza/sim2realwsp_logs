@@ -1,0 +1,23 @@
+OUTPUT of code run 36 of at most 150:
+```
+     cmd_state                     obs_w                
+          mean       std count      mean       std count
+succ                                                    
+0    -0.073750  0.121295     8  0.059000  0.003423     8
+1    -0.110909  0.142229    11  0.057727  0.004077    11
+     cmd_state                     obs_w                
+          mean       std count      mean       std count
+succ                                                    
+0    -0.990000       NaN     1  0.080000       NaN     1
+1    -0.100638  0.157806    94  0.058383  0.004106    94
+training failures:
+    ep  succ  cmd_state  obs_w  hq_max  hin_max   dmin
+9    9     0        NaN    NaN    0.26    0.000  0.039
+11  11     0      -0.99   0.08    0.78    0.019  0.032
+34  34     0        NaN    NaN    0.44    0.000  0.036
+49  49     0        NaN    NaN    0.27    0.000  0.038
+56  56     0        NaN    NaN    0.47    0.001  0.034
+78  78     0        NaN    NaN    0.16    0.000  0.040
+target: MWU p cmd_state succ vs fail 0.509
+
+```

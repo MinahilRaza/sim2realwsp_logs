@@ -1,0 +1,13 @@
+OUTPUT of code run 91 of at most 150:
+```
+                                              fix  stall drive  stall settles mm  jam16 drive  jam18 drive  frozen |arm a|  target hold shift mm  train hold shift mm  train pre-contact |da|  train post-contact |da|  target post-contact |da|
+0                                        original     0.052212               NaN    -0.067221    -0.145100        0.059155              0.472695             0.726298                0.000000                 0.000000                  0.000000
+1                  A: load feed-forward only (F2)     0.078620         37.676626    -0.045771    -0.131132        0.061433              2.092903             2.329378                0.000075                 0.012936                  0.011717
+2                B: a1 output-row projection (F1)     0.094718         36.644212    -0.014808    -0.107992        0.064016              0.526955             1.039941                0.000003                 0.010691                  0.010937
+3  C: finger-midpoint + symmetric fingers (G1+S1)     0.316524         53.624059     0.333776     0.070659        0.059431              0.792151             1.124330                0.000449                 0.018328                  0.101021
+4                       D: tilt removal only (E1)     0.060519         32.113253     0.034081    -0.144559        0.505271              0.662778             0.737606                0.000011                 0.059162                  0.075019
+5                                             C+D     0.319877         53.745092     0.421595     0.083427        0.505435              0.986759             1.132242                0.000460                 0.068956                  0.151997
+6                                submitted: C+D+A     0.342320         55.599324     0.458095     0.112756        0.511324              2.593795             2.721932                0.000530                 0.073884                  0.155070
+notes updated; files in /work/edited: ['W0.npy', 'W2.npy', 'b0.npy', 'b2.npy']
+
+```

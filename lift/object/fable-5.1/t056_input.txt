@@ -1,0 +1,31 @@
+OUTPUT of code run 55 of at most 150:
+```
+need tr 0.03233 tg 0.03727 ; dzs grid [-0.02  -0.015 -0.01 ] ... [0.04  0.045 0.05 ]
+base  equilibrium height shift vs recorded hover: train -0.0200 m  target -0.0200 m  -> target hover cube z mean ~0.8300 (recorded 0.8500)
+L04   equilibrium height shift vs recorded hover: train -0.0200 m  target -0.0200 m  -> target hover cube z mean ~0.8300 (recorded 0.8500)
+== L04 vs original, train ==
+  early     n= 2000 mean|da|=0.1063 max|da|=1.207  vz -0.00231->-0.00222  a7 -0.811->-0.858  release 0.99->0.99
+  approach  n= 6182 mean|da|=0.1343 max|da|=1.647  vz -0.00163->-0.00162  a7 -0.632->-0.626  release 1.00->0.97
+  closing   n= 1500 mean|da|=0.2096 max|da|=1.827  vz -0.00056->-0.00038  a7 +0.351->+0.399  release 0.31->0.26
+  lift      n= 3000 mean|da|=0.2543 max|da|=1.856  vz 0.00078->0.00162  a7 +0.576->+0.355  release 0.09->0.21
+  hover     n=37318 mean|da|=0.2050 max|da|=1.424  vz 0.00009->0.00110  a7 +0.541->+0.369  release 0.20->0.29
+== L04 vs original, target ==
+  early     n=  400 mean|da|=0.1081 max|da|=0.858  vz -0.00231->-0.00221  a7 -0.812->-0.869  release 0.99->0.99
+  approach  n= 1181 mean|da|=0.1372 max|da|=1.034  vz -0.00163->-0.00162  a7 -0.607->-0.616  release 1.00->0.99
+  closing   n=  300 mean|da|=0.2060 max|da|=1.542  vz -0.00085->-0.00065  a7 +0.272->+0.303  release 0.35->0.30
+  lift      n=  600 mean|da|=0.2427 max|da|=1.696  vz 0.00075->0.00144  a7 +0.366->+0.207  release 0.24->0.33
+  hover     n= 7519 mean|da|=0.1958 max|da|=1.946  vz 0.00035->0.00124  a7 +0.428->+0.297  release 0.27->0.35
+== base vs original, train ==
+  early     n= 2000 mean|da|=0.0420 max|da|=0.332  vz -0.00231->-0.00232  a7 -0.811->-0.842  release 0.99->0.99
+  approach  n= 6182 mean|da|=0.0357 max|da|=0.340  vz -0.00163->-0.00163  a7 -0.632->-0.669  release 1.00->1.00
+  closing   n= 1500 mean|da|=0.0940 max|da|=1.219  vz -0.00056->-0.00036  a7 +0.351->+0.355  release 0.31->0.29
+  lift      n= 3000 mean|da|=0.1456 max|da|=1.023  vz 0.00078->0.00128  a7 +0.576->+0.483  release 0.09->0.12
+  hover     n=37318 mean|da|=0.1530 max|da|=0.748  vz 0.00009->0.00077  a7 +0.541->+0.470  release 0.20->0.24
+descent   base dvy per cm arm +y: -0.0422  (g2c-only part -0.0292) || descent   L04  dvy per cm arm +y: -0.0265  (g2c-only part -0.0268) || 
+hover tr  base dvy per cm arm +y: -0.0427  (g2c-only part -0.0235) || hover tr  L04  dvy per cm arm +y: -0.0205  (g2c-only part -0.0203) || 
+hover tg  base dvy per cm arm +y: -0.0464  (g2c-only part -0.0260) || hover tg  L04  dvy per cm arm +y: -0.0239  (g2c-only part -0.0234) || 
+early     base dvy per cm arm +y: -0.0253  (g2c-only part -0.0144) || early     L04  dvy per cm arm +y: -0.0124  (g2c-only part -0.0130) || 
+base approach saturation frac per joint: [0.    0.989 0.015 0.873 0.    0.    0.   ]
+L04 approach saturation frac per joint: [0.001 0.988 0.041 0.812 0.    0.    0.   ]
+
+```

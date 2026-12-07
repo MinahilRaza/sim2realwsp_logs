@@ -1,0 +1,33 @@
+OUTPUT of code run 10 of at most 150:
+```
+repro err train 2.978687296817384e-08 target 2.9778085441911628e-08
+n 96 mean lift0 at A (lifting) 27.6 at B (waiting) -17.35
+group: d(lift0) when waiting-group patched into lifting obs | when lifting-group patched into waiting obs
+pot_pos                      -0.08    +0.07
+pot_quat                     -0.08    +0.02
+handle0_xpos                 -0.15    +0.14
+handle1_xpos                 -0.06    +0.07
+gripper0_to_handle0          -0.14    -0.52
+gripper1_to_handle1          -0.61    +0.55
+robot0_joint_pos             -0.36    -0.07
+robot0_joint_pos_cos         +0.13    -0.24
+robot0_joint_pos_sin         -0.57    +0.15
+robot0_joint_vel            -17.52    +8.99
+robot0_joint_acc             -0.89    +1.07
+robot0_eef_pos               -0.06    +0.07
+robot0_eef_quat              +0.18    -0.13
+robot0_eef_quat_site         +0.03    -0.01
+robot0_gripper_qpos          -3.91    +2.77
+robot0_gripper_qvel         -18.29    +6.99
+robot1_joint_pos             +0.47    -0.17
+robot1_joint_pos_cos         +0.30    -0.49
+robot1_joint_pos_sin         +0.34    -0.22
+robot1_joint_vel             -7.43    +6.60
+robot1_joint_acc             +1.69    -0.07
+robot1_eef_pos               +0.02    -0.10
+robot1_eef_quat              +0.24    -0.26
+robot1_eef_quat_site         -0.40    +0.09
+robot1_gripper_qpos          -0.21    -0.43
+robot1_gripper_qvel          +0.29    +0.36
+
+```

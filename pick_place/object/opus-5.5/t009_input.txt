@@ -1,0 +1,21 @@
+OUTPUT of code run 8 of at most 150:
+```
+train 2880
+  dz 0.02-0.03 n=  48 q med 0.0431 q10 0.0430 q90 0.0431 grasp frac 0.98
+  dz 0.03-0.04 n= 105 q med 0.0493 q10 0.0463 q90 0.0513 grasp frac 1.00
+  dz 0.04-0.05 n= 430 q med 0.0472 q10 0.0424 q90 0.0541 grasp frac 1.00
+  dz 0.05-0.06 n=1775 q med 0.0460 q10 0.0388 q90 0.0544 grasp frac 0.98
+  dz 0.06-0.07 n= 389 q med 0.0367 q10 0.0335 q90 0.0505 grasp frac 0.85
+  dz 0.07-0.08 n= 112 q med 0.0311 q10 0.0271 q90 0.0459 grasp frac 0.58
+  dz 0.08-0.09 n=   9 q med 0.0311 q10 0.0306 q90 0.0331 grasp frac 0.00
+  dz 0.09-0.10 n=   1 q med 0.0028 q10 0.0028 q90 0.0028 grasp frac 0.00
+target 601
+  dz 0.02-0.03 n= 216 q med 0.0477 q10 0.0417 q90 0.0553 grasp frac 1.00
+  dz 0.03-0.04 n= 226 q med 0.0440 q10 0.0413 q90 0.0490 grasp frac 0.86
+  dz 0.04-0.05 n=  86 q med 0.0376 q10 0.0308 q90 0.0487 grasp frac 0.56
+  dz 0.05-0.06 n=  58 q med 0.0325 q10 0.0268 q90 0.0411 grasp frac 0.24
+  dz 0.06-0.07 n=   6 q med 0.0132 q10 0.0022 q90 0.0334 grasp frac 0.00
+  dz 0.07-0.08 n=   1 q med 0.0020 q10 0.0020 q90 0.0020 grasp frac 0.00
+  dz 0.08-0.09 n=   7 q med 0.0020 q10 0.0018 q90 0.0025 grasp frac 0.00
+
+```

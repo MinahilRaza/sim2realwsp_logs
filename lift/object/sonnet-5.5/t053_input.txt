@@ -1,0 +1,11 @@
+OUTPUT of code run 52 of at most 150:
+```
+hold steps train 22378 target 3772
+mean commanded z (mm/step) hold: train -0.696 target 3.948  -> delta_w = 4.644
+mean eef z hold: train 0.8639 target 0.8549 diff -8.95 mm
+train slope commanded z per mm eef z: -0.205
+target slope commanded z per mm eef z: -0.022
+train hold commanded z (mm/step): original -0.696  edited 4.185  (edit adds 4.881)
+target hold commanded z (mm/step): original 3.948  edited 8.754  (edit adds 4.806)
+
+```

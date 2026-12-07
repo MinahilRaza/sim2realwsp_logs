@@ -1,0 +1,18 @@
+OUTPUT of code run 38 of at most 150:
+```
+train at first close: x_pad mean 0.0022 std 0.0128 | y_pad mean -0.0052 std 0.0099 | rel_x mean -0.0351 std 0.0150
+    corr(h_close, x_pad_close) -0.18, slope -0.115 | corr(h_close, rel_x_close) -0.82, slope -0.598
+    h_close in [0,0.05): n  6 rel_x -0.0103 x_pad +0.0183 (std 0.0231) y_pad -0.0090
+    h_close in [0.05,0.07): n 40 rel_x -0.0250 x_pad +0.0015 (std 0.0103) y_pad -0.0027
+    h_close in [0.07,0.09): n 29 rel_x -0.0423 x_pad +0.0032 (std 0.0151) y_pad -0.0094
+    h_close in [0.09,0.2): n 25 rel_x -0.0490 x_pad -0.0019 (std 0.0068) y_pad -0.0033
+    at contact-1: x_pad mean 0.0014 std 0.0110 | y_pad mean -0.0039 std 0.0102 | by success: x_pad -0.0011 (succ) 0.0166 (fail), |y_pad| 0.0060 (succ) 0.0188 (fail)
+target at first close: x_pad mean 0.0079 std 0.0173 | y_pad mean -0.0136 std 0.0096 | rel_x mean -0.0473 std 0.0188
+    corr(h_close, x_pad_close) -0.10, slope -0.062 | corr(h_close, rel_x_close) -0.92, slope -0.614
+    h_close in [0,0.05): n  2 rel_x -0.0120 x_pad -0.0020 (std 0.0036) y_pad -0.0032
+    h_close in [0.05,0.07): n  3 rel_x -0.0255 x_pad +0.0227 (std 0.0332) y_pad -0.0133
+    h_close in [0.07,0.09): n  4 rel_x -0.0469 x_pad +0.0053 (std 0.0136) y_pad -0.0154
+    h_close in [0.09,0.2): n 11 rel_x -0.0599 x_pad +0.0066 (std 0.0141) y_pad -0.0149
+    at contact-1: x_pad mean 0.0023 std 0.0114 | y_pad mean -0.0122 std 0.0114 | by success: x_pad -0.0020 (succ) 0.0067 (fail), |y_pad| 0.0050 (succ) 0.0198 (fail)
+
+```

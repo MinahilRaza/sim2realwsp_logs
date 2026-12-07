@@ -1,0 +1,17 @@
+OUTPUT of code run 18 of at most 150:
+```
+target seed 0 t 79 swap to 76 base [-8.7 19.   2.6] a7 1.0
+    joint_vel (np.float64(-46.6), np.float64(-26.4), np.float64(0.0))
+    joint_acc (np.float64(11.8), np.float64(0.2), np.float64(0.0))
+target seed 0 t 80 swap to 76 base [ 7.7 64.1  1.7] a7 1.0
+    joint_vel (np.float64(-7.9), np.float64(-27.4), np.float64(0.0))
+    joint_acc (np.float64(-15.1), np.float64(0.7), np.float64(0.0))
+target seed 0 t 80 swap to 78 base [ 7.7 64.1  1.7] a7 1.0
+    joint_vel (np.float64(-5.1), np.float64(6.9), np.float64(0.0))
+    joint_acc (np.float64(-18.7), np.float64(0.7), np.float64(0.0))
+('joint_vel', 'joint_acc') [[-24.5 -30.7 -33.8]] [1.]
+('milk_to_eef_pos', 'milk_to_eef_quat') [[ 7.7 64.4  1.7]] [1.]
+('joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'eef_pos', 'eef_quat', 'eef_quat_site') [[ 6.9 62.9  2.3]] [1.]
+('gripper_qpos', 'gripper_qvel') [[ 7.4 63.3  1.8]] [1.]
+
+```

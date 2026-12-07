@@ -1,0 +1,13 @@
+OUTPUT of code run 8 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-8>", line 4, in <module>
+    d0, a0 = disp_for(O)
+             ^^^^^^^^
+NameError: name 'disp_for' is not defined
+
+```

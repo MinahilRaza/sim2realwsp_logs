@@ -1,0 +1,10 @@
+OUTPUT of code run 11 of at most 150:
+```
+{'robot1_joint_pos': (69, 76), 'robot1_joint_pos_cos': (76, 83), 'robot1_joint_pos_sin': (83, 90), 'robot1_joint_vel': (90, 97), 'robot1_joint_acc': (97, 104), 'robot1_eef_pos': (104, 107), 'robot1_eef_quat': (107, 111), 'robot1_eef_quat_site': (111, 115), 'robot1_gripper_qpos': (115, 117), 'robot1_gripper_qvel': (117, 119)}
+robot1 base fit [-4.26743622e-06  5.60000785e-01  9.11999327e-01 -1.57078977e+00] err 5.187903196086467e-05
+robot1 eef sample [[0.02768869 0.21959285 0.98323315]
+ [0.04974291 0.22529313 1.0487083 ]
+ [0.1542892  0.01481397 1.0927653 ]] q [ 0.02189918  0.08982909  0.05210352 -2.854112   -0.04166302  2.8791652
+  0.39312926]
+
+```

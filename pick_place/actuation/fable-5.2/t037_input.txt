@@ -1,0 +1,21 @@
+OUTPUT of code run 36 of at most 150:
+```
+TARGET (20 rollouts): phase | n steps | mean |change| arm cmd | gripper cmd | gripper sign changed | arm sign changed | gripper close share orig -> edited
+  approach (to 10 before 1st grasp)      3053 | 0.102 | 0.361 | 0.176 | 0.061 | 0.35 -> 0.19
+  closing (10 steps before 1st grasp)     160 | 0.123 | 0.337 | 0.188 | 0.061 | 0.81 -> 0.62
+  holding, not over compartment          1396 | 0.103 | 0.036 | 0.009 | 0.041 | 0.97 -> 0.97
+  holding, over compartment                71 | 0.077 | 0.268 | 0.197 | 0.042 | 0.44 -> 0.63
+  after last contact (to end)            2734 | 0.063 | 0.058 | 0.027 | 0.048 | 0.31 -> 0.33
+  never grasped episodes (t>=3)          1988 | 0.102 | 0.215 | 0.116 | 0.057 | 0.43 -> 0.39
+TRAINING (100 rollouts): phase | n steps | mean |change| arm cmd | gripper cmd | gripper sign changed | arm sign changed | gripper close share orig -> edited
+  approach (to 10 before 1st grasp)      7956 | 0.127 | 0.330 | 0.103 | 0.086 | 0.21 -> 0.12
+  closing (10 steps before 1st grasp)     930 | 0.142 | 0.449 | 0.246 | 0.081 | 0.70 -> 0.45
+  holding, not over compartment          4643 | 0.091 | 0.024 | 0.011 | 0.035 | 0.96 -> 0.96
+  holding, over compartment               462 | 0.089 | 0.187 | 0.152 | 0.041 | 0.38 -> 0.51
+  after last contact (to end)           31110 | 0.035 | 0.021 | 0.004 | 0.038 | 0.49 -> 0.49
+  never grasped episodes (t>=3)          3479 | 0.079 | 0.153 | 0.062 | 0.051 | 0.49 -> 0.47
+
+per target episode, approach close share original -> edited:
+  0:0.24->0.00  1:0.37->0.20  2:0.46->0.32  3:0.21->0.04  4:0.15->0.00  5:0.09->0.01  6:0.30->0.03  7:0.25->0.05  8:0.27->0.08  9:0.36->0.07  10:0.33->0.18  11:0.54->0.44  12:0.26->0.06  13:0.35->0.09  14:0.47->0.31  15:0.32->0.24  16:0.40->0.28  17:0.24->0.05  18:0.38->0.28  19:0.42->0.27
+
+```

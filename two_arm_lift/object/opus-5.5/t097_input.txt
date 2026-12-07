@@ -1,0 +1,32 @@
+OUTPUT of code run 96 of at most 150:
+```
+TRAIN r0 grasped states n=27559 (cols: out, side, up rel handle cm | rh cm | rho cm | grip qpos cm)
+   p 5: [-4.2 -4.9 -1.2 11.8  9.2  1.2]
+   p25: [-2.  -4.6 -0.2 14.2 11.1  1.6]
+   p50: [ 0.2 -1.5  0.3 16.1 12.1  1.9]
+   p75: [ 0.9 -0.1  0.7 16.6 12.7  2.2]
+   p95: [ 1.6  1.4  1.2 17.1 13.7  2.9]
+   frac rh<rho 0.09; frac gripper qpos>3cm 0.040
+TRAIN r1 grasped states n=32186 (cols: out, side, up rel handle cm | rh cm | rho cm | grip qpos cm)
+   p 5: [-3.6 -4.8 -2.4 11.9 10.2  1.1]
+   p25: [-2.4 -4.6 -1.8 13.4 11.2  1.6]
+   p50: [-0.8 -4.5 -1.3 15.5 12.2  1.9]
+   p75: [ 1.3 -1.2 -0.8 16.6 13.3  2.4]
+   p95: [ 1.5  0.7  0.2 17.1 15.   2.9]
+   frac rh<rho 0.22; frac gripper qpos>3cm 0.035
+TARGET r0 grasped states n=2460 (cols: out, side, up rel handle cm | rh cm | rho cm | grip qpos cm)
+   p 5: [-4.5 -4.9 -1.  13.3  9.   1.5]
+   p25: [-3.5 -4.7 -0.7 13.7 10.9  1.7]
+   p50: [-0.9 -0.3 -0.5 16.9 13.1  1.9]
+   p75: [-0.1  0.8  0.2 17.8 14.2  2.5]
+   p95: [ 1.6  3.9  0.7 18.5 14.7  3.6]
+   frac rh<rho 0.30; frac gripper qpos>3cm 0.126
+TARGET r1 grasped states n=5161 (cols: out, side, up rel handle cm | rh cm | rho cm | grip qpos cm)
+   p 5: [-6.3 -5.1 -2.1 11.5 11.8  1. ]
+   p25: [-3.5 -4.7 -1.8 13.7 13.1  1.3]
+   p50: [-2.3 -4.6 -1.3 14.6 14.   1.7]
+   p75: [-1.3 -4.4 -0.6 16.4 15.3  2.2]
+   p95: [ 1.5 -0.2  0.4 18.  17.1  2.9]
+   frac rh<rho 0.47; frac gripper qpos>3cm 0.038
+
+```

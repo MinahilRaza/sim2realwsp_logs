@@ -1,0 +1,19 @@
+OUTPUT of code run 49 of at most 150:
+```
+n frames train 5786 target 1938
+beta train   [ 0.001  0.013 -0.003 -0.002  0.002  0.002  0.007] icpt 0.0003 R2 0.45  mean dh 0.0139
+beta target  [-0.001  0.011 -0.002 -0.002 -0.     0.001  0.004] icpt -0.0007 R2 0.32  mean dh 0.0083
+ratio target/train per joint [-0.53  0.86  0.91  0.99 -0.15  0.44  0.51]
+
+predicted mean dh/step in turn phase (target frames, beta_target) for gain g on joints 0-6:
+ g=1.0  dh=0.0090  ratio vs g=1: 1.00
+ g=1.2  dh=0.0090  ratio vs g=1: 1.01
+ g=1.4  dh=0.0090  ratio vs g=1: 1.01
+ g=1.6  dh=0.0090  ratio vs g=1: 1.01
+ g=1.8  dh=0.0091  ratio vs g=1: 1.01
+ g=2.2  dh=0.0091  ratio vs g=1: 1.02
+ g=3.0  dh=0.0093  ratio vs g=1: 1.03
+frac |pre|>1 per joint (target turn-phase frames): [0.23 0.82 0.25 0.58 0.01 0.2  0.  ]
+mean |pre| per joint: [0.75 1.21 0.71 1.04 0.38 0.63 0.15]
+
+```

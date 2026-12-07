@@ -1,0 +1,45 @@
+OUTPUT of code run 54 of at most 150:
+```
+               file  episode  seed   label  episode_return reach0 reach1 grasp0 grasp1 lift success
+target_rollouts.npz        0     0 failure          105.83     12     no     no     26   80      no
+target_rollouts.npz        1     1 success          435.26     no     30    241     36   42      76
+target_rollouts.npz        2     2 success          318.16    118     34     46    154   51     223
+target_rollouts.npz        3     3 success          422.05     12     19     32     81   86     101
+target_rollouts.npz        4     4 success          131.80     36     no     74    367  423     479
+target_rollouts.npz        5     5 failure           66.75     15     18     no     35   no      no
+target_rollouts.npz        6     6 success          429.68     no     no     28     39   41      84
+target_rollouts.npz        7     7 failure           83.40      9     15     38     no   40      58
+target_rollouts.npz        8     8 failure          121.77     no     15     62     no   39     136
+target_rollouts.npz        9     9 failure          114.73     12     16     55     no   42      no
+target_rollouts.npz       10    10 failure          111.93     29     20     75     no   54      no
+target_rollouts.npz       11    11 success          461.14     25     17     26     23   34      56
+target_rollouts.npz       12    12 success          410.26     26     no     48     37   58     119
+target_rollouts.npz       13    13 success          455.34     13     23     48     40   43      57
+target_rollouts.npz       14    14 failure           88.86     23    184     42     no  116      no
+target_rollouts.npz       15    15 failure          194.93     no     no     no     38   44      98
+target_rollouts.npz       16    16 success          436.62     no     31     28     33   40      76
+target_rollouts.npz       17    17 success          453.87     22     17     32     37   41      68
+target_rollouts.npz       18    18 failure          318.50     15     16     30     32   38      55
+target_rollouts.npz       19    19 failure           71.51     13     18     no     32   no      no
+ep  0 tg 0 tr 1 | potz-0.8 hold tr 0.208 tg 0.097 | r0 spd hold tr 0.111 tg 0.368 (90pct tg 0.440) | r1 spd tg 0.175 | grasp0 frac hold tr 0.93 tg 0.00
+ep  1 tg 1 tr 1 | potz-0.8 hold tr 0.207 tg 0.202 | r0 spd hold tr 0.114 tg 0.133 (90pct tg 0.201) | r1 spd tg 0.131 | grasp0 frac hold tr 0.82 tg 0.74
+ep  2 tg 1 tr 1 | potz-0.8 hold tr 0.200 tg 0.222 | r0 spd hold tr 0.114 tg 0.112 (90pct tg 0.299) | r1 spd tg 0.114 | grasp0 frac hold tr 1.00 tg 0.67
+ep  3 tg 1 tr 1 | potz-0.8 hold tr 0.231 tg 0.243 | r0 spd hold tr 0.007 tg 0.006 (90pct tg 0.023) | r1 spd tg 0.006 | grasp0 frac hold tr 1.00 tg 0.43
+ep  4 tg 1 tr 1 | potz-0.8 hold tr 0.211 tg 0.070 | r0 spd hold tr 0.111 tg 0.125 (90pct tg 0.202) | r1 spd tg 0.142 | grasp0 frac hold tr 0.96 tg 0.54
+ep  5 tg 0 tr 1 | potz-0.8 hold tr 0.248 tg 0.083 | r0 spd hold tr 0.006 tg 0.077 (90pct tg 0.148) | r1 spd tg 0.029 | grasp0 frac hold tr 0.02 tg 0.00
+ep  6 tg 1 tr 1 | potz-0.8 hold tr 0.205 tg 0.203 | r0 spd hold tr 0.111 tg 0.134 (90pct tg 0.208) | r1 spd tg 0.135 | grasp0 frac hold tr 0.91 tg 0.73
+ep  7 tg 0 tr 1 | potz-0.8 hold tr 0.252 tg 0.093 | r0 spd hold tr 0.007 tg 0.126 (90pct tg 0.231) | r1 spd tg 0.124 | grasp0 frac hold tr 0.05 tg 0.31
+ep  8 tg 0 tr 1 | potz-0.8 hold tr 0.211 tg 0.101 | r0 spd hold tr 0.110 tg 0.270 (90pct tg 0.451) | r1 spd tg 0.216 | grasp0 frac hold tr 1.00 tg 0.26
+ep  9 tg 0 tr 1 | potz-0.8 hold tr 0.250 tg 0.071 | r0 spd hold tr 0.007 tg 0.106 (90pct tg 0.138) | r1 spd tg 0.109 | grasp0 frac hold tr 0.00 tg 1.00
+ep 10 tg 0 tr 1 | potz-0.8 hold tr 0.244 tg 0.071 | r0 spd hold tr 0.008 tg 0.104 (90pct tg 0.133) | r1 spd tg 0.103 | grasp0 frac hold tr 0.00 tg 1.00
+ep 11 tg 1 tr 0 | potz-0.8 hold tr 0.214 tg 0.218 | r0 spd hold tr 0.125 tg 0.117 (90pct tg 0.167) | r1 spd tg 0.126 | grasp0 frac hold tr 0.00 tg 1.00
+ep 12 tg 1 tr 1 | potz-0.8 hold tr 0.212 tg 0.213 | r0 spd hold tr 0.110 tg 0.113 (90pct tg 0.140) | r1 spd tg 0.099 | grasp0 frac hold tr 0.78 tg 0.22
+ep 13 tg 1 tr 1 | potz-0.8 hold tr 0.245 tg 0.233 | r0 spd hold tr 0.007 tg 0.008 (90pct tg 0.012) | r1 spd tg 0.007 | grasp0 frac hold tr 0.98 tg 0.00
+ep 14 tg 0 tr 0 | potz-0.8 hold tr 0.070 tg 0.071 | r0 spd hold tr 0.095 tg 0.170 (90pct tg 0.297) | r1 spd tg 0.174 | grasp0 frac hold tr 0.99 tg 0.46
+ep 15 tg 0 tr 1 | potz-0.8 hold tr 0.211 tg 0.150 | r0 spd hold tr 0.114 tg 0.163 (90pct tg 0.234) | r1 spd tg 0.159 | grasp0 frac hold tr 0.85 tg 0.00
+ep 16 tg 1 tr 1 | potz-0.8 hold tr 0.209 tg 0.197 | r0 spd hold tr 0.112 tg 0.128 (90pct tg 0.181) | r1 spd tg 0.126 | grasp0 frac hold tr 0.91 tg 0.96
+ep 17 tg 1 tr 1 | potz-0.8 hold tr 0.208 tg 0.212 | r0 spd hold tr 0.104 tg 0.114 (90pct tg 0.150) | r1 spd tg 0.110 | grasp0 frac hold tr 1.00 tg 0.59
+ep 18 tg 0 tr 1 | potz-0.8 hold tr 0.221 tg 0.203 | r0 spd hold tr 0.007 tg 0.028 (90pct tg 0.387) | r1 spd tg 0.029 | grasp0 frac hold tr 1.00 tg 0.84
+ep 19 tg 0 tr 1 | potz-0.8 hold tr 0.244 tg 0.078 | r0 spd hold tr 0.006 tg 0.026 (90pct tg 0.192) | r1 spd tg 0.008 | grasp0 frac hold tr 0.79 tg 0.00
+
+```

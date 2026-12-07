@@ -1,0 +1,13 @@
+OUTPUT of code run 17 of at most 150:
+```
+R_eef^-1 * R_site quaternion: mean [-0.   -0.   -0.71  0.71]  std [0. 0. 0. 0.]
+R_site * R_eef^-1 quaternion: mean [-0.24 -0.06  0.64  0.71]  std [0.09 0.14 0.06 0.  ]
+is eef_quat_site always w>=0? 1.0  eef_quat w>=0? 0.15935
+  Rh^-1*Rm  : median err up to sign 0.0005  p95 0.0061 | with w>=0 canonicalisation: median 0.0005 p95 0.0061
+  Rm*Rh^-1  : median err up to sign 0.9698  p95 1.2363 | with w>=0 canonicalisation: median 1.2435 p95 1.9134
+  Rm^-1*Rh  : median err up to sign 0.4148  p95 1.0773 | with w>=0 canonicalisation: median 1.5675 p95 1.9397
+  Rh*Rm^-1  : median err up to sign 0.9498  p95 1.2363 | with w>=0 canonicalisation: median 1.1681 p95 1.7504
+milk_to_eef_quat w>=0 always? 1.0
+milk_quat w range -0.9996605 0.99847
+
+```

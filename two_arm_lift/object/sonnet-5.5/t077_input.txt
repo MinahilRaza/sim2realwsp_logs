@@ -1,0 +1,10 @@
+OUTPUT of code run 76 of at most 150:
+```
+TARGET up     + drive 0.50: r0 t@x 14.8 rad@x -0.050 Pst 0.24 hov 0.00 | rad20 -0.039 z20 +0.016 rad40 -0.026 z40 +0.012 || r1 t@x 18.8 rad@x -0.051 Pst 0.23 hov 0.00 | rad20 -0.048 z20 +0.024 rad40 -0.002 z40 -0.013
+TARGET up     + drive 0.75: r0 t@x 16.9 rad@x -0.046 Pst 0.22 hov 0.00 | rad20 -0.043 z20 +0.021 rad40 -0.020 z40 +0.010 || r1 t@x 22.7 rad@x -0.047 Pst 0.22 hov 0.00 | rad20 -0.053 z20 +0.033 rad40 -0.006 z40 -0.004
+TARGET up     + drive 1.00: r0 t@x 19.9 rad@x -0.040 Pst 0.23 hov 0.00 | rad20 -0.047 z20 +0.027 rad40 -0.017 z40 +0.011 || r1 t@x 26.6 rad@x -0.045 Pst 0.25 hov 0.05 | rad20 -0.059 z20 +0.042 rad40 -0.014 z40 +0.010
+TARGET up+out + drive 0.50: r0 t@x 13.6 rad@x -0.052 Pst 0.25 hov 0.00 | rad20 -0.035 z20 +0.012 rad40 -0.023 z40 +0.016 || r1 t@x 18.2 rad@x -0.050 Pst 0.23 hov 0.00 | rad20 -0.045 z20 +0.022 rad40 +0.002 z40 -0.013
+TARGET up+out + drive 0.75: r0 t@x 15.7 rad@x -0.047 Pst 0.23 hov 0.00 | rad20 -0.038 z20 +0.018 rad40 -0.020 z40 +0.014 || r1 t@x 21.8 rad@x -0.046 Pst 0.22 hov 0.00 | rad20 -0.050 z20 +0.031 rad40 -0.002 z40 -0.004
+TARGET up+out + drive 1.00: r0 t@x 18.2 rad@x -0.042 Pst 0.20 hov 0.00 | rad20 -0.042 z20 +0.023 rad40 -0.015 z40 +0.012 || r1 t@x 27.2 rad@x -0.040 Pst 0.22 hov 0.00 | rad20 -0.055 z20 +0.041 rad40 -0.008 z40 +0.008
+
+```

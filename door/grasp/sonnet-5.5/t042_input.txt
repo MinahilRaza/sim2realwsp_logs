@@ -1,0 +1,30 @@
+OUTPUT of code run 41 of at most 150:
+```
+['env', 'seed', 'success', 'episode_return', 'obs', 'actions', 'rewards', 'is_success', 'obs_fields']
+train succ 0.94 ret 346.5288385073954
+target succ 0.85 ret 315.3568320226473
+target succ per ep [1 0 1 1 1 0 1 1 1 1 1 1 1 1 0 1 1 1 1 1]
+train first20 succ [1 1 1 1 1 1 1 1 1 0 1 0 1 1 1 1 1 1 1 1] 341.33059433877986
+train20 hinge max mean 0.35862184 handle |q| max mean 1.4684503 min dist mean 0.01386683
+  t 0 dist 0.254 handle 0.000 hinge 0.000 grip 0.956 rew 0.003
+  t 25 dist 0.086 handle -0.008 hinge 0.001 grip 0.203 rew 0.085
+  t 50 dist 0.029 handle 0.035 hinge 0.000 grip -0.212 rew 0.191
+  t 100 dist 0.017 handle 0.607 hinge 0.014 grip -0.186 rew 0.309
+  t 150 dist 0.025 handle 1.297 hinge 0.120 grip -0.062 rew 0.396
+  t 200 dist 0.030 handle 1.439 hinge 0.324 grip 0.195 rew 0.891
+  t 300 dist 0.030 handle 1.434 hinge 0.357 grip 0.421 rew 0.922
+  t 499 dist 0.031 handle 1.429 hinge 0.358 grip 0.416 rew 0.924
+target hinge max mean 0.34824714 handle |q| max mean 1.4706589 min dist mean 0.013400292
+  t 0 dist 0.254 handle 0.000 hinge 0.000 grip 0.956 rew 0.003
+  t 25 dist 0.087 handle -0.011 hinge 0.000 grip 0.274 rew 0.085
+  t 50 dist 0.033 handle 0.033 hinge 0.000 grip -0.316 rew 0.183
+  t 100 dist 0.019 handle 0.516 hinge 0.012 grip 0.040 rew 0.288
+  t 150 dist 0.025 handle 1.187 hinge 0.102 grip 0.028 rew 0.380
+  t 200 dist 0.036 handle 1.363 hinge 0.283 grip 0.113 rew 0.735
+  t 300 dist 0.037 handle 1.351 hinge 0.331 grip 0.303 rew 0.851
+  t 499 dist 0.037 handle 1.430 hinge 0.345 grip 0.301 rew 0.891
+gain train(all100) [0.123 0.129 0.019 0.006 0.019 0.096 0.034]
+gain train(20) [0.12  0.129 0.017 0.004 0.017 0.086 0.032]
+gain target [0.121 0.131 0.024 0.006 0.022 0.088 0.029]
+
+```

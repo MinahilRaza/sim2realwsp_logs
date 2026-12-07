@@ -1,0 +1,10 @@
+OUTPUT of code run 10 of at most 150:
+```
+obs-vs-q regression samples 2311
+Dv diag (da_j/dv_j) at descent: [-5.74 -1.39 -8.88 -0.89 -6.06  0.63 -1.29]
+descent seed0 radius train 0.9664 target(no edit) 0.9757 gain1.41 0.9619 gain2 1.0833 gain2+velcal 1.4882 gain 1.41 + velcal 1.1725
+hold ep 5 radius train 1.1108 target(no edit) 0.9511 gain1.41 1.0547 gain2 1.2540 gain2+velcal 1.3466 gain 1.41 + velcal 1.0533
+hold ep 10 radius train 1.3467 target(no edit) 0.9507 gain1.41 1.0255 gain2 1.4853 gain2+velcal 1.3351 gain 1.41 + velcal 1.1087
+reach ep 5 radius train 1.0343 target(no edit) 0.9986 gain1.41 0.9980 gain2 1.1062 gain2+velcal 2.4711 gain 1.41 + velcal 1.7111
+
+```

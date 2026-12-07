@@ -1,0 +1,54 @@
+OUTPUT of code run 93 of at most 150:
+```
+=== 20 recorded TARGET episodes ===
+orig                       n= 20 | min half-gap while above top+0.5cm: med 24.3 p10 21.9 | dive rate -1..+1 cm: med 3.3 mm/step (n=20)
+      half-gap first <= 33 mm: shallow(<1.75) 1.00 | good(1.75-3.3) 0.00 | palm-first(>3.3) 0.00 | never 0.00 || depth p10 -4.66 med -2.42 p90 -0.48
+      half-gap first <= 27 mm: shallow(<1.75) 0.80 | good(1.75-3.3) 0.05 | palm-first(>3.3) 0.15 | never 0.00 || depth p10 -2.01 med 0.32 p90 3.54
+      half-gap first <= 21 mm: shallow(<1.75) 0.20 | good(1.75-3.3) 0.10 | palm-first(>3.3) 0.70 | never 0.00 || depth p10 0.95 med 4.80 p90 7.61
+C3 depth-only              n= 20 | min half-gap while above top+0.5cm: med 39.6 p10 36.6 | dive rate -1..+1 cm: med 2.9 mm/step (n=19)
+      half-gap first <= 33 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.50 | palm-first(>3.3) 0.40 | never 0.10 || depth p10 2.85 med 3.20 p90 3.56
+      half-gap first <= 27 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.00 | palm-first(>3.3) 0.90 | never 0.10 || depth p10 3.60 med 4.24 p90 4.58
+      half-gap first <= 21 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.00 | palm-first(>3.3) 0.90 | never 0.10 || depth p10 4.05 med 5.12 p90 5.66
+D d0=.013 fs=35            n= 20 | min half-gap while above top+0.5cm: med 32.8 p10 11.2 | dive rate -1..+1 cm: med 3.1 mm/step (n=20)
+      half-gap first <= 33 mm: shallow(<1.75) 0.55 | good(1.75-3.3) 0.45 | palm-first(>3.3) 0.00 | never 0.00 || depth p10 -3.24 med 1.44 p90 2.79
+      half-gap first <= 27 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.45 | palm-first(>3.3) 0.55 | never 0.00 || depth p10 2.85 med 3.34 p90 4.23
+      half-gap first <= 21 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.00 | palm-first(>3.3) 1.00 | never 0.00 || depth p10 3.64 med 4.79 p90 8.70
+D d0=.013 fs=37            n= 20 | min half-gap while above top+0.5cm: med 35.7 p10 30.5 | dive rate -1..+1 cm: med 2.9 mm/step (n=18)
+      half-gap first <= 33 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.70 | palm-first(>3.3) 0.20 | never 0.10 || depth p10 2.17 med 2.69 p90 3.36
+      half-gap first <= 27 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.20 | palm-first(>3.3) 0.70 | never 0.10 || depth p10 2.97 med 3.77 p90 4.26
+      half-gap first <= 21 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.00 | palm-first(>3.3) 0.90 | never 0.10 || depth p10 3.74 med 4.93 p90 7.36
+D d0=.010 fs=35            n= 20 | min half-gap while above top+0.5cm: med 32.8 p10 6.2 | dive rate -1..+1 cm: med 3.1 mm/step (n=20)
+      half-gap first <= 33 mm: shallow(<1.75) 0.65 | good(1.75-3.3) 0.35 | palm-first(>3.3) 0.00 | never 0.00 || depth p10 -3.24 med 1.24 p90 2.41
+      half-gap first <= 27 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.60 | palm-first(>3.3) 0.40 | never 0.00 || depth p10 2.53 med 3.09 p90 4.03
+      half-gap first <= 21 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.10 | palm-first(>3.3) 0.90 | never 0.00 || depth p10 3.35 med 5.02 p90 8.70
+D d0=.016 fs=35            n= 20 | min half-gap while above top+0.5cm: med 32.9 p10 30.7 | dive rate -1..+1 cm: med 3.1 mm/step (n=20)
+      half-gap first <= 33 mm: shallow(<1.75) 0.50 | good(1.75-3.3) 0.50 | palm-first(>3.3) 0.00 | never 0.00 || depth p10 -3.24 med 1.46 p90 2.84
+      half-gap first <= 27 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.30 | palm-first(>3.3) 0.70 | never 0.00 || depth p10 3.01 med 3.60 p90 4.80
+      half-gap first <= 21 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.00 | palm-first(>3.3) 1.00 | never 0.00 || depth p10 3.70 med 5.22 p90 8.70
+=== 100 TRAIN initial states, carton shrunk to target height ===
+orig                       n=100 | min half-gap while above top+0.5cm: med 24.6 p10 2.2 | dive rate -1..+1 cm: med 3.3 mm/step (n=100)
+      half-gap first <= 33 mm: shallow(<1.75) 1.00 | good(1.75-3.3) 0.00 | palm-first(>3.3) 0.00 | never 0.00 || depth p10 -5.44 med -3.06 p90 -0.72
+      half-gap first <= 27 mm: shallow(<1.75) 0.68 | good(1.75-3.3) 0.18 | palm-first(>3.3) 0.14 | never 0.00 || depth p10 -2.15 med 0.39 p90 3.48
+      half-gap first <= 21 mm: shallow(<1.75) 0.07 | good(1.75-3.3) 0.13 | palm-first(>3.3) 0.80 | never 0.00 || depth p10 2.34 med 4.84 p90 7.53
+C3 depth-only              n=100 | min half-gap while above top+0.5cm: med 39.0 p10 11.2 | dive rate -1..+1 cm: med 3.3 mm/step (n=88)
+      half-gap first <= 33 mm: shallow(<1.75) 0.01 | good(1.75-3.3) 0.39 | palm-first(>3.3) 0.45 | never 0.15 || depth p10 2.99 med 3.33 p90 3.68
+      half-gap first <= 27 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.02 | palm-first(>3.3) 0.83 | never 0.15 || depth p10 3.88 med 4.35 p90 4.74
+      half-gap first <= 21 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.03 | palm-first(>3.3) 0.82 | never 0.15 || depth p10 4.13 med 5.15 p90 6.43
+D d0=.013 fs=35            n=100 | min half-gap while above top+0.5cm: med 32.8 p10 8.1 | dive rate -1..+1 cm: med 3.3 mm/step (n=98)
+      half-gap first <= 33 mm: shallow(<1.75) 0.47 | good(1.75-3.3) 0.53 | palm-first(>3.3) 0.00 | never 0.00 || depth p10 -3.11 med 1.81 p90 2.59
+      half-gap first <= 27 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.48 | palm-first(>3.3) 0.50 | never 0.02 || depth p10 2.74 med 3.32 p90 4.67
+      half-gap first <= 21 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.05 | palm-first(>3.3) 0.93 | never 0.02 || depth p10 3.68 med 5.34 p90 8.78
+D d0=.013 fs=37            n=100 | min half-gap while above top+0.5cm: med 35.7 p10 11.2 | dive rate -1..+1 cm: med 2.9 mm/step (n=88)
+      half-gap first <= 33 mm: shallow(<1.75) 0.01 | good(1.75-3.3) 0.83 | palm-first(>3.3) 0.03 | never 0.13 || depth p10 2.06 med 2.57 p90 3.15
+      half-gap first <= 27 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.27 | palm-first(>3.3) 0.60 | never 0.13 || depth p10 3.00 med 3.58 p90 4.34
+      half-gap first <= 21 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.00 | palm-first(>3.3) 0.86 | never 0.14 || depth p10 3.85 med 4.99 p90 9.36
+D d0=.010 fs=35            n=100 | min half-gap while above top+0.5cm: med 32.8 p10 5.5 | dive rate -1..+1 cm: med 3.3 mm/step (n=98)
+      half-gap first <= 33 mm: shallow(<1.75) 0.62 | good(1.75-3.3) 0.38 | palm-first(>3.3) 0.00 | never 0.00 || depth p10 -3.11 med 1.50 p90 2.41
+      half-gap first <= 27 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.59 | palm-first(>3.3) 0.39 | never 0.02 || depth p10 2.53 med 3.13 p90 4.54
+      half-gap first <= 21 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.06 | palm-first(>3.3) 0.92 | never 0.02 || depth p10 3.49 med 5.81 p90 8.75
+D d0=.016 fs=35            n=100 | min half-gap while above top+0.5cm: med 32.8 p10 11.2 | dive rate -1..+1 cm: med 3.3 mm/step (n=98)
+      half-gap first <= 33 mm: shallow(<1.75) 0.42 | good(1.75-3.3) 0.57 | palm-first(>3.3) 0.01 | never 0.00 || depth p10 -3.11 med 2.09 p90 2.98
+      half-gap first <= 27 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.25 | palm-first(>3.3) 0.73 | never 0.02 || depth p10 3.09 med 3.79 p90 4.75
+      half-gap first <= 21 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.01 | palm-first(>3.3) 0.97 | never 0.02 || depth p10 3.93 med 5.32 p90 9.32
+
+```

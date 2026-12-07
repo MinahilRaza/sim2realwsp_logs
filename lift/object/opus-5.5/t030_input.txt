@@ -1,0 +1,18 @@
+OUTPUT of code run 29 of at most 150:
+```
+mean target-carry lift 0.0913
+gripper_qpos           mean diff (train-target) [-0.0058  0.0079]  dLift +0.0446
+gripper_to_cube_pos    mean diff (train-target) [-0.0036 -0.0007  0.0027]  dLift +0.0082
+cube_quat              mean diff (train-target) [0.0022 0.0053 0.0697 0.0558]  dLift -0.0169
+eef_quat               mean diff (train-target) [ 0.0002 -0.0003 -0.0006 -0.0029]  dLift -0.0105
+eef_quat_site          mean diff (train-target) [ 0.0003 -0.0001  0.0016 -0.0025]  dLift -0.0003
+joint_vel              mean diff (train-target) [-0.0006 -0.0028 -0.0001 -0.0025  0.0001 -0.0006 -0.0005]  dLift +0.0052
+joint_acc              mean diff (train-target) [ 0.0009  0.0023 -0.0001  0.0022 -0.0019 -0.0002  0.0013]  dLift +0.0007
+gripper_qvel           mean diff (train-target) [0.0001 0.0002]  dLift +0.0002
+cube_pos               mean diff (train-target) [-0.0151  0.      0.0115]  dLift -0.0284
+eef_pos                mean diff (train-target) [-0.0115  0.0007  0.0088]  dLift -0.0256
+joints(q,cos,sin)      mean diff (train-target) [-0.0045 -0.0392  0.0048 -0.053   0.0049  0.0126 -0.0072  0.0002  0.0283  0.0002 -0.0448  0.0005 -0.0007  0.0051 -0.0045 -0.0271  0.0048  0.0283  0.0049
+ -0.0126 -0.005 ]  dLift -0.0410
+all groups: dLift -0.0626
+
+```

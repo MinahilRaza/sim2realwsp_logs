@@ -1,0 +1,16 @@
+OUTPUT of code run 14 of at most 150:
+```
+layer0 attribution percentiles (min,5,25,50,max): [0.063 0.079 0.098 0.111 0.184]
+layer1 attribution percentiles (min,5,25,50,max): [0.051 0.071 0.087 0.101 0.18 ]
+lowest layer0 units: [ 20   7 124 230 198 177  73] [0.063 0.067 0.068 0.071 0.073 0.074 0.074]  (first choice was [221  20 124   7  88  35 177] [0.074 0.063 0.068 0.067 0.074 0.076 0.074] )
+lowest layer1 units: [150 155 107  71 203 224  76] [0.051 0.059 0.059 0.064 0.065 0.066 0.067]  (first choice was [150 224  71 155 203  70 166] [0.051 0.066 0.064 0.059 0.065 0.072 0.073] )
+predicted combined rms effect on unclipped outputs (per output): first choice 0.0635, new choice 0.0617
+first choice, units freed only     rms change of executed action: train 0.0551 target 0.0729 | max train 0.477 | gripper sign flips train 0.0064/0.0185 target 0.0133/0.0310
+new choice, units freed only       rms change of executed action: train 0.0572 target 0.0679 | max train 0.518 | gripper sign flips train 0.0055/0.0182 target 0.0168/0.0252
+new choice, layer0 units only      rms change of executed action: train 0.0428 target 0.0548 | max train 0.335 | gripper sign flips train 0.0036/0.0104 target 0.0395/0.0201
+new choice, layer1 units only      rms change of executed action: train 0.0407 target 0.0459 | max train 0.414 | gripper sign flips train 0.0032/0.0145 target 0.0079/0.0333
+candidate C, first unit choice           train: unsat rms 0.0054 sat rms 0.0170 sat overspeed +0.0116 | target: unsat rms 0.0071 sat rms 0.0206 sat overspeed +0.0118
+candidate C, new unit choice             train: unsat rms 0.0062 sat rms 0.0171 sat overspeed +0.0118 | target: unsat rms 0.0070 sat rms 0.0206 sat overspeed +0.0119
+{'train': (np.float64(0.006162379317577243), np.float64(0.017067275214159), np.float64(0.0118026075190984)), 'target': (np.float64(0.007029276631187068), np.float64(0.020597530287652585), np.float64(0.011942904736996728))}
+
+```

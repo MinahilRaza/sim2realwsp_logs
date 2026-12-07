@@ -1,0 +1,15 @@
+OUTPUT of code run 88 of at most 150:
+```
+DZH 0.037 DZM 0.0185 EZG [ 0.3182 -0.1924 -0.9053] DQ [-0.0067 -0.1035  0.0071 -0.0533 -0.0038 -0.0501 -0.0025] TOP_TG 0.9244000000000001 TOP_TR 0.9619 Oo (100, 500, 64)
+build_F2 vs WE: b0 0.04575829486241778 W0 0.005038298148601933
+clip_obs 10.0 frac |x|>=clip orig 0.00010052083333333333 remapped 9.947916666666666e-05
+BASE         target good 0.34 above 0.48 | hd med 10.1mm p90 23.3mm | depth med 0.1cm | step 75
+BASE         train  good 0.83 above 0.01 | hd med 8.3mm p90 20.2mm | depth med 3.2cm | step 74
+F2 weights   target good 0.62 above 0.17 | hd med 8.2mm p90 20.5mm | depth med 2.2cm | step 82
+F2 weights   train  good 0.97 above 0.00 | hd med 8.1mm p90 15.5mm | depth med 5.9cm | step 82
+half-height grid (good/above/never/step) halves 5.0,5.6,6.2,7.0,8.1 cm
+BASE ['0.13/0.67/0.00/78', '0.21/0.50/0.00/76', '0.39/0.46/0.00/76', '0.54/0.21/0.00/77', '0.82/0.02/0.00/72']
+F2   ['0.43/0.38/0.00/85', '0.56/0.29/0.00/86', '0.63/0.19/0.00/84', '0.81/0.03/0.00/82', '0.96/0.00/0.00/82']
+time 1.7
+
+```

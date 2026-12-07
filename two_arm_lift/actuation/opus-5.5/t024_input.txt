@@ -1,0 +1,14 @@
+OUTPUT of code run 23 of at most 150:
+```
+train states   orig         target-plant dist k1 0.335 k4 0.473 | train-plant dist k1 0.000 k4 0.000
+train states   A s.87 K2    target-plant dist k1 0.554 k4 0.657 | train-plant dist k1 0.444 k4 0.463
+train states   C s.87       target-plant dist k1 0.392 k4 0.408 | train-plant dist k1 0.128 k4 0.324
+train states   C s.5        target-plant dist k1 0.636 k4 0.695 | train-plant dist k1 0.563 k4 0.637
+train states   E acc-read   target-plant dist k1 0.257 k4 0.664 | train-plant dist k1 0.450 k4 0.504
+target states  orig         target-plant dist k1 0.320 k4 0.423 | train-plant dist k1 0.000 k4 0.000
+target states  A s.87 K2    target-plant dist k1 0.563 k4 0.579 | train-plant dist k1 0.455 k4 0.447
+target states  C s.87       target-plant dist k1 0.395 k4 0.381 | train-plant dist k1 0.127 k4 0.245
+target states  C s.5        target-plant dist k1 0.635 k4 0.632 | train-plant dist k1 0.555 k4 0.589
+target states  E acc-read   target-plant dist k1 0.438 k4 0.757 | train-plant dist k1 0.558 k4 0.552
+
+```

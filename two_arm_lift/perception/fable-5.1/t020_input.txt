@@ -1,0 +1,7 @@
+OUTPUT of code run 19 of at most 150:
+```
+grasp-decision states n=1661: gripper sign-flip rate under 3mm noise grip0 0.016 grip1 0.018
+robot0 cmd disp jitter from noise at grasp decision (mm rms): [1.12 1.16 0.9 ]  typical cmd disp rms [29.6 18.2 17.4]
+edited tensors: ['b0']
+
+```

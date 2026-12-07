@@ -1,0 +1,16 @@
+OUTPUT of code run 32 of at most 150:
+```
+band(4-8 steps) power of policy outputs, ratio to original (cols j0..j6, grip):
+original                         [1. 1. 1. 1. 1. 1. 1. 1.]
+smooth gripper (60:64)           [0.74 0.24 0.35 0.41 0.74 0.29 0.68 0.31]
+smooth gripper_qvel only         [0.77 0.23 0.36 0.36 0.75 0.33 0.7  0.37]
+smooth gripper_qpos only         [0.98 1.05 0.97 0.91 0.99 0.95 1.   0.98]
+smooth joint_vel                 [0.44 0.91 1.5  1.34 0.34 0.76 0.48 1.  ]
+smooth joint_acc                 [0.96 0.81 1.08 1.13 1.12 1.06 0.91 1.01]
+smooth vel+acc                   [0.44 0.75 1.54 1.52 0.34 0.82 0.43 0.99]
+smooth ALL dyn (vel,acc,grip)    [0.14 0.05 0.08 0.07 0.17 0.14 0.22 0.19]
+smooth all 64                    [0.12 0.05 0.1  0.07 0.12 0.13 0.11 0.19]
+original abs band power: [ 21.129   3.035  17.954  21.286  52.393  62.418   9.609 203.393]
+TRAIN obs, original policy band power: [ 0.625  0.544  2.118  1.997  1.162  2.705  0.8   13.857]
+
+```

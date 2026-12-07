@@ -1,0 +1,14 @@
+OUTPUT of code run 78 of at most 150:
+```
+mean lever direction lbar [-0.991  0.134  0.   ] | mean door normal nbar [-0.134 -0.991  0.   ] | ub [-0.992  0.125  0.   ]
+d_n at t=0: mean 247.8 sd 15.4 range [204.6, 291.8] (fixed-normal version mean 249.0 sd 15.6 range [206.4, 292.9])
+ramp: g = 1 - (d_n - 11.0 mm)/238.0 mm
+   approach (|q|<0.02,h<0.02)                     d_n(fixed normal) mean  110.6 sd  79.0 range [   3.6, 292.9] | true-normal mean  110.0 | ramp residual 45*(d_n-11)/238: mean +18.8 mm, range [ -1.4,+53.3]
+   turn 0.02<q<1.13,h<0.05                        d_n(fixed normal) mean   12.2 sd   5.2 range [   0.8, 101.2] | true-normal mean   11.9 | ramp residual 45*(d_n-11)/238: mean  +0.2 mm, range [ -1.9,+17.1]
+   release q>1.13,h<0.05                          d_n(fixed normal) mean    7.3 sd   1.4 range [   4.4,   8.9] | true-normal mean    8.6 | ramp residual 45*(d_n-11)/238: mean  -0.7 mm, range [ -1.2, -0.4]
+   pull 0.05<h<0.3                                d_n(fixed normal) mean    7.3 sd   5.7 range [  -6.4,  23.0] | true-normal mean   12.0 | ramp residual 45*(d_n-11)/238: mean  -0.7 mm, range [ -3.3, +2.3]
+   hold h>0.3                                     d_n(fixed normal) mean    3.9 sd   1.9 range [  -5.2,  12.9] | true-normal mean   13.0 | ramp residual 45*(d_n-11)/238: mean  -1.4 mm, range [ -3.1, +0.4]
+   q<-0.02                                        d_n(fixed normal) mean   62.0 sd  42.8 range [   4.8, 117.7] | true-normal mean   62.0 | ramp residual 45*(d_n-11)/238: mean  +9.6 mm, range [ -1.2,+20.2]
+d_n at finger-crossing time: mean 22.0 sd 2.5 range [15.8, 27.6] -> g mean 0.954 range [0.930, 0.980] -> shift 42.9 mm (range 41.9..44.1)
+
+```

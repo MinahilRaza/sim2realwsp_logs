@@ -1,0 +1,9 @@
+OUTPUT of code run 111 of at most 150:
+```
+k=1.0: TARGET steps2-5 z7<0 steps total 5 (orig 4), eps with more neg 2, fewer 1 | dy +0.00 dz +0.00 cm/step | TRAIN lift-after-contact 1.04 | target landed 8/8
+k=1.5: TARGET steps2-5 z7<0 steps total 8 (orig 4), eps with more neg 3, fewer 0 | dy -0.55 dz -0.30 cm/step | TRAIN lift-after-contact 1.04 | target landed 8/8
+k=2.0: TARGET steps2-5 z7<0 steps total 9 (orig 4), eps with more neg 3, fewer 0 | dy -0.86 dz -0.54 cm/step | TRAIN lift-after-contact 1.04 | target landed 8/8
+k=2.3: TARGET steps2-5 z7<0 steps total 9 (orig 4), eps with more neg 3, fewer 0 | dy -0.91 dz -0.64 cm/step | TRAIN lift-after-contact 1.03 | target landed 8/8
+k=2.5: TARGET steps2-5 z7<0 steps total 10 (orig 4), eps with more neg 4, fewer 0 | dy -0.91 dz -0.70 cm/step | TRAIN lift-after-contact 1.03 | target landed 8/8
+
+```

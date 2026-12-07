@@ -1,0 +1,12 @@
+OUTPUT of code run 105 of at most 150:
+```
+saved interlock, 100 short-carton approaches, model rates perturbed:
+nominal model                      | shallow 0.00 good 0.72 palm-first 0.26 abort 0.02 approaching 0.00 | depth at 30 mm p10 2.32 med 2.83 | at 28 mm p5 2.56, frac<1.75 0.00 | min half-gap crossing top: min 32.3 med 35.1
+arm response x0.8                  | shallow 0.01 good 0.80 palm-first 0.02 abort 0.11 approaching 0.06 | depth at 30 mm p10 2.06 med 2.34 | at 28 mm p5 2.11, frac<1.75 0.00 | min half-gap crossing top: min 32.1 med 33.0
+arm response x1.2                  | shallow 0.00 good 0.41 palm-first 0.59 abort 0.00 approaching 0.00 | depth at 30 mm p10 2.58 med 3.44 | at 28 mm p5 2.66, frac<1.75 0.00 | min half-gap crossing top: min 32.4 med 35.1
+finger command rate x0.8           | shallow 0.00 good 0.75 palm-first 0.22 abort 0.02 approaching 0.01 | depth at 30 mm p10 2.24 med 2.87 | at 28 mm p5 2.52, frac<1.75 0.00 | min half-gap crossing top: min 33.4 med 33.9
+finger command rate x1.2           | shallow 0.01 good 0.74 palm-first 0.20 abort 0.03 approaching 0.02 | depth at 30 mm p10 2.18 med 2.70 | at 28 mm p5 2.37, frac<1.75 0.00 | min half-gap crossing top: min 31.3 med 34.2
+original weights for reference:
+nominal model                      | shallow 0.93 good 0.05 palm-first 0.02 abort 0.00 approaching 0.00 | depth at 30 mm p10 -4.04 med -1.38 | at 28 mm p5 -3.92, frac<1.75 0.85 | min half-gap crossing top: min 11.0 med 25.7
+
+```

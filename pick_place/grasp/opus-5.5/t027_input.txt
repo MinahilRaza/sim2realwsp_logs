@@ -1,0 +1,32 @@
+OUTPUT of code run 26 of at most 150:
+```
+extra delay 0 steps: fraction inside compartment 0.989 n 87
+extra delay 5 steps: fraction inside compartment 0.989 n 87
+extra delay 10 steps: fraction inside compartment 0.989 n 87
+extra delay 13 steps: fraction inside compartment 0.989 n 87
+extra delay 16 steps: fraction inside compartment 0.977 n 87
+drop xy at +13: median [0.005 0.184] p5 [-0.043  0.108] p95 [0.055 0.237]
+104 w 0.0732 a7 orig 0.62  A 1.00
+105 w 0.0710 a7 orig 0.97  A 1.00
+106 w 0.0687 a7 orig 0.42  A 0.97
+107 w 0.0663 a7 orig 1.00  A 1.00
+108 w 0.0640 a7 orig 0.04  A 0.54
+109 w 0.0617 a7 orig 1.00  A 1.00
+110 w 0.0606 a7 orig 0.19  A 0.11
+111 w 0.0595 a7 orig 0.68  A 0.33
+112 w 0.0588 a7 orig -1.00  A -1.00
+113 w 0.0585 a7 orig 1.00  A 1.00
+114 w 0.0580 a7 orig -0.34  A -0.21
+115 w 0.0583 a7 orig -1.00  A -1.00
+116 w 0.0586 a7 orig 0.88  A 0.89
+117 w 0.0587 a7 orig -1.00  A -1.00
+118 w 0.0588 a7 orig 0.85  A 0.77
+119 w 0.0577 a7 orig -1.00  A -1.00
+120 w 0.0570 a7 orig 0.52  A 0.45
+121 w 0.0568 a7 orig -1.00  A -1.00
+122 w 0.0571 a7 orig 0.13  A -0.16
+123 w 0.0570 a7 orig -1.00  A -0.80
+124 w 0.0559 a7 orig 1.00  A 0.70
+125 w 0.0548 a7 orig -1.00  A -1.00
+
+```

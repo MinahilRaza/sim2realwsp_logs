@@ -1,0 +1,25 @@
+OUTPUT of code run 22 of at most 150:
+```
+release: a7 when swapping one field from open step into open-3 (train mean):
+  pre                +0.60
+  post               -0.22
+  milk_to_eef_pos    +0.60
+  milk_to_eef_quat   +0.60
+  milk_pos           +0.53
+  milk_quat          +0.60
+  joint_pos          +0.55
+  joint_pos_cos      +0.55
+  joint_pos_sin      +0.53
+  joint_vel          +0.21
+  joint_acc          +0.49
+  eef_pos            +0.55
+  eef_quat           +0.59
+  eef_quat_site      +0.58
+  gripper_qpos       +0.59
+  gripper_qvel       +0.60
+approach             a7 pre-clip median -0.61 frac |pre|>1 0.35
+grasp+-8             a7 pre-clip median +2.95 frac |pre|>1 0.76
+carry(held,lifted)   a7 pre-clip median +2.26 frac |pre|>1 0.74
+after place          a7 pre-clip median -0.65 frac |pre|>1 0.65
+
+```

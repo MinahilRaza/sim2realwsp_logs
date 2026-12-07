@@ -1,0 +1,40 @@
+OUTPUT of code run 74 of at most 150:
+```
+joint 1 acceleration obs index 43  normalisation mean 0.0088  sd 0.557 | recorded target sd 0.296  train sd 0.278  clip_obs 10.0
+
+TARGET-state sets, plant kp=30, delay=2:  fast/slow/chatter unstable fractions (worst 90th-pct root)
+  original                             | approach: 0.12/0.00/0.00 (1.00) | near: 0.18/0.00/0.00 (1.01) | turn: 0.28/0.07/0.00 (1.04) | late: 0.00/0.00/0.00 (0.93) | hold: 0.00/0.00/0.00 (0.91)
+  E1 (saved)                           | approach: 0.08/0.10/0.00 (0.99) | near: 0.08/0.02/0.00 (1.00) | turn: 0.03/0.10/0.00 (0.99) | late: 0.00/0.00/0.00 (0.87) | hold: 0.00/0.00/0.00 (0.90)
+  F1 = E1 + acc1 x0.4                  | approach: 0.00/0.00/0.00 (0.96) | near: 0.00/0.02/0.00 (0.98) | turn: 0.03/0.08/0.00 (0.99) | late: 0.00/0.00/0.00 (0.85) | hold: 0.00/0.00/0.00 (0.88)
+  F2 = E1 + acc1 x0.4 + vel1 x0.65     | approach: 0.00/0.00/0.00 (0.97) | near: 0.00/0.02/0.00 (0.98) | turn: 0.07/0.13/0.00 (1.00) | late: 0.00/0.00/0.00 (0.86) | hold: 0.00/0.00/0.00 (0.88)
+  F3 = row1 x3 + wrist + acc1 x0.333   | approach: 0.03/0.00/0.00 (0.98) | near: 0.00/0.02/0.00 (0.98) | turn: 0.03/0.08/0.00 (0.99) | late: 0.00/0.00/0.00 (0.85) | hold: 0.00/0.00/0.00 (0.89)
+
+TARGET-state sets, plant kp=35, delay=2:  fast/slow/chatter unstable fractions (worst 90th-pct root)
+  original                             | approach: 0.25/0.02/0.00 (1.04) | near: 0.37/0.02/0.00 (1.05) | turn: 0.52/0.10/0.02 (1.08) | late: 0.00/0.00/0.00 (0.96) | hold: 0.00/0.00/0.00 (0.94)
+  E1 (saved)                           | approach: 0.18/0.07/0.02 (1.03) | near: 0.20/0.07/0.00 (1.02) | turn: 0.15/0.13/0.02 (1.01) | late: 0.00/0.00/0.00 (0.90) | hold: 0.00/0.00/0.02 (0.94)
+  F1 = E1 + acc1 x0.4                  | approach: 0.03/0.02/0.00 (0.99) | near: 0.03/0.07/0.00 (0.99) | turn: 0.15/0.12/0.02 (1.01) | late: 0.00/0.00/0.00 (0.88) | hold: 0.00/0.00/0.00 (0.90)
+  F2 = E1 + acc1 x0.4 + vel1 x0.65     | approach: 0.02/0.02/0.00 (0.97) | near: 0.03/0.07/0.00 (0.99) | turn: 0.22/0.17/0.02 (1.02) | late: 0.00/0.00/0.00 (0.89) | hold: 0.00/0.00/0.00 (0.89)
+  F3 = row1 x3 + wrist + acc1 x0.333   | approach: 0.13/0.02/0.00 (1.01) | near: 0.10/0.07/0.00 (1.00) | turn: 0.15/0.12/0.02 (1.01) | late: 0.00/0.00/0.00 (0.88) | hold: 0.00/0.00/0.00 (0.92)
+
+TARGET-state sets, plant kp=40, delay=2:  fast/slow/chatter unstable fractions (worst 90th-pct root)
+  original                             | approach: 0.43/0.02/0.00 (1.07) | near: 0.53/0.02/0.03 (1.08) | turn: 0.63/0.13/0.03 (1.11) | late: 0.03/0.00/0.00 (0.99) | hold: 0.00/0.00/0.00 (0.96)
+  E1 (saved)                           | approach: 0.27/0.07/0.05 (1.05) | near: 0.22/0.08/0.00 (1.05) | turn: 0.30/0.20/0.07 (1.04) | late: 0.00/0.00/0.00 (0.92) | hold: 0.02/0.00/0.03 (0.98)
+  F1 = E1 + acc1 x0.4                  | approach: 0.20/0.03/0.00 (1.01) | near: 0.18/0.08/0.00 (1.01) | turn: 0.33/0.23/0.07 (1.04) | late: 0.00/0.00/0.00 (0.91) | hold: 0.00/0.00/0.00 (0.92)
+  F2 = E1 + acc1 x0.4 + vel1 x0.65     | approach: 0.05/0.03/0.00 (0.99) | near: 0.03/0.10/0.00 (1.00) | turn: 0.35/0.23/0.05 (1.05) | late: 0.00/0.00/0.00 (0.91) | hold: 0.00/0.00/0.00 (0.91)
+  F3 = row1 x3 + wrist + acc1 x0.333   | approach: 0.22/0.03/0.00 (1.03) | near: 0.20/0.08/0.00 (1.03) | turn: 0.33/0.23/0.07 (1.04) | late: 0.00/0.00/0.00 (0.91) | hold: 0.00/0.00/0.00 (0.95)
+
+TARGET-state sets, plant kp=30, delay=3:  fast/slow/chatter unstable fractions (worst 90th-pct root)
+  original                             | approach: 0.28/0.07/0.00 (1.04) | near: 0.40/0.23/0.00 (1.05) | turn: 0.43/0.27/0.00 (1.07) | late: 0.00/0.00/0.00 (0.98) | hold: 0.00/0.00/0.00 (0.96)
+  E1 (saved)                           | approach: 0.00/0.32/0.00 (1.04) | near: 0.02/0.37/0.00 (1.03) | turn: 0.12/0.33/0.00 (1.04) | late: 0.00/0.00/0.00 (0.92) | hold: 0.00/0.00/0.00 (0.94)
+  F1 = E1 + acc1 x0.4                  | approach: 0.02/0.20/0.00 (1.01) | near: 0.17/0.33/0.00 (1.02) | turn: 0.08/0.37/0.00 (1.04) | late: 0.00/0.00/0.00 (0.91) | hold: 0.00/0.00/0.00 (0.94)
+  F2 = E1 + acc1 x0.4 + vel1 x0.65     | approach: 0.00/0.15/0.00 (1.01) | near: 0.02/0.43/0.00 (1.02) | turn: 0.15/0.37/0.00 (1.04) | late: 0.00/0.00/0.00 (0.91) | hold: 0.00/0.00/0.00 (0.93)
+  F3 = row1 x3 + wrist + acc1 x0.333   | approach: 0.02/0.27/0.00 (1.02) | near: 0.10/0.35/0.00 (1.02) | turn: 0.08/0.37/0.00 (1.04) | late: 0.00/0.00/0.00 (0.93) | hold: 0.00/0.00/0.00 (0.94)
+
+TRAIN-state sets, plant kp=50, delay=0:  fast/slow/chatter unstable fractions (worst 90th-pct root)
+  original                             | approach: 0.00/0.00/0.23 (1.09) | turn: 0.00/0.00/0.23 (1.15) | hold: 0.00/0.00/0.00 (0.87)
+  E1 (saved)                           | approach: 0.38/0.00/0.10 (1.09) | turn: 0.08/0.00/0.20 (1.05) | hold: 0.00/0.00/0.42 (1.13)
+  F1 = E1 + acc1 x0.4                  | approach: 0.00/0.00/0.07 (0.96) | turn: 0.00/0.00/0.20 (1.05) | hold: 0.00/0.00/0.00 (0.86)
+  F2 = E1 + acc1 x0.4 + vel1 x0.65     | approach: 0.00/0.00/0.07 (0.97) | turn: 0.00/0.00/0.17 (1.08) | hold: 0.00/0.00/0.00 (0.80)
+  F3 = row1 x3 + wrist + acc1 x0.333   | approach: 0.00/0.00/0.07 (0.96) | turn: 0.00/0.00/0.20 (1.05) | hold: 0.00/0.00/0.00 (0.91)
+
+```

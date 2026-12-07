@@ -1,0 +1,17 @@
+OUTPUT of code run 102 of at most 150:
+```
+top selective units for pre-close window (score = p25(window) - p99(elsewhere)):
+  u 63 sign -1 score -0.00 | window med +1.00 p10 +1.00 | elsewhere p95 +1.00 p99 +1.00 frac elsewhere above window p25 0.1734 | W2[7,u] -0.01
+  u 70 sign -1 score -0.00 | window med +1.00 p10 +1.00 | elsewhere p95 +1.00 p99 +1.00 frac elsewhere above window p25 0.1019 | W2[7,u] -0.05
+  u174 sign +1 score -0.00 | window med +1.00 p10 +1.00 | elsewhere p95 +1.00 p99 +1.00 frac elsewhere above window p25 0.1137 | W2[7,u] -0.03
+  u  2 sign -1 score -0.00 | window med +1.00 p10 +1.00 | elsewhere p95 +1.00 p99 +1.00 frac elsewhere above window p25 0.0908 | W2[7,u] -0.08
+  u 25 sign -1 score -0.00 | window med +1.00 p10 +1.00 | elsewhere p95 +1.00 p99 +1.00 frac elsewhere above window p25 0.1174 | W2[7,u] -0.04
+  u 26 sign +1 score -0.00 | window med +1.00 p10 +1.00 | elsewhere p95 +1.00 p99 +1.00 frac elsewhere above window p25 0.0853 | W2[7,u] +0.06
+  u100 sign -1 score -0.00 | window med +1.00 p10 +1.00 | elsewhere p95 +1.00 p99 +1.00 frac elsewhere above window p25 0.2025 | W2[7,u] -0.09
+  u237 sign +1 score -0.00 | window med +1.00 p10 +1.00 | elsewhere p95 +1.00 p99 +1.00 frac elsewhere above window p25 0.1534 | W2[7,u] +0.08
+  u115 sign +1 score -0.00 | window med +1.00 p10 +1.00 | elsewhere p95 +1.00 p99 +1.00 frac elsewhere above window p25 0.3874 | W2[7,u] -0.11
+  u119 sign -1 score -0.00 | window med +1.00 p10 +1.00 | elsewhere p95 +1.00 p99 +1.00 frac elsewhere above window p25 0.4277 | W2[7,u] -0.01
+  u 98 sign +1 score -0.00 | window med +1.00 p10 +1.00 | elsewhere p95 +1.00 p99 +1.00 frac elsewhere above window p25 0.2038 | W2[7,u] +0.06
+  u 76 sign -1 score -0.00 | window med +1.00 p10 +1.00 | elsewhere p95 +1.00 p99 +1.00 frac elsewhere above window p25 0.0976 | W2[7,u] -0.02
+
+```

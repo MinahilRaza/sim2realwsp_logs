@@ -1,0 +1,19 @@
+OUTPUT of code run 100 of at most 150:
+```
+all obs (60000, 60)
+gz in [-30,-4): n= 11235 r mean +0.995  a7 shift contribution mean -7.96
+gz in [-4,-3.5): n=   601 r mean +0.995  a7 shift contribution mean -7.96
+gz in [-3.5,-3.2): n=   270 r mean +0.991  a7 shift contribution mean -7.94
+gz in [-3.2,-3.0): n=   217 r mean +0.759  a7 shift contribution mean -7.02
+gz in [-3.0,-2.9): n=   110 r mean -0.593  a7 shift contribution mean -1.61
+gz in [-2.9,-2.7): n=   170 r mean -0.967  a7 shift contribution mean -0.11
+gz in [-2.7,-2.0): n=   997 r mean -0.995  a7 shift contribution mean -0.00
+gz in [-2.0,5): n= 46400 r mean -0.995  a7 shift contribution mean -0.00
+near (gz>-2.7)   n= 47397 |d arm| 0.0073  max 0.068  |d a7| 0.0067
+mid              n=   497 |d arm| 0.0061  max 0.040  |d a7| 0.6536
+far (gz<-3.2)    n= 12106 |d arm| 0.0082  max 0.077  |d a7| 0.5265
+far: a7 edited unique values [-1.]  frac a7_edited==-1: 1.0
+far: original a7>0 frac 0.14769535767388073  edited a7>0 frac 0.0
+near: sign flips of a7: 0.002531805810494335
+
+```

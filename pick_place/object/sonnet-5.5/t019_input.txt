@@ -1,0 +1,19 @@
+OUTPUT of code run 18 of at most 150:
+```
+milk_to_eef_pos    train (np.float64(0.0), np.float64(0.0))  target (np.float64(0.0), np.float64(0.0))
+milk_to_eef_quat   train (np.float64(0.0), np.float64(0.0))  target (np.float64(0.0), np.float64(0.0))
+milk_pos           train (np.float64(0.0), np.float64(0.0))  target (np.float64(0.0), np.float64(0.0))
+milk_quat          train (np.float64(0.0), np.float64(0.0))  target (np.float64(0.0), np.float64(0.0))
+joint_pos          train (np.float64(0.0), np.float64(0.0))  target (np.float64(0.0), np.float64(0.0))
+joint_pos_cos      train (np.float64(0.0), np.float64(0.0))  target (np.float64(0.0), np.float64(0.0))
+joint_pos_sin      train (np.float64(0.0), np.float64(0.0))  target (np.float64(0.0), np.float64(0.0))
+joint_vel          train (np.float64(-0.311), np.float64(0.24))  target (np.float64(-0.377), np.float64(0.3))
+joint_acc          train (np.float64(-0.009), np.float64(0.16))  target (np.float64(0.0), np.float64(0.05))
+eef_pos            train (np.float64(0.0), np.float64(0.0))  target (np.float64(0.0), np.float64(0.0))
+eef_quat           train (np.float64(0.0), np.float64(0.0))  target (np.float64(0.0), np.float64(0.0))
+eef_quat_site      train (np.float64(0.0), np.float64(0.0))  target (np.float64(0.0), np.float64(0.0))
+gripper_qpos       train (np.float64(0.0), np.float64(0.01))  target (np.float64(0.0), np.float64(0.05))
+gripper_qvel       train (np.float64(0.0), np.float64(0.03))  target (np.float64(-0.627), np.float64(0.15))
+ALL                train (np.float64(-1.361), np.float64(0.76))  target (np.float64(-1.405), np.float64(0.75))
+
+```

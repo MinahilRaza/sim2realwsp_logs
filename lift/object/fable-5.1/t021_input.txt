@@ -1,0 +1,20 @@
+OUTPUT of code run 20 of at most 150:
+```
+predicted hover-height shift (m) per target held episode (need = recorded hover command):
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-20>", line 27, in <module>
+    d,_ = eq_height(Wd, O, need); res[k].append(d); row.append(d)
+          ~~~~~~~~~^^^^^^^^^^^^^
+  File "<cell-20>", line 11, in eq_height
+    vals = np.array([vz(act_w(Wd, shift_obs(O, d))).mean() for d in dzs])
+                     ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell-9>", line 16, in vz
+    return (actions[...,:7] * k) @ J[2]
+            ~~~~~~~~~~~~~~~~^~~
+numpy._core._exceptions._UFuncNoLoopError: ufunc 'multiply' did not contain a loop with signature matching types (dtype('float64'), dtype('<U4')) -> None
+
+```

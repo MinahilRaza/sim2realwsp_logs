@@ -1,0 +1,29 @@
+OUTPUT of code run 26 of at most 150:
+```
+ep 2 handle@t [0.19 0.59 0.84 0.95 1.04 1.09 1.09 1.09 1.09] 
+   a1 orig   [ 1.    1.    0.83  1.    0.87  0.61  0.03  0.01 -0.12] 
+   a1 rerout [1.   1.   1.   1.   1.   1.   0.97 1.   0.95] 
+   a0 orig   [1.   1.   1.   0.48 0.58 0.62 0.79 0.52 0.43] 
+   a0 rerout [1.   1.   1.   0.68 0.87 1.   1.   1.   1.  ]
+ep 5 handle@t [0.19 0.57 0.83 0.94 1.01 1.03 1.03 1.03 1.03] 
+   a1 orig   [ 1.    1.    1.    1.    0.8   0.52  0.29 -0.18 -0.1 ] 
+   a1 rerout [1.   1.   1.   1.   1.   1.   1.   0.89 0.87] 
+   a0 orig   [0.35 0.82 0.9  0.76 0.58 0.58 0.55 0.69 0.4 ] 
+   a0 rerout [0.35 0.82 0.98 0.95 0.8  1.   1.   1.   1.  ]
+ep 12 handle@t [0.14 0.54 0.82 0.93 1.04 1.09 1.09 1.09 1.1 ] 
+   a1 orig   [0.61 1.   1.   1.   0.73 0.54 0.39 0.11 0.01] 
+   a1 rerout [0.63 1.   1.   1.   1.   1.   1.   1.   0.88] 
+   a0 orig   [0.47 0.41 0.61 0.64 0.79 0.63 0.51 0.49 0.38] 
+   a0 rerout [0.48 0.4  0.72 0.82 1.   1.   1.   1.   1.  ]
+ep 14 handle@t [0.18 0.56 0.81 0.92 1.   1.03 1.04 1.04 1.04] 
+   a1 orig   [ 1.    1.    0.78  1.    0.46  0.47  0.35  0.1  -0.2 ] 
+   a1 rerout [1.   1.   1.   1.   1.   1.   1.   1.   0.89] 
+   a0 orig   [0.41 0.94 0.96 0.62 0.84 0.61 0.49 0.49 0.47] 
+   a0 rerout [0.42 0.93 1.   0.96 1.   1.   1.   1.   1.  ]
+target succ-only release: MAE 0.063; mean orig [ 0.66  0.46  0.97  0.97 -0.33  0.36  0.09  0.07] rerouted [ 0.74  0.54  0.9   0.95 -0.32  0.39  0.16  0.2 ]
+target succ-only open: MAE 0.040; mean orig [ 0.09 -0.04  0.79  1.   -0.33  0.07  0.12  0.67] rerouted [ 0.08 -0.08  0.82  1.   -0.35  0.06  0.12  0.63]
+ep 0 succ=1 |dev| 2.1  along d̂ +1.7  residual 1.1 | ep 1 succ=1 |dev| 1.5  along d̂ -0.0  residual 1.5 | ep 2 succ=0 |dev| 9.5  along d̂ +9.5  residual 0.4 | ep 3 succ=1 |dev| 1.5  along d̂ +1.2  residual 0.9 | ep 4 succ=0 |dev| 9.3  along d̂ +9.3  residual 0.4 | ep 5 succ=0 |dev| 9.3  along d̂ +9.3  residual 0.3 | ep 6 succ=1 |dev| 2.8  along d̂ +2.7  residual 0.8 | ep 7 succ=1 |dev| 3.0  along d̂ +2.9  residual 0.9 | ep 8 succ=1 |dev| 1.7  along d̂ +1.5  residual 0.8 | ep 10 succ=1 |dev| 1.3  along d̂ +1.0  residual 0.8 | ep 11 succ=0 |dev| 8.9  along d̂ +8.9  residual 0.5 | ep 12 succ=0 |dev| 9.2  along d̂ +9.2  residual 0.1 | ep 13 succ=0 |dev| 8.3  along d̂ +8.2  residual 0.9 | ep 14 succ=0 |dev| 9.8  along d̂ +9.8  residual 0.7 | ep 15 succ=0 |dev| 9.2  along d̂ +9.2  residual 0.2 | ep 16 succ=1 |dev| 1.0  along d̂ +0.6  residual 0.8 | ep 17 succ=1 |dev| 2.3  along d̂ +2.1  residual 0.9 | ep 18 succ=1 |dev| 1.2  along d̂ +1.0  residual 0.8 | ep 19 succ=1 |dev| 1.7  along d̂ +1.4  residual 1.0 | 
+top h0 units by |gain along d̂|: [ 49  45  54 157 122   6 208 145  70 213] [-0.35 -0.27 -0.27  0.26 -0.26 -0.25 -0.23 -0.23 -0.22  0.22]  median |g| 0.071
+h0 unit pre-activation shift at stall (g*8.4) for top units: [-3.  -2.3 -2.3  2.2 -2.2 -2.1 -2.  -1.9 -1.9  1.8]
+
+```

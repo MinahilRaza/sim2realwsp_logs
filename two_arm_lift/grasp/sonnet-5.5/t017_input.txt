@@ -1,0 +1,22 @@
+OUTPUT of code run 16 of at most 150:
+```
+n 95 lift intent pre -0.75 post 4.27 a7 pre/post 0.74 0.8
+r0_vel     pre+post_g: +1.09   post - (post with pre_g): +1.16
+r0_fv      pre+post_g: +0.60   post - (post with pre_g): +0.86
+r1_vel     pre+post_g: +1.05   post - (post with pre_g): +0.58
+r1_fv      pre+post_g: +0.38   post - (post with pre_g): +0.34
+r0_acc     pre+post_g: +0.25   post - (post with pre_g): +0.25
+r1_fq      pre+post_g: +0.23   post - (post with pre_g): +0.14
+r0_joint   pre+post_g: +0.01   post - (post with pre_g): +0.10
+r0_fq      pre+post_g: +0.09   post - (post with pre_g): +0.10
+r1_joint   pre+post_g: +0.17   post - (post with pre_g): +0.09
+r1_acc     pre+post_g: +0.11   post - (post with pre_g): +0.09
+handles    pre+post_g: +0.12   post - (post with pre_g): +0.04
+r0_eef     pre+post_g: +0.03   post - (post with pre_g): +0.04
+pot_pos    pre+post_g: +0.06   post - (post with pre_g): +0.02
+pot_quat   pre+post_g: +0.00   post - (post with pre_g): +0.01
+rel0       pre+post_g: -0.03   post - (post with pre_g): +0.01
+rel1       pre+post_g: -0.03   post - (post with pre_g): -0.01
+r1_eef     pre+post_g: -0.16   post - (post with pre_g): -0.00
+
+```

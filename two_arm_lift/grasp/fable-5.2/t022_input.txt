@@ -1,0 +1,12 @@
+OUTPUT of code run 21 of at most 150:
+```
+train   closing&hover&near         n=  328 | orig:  -12.2 (0.08) A2:  -19.9 (0.00) A3:  -23.5 (0.00)
+train   closing&near(all)          n=  654 | orig:  -15.4 (0.05) A2:  -21.1 (0.00) A3:  -24.0 (0.00)
+train   stopped-on-handle&hover    n=29423 | orig:  +16.6 (0.91) A2:  +16.5 (0.91) A3:  +16.4 (0.91)
+train   stopped-on-handle(all)     n=32229 | orig:  +17.9 (0.92) A2:  +17.8 (0.92) A3:  +17.8 (0.91)
+target  closing&hover&near         n=  171 | orig:   -1.1 (0.37) A2:  -12.0 (0.10) A3:  -18.9 (0.02)
+target  closing&near(all)          n=  279 | orig:   -0.0 (0.41) A2:  -10.3 (0.16) A3:  -17.3 (0.05)
+target  stopped-on-handle&hover    n= 4553 | orig:  +11.6 (0.80) A2:  +11.6 (0.80) A3:  +11.5 (0.80)
+target  stopped-on-handle(all)     n= 5020 | orig:  +13.5 (0.81) A2:  +13.5 (0.81) A3:  +13.4 (0.81)
+
+```

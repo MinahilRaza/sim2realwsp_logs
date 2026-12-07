@@ -1,0 +1,14 @@
+OUTPUT of code run 45 of at most 150:
+```
+60 maxabs dx 0.0001 [('joint_vel[4]', np.float64(0.0001)), ('joint_acc[2]', np.float64(-0.0)), ('joint_vel[2]', np.float64(-0.0)), ('joint_vel[6]', np.float64(0.0)), ('joint_acc[4]', np.float64(0.0))] a7 tr/tg -0.506 -0.506 rec a7 -0.506 -0.506
+70 maxabs dx 0.0001 [('joint_vel[4]', np.float64(0.0001)), ('joint_vel[6]', np.float64(0.0001)), ('joint_acc[5]', np.float64(0.0001)), ('joint_acc[4]', np.float64(0.0001)), ('joint_vel[2]', np.float64(-0.0))] a7 tr/tg -0.516 -0.516 rec a7 -0.516 -0.516
+76 maxabs dx 0.0001 [('joint_acc[6]', np.float64(-0.0001)), ('joint_vel[5]', np.float64(0.0001)), ('joint_acc[4]', np.float64(-0.0001)), ('joint_acc[5]', np.float64(0.0001)), ('joint_vel[4]', np.float64(0.0001))] a7 tr/tg -0.477 -0.477 rec a7 -0.477 -0.477
+78 maxabs dx 0.0002 [('joint_vel[4]', np.float64(-0.0002)), ('joint_acc[6]', np.float64(0.0001)), ('joint_acc[5]', np.float64(-0.0001)), ('joint_vel[5]', np.float64(-0.0001)), ('joint_acc[3]', np.float64(0.0001))] a7 tr/tg -0.454 -0.454 rec a7 -0.454 -0.454
+80 maxabs dx 0.0003 [('joint_vel[4]', np.float64(0.0003)), ('joint_acc[5]', np.float64(0.0002)), ('joint_vel[6]', np.float64(0.0002)), ('joint_acc[4]', np.float64(0.0001)), ('joint_acc[3]', np.float64(-0.0001))] a7 tr/tg -0.415 -0.415 rec a7 -0.415 -0.415
+81 maxabs dx 0.0003 [('joint_acc[6]', np.float64(-0.0003)), ('joint_acc[4]', np.float64(-0.0002)), ('joint_vel[5]', np.float64(0.0002)), ('joint_vel[6]', np.float64(-0.0002)), ('joint_acc[3]', np.float64(-0.0001))] a7 tr/tg -0.38 -0.38 rec a7 -0.38 -0.38
+82 maxabs dx 0.9372 [('joint_acc[2]', np.float64(0.9372)), ('joint_acc[1]', np.float64(-0.7692)), ('joint_acc[5]', np.float64(0.4629)), ('joint_acc[3]', np.float64(0.3196)), ('joint_acc[6]', np.float64(0.2335))] a7 tr/tg -0.554 -0.776 rec a7 -0.554 -0.776
+83 maxabs dx 0.6141 [('joint_vel[6]', np.float64(0.6141)), ('joint_acc[6]', np.float64(0.4338)), ('joint_vel[4]', np.float64(0.3773)), ('joint_acc[4]', np.float64(0.3594)), ('joint_vel[2]', np.float64(0.3552))] a7 tr/tg -0.358 -0.328 rec a7 -0.358 -0.328
+84 maxabs dx 0.7083 [('joint_acc[5]', np.float64(0.7083)), ('joint_vel[5]', np.float64(0.6082)), ('joint_acc[6]', np.float64(-0.5553)), ('joint_vel[2]', np.float64(-0.5154)), ('joint_acc[0]', np.float64(0.4515))] a7 tr/tg -0.097 0.013 rec a7 -0.097 0.013
+recon err train ep6 1.7591864703228124
+
+```

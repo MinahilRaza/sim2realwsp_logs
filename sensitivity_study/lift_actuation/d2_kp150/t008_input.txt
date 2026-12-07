@@ -1,0 +1,26 @@
+OUTPUT of code run 7 of at most 150:
+```
+train  phase 0 n=  1959 | best tau 0.0994 s, R2 v-only(0.1s) 0.982 best-tau 0.982 | v+exec actions c=[0.05  0.005 0.003] R2 0.999 | mean dq/0.05 / v(t) = 0.998
+train  phase 1 n=   718 | best tau 0.0894 s, R2 v-only(0.1s) 0.858 best-tau 0.870 | v+exec actions c=[0.051 0.005 0.002] R2 0.983 | mean dq/0.05 / v(t) = 0.929
+train  phase 2 n=  7043 | best tau 0.0149 s, R2 v-only(0.1s) -2.961 best-tau 0.094 | v+exec actions c=[0.047 0.005 0.003] R2 0.994 | mean dq/0.05 / v(t) = 0.189
+target phase 0 n=  3375 | best tau 0.0814 s, R2 v-only(0.1s) 0.691 best-tau 0.730 | v+exec actions c=[0.043 0.007 0.004] R2 0.997 | mean dq/0.05 / v(t) = 0.932
+target phase 1 n=  1820 | best tau 0.0709 s, R2 v-only(0.1s) 0.502 best-tau 0.603 | v+exec actions c=[0.041 0.007 0.004] R2 0.979 | mean dq/0.05 / v(t) = 0.883
+target phase 2 n=  4525 | best tau 0.0579 s, R2 v-only(0.1s) 0.208 best-tau 0.443 | v+exec actions c=[0.041 0.007 0.004] R2 0.997 | mean dq/0.05 / v(t) = 0.824
+
+obs train [2.571 5.588 6.933 7.529 7.787 7.899 7.951 7.985 8.007 8.017]
+obs target (shifted by 2) [3.676 7.524 8.901 9.395 9.576 9.638 9.654 9.663 9.666 9.675]
+train  kp only (z=1,s=1)  p=[48.868] rmse 0.0488 mrad
+train  kp,z (s=1)         p=[50.602  1.024] rmse 0.0115 mrad
+train  kp50, z,s          p=[1.032 1.012] rmse 0.0115 mrad
+<cell-7>:27: RuntimeWarning: invalid value encountered in sqrt
+  v+=dt*(kp*(g-q)-2*z*np.sqrt(kp)*v); q+=dt*v
+train  kp,z,s             p=[ 4.729  3.669 10.881] rmse 0.0085 mrad
+target kp only (z=1,s=1)  p=[73.716] rmse 0.0538 mrad
+target kp,z (s=1)         p=[76.349  1.023] rmse 0.0107 mrad
+target kp50, z,s          p=[1.323 1.542] rmse 0.0065 mrad
+target kp,z,s             p=[13.505  2.701  5.782] rmse 0.0027 mrad
+train  residual bias (mrad/step) free [-0.006  0.001  0.02   0.008  0.023 -0.008 -0.018] | lifted [-0.001  0.068  0.003 -0.018 -0.    -0.031 -0.   ]
+target residual bias (mrad/step) free [ 0.    -0.008  0.002  0.005 -0.007  0.018  0.012] | lifted [-0.     0.054  0.003 -0.027  0.003 -0.027  0.003]
+856
+
+```

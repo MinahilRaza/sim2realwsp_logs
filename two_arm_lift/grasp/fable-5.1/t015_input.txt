@@ -1,0 +1,24 @@
+OUTPUT of code run 14 of at most 150:
+```
+qvel cols [67, 68] clip_obs 10.0
+TARGET: mean robot0 lift projection during closing phase [close0, contact-2] and in 3 steps after contact, per k
+k=1.0: pre-contact lift proj  0.35 (joint1 a  0.29), post-contact  2.26, n=15
+k=1.5: pre-contact lift proj  0.15 (joint1 a  0.42), post-contact  2.13, n=15
+k=1.8: pre-contact lift proj  0.04 (joint1 a  0.49), post-contact  2.02, n=15
+k=2.0: pre-contact lift proj -0.04 (joint1 a  0.53), post-contact  1.94, n=15
+k=2.5: pre-contact lift proj -0.21 (joint1 a  0.61), post-contact  1.76, n=15
+k=3.0: pre-contact lift proj -0.36 (joint1 a  0.67), post-contact  1.58, n=15
+TRAIN same statistic
+k=1.0: pre-contact -0.27, post-contact  2.39, n=67
+k=1.8: pre-contact -0.42, post-contact  2.31, n=67
+k=2.5: pre-contact -0.55, post-contact  2.25, n=67
+<cell-4>:38: RuntimeWarning: Mean of empty slice
+  m_pre.append(d[e,:c].mean()); m_cl.append(d[e,c:f+3].mean()); m_post.append(d[e,f+3:].mean())
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+k=1.5: mean|da| train pre-close 0.023, closing nan, after 0.006; overall max 1.48, frac steps |da|>0.2 0.0088
+k=1.8: mean|da| train pre-close 0.036, closing nan, after 0.009; overall max 2.00, frac steps |da|>0.2 0.0167
+k=2.0: mean|da| train pre-close 0.044, closing nan, after 0.011; overall max 2.00, frac steps |da|>0.2 0.0216
+k=2.5: mean|da| train pre-close 0.062, closing nan, after 0.017; overall max 2.00, frac steps |da|>0.2 0.0325
+
+```

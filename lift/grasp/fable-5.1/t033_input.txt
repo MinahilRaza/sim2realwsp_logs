@@ -1,0 +1,13 @@
+OUTPUT of code run 32 of at most 150:
+```
+abort events (ep,t,sep,asym,d,cube z,eef z,tilt): 1
+[(5, 99, np.float32(0.0427), np.float32(0.0003), np.float32(0.015), np.float32(0.827), np.float32(0.822), np.float64(5.0))]
+train holds |g0+g1| percentiles 50/90/99/max: [0.0005 0.0028 0.0067 0.0164]
+target holds |g0+g1| percentiles 50/90/99/max: [0.0025 0.0102 0.0165 0.0172]
+tg ep16 |g0+g1| mean 0.0227 sep mean 0.0515 tilt mean 27.0
+tg ep18 |g0+g1| mean 0.0219 sep mean 0.0503 tilt mean 21.0
+tg ep6 |g0+g1| mean 0.0203 sep mean 0.0445 tilt mean 2.0
+tr ep16 wedge |g0+g1| mean 0.0182 sep mean 0.0584 tilt mean 34.0
+tr ep18 wedge |g0+g1| mean 0.0148 sep mean 0.0458 tilt mean 29.0
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of code run 49 of at most 150:
+```
+cos check 1.1920929e-07 sin check 1.7881393e-07
+perceive LOWER by 0.014: d(z-motion) arm0 -1.39 arm1 -0.05 mm/step ; horizontal change arm0 3.54 arm1 1.21; |da| 0.037
+perceive HIGHER by 0.014: d(z-motion) arm0 +1.33 arm1 +0.05 mm/step ; horizontal change arm0 3.32 arm1 1.19; |da| 0.034
+perceive LOWER by 0.028: d(z-motion) arm0 -2.81 arm1 -0.10 mm/step ; horizontal change arm0 7.24 arm1 2.45; |da| 0.076
+perceive HIGHER by 0.028: d(z-motion) arm0 +2.53 arm1 +0.08 mm/step ; horizontal change arm0 6.35 arm1 2.36; |da| 0.066
+perceive LOWER by 0.042: d(z-motion) arm0 -4.19 arm1 -0.12 mm/step ; horizontal change arm0 10.92 arm1 3.73; |da| 0.116
+perceive HIGHER by 0.042: d(z-motion) arm0 +3.60 arm1 +0.07 mm/step ; horizontal change arm0 9.07 arm1 3.48; |da| 0.096
+
+```

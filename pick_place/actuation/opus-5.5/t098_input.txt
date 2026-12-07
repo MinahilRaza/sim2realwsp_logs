@@ -1,0 +1,18 @@
+OUTPUT of code run 97 of at most 150:
+```
+TARGET recorded
+                 mean|da_arm|  mean|a_arm|  a7_signflip     n
+phase                                                        
+approach                0.100        0.797        0.145  4014
+grasped-prelift         0.101        0.797        0.036  1617
+lift/carry              0.088        0.730        0.044  1376
+placed/after            0.066        0.612        0.029  2973
+TRAIN recorded
+                 mean|da_arm|  mean|a_arm|  a7_signflip      n
+phase                                                         
+approach                0.119        0.792        0.110  10147
+grasped-prelift         0.089        0.804        0.040   4135
+lift/carry              0.089        0.833        0.040   3760
+placed/after            0.037        0.703        0.004  31858
+
+```

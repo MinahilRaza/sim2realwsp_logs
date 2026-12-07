@@ -1,0 +1,16 @@
+OUTPUT of code run 105 of at most 150:
+```
+matches helper build(): True True
+changed entries: W2 row 7 units [2, 19, 25, 58, 70, 76, 102, 130, 139] | old ->new: [(139, -0.024, 0.041), (130, -0.042, 0.022), (19, 0.026, -0.038), (58, 0.042, -0.023), (70, -0.051, -0.115), (25, -0.041, -0.105), (102, 0.01, -0.054), (2, -0.079, -0.579), (76, -0.015, -0.515)] | b2[7] 0.039 -> -0.511
+rows 0-6 untouched: True True
+edited tensors: ['W2', 'b2']
+train: max |arm action change| = 0.00e+00 over 50000 observations
+   change of gripper pre-activation: approach +0.89 [min +0.81]; early hold -0.19 [min -1.30, max +0.05]; last 6 steps before open cmd -1.98 [max -1.58]; 40-140 steps after open cmd -0.73
+target: max |arm action change| = 0.00e+00 over 10000 observations
+   change of gripper pre-activation: approach +0.90 [min +0.89]; early hold -0.29 [min -0.83, max -0.02]; last 6 steps before open cmd -2.00 [max -2.00]; 40-140 steps after open cmd -0.59
+  post-release  train: share of close cmds after release 0.386 (orig 0.456) | target: share of close cmds after release 0.274 (orig 0.278)
+  train  advance: median  9.0 p10  5.0 p25  7.8 p75 11.0 p90 13.0 | in [8,18]: 0.75, >20: 0.00, <6: 0.11 | early-hold open cmds 0.001 | close cmds inside release window (mean count) 1.04 | mean change of a7 in approach +0.89
+  target advance: median  9.0 p10  5.7 p25  7.5 p75 13.5 p90 18.0 | in [8,18]: 0.75, >20: 0.00, <6: 0.12 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 0.12 | mean change of a7 in approach +0.90
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [6, 18, 9, 8, 9, 12, 5, 18]
+
+```

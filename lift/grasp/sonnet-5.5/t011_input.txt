@@ -1,0 +1,11 @@
+OUTPUT of code run 10 of at most 150:
+```
+ep15 first close step 1, first action divergence 1
+-1 a7 0.502 0.549 | q56 0.0076 0.0005 | q57 -0.0077 -0.0005 | v56 -0.0004 0.0 | v57 0.0006 -0.0
+0 a7 0.119 0.119 | q56 0.0208 0.0208 | q57 -0.0208 -0.0208 | v56 0.0 0.0 | v57 0.0 0.0
+1 a7 0.396 0.396 | q56 0.0195 0.0195 | q57 -0.0196 -0.0196 | v56 -0.029 -0.029 | v57 0.0274 0.0274
+ep1 first close step 86, first action divergence 1
+ep3 first close step 86, first action divergence 1
+ep9 first close step 87, first action divergence 1
+
+```

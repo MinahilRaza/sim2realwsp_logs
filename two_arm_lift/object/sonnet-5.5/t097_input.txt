@@ -1,0 +1,10 @@
+OUTPUT of code run 96 of at most 150:
+```
+TR r0: grip pre stalled mean -0.21 frac<0 0.74 | pregrasp mean +0.67 frac<0 0.07 | height above handle: held +0.4cm pregrasp +0.0 stalled +1.8
+TR r1: grip pre stalled mean -0.38 frac<0 0.86 | pregrasp mean +0.54 frac<0 0.09 | height above handle: held -1.4cm pregrasp -1.0 stalled +1.7
+TG r0: grip pre stalled mean -0.54 frac<0 0.95 | pregrasp mean +0.77 frac<0 0.04 | height above handle: held -0.5cm pregrasp -0.5 stalled +2.0
+TG r1: grip pre stalled mean -0.63 frac<0 0.86 | pregrasp mean +0.57 frac<0 0.07 | height above handle: held -1.6cm pregrasp -1.2 stalled +1.9
+r0 linear h0 readout of grip preclip: corr 0.867, sign agreement 0.95
+r1 linear h0 readout of grip preclip: corr 0.934, sign agreement 0.95
+
+```

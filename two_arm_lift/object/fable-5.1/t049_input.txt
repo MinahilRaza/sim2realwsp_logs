@@ -1,0 +1,17 @@
+OUTPUT of code run 48 of at most 150:
+```
+std of pot z, handle0 z, handle1 z, rel0 up, rel1 up, eef0 z, eef1 z: [0.0657 0.0765 0.0583 0.0248 0.0227 0.0776 0.0532]
+mean: [ 0.9201  0.9743  0.9843 -0.0043  0.0045  0.9785  0.9798]
+baseline mean intended (out?no: world) z-motion mm/step arm0 -13.25 arm1 -18.99
+pot z                                    delta=-0.028: d(z-motion) arm0 -0.33 arm1 +0.03 mm/step; |da| 0.013
+pot z                                    delta=+0.028: d(z-motion) arm0 +0.34 arm1 -0.02 mm/step; |da| 0.014
+handle z                                 delta=-0.028: d(z-motion) arm0 -0.26 arm1 +0.05 mm/step; |da| 0.020
+handle z                                 delta=+0.028: d(z-motion) arm0 +0.28 arm1 -0.02 mm/step; |da| 0.020
+rel up                                   delta=-0.028: d(z-motion) arm0 -1.89 arm1 +0.15 mm/step; |da| 0.065
+rel up                                   delta=+0.028: d(z-motion) arm0 +2.39 arm1 +0.43 mm/step; |da| 0.073
+eef z                                    delta=-0.028: d(z-motion) arm0 +0.08 arm1 +0.05 mm/step; |da| 0.022
+eef z                                    delta=+0.028: d(z-motion) arm0 -0.05 arm1 +0.02 mm/step; |da| 0.021
+fiction (handle z-,eef z-,pot z-half)    delta=-0.028: d(z-motion) arm0 -0.37 arm1 +0.06 mm/step; |da| 0.026
+fiction (handle z-,eef z-,pot z-half)    delta=+0.028: d(z-motion) arm0 +0.37 arm1 -0.07 mm/step; |da| 0.026
+
+```

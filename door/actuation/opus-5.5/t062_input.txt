@@ -1,0 +1,16 @@
+OUTPUT of code run 56 of at most 150:
+```
+raw a1 onset 0.57  restored 0.94
+total contrib 0.371  top12 sum 0.295
+top h1 units [174 110 158 113 215 195  60 192 214 228  44 139]
+contrib      [ 0.06  0.04  0.04  0.04  0.04 -0.04  0.03  0.03  0.03 -0.03  0.02  0.02]
+h1[174] W2a1=-0.07 onset -0.06 restored -0.93 | train by phase [-0.46 -0.9  -0.96 -0.97 -0.99  0.9 ]
+h1[110] W2a1=-0.04 onset +0.64 restored -0.46 | train by phase [ 0.02 -0.16 -0.22 -0.26 -0.08  0.92]
+h1[158] W2a1=-0.06 onset +0.93 restored +0.29 | train by phase [-0.87 -0.73 -0.76 -0.54 -0.78  0.95]
+h1[113] W2a1=-0.05 onset +0.73 restored +0.08 | train by phase [-0.44 -0.87 -0.84 -0.7  -0.83  0.72]
+h1[215] W2a1=+0.08 onset +0.26 restored +0.71 | train by phase [0.56 0.95 0.93 0.95 0.99 0.99]
+h1[195] W2a1=+0.08 onset -0.31 restored -0.74 | train by phase [-0.03 -0.52 -0.44 -0.44 -0.44  0.7 ]
+h1[ 60] W2a1=+0.06 onset +0.27 restored +0.83 | train by phase [ 0.29  0.81  0.88  0.87  0.88 -0.94]
+h1[192] W2a1=+0.08 onset +0.42 restored +0.79 | train by phase [-0.02  1.    0.99  0.95  1.   -0.42]
+
+```

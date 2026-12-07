@@ -1,0 +1,13 @@
+OUTPUT of code run 58 of at most 150:
+```
+r0 arm   train mean|da| 0.0362  frac>0.1 0.099 | target mean|da| 0.0522 frac>0.1 0.196 | by phase (train) [0.0522, 0.0498, 0.0373, 0.034]
+r0 grip  train mean|da| 0.0277  frac>0.1 0.044 | target mean|da| 0.0412 frac>0.1 0.125 | by phase (train) [0.0364, 0.0475, 0.0329, 0.0242]
+r1 arm   train mean|da| 0.0372  frac>0.1 0.105 | target mean|da| 0.0483 frac>0.1 0.169 | by phase (train) [0.0472, 0.0514, 0.0383, 0.0353]
+r1 grip  train mean|da| 0.0321  frac>0.1 0.038 | target mean|da| 0.0401 frac>0.1 0.081 | by phase (train) [0.032, 0.0491, 0.0476, 0.0281]
+typical |a| r1 arm train 0.598; action-noise scale: std of a_t - a_{t-1} r1 0.553
+cost0 shape (256,) cost1 (256,)
+L0 cost sorted first 15 [0.008 0.008 0.009 0.009 0.009 0.01  0.01  0.01  0.01  0.01  0.01  0.01  0.01  0.01  0.01 ] median 0.0152
+L1 cost sorted first 15 [0.006 0.007 0.008 0.008 0.008 0.009 0.009 0.009 0.009 0.009 0.009 0.01  0.01  0.01  0.01 ] median 0.0147
+selected L0 costs [0.008 0.008 0.009 0.009 0.009 0.01  0.01  0.01 ] | L1 [0.006 0.007 0.008 0.008 0.008 0.009 0.009]
+
+```

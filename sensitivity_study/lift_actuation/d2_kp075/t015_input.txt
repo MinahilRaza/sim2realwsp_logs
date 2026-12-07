@@ -1,0 +1,21 @@
+OUTPUT of code run 14 of at most 150:
+```
+quasi-static vz (mm/step) with fingers closed (.040<fw<.06): cube height band | n | mean vz | frac>0
+  0.815-0.822 n=164 vz mean -1.30 med -1.45 frac>0 0.37
+  0.822-0.826 n=172 vz mean 2.24 med 2.55 frac>0 0.93
+  0.826-0.830 n=158 vz mean 1.78 med 2.17 frac>0 0.82
+  0.830-0.835 n=255 vz mean -0.43 med 1.14 frac>0 0.57
+  0.835-0.840 n=147 vz mean 1.42 med 1.48 frac>0 0.98
+  0.840-0.846 n=237 vz mean 0.81 med 0.81 frac>0 0.92
+  0.846-0.855 n=154 vz mean -0.13 med -0.14 frac>0 0.36
+  0.855-0.870 n=151 vz mean -0.31 med -0.36 frac>0 0.14
+open fingers hovering at z in [-15,0], vel=0 : vz and gripper cmd
+  z -20..-15 vz -0.32  cmd mean -0.25, frac>0 with bias 0.00: 0.19 ||  z -20..-15 vz -0.32  cmd mean -0.25, frac>0 with bias 0.15: 0.26 ||  z -20..-15 vz -0.32  cmd mean -0.25, frac>0 with bias 0.30: 0.50 ||
+  z -15..-10 vz 0.02  cmd mean -0.21, frac>0 with bias 0.00: 0.21 ||  z -15..-10 vz 0.02  cmd mean -0.21, frac>0 with bias 0.15: 0.30 ||  z -15..-10 vz 0.02  cmd mean -0.21, frac>0 with bias 0.30: 0.65 ||
+  z -10..-5 vz 0.28  cmd mean -0.11, frac>0 with bias 0.00: 0.27 ||  z -10..-5 vz 0.28  cmd mean -0.11, frac>0 with bias 0.15: 0.51 ||  z -10..-5 vz 0.28  cmd mean -0.11, frac>0 with bias 0.30: 0.75 ||
+  z -5..0 vz 0.50  cmd mean 0.01, frac>0 with bias 0.00: 0.47 ||  z -5..0 vz 0.50  cmd mean 0.01, frac>0 with bias 0.15: 0.61 ||  z -5..0 vz 0.50  cmd mean 0.01, frac>0 with bias 0.30: 0.86 ||
+  z 0..5 vz 0.88  cmd mean 0.09, frac>0 with bias 0.00: 0.58 ||  z 0..5 vz 0.88  cmd mean 0.09, frac>0 with bias 0.15: 0.75 ||  z 0..5 vz 0.88  cmd mean 0.09, frac>0 with bias 0.30: 0.98 ||
+  z 5..10 vz 1.11  cmd mean 0.31, frac>0 with bias 0.00: 0.78 ||  z 5..10 vz 1.11  cmd mean 0.31, frac>0 with bias 0.15: 0.94 ||  z 5..10 vz 1.11  cmd mean 0.31, frac>0 with bias 0.30: 1.00 ||
+std of cmd, z -20..0: 0.2979263528706439 percentiles [-0.3788 -0.2251 -0.0349  0.1439  0.3376]
+
+```

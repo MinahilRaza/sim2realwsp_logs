@@ -1,0 +1,20 @@
+OUTPUT of code run 31 of at most 150:
+```
+edited: ['W0', 'b0'] | saved==computed: True
+changed cols [67 68] changed rows 44 b0 changed rows 44 max b0 change 0.0111
+W1,b1,W2,b2 unchanged: True
+lisation mean. Copy in /work/best_1.
+  Side effects: train mean|da| approach 0.076 (steps 2-9 only, joint2), closing 0.033, hold 0.015; gripper sign flips <0.5%.
+
+## Runs 25-30: unit-selective recalibration (CURRENT BEST, saved run 30, copy /work/best_2)
+- Uniform k=2.5 side effect: during fast finger opening (steps 3-10) robot0 joint2 action reversed (integrated -0.41 rad vs natural std 0.19) -> network uses opening-velocity transient as early clock.
+- Per-unit counterfactuals (k=3 on one unit's qvel weights): L_i = increase of target pre-contact j1 sum; A_i = early-approach joint deviation.
+  Tier A (30 units, L>0.08 & A_abs<0.004): [10, 11, 15, 24, 30, 36, 40, 61, 69, 79, 89, 107, 110, 115, 116, 126, 132, 141, 153, 160, 162, 169, 187, 191, 193, 195, 203, 223, 234, 249]
+  Tier B (14 dual-function units, L>0.15 & A_abs>=0.004): [18, 22, 26, 37, 52, 54, 114, 154, 156, 161, 167, 180, 210, 238]
+- EDIT: W0[i,67:69] *= 3 for tier A, *= 2 for tier B (+ exact b0 correction for normalisation mean). 
+  Metrics: target pre-contact j1 sums min +2.1 mean +7.6 (orig min -5.1, 7 of 15 negative); early dev j2 -0.115 rad; train mean|da| appr/clos/hold 0.032/0.016/0.006; post-contact lift -3.74 (orig -4.08).
+  Trigger curve at train lift-onset obs: v=-0.03 -> lift 0.48 (orig 1.95; orig at v=-0.06: 1.37); v=0 unchanged 2.23.
+- Alternatives compared: uniform k=2.5 (/work/best_1): same lift fix, larger approach side effect; b2[7] bias shift (close earlier): rejected (premature closing 45-83%).
+
+
+```

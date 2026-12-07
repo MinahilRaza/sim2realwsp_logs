@@ -1,0 +1,32 @@
+OUTPUT of code run 72 of at most 150:
+```
+ORIGINAL
+  train  advance: median  0.0 p10  0.0 p25  0.0 p75  0.0 p90  0.0 | in [8,18]: 0.01, >20: 0.00, <6: 0.99 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 5.08 | mean change of a7 in approach +0.00
+  target advance: median  0.0 p10  0.0 p25  0.0 p75  0.0 p90  0.0 | in [8,18]: 0.00, >20: 0.00, <6: 1.00 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 0.00 | mean change of a7 in approach +0.00
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [0, 0, 0, 0, 0, 0, 0, 0]
+B1: constant -2.5 in hold/carry via phase units
+  train  advance: median 12.5 p10  7.0 p25  9.0 p75 15.0 p90 16.1 | in [8,18]: 0.86, >20: 0.01, <6: 0.05 | early-hold open cmds 0.003 | close cmds inside release window (mean count) 0.21 | mean change of a7 in approach -0.02
+  target advance: median 12.0 p10  7.0 p25  8.5 p75 16.5 p90 24.3 | in [8,18]: 0.50, >20: 0.25, <6: 0.00 | early-hold open cmds 0.005 | close cmds inside release window (mean count) 0.12 | mean change of a7 in approach -0.00
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [7, 25, 11, 13, 9, 14, 7, 24]
+B1: constant -3.0 in hold/carry via phase units
+  train  advance: median 14.0 p10  9.0 p25 10.0 p75 16.2 p90 18.0 | in [8,18]: 0.82, >20: 0.03, <6: 0.03 | early-hold open cmds 0.007 | close cmds inside release window (mean count) 0.15 | mean change of a7 in approach -0.02
+  target advance: median 13.5 p10  7.0 p25  8.5 p75 19.2 p90 36.5 | in [8,18]: 0.50, >20: 0.25, <6: 0.00 | early-hold open cmds 0.029 | close cmds inside release window (mean count) 1.88 | mean change of a7 in approach -0.01
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [7, 61, 11, 16, 9, 17, 7, 26]
+B2: -3.0 switched on by carry-progress units 2,76,74,180
+  train  advance: median 13.0 p10  7.0 p25  9.0 p75 15.2 p90 17.0 | in [8,18]: 0.82, >20: 0.01, <6: 0.05 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 0.26 | mean change of a7 in approach -0.21
+  target advance: median 13.5 p10  7.0 p25  8.5 p75 19.2 p90 28.4 | in [8,18]: 0.50, >20: 0.25, <6: 0.00 | early-hold open cmds 0.017 | close cmds inside release window (mean count) 0.00 | mean change of a7 in approach -0.05
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [7, 34, 11, 16, 9, 17, 7, 26]
+B2: -4.0 switched on by carry-progress units 2,76,74,180
+  train  advance: median 14.0 p10  8.0 p25 11.0 p75 17.0 p90 19.0 | in [8,18]: 0.80, >20: 0.04, <6: 0.03 | early-hold open cmds 0.002 | close cmds inside release window (mean count) 0.11 | mean change of a7 in approach -0.28
+  target advance: median 15.5 p10  7.0 p25  8.5 p75 21.0 p90 36.9 | in [8,18]: 0.38, >20: 0.25, <6: 0.00 | early-hold open cmds 0.036 | close cmds inside release window (mean count) 2.00 | mean change of a7 in approach -0.07
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [7, 60, 13, 19, 9, 18, 7, 27]
+B2: -5.0 switched on by carry-progress units 2,76,74,180
+  train  advance: median 15.0 p10  8.9 p25 11.8 p75 18.0 p90 20.0 | in [8,18]: 0.79, >20: 0.06, <6: 0.01 | early-hold open cmds 0.004 | close cmds inside release window (mean count) 0.10 | mean change of a7 in approach -0.35
+  target advance: median 15.5 p10  8.4 p25  9.0 p75 24.2 p90 46.9 | in [8,18]: 0.50, >20: 0.25, <6: 0.00 | early-hold open cmds 0.061 | close cmds inside release window (mean count) 2.00 | mean change of a7 in approach -0.09
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [9, 63, 13, 19, 9, 18, 7, 40]
+B2b: -5 switched on by units 2,76 only
+  train  advance: median 17.0 p10 10.0 p25 13.8 p75 19.0 p90 22.0 | in [8,18]: 0.69, >20: 0.21, <6: 0.00 | early-hold open cmds 0.017 | close cmds inside release window (mean count) 0.25 | mean change of a7 in approach -0.01
+  target advance: median 20.0 p10 13.5 p25 18.8 p75 22.5 p90 37.5 | in [8,18]: 0.25, >20: 0.38, <6: 0.00 | early-hold open cmds 0.042 | close cmds inside release window (mean count) 3.12 | mean change of a7 in approach -0.00
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [10, 62, 20, 21, 15, 20, 20, 27]
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 13 of at most 150:
+```
+pre+grasp mean   train task-steps mean abs err [0.0008 0.0025 0.0014] rms 0.0023 | target all rms 0.0024
+all-steps mean   train task-steps mean abs err [0.0006 0.0013 0.0008] rms 0.0022 | target all rms 0.0034
+task-steps mean  train task-steps mean abs err [0.0006 0.0013 0.0008] rms 0.0023 | target all rms 0.0035
+carry mean       train task-steps mean abs err [0.0006 0.0013 0.0008] rms 0.0024 | target all rms 0.0036
+pre-grasp  gripper sign flips under 3mm noise: 0.86%  mean|a7| 0.72  arm jitter 0.0164
+grasp      gripper sign flips under 3mm noise: 0.33%  mean|a7| 0.89  arm jitter 0.0096
+carry      gripper sign flips under 3mm noise: 2.16%  mean|a7| 0.50  arm jitter 0.0076
+place      gripper sign flips under 3mm noise: 0.06%  mean|a7| 0.95  arm jitter 0.0116
+all        gripper sign flips under 3mm noise: 0.30%  mean|a7| 0.88  arm jitter 0.0127
+grasp-phase a7 quantiles [-1.     -0.4518  0.0278  1.    ]
+
+```

@@ -1,0 +1,29 @@
+OUTPUT of code run 79 of at most 150:
+```
+robot1 planar@median(appr+hold): dq [0.     0.085  0.     0.0066 0.     0.0766 0.    ]
+     hold z  -17.6 (p5  -34.2, p95  -15.4) |xy|  5.1
+     TGT hold z  -17.6 (p5  -21.8, p95  -15.3) |xy|  5.2
+     appr15-35 z  -29.1 (p5  -31.4, p95  -26.8) |xy|  7.2
+     start z  -28.2 (p5  -29.0, p95  -27.3) |xy|  2.8
+     TGT t<120 z  -28.2 (p5  -31.7, p95  -22.1) |xy|  5.3
+robot1 planar@median(all): dq [0.     0.0866 0.     0.0077 0.     0.0764 0.    ]
+     hold z  -17.8 (p5  -34.7, p95  -15.5) |xy|  5.3
+     TGT hold z  -17.8 (p5  -22.0, p95  -15.4) |xy|  5.4
+     appr15-35 z  -29.6 (p5  -31.9, p95  -27.3) |xy|  7.2
+     start z  -28.7 (p5  -29.5, p95  -27.7) |xy|  2.7
+     TGT t<120 z  -28.7 (p5  -32.1, p95  -22.5) |xy|  5.2
+robot1 6D pinv@hold median: dq [-0.039   0.1231  0.0227  0.0002 -0.0575  0.1213  0.0436]
+     hold z  -27.3 (p5  -50.6, p95  -24.9) |xy|  2.0
+     TGT hold z  -27.5 (p5  -33.4, p95  -24.7) |xy|  2.9
+     appr15-35 z  -42.6 (p5  -45.7, p95  -38.7) |xy| 13.8
+     start z  -42.2 (p5  -43.5, p95  -40.6) |xy|  8.3
+     TGT t<120 z  -41.7 (p5  -46.5, p95  -33.6) |xy| 11.0
+robot0 planar@hold median (chosen): dq [0.     0.0747 0.     0.0086 0.     0.0672 0.    ]
+     hold z  -28.2 (p5  -31.4, p95  -26.6) |xy|  3.0
+     TGT hold z  -27.1 (p5  -30.3, p95  -26.2) |xy|  3.4
+     appr15-35 z  -23.5 (p5  -25.3, p95  -21.9) |xy|  5.6
+     start z  -23.9 (p5  -24.6, p95  -23.4) |xy|  1.0
+     TGT t<120 z  -24.0 (p5  -27.1, p95  -21.5) |xy|  4.2
+robot1 q4 distribution: hold p10/50/90 [-3.072 -2.988 -2.37 ]  approach [-2.598 -2.537 -2.464]
+
+```

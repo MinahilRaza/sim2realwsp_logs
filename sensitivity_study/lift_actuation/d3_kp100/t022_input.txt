@@ -1,0 +1,35 @@
+OUTPUT of code run 21 of at most 150:
+```
+v1 [0.208 0.65  0.122 0.55  0.252 0.362 0.165] slow [0.61, 0.61, 0.62]
+   tgt 10-60            unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   tgt 60-110 (grasp)   unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   tgt 150-490          unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   tgt held             unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   train grasp/lift     unstable d3 0.000 | 1.3x 0.002 | d4 0.000 | d0 0.000
+   train calm reach     unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   train calm hold      unstable d3 0.000 | 1.3x 0.292 | d4 0.052 | d0 0.000
+   FAIL shift mm {'near70': [3.9, -0.2, 4.6], 'desc82': [5.7, 0.4, -8.1]}
+v2a [0.14  0.65  0.103 0.55  0.145 0.232 0.099] slow [0.6, 0.61, 0.63]
+   tgt 10-60            unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   tgt 60-110 (grasp)   unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   tgt 150-490          unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   tgt held             unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   train grasp/lift     unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   train calm reach     unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   train calm hold      unstable d3 0.000 | 1.3x 0.021 | d4 0.000 | d0 0.000
+   FAIL shift mm {'near70': [3.9, -0.6, 4.7], 'desc82': [5.3, 0.9, -7.0]}
+v2b [0.14  0.5   0.103 0.4   0.145 0.232 0.099] slow [0.46, 0.46, 0.47]
+   tgt 10-60            unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   tgt 60-110 (grasp)   unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   tgt 150-490          unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   tgt held             unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   train grasp/lift     unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   train calm reach     unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   train calm hold      unstable d3 0.000 | 1.3x 0.000 | d4 0.000 | d0 0.000
+   PASS shift mm {'near70': [2.1, 1.2, -13.1], 'desc82': [1.5, -0.1, -7.9]}
+descent needed while closing (mm): mean 3.5 p90 8.3 max 15.3
+  available at slow ratio 0.61: 12.0 mm; episodes with need above it: 5 of 99
+  available at slow ratio 0.45: 8.8 mm; episodes with need above it: 9 of 99
+  available at slow ratio 0.35: 6.9 mm; episodes with need above it: 19 of 99
+
+```

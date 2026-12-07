@@ -1,0 +1,12 @@
+OUTPUT of code run 5 of at most 150:
+```
+train held g0_to_h0 mean [ 0.0185 -0.0161 -0.0015] sd [0.0158 0.0195 0.0067] n 90
+targ  held g0_to_h0 mean [ 0.0208 -0.0099 -0.0003] sd [0.0162 0.0223 0.0098] n 12
+train held g1_to_h1 mean [-0.0295  0.013   0.0126] sd [0.0168 0.0133 0.0065]
+targ  held g1_to_h1 mean [-0.0307  0.0136  0.0111] sd [0.0177 0.0133 0.0078]
+train obs pot z right after success first true 0.9713 0.0011
+target obs pot z right after success first true 0.972 0.0036
+train std of (pot_pos - eef midpoint) while held [0.0024 0.0041 0.0012]
+target std of (pot_pos - eef midpoint) while held [0.0036 0.0063 0.0033]
+
+```

@@ -1,0 +1,10 @@
+OUTPUT of code run 20 of at most 150:
+```
+clip_obs 10.0 eps 1e-08
+equivalence max diff 8.322534905680357e-08
+train orig n 1260 lift0 -1.17 lift1 -0.67 a7 0.15
+train A k1.8 n 1260 lift0 -1.41 lift1 -0.65 a7 0.15
+target orig n 415 lift0 -0.46 lift1 -0.26 a7 0.54
+target A k1.8 n 415 lift0 -0.91 lift1 -0.26 a7 0.55
+
+```

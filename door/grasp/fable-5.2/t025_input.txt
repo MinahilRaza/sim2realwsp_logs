@@ -1,0 +1,18 @@
+OUTPUT of code run 24 of at most 150:
+```
+turn model: n 5853 R2 0.784  g [ 2.08  3.5   2.36 -2.95 -2.38 -1.15 -1.29]
+pull model: n 9320 R2 0.973  g [ 1.23 -1.58  0.81  1.03 -0.13  0.76  0.43]
+train
+   entry h<0.3,t45-90   base: adv  +17.0 turn  +30.2 pull +14.26 a7 -0.10 || lam=0.5: adv  +19.4 turn  +19.7 pull +20.41 a7 -0.02 | lam=1.0: adv  +20.9 turn  +12.2 pull +24.93 a7 +0.06 |
+   turn .3<h<1.4        base: adv  +17.2 turn +164.9 pull +58.81 a7 +0.03 || lam=0.5: adv  +21.7 turn +149.5 pull +70.87 a7 +0.18 | lam=1.0: adv  +24.3 turn +142.6 pull +78.90 a7 +0.32 |
+   pull hinge .05-.3    base: adv  +23.8 turn +133.4 pull +101.63 a7 +0.05 || lam=0.5: adv  +27.6 turn +116.9 pull +113.07 a7 +0.22 | lam=1.0: adv  +29.7 turn +108.5 pull +120.43 a7 +0.38 |
+   hold hinge>.3        base: adv  +28.4 turn  -12.5 pull +98.48 a7 +0.55 || lam=0.5: adv  +32.8 turn  -24.9 pull +113.15 a7 +0.74 | lam=1.0: adv  +34.6 turn  -20.6 pull +122.19 a7 +0.92 |
+   stuck t>150,h<1.4    base: adv  +27.9 turn  -83.4 pull +50.45 a7 -0.35 || lam=0.5: adv  +28.5 turn  -85.5 pull +52.20 a7 -0.32 | lam=1.0: adv  +28.9 turn  -86.8 pull +53.51 a7 -0.30 |
+target
+   entry h<0.3,t45-90   base: adv  +19.2 turn   -4.9 pull +13.13 a7 -0.10 || lam=0.5: adv  +17.8 turn   +3.1 pull  +8.65 a7 -0.15 | lam=1.0: adv  +15.6 turn  +13.6 pull  +3.21 a7 -0.19 |
+   turn .3<h<1.4        base: adv  +21.6 turn +130.6 pull +77.37 a7 -0.09 || lam=0.5: adv  +25.7 turn +117.0 pull +88.14 a7 +0.04 | lam=1.0: adv  +28.0 turn +111.6 pull +95.28 a7 +0.17 |
+   pull hinge .05-.3    base: adv  +22.6 turn  +99.8 pull +92.20 a7 +0.17 || lam=0.5: adv  +30.9 turn  +67.0 pull +118.42 a7 +0.53 | lam=1.0: adv  +33.9 turn  +56.8 pull +133.10 a7 +0.82 |
+   hold hinge>.3        base: adv  +26.0 turn  -18.8 pull +87.72 a7 +0.36 || lam=0.5: adv  +35.6 turn  -37.3 pull +123.12 a7 +0.72 | lam=1.0: adv  +39.0 turn  -23.5 pull +147.94 a7 +1.12 |
+   stuck t>150,h<1.4    base: adv  +25.9 turn  -42.4 pull +63.18 a7 -0.20 || lam=0.5: adv  +21.1 turn  -14.3 pull +46.46 a7 -0.39 | lam=1.0: adv  +18.1 turn   -1.3 pull +32.97 a7 -0.59 |
+
+```

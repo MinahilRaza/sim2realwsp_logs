@@ -1,0 +1,18 @@
+OUTPUT of code run 98 of at most 150:
+```
+r0 UPS [-0.   -1.    0.02 -0.53 -0.01  0.03  0.  ]  (Jz-norm [ 0.34 -1.   -0.38 -0.13 -0.09 -0.88  0.15])
+r1 UPS [ 0.   -1.    0.04 -0.53 -0.   -0.22  0.  ]  (Jz-norm [ 0.08 -0.99  0.03  0.03  0.57 -1.   -0.42])
+Jz dir stalls:
+ r0: a0: z -23.1 out +16.8 | a0.5: z -19.3 out +16.9 | a1.0: z -13.6 out +16.3 | a1.5: z -7.0 out +15.2 |
+ r1: a0: z -16.0 out +4.0 | a0.5: z -13.2 out +4.9 | a1.0: z -5.1 out +3.2 | a1.5: z +4.7 out +0.3 |
+UPS dir stalls:
+ r0: a0: z -20.6 out +17.7 | a0.5: z -17.0 out +19.5 | a1.0: z -12.4 out +20.3 | a1.5: z -7.4 out +20.3 |
+ r1: a0: z -17.5 out +5.6 | a0.5: z -17.1 out +9.9 | a1.0: z -11.0 out +11.3 | a1.5: z -3.1 out +11.4 |
+band Jz amp 1.0 TG r0 t@x 12.6 rad@x -0.058 Pst 0.30 hov 0.00 | rad20 -0.040 z20 +0.008 rad40 -0.026 z40 +0.001 || r1 t@x 13.8 rad@x -0.061 Pst 0.36 hov 0.00 | rad20 -0.046 z20 +0.009 rad40 +0.000 z40 -0.035
+band Jz amp 1.5 TG r0 t@x 12.7 rad@x -0.059 Pst 0.30 hov 0.00 | rad20 -0.041 z20 +0.008 rad40 -0.022 z40 +0.003 || r1 t@x 14.5 rad@x -0.059 Pst 0.35 hov 0.00 | rad20 -0.048 z20 +0.012 rad40 +0.001 z40 -0.024
+band Jz amp 2.0 TG r0 t@x 13.6 rad@x -0.057 Pst 0.28 hov 0.00 | rad20 -0.043 z20 +0.008 rad40 -0.018 z40 +0.002 || r1 t@x 15.0 rad@x -0.060 Pst 0.34 hov 0.20 | rad20 -0.051 z20 +0.017 rad40 -0.004 z40 -0.009
+band UPS amp 1.0 TG r0 t@x 12.4 rad@x -0.058 Pst 0.29 hov 0.00 | rad20 -0.033 z20 +0.006 rad40 -0.022 z40 +0.006 || r1 t@x 13.4 rad@x -0.060 Pst 0.34 hov 0.00 | rad20 -0.038 z20 +0.006 rad40 +0.006 z40 -0.034
+band UPS amp 1.5 TG r0 t@x 12.4 rad@x -0.057 Pst 0.29 hov 0.00 | rad20 -0.032 z20 +0.006 rad40 -0.021 z40 +0.008 || r1 t@x 13.5 rad@x -0.059 Pst 0.32 hov 0.00 | rad20 -0.035 z20 +0.006 rad40 +0.006 z40 -0.029
+band UPS amp 2.0 TG r0 t@x 14.8 rad@x -0.052 Pst 0.26 hov 0.00 | rad20 -0.032 z20 +0.008 rad40 -0.013 z40 +0.012 || r1 t@x 13.7 rad@x -0.058 Pst 0.32 hov 0.00 | rad20 -0.034 z20 +0.009 rad40 +0.012 z40 -0.015
+
+```

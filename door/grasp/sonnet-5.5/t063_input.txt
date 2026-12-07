@@ -1,0 +1,28 @@
+OUTPUT of code run 62 of at most 150:
+```
+hold phase t=260-500 mean action (joints 0..6, a7): train succ [ 0.139 -0.04   0.697  0.908 -0.342  0.188 -0.025  0.581]
+                                  target succ [ 0.129 -0.021  0.52   0.778 -0.301  0.229 -0.051  0.349]
+mean |a|: train [0.139 0.08  0.697 0.908 0.342 0.207 0.075 0.581]  target [0.142 0.101 0.565 0.783 0.308 0.233 0.06  0.376]
+target obs with train-like finger readings: mean a [ 0.084 -0.083  0.586  0.833 -0.259  0.232 -0.169  0.479] 
+   mean|a| [0.107 0.161 0.637 0.902 0.276 0.244 0.186 0.559]
+   frac of the gap (train-target) in mean a explained: [-4.53  3.25  0.37  0.42 -1.02 -0.08 -4.48  0.56]
+only q1->-0.0072 mean a [ 0.12  -0.051  0.579  0.853 -0.34   0.279 -0.054  0.428]
+only q0->0.0242 mean a [ 0.103 -0.038  0.539  0.745 -0.22   0.171 -0.16   0.396]
+largest standardized differences (target succ - train succ), t=260-500:
+  door_pos[2]            +24.92 sd   (train mean +1.1000, target mean +1.1000)
+  gripper_qpos[0]        +1.45 sd   (train mean +0.0240, target mean +0.0390)
+  door_pos[0]            +0.67 sd   (train mean -0.2043, target mean -0.1999)
+  gripper_qpos[1]        +0.47 sd   (train mean -0.0067, target mean -0.0020)
+  joint_pos_cos[0]       -0.32 sd   (train mean +0.8531, target mean +0.8386)
+  handle_to_eef_pos[1]   -0.23 sd   (train mean -0.0073, target mean -0.0198)
+  joint_pos_cos[6]       -0.21 sd   (train mean +0.6988, target mean +0.6959)
+  joint_pos[6]           +0.20 sd   (train mean +0.7970, target mean +0.8012)
+  handle_to_eef_pos[2]   +0.20 sd   (train mean +0.0119, target mean +0.0156)
+  joint_pos_sin[6]       +0.19 sd   (train mean +0.7153, target mean +0.7181)
+  handle_pos[1]          -0.16 sd   (train mean -0.1014, target mean -0.1084)
+  handle_qpos[0]         -0.16 sd   (train mean +1.5596, target mean +1.4693)
+  joint_pos_cos[5]       -0.16 sd   (train mean -0.8798, target mean -0.8879)
+  joint_pos_sin[3]       -0.16 sd   (train mean -0.5214, target mean -0.5318)
+mean hinge hold: train 0.388 target 0.372
+
+```

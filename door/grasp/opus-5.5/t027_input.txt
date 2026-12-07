@@ -1,0 +1,9 @@
+OUTPUT of code run 26 of at most 150:
+```
+clip_obs 10.0 eps 1e-08
+ alpha 0.5 train: approach: |da_arm| 0.005 sign7 agree 0.99 dpush_y +0.2mm (n=9523) | turn: |da_arm| 0.039 sign7 agree 0.91 dpush_y +4.6mm (n=6544) | pull: |da_arm| 0.041 sign7 agree 0.82 dpush_y +4.0mm (n=4676) | hold: |da_arm| 0.057 sign7 agree 1.00 dpush_y +5.1mm (n=29257)
+ alpha 0.5 target: approach: |da_arm| 0.054 sign7 agree 0.93 dpush_y -5.2mm (n=2294) | turn: |da_arm| 0.037 sign7 agree 0.92 dpush_y +4.2mm (n=1579) | pull: |da_arm| 0.091 sign7 agree 0.79 dpush_y +9.3mm (n=1086) | hold: |da_arm| 0.125 sign7 agree 1.00 dpush_y +11.8mm (n=5041)
+ alpha 1.0 train: approach: |da_arm| 0.010 sign7 agree 0.98 dpush_y +0.4mm (n=9523) | turn: |da_arm| 0.070 sign7 agree 0.83 dpush_y +7.6mm (n=6544) | pull: |da_arm| 0.073 sign7 agree 0.73 dpush_y +6.5mm (n=4676) | hold: |da_arm| 0.092 sign7 agree 1.00 dpush_y +7.4mm (n=29257)
+ alpha 1.0 target: approach: |da_arm| 0.100 sign7 agree 0.89 dpush_y -9.1mm (n=2294) | turn: |da_arm| 0.065 sign7 agree 0.85 dpush_y +6.8mm (n=1579) | pull: |da_arm| 0.146 sign7 agree 0.75 dpush_y +13.5mm (n=1086) | hold: |da_arm| 0.208 sign7 agree 1.00 dpush_y +17.7mm (n=5041)
+
+```

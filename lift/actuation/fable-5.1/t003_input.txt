@@ -1,0 +1,38 @@
+OUTPUT of code run 2 of at most 150:
+```
+0 train first lift 105 frac lifted 0.79 | target first lift 141 frac lifted 0.72
+1 train first lift 100 frac lifted 0.8 | target first lift 144 frac lifted 0.7
+2 train first lift 97 frac lifted 0.81 | target first lift 146 frac lifted 0.01
+3 train first lift 99 frac lifted 0.8 | target first lift 141 frac lifted 0.72
+4 train first lift 90 frac lifted 0.82 | target first lift -1 frac lifted 0.0
+5 train first lift 103 frac lifted 0.79 | target first lift 142 frac lifted 0.72
+6 train first lift 107 frac lifted 0.79 | target first lift 151 frac lifted 0.7
+7 train first lift 102 frac lifted 0.8 | target first lift 140 frac lifted 0.72
+8 train first lift 108 frac lifted 0.7 | target first lift 139 frac lifted 0.72
+9 train first lift 98 frac lifted 0.8 | target first lift 142 frac lifted 0.72
+10 train first lift 97 frac lifted 0.81 | target first lift 134 frac lifted 0.73
+11 train first lift 108 frac lifted 0.78 | target first lift 140 frac lifted 0.57
+12 train first lift 101 frac lifted 0.8 | target first lift 148 frac lifted 0.7
+13 train first lift 100 frac lifted 0.8 | target first lift 143 frac lifted 0.57
+14 train first lift 95 frac lifted 0.81 | target first lift 136 frac lifted 0.73
+15 train first lift 101 frac lifted 0.51 | target first lift 149 frac lifted 0.08
+16 train first lift 194 frac lifted 0.61 | target first lift 223 frac lifted 0.55
+17 train first lift 104 frac lifted 0.79 | target first lift 149 frac lifted 0.57
+18 train first lift 196 frac lifted 0.61 | target first lift 320 frac lifted 0.36
+19 train first lift 104 frac lifted 0.79 | target first lift 139 frac lifted 0.72
+max abs initial obs diff per field:
+cube_pos 0.0
+cube_quat 0.0
+gripper_to_cube_pos 0.0
+joint_pos 0.0
+joint_pos_cos 0.0
+joint_pos_sin 0.0
+joint_vel 0.0
+joint_acc 0.0
+eef_pos 0.0
+eef_quat 0.0
+eef_quat_site 0.0
+gripper_qpos 0.0
+gripper_qvel 0.0
+
+```

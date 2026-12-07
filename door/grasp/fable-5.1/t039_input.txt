@@ -1,0 +1,29 @@
+OUTPUT of code run 38 of at most 150:
+```
+train yg at opening: mean 0.0059 std 0.0045; hy: mean -0.0266 std 0.0048; corr(yg,hy)=-0.90
+train yg during turn: mean 0.0107 std 0.0032 ; during pull: mean 0.0085 std 0.0059
+train: yg at opening for failures: [0.0284 0.0061 0.0098 0.0124 0.02   0.0113]  successes with yg<=0.001: 9 of 9
+target yg at opening, blocked?:
+0 0.0003 - succ 1
+1 0.0033 - succ 0
+2 0.0046 - succ 1
+3 0.0067 - succ 1
+4 0.0053 - succ 1
+5 0.0081 blocked succ 0
+6 0.0059 blocked succ 1
+7 -0.0009 blocked succ 1
+8 0.0044 - succ 1
+9 0.0113 blocked succ 1
+10 0.0027 - succ 1
+11 0.0065 - succ 1
+12 0.0029 - succ 1
+13 0.0052 - succ 1
+14 0.0064 - succ 0
+15 0.0058 - succ 1
+16 0.0027 blocked succ 1
+17 0.0058 - succ 1
+18 0.0055 - succ 1
+19 0.0023 - succ 1
+target blocked mean yg 0.0054 vs not blocked 0.0045
+
+```

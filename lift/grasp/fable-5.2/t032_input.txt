@@ -1,0 +1,15 @@
+OUTPUT of code run 31 of at most 150:
+```
+rule | n units | lateral share f | net lift share | sum |lift share| | share of approach a7 effect | lateral share with negative sign inside set
+ A: lat>0.004, |lift|<lat/3 (previous)    |  15 | 0.268 | +0.011 | 0.045 | +0.068 | +0.000
+ B: lat>0.002, |lift|<lat/2               |  24 | 0.387 | +0.020 | 0.096 | +0.261 | +0.000
+ C: lat>0.002, |lift|<lat                 |  38 | 0.608 | -0.008 | 0.284 | +0.420 | +0.000
+ D: lat>0.001, |lift|<1.5 lat             |  53 | 0.751 | +0.042 | 0.457 | +0.575 | +0.000
+ E: lat>0.001, |lift|<2 lat               |  63 | 0.837 | +0.019 | 0.610 | +0.604 | +0.000
+total: units with lateral share > 0.001: 122  carrying 1.094
+units with negative lateral share: 68 sum -0.1223
+ rule A: median |pre0| of set on approach states 0.33; frac |pre0|>1.5: 0.00; typical added pre-activation for 10 mm of extra perceived offset: 0.20
+ rule C: median |pre0| of set on approach states 0.36; frac |pre0|>1.5: 0.01; typical added pre-activation for 10 mm of extra perceived offset: 0.21
+ rule E: median |pre0| of set on approach states 0.40; frac |pre0|>1.5: 0.02; typical added pre-activation for 10 mm of extra perceived offset: 0.20
+
+```

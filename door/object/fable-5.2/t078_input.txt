@@ -1,0 +1,28 @@
+OUTPUT of code run 77 of at most 150:
+```
+TRAIN (successes): finger gap (mm) and gripper command vs time, split by initial along-lever offset x0 tercile
+  t= 0: x0[  -63,  -11]: gap  41.7 (max  41.7) cmd +0.52 | x0[  -11,  +13]: gap  41.7 (max  41.7) cmd +0.41 | x0[  +13,  +53]: gap  41.7 (max  41.7) cmd +0.27 |
+  t= 5: x0[  -63,  -11]: gap  25.1 (max  32.2) cmd +0.27 | x0[  -11,  +13]: gap  26.7 (max  36.1) cmd +0.22 | x0[  +13,  +53]: gap  29.9 (max  39.0) cmd +0.17 |
+  t=10: x0[  -63,  -11]: gap   8.7 (max  17.8) cmd +0.34 | x0[  -11,  +13]: gap  12.3 (max  29.7) cmd +0.22 | x0[  +13,  +53]: gap  17.3 (max  32.5) cmd +0.17 |
+  t=15: x0[  -63,  -11]: gap   3.2 (max   8.8) cmd +0.45 | x0[  -11,  +13]: gap   5.0 (max  21.9) cmd +0.34 | x0[  +13,  +53]: gap   8.3 (max  28.7) cmd +0.22 |
+  t=20: x0[  -63,  -11]: gap   1.9 (max   3.4) cmd +0.54 | x0[  -11,  +13]: gap   2.8 (max  13.9) cmd +0.45 | x0[  +13,  +53]: gap   4.3 (max  21.5) cmd +0.31 |
+  t=25: x0[  -63,  -11]: gap   1.7 (max   3.2) cmd +0.37 | x0[  -11,  +13]: gap   2.4 (max   8.3) cmd +0.30 | x0[  +13,  +53]: gap   2.7 (max  13.6) cmd +0.28 |
+  t=30: x0[  -63,  -11]: gap   2.5 (max   3.9) cmd +0.01 | x0[  -11,  +13]: gap   3.0 (max   7.8) cmd +0.01 | x0[  +13,  +53]: gap   3.2 (max  11.7) cmd +0.03 |
+  t=35: x0[  -63,  -11]: gap   9.3 (max  20.6) cmd -0.27 | x0[  -11,  +13]: gap   9.8 (max  21.9) cmd -0.23 | x0[  +13,  +53]: gap  10.3 (max  22.7) cmd -0.28 |
+  t=40: x0[  -63,  -11]: gap  24.0 (max  37.7) cmd -0.37 | x0[  -11,  +13]: gap  26.0 (max  45.2) cmd -0.34 | x0[  +13,  +53]: gap  26.8 (max  40.6) cmd -0.39 |
+  t=45: x0[  -63,  -11]: gap  43.5 (max  63.7) cmd -0.34 | x0[  -11,  +13]: gap  43.4 (max  61.2) cmd -0.33 | x0[  +13,  +53]: gap  45.8 (max  64.3) cmd -0.33 |
+  t=50: x0[  -63,  -11]: gap  58.8 (max  75.0) cmd -0.26 | x0[  -11,  +13]: gap  59.0 (max  74.5) cmd -0.22 | x0[  +13,  +53]: gap  61.4 (max  73.4) cmd -0.14 |
+gap>20mm time vs x0: slope 0.000 steps/mm (r=nan, p=nan); mean 0.0 sd 0.0 range 0..0
+gripper command on recorded early states (orig trajectory): t | orig mean | edited mean | edited by x0 tercile
+   t= 0 | +0.97 | +0.39 | +0.40 +0.43 +0.36
+   t= 2 | +0.55 | -0.29 | -0.26 -0.29 -0.31
+   t= 5 | +0.16 | -0.71 | -0.87 -0.74 -0.54
+   t=10 | +0.24 | -0.66 | -0.71 -0.59 -0.66
+   t=15 | +0.35 | -0.55 | -0.56 -0.54 -0.56
+   t=20 | +0.49 | -0.42 | -0.47 -0.40 -0.40
+   t=25 | +0.33 | -0.76 | -0.82 -0.76 -0.69
+   t=30 | +0.04 | -0.93 | -0.94 -0.92 -0.94
+   t=35 | -0.32 | -0.96 | -0.99 -0.93 -0.95
+door-side finger offset from hand centre per unit half-gap at crossing: along lever 0.42±0.08, toward door 0.90±0.04
+
+```

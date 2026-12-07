@@ -1,0 +1,11 @@
+OUTPUT of code run 88 of at most 150:
+```
+W0: max |recomputed - best_3| = 2.776e-17  (max |best_3 - original| = 2.432e-01)
+b0: max |recomputed - best_3| = 0.000e+00  (max |best_3 - original| = 1.633e-02)
+W2: max |recomputed - best_3| = 0.000e+00  (max |best_3 - original| = 1.774e-01)
+b2: max |recomputed - best_3| = 0.000e+00  (max |best_3 - original| = 4.289e-02)
+max output difference recomputed vs currently saved edit on all target states: 2.6645352591003757e-15
+re-saved self-contained edit; edited(): ['W0', 'W2', 'b0', 'b2']
+notes updated
+
+```

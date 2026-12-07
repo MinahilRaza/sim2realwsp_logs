@@ -1,0 +1,68 @@
+OUTPUT of code run 93 of at most 150:
+```
+g1_rule float 1.4116591543802255
+target_level float 0.0
+g1a array (10, 20) float64 min -0.257 med 0.506 max 1.000
+g1b array (10, 20) float64 min -0.214 med 0.631 max 1.000
+g1s list [np.float64(0.876796857570867), np.float64(0.7571073723489714), np.float64(0.698984214208635), np.float64(0.5389950123051717), np.float64(0.3388252890386476), np.float64(0.208017172185618), np.float64(0.04982235825919103), np.float64(-0.09458067891514038), np.float64(-0.1835191886849336), np.float64(-0.2893344059444154)]
+g0a array (10, 20) float64 min 0.305 med 1.000 max 1.000
+g0b array (10, 20) float64 min 0.225 med 1.000 max 1.000
+g0s list [np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(0.871264656101403), np.float64(0.5259202568230328), np.float64(0.18452941348736457), np.float64(-0.14332869719028235), np.float64(-0.39442504330133465), np.float64(-0.5763165599010129), np.float64(-0.8145873945741662)]
+g1_neg float 1.2200080160787738
+timing function:
+def timing(lab, phases, pfs):
+    both = phases[:, :, 2].astype(bool) & phases[:, :, 3].astype(bool)
+    tb = np.where(both.any(1), both.argmax(1), -1); tl = pfs[:, 4]; ts_ = pfs[:, 5]
+    ok = (tb >= 0); okl = ok & (tl >= 0); oks = ok & (ts_ >= 0)
+    print(f'{lab}: both grasped ever {ok.mean():.2f} (first at t med {np.median(tb[ok]):.0f}); of those lift {np.mean(tl[ok] >= 0):.2f}, both->lift steps med {np.median((tl - tb)[okl]):.0f} p90 {np.percentile((tl - tb)[okl], 90):.0f}; both->success steps med {np.median((ts_ - tb)[oks]):.0f} p90 {np.percentile((ts_ - tb)[oks], 90):.0f}')
+    return tb
+
+descent_times function:
+def descent_times(name, Wx, o_init, b, n_steps=160):
+    P, A_ = free_rollout_freeze(lambda o: policy_act(Wx, o.astype(np.float32)), o_init, n_steps, b, freeze=False)
+    line = f'{name:34s}'
+    for r in (0, 1):
+        z = rel_path(P, r, b)[..., 2] * 1000; f_ = P[:, :, 65 + 50*r] * 1000; grip_cmd = A_[:, :, 8*r + 7]
+        def first(cond):
+            return np.where(cond.any(1), cond.argmax(1), -1)
+        t20 = first(z <= 20.5); t0_ = first(z <= 0); tm8 = first(z <= -8); tcl = first(grip_cmd > 0) ; tf = first(f_ < 25)
+        ok = (t20 >= 0) & (tm8 >= 0)
+        line += f' | r{r}: reach +20 {np.mean(t20 >= 0):.2f} (t med {np.median(t20[t20 >= 0]):.0f}), reach 0 {np.mean(t0_ >= 0):.2f}, reach -8 {np.mean(tm8 >= 0):.2f}; steps +20 -> -8 med {np.median((tm8 - t20)[ok]):.0f} p90 {np.percentile((tm8 - t20)[ok], 90):.0f}; first close cmd t med {np.median(tcl[tcl >= 0]):.0f}; fingers <25mm t med {np.median(tf[tf >= 0]) if (tf >= 0).any() else np.nan:.0f} share {np.mean(tf >= 0):.2f}; z at first close cmd med {np.median(z[np.arange(len(z)), np.maximum(tcl, 0)][tcl >= 0]):+.0f} mm'
+    print(line); return P, A_
+
+med_early dict: {0: 3.26, 1: 2.265}
+gsh float64 np.float64(0.6991404011461319)
+gam dict: {0: 2.8, 1: 1.805}
+G_FINAL dict: {0: 3.035, 1: 1.412}
+gamB dict: {0: 3.035, 1: 1.968}
+g_tcal dict: {0: 2.908, 1: 1.729}
+KAPPA float 0.45999999999999996
+mult float 1.3
+want list ['panda_fk', 'fk_eef', 'jac_pos', 'ik_shift', 'free_rollout', 'touchdown', 'RESP', 'GRIP', 'd_n', 'd_c2', 'gamma', 'tr', 'tg', 'W', 'mref', 'NAMES', 'SHAPES', 'OBS_FIELDS', 'NORM']
+score array (256,) float64 min -2.525 med -0.847 max 0.855
+cases dict: {'orig': 'dict', 'B': 'dict', 'AB_new_085': 'dict', 'AB_new_100': 'dict', 'AB_new_115': 'dict'}
+wins tuple (('t0-12', slice(0, 13, None)), ('t13-24', slice(13, 25, None)), ('t25-40', slice(25, 41, None)), ('t41-50', slice(41, 51, None)), ('t51-90', slice(51, 91, None)), ('t91-150', slice(91, 151, None)), ('t151-499', slice(151, 500, None)))
+wins2 tuple (('t15-30', slice(15, 31, None)), ('t31-60', slice(31, 61, None)), ('t61-150', slice(61, 151, None)), ('t151-499', slice(151, 500, None)))
+hold_stats function:
+def hold_stats(obs, act, sel, sl=slice(350, 499)):
+    out = []
+    for r in (0, 1):
+        Jp, _ = jac_pos(obs[sel][:, sl, F[f'robot{r}_joint_pos']], r)
+        iz = np.einsum('...ij,...j->...i', Jp, 0.05 * act[sel][:, sl, 8*r:8*r+7])
+        out.append(np.median(iz.reshape(-1, 3), 0) * 1000)
+    return out
+
+late_cmds function:
+def late_cmds(Wn, label):
+    row = f'   {label} modified shoulder on recorded TRAIN states (median, share<0):'
+    for k, sl in (('t25-30', slice(25, 31)), ('t31-34', slice(31, 35)), ('t35-40', slice(35, 41)), ('lift', slice(50, 91)), ('hold', slice(150, 500))):
+        sel = tr_s if k in ('lift', 'hold') else np.arange(100)
+        pc = preclip(Wn, obs_tr[sel][:, sl])
+        row += f' {k}: r0 {np.median(pc[..., 1]):+.2f}/{(pc[..., 1] < 0).mean():.2f} r1 {np.median(pc[..., 9]):+.2f}/{(pc[..., 9] < 0).mean():.2f};'
+    print(row)
+    pch = preclip(Wn, obs_tr[tr_s][:, 150:]); pco = pc_tr[tr_s][:, 150:]
+    print(f'      hold: rms change of shoulder command r0 {np.sqrt(np.mean((pch[..., 1] - pco[..., 1])**2)):.3f}, r1 {np.sqrt(np.mean((pch[..., 9] - pco[..., 9])**2)):.3f} (natural std {pco[..., 1].std():.2f}, {pco[..., 9].std():.2f}); max |change| in other outputs {np.abs(np.delete(pch - pco, [1, 9], axis=-1)).max():.1e}')
+
+user_vars list ['A', 'A1', 'A2', 'A3', 'A_At', 'A_ab', 'A_c', 'A_e', 'A_f', 'A_p', 'A_v', 'A_x', 'Am', 'At', 'B', 'D', 'DB', 'DIRS', 'DQ', 'DQ_REF', 'EPI', 'F', 'GRIP', 'H', 'H1_tg', 'H1_tr', 'HA', 'HB', 'J', 'Jp', 'Jr', 'Jsub', 'KAPPA', 'KIN', 'M', 'MIS', 'NAMES', 'NORM', 'N_STEPS', 'NearestNeighbors', 'O', 'OA', 'OB', 'OBB', 'OBS_FIELDS', 'OH', 'OMH', 'O_dn', 'O_up', 'P', 'PA_tg', 'PA_tr', 'PN', 'P_At', 'P_ab', 'P_abt', 'P_b', 'P_bt', 'P_c', 'P_e', 'P_f', 'P_p', 'P_q', 'P_s', 'P_s2', 'P_tg', 'P_tr', 'P_v', 'P_v5', 'P_x', 'Pm', 'Pt', 'QREF', 'R', 'R0', 'R1', 'R7', 'R7w', 'REL_HOME_TG', 'RESP', 'RES_S', 'Rc_
+
+```

@@ -1,0 +1,10 @@
+OUTPUT of code run 26 of at most 150:
+```
+fixB on bias+noise disagree frac all 0.0031 pre 0.0086 hold 0.0033 post 0.0004 | runs n 152 len>=3: 0 max run 2
+orig on noise only (train env + noise) disagree frac all 0.0029 pre 0.0084 hold 0.0018 post 0.0004 | runs n 141 len>=3: 0 max run 2
+clean |grip| at fixB disagreements median 0.022
+W0 EDITED; b0 EDITED; W1 unchanged; b1 unchanged; W2 unchanged; b2 unchanged; 
+saved W0 == W0B True  b0 == b0B True
+749
+
+```

@@ -1,0 +1,57 @@
+OUTPUT of code run 84 of at most 150:
+```
+def report(Wn, nm):
+    out=[]
+    for env,D in [('TR',tr),('TG',tg)]:
+        O_ = D['obs'].reshape(-1,119)[::5]
+        da = np.abs(policy_act(Wn,O_)-policy_act(Wc,O_)).mean()
+        hm = D['phases'][...,2]&D['phases'][...,3]&D['phases'][...,4]; Oh_ = D['obs'][hm][::3]
+        c0_ = cmd_world(Oh_, Wc); c1_ = cmd_world(Oh_, Wn)
+        dh = [ (c1_[r][:,2]-c0_[r][:,2]).mean()/KH[r] for r in (0,1)]
+        out.append(f'{env}: mean|da| {da:.3f} hold dh r0 {dh[0]*100:+.1f}cm r1 {dh[1]*100:+.1f}cm')
+    print(f'{nm:14s}', ' || '.join(out))
+
+------------------------------------------------------------
+def eval_weights_model(Wn, D, eps, T=61):
+    P={0:[],1:[]}; G=[]
+    for ep in eps:
+        trj, acts = model_rollout(Wn, D, ep, T=T); d0_,d1_ = handle_frame_path(trj); P[0].append(d0_); P[1].append(d1_); G.append(acts[:,[7,15]])
+    return {r:np.array(P[r]) for r in (0,1)}, np.array(G)
+
+------------------------------------------------------------
+def run_paths3(D, eps, amps_z=(0,0), perc=None, T=61):
+    pa = policy_act
+    nz = {r: np.abs(Jz[r]).max() for r in (0,1)}
+    def pa2(W_, obs_):
+        o = perceive_dq(obs_, perc) if perc else obs_
+        a = pa(W_, o).copy()
+        a[...,0:7]  = np.clip(a[...,0:7]  + amps_z[0]*Jz[0]/nz[0], -1, 1)
+        a[...,8:15] = np.clip(a[...,8:15] + amps_z[1]*Jz[1]/nz[1], -1, 1)
+        return a
+    globals()['policy_act'] = pa2
+    try:
+        P = {0:[],1:[]}
+        for ep in eps:
+            trj,_ = model_rollout(Wc, D, ep, T=T); d0,d1 = handle_frame_path(trj); P[0].append(d0); P[1].append(d1)
+    finally: globals()['policy_act'] = pa
+    return {r: np.array(P[r]) for r in (0,1)}
+
+------------------------------------------------------------
+def cross_stats(P):
+    s=[]
+    for r in (0,1):
+        rads=[]; ts=[]; ps=[]; hov=0
+        for p in P[r]:
+            idx = np.where(p[:,2]<0.03)[0]
+            if len(idx)==0: hov+=1; continue
+            rads.append(p[idx[0],1]); ts.append(idx[0]); ps.append(p_stuck_binned(p[idx[0],1]))
+        s.append(f'r{r} t@x {np.mean(ts):4.1f} rad@x {np.mean(rads):+.3f} Pst {np.mean(ps):.2f} hov {hov/len(P[r]):.2f} | rad20 {P[r][:,20,1].mean():+.3f} z20 {P[r][:,20,2].mean():+.3f} rad40 {P[r][:,40,1].mean():+.3f} z40 {P[r][:,40,2].mean():+.3f}')
+    return ' || '.join(s)
+
+------------------------------------------------------------
+def p_stuck_binned(rad):
+    i = np.searchsorted(bins, rad) - 1; i = np.clip(i,0,len(rates)-1); return rates[i]
+
+------------------------------------------------------------
+
+```

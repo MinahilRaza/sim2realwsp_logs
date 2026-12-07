@@ -1,0 +1,6 @@
+OUTPUT of code run 22 of at most 150:
+```
+train states orig policy: rho train-plant median 1.000 p90 1.105 frac>1 0.488 | target-plant median 1.023 p90 1.242 frac>1 0.622
+target states orig policy: rho train-plant median 1.001 p90 1.147 frac>1 0.517 | target-plant median 1.020 p90 1.236 frac>1 0.618
+
+```

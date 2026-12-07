@@ -1,0 +1,51 @@
+OUTPUT of code run 41 of at most 150:
+```
+['env', 'seed', 'success', 'episode_return', 'obs', 'actions', 'rewards', 'is_success', 'obs_fields', 'phases', 'phase_names', 'phase_first_step']
+phase names ['reach' 'grasp' 'lift' 'carry' 'place' 'back_off']
+train success rate 0.86  target success rate 0.55
+                 file  episode  seed    label  ... lift carry place back_off
+0  train_rollouts.npz        0     0  success  ...  100   124   133      133
+1  train_rollouts.npz        1     1  success  ...  139    no   171      171
+2  train_rollouts.npz        2     2  success  ...   65    88   106      106
+3  train_rollouts.npz        3     3  success  ...  152   174   189      189
+4  train_rollouts.npz        4     4  success  ...  150   170   181      181
+
+[5 rows x 11 columns]
+ep | train succ/phases | target succ/phases
+0 1 [ -1  80 100 124 133 133] | 1 [ -1 113 148 183 190 190]  ret 390.2 341.2
+1 1 [ 99 103 139  -1 171 171] | 0 [141 242  -1  -1  -1  -1]  ret 354.9 48.9
+2 1 [ -1  53  65  88 106 106] | 0 [124  -1  -1  -1  -1  -1]  ret 420.1 12.9
+3 1 [ 97 107 152 174 189 189] | 1 [ -1 142 228 257 270 270]  ret 344.1 274.5
+4 1 [ -1 100 150 170 181 181] | 1 [ -1 141 231 260 275 275]  ret 348.9 273.0
+5 0 [159  85  -1  -1  -1  -1] | 0 [ -1 120 198  -1  -1  -1]  ret 58.1 17.8
+6 1 [ 75  79  91 114 123 123] | 1 [109 114 135 171 196 196]  ret 397.3 343.7
+7 1 [ 70  79 101 133 144 144] | 1 [102 106 134 176 187 187]  ret 385.4 346.9
+8 1 [ -1  58  74  96 111 111] | 1 [ -1  84 107 147 155 155]  ret 413.3 375.6
+9 1 [ -1  73  84 107 116 116] | 0 [ 98 121  -1  -1  -1  -1]  ret 404.1 71.6
+10 1 [ 61  63  74 101 110 110] | 0 [154 173  -1  -1  -1  -1]  ret 411.4 37.4
+11 1 [ -1  99 125 152 159 159] | 1 [ -1  -1  -1  -1 261 261]  ret 365.6 263.0
+12 1 [ -1  71  80 106 115 115] | 1 [ 93  98 119 158 164 164]  ret 406.5 363.9
+13 1 [ -1  96 129 160 166 166] | 0 [139 140 171  -1  -1  -1]  ret 361.6 36.0
+14 1 [ -1  94 110 139 145 145] | 1 [ -1 175  -1  -1 228 228]  ret 377.2 289.0
+15 1 [ -1  63  75  93 106 106] | 1 [178 209 304 314 341 341]  ret 414.4 212.6
+16 1 [-1 57 73 93 99 99] | 0 [140  -1  -1  -1  -1  -1]  ret 418.8 15.1
+17 1 [ -1  99 139 159 172 172] | 1 [140 148 215 249 260 260]  ret 357.0 282.9
+18 1 [ -1  82 101 129 138 138] | 0 [309  -1  -1  -1  -1  -1]  ret 386.5 18.8
+19 0 [166  -1  -1  -1  -1  -1] | 0 [139 147 172 199  -1  -1]  ret 16.2 26.1
+step0 max abs diff per field group:
+milk_to_eef_pos 0.0 step1 0.0018 step5 0.0215
+milk_to_eef_quat 0.0 step1 0.0012 step5 0.0158
+milk_pos 0.0 step1 0.0 step5 0.0
+milk_quat 0.0 step1 0.0 step5 0.0002
+joint_pos 0.0 step1 0.0026 step5 0.0251
+joint_pos_cos 0.0 step1 0.0018 step5 0.0183
+joint_pos_sin 0.0 step1 0.0026 step5 0.0246
+joint_vel 0.0 step1 0.0877 step5 0.1572
+joint_acc 0.0 step1 1.1464 step5 0.884
+eef_pos 0.0 step1 0.0012 step5 0.017
+eef_quat 0.0 step1 0.0012 step5 0.0164
+eef_quat_site 0.0 step1 0.0009 step5 0.0119
+gripper_qpos 0.0 step1 0.0008 step5 0.0136
+gripper_qvel 0.0 step1 0.0169 step5 0.0962
+
+```

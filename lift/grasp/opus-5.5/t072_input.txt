@@ -1,0 +1,12 @@
+OUTPUT of code run 71 of at most 150:
+```
+exact dff: array([ 0.        , -0.0463757 ,  0.        ,  0.02659387,  0.        ,
+        0.02197173,  0.        ,  0.        ])
+nonzero dW2 entries: [[1, 191], [3, 191], [5, 191]] values [-0.023188  0.013297  0.010986]
+db2: [ 0.       -0.023188  0.        0.013297  0.        0.010986  0.
+  0.      ]  == dff/2: True True
+other tensors identical: True
+train: a7 max change 0.00e+00; steps with arm change >0.005: 0.81; >0.02: 0.80; mean duz all +1.31 mm/step
+target: a7 max change 0.00e+00; steps with arm change >0.005: 0.81; >0.02: 0.80; mean duz all +1.29 mm/step
+
+```

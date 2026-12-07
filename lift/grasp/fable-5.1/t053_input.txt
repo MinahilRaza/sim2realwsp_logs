@@ -1,0 +1,12 @@
+OUTPUT of code run 52 of at most 150:
+```
+clip_obs: 10.0
+A+B                 : t_close mean 88.2 (n=99); pred contact off x -6.5+-9.3 y 3.7+-5.8 | train mean|da| 0.000, hold mean|da| 0.000, a7 flips 0.0000, hold a7 flips 0.0000
+shift x-4.5         : t_close mean 87.1 (n=99); pred contact off x -5.2+-9.2 y 4.5+-5.7 | train mean|da| 0.020, hold mean|da| 0.021, a7 flips 0.0140, hold a7 flips 0.0153
+shift x-4.5 y+2.4   : t_close mean 86.5 (n=99); pred contact off x -4.5+-9.3 y 4.6+-5.7 | train mean|da| 0.062, hold mean|da| 0.062, a7 flips 0.0347, hold a7 flips 0.0397
+shift x-6           : t_close mean 86.7 (n=99); pred contact off x -4.7+-9.3 y 4.6+-5.7 | train mean|da| 0.027, hold mean|da| 0.028, a7 flips 0.0207, hold a7 flips 0.0225
+data: t_close mean 88.6, contact offset x -4.2+-9.5, y 2.4+-6.3
+target t_close A+B: [94 88 83 85 78 90 88 90 95 87 82 96 89 90 83 83 91 93 82 92]
+target t_close shift: [94 88 82 84 77 89 88 90 93 83 80 96 88 89 83 81 87 92 82 92]
+
+```

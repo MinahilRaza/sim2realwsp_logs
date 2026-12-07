@@ -1,0 +1,14 @@
+OUTPUT of code run 38 of at most 150:
+```
+acc x0.5 train-plant         succ 0.33 grasp 0.95 lift 0.38 place 0.34 | t_grasp 79 dz_close 0.020 dxy_close 0.010
+acc x0.5 target-plant        succ 0.17 grasp 0.78 lift 0.34 place 0.20 | t_grasp 147 dz_close 0.082 dxy_close 0.015
+acc x1.9 train-plant         succ 0.34 grasp 0.58 lift 0.38 place 0.34 | t_grasp 94 dz_close 0.035 dxy_close 0.017
+acc x1.9 target-plant        succ 0.16 grasp 0.51 lift 0.24 place 0.16 | t_grasp 144 dz_close 0.077 dxy_close 0.014
+gain 1.3 train-plant         succ 0.47 grasp 0.90 lift 0.55 place 0.48 | t_grasp 78 dz_close 0.019 dxy_close 0.011
+gain 1.3 target-plant        succ 0.20 grasp 0.84 lift 0.30 place 0.20 | t_grasp 145 dz_close 0.079 dxy_close 0.015
+gain 1.6 train-plant         succ 0.47 grasp 0.92 lift 0.51 place 0.49 | t_grasp 81 dz_close 0.013 dxy_close 0.012
+gain 1.6 target-plant        succ 0.18 grasp 0.80 lift 0.24 place 0.20 | t_grasp 138 dz_close 0.080 dxy_close 0.015
+vel 1.15 train-plant         succ 0.49 grasp 0.95 lift 0.58 place 0.49 | t_grasp 81 dz_close 0.012 dxy_close 0.014
+vel 1.15 target-plant        succ 0.18 grasp 0.90 lift 0.28 place 0.20 | t_grasp 138 dz_close 0.077 dxy_close 0.013
+
+```

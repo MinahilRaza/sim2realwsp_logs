@@ -1,0 +1,33 @@
+OUTPUT of code run 4 of at most 150:
+```
+[[ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]
+ [ 0.      0.     -0.0255]]
+mean [ 0.      0.     -0.0255] std [0. 0. 0.]
+train 0 lag1 err max 0.0018 nolag err max 0.3339
+train 1 lag1 err max 0.0036 nolag err max 0.0047
+train 5 lag1 err max 0.0097 nolag err max 0.0001
+train 50 lag1 err max 0.004 nolag err max 0.001
+target 0 lag1 err max 0.0019 nolag err max 0.3343
+target 1 lag1 err max 0.0037 nolag err max 0.0028
+target 5 lag1 err max 0.0098 nolag err max 0.0001
+target 50 lag1 err max 0.0045 nolag err max 0.0001
+
+```

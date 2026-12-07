@@ -1,0 +1,33 @@
+OUTPUT of code run 88 of at most 150:
+```
+phase names ['reach0', 'reach1', 'grasp0', 'grasp1', 'lift', 'success']
+seed yaw  succ | first step reach0 reach1 grasp0 grasp1 lift success | predictor(orig) r0 clean/t/sd  r1 clean/t/sd | train same seed: grasp0 grasp1 success
+  0  +34.5 0 |   12   -1   -1   -1   -1   -1 | r0 1 t 19 sd  +8.0  r1 0 t  8 sd  +1.5 | train   47   36  117 succ 1
+  1  +34.5 0 |   56   -1   -1   47   45   -1 | r0 0 t 14 sd  -7.6  r1 1 t 10 sd +10.1 | train   70   37  136 succ 1
+  2  +24.2 1 |   67   -1   80   31  165  275 | r0 0 t 12 sd -13.4  r1 1 t 17 sd +17.4 | train   34   42   91 succ 1
+  3  -42.4 0 |   -1   20   -1   -1   -1   -1 | r0 0 t 15 sd -11.6  r1 1 t 23 sd  +8.9 | train   41   43   71 succ 1
+  4  +49.8 0 |  210   -1   -1  269   -1   -1 | r0 0 t 14 sd -41.5  r1 1 t 18 sd  +4.9 | train   69   46  135 succ 1
+  5  -49.7 0 |   20   15   -1   31  409   -1 | r0 0 t 20 sd  -3.6  r1 1 t 22 sd  +7.2 | train  110   40  141 succ 1
+  6  +36.0 1 |   24   -1   49   27   69  149 | r0 1 t 19 sd  +4.4  r1 0 t 12 sd  +3.5 | train   51   40  128 succ 1
+  7  -16.6 0 |   12   -1   -1   -1   -1   -1 | r0 0 t 12 sd  -7.8  r1 0 t 12 sd  -6.6 | train   49   50   70 succ 1
+  8   -6.1 0 |   -1   25   -1   32   -1   -1 | r0 0 t  6 sd  -9.5  r1 1 t 18 sd +22.1 | train   33   50   77 succ 1
+  9  -27.9 0 |   -1   -1   -1   -1   -1   -1 | r0 0 t 15 sd  -4.0  r1 0 t 16 sd  +0.8 | train   40   41   71 succ 1
+ 10  -32.0 0 |   -1   22   -1   -1   -1   -1 | r0 0 t 17 sd  -4.2  r1 0 t 26 sd  +0.6 | train   41   41   70 succ 1
+ 11   -4.8 0 |   -1   42   31   45   54  135 | r0 1 t 20 sd  +8.5  r1 0 t  5 sd  -3.3 | train   34   41   82 succ 0
+ 13  -59.8 1 |   17   21   47   46   51   77 | r0 0 t 19 sd  -2.4  r1 0 t 29 sd  -1.1 | train   45   52   73 succ 1
+ 17   -1.3 1 |   -1   -1   28   27   38  103 | r0 1 t 13 sd  +9.5  r1 1 t 12 sd  +8.4 | train   32   47   82 succ 1
+ 19  -42.9 1 |   17   16   51   30   59   82 | r0 1 t 20 sd  +6.5  r1 0 t 21 sd  +2.1 | train   43   47   74 succ 1
+ 21  +17.5 1 |   65  265   80   32  255  431 | r0 0 t 12 sd  -9.2  r1 1 t 16 sd +27.1 | train   33   40   88 succ 1
+ 22  +23.9 1 |    2   -1  374   48   87  165 | r0 0 t  7 sd  +0.4  r1 1 t 12 sd  +5.4 | train   55   34  132 succ 1
+ 26  +22.0 1 |   23   -1  378   31   60  142 | r0 0 t 17 sd  -2.7  r1 1 t 10 sd +15.7 | train   58   33  154 succ 1
+ 30  +47.5 1 |   87   -1  148  151  172  269 | r0 0 t 24 sd  -3.5  r1 0 t 11 sd  -4.5 | train   52   40  124 succ 0
+ 36   +5.9 1 |   -1   23   27   32   42   86 | r0 1 t 13 sd +13.2  r1 1 t 16 sd +26.0 | train   36   40   84 succ 0
+TRAIN real outcomes by yaw bin:
+  [-61,-40) n=18 success 1.00 | grasp0 ever 1.00 med 44 | grasp1 ever 0.94 med 44 | return med 448
+  [-40,-20) n=16 success 0.94 | grasp0 ever 0.94 med 40 | grasp1 ever 1.00 med 41 | return med 450
+  [-20,+0) n=18 success 0.83 | grasp0 ever 0.94 med 35 | grasp1 ever 0.94 med 47 | return med 445
+  [+0,+20) n=14 success 0.71 | grasp0 ever 1.00 med 33 | grasp1 ever 1.00 med 37 | return med 443
+  [+20,+40) n=18 success 0.83 | grasp0 ever 0.94 med 52 | grasp1 ever 0.94 med 37 | return med 425
+  [+40,+61) n=16 success 0.75 | grasp0 ever 0.88 med 57 | grasp1 ever 0.94 med 42 | return med 411
+
+```

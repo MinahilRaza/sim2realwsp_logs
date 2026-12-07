@@ -1,0 +1,27 @@
+OUTPUT of code run 71 of at most 150:
+```
+E1: carton y at open cmd p1/p5/p10/median [-0.04   0.009  0.027  0.08 ] lead median 0 p90 0
+R235 -0.7: carton y at open cmd p1/p5/p10/median [-0.039 -0.007  0.006  0.052] lead median 2 p90 7
+R235 -1.0: carton y at open cmd p1/p5/p10/median [-0.039 -0.013  0.001  0.04 ] lead median 3 p90 8
+R235 -1.3: carton y at open cmd p1/p5/p10/median [-0.039 -0.018 -0.     0.038] lead median 3 p90 9
+R76 -1.0: carton y at open cmd p1/p5/p10/median [-0.088 -0.072 -0.065 -0.001] lead median 9 p90 12
+per-episode finger-axis (gripper y) corrected drift t0->+14 cm: orig vs E1
+ s 0 succ0 orig [-2.1 -4.6 -1.3] E1 [-2.  -0.2 -0.5]
+ s 1 succ1 orig [-0.1 -0.5  0.7] E1 [1.4 2.2 0.4]
+ s 2 succ1 orig [ 2.1 -5.3 -2.8] E1 [ 2.2 -3.8 -2.7]
+ s 3 succ0 orig [2.4 1.2 2.3] E1 [1.6 4.  1.8]
+ s 4 succ0 orig [-1.8  1.8  3.5] E1 [-1.4  4.3  3.8]
+ s 5 succ1 orig [-1.5  0.5  3. ] E1 [-1.1  5.3  3.2]
+ s 7 succ1 orig [-1.6 -2.3 -0. ] E1 [-2.4  1.5  0.6]
+ s 8 succ1 orig [-0.3 -5.5 -1.5] E1 [-0.2 -3.  -0.9]
+ s 9 succ0 orig [ 0.1 -5.5 -3.1] E1 [-0.2 -0.2 -2.4]
+ s10 succ0 orig [ 1.2 -4.5 -3. ] E1 [ 0.7  1.8 -2.3]
+ s11 succ1 orig [-3.1  2.2  2.9] E1 [-3.2  4.8  2.4]
+ s12 succ1 orig [-2.7  0.4  3.5] E1 [-3.7  5.1  3.7]
+ s13 succ1 orig [-0.3 -0.1  0.6] E1 [-0.7  2.4 -0. ]
+ s17 succ0 orig [2.7 2.  1.9] E1 [2.7 6.9 1.3]
+ s18 succ0 orig [-1.5 -4.2 -1.5] E1 [-2.2 -0.7 -0.9]
+ s21 succ0 orig [-1.7  0.6  3. ] E1 [-2.3  3.   3.4]
+ s22 succ0 orig [-1.7 -0.   3.7] E1 [-2.8  5.   4. ]
+
+```

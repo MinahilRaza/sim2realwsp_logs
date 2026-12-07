@@ -1,0 +1,14 @@
+OUTPUT of code run 4 of at most 150:
+```
+ep0 first obs diff(>1e-6) at t=19; d=0.115 h=-0.010 hinge=-0.001 grip=0.002
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-4>", line 7, in <module>
+    print('   top diffs:', [(fnames[i], float('%.2e'%dd[i])) for i in top])
+                             ^^^^^^
+NameError: name 'fnames' is not defined. Did you mean: 'names'?
+
+```

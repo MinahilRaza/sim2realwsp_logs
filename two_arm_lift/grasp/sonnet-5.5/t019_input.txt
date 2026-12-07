@@ -1,0 +1,10 @@
+OUTPUT of code run 18 of at most 150:
+```
+train robot 0 close per-finger m/step (p50,p75,p90) (array([0.   , 0.003, 0.003]), 1128)  open (array([0.004, 0.004, 0.004]), 309)
+train robot 1 close per-finger m/step (p50,p75,p90) (array([0.   , 0.003, 0.004]), 1287)  open (array([0.004, 0.004, 0.004]), 401)
+target robot 0 close per-finger m/step (p50,p75,p90) (array([0.002, 0.002, 0.002]), 265)  open (array([0.002, 0.002, 0.002]), 361)
+target robot 1 close per-finger m/step (p50,p75,p90) (array([0.003, 0.003, 0.004]), 139)  open (array([0.004, 0.004, 0.004]), 126)
+peak closing vel robot0 train [-0.078 -0.068 -0.065] target [-0.065 -0.051 -0.037]
+peak closing vel robot1 train [-0.086 -0.074 -0.065] target [-0.082 -0.073 -0.067]
+
+```

@@ -1,0 +1,15 @@
+OUTPUT of code run 10 of at most 150:
+```
+3 11 mean|dobs-dtrue| 0.0087 mean|dcorr-dtrue| 0.0087 dtrue range 0.135 0.24
+4 10 mean|dobs-dtrue| 0.012 mean|dcorr-dtrue| 0.0107 dtrue range 0.137 0.256
+6 14 mean|dobs-dtrue| 0.0077 mean|dcorr-dtrue| 0.0095 dtrue range 0.122 0.261
+7 22 mean|dobs-dtrue| 0.023 mean|dcorr-dtrue| 0.0205 dtrue range 0.143 0.405
+9 12 mean|dobs-dtrue| 0.0113 mean|dcorr-dtrue| 0.0114 dtrue range 0.138 0.289
+10 19 mean|dobs-dtrue| 0.0197 mean|dcorr-dtrue| 0.0163 dtrue range 0.157 0.367
+11 17 mean|dobs-dtrue| 0.0106 mean|dcorr-dtrue| 0.0144 dtrue range 0.112 0.3
+12 19 mean|dobs-dtrue| 0.0236 mean|dcorr-dtrue| 0.0235 dtrue range 0.139 0.376
+train 0 19 0.0147
+train 2 10 0.0087
+train 3 8 0.01
+
+```

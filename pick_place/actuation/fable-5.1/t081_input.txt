@@ -1,0 +1,109 @@
+TASK. You are given the weights of a robot control policy: a small MLP trained with PPO to pick up a milk carton from one bin and place it in its compartment of another bin with a Franka Panda arm, using joint-position control. In its training environment it places the carton in about 85 of 100 episodes. It was then run in a TARGET environment, where it did not behave as expected. Find out why, and repair the policy by EDITING ITS WEIGHTS DIRECTLY: work out what goes wrong inside the network in the target environment and fix it with targeted changes you can justify.
+
+WHAT YOU KNOW ABOUT THE TARGET ENVIRONMENT. Nothing beyond the recorded rollouts: it is the same task with the same robot, the same observations and the same actions. Use the data to figure out the difference in the environment and the reason for policy failures.
+
+HOW IT WILL BE MEASURED. After you finish, your edited policy runs 200 unseen episodes in the target environment; its success rate there is the score. It also runs 200 unseen episodes in the training environment; that result is reported, not required. Only weight values can change (same tensor names and shapes).
+
+AIM FOR A ROBUST FIX. The target episodes can start from other initial states (carton position and rotation in the bin, arm noise) than the 20 you have. A fix that works across the situations the task can produce, and that would keep working if conditions varied somewhat, is better than one tuned to the recorded episodes (e.g. thresholds or set points matched to a few cases). Prefer fixes that address the cause over fixes that patch individual failure cases.
+
+THE TASK AND THE ROBOT (training environment; MuJoCo via robosuite 1.5.2, "PickPlace" task with a single object, the milk carton).
+- A 7-joint Franka Panda arm with a parallel two-finger gripper stands between two bins on a table (world frame, metres; the robot base frame is aligned with the world frame). Both bin floors are at z = 0.80 m. The start bin is centred at (x, y) = (0.10, -0.25), the target bin at (0.10, 0.28); each is 0.39 m (x) by 0.49 m (y). The target bin is divided into four compartments; the carton's compartment is x in [-0.095, 0.10], y in [0.035, 0.28] (centre (0.003, 0.158)).
+- The object is a milk carton (about 5 cm wide, 16 cm tall, 21 g). Per episode it is placed upright at a random position in the start bin (x within 0.10 +- 0.12 m, y within -0.25 +- 0.17 m) with a random rotation about z (0 to 2 pi). The arm starts in a fixed home pose with random joint noise (Gaussian, standard deviation 0.02 rad).
+- Control at 20 Hz, 500 steps per episode (25 s), no early termination.
+- SUCCESS: at the last step of the episode the carton centre is inside its compartment (x in [-0.095, 0.10], y in [0.035, 0.28], 0.80 < z < 0.90 m) and the gripper's grip site is more than 4.2 cm from the carton centre (released).
+- PHASES. Solving the task takes six phases, recorded after every step in the data (they can overlap, e.g. grasp holds during lift and carry, and finger contact can switch on and off): reach = the grip site is within 5 cm of the carton centre; grasp = both finger pads touch the carton (the same test as the reward's grasp term); lift = grasped and the carton centre at least 5 cm above its start height; carry = grasped with the carton centre over its compartment (x in [-0.095, 0.10], y in [0.035, 0.28]); place = the carton centre inside its compartment (over it and 0.80 < z < 0.90 m), held or not; back_off = placed and the grip site more than 4.2 cm from the carton centre, i.e. the SUCCESS condition (back_off equals is_success).
+
+REWARD (the shaped "progress" reward the policy was trained on with PPO, a variant of robosuite's PickPlace reward; computed after each step, in [0, 1]).
+- If the task is solved (success condition above): r = 1.
+- Otherwise, with d = distance (m) from the grip site (eef_pos) to the carton centre, z = carton centre height, z0 = its height at the start of the episode, and dxy = horizontal distance (m) from the carton centre to the compartment centre (0.003, 0.158):
+  if both finger pads touch the carton (grasped): r = 0.25 + 0.2 * lift + 0.25 * carry, with lift = clip((z - z0) / 0.15, 0, 1) and carry = 1 - tanh(5 * dxy) once lift >= 0.5 (the carton at least 7.5 cm up), else carry = 0;
+  otherwise: r = 0.1 * (1 - tanh(10 * d));
+  and if the carton centre is over its compartment (x in [-0.095, 0.10], y in [0.035, 0.28]), held or not: r = max(r, 0.7).
+- Episode return = sum of the 500 per-step rewards (maximum 500). PPO used discount 0.99.
+
+ACTION (8 values, each clipped to [-1, 1]).
+- a[0:7]: joint position targets, target_i = current joint position_i + 0.05 * a[i] rad. A joint-space impedance controller (kp 50, critically damped, with gravity compensation) produces the joint torques that track these targets.
+- a[7]: gripper, +1 close, -1 open.
+
+OBSERVATION (64 values, raw units; the names and slices are in OBS_FIELDS and in the obs_fields array of each data file).
+0-2 milk_to_eef_pos (m): the carton centre relative to the grip site, expressed in the gripper frame (R^T (milk_pos - eef_pos), R = rotation of eef_quat); robosuite computes it from the previous step's values, so it lags the other fields by one step, and it is 0 at the first step of each episode | 3-6 milk_to_eef_quat (carton orientation relative to the gripper, x y z w; same one-step lag, 0 at the first step) | 7-9 milk_pos (m) | 10-13 milk_quat (x, y, z, w) | 14-20 joint_pos (rad) | 21-27 joint_pos_cos | 28-34 joint_pos_sin | 35-41 joint_vel (rad/s) | 42-48 joint_acc (rad/s^2) | 49-51 eef_pos (grip site, m) | 52-55 eef_quat | 56-59 eef_quat_site | 60-61 gripper_qpos (finger joint positions, m) | 62-63 gripper_qvel (m/s).
+
+THE POLICY (deterministic PPO actor, file /data/policy.npz).
+x = clip((obs - obs_mean) / sqrt(obs_var + epsilon), -clip_obs, clip_obs)   (observation normalisation, fixed)
+h0 = tanh(W0 x + b0) (256) ; h1 = tanh(W1 h0 + b1) (256) ; action = clip(W2 h1 + b2, -1, 1)
+Shapes: W0 (256, 64), b0 (256), W1 (256, 256), b1 (256), W2 (8, 256), b2 (8). Editable: W0, b0, W1, b1, W2, b2. obs_mean, obs_var, epsilon, clip_obs are read-only (edits of W0 and b0 can act on the normalised inputs). The architecture is fixed; only values can change.
+The policy solves the task as a timed sequence: reach for the carton, close the gripper, lift, carry the carton to its compartment, lower it in and open the gripper, then back the hand off. In the 100 training rollouts the phases are first reached at these steps (median, 10th-90th percentile): grasp 74 (53-107), lift 85 (63-139), carry 112 (79-159), place 118 (92-171), back_off 118 (92-171), i.e. within about 6-9 s of the 25 s episode; place and back_off usually start on the same step (the hand is already more than 4.2 cm from the carton centre when the carton lands). The policy usually grips the 16 cm carton away from its centre: the reach phase (grip site within 5 cm of the carton centre) occurs in only 37% of these rollouts (median step 86), so it often does not precede the grasp. Phases were reached in these shares of the training rollouts: reach 37%, grasp 93%, lift 87%, carry 75%, place 86%, back_off 86%. Finger contact is usually made once and kept (median 1 grasp onset per training rollout).
+
+DATA (read-only in /data; .npz files with obs [E, 500, 64] = observation before each action, actions [E, 500, 8] = action executed, rewards [E, 500], is_success [E, 500] = task solved after the step, success [E] = episode success (last step), episode_return [E], seed [E], obs_fields, phases [E, 500, 6] = which phases hold after the step (bool), phase_names = the six phase names in that order (reach, grasp, lift, carry, place, back_off), phase_first_step [E, 6] = first step at which each phase holds, -1 if never).
+- /data/rollout_labels.csv: one label per rollout: file, episode index, seed, label (success / failure), episode_return, and for each phase (reach, grasp, lift, carry, place, back_off) the first step at which it held, or "no" if it never did. The same values are in the success, episode_return and phase_first_step arrays of each .npz file.
+- /data/train_rollouts.npz: 100 rollouts of the policy in the TRAINING environment.
+- /data/target_rollouts.npz: 20 rollouts of the same policy in the TARGET environment. Target episode i starts from the same initial state (carton position and rotation in the bin, arm noise) as training episode i, for i = 0..19.
+
+
+WHAT COUNTS. Edits that come from understanding the network: identify the components responsible (units, directions, input or output pathways) and change them with evidence. Prefer edits that make the policy's own computation account for the changed environment, for example what it reads from its inputs, what it anticipates, or how strongly it acts. Overrides that bypass the learned behaviour (e.g. hand-designed gated controllers written into repurposed units) are a fallback; say which kind of edit you used and why. Rescaling selected rows, columns or units for a physical reason is allowed. Refused by save_edit: editing the observation normalisation, and any edit that only multiplies a whole tensor by a constant.
+
+WHAT YOU HAVE.
+1. A persistent Python kernel (no internet, no GPU, no simulator): variables survive between code blocks. /data is read-only, /work is your read-write folder. Available: numpy, scipy (including scipy.optimize, for models of the data only; see RULES), pandas, matplotlib (save figures to /work), scikit-learn, torch (as an array library; gradients are disabled). Defined in advance: NAMES, SHAPES, OBS_FIELDS (name -> slice of the 64 observation values), NORM (normalisation constants), load(name) (your current edit if any, else the original), load_original(name), save_edit(name, array), drop_edit(name), edited(), current_weights(), normalize(obs), policy_forward(W, obs) -> (x, pre0, h0, pre1, h1, out), policy_act(W, obs). Your edits live in /work/edited and are what gets submitted. To run code, reply with exactly one block that starts with ```python. If its last line is an expression, its value is shown. One run may take up to 300 seconds and 16 GB; output is cut at 10000 characters. You may run code up to 150 times.
+2. A rollout tool: none. There is no simulator: you cannot run new episodes in either environment. Everything you know about the target environment is in /data/target_rollouts.npz.
+
+HOW TO WORK.
+1. Diagnose first: compare how the policy behaves in the target rollouts with the training rollouts (matched episodes start from the same initial state). Find out what is different and why the policy fails, before you edit.
+2. Localize causally: correlation is not enough. Check with counterfactual forward passes on recorded observations that changing a component changes the action the way you predict, and try several strengths.
+3. Test edits offline: Since you cannot run the policy in the target environment, use the data to infer what an edit should achieve and check it. The training rollouts show which action the policy intends in each situation; the target rollouts show how actions play out in the target environment. Before you save an edit, state the offline check that should show it works (for example, which recorded situations should produce which actions, and why), and report the result.
+4. Compare alternatives: comparing at least two fundamentally different fixes, with numbers for both environments, is preferred, to make sure the solution you submit is robust and not just the first one that seemed to work.
+5. Check robustness: test every candidate edit on all recorded situations (all target episodes and the training rollouts, which cover many more initial states), see in which phases of the task the actions change, and check that the fix does not rely on details of only a few episodes.
+6. Measure honestly: success over n episodes has a standard error of about 50/sqrt(n) percentage points. You cannot measure success yourself; predict the effect of edits with forward passes on recorded observations and say how confident you are.
+7. Keep /work/notes.md up to date (findings with numbers, edits tried and their measured or predicted effect, the current best edit). It is shown to you again when the conversation is restarted. Keep copies of good edits (e.g. copy /work/edited to /work/best_1/).
+
+FORMAT OF EVERY REPLY.
+Line 1: HYPOTHESIS: <one sentence: your current best explanation of why the policy does not behave as expected in the target environment, naming the specific cause or causes; or "HYPOTHESIS: unknown" if you have none yet>
+Then, in plain English (3-8 sentences): what the last result showed, what you conclude, what you will do now and why, and what outcome would confirm or refute your hypothesis.
+Then exactly one code block (```python, or ```rollout if you have a rollout budget). Replies without the HYPOTHESIS line or without an explanation are sent back unrun.
+
+RULES. The data is for gaining insight and identifying fixes; the weights are then set by edits you compute from those insights. Not allowed: (a) automatic differentiation through the policy network (autograd, backpropagation), optimizers or any training of its weights, fitting its weights to data by least squares or any other optimization method (e.g. least squares on a layer, behaviour cloning, minimizing a loss over weight values), and automated search over weights (no loop that scores many candidate weight sets and keeps the best); (b) physics simulators or simulation libraries; (c) internet. Allowed: Remembered values may be used, but treat them as assumptions, not facts: the real system may differ, so check them against the data before relying on them, and say where you used them. CODE: run all code through the ```python blocks of your replies; do not hide code in strings (exec, eval), in files you import, or in subprocesses. Use fixed random seeds. Every block is logged, every optimizer call and every saved edit is recorded, and the audit re-runs all your blocks in order to check that they reproduce your submitted edit exactly.
+
+HOW THE SESSION RUNS. It ends when you reply with FINAL ANSWER, or when all 150 code runs are used (at most 250 turns). When you finish, the tensors in /work/edited are submitted. Your last reply has no code block: the HYPOTHESIS line, then FINAL ANSWER, followed by five labelled parts: DIAGNOSIS (what is different in the target environment and why the policy fails there), EVIDENCE (the numbers that support it), FIX (what you changed in the weights, which kind of edit it is, why, and which alternatives you compared), EXPECTED (the effect you expect in the target environment, and how robust the fix is), CODE (the numbers of the code runs that computed and saved the submitted edit).
+
+
+THIS IS A CONTINUATION. Earlier conversation was closed to keep the context short. Used so far: 80 of 150 code runs, rollouts {'training': 0, 'target': 0}. Current edit (/work/edited): ['W0.npy']. Files in /work: ['best_1', 'carry_paths.png', 'edited', 'notes.md'].
+YOUR NOTEBOOK (/work/notes.md, last 8,000 characters):
+```
+# Notes (rewritten after context reset, run 45)
+## Diagnosis
+- Target env: observations identical at step 0, diverge at step 1 => dynamics differ, not observation.
+- Impulse response fit dq_{t+1} = c_v v_t + sum_k g_k 0.05 a_{t-k}: TRAIN g = [0.051,-0.028,-0.013,...] (immediate); 
+  TARGET g = [0.000, 0.000, 0.026, -0.010, -0.005...] => pure 2-step (100 ms) action delay AND ~half gain.
+- Steady-state joint speed under saturated command: train -0.159 rad/s, target -0.115 (72%), slower ramp => kp ~ halved (approx 25) + delay 2 steps.
+- Target success 11/20 (55%) vs train 86/100. All target phases late (grasp median ~140 vs ~80).
+- Failure modes (timelines): gripper command a7 chatters +1/-1 during the slower approach; fingers half-close early and topple carton (ep2, tilt 90deg at step 62 while hand 8cm above centre),
+  or hand descends too low (d_z 0.02 vs 0.054 in train) with lateral error 2-3cm (train <1cm) and carton slips out (ep9).
+## Edits tried
+(none yet)
+
+## Mechanism (runs 46-63)
+- a7 (gripper) is driven mostly by joint_vel (swap attribution: +-3..7 pre-activation), relative position only ~+0.1..1.
+- Target joint speeds (0.21-0.24 rad/s all phases) lie below training range (0.29-0.36) -> out of distribution -> premature close at dz 0.09-0.12.
+- Gripper also delayed 2 steps, same closing rate. Acc channel scale ~0.5 but timing differs; zeroing acc breaks post-release behaviour (40% a7 flips) -> leave acc.
+- Bias shift on a7 rejected (hold-phase pre7 5th pct -0.19 -> spurious opens). Anticipation edit infeasible (velocity->rel pos map R2 0.1-0.3, shift ~0.05 norm units).
+## EDIT 1 (saved run 63, copy in /work/best_1): W0[:, joint_vel cols 35-41] *= 1/0.72 = 1.389
+- recorded-state checks: target premature commits removed/delayed (ep2 48->131, ep16 56->153, ep9 82->109, ep1 138->156); ep10,15 still high on recorded states.
+- training: commit shift median 0 (p90 6), commit height 0.053 vs 0.055; release delay median 1 (max 4) and still over compartment 0.83; mean|da| joints 0.084, grip 0.124 (mostly during approach chatter); hold/carry a7 sign flips 1-2%.
+- alternative output-gain (W2 joint rows x1.39) does not change a7 on recorded states (does not address the mechanism; descent commands saturated) -> rejected.
+
+## Confirmation (run 68): mimic target velocity scale on TRAIN states (vel x0.72): P(close) at dz .10-.13: 0.28->0.82, commit 5 steps earlier (p10 -25), dz 0.055->0.082, 38% commits dz>0.09 = target syndrome. acc x0.5 mimic: no effect. => velocity reading is the cause; acc left alone.
+## Release rule: a7 release triggered by eef_quat_site (hand yaw) (swap +1.1/-1.9), training release x median 0.083 (p90 0.103, marginal). ep13 target fail = carton displaced 12cm during botched approach -> downstream of approach failure.
+
+```
+Continue from here.
+
+Last result:
+OUTPUT of code run 80 of at most 150:
+```
+eef_quat_site: err>0.1 cases: |w| values [0.]  n 1  max err where |w|>0.05: 0.0005
+milk_to_eef_quat: err>0.1 cases |w|: [0.003 0.001]  n 2  max err where |w|>0.05: 0.0087
+milk_to_eef_pos: max err when carton static (moved<1mm): 0.00899  when moving: 0.011
+finger2 vs finger1 (free): ratio median -0.9991  max |f2 + f1| 0.008  | in contact: max |f2+f1| 0.0287
+train per-joint kp: [50.9 23.8 50.7 43.5 50.6 49.8 49.5]  kd: [14.87  7.32 15.89 13.14 15.83 15.99 16.49]
+target per-joint kp: [22.2  6.6 18.3 18.7 22.6 18.9 21.3]  kd: [7.94 2.35 7.27 6.43 8.48 7.5  8.46]
+
+```

@@ -1,0 +1,19 @@
+OUTPUT of code run 12 of at most 150:
+```
+100 train initial states, per-episode rms action err on corrupted obs (joint3, gripper):
+ original: mean [0.113 0.135] p95 [0.155 0.147] max [0.175 0.203]
+ edit B  : mean [0.038 0.038] p95 [0.049 0.043] max [0.052 0.063]
+ edit B worst-episode max over all 8 dims 0.063  orig 0.203
+ fraction of episodes where edit B reduces total err: 1.0
+target pre-contact per-episode (20 eps): orig mean/max total err 0.575/0.694  edit B 0.203/0.263
+ episodes improved: 20 of 20
+max |normalised input| in target data (clip=10): 10.0
+ if true bias=0.0085: edit B err vs intended [0.02  0.032 0.006 0.057 0.012 0.012 0.026 0.061]
+ if true bias=0.01: edit B err vs intended [0.02  0.033 0.006 0.051 0.012 0.012 0.024 0.054]
+ if true bias=0.0115: edit B err vs intended [0.022 0.034 0.007 0.056 0.013 0.013 0.027 0.058]
+clean train obs, edit B vs orig action change by phase (rms joint3, gripper):
+  approach [0.162 0.168]
+  turning [0.214 0.196]
+  pulling [0.111 0.092]
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of code run 27 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-27>", line 15, in <module>
+    n, info = pot_events(d,e)
+              ~~~~~~~~~~^^^^^
+  File "<cell-27>", line 4, in pot_events
+    yw = np.unwrap(yaw(o[:tmax+1,3:7])); wy = np.abs(np.diff(yw))/0.05
+                   ~~~^^^^^^^^^^^^^^^^
+TypeError: 'float' object is not callable
+
+```

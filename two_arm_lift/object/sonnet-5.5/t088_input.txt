@@ -1,0 +1,22 @@
+OUTPUT of code run 87 of at most 150:
+```
+Jz {0: array([ 0.908, -2.647, -1.005, -0.354, -0.251, -2.324,  0.401]), 1: array([ 0.241, -3.1  ,  0.105,  0.087,  1.77 , -3.13 , -1.324])}
+DQV up+out {0: array([ 0.002, -0.096,  0.003, -0.069,  0.   ,  0.   ,  0.   ]), 1: array([ 0.009, -0.129,  0.009, -0.074,  0.   ,  0.   ,  0.   ])}
+none z     amp 0.5: r0 t@x 24.2 rad@x -0.040 Pst 0.24 hov 0.05 | rad20 -0.054 z20 +0.034 rad40 -0.018 z40 +0.012 || r1 t@x 25.8 rad@x -0.054 Pst 0.30 hov 0.05 | rad20 -0.065 z20 +0.040 rad40 -0.026 z40 +0.005
+/opt/python/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+none z     amp 1.0: r0 t@x 25.0 rad@x -0.037 Pst 0.17 hov 0.95 | rad20 -0.065 z20 +0.060 rad40 -0.045 z40 +0.061 || r1 t@x  nan rad@x +nan Pst nan hov 1.00 | rad20 -0.081 z20 +0.072 rad40 -0.063 z40 +0.076
+none z     amp 2.0: r0 t@x  nan rad@x +nan Pst nan hov 1.00 | rad20 -0.076 z20 +0.108 rad40 -0.047 z40 +0.150 || r1 t@x  nan rad@x +nan Pst nan hov 1.00 | rad20 -0.098 z20 +0.130 rad40 -0.080 z40 +0.190
+none upout amp 0.5: r0 t@x 22.5 rad@x -0.039 Pst 0.20 hov 0.10 | rad20 -0.042 z20 +0.031 rad40 -0.010 z40 +0.016 || r1 t@x 22.8 rad@x -0.045 Pst 0.22 hov 0.00 | rad20 -0.051 z20 +0.031 rad40 -0.003 z40 -0.006
+none upout amp 1.0: r0 t@x  9.0 rad@x -0.038 Pst 0.15 hov 0.90 | rad20 -0.044 z20 +0.054 rad40 -0.021 z40 +0.062 || r1 t@x 31.3 rad@x -0.048 Pst 0.22 hov 0.55 | rad20 -0.053 z20 +0.052 rad40 -0.016 z40 +0.040
+none upout amp 2.0: r0 t@x  nan rad@x +nan Pst nan hov 1.00 | rad20 -0.048 z20 +0.095 rad40 -0.017 z40 +0.143 || r1 t@x  nan rad@x +nan Pst nan hov 1.00 | rad20 -0.052 z20 +0.090 rad40 -0.011 z40 +0.112
+dxy  z     amp 0.5: r0 t@x 22.9 rad@x -0.041 Pst 0.23 hov 0.00 | rad20 -0.054 z20 +0.034 rad40 -0.015 z40 +0.007 || r1 t@x 25.9 rad@x -0.051 Pst 0.29 hov 0.00 | rad20 -0.065 z20 +0.040 rad40 -0.024 z40 +0.001
+dxy  z     amp 1.0: r0 t@x 29.0 rad@x -0.007 Pst 0.08 hov 0.80 | rad20 -0.065 z20 +0.059 rad40 -0.042 z40 +0.053 || r1 t@x 56.0 rad@x -0.001 Pst 0.04 hov 0.95 | rad20 -0.081 z20 +0.072 rad40 -0.061 z40 +0.073
+dxy  z     amp 2.0: r0 t@x  8.0 rad@x -0.028 Pst 0.07 hov 0.95 | rad20 -0.076 z20 +0.104 rad40 -0.048 z40 +0.144 || r1 t@x  nan rad@x +nan Pst nan hov 1.00 | rad20 -0.098 z20 +0.130 rad40 -0.080 z40 +0.188
+dxy  upout amp 0.5: r0 t@x 21.4 rad@x -0.034 Pst 0.19 hov 0.00 | rad20 -0.042 z20 +0.030 rad40 -0.007 z40 +0.008 || r1 t@x 21.0 rad@x -0.048 Pst 0.22 hov 0.00 | rad20 -0.051 z20 +0.031 rad40 -0.006 z40 -0.012
+dxy  upout amp 1.0: r0 t@x 36.9 rad@x -0.018 Pst 0.08 hov 0.45 | rad20 -0.044 z20 +0.052 rad40 -0.018 z40 +0.044 || r1 t@x 34.8 rad@x -0.025 Pst 0.14 hov 0.20 | rad20 -0.053 z20 +0.052 rad40 -0.018 z40 +0.029
+dxy  upout amp 2.0: r0 t@x  7.0 rad@x -0.029 Pst 0.07 hov 0.95 | rad20 -0.049 z20 +0.090 rad40 -0.022 z40 +0.115 || r1 t@x 46.0 rad@x +0.018 Pst 0.04 hov 0.80 | rad20 -0.052 z20 +0.088 rad40 -0.016 z40 +0.093
+
+```

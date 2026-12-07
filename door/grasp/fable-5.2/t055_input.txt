@@ -1,0 +1,12 @@
+OUTPUT of code run 54 of at most 150:
+```
+h_local with slice(52, 56, None) [ 0.032  0.034 -0.007]
+h_local with slice(56, 60, None) [-0.034  0.032 -0.007]
+cached HLg[9,100] [ 0.032  0.034 -0.007]
+slice(52, 56, None) max abs diff to cached HLg: 0.0
+slice(56, 60, None) max abs diff to cached HLg: 0.3374017
+using quaternion slice slice(52, 56, None)
+displace check: before [ 0.032  0.034 -0.007] after [ 0.052  0.024 -0.002]
+8-step windows: mean |actual dhl| 52.4 mm, mean |pred - actual| 6.7 mm
+
+```

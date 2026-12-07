@@ -1,0 +1,29 @@
+OUTPUT of code run 47 of at most 150:
+```
+target n carry eps 19 | gain per cm mean 0.058 [0.039-0.068] | rise mm E1 11.5 [9.9-14.7]  E2 16.5 [14.2-20.0]
+train n carry eps 95 | gain per cm mean 0.061 [0.029-0.071] | rise mm E1 11.3 [9.7-20.0]  E2 16.2 [14.2-20.0]
+  tg ep 0 gain/cm 0.057 rise E1 11.4mm E2 16.3mm final z 0.8469 -> E1 0.8584 E2 0.8633
+  tg ep 1 gain/cm 0.050 rise E1 12.4mm E2 17.5mm final z 0.8429 -> E1 0.8552 E2 0.8603
+  tg ep 2 gain/cm nan rise E1  nanmm E2  nanmm final z nan -> E1 nan E2 nan
+  tg ep 3 gain/cm 0.048 rise E1 13.3mm E2 19.0mm final z 0.8456 -> E1 0.8589 E2 0.8646
+  tg ep 4 gain/cm 0.052 rise E1 12.1mm E2 17.2mm final z 0.8524 -> E1 0.8646 E2 0.8697
+  tg ep 5 gain/cm 0.057 rise E1 11.7mm E2 16.7mm final z 0.8530 -> E1 0.8647 E2 0.8698
+  tg ep 6 gain/cm 0.061 rise E1 10.9mm E2 15.7mm final z 0.8497 -> E1 0.8606 E2 0.8654
+  tg ep 7 gain/cm 0.065 rise E1 10.4mm E2 15.1mm final z 0.8607 -> E1 0.8712 E2 0.8759
+  tg ep 8 gain/cm 0.057 rise E1 11.4mm E2 16.3mm final z 0.8455 -> E1 0.8569 E2 0.8618
+  tg ep 9 gain/cm 0.055 rise E1 11.8mm E2 16.9mm final z 0.8461 -> E1 0.8579 E2 0.8630
+  tg ep10 gain/cm 0.039 rise E1 14.7mm E2 20.0mm final z 0.8371 -> E1 0.8519 E2 0.8571
+  tg ep11 gain/cm 0.057 rise E1 12.0mm E2 17.4mm final z 0.8485 -> E1 0.8606 E2 0.8659
+  tg ep12 gain/cm 0.062 rise E1 10.9mm E2 15.8mm final z 0.8599 -> E1 0.8708 E2 0.8757
+  tg ep13 gain/cm 0.068 rise E1  9.9mm E2 14.4mm final z 0.8540 -> E1 0.8639 E2 0.8684
+  tg ep14 gain/cm 0.063 rise E1 10.5mm E2 15.2mm final z 0.8535 -> E1 0.8640 E2 0.8686
+  tg ep15 gain/cm 0.044 rise E1 14.0mm E2 19.8mm final z 0.8367 -> E1 0.8508 E2 0.8565
+  tg ep16 gain/cm 0.063 rise E1 10.5mm E2 15.1mm final z 0.8498 -> E1 0.8603 E2 0.8649
+  tg ep17 gain/cm 0.068 rise E1 10.1mm E2 14.7mm final z 0.8613 -> E1 0.8713 E2 0.8759
+  tg ep18 gain/cm 0.068 rise E1  9.9mm E2 14.2mm final z 0.8569 -> E1 0.8667 E2 0.8711
+  tg ep19 gain/cm 0.062 rise E1 10.8mm E2 15.6mm final z 0.8505 -> E1 0.8613 E2 0.8660
+orig train held-eps final z <0.84: 4/95, min 0.8204 | target: 2/19, min 0.8367
+E1 train held-eps final z <0.84: 2/95, min 0.8341 | target: 0/19, min 0.8508
+E2 train held-eps final z <0.84: 0/95, min 0.8402 | target: 0/19, min 0.8565
+
+```

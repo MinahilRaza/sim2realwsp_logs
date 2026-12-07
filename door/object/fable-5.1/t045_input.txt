@@ -1,0 +1,35 @@
+OUTPUT of code run 44 of at most 150:
+```
+TR handle angle at hinge>0.1: min 1.26 median 1.32 max 1.52 (n=94)
+TG handle angle at hinge>0.1: [(0, 1.52), (1, 1.35), (7, 1.26), (19, 1.29)]
+TR handle q in [0,0.05]: rel z mean -0.0274 std 0.0018 n=306
+TR handle q in [0.45,0.55]: rel z mean -0.0851 std 0.0033 n=149
+TR handle q in [0.85,0.95]: rel z mean -0.1228 std 0.0023 n=140
+TR handle q in [1.5,1.6]: rel z mean -0.1500 std 0.0001 n=6023
+TG handle q in [0,0.05]: rel z mean -0.0286 std 0.0017 n=557
+TG handle q in [0.45,0.55]: rel z mean -0.0854 std 0.0031 n=879
+TG handle q in [0.85,0.95]: rel z mean -0.1225 std 0.0020 n=471
+TG handle q in [1.5,1.6]: rel z mean -0.1500 std 0.0000 n=668
+ep0 TR: contact(d<.035) t=49 handle>0.02 t=64 delay=15 | ep0 TG: contact(d<.035) t=39 handle>0.02 t=43 delay=4 | 
+ep1 TR: contact(d<.035) t=46 handle>0.02 t=65 delay=19 | ep1 TG: contact(d<.035) t=46 handle>0.02 t=67 delay=21 | 
+ep2 TR: contact(d<.035) t=46 handle>0.02 t=47 delay=1 | ep2 TG: contact(d<.035) t=49 handle>0.02 t=52 delay=3 | 
+ep3 TR: contact(d<.035) t=44 handle>0.02 t=44 delay=0 | ep3 TG: contact(d<.035) t=43 handle>0.02 t=52 delay=9 | 
+ep4 TR: contact(d<.035) t=44 handle>0.02 t=54 delay=10 | ep4 TG: contact(d<.035) t=44 handle>0.02 t=59 delay=15 | 
+ep5 TR: contact(d<.035) t=45 handle>0.02 t=45 delay=0 | ep5 TG: contact(d<.035) t=45 handle>0.02 t=48 delay=3 | 
+ep6 TR: contact(d<.035) t=40 handle>0.02 t=43 delay=3 | ep6 TG: contact(d<.035) t=40 handle>0.02 t=48 delay=8 | 
+ep7 TR: contact(d<.035) t=40 handle>0.02 t=33 delay=-7 | ep7 TG: contact(d<.035) t=36 handle>0.02 t=47 delay=11 | 
+ep8 TR: contact(d<.035) t=44 handle>0.02 t=46 delay=2 | ep8 TG: contact(d<.035) t=40 handle>0.02 t=46 delay=6 | 
+ep9 TR: contact(d<.035) t=0 handle>0.02 t=31 delay=31 | ep9 TG: contact(d<.035) t=48 handle>0.02 t=48 delay=0 | 
+ep10 TR: contact(d<.035) t=40 handle>0.02 t=47 delay=7 | ep10 TG: contact(d<.035) t=40 handle>0.02 t=54 delay=14 | 
+ep11 TR: contact(d<.035) t=47 handle>0.02 t=50 delay=3 | ep11 TG: contact(d<.035) t=47 handle>0.02 t=58 delay=11 | 
+ep12 TR: contact(d<.035) t=46 handle>0.02 t=51 delay=5 | ep12 TG: contact(d<.035) t=46 handle>0.02 t=55 delay=9 | 
+ep13 TR: contact(d<.035) t=51 handle>0.02 t=45 delay=-6 | ep13 TG: contact(d<.035) t=50 handle>0.02 t=53 delay=3 | 
+ep14 TR: contact(d<.035) t=52 handle>0.02 t=49 delay=-3 | ep14 TG: contact(d<.035) t=53 handle>0.02 t=55 delay=2 | 
+ep15 TR: contact(d<.035) t=42 handle>0.02 t=47 delay=5 | ep15 TG: contact(d<.035) t=42 handle>0.02 t=58 delay=16 | 
+ep16 TR: contact(d<.035) t=44 handle>0.02 t=41 delay=-3 | ep16 TG: contact(d<.035) t=41 handle>0.02 t=47 delay=6 | 
+ep17 TR: contact(d<.035) t=62 handle>0.02 t=80 delay=18 | ep17 TG: contact(d<.035) t=42 handle>0.02 t=47 delay=5 | 
+ep18 TR: contact(d<.035) t=40 handle>0.02 t=41 delay=1 | ep18 TG: contact(d<.035) t=40 handle>0.02 t=46 delay=6 | 
+ep19 TR: contact(d<.035) t=44 handle>0.02 t=51 delay=7 | ep19 TG: contact(d<.035) t=40 handle>0.02 t=49 delay=9 | 
+t a7 grip qvel: [(28, 0.34, 0.0, -0.0), (30, 0.05, 0.0, -0.0), (32, 0.33, 0.001, 0.019), (34, -0.26, 0.002, 0.013), (36, -0.9, 0.004, 0.0), (38, -0.37, 0.007, 0.042), (40, -1.0, 0.011, 0.002), (42, -0.19, 0.015, 0.047), (44, 0.43, 0.022, 0.062), (46, -0.33, 0.024, 0.032), (48, 0.77, 0.03, 0.058), (50, -0.3, 0.033, 0.015), (52, -0.3, 0.035, 0.007), (54, 0.27, 0.037, 0.021)]
+
+```

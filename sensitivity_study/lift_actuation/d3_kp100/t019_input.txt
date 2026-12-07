@@ -1,0 +1,14 @@
+OUTPUT of code run 18 of at most 150:
+```
+open .08             crossing zoff: mean -0.0073 sd 0.0091 p90 0.0040 nan(never) 0 of 99
+closed .045 still    crossing zoff: mean -0.0038 sd 0.0087 p90 0.0064 nan(never) 0 of 99
+closed .045 closing  crossing zoff: mean -0.0206 sd 0.0121 p90 -0.0054 nan(never) 0 of 99
+closed .06 still     crossing zoff: mean -0.0045 sd 0.0088 p90 0.0063 nan(never) 0 of 99
+train descent mm/step 2.18
+steps from w<.06 to rising 4mm (train):  4.3
+pj10 j1=.6 [0.21 0.6  0.12 0.47 0.25 0.36 0.17] slow [0.55, 0.54, 0.55] train calm hold d3 med 0.947 p95 0.973 unst 0.000 d4 unst 0.010 ; train grasp/lift d3 med 0.861 p95 0.941 unst 0.000 d4 unst 0.000 ; 
+pj10 j1=.7,j3=.6 [0.21 0.7  0.12 0.6  0.25 0.36 0.17] slow [0.66, 0.66, 0.67] train calm hold d3 med 0.953 p95 0.979 unst 0.000 d4 unst 0.083 ; train grasp/lift d3 med 0.868 p95 0.945 unst 0.000 d4 unst 0.000 ; 
+pj10 j1=.8,j3=.6 [0.21 0.8  0.12 0.6  0.25 0.36 0.17] slow [0.72, 0.71, 0.73] train calm hold d3 med 0.965 p95 0.992 unst 0.000 d4 unst 0.125 ; train grasp/lift d3 med 0.869 p95 0.944 unst 0.000 d4 unst 0.000 ; 
+pj13 j1=.6 [0.27 0.61 0.16 0.61 0.33 0.47 0.21] slow [0.61, 0.61, 0.62] train calm hold d3 med 0.982 p95 1.022 unst 0.219 d4 unst 0.635 ; train grasp/lift d3 med 0.904 p95 0.967 unst 0.000 d4 unst 0.008 ; 
+
+```

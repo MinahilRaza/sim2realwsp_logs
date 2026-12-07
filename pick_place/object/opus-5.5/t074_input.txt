@@ -1,0 +1,27 @@
+OUTPUT of code run 73 of at most 150:
+```
+frames approach-open 2601 holding 2770 closed-on-air 583
+h1 top units by open-vs-holding separation:
+   unit  25 sep -12.92 mean open -0.975 (sd 0.215) hold +0.998 (sd 0.018) closed-air +0.295 (sd 0.910)  W2[grip] -0.041
+   unit  53 sep -11.69 mean open -0.972 (sd 0.218) hold +0.993 (sd 0.094) closed-air +0.513 (sd 0.803)  W2[grip] +0.041
+   unit 139 sep +11.61 mean open +0.967 (sd 0.236) hold -0.999 (sd 0.038) closed-air -0.496 (sd 0.836)  W2[grip] -0.024
+   unit 130 sep +11.35 mean open +0.968 (sd 0.240) hold -0.998 (sd 0.047) closed-air -0.449 (sd 0.852)  W2[grip] -0.042
+   unit 102 sep -10.82 mean open -0.959 (sd 0.256) hold +1.000 (sd 0.004) closed-air +0.279 (sd 0.917)  W2[grip] +0.010
+   unit  70 sep -10.69 mean open -0.968 (sd 0.245) hold +0.990 (sd 0.085) closed-air +0.481 (sd 0.824)  W2[grip] -0.051
+   unit 214 sep +10.54 mean open +0.959 (sd 0.253) hold -0.993 (sd 0.066) closed-air -0.576 (sd 0.754)  W2[grip] -0.029
+   unit  58 sep -10.46 mean open -0.961 (sd 0.257) hold +0.995 (sd 0.061) closed-air +0.670 (sd 0.678)  W2[grip] +0.042
+   unit  19 sep  -9.19 mean open -0.948 (sd 0.292) hold +0.996 (sd 0.064) closed-air +0.627 (sd 0.699)  W2[grip] +0.026
+   unit 129 sep  -8.57 mean open -0.939 (sd 0.316) hold +0.997 (sd 0.046) closed-air +0.603 (sd 0.732)  W2[grip] +0.012
+h0 top units by open-vs-holding separation:
+   unit 112 sep  -9.22 mean open -0.868 (sd 0.234) hold +0.915 (sd 0.142) closed-air +0.743 (sd 0.540)  W2[grip] +nan
+   unit 213 sep  -8.21 mean open -0.857 (sd 0.319) hold +0.996 (sd 0.018) closed-air +0.450 (sd 0.770)  W2[grip] +nan
+   unit 130 sep  -6.80 mean open -0.940 (sd 0.246) hold +0.842 (sd 0.277) closed-air +0.174 (sd 0.797)  W2[grip] +nan
+   unit 218 sep  -6.18 mean open -0.932 (sd 0.265) hold +0.858 (sd 0.313) closed-air +0.770 (sd 0.482)  W2[grip] +nan
+   unit 236 sep  +6.15 mean open +0.758 (sd 0.331) hold -0.839 (sd 0.160) closed-air -0.843 (sd 0.359)  W2[grip] +nan
+   unit 106 sep  +5.84 mean open +0.713 (sd 0.402) hold -0.960 (sd 0.053) closed-air -0.221 (sd 0.797)  W2[grip] +nan
+   unit 239 sep  -5.32 mean open -0.767 (sd 0.400) hold +0.867 (sd 0.171) closed-air +0.838 (sd 0.384)  W2[grip] +nan
+   unit 214 sep  +5.26 mean open +0.788 (sd 0.349) hold -0.778 (sd 0.236) closed-air -0.479 (sd 0.682)  W2[grip] +nan
+   unit 119 sep  -5.23 mean open -0.831 (sd 0.302) hold +0.751 (sd 0.303) closed-air +0.368 (sd 0.597)  W2[grip] +nan
+   unit  58 sep  +4.95 mean open +0.732 (sd 0.396) hold -0.862 (sd 0.225) closed-air -0.186 (sd 0.700)  W2[grip] +nan
+
+```

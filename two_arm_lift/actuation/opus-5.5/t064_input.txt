@@ -1,0 +1,10 @@
+OUTPUT of code run 63 of at most 150:
+```
+orig  train-plant (ref)  peak|v| med 0.159 p90 0.159 | overshoot past handle (cm) med 7.78 p90 10.54 | reach<5cm step med 32.0 (never 49) | path dist to ref med 0.00 cm
+orig  target-plant       peak|v| med 0.291 p90 0.291 | overshoot past handle (cm) med 9.77 p90 12.20 | reach<5cm step med 41.0 (never 55) | path dist to ref med 4.46 cm
+A     target-plant       peak|v| med 0.291 p90 0.291 | overshoot past handle (cm) med 8.27 p90 10.57 | reach<5cm step med 41.0 (never 53) | path dist to ref med 2.72 cm
+A s=1 target-plant       peak|v| med 0.291 p90 0.291 | overshoot past handle (cm) med 8.51 p90 10.70 | reach<5cm step med 41.0 (never 55) | path dist to ref med 2.99 cm
+C.87  target-plant       peak|v| med 0.291 p90 0.291 | overshoot past handle (cm) med 9.42 p90 11.63 | reach<5cm step med 41.0 (never 52) | path dist to ref med 4.32 cm
+A     train-plant        peak|v| med 0.159 p90 0.159 | overshoot past handle (cm) med 7.31 p90 10.53 | reach<5cm step med 30.5 (never 49) | path dist to ref med 1.15 cm
+
+```

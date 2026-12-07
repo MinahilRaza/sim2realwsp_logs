@@ -1,0 +1,10 @@
+OUTPUT of code run 22 of at most 150:
+```
+door yaw psi0: train mean 3.0072 std 0.0722 range [2.894, 3.139]; target range [2.897, 3.135]
+max |S - P - 0.125*lever| (train): 0.0002173516899346417
+max |(S_z - D_z + 0.025) + 0.125 sin q| : 0.00021735206
+yaw from door_pos(t=0) linear diagnostic: residual std 0.0523 rad (yaw std 0.0722)
+yaw from (handle-door)(t=0): residual std 0.00005 rad
+door_pos xy at t=0: mean [-0.199 -0.339] std [0.006 0.008]  corr with yaw -0.2355125192202962 -0.6652877116326528
+
+```

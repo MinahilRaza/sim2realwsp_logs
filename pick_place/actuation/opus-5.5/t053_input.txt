@@ -1,0 +1,46 @@
+OUTPUT of code run 52 of at most 150:
+```
+=== vel x1.4  TARGET
+   far n=1912 d|a|=0.083 flip=0.165 (->open 0.163 ->close 0.003)
+   near/close n=2361 d|a|=0.109 flip=0.132 (->open 0.098 ->close 0.034)
+   grasp-nolift n=1000 d|a|=0.107 flip=0.006 (->open 0.003 ->close 0.003)
+   held-lift/carry n=467 d|a|=0.085 flip=0.045 (->open 0.000 ->close 0.045)
+   after-release n=3371 d|a|=0.067 flip=0.032 (->open 0.008 ->close 0.023)
+   other n=889 d|a|=0.085 flip=0.054 (->open 0.022 ->close 0.031)
+=== vel x1.4  TRAIN
+   far n=5600 d|a|=0.113 flip=0.059 (->open 0.058 ->close 0.002)
+   near/close n=5395 d|a|=0.112 flip=0.143 (->open 0.130 ->close 0.014)
+   grasp-nolift n=2611 d|a|=0.091 flip=0.012 (->open 0.011 ->close 0.001)
+   held-lift/carry n=2494 d|a|=0.087 flip=0.035 (->open 0.002 ->close 0.033)
+   after-release n=32376 d|a|=0.037 flip=0.006 (->open 0.003 ->close 0.003)
+   other n=1524 d|a|=0.086 flip=0.079 (->open 0.048 ->close 0.031)
+=== vel x1.7  TARGET
+   far n=1912 d|a|=0.144 flip=0.184 (->open 0.178 ->close 0.006)
+   near/close n=2361 d|a|=0.166 flip=0.187 (->open 0.136 ->close 0.051)
+   grasp-nolift n=1000 d|a|=0.159 flip=0.009 (->open 0.005 ->close 0.004)
+   held-lift/carry n=467 d|a|=0.136 flip=0.058 (->open 0.000 ->close 0.058)
+   after-release n=3371 d|a|=0.108 flip=0.048 (->open 0.012 ->close 0.036)
+   other n=889 d|a|=0.134 flip=0.089 (->open 0.038 ->close 0.051)
+=== vel x1.7  TRAIN
+   far n=5600 d|a|=0.186 flip=0.063 (->open 0.061 ->close 0.003)
+   near/close n=5395 d|a|=0.167 flip=0.196 (->open 0.170 ->close 0.027)
+   grasp-nolift n=2611 d|a|=0.139 flip=0.021 (->open 0.018 ->close 0.003)
+   held-lift/carry n=2494 d|a|=0.142 flip=0.049 (->open 0.002 ->close 0.047)
+   after-release n=32376 d|a|=0.060 flip=0.010 (->open 0.004 ->close 0.006)
+   other n=1524 d|a|=0.136 flip=0.111 (->open 0.064 ->close 0.047)
+=== vel x1.9  TARGET
+   far n=1912 d|a|=0.181 flip=0.189 (->open 0.181 ->close 0.008)
+   near/close n=2361 d|a|=0.196 flip=0.211 (->open 0.152 ->close 0.059)
+   grasp-nolift n=1000 d|a|=0.186 flip=0.011 (->open 0.006 ->close 0.005)
+   held-lift/carry n=467 d|a|=0.166 flip=0.066 (->open 0.000 ->close 0.066)
+   after-release n=3371 d|a|=0.132 flip=0.056 (->open 0.016 ->close 0.040)
+   other n=889 d|a|=0.163 flip=0.094 (->open 0.039 ->close 0.055)
+=== vel x1.9  TRAIN
+   far n=5600 d|a|=0.219 flip=0.064 (->open 0.061 ->close 0.003)
+   near/close n=5395 d|a|=0.195 flip=0.217 (->open 0.186 ->close 0.030)
+   grasp-nolift n=2611 d|a|=0.164 flip=0.028 (->open 0.024 ->close 0.005)
+   held-lift/carry n=2494 d|a|=0.173 flip=0.060 (->open 0.002 ->close 0.058)
+   after-release n=32376 d|a|=0.074 flip=0.013 (->open 0.005 ->close 0.008)
+   other n=1524 d|a|=0.164 flip=0.132 (->open 0.075 ->close 0.057)
+
+```

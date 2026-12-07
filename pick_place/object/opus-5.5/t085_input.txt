@@ -1,0 +1,21 @@
+OUTPUT of code run 84 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-84>", line 31, in <module>
+    report(eval_close(W_orig, Os, As), 'BASE '+lab)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "<cell-84>", line 16, in eval_close
+    Zr, GOr, Ar, OO = rollout(W, o, a, t0, N, shift=1, return_obs=True)
+                      ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell-38>", line 12, in rollout
+    o_n=synth_obs(o_t, qn, q, qprev, o_t[35:42], gn, g, mp, mq)
+  File "<cell-23>", line 30, in synth_obs
+    o[42:49]=CA*(jv-jv_prev)/0.05
+             ~~^^~~~~~~~~~~~
+ValueError: operands could not be broadcast together with shapes (7,2) (7,) 
+
+```

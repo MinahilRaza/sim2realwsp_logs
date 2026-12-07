@@ -1,0 +1,17 @@
+OUTPUT of code run 57 of at most 150:
+```
+Jt shape (7, 3) | u_pull [ 0.218  0.97  -0.11 ] u_turn [ 0.603  0.068 -0.795]
+lateral world axis y_w [ 0.82  -0.521  0.236]  spread (mean cos to y_w): 0.9992
+|cos| of pull dir with y_w: 0.353, turn dir: 0.271
+orig     jam push: ep7[-22,+36,-14] ep5[-16,+38,-13] ep16[-16,+33,-10] ep9[-27,-2,+1]
+A1       jam push: ep7[-27,-26,+19] ep5[-22,+21,-1] ep16[-24,+10,+2] ep9[-29,-38,+22]
+C0.7     jam push: ep7[-22,+29,-9] ep5[-13,+30,-6] ep16[-16,+26,-5] ep9[-27,-2,+1]
+A1+C0.7  jam push: ep7[-27,-19,+15] ep5[-21,+16,+2] ep16[-24,+7,+4] ep9[-30,-32,+17]
+C0.7: stall-regime (lat>30) deep band 128/342, shallow 1/99
+    train {'turn': (np.float64(17.4), np.float64(0.022), np.float64(0.49)), 'pull': (np.float64(50.71), np.float64(0.053), np.float64(0.631)), 'hold': (np.float64(36.83), np.float64(0.551), np.float64(0.996))}
+    target {'turn': (np.float64(15.51), np.float64(-0.087), np.float64(0.409)), 'pull': (np.float64(43.54), np.float64(0.169), np.float64(0.694)), 'hold': (np.float64(31.49), np.float64(0.358), np.float64(0.997))}
+A1+C0.7: stall-regime (lat>30) deep band 0/342, shallow 0/99
+    train {'turn': (np.float64(17.04), np.float64(0.261), np.float64(0.66)), 'pull': (np.float64(54.8), np.float64(0.362), np.float64(0.885)), 'hold': (np.float64(45.23), np.float64(0.86), np.float64(1.0))}
+    target {'turn': (np.float64(15.22), np.float64(0.128), np.float64(0.562)), 'pull': (np.float64(53.82), np.float64(0.608), np.float64(0.948)), 'hold': (np.float64(52.33), np.float64(0.926), np.float64(1.0))}
+
+```

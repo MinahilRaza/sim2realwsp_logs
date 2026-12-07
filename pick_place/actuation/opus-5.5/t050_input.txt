@@ -1,0 +1,18 @@
+OUTPUT of code run 49 of at most 150:
+```
+orig             TG {'arr': 20, 'med_step': 89.5, 'open_med': 65.9, 'lt55': 9, 'lt60': 9, 'min10_lt50': 12, 'lat': 3.11}
+                 TR {'arr': 20, 'med_step': 65.0, 'open_med': 71.2, 'lt55': 1, 'lt60': 3, 'min10_lt50': 0, 'lat': 1.88}
+A vel1.4         TG {'arr': 20, 'med_step': 94.0, 'open_med': 76.9, 'lt55': 7, 'lt60': 7, 'min10_lt50': 8, 'lat': 1.96}
+                 TR {'arr': 19, 'med_step': 68.0, 'open_med': 73.2, 'lt55': 3, 'lt60': 3, 'min10_lt50': 1, 'lat': 2.95}
+V vel1.9 acc1.7  TG {'arr': 20, 'med_step': 98.0, 'open_med': 80.0, 'lt55': 4, 'lt60': 5, 'min10_lt50': 5, 'lat': 3.06}
+                 TR {'arr': 9, 'med_step': 69.0, 'open_med': 73.7, 'lt55': 1, 'lt60': 1, 'min10_lt50': 1, 'lat': 3.31}
+Q gqvel x2       TG {'arr': 19, 'med_step': 97.0, 'open_med': 61.2, 'lt55': 8, 'lt60': 9, 'min10_lt50': 9, 'lat': 3.75}
+                 TR {'arr': 20, 'med_step': 63.5, 'open_med': 72.5, 'lt55': 3, 'lt60': 3, 'min10_lt50': 0, 'lat': 1.9}
+Q gqvel x3       TG {'arr': 17, 'med_step': 114.0, 'open_med': 61.1, 'lt55': 7, 'lt60': 8, 'min10_lt50': 9, 'lat': 3.77}
+                 TR {'arr': 20, 'med_step': 63.0, 'open_med': 71.3, 'lt55': 0, 'lt60': 2, 'min10_lt50': 0, 'lat': 2.05}
+b7 -0.2          TG {'arr': 20, 'med_step': 90.5, 'open_med': 58.5, 'lt55': 9, 'lt60': 11, 'min10_lt50': 12, 'lat': 2.66}
+                 TR {'arr': 20, 'med_step': 65.0, 'open_med': 73.2, 'lt55': 0, 'lt60': 2, 'min10_lt50': 0, 'lat': 1.68}
+b7 -0.4          TG {'arr': 20, 'med_step': 90.0, 'open_med': 58.6, 'lt55': 7, 'lt60': 11, 'min10_lt50': 11, 'lat': 2.74}
+                 TR {'arr': 20, 'med_step': 65.5, 'open_med': 73.5, 'lt55': 1, 'lt60': 3, 'min10_lt50': 0, 'lat': 1.66}
+
+```

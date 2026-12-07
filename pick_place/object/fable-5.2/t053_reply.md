@@ -1,0 +1,9 @@
+HYPOTHESIS: The target carton is shorter in the vertical direction only (top about 3.7 cm lower in the world), and the policy's dive-and-close macro runs open-loop in height at a world height tuned to the tall carton, so the fingers close above or at the short carton's top and the grasp fails.
+
+The raw gripper output reaches +7.1 on recorded states and +7.5 with open-finger readings (99th percentile 5.6-6.5), so a gate strength of 6 can be beaten in stalled, clamp-mode states; the gate should be stronger. The per-episode table also changes my picture of the geometry. The gap when the grip site passes the top level does not separate outcomes (6.0 against 6.1 cm on average); because the hand comes in tilted and offset along its own x-axis, the fingers are not yet around the carton at that height. What does separate outcomes is the height at first contact (successes at most 4.0 cm, failures at least 4.4 cm). Hand tilt separates them less cleanly (failures average 40 degrees, successes 27), which probably reflects where the carton stands. This makes the lateral question from run 40 more important: with fingers held open the model suggested the hand settles with the carton 1.7 cm off-centre along the closing axis, which would eat most of the clearance. I will print my earlier helper for that estimate so I can redo it carefully, separating the effect of finger position and finger velocity readings on the lateral command and measuring where the genuine open-fingered approach holds the carton laterally.
+
+```python
+print(inspect.getsource(still_open_motion)[:3500])
+print(inspect.getsource(pad_offset)[:1200])
+print(inspect.getsource(descent_states)[:1500])
+```

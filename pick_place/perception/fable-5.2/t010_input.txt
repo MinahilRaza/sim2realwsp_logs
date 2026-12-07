@@ -1,0 +1,18 @@
+OUTPUT of code run 9 of at most 150:
+```
+CHECK 1: offset-corrupted TRAINING states; reference = original policy on clean states
+         entries: rms joint-action error / max joint-action error / rms gripper error / fraction gripper sign flips
+(b) b0 only, constant m2e offset           all: 0.063/0.78/0.041/0.0063 | pre-grasp: 0.057/0.78/0.055/0.0146 | near pre-grasp: 0.064/0.78/0.047/0.0116 | grasped: 0.033/0.42/0.019/0.0067
+(c) b0 + W0[eef_quat], taylor              all: 0.011/0.17/0.006/0.0008 | pre-grasp: 0.010/0.11/0.009/0.0017 | near pre-grasp: 0.010/0.11/0.010/0.0015 | grasped: 0.004/0.08/0.005/0.0012
+(d) b0 + W0[eef_quat], taylor+unit-norm    all: 0.007/0.12/0.003/0.0005 | pre-grasp: 0.006/0.10/0.005/0.0013 | near pre-grasp: 0.007/0.10/0.005/0.0009 | grasped: 0.002/0.03/0.002/0.0008
+(f) output bias b2 shift (mean effect)     all: 0.089/1.16/0.062/0.0112 | pre-grasp: 0.120/1.16/0.106/0.0323 | near pre-grasp: 0.141/1.16/0.115/0.0293 | grasped: 0.093/0.83/0.050/0.0143
+(a) original, no fix                       all: 0.133/1.25/0.067/0.0109 | pre-grasp: 0.194/1.25/0.122/0.0291 | near pre-grasp: 0.214/1.25/0.142/0.0356 | grasped: 0.106/1.14/0.039/0.0100
+
+CHECK 2: recorded TARGET states; reference = original policy on exactly de-biased observations
+(b) b0 only, constant m2e offset           all: 0.059/0.65/0.039/0.0090 | pre-grasp: 0.050/0.50/0.049/0.0151 | near pre-grasp: 0.051/0.50/0.037/0.0142 | grasped: 0.033/0.38/0.024/0.0046
+(c) b0 + W0[eef_quat], taylor              all: 0.008/0.09/0.007/0.0011 | pre-grasp: 0.007/0.08/0.006/0.0011 | near pre-grasp: 0.006/0.07/0.005/0.0009 | grasped: 0.005/0.05/0.008/0.0023
+(d) b0 + W0[eef_quat], taylor+unit-norm    all: 0.006/0.10/0.003/0.0006 | pre-grasp: 0.006/0.06/0.004/0.0009 | near pre-grasp: 0.007/0.06/0.004/0.0005 | grasped: 0.005/0.05/0.003/0.0015
+(f) output bias b2 shift (mean effect)     all: 0.091/1.11/0.077/0.0204 | pre-grasp: 0.105/1.11/0.108/0.0398 | near pre-grasp: 0.117/1.11/0.114/0.0352 | grasped: 0.092/0.57/0.061/0.0077
+(a) original, no fix                       all: 0.135/1.42/0.087/0.0193 | pre-grasp: 0.176/1.42/0.128/0.0370 | near pre-grasp: 0.189/1.42/0.142/0.0403 | grasped: 0.109/0.84/0.056/0.0084
+
+```

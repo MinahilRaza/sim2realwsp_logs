@@ -1,0 +1,13 @@
+OUTPUT of code run 14 of at most 150:
+```
+train max |x| cube_x 3.52 g2c_x 3.61  any clip in all channels: [58 59]
+target max |x| cube_x 3.31 g2c_x 3.97  any clip in all channels: []
+Fix A on bias+noise corrupted train obs
+  approach: mean|da|arm=0.052 meanda_arm=[-0.002 -0.    -0.001 -0.002 -0.001  0.    -0.001] |da7|=0.047 sign-flip a7=0.007
+  grasp: mean|da|arm=0.067 meanda_arm=[-0.001  0.     0.005 -0.003  0.001  0.    -0.   ] |da7|=0.042 sign-flip a7=0.032
+  lifted: mean|da|arm=0.068 meanda_arm=[ 0.001  0.     0.002  0.     0.001 -0.001 -0.002] |da7|=0.041 sign-flip a7=0.023
+  postdrop: mean|da|arm=0.060 meanda_arm=[ 0.     0.    -0.001  0.002  0.002  0.    -0.002] |da7|=0.031 sign-flip a7=0.011
+Fix A on bias-only corrupted: max |a - clean| = 0.005574434603450307
+target: max |A_edit(obs) - A_orig(obs-b)| = 2.9576602167402655e-08
+
+```

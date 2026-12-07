@@ -1,0 +1,10 @@
+OUTPUT of code run 19 of at most 150:
+```
+(1.0, 0.5)  required c for c0=0: 1.93  c0=2: 1.63  c0=4: 1.34  | pulse disp train 0.0081 target(no fix) 0.0150 target(c=2) 0.0094
+(1.1, 0.6)  required c for c0=0: 1.86  c0=2: 1.56  c0=4: 1.27  | pulse disp train 0.0074 target(no fix) 0.0128 target(c=2) 0.0085
+(1.15, 0.62)  required c for c0=0: 1.94  c0=2: 1.63  c0=4: 1.32  | pulse disp train 0.0071 target(no fix) 0.0125 target(c=2) 0.0084
+(1.2, 0.65)  required c for c0=0: 1.97  c0=2: 1.65  c0=4: 1.34  | pulse disp train 0.0069 target(no fix) 0.0120 target(c=2) 0.0081
+(1.0, 0.6)  required c for c0=0: 1.54  c0=2: 1.30  c0=4: 1.06  | pulse disp train 0.0081 target(no fix) 0.0128 target(c=2) 0.0085
+(1.1, 0.5)  required c for c0=0: 2.24  c0=2: 1.89  c0=4: 1.54  | pulse disp train 0.0074 target(no fix) 0.0150 target(c=2) 0.0094
+
+```

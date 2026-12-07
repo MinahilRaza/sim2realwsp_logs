@@ -1,0 +1,23 @@
+OUTPUT of code run 110 of at most 150:
+```
+W0: edited==best_3 True | edited==fresh construction (max diff 0.0e+00) | shape ok True dtype float64 | changed entries 128 rows [75, 229] cols [0, 1, 2, 3, 4, 5, '...']
+b0: edited==best_3 True | edited==fresh construction (max diff 0.0e+00) | shape ok True dtype float64 | changed entries 2 
+W1: edited==best_3 True | edited==fresh construction (max diff 0.0e+00) | shape ok True dtype float64 | changed entries 766 rows [0, 1, 2, 3, 4, 5, '...'] cols [0, 1, 2, 3, 4, 5, '...']
+b1: edited==best_3 True | edited==fresh construction (max diff 0.0e+00) | shape ok True dtype float64 | changed entries 256 
+W2: edited==best_3 True | edited==fresh construction (max diff 0.0e+00) | shape ok True dtype float64 | changed entries 8 rows [0, 1, 2, 3, 4, 5, '...'] cols [190]
+b2: edited==best_3 True | edited==fresh construction (max diff 0.0e+00) | shape ok True dtype float64 | changed entries 8 
+W0[229] nonzero inputs: [9, 51] | W0[75] nonzero inputs: [60, 61]
+W1[190] nonzero inputs: [75, 229] values [3. 3.] b1[190] -3.0
+W2[:,190]: [ 0.  0.  0.  0.  0.  0.  0. -5.] | b2 change: [ 3.1600e-02 -6.3000e-03 -7.9000e-03 -2.4000e-03 -7.5000e-03  3.3000e-03
+ -7.3000e-03 -5.0208e+00]
+b1 change from mean ablation: max |d| 0.4176
+ecorded train successes 0.36/1.1 and 0.48/1.5). Closure med 2-4 steps later than recorded first touch.
+- Model-rate sensitivity (arm x0.8/x1.2, finger x0.8/x1.2): shallow <=1% always; palm-first 2%..59%; aborts 0..11% (slow arm).
+- Target successes grip at 2.3-3.1 cm and reach max 2.4-3.4 cm before lift (6/10 >=3.1) -> palm-limit operation is the normal successful mode; kept d0=0.014.
+- Seeds 25, 15 (lifted but failed): fingers pinched the carton top (half-gap 15-20 mm at depth <=1.5 cm), carton lost; policy retries after a drop.
+- By hand tilt: no shallow/abort concentration for far cartons; more palm-first there (36-50%).
+- Whole approach from first close command: target 20: 0/80/20/0; short-carton 100: 0/79/19/1 (+1 approaching). Original: 94-100% shallow.
+- SUBMITTED: /work/edited == /work/best_3 == cand_D(d0=0.014, f_safe=0.035, a=3, c=10, kappa=250, kappa_f=500), saved in run 103.
+
+
+```

@@ -1,0 +1,29 @@
+OUTPUT of code run 81 of at most 150:
+```
+edited: ['W0'] ratio joint_vel cols [1.3889] other cols equal: True
+
+TARGET per-episode: success, orig commit (dz, dxy), edited commit (dz,dxy), recorded first grasp
+ep 0 succ=1 orig t=103 dz=0.068 dxy=0.005 | edit t=104 dz=0.067 dxy=0.005 | grasp_first=113
+ep 1 succ=0 orig t=119 dz=0.074 dxy=0.045 | edit t=155 dz=0.012 dxy=0.017 | grasp_first=242
+ep 2 succ=0 orig t= 38 dz=0.104 dxy=0.037 | edit t= 48 dz=0.089 dxy=0.028 | grasp_first=-1
+ep 3 succ=1 orig t=129 dz=0.073 dxy=0.016 | edit t=143 dz=0.056 dxy=0.007 | grasp_first=142
+ep 4 succ=1 orig t=134 dz=0.069 dxy=0.019 | edit t=137 dz=0.067 dxy=0.016 | grasp_first=141
+ep 5 succ=0 orig t=  6 dz=0.131 dxy=0.354 | edit t=112 dz=0.081 dxy=0.010 | grasp_first=120
+ep 6 succ=1 orig t= 63 dz=0.133 dxy=0.035 | edit t=113 dz=0.045 dxy=0.014 | grasp_first=114
+ep 7 succ=1 orig t= 11 dz=0.118 dxy=0.259 | edit t=102 dz=0.050 dxy=0.009 | grasp_first=106
+ep 8 succ=1 orig t= 68 dz=0.074 dxy=0.011 | edit t= 78 dz=0.063 dxy=0.013 | grasp_first=84
+ep 9 succ=0 orig t= 67 dz=0.102 dxy=0.031 | edit t=109 dz=0.025 dxy=0.027 | grasp_first=121
+ep10 succ=0 orig t= 59 dz=0.109 dxy=0.012 | edit t= 60 dz=0.106 dxy=0.013 | grasp_first=173
+ep11 succ=1 orig t=102 dz=0.110 dxy=0.027 | edit t=130 dz=0.070 dxy=0.008 | grasp_first=-1
+ep12 succ=1 orig t= 58 dz=0.111 dxy=0.039 | edit t= 86 dz=0.058 dxy=0.021 | grasp_first=98
+ep13 succ=0 orig t=106 dz=0.091 dxy=0.044 | edit t=138 dz=0.049 dxy=0.013 | grasp_first=140
+ep14 succ=1 orig t=  5 dz=0.144 dxy=0.221 | edit t=114 dz=0.083 dxy=0.019 | grasp_first=175
+ep15 succ=1 orig t= 55 dz=0.122 dxy=0.014 | edit t= 55 dz=0.122 dxy=0.014 | grasp_first=209
+ep16 succ=0 orig t= 18 dz=0.120 dxy=0.130 | edit t=153 dz=0.015 dxy=0.058 | grasp_first=-1
+ep17 succ=1 orig t=121 dz=0.079 dxy=0.015 | edit t=143 dz=0.041 dxy=0.020 | grasp_first=148
+ep18 succ=0 orig t= 40 dz=0.109 dxy=0.147 | edit t=112 dz=0.061 dxy=0.011 | grasp_first=-1
+ep19 succ=0 orig t= 68 dz=0.101 dxy=0.025 | edit t= 80 dz=0.080 dxy=0.019 | grasp_first=147
+
+TRAIN commit dz orig: pct10/50/90 [0.05  0.057 0.083]  edited: [0.047 0.055 0.066]
+
+```

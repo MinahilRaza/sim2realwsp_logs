@@ -1,0 +1,6 @@
+OUTPUT of code run 29 of at most 150:
+```
+hold states(train) {'train': (np.float64(1.198), np.float64(0.464), np.float64(0.82)), 'target': (np.float64(1.049), np.float64(0.081), np.float64(0.89)), 'delay_only': (np.float64(1.196), np.float64(0.13), np.float64(1.0)), 'kp25_only': (np.float64(0.967), np.float64(0.0), np.float64(0.0))} (median |lam|, freq cyc/step, frac unstable)
+hold states(target) {'train': (np.float64(1.5), np.float64(0.483), np.float64(0.99)), 'target': (np.float64(1.081), np.float64(0.114), np.float64(0.91)), 'delay_only': (np.float64(1.26), np.float64(0.141), np.float64(1.0)), 'kp25_only': (np.float64(0.967), np.float64(0.002), np.float64(0.21))} (median |lam|, freq cyc/step, frac unstable)
+
+```

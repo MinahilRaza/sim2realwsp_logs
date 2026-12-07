@@ -1,0 +1,7 @@
+OUTPUT of code run 39 of at most 150:
+```
+ORIGINAL train geom: clean r0 0.53 r1 0.68 both 0.36 | landing 0.40 | never-descend 0.00
+ORIGINAL target geom: clean r0 0.16 r1 0.37 both 0.07 | landing 0.73 | never-descend 0.00
+ORIGINAL target geom, 20 recorded seeds: clean r0 0.15 r1 0.40 both 0.05 | landing 0.72 | never-descend 0.00
+
+```

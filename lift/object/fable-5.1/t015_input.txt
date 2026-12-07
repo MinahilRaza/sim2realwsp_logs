@@ -1,0 +1,28 @@
+OUTPUT of code run 14 of at most 150:
+```
+--- s=0.855 keep_open=False ---
+  train approach   mean|da|=0.0864 max|da|=0.326  vz -0.00162->-0.00161  a7 -0.657->-0.710
+  target approach  mean|da|=0.0851 max|da|=0.325  vz -0.00162->-0.00161  a7 -0.623->-0.673
+  onset            mean|da|=0.1093 max|da|=0.386  vz -0.00159->-0.00153  a7 +0.442->+0.389
+  train hover      mean|da|=0.0592 max|da|=0.327  vz 0.00009->0.00017  a7 +0.550->+0.526
+  target hover     mean|da|=0.0879 max|da|=0.317  vz 0.00043->0.00057  a7 +0.481->+0.452
+--- s=0.855 keep_open=True ---
+  train approach   mean|da|=0.0004 max|da|=0.005  vz -0.00162->-0.00162  a7 -0.657->-0.656
+  target approach  mean|da|=0.0004 max|da|=0.004  vz -0.00162->-0.00162  a7 -0.623->-0.623
+  onset            mean|da|=0.0223 max|da|=0.145  vz -0.00159->-0.00158  a7 +0.442->+0.424
+  train hover      mean|da|=0.0566 max|da|=0.367  vz 0.00009->0.00002  a7 +0.550->+0.570
+  target hover     mean|da|=0.0411 max|da|=0.183  vz 0.00043->0.00040  a7 +0.481->+0.491
+--- s=0.800 keep_open=False ---
+  train approach   mean|da|=0.1243 max|da|=0.459  vz -0.00162->-0.00161  a7 -0.657->-0.735
+  target approach  mean|da|=0.1226 max|da|=0.459  vz -0.00162->-0.00162  a7 -0.623->-0.697
+  onset            mean|da|=0.1562 max|da|=0.542  vz -0.00159->-0.00151  a7 +0.442->+0.364
+  train hover      mean|da|=0.0812 max|da|=0.470  vz 0.00009->0.00020  a7 +0.550->+0.517
+  target hover     mean|da|=0.1205 max|da|=0.437  vz 0.00043->0.00062  a7 +0.481->+0.439
+--- s=0.795 keep_open=True ---
+  train approach   mean|da|=0.0006 max|da|=0.006  vz -0.00162->-0.00162  a7 -0.657->-0.656
+  target approach  mean|da|=0.0006 max|da|=0.006  vz -0.00162->-0.00162  a7 -0.623->-0.622
+  onset            mean|da|=0.0319 max|da|=0.205  vz -0.00159->-0.00157  a7 +0.442->+0.416
+  train hover      mean|da|=0.0801 max|da|=0.525  vz 0.00009->-0.00001  a7 +0.550->+0.577
+  target hover     mean|da|=0.0581 max|da|=0.258  vz 0.00043->0.00038  a7 +0.481->+0.494
+
+```

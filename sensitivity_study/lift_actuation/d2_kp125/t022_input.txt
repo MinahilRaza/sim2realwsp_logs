@@ -1,0 +1,40 @@
+OUTPUT of code run 20 of at most 150:
+```
+grasp_free         orig                         d1 1.290/T4.6 d2 1.242/T7.1 d3 1.211/T10.0 | train d0 0.921/T2.1 | real max 1.242
+grasp_free         M1 lead+cut+gains(.4,.85)    d1 0.956/T116.3 d2 0.961/T115.1 d3 1.008/T13.8 | train d0 0.528/T22.9 | real max 0.968
+grasp_free         gain-only (.4,.85)           d1 0.802/T4.9 d2 0.900/T7.6 d3 0.950/T12.0 | train d0 0.708/T33.6 | real max 0.975
+grasp_free         gain-only (.3,.6)            d1 0.742/T31.4 d2 0.823/T7.6 d3 0.889/T13.2 | train d0 0.707/T79.6 | real max 0.979
+grasp_free         lead+cut only                d1 1.051/T5.8 d2 1.181/T8.7 d3 1.205/T11.6 | train d0 0.512/T24.8 | real max 1.181
+lift_held          orig                         d1 1.236/T4.6 d2 1.205/T7.0 d3 1.173/T9.4 | train d0 0.929/T73.5 | real max 1.205
+lift_held          M1 lead+cut+gains(.4,.85)    d1 0.934/T101.5 d2 0.937/T94.3 d3 0.941/T89.3 | train d0 0.935/T119.0 | real max 0.989
+lift_held          gain-only (.4,.85)           d1 0.950/T112.0 d2 0.953/T106.9 d3 0.957/T103.5 | train d0 0.601/T17.9 | real max 0.990
+lift_held          gain-only (.3,.6)            d1 0.695/T4.8 d2 0.820/T7.2 d3 0.870/T9.6 | train d0 0.577/T22.7 | real max 0.993
+lift_held          lead+cut only                d1 0.933/T5.0 d2 1.035/T7.8 d3 1.068/T10.6 | train d0 0.872/T106.4 | real max 1.035
+tgt_wobble_reach   orig                         d1 0.872/T7.4 d2 0.956/T10.1 d3 1.006/T13.1 | train d0 0.687/T25.6 | real max 1.000
+tgt_wobble_reach   M1 lead+cut+gains(.4,.85)    d1 0.489/T10.2 d2 0.794/T12.8 d3 0.915/T15.5 | train d0 0.010/T2.6 | real max 0.999
+tgt_wobble_reach   gain-only (.4,.85)           d1 0.715/T43.2 d2 0.756/T10.6 d3 0.826/T13.8 | train d0 0.446/T17.5 | real max 0.999
+tgt_wobble_reach   gain-only (.3,.6)            d1 0.584/T8.5 d2 0.766/T45.9 d3 0.804/T35.7 | train d0 0.445/T24.9 | real max 0.999
+tgt_wobble_reach   lead+cut only                d1 0.778/T6.9 d2 0.993/T9.8 d3 1.065/T12.7 | train d0 0.488/T64.4 | real max 1.000
+tgt_wobble_hold    orig                         d1 0.958/T95.2 d2 0.963/T93.9 d3 0.970/T12.2 | train d0 0.952/T109.0 | real max 0.986
+tgt_wobble_hold    M1 lead+cut+gains(.4,.85)    d1 0.953/T81.5 d2 0.958/T80.6 d3 0.963/T80.6 | train d0 0.947/T91.5 | real max 0.979
+tgt_wobble_hold    gain-only (.4,.85)           d1 0.735/T3.9 d2 0.819/T2.0 d3 0.860/T2.7 | train d0 0.583/T25.7 | real max 0.991
+tgt_wobble_hold    gain-only (.3,.6)            d1 0.632/T3.9 d2 0.734/T2.0 d3 0.792/T2.7 | train d0 0.556/T32.2 | real max 0.994
+tgt_wobble_hold    lead+cut only                d1 0.942/T66.4 d2 1.002/T9.0 d3 1.060/T12.4 | train d0 0.931/T71.1 | real max 1.002
+train_chatter_hold orig                         d1 1.125/T6.4 d2 1.147/T9.3 d3 1.139/T12.2 | train d0 0.949/T71.8 | real max 1.147
+train_chatter_hold M1 lead+cut+gains(.4,.85)    d1 0.944/T78.5 d2 0.951/T76.8 d3 0.956/T76.4 | train d0 0.938/T89.5 | real max 0.977
+train_chatter_hold gain-only (.4,.85)           d1 0.959/T94.2 d2 0.964/T92.4 d3 0.968/T92.0 | train d0 0.954/T107.4 | real max 0.984
+train_chatter_hold gain-only (.3,.6)            d1 0.684/T4.8 d2 0.810/T10.2 d3 0.867/T13.2 | train d0 0.579/T26.1 | real max 0.989
+train_chatter_hold lead+cut only                d1 1.058/T5.3 d2 1.106/T8.3 d3 1.138/T11.4 | train d0 0.914/T66.6 | real max 1.106
+tgt_fail_table     orig                         d1 0.880/T4.8 d2 0.979/T10.2 d3 1.036/T13.1 | train d0 0.667/T27.4 | real max 0.979
+tgt_fail_table     M1 lead+cut+gains(.4,.85)    d1 0.597/T9.8 d2 0.856/T12.2 d3 0.970/T125.6 | train d0 0.497/T28.9 | real max 0.979
+tgt_fail_table     gain-only (.4,.85)           d1 0.706/T31.8 d2 0.786/T7.5 d3 0.869/T15.2 | train d0 0.688/T125.0 | real max 0.982
+tgt_fail_table     gain-only (.3,.6)            d1 0.704/T76.2 d2 0.745/T30.9 d3 0.805/T17.2 | train d0 0.540/T28.4 | real max 0.988
+tgt_fail_table     lead+cut only                d1 0.945/T122.6 d2 1.041/T9.8 d3 1.097/T12.7 | train d0 0.537/T35.0 | real max 1.041
+a7 < 0 fraction on recorded target hold states (and after-edit)
+  orig                         raw 0.185 smoothed 0.165 train 0.184 arm |a| rms on target hold [0.5908 0.3449 0.8098 0.4484 0.7283 0.4866 0.6951]
+  M1 lead+cut+gains(.4,.85)    raw 0.108 smoothed 0.084 train 0.065 arm |a| rms on target hold [0.2915 0.2556 0.4124 0.393  0.3438 0.2303 0.3713]
+  gain-only (.4,.85)           raw 0.185 smoothed 0.165 train 0.184 arm |a| rms on target hold [0.2528 0.2946 0.5151 0.3852 0.3703 0.1995 0.3573]
+  gain-only (.3,.6)            raw 0.185 smoothed 0.165 train 0.184 arm |a| rms on target hold [0.1896 0.2082 0.3935 0.2724 0.2777 0.1496 0.268 ]
+  lead+cut only                raw 0.108 smoothed 0.084 train 0.065 arm |a| rms on target hold [0.6206 0.299  0.781  0.4515 0.7079 0.5533 0.7063]
+
+```

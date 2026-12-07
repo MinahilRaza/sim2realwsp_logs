@@ -1,0 +1,12 @@
+OUTPUT of code run 113 of at most 150:
+```
+episodes with far-phase opening increase > 0.1:
+      env  ep  far_open_old  far_open_new
+27  train  27          0.40          0.56
+35  train  35          0.44          0.56
+max increase 0.16  mean change -0.06
+train ep35 t<25: 0:g0.021 +0.78>+0.21 2:g0.019 -0.22>-0.41 4:g0.021 +0.03>-0.20 6:g0.019 +0.28>+0.08 8:g0.018 +0.36>+0.18 10:g0.016 -0.35>-0.50 12:g0.015 -0.17>-0.24 14:g0.014 -0.01>-0.08 16:g0.014 +0.06>+0.01 18:g0.012 +0.40>+0.29 20:g0.011 +0.28>+0.21 22:g0.008 -0.60>-0.60 24:g0.007 -0.09>-0.48
+done-phase mean a7 (new) across episodes: min 1.0 mean 1.0
+arm actions identical: 0.0  a7 sign-flip fraction overall 0.093
+
+```

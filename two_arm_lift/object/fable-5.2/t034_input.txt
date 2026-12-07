@@ -1,0 +1,29 @@
+OUTPUT of code run 33 of at most 150:
+```
+median early-approach shoulder pre-clip: {0: np.float64(3.2603736838881376), 1: np.float64(2.264618640523716)}
+robot0: per-episode mean pre-clip t=3..12: pct 5/25/50/75/95 [2.79 3.12 3.27 3.46 3.63]; within-episode std (median) 0.24
+robot1: per-episode mean pre-clip t=3..12: pct 5/25/50/75/95 [1.27 1.57 2.29 2.9  3.04]; within-episode std (median) 0.41
+   ORIGINAL modified shoulder on recorded TRAIN states (median, share<0): t25-30: r0 +1.75/0.03 r1 +1.85/0.01; t31-34: r0 +1.03/0.17 r1 +1.41/0.13; t35-40: r0 +0.16/0.46 r1 +0.54/0.39; lift: r0 -0.92/0.89 r1 -1.43/0.96; hold: r0 -0.07/0.76 r1 -0.05/0.76;
+      hold: rms change of shoulder command r0 0.000, r1 0.000 (natural std 0.30, 0.31); max |change| in other outputs 1.3e-15
+
+TRIAL direction ec2, early level 0.46: gammas 2.80, 1.80; TARGET starts (raw observations), b=0.084
+    r0: touch in 1.00; t_touch 10/50/90 [19. 25. 35.]; sd mm 10/25/50/75 [-5.4 -3.5  5.  17.5]; share sd>4mm 0.53; straddle 0.94; g2h_local at touch median [-13.6  34.8 -19.5] mm
+    r1: touch in 1.00; t_touch 10/50/90 [13. 22. 37.]; sd mm 10/25/50/75 [-5.4  2.6 13.  18.8]; share sd>4mm 0.69; straddle 1.00; g2h_local at touch median [-42.1  37.5 -19.8] mm
+     path r0 median eef (radial y, z) mm in pot frame at t=(0, 5, 10, 15, 20, 25, 30, 40): (85,127) (79,132) (83,137) (99,127) (113,111) (133,93) (150,80) (170,65)
+     path r1 median eef (radial y, z) mm in pot frame at t=(0, 5, 10, 15, 20, 25, 30, 40): (88,129) (92,129) (96,133) (104,121) (115,103) (133,82) (151,67) (172,45)
+   r0: never touching down within 90 steps: 0.00; max rise above home (mm) pct 50/95: [46.5 78.3]; mean post-clip shoulder action t=3..12: 0.31, t=13..22: 0.92
+   r1: never touching down within 90 steps: 0.00; max rise above home (mm) pct 50/95: [16.3 47.8]; mean post-clip shoulder action t=3..12: 0.31, t=13..22: 0.97
+   EDITED  modified shoulder on recorded TRAIN states (median, share<0): t25-30: r0 +0.90/0.02 r1 +1.28/0.01; t31-34: r0 +0.71/0.16 r1 +1.15/0.13; t35-40: r0 +0.26/0.39 r1 +0.58/0.39; lift: r0 -0.89/0.93 r1 -1.43/0.97; hold: r0 -0.11/0.75 r1 -0.10/0.80;
+      hold: rms change of shoulder command r0 0.188, r1 0.121 (natural std 0.30, 0.31); max |change| in other outputs 1.3e-15
+
+TRIAL direction ec2, early level 0.0: gammas 3.26, 2.26; TARGET starts (raw observations), b=0.084
+    r0: touch in 1.00; t_touch 10/50/90 [28.  36.  44.1]; sd mm 10/25/50/75 [-4.5  1.8 10.4 17.7]; share sd>4mm 0.70; straddle 1.00; g2h_local at touch median [-18.2  22.9 -20.3] mm
+    r1: touch in 1.00; t_touch 10/50/90 [17.  27.5 46. ]; sd mm 10/25/50/75 [-8.2  5.2 13.6 18.2]; share sd>4mm 0.76; straddle 1.00; g2h_local at touch median [-42.   36.9 -20.3] mm
+     path r0 median eef (radial y, z) mm in pot frame at t=(0, 5, 10, 15, 20, 25, 30, 40): (85,127) (77,138) (78,152) (87,149) (101,139) (114,126) (129,112) (154,84)
+     path r1 median eef (radial y, z) mm in pot frame at t=(0, 5, 10, 15, 20, 25, 30, 40): (88,129) (91,133) (93,144) (94,139) (103,126) (118,105) (134,88) (162,54)
+   r0: never touching down within 90 steps: 0.00; max rise above home (mm) pct 50/95: [52.2 81.4]; mean post-clip shoulder action t=3..12: -0.17, t=13..22: 0.66
+   r1: never touching down within 90 steps: 0.00; max rise above home (mm) pct 50/95: [26.4 67.7]; mean post-clip shoulder action t=3..12: 0.02, t=13..22: 0.84
+   EDITED  modified shoulder on recorded TRAIN states (median, share<0): t25-30: r0 +0.72/0.04 r1 +1.09/0.02; t31-34: r0 +0.63/0.15 r1 +1.04/0.14; t35-40: r0 +0.26/0.39 r1 +0.57/0.39; lift: r0 -0.88/0.93 r1 -1.43/0.97; hold: r0 -0.11/0.74 r1 -0.10/0.79;
+      hold: rms change of shoulder command r0 0.219, r1 0.152 (natural std 0.30, 0.31); max |change| in other outputs 1.3e-15
+
+```

@@ -1,0 +1,26 @@
+OUTPUT of code run 89 of at most 150:
+```
+ep1 target, original drive at t=480..499 (per step): [-0.51  0.6  -0.53  0.64 -0.57  0.7  -0.57  0.7  -0.52  0.65 -0.5   0.62 -0.57  0.68 -0.64  0.75 -0.55  0.62 -0.48  0.48] | mean 0.050
+height offsets (mm): [-12 -10  -8  -6  -4  -2   0   2   4   6   8  10  12  14  16  18  20  22  24  26]
+ep 1 target: level +0.050 | slope -0.0176/mm | edit shift  +7.2 mm -> cube z  43.1 ->  50.2 || train twin: level +0.015, edit shift  +2.0, cube  54.5 ->  56.4; orig under heavy load would sit  -2.1 mm | IK err 0.0000 mm
+     orig curve: [ 0.216  0.196  0.176  0.151  0.12   0.085  0.05   0.015 -0.021 -0.057 -0.094 -0.13  -0.16  -0.189 -0.217 -0.243 -0.268 -0.293 -0.318 -0.343]
+     edit curve: [ 0.28   0.262  0.244  0.225  0.206  0.186  0.163  0.141  0.112  0.074  0.034 -0.008 -0.049 -0.09  -0.132 -0.172 -0.213 -0.252 -0.286 -0.317]
+ep 2 target: level +0.049 | slope -0.0176/mm | edit shift  +6.9 mm -> cube z  43.7 ->  50.6 || train twin: level +0.019, edit shift  +2.2, cube  55.9 ->  58.2; orig under heavy load would sit  -2.0 mm | IK err 0.0000 mm
+     orig curve: [ 0.216  0.195  0.173  0.149  0.118  0.084  0.049  0.014 -0.023 -0.06  -0.097 -0.132 -0.163 -0.192 -0.22  -0.248 -0.276 -0.302 -0.329 -0.356]
+     edit curve: [ 0.297  0.278  0.259  0.239  0.219  0.197  0.172  0.145  0.108  0.067  0.026 -0.015 -0.057 -0.099 -0.141 -0.184 -0.225 -0.261 -0.295 -0.33 ]
+ep 3 target: level +0.053 | slope -0.0152/mm | edit shift  -3.7 mm -> cube z  67.6 ->  63.9 || train twin: level +0.033, edit shift  +0.0, cube  64.6 ->  64.7; orig under heavy load would sit  -1.8 mm | IK err 0.0000 mm
+ep 4 target: level +0.073 | slope -0.0192/mm | edit shift  +5.8 mm -> cube z  58.3 ->  64.1 || train twin: level +0.023, edit shift  +1.8, cube  63.8 ->  65.6; orig under heavy load would sit  -1.7 mm | IK err 0.0000 mm
+ep 5 target: level +0.042 | slope -0.0190/mm | edit shift  +1.8 mm -> cube z  61.9 ->  63.7 || train twin: level +0.006, edit shift  +1.4, cube  66.7 ->  68.1; orig under heavy load would sit  -1.9 mm | IK err 0.0000 mm
+ep 7 target: level +0.068 | slope -0.0192/mm | edit shift  +3.2 mm -> cube z  62.7 ->  66.0 || train twin: level +0.044, edit shift  +4.4, cube  63.7 ->  68.1; orig under heavy load would sit  -1.9 mm | IK err 0.0000 mm
+ep 9 target: level +0.066 | slope -0.0188/mm | edit shift  +5.5 mm -> cube z  50.6 ->  56.2 || train twin: level +0.039, edit shift  +3.3, cube  56.2 ->  59.6; orig under heavy load would sit  -2.0 mm | IK err 0.0000 mm
+ep10 target: level +0.052 | slope -0.0219/mm | edit shift  +4.0 mm -> cube z  55.6 ->  59.6 || train twin: level +0.041, edit shift  +0.3, cube  58.4 ->  58.8; orig under heavy load would sit  -1.7 mm | IK err 0.0000 mm
+ep11 target: level +0.082 | slope -0.0175/mm | edit shift  +6.7 mm -> cube z  62.6 ->  69.2 || train twin: level +0.016, edit shift  +3.6, cube  69.2 ->  72.8; orig under heavy load would sit  -2.3 mm | IK err 0.0000 mm
+ep12 target: level +0.053 | slope -0.0161/mm | edit shift  +1.7 mm -> cube z  64.5 ->  66.2 || train twin: level +0.018, edit shift  +1.2, cube  67.5 ->  68.7; orig under heavy load would sit  -2.2 mm | IK err 0.0000 mm
+ep13 target: level +0.046 | slope -0.0213/mm | edit shift  +0.5 mm -> cube z  65.8 ->  66.3 || train twin: level +0.015, edit shift  +1.5, cube  67.8 ->  69.3; orig under heavy load would sit  -1.9 mm | IK err 0.0000 mm
+ep14 target: level +0.051 | slope -0.0175/mm | edit shift  +6.7 mm -> cube z  60.8 ->  67.5 || train twin: level +0.014, edit shift  +1.7, cube  66.4 ->  68.0; orig under heavy load would sit  -1.8 mm | IK err 0.0000 mm
+ep17 target: level +0.062 | slope -0.0206/mm | edit shift  +3.4 mm -> cube z  61.9 ->  65.4 || train twin: level +0.023, edit shift  +2.1, cube  66.4 ->  68.4; orig under heavy load would sit  -1.8 mm | IK err 0.0000 mm
+ep19 target: level +0.048 | slope -0.0198/mm | edit shift  +4.3 mm -> cube z  55.0 ->  59.3 || train twin: level +0.015, edit shift  +4.7, cube  61.7 ->  66.4; orig under heavy load would sit  -1.9 mm | IK err 0.0000 mm
+
+summary target: level mean 0.057 | mean edit shift +3.9 mm (min -3.7, max +7.2); predicted min end cube z 50.2 mm | train twins: level mean 0.023, mean shift +2.2 (min +0.0, max +4.7)
+
+```

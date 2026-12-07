@@ -1,0 +1,33 @@
+OUTPUT of code run 2 of at most 150:
+```
+env train target
+init obs max abs diff [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
+ 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
+ 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+first lift train [105 100  97  99  90 103 107 102 108  98  97 108 101 100  95 101 194 104
+ 196 104]
+first lift target [105 100  98  98  90 103  -1 102 107  98  96 108 102 100  95  -1  -1 105
+ 421 105]
+returns train [414. 414. 418. 418. 424. 413. 411. 416. 378. 418. 420. 410. 414. 416.
+ 418. 315. 353. 411. 349. 414.]
+returns target [316. 414. 417. 418. 424. 413. 209. 416. 319. 418. 420. 410. 414. 416.
+ 418. 110. 157. 411. 198. 413.]
+frac lifted tr [0.79 0.8  0.81 0.8  0.82 0.79 0.79 0.8  0.7  0.8  0.81 0.78 0.8  0.8
+ 0.81 0.51 0.61 0.79 0.61 0.79]
+frac lifted tg [0.52 0.8  0.8  0.8  0.82 0.79 0.   0.8  0.53 0.8  0.81 0.78 0.8  0.8
+ 0.81 0.   0.   0.79 0.16 0.79]
+cube_pos mean|diff| 0.0075 mean|tr| 0.2942
+cube_quat mean|diff| 0.0472 mean|tr| 0.3217
+gripper_to_cube_pos mean|diff| 0.0041 mean|tr| 0.0159
+joint_pos mean|diff| 0.0105 mean|tr| 1.0002
+joint_pos_cos mean|diff| 0.0053 mean|tr| 0.8578
+joint_pos_sin mean|diff| 0.008 mean|tr| 0.3399
+joint_vel mean|diff| 0.0275 mean|tr| 0.0338
+joint_acc mean|diff| 0.5749 mean|tr| 0.5176
+eef_pos mean|diff| 0.0052 mean|tr| 0.3013
+eef_quat mean|diff| 0.0024 mean|tr| 0.2813
+eef_quat_site mean|diff| 0.0025 mean|tr| 0.3796
+gripper_qpos mean|diff| 0.0038 mean|tr| 0.0241
+gripper_qvel mean|diff| 0.0021 mean|tr| 0.0024
+
+```

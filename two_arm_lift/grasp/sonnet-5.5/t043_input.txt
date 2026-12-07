@@ -1,0 +1,24 @@
+OUTPUT of code run 42 of at most 150:
+```
+clip_obs 10.0
+col 67 mean -1.916944086841602e-05 s 0.014364030809152018 offset (k-1)m/s -0.0010676357422570964
+col 68 mean 0.0002518874457940895 s 0.014215416671572162 offset (k-1)m/s 0.014175451996299836
+
+train: N=50000  |x_orig|>clip frac 0.0000  real-1.8x clipped frac 0.0006
+  states err>1e-3: 55 (0.0011); of which input mismatch>1e-6: 1.00
+  raw qvel percentiles r0 (m/s) p1/p50/p99: [-0.0486  0.0003  0.0453] [-0.0396  0.0001  0.06  ]
+  max |xeff| edited sees: [16.03 13.94]  (clip 10.0 )
+  bad states: time pct p10/50/90 [ 31.4  49.  301.8]  episodes [ 0  1  2  4  5  9 11 12 15 16 26 30 35 39 42 44 47 48 52 57]
+  bad states phase shares (reach0,reach1,grasp0,grasp1,lift,succ): [0.82 0.35 0.24 0.51 0.11 0.05]
+  bad states raw qvel r0 mean: [-0.0577  0.0606]  err p50/p90/max [0.106 0.422 0.753]
+
+target: N=10000  |x_orig|>clip frac 0.0001  real-1.8x clipped frac 0.0008
+  states err>1e-3: 16 (0.0016); of which input mismatch>1e-6: 1.00
+  raw qvel percentiles r0 (m/s) p1/p50/p99: [-0.0429  0.0003  0.0345] [-0.0345  0.      0.0349]
+  max |xeff| edited sees: [18.   14.72]  (clip 10.0 )
+  bad states: time pct p10/50/90 [ 44.5 318.5 477.5]  episodes [ 2  4 10 14 16 17 18 19]
+  bad states phase shares (reach0,reach1,grasp0,grasp1,lift,succ): [0.31 0.19 0.   0.56 0.56 0.44]
+  bad states raw qvel r0 mean: [-0.0738  0.0267]  err p50/p90/max [0.426 0.487 0.975]
+3247
+
+```

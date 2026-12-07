@@ -1,0 +1,24 @@
+OUTPUT of code run 2 of at most 150:
+```
+ep0 first obs div step 5 first act div step 5 ret tr 414 tg 316 {'joint_acc': np.float32(0.0), 'gripper_qpos': np.float32(0.0), 'gripper_qvel': np.float32(0.0)}
+ep1 first obs div step 2 first act div step 1 ret tr 414 tg 414 {'joint_acc': np.float32(0.0)}
+ep2 first obs div step 2 first act div step 1 ret tr 418 tg 417 {'joint_acc': np.float32(0.0)}
+ep3 first obs div step 2 first act div step 1 ret tr 418 tg 418 {'joint_acc': np.float32(0.0)}
+ep4 first obs div step 2 first act div step 1 ret tr 424 tg 424 {'joint_acc': np.float32(0.0)}
+ep5 first obs div step 2 first act div step 1 ret tr 413 tg 413 {'joint_acc': np.float32(0.0)}
+ep6 first obs div step 2 first act div step 1 ret tr 411 tg 209 {'joint_acc': np.float32(0.0)}
+ep7 first obs div step 5 first act div step 2 ret tr 416 tg 416 {'joint_acc': np.float32(0.0), 'gripper_qpos': np.float32(0.0), 'gripper_qvel': np.float32(0.0)}
+ep8 first obs div step 3 first act div step 2 ret tr 378 tg 319 {'joint_acc': np.float32(0.0)}
+ep9 first obs div step 3 first act div step 1 ret tr 418 tg 418 {'joint_acc': np.float32(0.0)}
+ep10 first obs div step 2 first act div step 1 ret tr 420 tg 420 {'joint_acc': np.float32(0.0)}
+ep11 first obs div step 2 first act div step 1 ret tr 410 tg 410 {'joint_acc': np.float32(0.0)}
+ep12 first obs div step 2 first act div step 1 ret tr 414 tg 414 {'joint_acc': np.float32(0.0)}
+ep13 first obs div step 2 first act div step 3 ret tr 416 tg 416 {'joint_acc': np.float32(0.0)}
+ep14 first obs div step 2 first act div step 1 ret tr 418 tg 418 {'joint_acc': np.float32(0.0)}
+ep15 first obs div step 3 first act div step 1 ret tr 315 tg 110 {'joint_acc': np.float32(0.0)}
+ep16 first obs div step 2 first act div step 1 ret tr 353 tg 157 {'joint_acc': np.float32(0.0)}
+ep17 first obs div step 5 first act div step 5 ret tr 411 tg 411 {'gripper_qpos': np.float32(0.0), 'gripper_qvel': np.float32(0.0)}
+ep18 first obs div step 3 first act div step 1 ret tr 349 tg 198 {'joint_acc': np.float32(0.0)}
+ep19 first obs div step 2 first act div step 1 ret tr 414 tg 413 {'joint_acc': np.float32(0.0)}
+
+```

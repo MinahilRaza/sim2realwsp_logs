@@ -1,0 +1,29 @@
+OUTPUT of code run 110 of at most 150:
+```
+full E1: dz7(steps2-6) +0.238  dy -0.908 dz -0.701
+sum of per-unit: dz7 +0.422 dy -1.687 dz -0.744
+top hold units (most negative dy): unit dy dz dz7
+  u234 dy -0.163 dz -0.052 dz7 +0.023
+  u 71 dy -0.132 dz +0.022 dz7 -0.002
+  u 34 dy -0.117 dz -0.021 dz7 -0.006
+  u 78 dy -0.105 dz +0.005 dz7 -0.013
+  u229 dy -0.102 dz -0.002 dz7 -0.015
+  u255 dy -0.098 dz +0.002 dz7 +0.012
+  u167 dy -0.088 dz +0.013 dz7 -0.001
+  u143 dy -0.086 dz +0.008 dz7 +0.008
+  u 96 dy -0.080 dz -0.013 dz7 -0.004
+  u199 dy -0.075 dz -0.046 dz7 +0.005
+  u 20 dy -0.073 dz +0.015 dz7 +0.010
+  u 15 dy -0.071 dz -0.010 dz7 +0.001
+units lowering z7 most:
+  u 61 dz7 -0.027 dy -0.064 dz +0.030
+  u187 dz7 -0.026 dy +0.007 dz -0.018
+  u 25 dz7 -0.024 dy -0.016 dz +0.006
+  u103 dz7 -0.023 dy -0.071 dz -0.044
+  u145 dz7 -0.018 dy -0.034 dz -0.013
+  u208 dz7 -0.018 dy -0.013 dz +0.018
+  u133 dz7 -0.016 dy +0.033 dz -0.036
+  u 26 dz7 -0.016 dy +0.036 dz -0.027
+set A size 118 sum dy -2.377 sum dz -0.201 sum dz7 0.414
+
+```

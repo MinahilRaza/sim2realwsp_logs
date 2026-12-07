@@ -1,0 +1,48 @@
+OUTPUT of code run 28 of at most 150:
+```
+
+e1 app-post: |d| = 0.072; readout change per unit phi if fully removed: shoulder0 +3.76
+   t3-12      phi pct 5/50/95: [0.9  1.01 1.08]   shoulder pre-clip r0 median +3.26  r1 +2.26
+   t14-18     phi pct 5/50/95: [0.76 0.96 1.04]   shoulder pre-clip r0 median +3.34  r1 +2.60
+   t19-24     phi pct 5/50/95: [0.58 0.81 0.98]   shoulder pre-clip r0 median +2.56  r1 +2.36
+   t25-30     phi pct 5/50/95: [0.33 0.6  0.82]   shoulder pre-clip r0 median +1.75  r1 +1.85
+   t31-34     phi pct 5/50/95: [0.19 0.42 0.72]   shoulder pre-clip r0 median +1.03  r1 +1.41
+   t35-40     phi pct 5/50/95: [0.03 0.3  0.57]   shoulder pre-clip r0 median +0.16  r1 +0.54
+   t41-50     phi pct 5/50/95: [-0.04  0.14  0.43]   shoulder pre-clip r0 median -0.72  r1 -0.91
+   lift50-90  phi pct 5/50/95: [-0.16 -0.02  0.28]   shoulder pre-clip r0 median -0.92  r1 -1.43
+   hold150+   phi pct 5/50/95: [-0.07 -0.02  0.11]   shoulder pre-clip r0 median -0.07  r1 -0.05
+
+ec early-close: |d| = 0.079; readout change per unit phi if fully removed: shoulder0 +2.99
+   t3-12      phi pct 5/50/95: [0.81 1.02 1.12]   shoulder pre-clip r0 median +3.26  r1 +2.26
+   t14-18     phi pct 5/50/95: [0.52 0.83 1.  ]   shoulder pre-clip r0 median +3.34  r1 +2.60
+   t19-24     phi pct 5/50/95: [0.24 0.58 0.92]   shoulder pre-clip r0 median +2.56  r1 +2.36
+   t25-30     phi pct 5/50/95: [-0.05  0.3   0.74]   shoulder pre-clip r0 median +1.75  r1 +1.85
+   t31-34     phi pct 5/50/95: [-0.2   0.1   0.57]   shoulder pre-clip r0 median +1.03  r1 +1.41
+   t35-40     phi pct 5/50/95: [-0.3  -0.05  0.38]   shoulder pre-clip r0 median +0.16  r1 +0.54
+   t41-50     phi pct 5/50/95: [-0.27 -0.08  0.16]   shoulder pre-clip r0 median -0.72  r1 -0.91
+   lift50-90  phi pct 5/50/95: [-0.22 -0.    0.33]   shoulder pre-clip r0 median -0.92  r1 -1.43
+   hold150+   phi pct 5/50/95: [0.17 0.39 0.45]   shoulder pre-clip r0 median -0.07  r1 -0.05
+
+ec2 early-close, lift&hold flat: |d| = 0.089; readout change per unit phi if fully removed: shoulder0 +2.34
+   t3-12      phi pct 5/50/95: [0.8  1.02 1.14]   shoulder pre-clip r0 median +3.26  r1 +2.26
+   t14-18     phi pct 5/50/95: [0.49 0.82 0.99]   shoulder pre-clip r0 median +3.34  r1 +2.60
+   t19-24     phi pct 5/50/95: [0.19 0.56 0.89]   shoulder pre-clip r0 median +2.56  r1 +2.36
+   t25-30     phi pct 5/50/95: [-0.1   0.27  0.68]   shoulder pre-clip r0 median +1.75  r1 +1.85
+   t31-34     phi pct 5/50/95: [-0.19  0.07  0.51]   shoulder pre-clip r0 median +1.03  r1 +1.41
+   t35-40     phi pct 5/50/95: [-0.25 -0.05  0.3 ]   shoulder pre-clip r0 median +0.16  r1 +0.54
+   t41-50     phi pct 5/50/95: [-0.23 -0.04  0.2 ]   shoulder pre-clip r0 median -0.72  r1 -0.91
+   lift50-90  phi pct 5/50/95: [-0.16 -0.02  0.18]   shoulder pre-clip r0 median -0.92  r1 -1.43
+   hold150+   phi pct 5/50/95: [-0.11  0.01  0.11]   shoulder pre-clip r0 median -0.07  r1 -0.05
+
+et early-td, lift&hold&close flat: |d| = 0.138; readout change per unit phi if fully removed: shoulder0 +0.70
+   t3-12      phi pct 5/50/95: [0.72 1.02 1.23]   shoulder pre-clip r0 median +3.26  r1 +2.26
+   t14-18     phi pct 5/50/95: [0.19 0.55 0.79]   shoulder pre-clip r0 median +3.34  r1 +2.60
+   t19-24     phi pct 5/50/95: [-0.17  0.2   0.61]   shoulder pre-clip r0 median +2.56  r1 +2.36
+   t25-30     phi pct 5/50/95: [-0.32 -0.05  0.35]   shoulder pre-clip r0 median +1.75  r1 +1.85
+   t31-34     phi pct 5/50/95: [-0.31 -0.06  0.3 ]   shoulder pre-clip r0 median +1.03  r1 +1.41
+   t35-40     phi pct 5/50/95: [-0.31  0.01  0.41]   shoulder pre-clip r0 median +0.16  r1 +0.54
+   t41-50     phi pct 5/50/95: [-0.26  0.05  0.46]   shoulder pre-clip r0 median -0.72  r1 -0.91
+   lift50-90  phi pct 5/50/95: [-0.25 -0.03  0.36]   shoulder pre-clip r0 median -0.92  r1 -1.43
+   hold150+   phi pct 5/50/95: [-0.12 -0.06  0.19]   shoulder pre-clip r0 median -0.07  r1 -0.05
+
+```

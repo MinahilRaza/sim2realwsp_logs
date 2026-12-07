@@ -1,0 +1,9 @@
+OUTPUT of code run 16 of at most 150:
+```
+['W0', 'b0']
+saved edit: mean|A - A_ref| on target obs 0.005445652749272412  (orig 0.06558843574670108 )
+W1,b1,W2,b2 unchanged: True
+['b0.npy', 'W0.npy']
+notes written
+
+```

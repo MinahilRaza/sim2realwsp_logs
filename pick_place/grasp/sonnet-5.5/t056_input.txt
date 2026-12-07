@@ -1,0 +1,6 @@
+OUTPUT of code run 55 of at most 150:
+```
+E1 vs orig TR approach: n7781 d_motion 0.042 (|motion| 0.139) a7flips 390 | closing: n526 d_motion 0.118 (|motion| 0.202) a7flips 20 | hold: n17348 d_motion 0.054 (|motion| 0.146) a7flips 430 | release: n1340 d_motion 0.089 (|motion| 0.233) a7flips 243 | after: n23005 d_motion 0.075 (|motion| 0.047) a7flips 86
+E1 vs orig TG approach: n1482 d_motion 0.029 (|motion| 0.117) a7flips 20 | closing: n324 d_motion 0.134 (|motion| 0.187) a7flips 2 | hold: n4701 d_motion 0.055 (|motion| 0.167) a7flips 152 | release: n200 d_motion 0.053 (|motion| 0.277) a7flips 5 | after: n3293 d_motion 0.012 (|motion| 0.088) a7flips 24
+
+```

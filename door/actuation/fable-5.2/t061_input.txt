@@ -1,0 +1,82 @@
+OUTPUT of code run 60 of at most 150:
+```
+
+--- TARGET approach
+  original                               vel-mode: med 0.94 p90 1.00 >=1: 0.12 | pos-mode: med 0.86 p90 0.93 >=1: 0.00 | chatter: med 0.80 p90 0.87 | unsat 5.8
+  E0 row1 x5/3, row3 x5/3                vel-mode: med 0.89 p90 0.96 >=1: 0.04 | pos-mode: med 0.90 p90 0.97 >=1: 0.01 | chatter: med 0.80 p90 0.86 | unsat 5.3
+  E1 row1 x2.5                           vel-mode: med 0.88 p90 1.00 >=1: 0.10 | pos-mode: med 0.89 p90 1.01 >=1: 0.11 | chatter: med 0.80 p90 0.93 | unsat 5.3
+  E2 row1 x2.5, row3 x5/3                vel-mode: med 0.89 p90 1.00 >=1: 0.11 | pos-mode: med 0.88 p90 1.01 >=1: 0.11 | chatter: med 0.80 p90 0.93 | unsat 5.2
+  E3 row1 x3, row3 x5/3                  vel-mode: med 0.89 p90 1.04 >=1: 0.13 | pos-mode: med 0.88 p90 1.02 >=1: 0.12 | chatter: med 0.81 p90 0.97 | unsat 5.2
+  E4 row1 x2.5, row3 x5/3, v1 x0.667     vel-mode: med 0.89 p90 0.95 >=1: 0.02 | pos-mode: med 0.91 p90 1.01 >=1: 0.17 | chatter: med 0.80 p90 0.94 | unsat 5.3
+  E5 row1 x3, row3 x5/3, v1 x0.556       vel-mode: med 0.88 p90 0.95 >=1: 0.02 | pos-mode: med 0.91 p90 1.03 >=1: 0.20 | chatter: med 0.80 p90 0.98 | unsat 5.2
+  E6 row1 x2.5, row3 x5/3, all vel x0.65 vel-mode: med 0.88 p90 0.94 >=1: 0.01 | pos-mode: med 0.90 p90 1.00 >=1: 0.09 | chatter: med 0.80 p90 0.91 | unsat 5.2
+
+--- TARGET near approach
+  original                               vel-mode: med 0.94 p90 1.01 >=1: 0.14 | pos-mode: med 0.89 p90 0.95 >=1: 0.00 | chatter: med 0.81 p90 0.88 | unsat 5.6
+  E0 row1 x5/3, row3 x5/3                vel-mode: med 0.88 p90 0.93 >=1: 0.01 | pos-mode: med 0.92 p90 0.97 >=1: 0.02 | chatter: med 0.80 p90 0.87 | unsat 5.1
+  E1 row1 x2.5                           vel-mode: med 0.88 p90 1.00 >=1: 0.09 | pos-mode: med 0.90 p90 0.97 >=1: 0.01 | chatter: med 0.80 p90 0.86 | unsat 5.3
+  E2 row1 x2.5, row3 x5/3                vel-mode: med 0.88 p90 1.00 >=1: 0.09 | pos-mode: med 0.90 p90 0.97 >=1: 0.02 | chatter: med 0.80 p90 0.86 | unsat 5.1
+  E3 row1 x3, row3 x5/3                  vel-mode: med 0.88 p90 1.04 >=1: 0.15 | pos-mode: med 0.90 p90 0.97 >=1: 0.02 | chatter: med 0.80 p90 0.86 | unsat 5.1
+  E4 row1 x2.5, row3 x5/3, v1 x0.667     vel-mode: med 0.88 p90 0.93 >=1: 0.01 | pos-mode: med 0.92 p90 1.00 >=1: 0.10 | chatter: med 0.80 p90 0.86 | unsat 5.1
+  E5 row1 x3, row3 x5/3, v1 x0.556       vel-mode: med 0.88 p90 0.92 >=1: 0.01 | pos-mode: med 0.92 p90 1.03 >=1: 0.15 | chatter: med 0.80 p90 0.87 | unsat 5.0
+  E6 row1 x2.5, row3 x5/3, all vel x0.65 vel-mode: med 0.86 p90 0.94 >=1: 0.02 | pos-mode: med 0.91 p90 0.99 >=1: 0.00 | chatter: med 0.80 p90 0.85 | unsat 5.0
+
+--- TARGET turn
+  original                               vel-mode: med 0.96 p90 1.04 >=1: 0.28 | pos-mode: med 0.90 p90 0.98 >=1: 0.07 | chatter: med 0.78 p90 0.88 | unsat 4.8
+  E0 row1 x5/3, row3 x5/3                vel-mode: med 0.89 p90 0.98 >=1: 0.07 | pos-mode: med 0.91 p90 1.00 >=1: 0.11 | chatter: med 0.75 p90 0.90 | unsat 4.4
+  E1 row1 x2.5                           vel-mode: med 0.89 p90 0.98 >=1: 0.05 | pos-mode: med 0.92 p90 1.00 >=1: 0.10 | chatter: med 0.76 p90 0.87 | unsat 4.7
+  E2 row1 x2.5, row3 x5/3                vel-mode: med 0.89 p90 0.98 >=1: 0.07 | pos-mode: med 0.91 p90 1.00 >=1: 0.11 | chatter: med 0.75 p90 0.90 | unsat 4.4
+  E3 row1 x3, row3 x5/3                  vel-mode: med 0.89 p90 0.98 >=1: 0.07 | pos-mode: med 0.91 p90 1.00 >=1: 0.11 | chatter: med 0.75 p90 0.90 | unsat 4.4
+  E4 row1 x2.5, row3 x5/3, v1 x0.667     vel-mode: med 0.91 p90 1.00 >=1: 0.10 | pos-mode: med 0.91 p90 1.01 >=1: 0.12 | chatter: med 0.75 p90 0.92 | unsat 4.4
+  E5 row1 x3, row3 x5/3, v1 x0.556       vel-mode: med 0.91 p90 1.00 >=1: 0.09 | pos-mode: med 0.91 p90 1.01 >=1: 0.12 | chatter: med 0.75 p90 0.92 | unsat 4.4
+  E6 row1 x2.5, row3 x5/3, all vel x0.65 vel-mode: med 0.89 p90 1.00 >=1: 0.11 | pos-mode: med 0.91 p90 0.98 >=1: 0.07 | chatter: med 0.73 p90 0.85 | unsat 4.1
+
+--- TARGET late over-travel
+  original                               vel-mode: med 0.88 p90 0.93 >=1: 0.00 | pos-mode: med 0.73 p90 0.76 >=1: 0.00 | chatter: med 0.72 p90 0.75 | unsat 4.9
+  E0 row1 x5/3, row3 x5/3                vel-mode: med 0.82 p90 0.86 >=1: 0.00 | pos-mode: med 0.76 p90 0.78 >=1: 0.00 | chatter: med 0.70 p90 0.73 | unsat 4.7
+  E1 row1 x2.5                           vel-mode: med 0.83 p90 0.86 >=1: 0.00 | pos-mode: med 0.75 p90 0.80 >=1: 0.00 | chatter: med 0.70 p90 0.74 | unsat 4.5
+  E2 row1 x2.5, row3 x5/3                vel-mode: med 0.83 p90 0.86 >=1: 0.00 | pos-mode: med 0.75 p90 0.80 >=1: 0.00 | chatter: med 0.70 p90 0.74 | unsat 4.5
+  E3 row1 x3, row3 x5/3                  vel-mode: med 0.85 p90 0.88 >=1: 0.00 | pos-mode: med 0.75 p90 0.80 >=1: 0.00 | chatter: med 0.71 p90 0.75 | unsat 4.4
+  E4 row1 x2.5, row3 x5/3, v1 x0.667     vel-mode: med 0.83 p90 0.86 >=1: 0.00 | pos-mode: med 0.76 p90 0.83 >=1: 0.00 | chatter: med 0.70 p90 0.74 | unsat 4.5
+  E5 row1 x3, row3 x5/3, v1 x0.556       vel-mode: med 0.83 p90 0.86 >=1: 0.00 | pos-mode: med 0.76 p90 0.83 >=1: 0.00 | chatter: med 0.71 p90 0.75 | unsat 4.4
+  E6 row1 x2.5, row3 x5/3, all vel x0.65 vel-mode: med 0.80 p90 0.85 >=1: 0.00 | pos-mode: med 0.75 p90 0.83 >=1: 0.00 | chatter: med 0.71 p90 0.75 | unsat 4.6
+
+--- TARGET hold (door open)
+  original                               vel-mode: med 0.88 p90 0.92 >=1: 0.00 | pos-mode: med 0.48 p90 0.77 >=1: 0.00 | chatter: med 0.77 p90 0.83 | unsat 6.0
+  E0 row1 x5/3, row3 x5/3                vel-mode: med 0.85 p90 0.88 >=1: 0.00 | pos-mode: med 0.55 p90 0.87 >=1: 0.00 | chatter: med 0.80 p90 0.83 | unsat 5.9
+  E1 row1 x2.5                           vel-mode: med 0.87 p90 0.90 >=1: 0.00 | pos-mode: med 0.55 p90 0.87 >=1: 0.00 | chatter: med 0.88 p90 0.91 | unsat 6.0
+  E2 row1 x2.5, row3 x5/3                vel-mode: med 0.87 p90 0.90 >=1: 0.00 | pos-mode: med 0.55 p90 0.87 >=1: 0.00 | chatter: med 0.88 p90 0.91 | unsat 5.9
+  E3 row1 x3, row3 x5/3                  vel-mode: med 0.91 p90 0.94 >=1: 0.00 | pos-mode: med 0.54 p90 0.86 >=1: 0.00 | chatter: med 0.92 p90 0.94 | unsat 5.9
+  E4 row1 x2.5, row3 x5/3, v1 x0.667     vel-mode: med 0.86 p90 0.88 >=1: 0.00 | pos-mode: med 0.73 p90 0.87 >=1: 0.00 | chatter: med 0.85 p90 0.87 | unsat 5.9
+  E5 row1 x3, row3 x5/3, v1 x0.556       vel-mode: med 0.86 p90 0.88 >=1: 0.00 | pos-mode: med 0.72 p90 0.86 >=1: 0.00 | chatter: med 0.88 p90 0.90 | unsat 5.9
+  E6 row1 x2.5, row3 x5/3, all vel x0.65 vel-mode: med 0.84 p90 0.87 >=1: 0.00 | pos-mode: med 0.71 p90 0.84 >=1: 0.00 | chatter: med 0.85 p90 0.87 | unsat 5.9
+
+--- TRAIN approach
+  original                               vel-mode: med 0.69 p90 0.80 >=1: 0.00 | pos-mode: med 0.50 p90 0.74 >=1: 0.00 | chatter: med 0.84 p90 1.11 | unsat 6.0
+  E0 row1 x5/3, row3 x5/3                vel-mode: med 0.77 p90 0.94 >=1: 0.01 | pos-mode: med 0.66 p90 0.74 >=1: 0.00 | chatter: med 0.85 p90 1.08 | unsat 5.5
+  E1 row1 x2.5                           vel-mode: med 0.74 p90 1.09 >=1: 0.29 | pos-mode: med 0.66 p90 0.75 >=1: 0.00 | chatter: med 0.80 p90 1.00 | unsat 5.6
+  E2 row1 x2.5, row3 x5/3                vel-mode: med 0.76 p90 1.09 >=1: 0.29 | pos-mode: med 0.67 p90 0.75 >=1: 0.00 | chatter: med 0.84 p90 1.09 | unsat 5.4
+  E3 row1 x3, row3 x5/3                  vel-mode: med 0.73 p90 1.16 >=1: 0.33 | pos-mode: med 0.68 p90 0.78 >=1: 0.00 | chatter: med 0.84 p90 1.09 | unsat 5.4
+  E4 row1 x2.5, row3 x5/3, v1 x0.667     vel-mode: med 0.77 p90 1.10 >=1: 0.28 | pos-mode: med 0.67 p90 0.77 >=1: 0.00 | chatter: med 0.85 p90 1.10 | unsat 5.4
+  E5 row1 x3, row3 x5/3, v1 x0.556       vel-mode: med 0.72 p90 1.17 >=1: 0.33 | pos-mode: med 0.69 p90 0.78 >=1: 0.00 | chatter: med 0.86 p90 1.09 | unsat 5.3
+  E6 row1 x2.5, row3 x5/3, all vel x0.65 vel-mode: med 0.77 p90 1.06 >=1: 0.21 | pos-mode: med 0.69 p90 0.79 >=1: 0.00 | chatter: med 0.79 p90 1.01 | unsat 5.3
+
+--- TRAIN turn
+  original                               vel-mode: med 0.68 p90 0.84 >=1: 0.00 | pos-mode: med 0.77 p90 0.85 >=1: 0.00 | chatter: med 0.82 p90 1.15 | unsat 5.5
+  E0 row1 x5/3, row3 x5/3                vel-mode: med 0.63 p90 0.89 >=1: 0.00 | pos-mode: med 0.79 p90 0.85 >=1: 0.00 | chatter: med 0.77 p90 1.10 | unsat 5.1
+  E1 row1 x2.5                           vel-mode: med 0.67 p90 0.88 >=1: 0.08 | pos-mode: med 0.77 p90 0.85 >=1: 0.00 | chatter: med 0.77 p90 1.06 | unsat 5.4
+  E2 row1 x2.5, row3 x5/3                vel-mode: med 0.65 p90 0.90 >=1: 0.08 | pos-mode: med 0.79 p90 0.86 >=1: 0.00 | chatter: med 0.77 p90 1.18 | unsat 5.1
+  E3 row1 x3, row3 x5/3                  vel-mode: med 0.66 p90 0.91 >=1: 0.09 | pos-mode: med 0.79 p90 0.88 >=1: 0.00 | chatter: med 0.77 p90 1.25 | unsat 5.1
+  E4 row1 x2.5, row3 x5/3, v1 x0.667     vel-mode: med 0.65 p90 0.92 >=1: 0.08 | pos-mode: med 0.78 p90 0.86 >=1: 0.00 | chatter: med 0.79 p90 1.20 | unsat 5.0
+  E5 row1 x3, row3 x5/3, v1 x0.556       vel-mode: med 0.65 p90 0.90 >=1: 0.08 | pos-mode: med 0.79 p90 0.87 >=1: 0.00 | chatter: med 0.79 p90 1.25 | unsat 5.0
+  E6 row1 x2.5, row3 x5/3, all vel x0.65 vel-mode: med 0.67 p90 0.90 >=1: 0.07 | pos-mode: med 0.77 p90 0.84 >=1: 0.00 | chatter: med 0.67 p90 1.10 | unsat 4.7
+
+--- TRAIN hold
+  original                               vel-mode: med 0.59 p90 0.64 >=1: 0.00 | pos-mode: med 0.33 p90 0.56 >=1: 0.00 | chatter: med 0.70 p90 0.87 | unsat 6.9
+  E0 row1 x5/3, row3 x5/3                vel-mode: med 0.54 p90 0.59 >=1: 0.00 | pos-mode: med 0.43 p90 0.66 >=1: 0.00 | chatter: med 0.77 p90 0.87 | unsat 6.0
+  E1 row1 x2.5                           vel-mode: med 0.58 p90 0.61 >=1: 0.00 | pos-mode: med 0.00 p90 0.61 >=1: 0.00 | chatter: med 0.99 p90 1.10 | unsat 6.9
+  E2 row1 x2.5, row3 x5/3                vel-mode: med 0.53 p90 0.61 >=1: 0.00 | pos-mode: med 0.43 p90 0.68 >=1: 0.00 | chatter: med 0.97 p90 1.07 | unsat 6.0
+  E3 row1 x3, row3 x5/3                  vel-mode: med 0.53 p90 0.62 >=1: 0.00 | pos-mode: med 0.44 p90 0.68 >=1: 0.00 | chatter: med 1.08 p90 1.24 | unsat 6.0
+  E4 row1 x2.5, row3 x5/3, v1 x0.667     vel-mode: med 0.55 p90 0.
+[output cut at 10,000 characters]
+```

@@ -1,0 +1,27 @@
+OUTPUT of code run 23 of at most 150:
+```
+dtypes {'W0': dtype('float64'), 'b0': dtype('float64'), 'W1': dtype('float64'), 'b1': dtype('float64'), 'W2': dtype('float64'), 'b2': dtype('float64')}
+edited net vs original net on transformed obs: max |diff| = 1.8331502066315508e-08
+fraction of normalised inputs clipped at 10 in data: 0.00020217190388170057  after transform: 0.00020217190388170057
+train [secant]: |err| mean 4.71 max 8.97 mm
+     q<0.1,h<0.05       n=  8732 |err| mean  4.82 p95  8.39 max  8.92 | along-lever err mean  0.35 range [-3.93, 4.89] | normal err range [-7.46, 8.00]
+     0.1<q<1.4,h<0.05   n=  7335 |err| mean  4.81 p95  8.59 max  8.92 | along-lever err mean  0.86 range [-3.76, 4.86] | normal err range [-7.46, 8.18]
+     0.05<h<0.3         n=  4676 |err| mean  4.83 p95  8.59 max  8.97 | along-lever err mean  0.08 range [-1.37, 2.27] | normal err range [-7.15, 8.37]
+     h>0.3              n= 29257 |err| mean  4.64 p95  8.59 max  8.96 | along-lever err mean  0.04 range [-0.01, 0.32] | normal err range [-7.81, 8.11]
+train [tangent]: |err| mean 6.25 max 11.25 mm
+     q<0.1,h<0.05       n=  8732 |err| mean  4.82 p95  8.39 max  8.92 | along-lever err mean  0.34 range [-3.92, 4.89] | normal err range [-7.45, 7.94]
+     0.1<q<1.4,h<0.05   n=  7335 |err| mean  4.82 p95  8.58 max  8.92 | along-lever err mean  0.74 range [-3.89, 4.86] | normal err range [-7.50, 7.94]
+     0.05<h<0.3         n=  4676 |err| mean  5.16 p95  9.00 max 10.19 | along-lever err mean -0.01 range [-1.61, 2.06] | normal err range [-8.82, 7.90]
+     h>0.3              n= 29257 |err| mean  7.21 p95 10.08 max 11.25 | along-lever err mean -0.02 range [-0.10, 0.04] | normal err range [-9.59, 7.30]
+target [secant]: |err| mean 4.70 max 8.76 mm
+     q<0.1,h<0.05       n=  2474 |err| mean  5.04 p95  8.67 max  8.68 | along-lever err mean  1.76 range [-3.81, 4.77] | normal err range [-7.27, 7.71]
+     0.1<q<1.4,h<0.05   n=  6115 |err| mean  4.75 p95  8.63 max  8.71 | along-lever err mean  1.46 range [-3.74, 4.72] | normal err range [-7.29, 7.92]
+     0.05<h<0.3         n=   844 |err| mean  2.80 p95  8.58 max  8.62 | along-lever err mean  0.14 range [-1.40, 0.81] | normal err range [ 0.57, 8.12]
+     h>0.3              n=   567 |err| mean  5.47 p95  8.76 max  8.76 | along-lever err mean -0.02 range [-0.05, 0.00] | normal err range [ 2.15, 7.85]
+target [tangent]: |err| mean 4.92 max 11.78 mm
+     q<0.1,h<0.05       n=  2474 |err| mean  5.04 p95  8.67 max  8.68 | along-lever err mean  1.76 range [-3.81, 4.75] | normal err range [-7.26, 7.69]
+     0.1<q<1.4,h<0.05   n=  6115 |err| mean  4.75 p95  8.67 max  8.71 | along-lever err mean  1.40 range [-3.78, 4.72] | normal err range [-7.28, 7.69]
+     0.05<h<0.3         n=   844 |err| mean  3.11 p95  8.97 max  9.91 | along-lever err mean -0.82 range [-1.64, 0.01] | normal err range [-0.65, 7.64]
+     h>0.3              n=   567 |err| mean  8.86 p95 11.78 max 11.78 | along-lever err mean -0.06 range [-0.18, 0.00] | normal err range [ 1.15, 7.03]
+
+```

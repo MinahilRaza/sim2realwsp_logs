@@ -1,0 +1,21 @@
+OUTPUT of code run 10 of at most 150:
+```
+free gripper motion samples: 413
+ a7 in (-1.01,-0.99]: n=  329 mean d(opening)/step = +0.00644  median +0.00728
+ a7 in (-0.99,-0.60]: n=   30 mean d(opening)/step = +0.00605  median +0.00736
+ a7 in (-0.60,-0.20]: n=   29 mean d(opening)/step = +0.00732  median +0.00762
+ a7 in (-0.20,+0.00]: n=    6 mean d(opening)/step = +0.00415  median +0.00679
+ a7 in (+0.00,+0.20]: n=    1 mean d(opening)/step = -0.00983  median -0.00983
+ a7 in (+0.20,+0.60]: n=    2 mean d(opening)/step = -0.00523  median -0.00523
+ a7 in (+0.60,+0.99]: n=   16 mean d(opening)/step = -0.00751  median -0.00771
+ep 1 opening: [0.0799 0.0799 0.0799 0.0799 0.0799 0.0799 0.0799 0.0799 0.0799 0.0799 0.0779 0.0734 0.0674 0.0606 0.0532 0.0473 0.0426 0.0427 0.0425 0.0423]
+      a7     : [-0.34 -0.31 -0.28 -0.25 -0.2  -0.17 -0.12 -0.09 -0.02  0.05  0.32  0.11  0.89  1.    1.    1.    1.    1.    0.79  0.63]
+ep 15 opening: [0.0798 0.0798 0.0798 0.0798 0.0799 0.0799 0.0799 0.0778 0.0734 0.0674 0.0605 0.0533 0.0488 0.0475 0.0425 0.0372 0.0352 0.0308 0.0283 0.0282]
+      a7     : [-0.32 -0.29 -0.23 -0.19 -0.12 -0.07  0.01  0.31  0.33  0.92  1.    1.    1.    1.    0.52  1.    0.93  0.92 -0.35  0.74]
+ speed 0.05: corr(u[t], opening[t+1]) in free motion = -0.9624
+ speed 0.1: corr(u[t], opening[t+1]) in free motion = -0.9930
+ speed 0.2: corr(u[t], opening[t+1]) in free motion = -0.9968
+ speed 0.5: corr(u[t], opening[t+1]) in free motion = -0.9745
+ speed 1.0: corr(u[t], opening[t+1]) in free motion = -0.9570
+
+```

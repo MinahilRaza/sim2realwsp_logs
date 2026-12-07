@@ -1,0 +1,9 @@
+OUTPUT of code run 24 of at most 150:
+```
+train: n=95 ez = +0.410*offset + 0.8636 (corr +0.61) | cz = -0.590*offset + 0.8636 | offset range -0.0084..+0.0184
+target: n=16 ez = +0.355*offset + 0.8624 (corr +0.51) | cz = -0.645*offset + 0.8624 | offset range -0.0059..+0.0187
+target closed-empty: mean uz 2.04 mm/step, mean |uz| 4.15
+train closed-empty: mean uz 2.30 mm/step, mean |uz| 4.68
+train reach-far mean |uz| 12.12
+
+```

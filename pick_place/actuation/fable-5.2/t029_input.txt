@@ -1,0 +1,9 @@
+OUTPUT of code run 28 of at most 150:
+```
+matched lift/carry pairs: 25  episodes: [0 3]  median joint distance 0.046
+normalised joint velocity difference target - train on pairs (mean): [-0.95  0.74 -1.04  0.26  0.02  0.81 -0.11]  after /0.71: [-0.86  0.27 -0.67  0.27  0.24  0.35 -0.4 ]
+  target unchanged       pre-clip |diff to train| arm 0.832 per joint [0.79 0.14 0.24 0.62 1.27 0.76 1.99] gripper 0.422 | clipped arm 0.402 per joint [0.6  0.   0.07 0.5  0.82 0.04 0.78]
+  target edited (X)      pre-clip |diff to train| arm 0.845 per joint [0.77 0.27 0.23 0.65 1.29 0.76 1.95] gripper 0.374 | clipped arm 0.370 per joint [0.57 0.   0.05 0.47 0.75 0.06 0.69]
+approach pairs: pre-clip arm |diff to train| unchanged 0.536  edited 0.459 | per joint unchanged [0.71 0.29 0.3  0.45 0.56 0.33 1.11]  edited [0.66 0.25 0.32 0.4  0.46 0.29 0.83]
+
+```

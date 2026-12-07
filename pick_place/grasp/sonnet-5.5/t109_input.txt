@@ -1,0 +1,20 @@
+OUTPUT of code run 107 of at most 150:
+```
+E1 only : 4
+    seed 2 33->47 (u235 at orig onset -0.74, z7 orig at onset +0.18, fingers qvel [ 0.001 -0.001])
+    seed 8 50->55 (u235 at orig onset -1.00, z7 orig at onset +0.48, fingers qvel [ 0. -0.])
+    seed 15 44->62 (u235 at orig onset +0.51, z7 orig at onset +0.03, fingers qvel [-0.  0.])
+    seed 21 35->47 (u235 at orig onset -1.00, z7 orig at onset +0.07, fingers qvel [ 0.001 -0.   ])
+R235 only : 3
+    seed 2 33->47 (u235 at orig onset -0.74, z7 orig at onset +0.18, fingers qvel [ 0.001 -0.001])
+    seed 9 61->56 (u235 at orig onset -1.00, z7 orig at onset +0.32, fingers qvel [-0.001  0.001])
+    seed 15 44->62 (u235 at orig onset +0.51, z7 orig at onset +0.03, fingers qvel [-0.  0.])
+both : 5
+    seed 2 33->47 (u235 at orig onset -0.74, z7 orig at onset +0.18, fingers qvel [ 0.001 -0.001])
+    seed 8 50->59 (u235 at orig onset -1.00, z7 orig at onset +0.48, fingers qvel [ 0. -0.])
+    seed 9 61->56 (u235 at orig onset -1.00, z7 orig at onset +0.32, fingers qvel [-0.001  0.001])
+    seed 15 44->62 (u235 at orig onset +0.51, z7 orig at onset +0.03, fingers qvel [-0.  0.])
+    seed 21 35->47 (u235 at orig onset -1.00, z7 orig at onset +0.07, fingers qvel [ 0.001 -0.   ])
+u235 in the 12 steps before first close: p5/p25/p50/p75/p95 [-1.    -1.    -1.    -1.     0.665]
+
+```

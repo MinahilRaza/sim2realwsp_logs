@@ -1,0 +1,43 @@
+OUTPUT of code run 102 of at most 150:
+```
+=== 20 recorded TARGET approaches (model) ===
+D2                     n= 20 | shallow 0.00 good 0.85 palm-first 0.15 abort 0.00 still approaching 0.00
+        depth at 30 mm: p10 2.32 med 2.74 p90 3.83 | at 25 mm: med 3.61 | min half-gap while shallower than 1 cm: p5 32.5 med 32.6 | dive rate med 2.9 mm/step
+      min half-gap while site between 1.5 cm above and 1 cm below top: min 32.4 p5 32.5 med 32.6 | frac < 30 mm: 0.00 | depth when half-gap first <= 28 mm: p5 2.34 p10 2.58 med 2.95; frac < 1.75: 0.00
+    seed   succ         cls   d33   d30   d25  max_depth  fmin_shallow  dive_rate
+19    40  False        good -3.40  2.34  2.69      15.87         32.48       2.22
+1      1  False  palm-first -1.31  3.81  4.20      14.63         32.71       2.50
+17    37  False        good -3.19  2.73  3.18      26.24         32.48       2.86
+16    35  False        good -0.57  2.30  3.03      12.16         32.68       2.86
+4      4  False        good -2.00  2.83  3.24      32.67         32.56       2.50
+5      5  False        good -3.73  2.32  3.04      12.78         32.61       3.33
+15    25  False        good -4.58  2.75  3.66      24.60         32.60       2.86
+14    24  False        good -3.02  2.24  3.06      22.99         32.61       2.86
+13    15  False        good  1.23  2.85  4.54      10.73         35.11       3.33
+18    39  False        good  1.97  2.34  2.73      29.13         35.45       1.54
+12    12   True        good -4.05  2.34  3.75      18.89         32.48       2.86
+0      0   True        good -1.80  2.70  3.68      11.67         32.48       3.33
+10    10   True        good  2.70  2.91  4.43      17.01         35.11       3.33
+8      8   True        good  1.25  2.44  3.29      18.00         35.12       2.86
+7      7   True        good  0.00  3.03  3.56      20.31         32.43       4.00
+6      6   True        good  1.70  2.76  3.32      14.35         35.11       2.86
+3      3   True  palm-first  0.81  3.98  4.42      20.66         32.68       3.33
+2      2   True        good  1.97  3.04  4.42       9.76         35.11       3.33
+11    11   True  palm-first -3.25  4.27  5.43      22.74         32.48       2.86
+9      9   True        good -1.08  2.52  4.23      14.87         32.53       4.00
+orig                   n= 20 | shallow 1.00 good 0.00 palm-first 0.00 abort 0.00 still approaching 0.00
+        depth at 30 mm: p10 -3.17 med -1.38 p90 0.30 | at 25 mm: med 0.92 | min half-gap while shallower than 1 cm: p5 30.4 med 30.6 | dive rate med 3.3 mm/step
+      min half-gap while site between 1.5 cm above and 1 cm below top: min 18.9 p5 20.0 med 24.7 | frac < 30 mm: 0.90 | depth when half-gap first <= 28 mm: p5 -2.72 p10 -2.65 med -0.46; frac < 1.75: 0.90
+=== size robustness: 100 train initial states, carton rest height varied (model) ===
+D2 carton origin 8 mm lower (to n=100 | shallow 0.00 good 0.90 palm-first 0.09 abort 0.01 still approaching 0.00
+        depth at 30 mm: p10 2.18 med 2.57 p90 3.26 | at 25 mm: med 3.48 | min half-gap while shallower than 1 cm: p5 32.3 med 34.0 | dive rate med 3.3 mm/step
+      min half-gap while site between 1.5 cm above and 1 cm below top: min 32.2 p5 32.4 med 35.1 | frac < 30 mm: 0.00 | depth when half-gap first <= 28 mm: p5 2.35 p10 2.49 med 2.96; frac < 1.75: 0.00
+D2 carton origin 8 mm higher (t n=100 | shallow 0.00 good 0.80 palm-first 0.18 abort 0.02 still approaching 0.00
+        depth at 30 mm: p10 2.37 med 2.93 p90 3.59 | at 25 mm: med 3.89 | min half-gap while shallower than 1 cm: p5 32.4 med 35.1 | dive rate med 3.1 mm/step
+      min half-gap while site between 1.5 cm above and 1 cm below top: min 32.2 p5 32.4 med 35.1 | frac < 30 mm: 0.00 | depth when half-gap first <= 28 mm: p5 2.42 p10 2.62 med 3.23; frac < 1.75: 0.00
+=== training environment (tall carton) ===
+D2 tall carton         n=100 | shallow 0.00 good 0.60 palm-first 0.39 abort 0.01 still approaching 0.00
+        depth at 30 mm: p10 2.44 med 3.12 p90 4.64 | at 25 mm: med 4.48 | min half-gap while shallower than 1 cm: p5 32.5 med 35.1 | dive rate med 2.9 mm/step
+      min half-gap while site between 1.5 cm above and 1 cm below top: min 32.2 p5 32.5 med 35.1 | frac < 30 mm: 0.00 | depth when half-gap first <= 28 mm: p5 2.51 p10 2.75 med 3.57; frac < 1.75: 0.00
+
+```

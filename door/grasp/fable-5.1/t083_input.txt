@@ -1,0 +1,24 @@
+OUTPUT of code run 82 of at most 150:
+```
+0 first obs div t= 4 act div t= 4 succ tr/tg 1 1 [('joint_vel', np.float32(0.0)), ('joint_acc', np.float32(0.00018)), ('gripper_qpos', np.float32(5e-05)), ('gripper_qvel', np.float32(0.00032))]
+1 first obs div t= 4 act div t= 4 succ tr/tg 1 0 [('joint_vel', np.float32(0.0)), ('joint_acc', np.float32(0.00019)), ('gripper_qpos', np.float32(5e-05)), ('gripper_qvel', np.float32(0.00033))]
+2 first obs div t= 2 act div t= 2 succ tr/tg 1 1 [('joint_pos', np.float32(0.0)), ('joint_pos_sin', np.float32(0.0)), ('joint_vel', np.float32(1e-05)), ('joint_acc', np.float32(0.00146))]
+3 first obs div t= 2 act div t= 2 succ tr/tg 1 1 [('joint_pos', np.float32(0.0)), ('joint_pos_sin', np.float32(0.0)), ('joint_vel', np.float32(1e-05)), ('joint_acc', np.float32(0.00137))]
+4 first obs div t= 4 act div t= 4 succ tr/tg 1 1 [('joint_vel', np.float32(0.0)), ('joint_acc', np.float32(0.00016)), ('gripper_qpos', np.float32(5e-05)), ('gripper_qvel', np.float32(0.00031))]
+5 first obs div t= 5 act div t= 6 succ tr/tg 1 0 [('handle_qpos', np.float32(0.0))]
+6 first obs div t= 4 act div t= 4 succ tr/tg 1 1 [('joint_vel', np.float32(0.0)), ('joint_acc', np.float32(0.00019)), ('gripper_qpos', np.float32(5e-05)), ('gripper_qvel', np.float32(0.00033))]
+7 first obs div t= 5 act div t= 6 succ tr/tg 1 1 [('handle_qpos', np.float32(0.0))]
+8 first obs div t= 4 act div t= 4 succ tr/tg 1 1 [('joint_vel', np.float32(0.0)), ('joint_acc', np.float32(0.00019)), ('gripper_qpos', np.float32(5e-05)), ('gripper_qvel', np.float32(0.00032))]
+9 first obs div t= 2 act div t= 2 succ tr/tg 0 1 [('joint_pos', np.float32(0.0)), ('joint_pos_sin', np.float32(0.0)), ('joint_vel', np.float32(1e-05)), ('joint_acc', np.float32(0.00146))]
+10 first obs div t= 4 act div t= 4 succ tr/tg 1 1 [('joint_vel', np.float32(0.0)), ('joint_acc', np.float32(0.00018)), ('gripper_qpos', np.float32(5e-05)), ('gripper_qvel', np.float32(0.00032))]
+11 first obs div t= 5 act div t= 5 succ tr/tg 0 1 [('handle_qpos', np.float32(0.0))]
+12 first obs div t= 4 act div t= 4 succ tr/tg 1 1 [('joint_vel', np.float32(0.0)), ('joint_acc', np.float32(0.00019)), ('gripper_qpos', np.float32(5e-05)), ('gripper_qvel', np.float32(0.00032))]
+13 first obs div t= 2 act div t= 2 succ tr/tg 1 1 [('joint_pos', np.float32(0.0)), ('joint_pos_sin', np.float32(0.0)), ('joint_vel', np.float32(1e-05)), ('joint_acc', np.float32(0.0013))]
+14 first obs div t= 4 act div t= 4 succ tr/tg 1 0 [('joint_vel', np.float32(0.0)), ('joint_acc', np.float32(0.00018)), ('gripper_qpos', np.float32(5e-05)), ('gripper_qvel', np.float32(0.00032))]
+15 first obs div t= 4 act div t= 4 succ tr/tg 1 1 [('joint_vel', np.float32(0.0)), ('joint_acc', np.float32(0.00017)), ('gripper_qpos', np.float32(5e-05)), ('gripper_qvel', np.float32(0.00031))]
+16 first obs div t= 4 act div t= 4 succ tr/tg 1 1 [('joint_vel', np.float32(0.0)), ('joint_acc', np.float32(0.00018)), ('gripper_qpos', np.float32(5e-05)), ('gripper_qvel', np.float32(0.00032))]
+17 first obs div t= 5 act div t= 6 succ tr/tg 1 1 [('handle_qpos', np.float32(0.0))]
+18 first obs div t= 4 act div t= 4 succ tr/tg 1 1 [('joint_vel', np.float32(0.0)), ('joint_acc', np.float32(0.00018)), ('gripper_qpos', np.float32(5e-05)), ('gripper_qvel', np.float32(0.00032))]
+19 first obs div t= 5 act div t= 6 succ tr/tg 1 1 [('handle_qpos', np.float32(0.0))]
+
+```

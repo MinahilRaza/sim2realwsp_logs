@@ -1,0 +1,24 @@
+OUTPUT of code run 1 of at most 150:
+```
+['target_rollouts.npz', 'policy.npz', 'rollout_labels.csv', 'edit_rules.json', 'train_rollouts.npz'] ['edited']
+file                 label  
+target_rollouts.npz  failure    18
+                     success     2
+train_rollouts.npz   failure     6
+                     success    94
+dtype: int64
+{'env': (), 'seed': (100,), 'success': (100,), 'episode_return': (100,), 'obs': (100, 500, 64), 'actions': (100, 500, 8), 'rewards': (100, 500), 'is_success': (100, 500), 'obs_fields': (16,)}
+{'door_pos': slice(0, 3, None), 'handle_pos': slice(3, 6, None), 'hinge_qpos': slice(6, 7, None), 'door_to_eef_pos': slice(7, 10, None), 'handle_to_eef_pos': slice(10, 13, None), 'handle_qpos': slice(13, 14, None), 'joint_pos': slice(14, 21, None), 'joint_pos_cos': slice(21, 28, None), 'joint_pos_sin': slice(28, 35, None), 'joint_vel': slice(35, 42, None), 'joint_acc': slice(42, 49, None), 'eef_pos': slice(49, 52, None), 'eef_quat': slice(52, 56, None), 'eef_quat_site': slice(56, 60, None), 'gripper_qpos': slice(60, 62, None), 'gripper_qvel': slice(62, 64, None)}
+train succ 0.94 ret 346.5288385073954
+target succ 0.1 ret 125.96478812376374
+[153.51709493 326.83990379  86.6592962  109.57274016  94.29293766
+  86.33132059  97.8736877  132.70237601 102.29031025  87.56693317
+ 110.3579178   89.00010269  98.81833126  89.40322316  82.75169324
+  93.4523245  109.43687829  98.10494512 106.21013749 364.11360847]
+[358.13476792 341.09298462 369.0349408  364.87553157 376.60848479
+ 378.15545908 377.93052982 377.36686764 372.19579292  79.06312443
+ 363.44930526 120.74952818 374.0304735  372.40433199 371.06012804
+ 376.03739628 363.40388301 350.48661546 373.46090441 367.07083707]
+dict_keys(['obs_mean', 'obs_var', 'epsilon', 'clip_obs'])
+
+```

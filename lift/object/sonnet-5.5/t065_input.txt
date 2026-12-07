@@ -1,0 +1,12 @@
+OUTPUT of code run 64 of at most 150:
+```
+edited: ['W2', 'b0', 'b2']
+col125 delta: [ 0.     -0.0794 -0.0026  0.0393  0.0006  0.017   0.      0.    ]  b2 delta: [ 0.     -0.0794 -0.0026  0.0393  0.0006  0.017   0.      0.    ]  gripper row untouched: True
+target hold mean commanded z add (mm/step): 5.607
+train hold mean commanded z add (mm/step): 5.677
+ep1: add 4.01 mm/step; predicted z_final k=0.52: 0.8506  k=0.8: 0.8479
+ep10: add 4.88 mm/step; predicted z_final k=0.52: 0.8465  k=0.8: 0.8433
+ep15: add 5.05 mm/step; predicted z_final k=0.52: 0.8465  k=0.8: 0.8431
+['b0.npy', 'b2.npy', 'W2.npy']
+
+```

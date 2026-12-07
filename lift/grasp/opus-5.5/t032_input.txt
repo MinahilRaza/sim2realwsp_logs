@@ -1,0 +1,19 @@
+OUTPUT of code run 31 of at most 150:
+```
+FixA train
+   reach far                  mean da j1 -0.0057 j3 +0.0033 j5 +0.0028 | duz +0.209 mm/step | max|da| 0.046 | a7 change 0.0e+00
+   open near cube             mean da j1 -0.0083 j3 +0.0053 j5 +0.0038 | duz +0.311 mm/step | max|da| 0.046 | a7 change 0.0e+00
+   closing, cube on table     mean da j1 -0.0390 j3 +0.0247 j5 +0.0126 | duz +1.432 mm/step | max|da| 0.046 | a7 change 0.0e+00
+   lifted held                mean da j1 -0.0456 j3 +0.0246 j5 +0.0216 | duz +1.653 mm/step | max|da| 0.046 | a7 change 0.0e+00
+   low held 0.823-0.84        mean da j1 -0.0224 j3 +0.0251 j5 +0.0204 | duz +1.031 mm/step | max|da| 0.046 | a7 change 0.0e+00
+   closed empty               mean da j1 -0.0414 j3 +0.0249 j5 +0.0212 | duz +1.541 mm/step | max|da| 0.046 | a7 change 0.0e+00
+FixA target
+   reach far                  mean da j1 -0.0096 j3 +0.0057 j5 +0.0048 | duz +0.356 mm/step | max|da| 0.046 | a7 change 0.0e+00
+   open near cube             mean da j1 -0.0072 j3 +0.0047 j5 +0.0035 | duz +0.271 mm/step | max|da| 0.045 | a7 change 0.0e+00
+   closing, cube on table     mean da j1 -0.0390 j3 +0.0243 j5 +0.0149 | duz +1.437 mm/step | max|da| 0.046 | a7 change 0.0e+00
+   lifted held                mean da j1 -0.0450 j3 +0.0244 j5 +0.0214 | duz +1.632 mm/step | max|da| 0.046 | a7 change 0.0e+00
+   low held 0.823-0.84        mean da j1 -0.0405 j3 +0.0255 j5 +0.0210 | duz +1.524 mm/step | max|da| 0.046 | a7 change 0.0e+00
+   closed empty               mean da j1 -0.0402 j3 +0.0251 j5 +0.0215 | duz +1.515 mm/step | max|da| 0.046 | a7 change 0.0e+00
+dff [ 0.     -0.0464  0.      0.0266  0.      0.022   0.      0.    ] ideal duz 1.701
+
+```

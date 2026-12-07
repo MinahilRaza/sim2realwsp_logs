@@ -1,0 +1,20 @@
+OUTPUT of code run 38 of at most 150:
+```
+train closing steps n=684: premature-lift steps (vz>0.0002) orig 212 cand 224 ; mean dvz +0.00023 max +0.00282
+target closing steps n=121: premature-lift steps (vz>0.0002) orig 22 cand 30 ; mean dvz +0.00026 max +0.00159
+largest per-step changes: (ep, t, output, orig->cand, qsum, cubez)
+  ep  10 t  90 out 1: +0.36 -> -0.86 | qsum 0.0598 cubez 0.8240 eefz 0.8324
+  ep  18 t  92 out 1: +0.13 -> -0.95 | qsum 0.0557 cubez 0.8247 eefz 0.8424
+  ep  18 t  93 out 1: +0.38 -> -0.67 | qsum 0.0556 cubez 0.8261 eefz 0.8439
+  ep  16 t  96 out 1: +0.19 -> -0.84 | qsum 0.0589 cubez 0.8271 eefz 0.8390
+  ep  67 t  88 out 1: -0.06 -> -1.00 | qsum 0.0516 cubez 0.8224 eefz 0.8444
+  ep  37 t  97 out 1: -0.10 -> -0.98 | qsum 0.0610 cubez 0.8261 eefz 0.8396
+  ep  18 t  91 out 1: -0.11 -> -0.97 | qsum 0.0559 cubez 0.8232 eefz 0.8408
+  ep  16 t  95 out 1: +0.01 -> -0.85 | qsum 0.0591 cubez 0.8255 eefz 0.8374
+  ep  67 t  89 out 1: +0.68 -> -0.15 | qsum 0.0498 cubez 0.8238 eefz 0.8463
+  ep  18 t  94 out 1: +0.16 -> -0.63 | qsum 0.0555 cubez 0.8269 eefz 0.8447
+  ep  10 t  92 out 1: +0.27 -> -0.49 | qsum 0.0596 cubez 0.8278 eefz 0.8359
+  ep 100 t  88 out 1: +0.77 -> +0.01 | qsum 0.0768 cubez 0.8238 eefz 0.8239
+fraction of all steps with max|da|>0.5: 0.0379 ; >0.3: 0.5276
+
+```

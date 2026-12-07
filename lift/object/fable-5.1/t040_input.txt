@@ -1,0 +1,18 @@
+OUTPUT of code run 39 of at most 150:
+```
+total linearised dvz from removing finger common mode: 0.00015 (actual edit A gave +0.00015)
+top h0 units by |contribution|: unit, contribution, w_cm, w_antisym, mean h0 (target hover), mean h0 (train hover), mean h0 (approach)
+   87  +0.00002  w_cm +0.112  w_as +0.068  h0: tg +0.07 tr -0.26 ap -0.95
+  148  -0.00001  w_cm -0.105  w_as -0.155  h0: tg +0.01 tr +0.12 ap -0.78
+  151  +0.00001  w_cm +0.107  w_as -0.055  h0: tg +0.01 tr -0.13 ap -0.94
+  111  +0.00001  w_cm +0.196  w_as -0.069  h0: tg +0.45 tr +0.69 ap -0.97
+   32  +0.00001  w_cm -0.117  w_as -0.022  h0: tg +0.05 tr +0.05 ap +0.83
+  102  +0.00001  w_cm +0.127  w_as -0.095  h0: tg -0.03 tr +0.14 ap -0.66
+   98  -0.00001  w_cm -0.136  w_as -0.057  h0: tg +0.52 tr +0.70 ap -0.91
+    5  +0.00001  w_cm -0.137  w_as -0.069  h0: tg +0.36 tr +0.59 ap -0.31
+  182  +0.00001  w_cm -0.054  w_as -0.114  h0: tg +0.24 tr +0.58 ap +0.37
+   33  +0.00001  w_cm -0.121  w_as +0.010  h0: tg -0.18 tr -0.43 ap +0.79
+units with |contribution| > 10% of max: 89 ; share of top-10: 0.23
+top h1 units for lift command (target hover): [(125, 0.00031), (64, 0.00023), (218, 0.00017), (191, 0.00015), (128, -0.00012), (42, -0.00012), (54, 0.0001), (202, 0.0001)]
+
+```

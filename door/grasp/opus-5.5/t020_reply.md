@@ -1,0 +1,8 @@
+HYPOTHESIS: The target gripper's fingers are weak and slow (force-limited, about 0.05 m/s). The policy's approach leaves the handle about 3.8–4.4 cm to the side along the finger axis, right where finger 1 sits when open. In training, finger 1 usually forces its way past the lever (nudging the handle about 0.05–0.1 rad), and the weak target finger can't, so a hover/jam attractor that already exists in training (training failures 34, 49, 78, 9, 56) becomes much more frequent.
+
+All three training failures without finger lag are the same hover: fingers fully open, the handle stuck at local y ≈ +0.041–0.044 (finger 1's position), the hand static, and a7 saturated toward open for over 100 steps. So the jam doesn't need a blocked finger; it is a geometric attractor of the policy's approach in which finger 1 is pressed against the handle. The weak target finger just makes ending up there more likely. To choose between "open earlier" and "change the lateral approach", I need to see how successful grasps get the handle into the gap. I'll trace the handle position in the gripper frame, the finger positions and the handle angle in successful training episodes, from opening onset to grasp. If successful grasps always show the handle angle rising while local y passes 0.04 (finger 1 pushing the lever down), the grasp depends on finger force, and the edit should move the handle away from finger 1 rather than open earlier.
+
+```python
+for i in [0,3,12]:
+    print('train ep',i); trace_local(O,A,i,range(int(ct_tr.t_open[i])-6, int(ct_tr.t_open[i])+40,3))
+```

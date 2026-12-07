@@ -1,0 +1,24 @@
+OUTPUT of code run 89 of at most 150:
+```
+def handle_frame(o, robot):
+    hs = F['handle0_xpos'] if robot==0 else F['handle1_xpos']
+    h=o[hs]; p=o[0:3]; u=p[:2]-h[:2]; u=u/np.linalg.norm(u); v=np.array([-u[1],u[0]])
+    R = np.array([[u[0],u[1],0],[v[0],v[1],0],[0,0,1]]); return R  # rows: inward, along, up
+
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-87>", line 19, in <module>
+    rows.append([lab, rw.seed, rw.arm, rw.t0, rw.burst, rec, *np.round(stall_detail(O,A,e,int(rw.arm),int(rw.t0)),1)])
+                                                                       ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell-87>", line 8, in stall_detail
+    im = intended_motion(o,a,r)*1000           # mm/step in handle frame
+         ~~~~~~~~~~~~~~~^^^^^^^
+  File "<cell-10>", line 15, in intended_motion
+    q=o[qs]; J=jac(q,robot); dq=0.05*(a[:7] if robot==0 else a[8:15])
+               ~~~^^^^^^^^^
+TypeError: jac() missing 1 required positional argument: 'yaw'
+
+```

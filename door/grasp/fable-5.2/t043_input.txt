@@ -1,0 +1,54 @@
+OUTPUT of code run 42 of at most 150:
+```
+TARGET per-episode: success | n det>0.5 | first,last step det>0.5 | dist at those (mean) | handle_q range there | first step f0>=0.035 | first step handle_q>0.5 | first hinge>0.3
+ep 0 S n=0 | f0open@64 hturn@106 open@209
+ep 1 F n=0 | f0open@54 hturn@91 open@242
+ep 2 S n=0 | f0open@56 hturn@88 open@168
+ep 3 S n=0 | f0open@58 hturn@86 open@192
+ep 4 S n=0 | f0open@47 hturn@91 open@173
+ep 5 F n=455 steps  45..499 dist mean 0.036 min 0.035 | hq 0.02..0.20 | f0open@None hturn@None open@None | dev mean 1.68 | a7 edit mean -0.99 orig -0.24
+ep 6 S n= 19 steps  41.. 59 dist mean 0.031 min 0.027 | hq 0.01..0.12 | f0open@60 hturn@93 open@181 | dev mean 1.83 | a7 edit mean -0.93 orig -0.36
+ep 7 S n= 68 steps  32.. 99 dist mean 0.039 min 0.032 | hq -0.03..0.08 | f0open@100 hturn@147 open@238 | dev mean 2.06 | a7 edit mean -0.94 orig -0.20
+ep 8 S n=0 | f0open@52 hturn@91 open@184
+ep 9 S n=323 steps  31..353 dist mean 0.046 min 0.038 | hq -0.24..0.09 | f0open@354 hturn@417 open@497 | dev mean 1.57 | a7 edit mean -0.80 orig -0.11
+ep10 S n=0 | f0open@50 hturn@86 open@194
+ep11 S n=0 | f0open@52 hturn@91 open@168
+ep12 S n=0 | f0open@54 hturn@92 open@175
+ep13 S n=0 | f0open@55 hturn@90 open@167
+ep14 F n= 52 steps  52..103 dist mean 0.034 min 0.033 | hq 0.04..0.32 | f0open@111 hturn@131 open@None | dev mean 1.38 | a7 edit mean -0.98 orig -0.37
+ep15 S n=0 | f0open@50 hturn@86 open@171
+ep16 S n= 22 steps  38.. 59 dist mean 0.036 min 0.023 | hq 0.00..0.06 | f0open@60 hturn@95 open@204 | dev mean 1.97 | a7 edit mean -0.92 orig -0.32
+ep17 S n=0 | f0open@65 hturn@116 open@202
+ep18 S n=  3 steps  42.. 45 dist mean 0.030 min 0.028 | hq 0.03..0.05 | f0open@50 hturn@82 open@182 | dev mean 1.21 | a7 edit mean -0.42 orig 0.09
+ep19 S n=  2 steps  50.. 52 dist mean 0.026 min 0.025 | hq 0.01..0.02 | f0open@56 hturn@92 open@194 | dev mean 1.13 | a7 edit mean -0.32 orig 0.18
+
+TRAIN episodes with handle_q < -0.15:
+ep 9 F n=127 steps 373..499 hq min -0.265 det max 0.048 mean 0.028 | action dev mean 0.038 max 0.060
+ep20 S n= 26 steps  23.. 48 hq min -0.301 det max 0.065 mean 0.046 | action dev mean 0.062 max 0.129
+ep34 F n=314 steps 186..499 hq min -0.443 det max 0.208 mean 0.113 | action dev mean 0.192 max 0.366
+ep49 F n=162 steps 338..499 hq min -0.272 det max 0.051 mean 0.029 | action dev mean 0.038 max 0.060
+ep50 S n=  9 steps  24.. 32 hq min -0.198 det max 0.026 mean 0.022 | action dev mean 0.034 max 0.046
+ep51 S n= 19 steps  26.. 44 hq min -0.225 det max 0.033 mean 0.028 | action dev mean 0.035 max 0.054
+ep56 F n=234 steps 266..499 hq min -0.465 det max 0.252 mean 0.092 | action dev mean 0.147 max 0.482
+ep78 F n= 14 steps 486..499 hq min -0.157 det max 0.017 mean 0.016 | action dev mean 0.017 max 0.018
+ep96 S n= 11 steps  26.. 36 hq min -0.167 det max 0.018 mean 0.017 | action dev mean 0.023 max 0.039
+
+TRAIN episodes with det>0.5: 
+ep 7 S n=  4 steps  33.. 36 hq 0.03..0.05
+ep 9 F n= 85 steps  31..115 hq 0.02..0.09
+ep11 F n= 22 steps  54.. 76 hq 0.06..0.20
+ep24 S n=  2 steps  39.. 40 hq 0.03..0.04
+ep47 S n=  4 steps  39.. 42 hq 0.02..0.03
+ep49 F n=  2 steps  36.. 37 hq 0.02..0.02
+ep53 S n= 23 steps  34.. 66 hq 0.01..0.16
+ep56 F n= 27 steps  36.. 62 hq 0.01..0.04
+ep57 S n=  1 steps  37.. 37 hq 0.02..0.02
+ep63 S n=  1 steps  40.. 40 hq 0.02..0.02
+ep64 S n=  2 steps  40.. 41 hq 0.01..0.01
+ep66 S n=  1 steps  39.. 39 hq 0.01..0.01
+ep69 S n=  1 steps  40.. 40 hq 0.01..0.01
+ep74 S n=  2 steps  36.. 37 hq 0.03..0.04
+ep78 F n=  3 steps  39.. 41 hq 0.02..0.02
+ep98 S n=  3 steps  34.. 36 hq 0.03..0.05
+
+```

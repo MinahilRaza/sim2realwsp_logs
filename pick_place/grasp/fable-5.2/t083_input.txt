@@ -1,0 +1,49 @@
+OUTPUT of code run 82 of at most 150:
+```
+def edit_approach(Wd, delta, units=A_units, signs=sA):
+    Wn = {k: np.array(v, copy=True) for k, v in Wd.items()}
+    for u, s in zip(units, signs): Wn['W2'][7, u] += s*delta/(2*len(units))
+    Wn['b2'][7] += delta/2
+    return Wn
+
+-----
+def edit_bias(Wd, delta):
+    Wn = {k: np.array(v, copy=True) for k, v in Wd.items()}; Wn['b2'][7] += delta; return Wn
+
+-----
+def edit_combined(Wd, delta, kappa, units=A_units, signs=sA):
+    """gripper output += delta while the phase units are in their approach state, -= kappa once they have switched (hold/carry/after)."""
+    Wn = {k: np.array(v, copy=True) for k, v in Wd.items()}
+    X = (delta + kappa)/2.0
+    for u, s in zip(units, signs): Wn['W2'][7, u] += s*X/len(units)
+    Wn['b2'][7] += (delta - kappa)/2.0
+    return Wn
+
+-----
+def edit_input_scale(Wd, cols, lam):
+    """policy perceives lam * obs[cols] (affine remap of the normalised input: x' = lam*x + (lam-1)*mean/std)."""
+    Wn = {k: np.array(v, copy=True) for k, v in Wd.items()}
+    for j in cols:
+        Wn['b0'] = Wn['b0'] + Wn['W0'][:, j]*(lam - 1)*mean_[j]/std_[j]
+        Wn['W0'][:, j] = Wn['W0'][:, j]*lam
+    return Wn
+
+-----
+def edit_release_phase(Wd, kappa, units=A_units, signs=sA):          # constant reduction after the phase units have switched (hold, carry, post)
+    Wn = {k: np.array(v, copy=True) for k, v in Wd.items()}
+    for u, s in zip(units, signs): Wn['W2'][7, u] += s*kappa/(2*len(units))
+    Wn['b2'][7] += -kappa/2
+    return Wn
+
+-----
+def edit_release_progress(Wd, kappa, units=C_units, signs=sC):
+    Wn = {k: np.array(v, copy=True) for k, v in Wd.items()}
+    for u, s in zip(units, signs): Wn['W2'][7, u] += -s*kappa/(2*len(units))
+    Wn['b2'][7] += -kappa/2
+    return Wn
+
+-----
+A_units [139, 130, 19, 58, 70, 25, 102] C_units [2, 76, 74, 180] clean_units [139, 130, 214, 52, 88, 237, 53, 129, 19, 102, 70, 58, 25]
+delta 0.8 kappa 3.0
+
+```

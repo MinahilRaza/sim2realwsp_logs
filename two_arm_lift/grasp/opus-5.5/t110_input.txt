@@ -1,0 +1,18 @@
+OUTPUT of code run 108 of at most 150:
+```
+) with 25% >5 steps early;
+  F1g.30 median 0 (both yaw signs ~0/+2), 62% within +-2. Old 0.03-threshold calibration overestimated the needed lead.
+- Rejected: velocity unit 238 gate (C1/C2; suppresses retries 4.8%, early tail), unit 0 gate (hover high 29%), 'physical' amp 0.62 from a7 rise (median -3).
+
+## Runs 105-108 FINAL (submitted: F1g.30 = /work/edited = /work/best_4)
+- Edit: W2[7,31] -= 0.0802, W2[7,202] -= 0.0802, b2[7] += 0.1566 (offset 0.30 at median pre-onset approach state, 0 at hold median). Only a7 (robot0 gripper) changes.
+- Gripper-speed robustness (contact-lag median, target model): r=.09 +3 | .111 0 | .13 -1 | .15 -2 (best3: +1/-2/-3/-5).
+- Replay check: real fingers ~1 step slower than ramp model in both envs => true target lag of F1g.30 ~ +1 (slightly late, safe side); orig ~ +5 (real +5..+6).
+- Final table (contact lag median / within+-2 / <-5 ; high closes ; train-gripper lag median / high ; retry->close ; arm change p99):
+  orig +4/.13/.06 ; .03 ; -2/.04 ; 0 ; 0 | F1 const .30: 0/.58/.15 ; .07 ; -6/.25 ; .048 ; 0 | F1g.30: 0/.62/.14 ; .07 ; -5/.23 ; .015 ; 0
+  best3 -2/.47/.25 ; .12 ; -8/.34 ; .021 ; 0 | C2 -2/.42/.22 ; .09 ; -7/.30 ; .048 ; 0 | F2 vel x1.9: +4/.13/.05 ; .03 ; -2/.08 ; .003 ; 0.85 (arms perturbed, timing unchanged)
+- Expect: target success modestly up (orig ~87%; env-caused robot0 failures ~7-9 pts addressable; added early-close risk ~+4 pts high closes) -> net + few pts, uncertain. Train env reported score likely lower (early closes).
+
+['W2', 'b2'] 0.0 0.0
+
+```

@@ -1,0 +1,15 @@
+OUTPUT of code run 69 of at most 150:
+```
+rbin   (-0.2, -0.07]  (-0.07, -0.05]  (-0.05, -0.035]  (-0.035, -0.02]  (-0.02, 0.1]
+n              11.00           55.00            47.00            54.00         73.00
+stuck           0.64            0.22             0.17             0.07          0.04
+TRAIN  orig             r0: t@x  24.6 rad@x -0.018 Pstuck 0.10 hover 0.00 | r1: t@x  24.8 rad@x -0.030 Pstuck 0.14 hover 0.00
+TARGET orig             r0: t@x  12.6 rad@x -0.058 Pstuck 0.29 hover 0.00 | r1: t@x  13.8 rad@x -0.061 Pstuck 0.36 hover 0.00
+TARGET drive x0.75       r0: t@x  18.7 rad@x -0.047 Pstuck 0.24 hover 0.00 | r1: t@x  24.7 rad@x -0.051 Pstuck 0.31 hover 0.00
+TARGET drive x1.00       r0: t@x  22.5 rad@x -0.041 Pstuck 0.24 hover 0.00 | r1: t@x  29.6 rad@x -0.049 Pstuck 0.32 hover 0.05
+TARGET drive x1.25       r0: t@x  25.6 rad@x -0.046 Pstuck 0.24 hover 0.10 | r1: t@x  33.3 rad@x -0.058 Pstuck 0.30 hover 0.30
+TARGET qshift           r0: t@x  12.0 rad@x -0.059 Pstuck 0.30 hover 0.00 | r1: t@x  14.1 rad@x -0.054 Pstuck 0.26 hover 0.00
+TARGET qshift+drive x.75 r0: t@x  17.2 rad@x -0.048 Pstuck 0.26 hover 0.00 | r1: t@x  24.3 rad@x -0.045 Pstuck 0.24 hover 0.00
+TRAIN  drive x1.0 (ungated check) r0: t@x  40.8 rad@x -0.012 Pstuck 0.10 hover 0.10 | r1: t@x  46.2 rad@x -0.042 Pstuck 0.20 hover 0.40
+
+```

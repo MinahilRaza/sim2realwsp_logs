@@ -1,0 +1,33 @@
+OUTPUT of code run 54 of at most 150:
+```
+baseline |cmd| r0 z 0.0162 y 0.0107 ; r1 z 0.0186 y 0.0141
+                       r0_z   r0_y   r1_z   r1_y
+group                                           
+robot0_joint_vel      10.69  23.45  10.29  16.80
+robot1_joint_vel       7.65  15.48   8.18  12.92
+gripper0_to_handle0    5.59  10.13   4.94   8.31
+robot1_joint_acc       5.13  11.31   5.65   9.95
+gripper1_to_handle1    4.81   9.48   8.45  14.21
+robot0_joint_acc       4.67   8.52   6.38  10.57
+robot0_gripper_qvel    3.99   7.90   1.90   3.33
+robot1_gripper_qvel    2.92   7.05   3.81   6.76
+robot0_joint_pos_sin   2.68   5.38   2.25   3.54
+robot0_joint_pos_cos   2.60   5.68   2.02   3.08
+robot1_joint_pos       2.50   4.73   2.48   3.81
+robot1_joint_pos_cos   2.37   4.20   2.60   4.63
+robot0_joint_pos       2.35   5.10   2.37   3.89
+robot1_eef_quat        2.35   4.20   2.67   4.10
+robot1_joint_pos_sin   2.27   4.45   2.60   4.42
+robot0_eef_quat_site   2.18   3.95   2.74   4.99
+robot1_eef_quat_site   2.11   4.15   1.60   2.47
+handle0_xpos           1.33   2.80   0.97   1.81
+robot1_gripper_qpos    1.00   2.43   1.59   2.59
+robot0_gripper_qpos    0.95   1.86   1.19   1.88
+robot0_eef_quat        0.93   1.77   1.01   1.64
+pot_quat               0.91   1.88   0.57   0.96
+robot0_eef_pos         0.77   1.54   0.73   1.18
+robot1_eef_pos         0.74   1.43   1.00   1.60
+pot_pos                0.59   1.31   0.70   1.41
+handle1_xpos           0.41   0.75   1.03   1.78
+
+```

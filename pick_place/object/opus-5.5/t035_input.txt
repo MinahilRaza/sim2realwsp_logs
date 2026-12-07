@@ -1,0 +1,18 @@
+OUTPUT of code run 34 of at most 150:
+```
+units driving descent in approach (most negative vz contribution, mm/step):
+25 approach:-5.13 plunge:-3.97 lift:+5.28 place:+4.92 | h1 mean approach:-1.00 plunge:-0.74 lift:+1.00 place:+1.00 | W2grip -0.041
+58 approach:-4.98 plunge:-1.11 lift:+5.07 place:+4.63 | h1 mean approach:-1.00 plunge:-0.16 lift:+1.00 place:+0.99 | W2grip +0.042
+90 approach:-4.04 plunge:-0.82 lift:+2.45 place:-1.42 | h1 mean approach:-0.95 plunge:-0.14 lift:+0.55 place:-0.35 | W2grip -0.022
+47 approach:-3.81 plunge:-0.37 lift:-0.83 place:-2.12 | h1 mean approach:+0.98 plunge:+0.02 lift:+0.20 place:+0.57 | W2grip +0.019
+117 approach:-3.75 plunge:-3.87 lift:-4.17 place:-3.93 | h1 mean approach:-0.94 plunge:-0.97 lift:-1.00 place:-0.99 | W2grip -0.011
+145 approach:-3.62 plunge:+2.18 lift:+1.30 place:-3.49 | h1 mean approach:-0.86 plunge:+0.52 lift:+0.28 place:-0.83 | W2grip +0.093
+130 approach:-3.53 plunge:-0.64 lift:+3.63 place:+3.24 | h1 mean approach:+1.00 plunge:+0.14 lift:-1.00 place:-0.98 | W2grip -0.042
+151 approach:-3.20 plunge:-1.88 lift:-0.67 place:-1.87 | h1 mean approach:+0.99 plunge:+0.53 lift:+0.22 place:+0.64 | W2grip -0.008
+74 approach:-3.09 plunge:-4.12 lift:+0.56 place:+4.38 | h1 mean approach:+0.72 plunge:+0.97 lift:-0.13 place:-0.98 | W2grip +0.046
+0 approach:-3.08 plunge:-1.62 lift:+2.72 place:+0.82 | h1 mean approach:+0.92 plunge:+0.47 lift:-0.74 place:-0.22 | W2grip -0.049
+134 approach:-3.00 plunge:-1.09 lift:+5.00 place:-2.01 | h1 mean approach:+0.50 plunge:+0.17 lift:-0.74 place:+0.33 | W2grip -0.121
+19 approach:-2.72 plunge:-0.80 lift:+2.71 place:+2.36 | h1 mean approach:-0.99 plunge:-0.23 lift:+1.00 place:+0.98 | W2grip +0.026
+total vz per phase (mm/step): {'approach': np.float64(-3.2), 'plunge': np.float64(-15.8), 'lift': np.float64(35.9), 'place': np.float64(1.6)}
+
+```

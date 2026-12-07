@@ -1,0 +1,30 @@
+OUTPUT of code run 34 of at most 150:
+```
+lateral probes. equilibrium shift = gripper displacement towards the cube at which lateral drive vanishes (approach states)
+
+orig
+  approach: far-side shift +0.1 mm, near-side +0.8 mm
+  in hand, far-side cube (pre-lift): drive at recorded -4.37 mm/step; slope vs rigid lateral displacement -0.243 per mm (negative = stable)
+  steady hold: drive at recorded -0.125; slope -0.298 per mm; equilibrium displacement -0.4 mm
+
+eef-y reading x0.5
+  approach: far-side shift +2.2 mm, near-side +0.5 mm
+  in hand, far-side cube (pre-lift): drive at recorded -1.64 mm/step; slope vs rigid lateral displacement -0.222 per mm (negative = stable)
+  steady hold: drive at recorded -0.047; slope -0.237 per mm; equilibrium displacement -0.2 mm
+
+eef-y reading x0.0
+  approach: far-side shift +5.0 mm, near-side +0.1 mm
+  in hand, far-side cube (pre-lift): drive at recorded +1.46 mm/step; slope vs rigid lateral displacement -0.157 per mm (negative = stable)
+  steady hold: drive at recorded +0.026; slope -0.160 per mm; equilibrium displacement +0.2 mm
+
+cube-y shift +6 mm (all units)
+  approach: far-side shift +3.9 mm, near-side +4.6 mm
+  in hand, far-side cube (pre-lift): drive at recorded -0.82 mm/step; slope vs rigid lateral displacement -0.292 per mm (negative = stable)
+  steady hold: drive at recorded +2.857; slope -0.291 per mm; equilibrium displacement +8.6 mm
+
+selective C gain 1.2
+  approach: far-side shift +4.2 mm, near-side +0.2 mm
+  in hand, far-side cube (pre-lift): drive at recorded -1.53 mm/step; slope vs rigid lateral displacement -0.228 per mm (negative = stable)
+  steady hold: drive at recorded -0.054; slope -0.246 per mm; equilibrium displacement -0.2 mm
+
+```

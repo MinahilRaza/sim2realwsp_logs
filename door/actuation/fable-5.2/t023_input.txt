@@ -1,0 +1,16 @@
+OUTPUT of code run 22 of at most 150:
+```
+original  approach least-damped velocity-type mode: mean |root| 0.93; joint participation (velocity components) [0.15 0.12 0.09 0.1  0.25 0.14 0.16]
+original  turn     least-damped velocity-type mode: mean |root| 0.96; joint participation (velocity components) [0.12 0.02 0.08 0.1  0.37 0.13 0.18]
+s=5/3     approach least-damped velocity-type mode: mean |root| 1.07; joint participation (velocity components) [0.15 0.06 0.1  0.08 0.3  0.11 0.2 ]
+s=5/3     turn     least-damped velocity-type mode: mean |root| 1.10; joint participation (velocity components) [0.06 0.   0.06 0.04 0.42 0.11 0.3 ]
+turn states (target): diag d a_j/d v_j [-4.2 -2.5  0.1 -4.5 -9.  -4.6 -6.9] 
+   diag d a_j/d acc_j [-0.23  0.11  0.05 -0.16  0.08  0.12 -0.05] 
+   diag total d a_j/d q_j [ -9.8 -11.2 -10.9 -20.7 -21.5  -5.2 -55.2] 
+   fraction saturated [0.25 0.86 0.24 0.59 0.01 0.24 0.  ]
+mean clipped command in target turn phase [ 0.72  0.98  0.68  0.87 -0.12  0.53  0.09]
+mean clipped command in target, handle > 1.0 and door not yet open [ 0.54  0.13  0.99  0.99 -0.47  0.63 -0.16]
+mean clipped command in target while door swings open (hinge>0.1) [ 0.18  0.    0.82  0.99 -0.34  0.12  0.12]
+mean clipped command in train  while door swings open (hinge>0.1) [ 0.23 -0.    0.72  0.9  -0.34  0.22 -0.  ]
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 16 of at most 150:
+```
+saved edit, train hold: unstable frac 0.34 | period median 11.2 (unstable ones 11.0) | joint participation all [0.14 0.07 0.2  0.19 0.11 0.17 0.11] unstable [0.14 0.05 0.21 0.18 0.14 0.18 0.11]
+saved (avg S, reach D)         median/frac>1: tr reach 0.872/0.00 | ta reach 0.864/0.00 | tr grasp 0.945/0.07 | ta grasp 0.941/0.02 | tr lift 0.983/0.27 | ta lift 0.941/0.08 | tr hold 0.987/0.34 | ta hold 0.949/0.08
+late S, reach D                median/frac>1: tr reach 0.871/0.00 | ta reach 0.878/0.00 | tr grasp 0.932/0.02 | ta grasp 0.926/0.00 | tr lift 0.950/0.08 | ta lift 0.932/0.03 | tr hold 0.954/0.06 | ta hold 0.941/0.00
+late S, late D                 median/frac>1: tr reach 0.870/0.00 | ta reach 0.877/0.00 | tr grasp 0.928/0.02 | ta grasp 0.923/0.00 | tr lift 0.941/0.06 | ta lift 0.927/0.01 | tr hold 0.947/0.04 | ta hold 0.937/0.00
+saved, alpha_v=0               median/frac>1: tr reach 0.874/0.00 | ta reach 0.870/0.00 | tr grasp 0.945/0.06 | ta grasp 0.940/0.02 | tr lift 0.971/0.13 | ta lift 0.942/0.07 | tr hold 0.974/0.14 | ta hold 0.945/0.04
+saved, no lead                 median/frac>1: tr reach 0.927/0.01 | ta reach 0.914/0.01 | tr grasp 0.980/0.31 | ta grasp 0.963/0.13 | tr lift 1.014/0.64 | ta lift 0.968/0.20 | tr hold 1.017/0.76 | ta hold 0.968/0.28
+saved, no pending              median/frac>1: tr reach 0.960/0.28 | ta reach 0.933/0.11 | tr grasp 1.035/0.68 | ta grasp 0.983/0.42 | tr lift 1.090/0.94 | ta lift 1.009/0.52 | tr hold 1.097/0.88 | ta hold 0.993/0.46
+t+2 err reach/grasp/late: {'saved (avg S, reach D)': [0.144, 0.149, 0.109], 'late S, reach D': [0.145, 0.158, 0.11], 'late S, late D': [0.145, 0.158, 0.111], 'saved, alpha_v=0': [0.158, 0.154, 0.109], 'saved, no lead': [0.142, 0.158, 0.106], 'saved, no pending': [0.172, 0.174, 0.137]}
+245
+
+```

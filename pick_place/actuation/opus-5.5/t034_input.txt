@@ -1,0 +1,13 @@
+OUTPUT of code run 33 of at most 150:
+```
+orig
+   TRAIN  {'close@grasp': 0.975, 'hold(a7>0 grasped&lifted)': 0.839, 'open@place(a7<0)': 0.902, 'd|a| approach': 0.0, 'd|a| hold': 0.0, 'd|a| post': 0.0}
+   TARGET {'close@grasp': 0.969, 'hold(a7>0 grasped&lifted)': 0.848, 'open@place(a7<0)': 0.922, 'd|a| approach': 0.0, 'd|a| hold': 0.0, 'd|a| post': 0.0}
+A: vel x1.4
+   TRAIN  {'close@grasp': 0.921, 'hold(a7>0 grasped&lifted)': 0.87, 'open@place(a7<0)': 0.894, 'd|a| approach': 0.113, 'd|a| hold': 0.085, 'd|a| post': 0.034}
+   TARGET {'close@grasp': 0.917, 'hold(a7>0 grasped&lifted)': 0.895, 'open@place(a7<0)': 0.818, 'd|a| approach': 0.098, 'd|a| hold': 0.083, 'd|a| post': 0.062}
+A2: vel x1.4, acc x1.6
+   TRAIN  {'close@grasp': 0.932, 'hold(a7>0 grasped&lifted)': 0.855, 'open@place(a7<0)': 0.875, 'd|a| approach': 0.132, 'd|a| hold': 0.098, 'd|a| post': 0.121}
+   TARGET {'close@grasp': 0.896, 'hold(a7>0 grasped&lifted)': 0.893, 'open@place(a7<0)': 0.805, 'd|a| approach': 0.111, 'd|a| hold': 0.09, 'd|a| post': 0.116}
+
+```

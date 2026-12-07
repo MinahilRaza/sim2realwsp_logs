@@ -1,0 +1,12 @@
+OUTPUT of code run 49 of at most 150:
+```
+              a7_mean  g_mean  frac_close_cmd  frac_close_cmd_but_open
+env    phase                                                          
+target pull     0.065   0.032           0.063                    0.046
+       turn     0.002   0.032           0.170                    0.015
+train  pull     0.056   0.026           0.034                    0.001
+       turn     0.032   0.032           0.214                    0.014
+train close cmd while open: n= 277 mean dg -7e-05  | open cmd (a<-0.5) while closed g<0.005: n= 180 mean dg 0.00082
+target close cmd while open: n= 1615 mean dg -0.0  | open cmd (a<-0.5) while closed g<0.005: n= 133 mean dg 0.00012
+
+```

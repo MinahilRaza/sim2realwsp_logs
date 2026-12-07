@@ -1,0 +1,10 @@
+OUTPUT of code run 37 of at most 150:
+```
+(a) shift g2c_z by -10 mm: mean change in z-cmd -0.009 mm/step (orig z-cmd mean -1.14); frac of states with changed arm action>0.05: 0.00
+(a) shift g2c_z by -20 mm: mean change in z-cmd -0.017 mm/step (orig z-cmd mean -1.14); frac of states with changed arm action>0.05: 0.07
+beta 0.4 z1 8 mm w 3: closing found for 100/100 ; delay steps mean 2.5 median 3 max 8 ; g2c_z at close old -13.4 -> new -8.2 mm ; frac with z<-15mm old 0.42 new 0.18
+beta 0.8 z1 8 mm w 3: closing found for 100/100 ; delay steps mean 3.6 median 4 max 14 ; g2c_z at close old -13.4 -> new -6.2 mm ; frac with z<-15mm old 0.42 new 0.10
+beta 0.8 z1 4 mm w 3: closing found for 100/100 ; delay steps mean 4.1 median 4 max 14 ; g2c_z at close old -13.4 -> new -5.2 mm ; frac with z<-15mm old 0.42 new 0.10
+beta 1.2 z1 6 mm w 3: closing found for 97/100 ; delay steps mean 4.4 median 4 max 14 ; g2c_z at close old -13.4 -> new -4.0 mm ; frac with z<-15mm old 0.42 new 0.06
+
+```

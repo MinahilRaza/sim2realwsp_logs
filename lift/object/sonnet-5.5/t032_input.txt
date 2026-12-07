@@ -1,0 +1,27 @@
+OUTPUT of code run 31 of at most 150:
+```
+descent states (3372, 60) (621, 60)
+mean commanded (mm/step) x,y,z descent target orig: [  9.669   0.953 -13.021]
+g2c y +5mm only                               d cmd (x,y,z) mm/step [ 0.48  13.574  0.087]  d a_grip 0.088
+physical cube y +5mm (cube_pos y and g2c y)   d cmd (x,y,z) mm/step [ 0.619 15.152  0.152]  d a_grip 0.106
+g2c x +5mm only                               d cmd (x,y,z) mm/step [0.169 0.069 0.082]  d a_grip -0.005
+<cell-31>:29: RuntimeWarning: Mean of empty slice
+  m=(gy>=lo)&(gy<hi); print('g2c y in [%.3f,%.3f): n=%d, mean commanded y %.2f mm/step'%(lo,hi,m.sum(), cc[m,1].mean()))
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+g2c y in [-0.020,-0.010): n=0, mean commanded y nan mm/step
+g2c y in [-0.010,-0.005): n=29, mean commanded y -1.37 mm/step
+g2c y in [-0.005,0.000): n=168, mean commanded y 0.65 mm/step
+g2c y in [0.000,0.005): n=232, mean commanded y 0.17 mm/step
+g2c y in [0.005,0.010): n=240, mean commanded y 0.79 mm/step
+g2c y in [0.010,0.020): n=405, mean commanded y 0.81 mm/step
+hold m=2: mean g2c y 0.0005 ; d commanded (x,y,z) mm/step [-0.057  1.758 -0.243]  d a_grip 0.009
+hold m=3: mean g2c y 0.0005 ; d commanded (x,y,z) mm/step [-0.117  3.095 -0.488]  d a_grip 0.017
+liftup m=2: mean g2c y 0.0002 ; d commanded (x,y,z) mm/step [-0.02   1.466 -0.258]  d a_grip 0.000
+liftup m=3: mean g2c y 0.0002 ; d commanded (x,y,z) mm/step [ 0.022  2.847 -0.458]  d a_grip 0.000
+closing m=2: mean g2c y 0.0037 ; d commanded (x,y,z) mm/step [-0.387 10.54  -0.337]  d a_grip 0.064
+closing m=3: mean g2c y 0.0037 ; d commanded (x,y,z) mm/step [-0.718 14.431 -0.63 ]  d a_grip 0.119
+descent m=2: d commanded (x,y,z) [ 0.094 17.913  0.063]  mean y cmd orig 0.95 new 18.87  d a_grip 0.137
+descent m=3: d commanded (x,y,z) [ 0.215 23.103  0.193]  mean y cmd orig 0.95 new 24.06  d a_grip 0.248
+
+```

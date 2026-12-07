@@ -1,0 +1,12 @@
+OUTPUT of code run 24 of at most 150:
+```
+train states   V2   target-plant dist k1 0.469 k4 0.424
+train states   V1   target-plant dist k1 0.544 k4 0.627
+train states   freeze-only (train plant) dist k1 0.121 k4 0.161
+   rel change of Jv by freezing: 0.245, of Jq: 0.278, of Ja: 0.274
+target states  V2   target-plant dist k1 0.480 k4 0.360
+target states  V1   target-plant dist k1 0.535 k4 0.543
+target states  freeze-only (train plant) dist k1 0.133 k4 0.163
+   rel change of Jv by freezing: 0.272, of Jq: 0.312, of Ja: 0.283
+
+```

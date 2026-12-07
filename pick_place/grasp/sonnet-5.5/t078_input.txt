@@ -1,0 +1,27 @@
+OUTPUT of code run 77 of at most 150:
+```
+onset states t0+5..7: [-0.045 -0.177 -0.065]  early t0+2: [ 0.05   0.07  -0.029]
+ late(t0+8..12): swap vel carry->early: [-0.033 -0.137 -0.055]
+ late(t0+8..12): swap acc carry->early: [ 0.03  -0.008 -0.045]
+   late(t0+8..12): joint 0 vel+acc carry->early: [ 0.071  0.031 -0.049]
+   late(t0+8..12): joint 1 vel+acc carry->early: [-0.009 -0.094 -0.061]
+   late(t0+8..12): joint 2 vel+acc carry->early: [ 0.022  0.018 -0.037]
+   late(t0+8..12): joint 3 vel+acc carry->early: [ 0.008 -0.043 -0.075]
+   late(t0+8..12): joint 4 vel+acc carry->early: [ 0.001  0.06  -0.035]
+   late(t0+8..12): joint 5 vel+acc carry->early: [ 0.047 -0.02  -0.064]
+   late(t0+8..12): joint 6 vel+acc carry->early: [ 0.125  0.017 -0.067]
+ onset(t0+5..7): swap vel carry->early: [-0.009 -0.114 -0.069]
+ onset(t0+5..7): swap acc carry->early: [-0.01  -0.016 -0.023]
+   onset(t0+5..7): joint 0 vel+acc carry->early: [ 0.112  0.128 -0.038]
+   onset(t0+5..7): joint 1 vel+acc carry->early: [ 0.06  -0.03  -0.072]
+   onset(t0+5..7): joint 2 vel+acc carry->early: [ 0.059  0.054 -0.028]
+   onset(t0+5..7): joint 3 vel+acc carry->early: [ 0.045 -0.001 -0.054]
+   onset(t0+5..7): joint 4 vel+acc carry->early: [ 0.044  0.082 -0.026]
+   onset(t0+5..7): joint 5 vel+acc carry->early: [ 0.036  0.042 -0.041]
+   onset(t0+5..7): joint 6 vel+acc carry->early: [ 0.049  0.021 -0.037]
+joint vel early (t0+2) mean [-0.003  0.05  -0.044  0.094  0.088 -0.066  0.033]
+joint vel onset (t0+5..7) mean [ 0.058 -0.151  0.103 -0.074  0.089 -0.129 -0.005]
+joint acc early mean [-0.07 -1.11  0.49 -0.4  -0.26  0.05 -0.68]
+joint acc onset mean [ 0.36 -0.05  0.43 -0.29 -0.27 -0.13 -0.13]
+
+```

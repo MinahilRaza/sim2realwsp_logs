@@ -1,0 +1,14 @@
+OUTPUT of code run 18 of at most 150:
+```
+tr hq 0.0 n_ep 20 rad/tang/ax cm [12.37 -1.14  2.52] sd [1.02 0.17 0.59] d 0.035 finger 0.0308 a7 -0.02
+tr hq 0.3 n_ep 19 rad/tang/ax cm [11.82 -0.76  1.17] sd [0.94 0.15 0.38] d 0.018 finger 0.0351 a7 0.02
+tr hq 0.6 n_ep 19 rad/tang/ax cm [12.4  -0.16  1.05] sd [1.02 0.24 0.29] d 0.015 finger 0.0329 a7 0.03
+tr hq 0.9 n_ep 18 rad/tang/ax cm [12.73  0.51  1.08] sd [0.75 0.22 0.32] d 0.014 finger 0.0302 a7 0.04
+tr 1.2 none
+tg hq 0.0 n_ep 20 rad/tang/ax cm [12.6  -3.64  2.08] sd [0.93 1.1  0.29] d 0.047 finger 0.0273 a7 0.01
+tg hq 0.3 n_ep 20 rad/tang/ax cm [12.52 -2.08  3.09] sd [0.79 0.33 0.72] d 0.039 finger 0.0196 a7 0.12
+tg hq 0.6 n_ep 20 rad/tang/ax cm [13.66 -1.78  3.51] sd [0.89 0.39 0.91] d 0.042 finger 0.0149 a7 0.11
+tg hq 0.9 n_ep 15 rad/tang/ax cm [14.43 -1.26  3.74] sd [0.96 0.53 1.17] d 0.044 finger 0.0126 a7 0.06
+tg hq 1.2 n_ep 1 rad/tang/ax cm [13.97  1.89  3.36] sd [0. 0. 0.] d 0.042 finger 0.0146 a7 -0.10
+
+```

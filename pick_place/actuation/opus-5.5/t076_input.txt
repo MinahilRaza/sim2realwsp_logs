@@ -1,0 +1,17 @@
+OUTPUT of code run 75 of at most 150:
+```
+changed tensors: ['W0', 'b0']
+target closing-window states: frac a7>0 orig 0.39 -> edit 0.13 (train-orig on train states 0.32)
+phase effects (target):
+   far n=1912 d|a|=0.083 flip=0.137 (->open 0.134 ->close 0.003)
+   near/close n=2361 d|a|=0.110 flip=0.137 (->open 0.103 ->close 0.033)
+   grasp-nolift n=1000 d|a|=0.107 flip=0.007 (->open 0.004 ->close 0.003)
+   held-lift/carry n=467 d|a|=0.086 flip=0.045 (->open 0.000 ->close 0.045)
+   after-release n=3371 d|a|=0.071 flip=0.035 (->open 0.007 ->close 0.028)
+   other n=889 d|a|=0.086 flip=0.063 (->open 0.025 ->close 0.038)
+edited(): ['W0', 'b0']
+['b0.npy', 'W0.npy']
+W0 max abs diff saved vs computed 0.0
+b0 max abs diff saved vs computed 0.0
+
+```

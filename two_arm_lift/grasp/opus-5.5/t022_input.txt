@@ -1,0 +1,10 @@
+OUTPUT of code run 21 of at most 150:
+```
+closing states target 341 train 1139
+train closing, original : dz 0.000066 approach -0.000275 a7 0.732 a7<0 0.022
+target closing k=1.0: dz 0.000012 approach -0.000155 a7 0.694 a7<0 0.029
+target closing k=1.4: dz -0.000033 approach -0.000183 a7 0.689 a7<0 0.026
+target closing k=1.8: dz -0.000073 approach -0.000213 a7 0.682 a7<0 0.023
+target closing k=2.2: dz -0.000105 approach -0.000242 a7 0.672 a7<0 0.023
+
+```

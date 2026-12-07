@@ -1,0 +1,18 @@
+OUTPUT of code run 34 of at most 150:
+```
+edited: ['W0', 'W1', 'W2', 'b0', 'b1', 'b2'] | shapes ok True | finite True | reproduces checked outputs: max diff 3.11e-15
+copied to /work/best_3: ['W0.npy', 'W1.npy', 'W2.npy', 'b0.npy', 'b1.npy', 'b2.npy']
+W0: 833 of 30464 entries changed, max |value| 0.472 (original max 0.472)
+b0: 7 of 256 entries changed, max |value| 0.174 (original max 0.174)
+W1: 4033 of 65536 entries changed, max |value| 1.000 (original max 0.488)
+b1: 256 of 256 entries changed, max |value| 4.649 (original max 0.175)
+W2: 1379 of 4096 entries changed, max |value| 7.860 (original max 0.205)
+b2: 16 of 16 entries changed, max |value| 0.941 (original max 0.128)
+target free motion, |v| in [0.00,0.05): n= 324, residual mean -0.0000 rms 0.0041 rad/s
+target free motion, |v| in [0.05,0.15): n= 492, residual mean +0.0044 rms 0.0136 rad/s
+target free motion, |v| in [0.15,0.25): n= 344, residual mean +0.0012 rms 0.0101 rad/s
+target free motion, |v| in [0.25,0.40): n= 280, residual mean +0.0034 rms 0.0043 rad/s
+same samples: next speed under edited law, rms 0.120 ; training response to the same original command, rms 0.135 ; unedited target, rms 0.176
+notes updated
+
+```

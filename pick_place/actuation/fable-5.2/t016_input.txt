@@ -1,0 +1,31 @@
+OUTPUT of code run 15 of at most 150:
+```
+train: milk_to_eef_pos[t] vs R(eef_quat[t-1])^T (milk-eef)[t-1]: rms 0.00225 ; with eef_quat_site: rms 0.06703
+target: milk_to_eef_pos[t] vs R(eef_quat[t-1])^T (milk-eef)[t-1]: rms 0.00198 ; with eef_quat_site: rms 0.06965
+eef_quat component ranges min [ 0.49 -0.75 -0.06 -0.28] max [1.   0.44 0.55 0.13]
+eef_quat_site component ranges min [-0.94 -0.88 -0.4   0.  ] max [0.98 0.93 0.4  0.45]
+milk_to_eef_quat component ranges min [-1.   -1.   -0.89  0.  ] max [1.   1.   0.9  0.95]
+
+FK poly(4) held-out rms: eef_pos 5.1e-05  eef_quat 6e-05  eef_quat_site 0.12473
+   target-only rms:  [0.   0.   0.   0.   0.   0.   0.   0.21 0.15 0.05 0.  ]
+cos/sin obs consistent with joint_pos? max err 1.1920929e-07 1.7881393e-07
+TARGET, horizon 2 steps:
+   joint 0: rms dq 0.0060 | resid with h*dt*v 0.0032 | fitted (v,acc) coef [0.08 0.  ] resid 0.0027 || v ahead: rms 0.064 coef [0.55 0.03] resid 0.048
+   joint 1: rms dq 0.0076 | resid with h*dt*v 0.0011 | fitted (v,acc) coef [0.1 0. ] resid 0.0011 || v ahead: rms 0.076 coef [0.97 0.01] resid 0.020
+   joint 3: rms dq 0.0068 | resid with h*dt*v 0.0019 | fitted (v,acc) coef [0.1 0. ] resid 0.0018 || v ahead: rms 0.069 coef [0.89 0.02] resid 0.032
+   joint 6: rms dq 0.0069 | resid with h*dt*v 0.0026 | fitted (v,acc) coef [0.09 0.  ] resid 0.0025 || v ahead: rms 0.071 coef [0.83 0.01] resid 0.043
+TARGET, horizon 3 steps:
+   joint 0: rms dq 0.0086 | resid with h*dt*v 0.0061 | fitted (v,acc) coef [0.1 0. ] resid 0.0052 || v ahead: rms 0.064 coef [ 0.39 -0.  ] resid 0.059
+   joint 1: rms dq 0.0113 | resid with h*dt*v 0.0021 | fitted (v,acc) coef [0.15 0.  ] resid 0.0021 || v ahead: rms 0.076 coef [0.95 0.01] resid 0.024
+   joint 3: rms dq 0.0102 | resid with h*dt*v 0.0036 | fitted (v,acc) coef [0.14 0.  ] resid 0.0034 || v ahead: rms 0.069 coef [0.82 0.01] resid 0.040
+   joint 6: rms dq 0.0101 | resid with h*dt*v 0.0048 | fitted (v,acc) coef [0.13 0.  ] resid 0.0045 || v ahead: rms 0.071 coef [ 0.77 -0.03] resid 0.049
+TRAIN, horizon 2 steps:
+   joint 0: rms dq 0.0054 | resid with h*dt*v 0.0053 | fitted (v,acc) coef [ 0.09 -0.  ] resid 0.0022 || v ahead: rms 0.074 coef [0.84 0.  ] resid 0.035
+   joint 1: rms dq 0.0082 | resid with h*dt*v 0.0015 | fitted (v,acc) coef [0.1 0. ] resid 0.0015 || v ahead: rms 0.082 coef [0.97 0.02] resid 0.023
+   joint 3: rms dq 0.0072 | resid with h*dt*v 0.0022 | fitted (v,acc) coef [ 0.09 -0.  ] resid 0.0022 || v ahead: rms 0.073 coef [ 0.87 -0.  ] resid 0.035
+   joint 6: rms dq 0.0072 | resid with h*dt*v 0.0049 | fitted (v,acc) coef [ 0.09 -0.  ] resid 0.0021 || v ahead: rms 0.086 coef [0.93 0.  ] resid 0.028
+TARGET finger: horizon 1: rms d 0.00141, resid with h*dt*v 0.00083, fitted coef 0.0447 (h*dt=0.05) resid 0.00082
+TARGET finger: horizon 2: rms d 0.00266, resid with h*dt*v 0.00213, fitted coef 0.0689 (h*dt=0.10) resid 0.00198
+TARGET finger: horizon 3: rms d 0.00369, resid with h*dt*v 0.00376, fitted coef 0.0726 (h*dt=0.15) resid 0.00318
+
+```

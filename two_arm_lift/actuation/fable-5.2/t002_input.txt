@@ -1,0 +1,54 @@
+OUTPUT of code run 1 of at most 150:
+```
+train keys: ['env', 'seed', 'success', 'episode_return', 'obs', 'actions', 'rewards', 'is_success', 'obs_fields', 'phases', 'phase_names', 'phase_first_step']
+env () ()
+seed (100,) (20,)
+success (100,) (20,)
+episode_return (100,) (20,)
+obs (100, 500, 119) (20, 500, 119)
+actions (100, 500, 16) (20, 500, 16)
+rewards (100, 500) (20, 500)
+is_success (100, 500) (20, 500)
+obs_fields (26,) (26,)
+phases (100, 500, 6) (20, 500, 6)
+phase_names (6,) (6,)
+phase_first_step (100, 6) (20, 6)
+                 file  episode  seed    label  episode_return reach0 reach1 grasp0 grasp1 lift success
+0  train_rollouts.npz        0     0  success          432.32     19     no     47     36   60     117
+1  train_rollouts.npz        1     1  success          411.58     31     no     70     37   81     136
+2  train_rollouts.npz        2     2  success          430.19     no     40     34     42   50      91
+['file', 'episode', 'seed', 'label', 'episode_return', 'reach0', 'reach1', 'grasp0', 'grasp1', 'lift', 'success']
+phases: ['reach0', 'reach1', 'grasp0', 'grasp1', 'lift', 'success']
+target seeds: [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19]
+    seed  tr_succ  tg_succ      tr_ret      tg_ret  tr_reach0  tg_reach0  tr_reach1  tg_reach1  tr_grasp0  tg_grasp0  tr_grasp1  tg_grasp1  tr_lift  tg_lift  tr_success  tg_success
+0      0     True    False  432.319867  105.834903         19         12         -1         -1         47         -1         36         26       60       80         117          -1
+1      1     True     True  411.584152  435.259953         31         -1         -1         30         70        241         37         36       81       42         136          76
+2      2     True     True  430.186341  318.160025         -1        118         40         34         34         46         42        154       50       51          91         223
+3      3     True     True  452.188531  422.050671         19         12         24         19         41         32         43         81       48       86          71         101
+4      4     True     True  414.324183  131.804005         42         36         -1         -1         69         74         46        367       83      423         135         479
+5      5     True    False  404.002560   66.751382         24         15         21         18        110         -1         40         35      118       -1         141          -1
+6      6     True     True  424.349976  429.675821         21         -1         -1         -1         51         28         40         39       71       41         128          84
+7      7     True    False  446.262304   83.398196         15          9         21         15         49         38         50         -1       46       40          70          58
+8      8     True    False  447.564220  121.772605         37         -1         21         15         33         62         50         -1       46       39          77         136
+9      9     True    False  444.272596  114.730100         18         12         21         16         40         55         41         -1       47       42          71          -1
+10    10     True    False  444.352715  111.926859         21         29         25         20         41         75         41         -1       49       54          70          -1
+11    11    False     True  322.642244  461.135283         20         25         35         17         34         26         41         23       45       34          82          56
+12    12     True     True  415.358397  410.256117         26         26         -1         -1         53         48         41         37       65       58         121         119
+13    13     True     True  446.690344  455.339016         21         13         27         23         45         48         52         40       51       43          73          57
+14    14    False    False  119.369028   88.863655         32         23         -1        184         49         42         -1         -1       -1      116          -1          -1
+15    15     True    False  422.679557  194.931066         39         -1         -1         -1         57         -1         42         38       69       44         122          98
+16    16     True     True  427.693368  436.624395         28         -1         -1         31         52         28         39         33       65       40         120          76
+17    17     True     True  446.950983  453.869774         22         22         25         17         32         32         47         37       45       41          82          68
+18    18     True    False  449.271848  318.504331         22         15         17         16         43         30         44         32       51       38          73          55
+19    19     True    False  447.888471   71.512326         20         13         23         18         43         -1         47         32       53       -1          74          -1
+max |obs0 diff| per matched episode: [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+phase occupancy train : [0.671 0.505 0.579 0.675 0.82  0.719]
+phase occupancy target: [0.538 0.389 0.424 0.428 0.595 0.413]
+phase occupancy target succ: [0.495 0.467 0.514 0.622 0.813 0.732]
+phase occupancy target fail: [0.581 0.31  0.335 0.234 0.377 0.094]
+train action mean: [ 0.154 -0.029  0.422  0.605 -0.03   0.328  0.168  0.547  0.114 -0.118  0.459  0.34  -0.051  0.317 -0.396  0.363]
+target action mean: [ 0.068  0.034  0.14   0.338 -0.027  0.219 -0.026  0.459  0.04   0.015  0.179  0.174 -0.039  0.115 -0.228  0.109]
+train |action| sat frac: [0.375 0.151 0.496 0.426 0.078 0.281 0.163 0.208 0.148 0.207 0.638 0.592 0.141 0.4   0.283 0.059]
+target |action| sat frac: [0.413 0.215 0.476 0.211 0.121 0.272 0.253 0.202 0.145 0.231 0.503 0.355 0.173 0.474 0.317 0.072]
+
+```

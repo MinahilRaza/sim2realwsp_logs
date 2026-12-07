@@ -1,0 +1,20 @@
+OUTPUT of code run 15 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-15>", line 13, in <module>
+    r=[mode_part(Wo,o,held,37.5,2) for o in S_]; P_=np.array([x[0] for x in r if x[1]>0]); print(nm,'unstable-mode joint participation (q0..q6)',P_.mean(0),'states with unstable modes',len(P_),'/',len(S_),'mean number',np.mean([x[1] for x in r]))
+       ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "<cell-15>", line 7, in mode_part
+    ev,V=np.linalg.eig(M); L=np.linalg.inv(V); out=np.zeros(7); n=0
+                             ~~~~~~~~~~~~~^^^
+  File "/opt/python/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 648, in inv
+    ainv = _umath_linalg.inv(a, signature=signature)
+  File "/opt/python/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 145, in _raise_linalgerror_singular
+    raise LinAlgError("Singular matrix")
+numpy.linalg.LinAlgError: Singular matrix
+
+```

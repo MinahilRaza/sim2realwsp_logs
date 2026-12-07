@@ -1,0 +1,8 @@
+OUTPUT of code run 29 of at most 150:
+```
+max abs diff constructed vs recorded target step0: 0.0
+ORIGINAL, train geometry: cross step median 25; radial median r0 -1.6cm r1 -2.2cm; frac |inboard|<3cm r0 0.71 r1 0.59 both 0.51; no-cross frac 0.00
+ORIGINAL, target geometry: cross step median 15; radial median r0 -5.2cm r1 -5.1cm; frac |inboard|<3cm r0 0.18 r1 0.26 both 0.07; no-cross frac 0.00
+recorded target radial median -0.05 recorded train radial median -0.016
+
+```

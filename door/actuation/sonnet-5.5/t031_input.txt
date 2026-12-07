@@ -1,0 +1,17 @@
+OUTPUT of code run 30 of at most 150:
+```
+acc_t vs (v_t-v_{t-1})/dt corr per joint [np.float64(0.783), np.float64(0.568), np.float64(0.379), np.float64(0.405), np.float64(0.862), np.float64(0.796), np.float64(0.513)]  slope [np.float32(0.67076313), np.float32(0.6641159), np.float32(0.70737654)]
+acc_t vs (v_{t+1}-v_t)/dt corr per joint [np.float64(-0.318), np.float64(-0.089), np.float64(0.079), np.float64(0.003), np.float64(-0.209), np.float64(-0.186), np.float64(-0.234)]  slope [np.float32(-0.2727993), np.float32(-0.14665279), np.float32(0.1472905)]
+train ref (kp50,d0,g=1,tau=0): 0.422
+--- target kp=25, delay 2
+ g 1.0 lead tau (s) -> rho: [(0.0, np.float64(0.78)), (0.05, np.float64(0.844)), (0.1, np.float64(0.985)), (0.15, np.float64(1.1)), (0.2, np.float64(1.193))]
+ g 1.5 lead tau (s) -> rho: [(0.0, np.float64(0.877)), (0.05, np.float64(0.97)), (0.1, np.float64(1.126)), (0.15, np.float64(1.256)), (0.2, np.float64(1.361))]
+ g 2.0 lead tau (s) -> rho: [(0.0, np.float64(0.954)), (0.05, np.float64(1.069)), (0.1, np.float64(1.238)), (0.15, np.float64(1.38)), (0.2, np.float64(1.495))]
+ velocity-scale s_v (g=1.5): [(1.0, np.float64(0.877)), (0.7, np.float64(0.791)), (0.5, np.float64(0.719)), (0.35, np.float64(0.651)), (0.25, np.float64(0.594)), (0.0, np.float64(0.584))]
+--- target kp=32, delay 2
+ g 1.0 lead tau (s) -> rho: [(0.0, np.float64(0.821)), (0.05, np.float64(0.909)), (0.1, np.float64(1.066)), (0.15, np.float64(1.189)), (0.2, np.float64(1.289))]
+ g 1.5 lead tau (s) -> rho: [(0.0, np.float64(0.926)), (0.05, np.float64(1.041)), (0.1, np.float64(1.218)), (0.15, np.float64(1.357)), (0.2, np.float64(1.47))]
+ g 2.0 lead tau (s) -> rho: [(0.0, np.float64(1.009)), (0.05, np.float64(1.147)), (0.1, np.float64(1.339)), (0.15, np.float64(1.49)), (0.2, np.float64(1.614))]
+ velocity-scale s_v (g=1.5): [(1.0, np.float64(0.926)), (0.7, np.float64(0.833)), (0.5, np.float64(0.755)), (0.35, np.float64(0.682)), (0.25, np.float64(0.621)), (0.0, np.float64(0.54))]
+
+```

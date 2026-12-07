@@ -1,0 +1,26 @@
+OUTPUT of code run 14 of at most 150:
+```
+TARGET lifted joint_vel mean|da7| 0.284 sign flips 0.178
+TARGET lifted joint_acc mean|da7| 0.127 sign flips 0.076
+TARGET lifted gripper_qvel mean|da7| 0.007 sign flips 0.001
+TARGET lifted gripper_qpos mean|da7| 0.001 sign flips 0.0
+TARGET lifted gtc+eef mean|da7| 0.007 sign flips 0.011
+TARGET lifted joint_pos+trig mean|da7| 0.054 sign flips 0.033
+TARGET lifted vel+acc mean|da7| 0.295 sign flips 0.181
+TARGET lifted eef_quat mean|da7| 0.043 sign flips 0.029
+TRAIN lifted joint_vel mean|da7| 0.178 sign flips 0.065
+TRAIN lifted joint_acc mean|da7| 0.332 sign flips 0.17
+TRAIN lifted gripper_qvel mean|da7| 0.004 sign flips 0.001
+TRAIN lifted gripper_qpos mean|da7| 0.0 sign flips 0.0
+TRAIN lifted gtc+eef mean|da7| 0.001 sign flips 0.001
+TRAIN lifted joint_pos+trig mean|da7| 0.007 sign flips 0.002
+TRAIN lifted vel+acc mean|da7| 0.396 sign flips 0.17
+TRAIN lifted eef_quat mean|da7| 0.006 sign flips 0.003
+d a7/d gripper_qpos 0.99
+d a7/d gripper_qvel -5.86
+d a7/d eefz -0.44
+d a7/d gtc_z 1.73
+d a7/d joint_vel1 -0.16
+d a7/d joint_vel3 0.61
+
+```

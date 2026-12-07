@@ -1,0 +1,21 @@
+OUTPUT of code run 49 of at most 150:
+```
+TRAIN states with lag>3mm by handle angle bin:
+  hq[-1.00,0.15): n=196  ep5S[n2 t55-56 lagmax3.2 f0 0.035 f1 -0.038 hinge -0.00] ep7S[n4 t33-36 lagmax6.7 f0 0.005 f1 -0.010 hinge -0.00] ep9F[n85 t31-115 lagmax18.1 f0 0.001 f1 -0.017 hinge 0.00] ep11F[n14 t53-66 lagmax5.0 f0 0.034 f1 -0.038 hinge -0.00] ep12S[n2 t52-53 lagmax3.4 f0 0.031 f1 -0.034 hinge -0.00] ep16S[n2 t38-39 lagmax3.5 f0 0.010 f1 -0.014 hinge -0.00] ep24S[n3 t39-41 lagmax4.8 f0 0.011 f1 -0.015 hinge -0.00] ep36S[n10 t50-60 lagmax3.9 f0 0.034 f1 -0.038 hinge -0.00] ep41S[n1 t49-49 lagmax3.4 f0 0.029 f1 -0.033 hinge -0.00] ep47S[n5 t38-42 lagmax8.3 f0 0.003 f1 -0.009 hinge 0.00] ep49F[n3 t36-38 lagmax4.8 f0 0.005 f1 -0.009 hinge -0.00] ep53S[n20 t34-62 lagmax12.8 f0 0.016 f1 -0.022 hinge 0.00] ep56F[n27 t36-62 lagmax23.4 f0 0.003 f1 -0.019 hinge 0.00] ep57S[n2 t36-37 lagmax4.1 f0 0.007 f1 -0.011 hinge -0.00]
+  hq[0.15,0.30): n=40  ep11F[n36 t67-102 lagmax5.0 f0 0.035 f1 -0.040 hinge -0.00] ep53S[n4 t63-66 lagmax6.5 f0 0.033 f1 -0.039 hinge -0.00]
+  hq[0.30,0.60): n=26  ep11F[n26 t103-128 lagmax4.4 f0 0.036 f1 -0.040 hinge 0.01]
+  hq[0.60,1.20): n=0  
+  hq[1.20,2.00): n=113  ep0S[n28 t159-186 lagmax7.9 f0 0.016 f1 -0.022 hinge 0.27] ep3S[n9 t147-155 lagmax6.3 f0 0.016 f1 -0.021 hinge 0.17] ep19S[n12 t154-165 lagmax5.1 f0 0.016 f1 -0.020 hinge 0.22] ep46S[n7 t144-150 lagmax6.4 f0 0.015 f1 -0.020 hinge 0.11] ep47S[n7 t156-162 lagmax4.1 f0 0.016 f1 -0.020 hinge 0.18] ep57S[n19 t148-166 lagmax7.2 f0 0.015 f1 -0.021 hinge 0.21] ep59S[n1 t179-179 lagmax3.4 f0 0.016 f1 -0.019 hinge 0.10] ep62S[n1 t170-170 lagmax3.3 f0 0.016 f1 -0.019 hinge 0.15] ep64S[n13 t133-145 lagmax9.1 f0 0.015 f1 -0.021 hinge 0.10] ep65S[n1 t154-154 lagmax3.4 f0 0.015 f1 -0.018 hinge 0.14] ep85S[n14 t144-157 lagmax9.6 f0 0.015 f1 -0.021 hinge 0.15] ep92S[n1 t176-176 lagmax3.0 f0 0.016 f1 -0.019 hinge 0.20]
+TARGET states with lag>3mm by handle angle bin:
+  hq[-1.00,0.15): n=781  ep5F[n320 t35-499 lagmax19.6 f0 0.024 f1 -0.039 hinge -0.00] ep6S[n19 t41-59 lagmax15.8 f0 0.023 f1 -0.034 hinge -0.00] ep7S[n68 t32-99 lagmax38.8 f0 0.004 f1 -0.033 hinge 0.00] ep9S[n323 t31-353 lagmax38.2 f0 0.000 f1 -0.026 hinge -0.00] ep11S[n2 t35-36 lagmax3.2 f0 0.003 f1 -0.006 hinge 0.00] ep14F[n17 t52-68 lagmax7.8 f0 0.031 f1 -0.038 hinge -0.00] ep16S[n23 t38-60 lagmax25.8 f0 0.016 f1 -0.032 hinge 0.00] ep18S[n6 t41-46 lagmax4.7 f0 0.023 f1 -0.027 hinge -0.00] ep19S[n3 t50-52 lagmax4.0 f0 0.026 f1 -0.029 hinge -0.00]
+  hq[0.15,0.30): n=169  ep5F[n136 t60-195 lagmax20.2 f0 0.019 f1 -0.038 hinge -0.00] ep14F[n33 t69-101 lagmax7.4 f0 0.033 f1 -0.040 hinge 0.00]
+  hq[0.30,0.60): n=10  ep14F[n10 t102-111 lagmax5.8 f0 0.034 f1 -0.040 hinge 0.01]
+  hq[0.60,1.20): n=0  
+  hq[1.20,2.00): n=5  ep19S[n5 t149-153 lagmax5.6 f0 0.015 f1 -0.019 hinge 0.16]
+ref states (2189, 64)
+c=0.015: |v| 8.034 cos with saved 0.9991 ratio of norms 0.610
+c=0.025: |v| 13.169 cos with saved 1.0000 ratio of norms 0.999
+c=0.040: |v| 17.543 cos with saved 0.9993 ratio of norms 1.331
+REF finger stats: f0 mean 0.0337 f1 mean -0.0330
+
+```

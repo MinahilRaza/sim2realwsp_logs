@@ -1,0 +1,12 @@
+OUTPUT of code run 36 of at most 150:
+```
+hold orig (drift, osc 0.04-0.2, high 0.2-0.5): {'train': array([0.955, 0.988, 1.428]), 'target': array([0.963, 1.079, 0.907])}
+hold look0.05 (drift, osc 0.04-0.2, high 0.2-0.5): {'train': array([0.953, 0.864, 1.724]), 'target': array([0.961, 1.142, 0.942])}
+hold look0.1 (drift, osc 0.04-0.2, high 0.2-0.5): {'train': array([0.958, 0.814, 2.266]), 'target': array([0.967, 1.223, 0.995])}
+hold look0.1_posonly (drift, osc 0.04-0.2, high 0.2-0.5): {'train': array([0.958, 0.815, 2.266]), 'target': array([0.967, 1.223, 0.995])}
+approach orig (drift, osc 0.04-0.2, high 0.2-0.5): {'train': array([0.991, 0.828, 1.107]), 'target': array([0.993, 1.048, 0.828])}
+approach look0.05 (drift, osc 0.04-0.2, high 0.2-0.5): {'train': array([0.99 , 0.716, 1.245]), 'target': array([0.993, 1.087, 0.855])}
+approach look0.1 (drift, osc 0.04-0.2, high 0.2-0.5): {'train': array([0.989, 0.606, 1.567]), 'target': array([0.992, 1.151, 0.891])}
+approach look0.1_posonly (drift, osc 0.04-0.2, high 0.2-0.5): {'train': array([0.989, 0.605, 1.568]), 'target': array([0.992, 1.144, 0.891])}
+
+```

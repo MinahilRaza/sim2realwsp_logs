@@ -1,0 +1,24 @@
+OUTPUT of code run 12 of at most 150:
+```
+0 eef_quat Roff
+ [[ 0.707  0.707  0.   ]
+ [-0.707  0.707  0.   ]
+ [ 0.    -0.     1.   ]] 
+ max comp err 0.00038 frac sign flipped vs scipy canonical 0.0  w>=0 frac in data 0.0  min |w| 0.001
+0 eef_quat_site Roff
+ [[-0.707  0.707  0.   ]
+ [-0.707 -0.707  0.   ]
+ [ 0.     0.     1.   ]] 
+ max comp err 0.00048 frac sign flipped vs scipy canonical 0.988  w>=0 frac in data 1.0  min |w| 0.0
+1 eef_quat Roff
+ [[ 0.707  0.707  0.   ]
+ [-0.707  0.707  0.   ]
+ [-0.    -0.     1.   ]] 
+ max comp err 0.00031 frac sign flipped vs scipy canonical 0.004  w>=0 frac in data 0.828  min |w| 0.0
+1 eef_quat_site Roff
+ [[-0.707  0.707  0.   ]
+ [-0.707 -0.707  0.   ]
+ [ 0.    -0.     1.   ]] 
+ max comp err 0.00043 frac sign flipped vs scipy canonical 0.262  w>=0 frac in data 1.0  min |w| 0.0
+
+```

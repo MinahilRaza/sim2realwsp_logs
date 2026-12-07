@@ -1,0 +1,11 @@
+OUTPUT of code run 70 of at most 150:
+```
+mean dq per step (rad) train : [-0.     0.007  0.001  0.005  0.003  0.003  0.007]
+mean dq per step (rad) target: [-0.     0.005  0.     0.004  0.002  0.002  0.004]
+ratio tg/tr: [0.22 0.62 0.06 0.76 0.86 0.74 0.61]
+mean action train : [-0.04  0.94  0.08  0.57  0.4   0.34  0.96]
+mean action target: [0.1  0.84 0.04 0.64 0.54 0.34 0.87]
+dz contribution cz*dq (cm/step) train : [ 0.    -0.448 -0.001  0.165 -0.003  0.054  0.004]  sum -0.230 (measured -0.229)
+dz contribution cz*dq (cm/step) target: [ 0.    -0.277 -0.     0.125 -0.003  0.04   0.002]  sum -0.112 (measured -0.116)
+
+```

@@ -1,0 +1,27 @@
+OUTPUT of code run 66 of at most 150:
+```
+corr(x0, yaw) = -0.92 | corr(x0, door_dx) = 0.41 | corr(x0, door_dy) = 0.56 | corr(yaw, door_dx) = -0.23, corr(yaw, door_dy) = -0.65
+x0 = 5.0 + -358.3*yaw ; residual sd 11.2 mm (range -35.6..26.1)
+hook_x        ~ yaw[rad] + x0_resid[mm]:    const: +3.303 (se 0.403)  yaw: -56.304 (se 5.529)  x0_resid: -0.027 (se 0.035) | R2 0.53
+hook_x        ~ yaw + door_dx + door_dy:     const: +3.329 (se 0.401)  yaw: -58.208 (se 7.360)  door_dx: +0.132 (se 0.068)  door_dy: -0.062 (se 0.064) | R2 0.56
+f1x           ~ yaw[rad] + x0_resid[mm]:    const: +40.492 (se 0.344)  yaw: +6.273 (se 4.708)  x0_resid: +0.002 (se 0.030) | R2 0.02
+f1x           ~ yaw + door_dx + door_dy:     const: +40.600 (se 0.320)  yaw: -1.822 (se 5.876)  door_dx: -0.227 (se 0.054)  door_dy: -0.052 (se 0.051) | R2 0.18
+cross_clear   ~ yaw[rad] + x0_resid[mm]:    const: +6.248 (se 0.350)  yaw: +11.650 (se 4.799)  x0_resid: +0.002 (se 0.031) | R2 0.06
+cross_clear   ~ yaw + door_dx + door_dy:     const: +6.360 (se 0.325)  yaw: +3.250 (se 5.973)  door_dx: -0.235 (se 0.055)  door_dy: -0.054 (se 0.052) | R2 0.22
+hand_x_cross  ~ yaw[rad] + x0_resid[mm]:    const: +33.364 (se 0.285)  yaw: -20.243 (se 3.901)  x0_resid: +0.014 (se 0.025) | R2 0.23
+hand_x_cross  ~ yaw + door_dx + door_dy:     const: +33.417 (se 0.277)  yaw: -24.192 (se 5.078)  door_dx: -0.144 (se 0.047)  door_dy: -0.016 (se 0.044) | R2 0.30
+slope of hand along-lever position at time t on x0_resid (controlling for yaw):
+   t=  0: slope on x0_resid +1.000 | slope on yaw  -358.3 mm/rad | sd of position 28.1
+   t= 10: slope on x0_resid +0.563 | slope on yaw  -254.0 mm/rad | sd of position 19.4
+   t= 20: slope on x0_resid +0.324 | slope on yaw  -165.4 mm/rad | sd of position 13.0
+   t= 30: slope on x0_resid +0.006 | slope on yaw  -112.8 mm/rad | sd of position 12.1
+   t= 35: slope on x0_resid -0.088 | slope on yaw   -82.4 mm/rad | sd of position 12.0
+   t= 40: slope on x0_resid -0.095 | slope on yaw   -43.3 mm/rad | sd of position 9.4
+   t= 45: slope on x0_resid +0.007 | slope on yaw   -18.2 mm/rad | sd of position 5.4
+   t= 50: slope on x0_resid +0.091 | slope on yaw   -27.8 mm/rad | sd of position 7.1
+   t= 60: slope on x0_resid +0.229 | slope on yaw   -64.0 mm/rad | sd of position 13.7
+   t= 70: slope on x0_resid +0.113 | slope on yaw   -88.2 mm/rad | sd of position 11.2
+   t= 80: slope on x0_resid -0.024 | slope on yaw   -88.6 mm/rad | sd of position 8.1
+   t=100: slope on x0_resid -0.029 | slope on yaw   -87.1 mm/rad | sd of position 8.0
+
+```

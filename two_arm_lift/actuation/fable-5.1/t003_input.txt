@@ -1,0 +1,74 @@
+OUTPUT of code run 2 of at most 150:
+```
+seeds match: True
+max |obs0 diff| per field:
+  pot_pos                0.00e+00
+  pot_quat               0.00e+00
+  handle0_xpos           0.00e+00
+  handle1_xpos           0.00e+00
+  gripper0_to_handle0    0.00e+00
+  gripper1_to_handle1    0.00e+00
+  robot0_joint_pos       0.00e+00
+  robot0_joint_pos_cos   0.00e+00
+  robot0_joint_pos_sin   0.00e+00
+  robot0_joint_vel       0.00e+00
+  robot0_joint_acc       0.00e+00
+  robot0_eef_pos         0.00e+00
+  robot0_eef_quat        0.00e+00
+  robot0_eef_quat_site   0.00e+00
+  robot0_gripper_qpos    0.00e+00
+  robot0_gripper_qvel    0.00e+00
+  robot1_joint_pos       0.00e+00
+  robot1_joint_pos_cos   0.00e+00
+  robot1_joint_pos_sin   0.00e+00
+  robot1_joint_vel       0.00e+00
+  robot1_joint_acc       0.00e+00
+  robot1_eef_pos         0.00e+00
+  robot1_eef_quat        0.00e+00
+  robot1_eef_quat_site   0.00e+00
+  robot1_gripper_qpos    0.00e+00
+  robot1_gripper_qvel    0.00e+00
+
+ep seed  trSucc tgSucc  trRet  tgRet | [np.str_('reach0'), np.str_('reach1'), np.str_('grasp0'), np.str_('grasp1'), np.str_('lift'), np.str_('success')]
+0 0 True False 432 106 | [ 19  -1  47  36  60 117] [12 -1 -1 26 80 -1]
+1 1 True True 412 435 | [ 31  -1  70  37  81 136] [ -1  30 241  36  42  76]
+2 2 True True 430 318 | [-1 40 34 42 50 91] [118  34  46 154  51 223]
+3 3 True True 452 422 | [19 24 41 43 48 71] [ 12  19  32  81  86 101]
+4 4 True True 414 132 | [ 42  -1  69  46  83 135] [ 36  -1  74 367 423 479]
+5 5 True False 404 67 | [ 24  21 110  40 118 141] [15 18 -1 35 -1 -1]
+6 6 True True 424 430 | [ 21  -1  51  40  71 128] [-1 -1 28 39 41 84]
+7 7 True False 446 83 | [15 21 49 50 46 70] [ 9 15 38 -1 40 58]
+8 8 True False 448 122 | [37 21 33 50 46 77] [ -1  15  62  -1  39 136]
+9 9 True False 444 115 | [18 21 40 41 47 71] [12 16 55 -1 42 -1]
+10 10 True False 444 112 | [21 25 41 41 49 70] [29 20 75 -1 54 -1]
+11 11 False True 323 461 | [20 35 34 41 45 82] [25 17 26 23 34 56]
+12 12 True True 415 410 | [ 26  -1  53  41  65 121] [ 26  -1  48  37  58 119]
+13 13 True True 447 455 | [21 27 45 52 51 73] [13 23 48 40 43 57]
+14 14 False False 119 89 | [32 -1 49 -1 -1 -1] [ 23 184  42  -1 116  -1]
+15 15 True False 423 195 | [ 39  -1  57  42  69 122] [-1 -1 -1 38 44 98]
+16 16 True True 428 437 | [ 28  -1  52  39  65 120] [-1 31 28 33 40 76]
+17 17 True True 447 454 | [22 25 32 47 45 82] [22 17 32 37 41 68]
+18 18 True False 449 319 | [22 17 43 44 51 73] [15 16 30 32 38 55]
+19 19 True False 448 72 | [20 23 43 47 53 74] [13 18 -1 32 -1 -1]
+0 first obs div step 1 first act div step 1 obsdiff@1 4.93e-01 @2 5.31e-01 @5 4.75e-01
+1 first obs div step 1 first act div step 1 obsdiff@1 4.96e-01 @2 5.43e-01 @5 1.04e+00
+2 first obs div step 1 first act div step 1 obsdiff@1 4.92e-01 @2 5.87e-01 @5 2.00e+00
+3 first obs div step 1 first act div step 1 obsdiff@1 4.93e-01 @2 5.27e-01 @5 3.81e-01
+4 first obs div step 1 first act div step 1 obsdiff@1 4.91e-01 @2 6.07e-01 @5 6.85e-01
+5 first obs div step 1 first act div step 1 obsdiff@1 4.90e-01 @2 5.29e-01 @5 2.00e+00
+6 first obs div step 1 first act div step 1 obsdiff@1 4.90e-01 @2 6.80e-01 @5 7.62e-01
+7 first obs div step 1 first act div step 1 obsdiff@1 4.92e-01 @2 5.40e-01 @5 2.00e+00
+8 first obs div step 1 first act div step 1 obsdiff@1 4.92e-01 @2 2.00e+00 @5 8.80e-01
+9 first obs div step 1 first act div step 1 obsdiff@1 4.93e-01 @2 5.29e-01 @5 4.71e-01
+10 first obs div step 1 first act div step 1 obsdiff@1 4.93e-01 @2 5.29e-01 @5 3.29e-01
+11 first obs div step 1 first act div step 1 obsdiff@1 4.94e-01 @2 5.75e-01 @5 1.26e+00
+12 first obs div step 1 first act div step 1 obsdiff@1 4.91e-01 @2 8.65e-01 @5 4.03e-01
+13 first obs div step 1 first act div step 1 obsdiff@1 4.90e-01 @2 5.31e-01 @5 7.42e-01
+14 first obs div step 1 first act div step 1 obsdiff@1 4.95e-01 @2 5.28e-01 @5 8.37e-01
+15 first obs div step 1 first act div step 1 obsdiff@1 4.90e-01 @2 7.29e-01 @5 7.90e-01
+16 first obs div step 1 first act div step 1 obsdiff@1 4.90e-01 @2 5.87e-01 @5 1.99e+00
+17 first obs div step 1 first act div step 1 obsdiff@1 4.92e-01 @2 5.30e-01 @5 5.95e-01
+18 first obs div step 1 first act div step 1 obsdiff@1 4.92e-01 @2 5.31e-01 @5 3.53e-01
+19 first obs div step 1 first act div step 1 obsdiff@1 4.89e-01 @2 5.28e-01 @5 4.41e-01
+
+```

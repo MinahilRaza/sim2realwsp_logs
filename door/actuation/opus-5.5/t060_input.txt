@@ -1,0 +1,22 @@
+OUTPUT of code run 54 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-54>", line 1, in <module>
+    tl_dir = np.mean(d,0); tl_dir = tl_dir/np.linalg.norm(tl_dir)   # lever-tip motion direction (train), from run 47 'd'
+  File "/opt/python/lib/python3.13/site-packages/numpy/_core/fromnumeric.py", line 3824, in mean
+    return _methods._mean(a, axis=axis, dtype=dtype,
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                          out=out, **kwargs)
+                          ^^^^^^^^^^^^^^^^^^
+  File "/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py", line 120, in _mean
+    rcount = _count_reduce_items(arr, axis, keepdims=keepdims, where=where)
+  File "/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py", line 83, in _count_reduce_items
+    items *= arr.shape[mu.normalize_axis_index(ax, arr.ndim)]
+                       ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+numpy.exceptions.AxisError: axis 0 is out of bounds for array of dimension 0
+
+```

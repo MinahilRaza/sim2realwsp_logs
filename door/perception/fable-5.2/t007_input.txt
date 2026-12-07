@@ -1,0 +1,26 @@
+OUTPUT of code run 6 of at most 150:
+```
+train : rms(reward - r_from_observed_handle) = 0.00000   rms(reward - r_from_model_handle) = 0.00004
+target: rms(reward - r_from_observed_handle) = 0.00930   rms(reward - r_from_model_handle) = 0.00003
+
+rms second difference per field (train[:20] vs target):
+  door_pos             train 0.00007  target 0.00007
+  handle_pos           train 0.00014  target 0.00728
+  hinge_qpos           train 0.00049  target 0.00048
+  door_to_eef_pos      train 0.00023  target 0.00024
+  handle_to_eef_pos    train 0.00022  target 0.00730
+  handle_qpos          train 0.00140  target 0.00148
+  joint_pos            train 0.00036  target 0.00038
+  joint_pos_cos        train 0.00013  target 0.00013
+  joint_pos_sin        train 0.00033  target 0.00035
+  joint_vel            train 0.01956  target 0.03821
+  joint_acc            train 0.71992  target 1.06485
+  eef_pos              train 0.00023  target 0.00025
+  eef_quat             train 0.00024  target 0.00025
+  eef_quat_site        train 0.00024  target 0.00025
+  gripper_qpos         train 0.00050  target 0.00057
+  gripper_qvel         train 0.02049  target 0.03211
+
+target max |cos(joint_pos) - joint_pos_cos| 1.1920929e-07  sin: 1.7881393e-07
+
+```

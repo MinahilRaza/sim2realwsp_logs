@@ -1,0 +1,13 @@
+OUTPUT of code run 65 of at most 150:
+```
+base A+B+D      train hover: vy +0.01068 stab(d vy/dcm whole) -0.0191 arm -0.0427 cube +0.0243 | target: vy +0.00818 stab -0.0224 arm -0.0464 cube +0.0270
+eef_y removed   train hover: vy +0.00243 stab(d vy/dcm whole) -0.0094 arm -0.0334 cube +0.0266 | target: vy -0.00034 stab -0.0113 arm -0.0362 cube +0.0296
+joints removed  train hover: vy +0.00076 stab(d vy/dcm whole) -0.0064 arm -0.0309 cube +0.0273 | target: vy -0.00254 stab -0.0077 arm -0.0333 cube +0.0305
+V1 both         train hover: vy -0.00760 stab(d vy/dcm whole) +0.0035 arm -0.0213 cube +0.0287 | target: vy -0.01109 stab +0.0034 arm -0.0228 cube +0.0319
+L04 (saved)     train hover: vy -0.01030 stab(d vy/dcm whole) +0.0034 arm -0.0205 cube +0.0288 | target: vy -0.00863 stab +0.0036 arm -0.0239 cube +0.0316
+original target hover: vy -0.00031 stab -0.0226 arm -0.0452 cube +0.0274
+orig  target hover vy vs whole-system y shift [-3..+3cm]: [ 0.0449  0.0367  0.0217 -0.0003 -0.0229 -0.0408 -0.05  ]
+base  target hover vy vs whole-system y shift [-3..+3cm]: [ 0.0487  0.0419  0.0287  0.0082 -0.0143 -0.034  -0.0471]
+L04   target hover vy vs whole-system y shift [-3..+3cm]: [-0.0135 -0.0128 -0.0112 -0.0086 -0.0051 -0.0006  0.0043]
+
+```

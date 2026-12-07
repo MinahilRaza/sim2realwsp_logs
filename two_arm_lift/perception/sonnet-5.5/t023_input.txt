@@ -1,0 +1,9 @@
+OUTPUT of code run 22 of at most 150:
+```
+check1 max |a_edit(obs) - a_orig(obs-bias)| 1.0020553564693557e-07
+orig mean diff robot0 joints [-0.044  0.    -0.028  0.004  0.009  0.002  0.004]  robot1 [ 0.014  0.001  0.057  0.018  0.021  0.003 -0.001]
+    mean|diff| all dims 0.0421  accumulated |sum| per ep robot0 (median) 0.05
+fixA mean diff robot0 joints [ 0.006  0.     0.033 -0.008 -0.005  0.    -0.015]  robot1 [-0.037 -0.    -0.033  0.011 -0.033 -0.017 -0.001]
+    mean|diff| all dims 0.0386  accumulated |sum| per ep robot0 (median) 0.0271
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of code run 48 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-48>", line 19, in <module>
+    add(f"{nm_} steps {a}-{b}", X[:, a:b])
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell-48>", line 6, in add
+    cand.append((np.abs(v - m).max(), name, len(X)))
+                        ~~^~~
+ValueError: operands could not be broadcast together with shapes (14,64) (14,) 
+
+```

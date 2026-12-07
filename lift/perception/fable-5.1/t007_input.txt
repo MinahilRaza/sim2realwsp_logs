@@ -1,0 +1,10 @@
+OUTPUT of code run 6 of at most 150:
+```
+ep 0 lifted from 117 to 398 ; a7 min during lift: -1.0 finger qpos at drop: [0.0063 0.0062 0.0062 0.0061 0.006  0.0049 0.0033 0.0023 0.0024 0.0019]
+ep 10 lifted from 103 to 177 ; a7 min during lift: 0.1 finger qpos at drop: [0.0073 0.0073 0.0072 0.0071 0.007  0.0062 0.004  0.0027 0.0019 0.0015]
+ep 11 lifted from 192 to 231 ; a7 min during lift: -0.527 finger qpos at drop: [0.0206 0.0205 0.0204 0.0204 0.0202 0.0143 0.0086 0.0052 0.0033 0.0023]
+train action step-to-step std (hold phase): [0.8019 0.771  1.5077 0.92   0.7161 0.7324 0.8508 0.9298]
+target action step-to-step std (hold phase): [0.6839 0.682  1.3836 0.9343 0.7779 0.7436 0.8935 0.9416]
+train a7 mean hold: 0.542 target: 0.488 min target a7 in hold: -1.0
+
+```

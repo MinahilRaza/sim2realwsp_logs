@@ -1,0 +1,16 @@
+OUTPUT of code run 86 of at most 150:
+```
+lift onset tr/tg [(1, np.int64(101), np.int64(101)), (2, np.int64(98), np.int64(99)), (3, np.int64(100), np.int64(99)), (4, np.int64(91), np.int64(91)), (5, np.int64(104), np.int64(104)), (7, np.int64(103), np.int64(103)), (9, np.int64(99), np.int64(99)), (10, np.int64(98), np.int64(97)), (11, np.int64(109), np.int64(109)), (12, np.int64(102), np.int64(103)), (13, np.int64(101), np.int64(101)), (14, np.int64(96), np.int64(96)), (17, np.int64(105), np.int64(106)), (19, np.int64(105), np.int64(106))]
+eef z (cm above eef z at lift onset) mean over episodes, train | target
+offs    [  0   5  10  20  30  40  60 100]
+ez tr   [0.    1.356 2.023 2.335 2.089 2.056 2.146 2.179]
+ez tg   [0.    1.302 1.964 2.215 1.975 1.996 2.051 2.013]
+jv tr   [0.177 0.177 0.157 0.091 0.083 0.09  0.086 0.082]
+jv tg   [0.171 0.178 0.155 0.083 0.09  0.085 0.084 0.083]
+ja tr   [1.294 1.05  0.946 1.153 1.902 2.097 2.094 2.05 ]
+ja tg   [1.2   0.893 0.667 1.109 2.032 2.008 1.974 1.961]
+|a| tr  [0.424 0.36  0.317 0.282 0.386 0.437 0.414 0.396]
+|a| tg  [0.414 0.369 0.296 0.286 0.428 0.437 0.425 0.416]
+per-episode rise at +40 tr, tg: [(1, np.float32(0.8), np.float32(0.7)), (2, np.float32(0.9), np.float32(0.3)), (3, np.float32(1.9), np.float32(3.0)), (4, np.float32(1.7), np.float32(1.1)), (5, np.float32(2.4), np.float32(2.6)), (7, np.float32(2.8), np.float32(2.8)), (9, np.float32(1.5), np.float32(1.1)), (10, np.float32(0.7), np.float32(2.0)), (11, np.float32(3.3), np.float32(2.8)), (12, np.float32(2.8), np.float32(2.6)), (13, np.float32(3.1), np.float32(2.6)), (14, np.float32(2.3), np.float32(2.1)), (17, np.float32(2.5), np.float32(2.4)), (19, np.float32(2.1), np.float32(1.8))]
+
+```

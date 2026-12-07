@@ -1,0 +1,48 @@
+OUTPUT of code run 106 of at most 150:
+```
+TRAIN success vs depth below top at first two-pad grasp (carton tilt < 15 deg at that time):
+   grasp depth -9.00.. 1.00: n= 3 success 1.00 lifted 1.00
+   grasp depth  1.00.. 1.75: n=17 success 0.94 lifted 1.00
+   grasp depth  1.75.. 2.50: n=35 success 1.00 lifted 1.00
+   grasp depth  2.50.. 3.00: n=21 success 0.90 lifted 0.95
+   grasp depth  3.00.. 3.20: n= 4 success 0.75 lifted 0.75
+   grasp depth  3.20.. 9.00: n= 6 success 0.50 lifted 0.67
+TRAIN success vs deepest site depth between first touch and lift:
+   max depth -9.00.. 1.75: n=10 success 0.90
+   max depth  1.75.. 2.50: n=35 success 1.00
+   max depth  2.50.. 3.00: n=30 success 0.93
+   max depth  3.00.. 3.30: n= 7 success 0.86
+   max depth  3.30.. 9.00: n=11 success 0.55
+TRAIN episodes with first-touch depth >= 3.0:
+    ep   succ   fm  touch_depth  grasp_depth  grasp_halfgap  max_depth_before_lift  carton_tilt_at_grasp  carton_rise_at_grasp  lifted
+7    7   True   74         3.04         5.32          21.82                   5.43                  7.37                 -0.05    True
+35  35   True   99         3.10         4.07          23.50                   4.14                  5.21                 -0.14    True
+39  39  False  116         3.60          NaN            NaN                    NaN                   NaN                   NaN   False
+50  50   True   66         4.55         7.31          20.83                   7.53                 18.10                  0.47    True
+72  72   True   83         3.38         4.10          24.94                   4.34                  2.53                 -0.11    True
+80  80  False   98         3.80         4.61          25.82                   4.67                  3.60                 -0.22    True
+TARGET:
+    ep   succ   fm  touch_depth  grasp_depth  grasp_halfgap  max_depth_before_lift  carton_tilt_at_grasp  carton_rise_at_grasp  lifted  seed
+19  19  False  118         0.59         7.63           7.43                   1.01                 62.47                 -0.77   False    40
+1    1  False  102         0.18          NaN            NaN                    NaN                   NaN                   NaN   False     1
+17  17  False  105         0.77         7.18          25.37                   0.88                 89.95                 -2.35   False    37
+16  16  False  100         0.58          NaN            NaN                    NaN                   NaN                   NaN   False    35
+4    4  False  104         0.47          NaN            NaN                    NaN                   NaN                   NaN   False     4
+5    5  False   95         1.23         0.72          22.24                   1.46                  0.69                 -0.17   False     5
+15  15  False   93         1.17         2.91          24.51                   3.09                  2.11                  0.14    True    25
+14  14  False  110         1.53         1.33          24.68                   1.71                  0.07                  0.04   False    24
+13  13  False   72         0.02        -0.32          20.73                   0.02                  4.66                  0.24    True    15
+18  18  False  119         0.86          NaN            NaN                    NaN                   NaN                   NaN   False    39
+12  12   True   77         2.53         2.53          25.30                   2.72                  2.23                  0.01    True    12
+0    0   True   88         2.22        -5.81          21.38                   2.55                  8.02                  7.80    True     0
+10  10   True   71         1.78         3.08          28.63                   3.10                  0.11                 -0.03    True    10
+8    8   True   72         3.06         2.96          27.78                   3.22                  1.25                  0.04    True     8
+7    7   True   80         1.75         3.10          23.01                   3.36                  1.49                 -0.08    True     7
+6    6   True   88         2.77         2.61          22.79                   3.18                  1.42                  0.26    True     6
+3    3   True  107         1.90         2.36          19.05                   2.36                  0.13                 -0.31    True     3
+2    2   True   65         2.51         2.67          24.29                   2.51                  0.05                 -0.07    True     2
+11  11   True  111         2.62         2.34          21.56                   2.70                  0.40                  0.13    True    11
+9    9   True   82         2.96         3.08          24.12                   3.19                  0.70                 -0.15    True     9
+train: never grasped 7 (success 0.29) | grasp with tilted/moved carton 7 (success 0.71)
+
+```

@@ -1,0 +1,12 @@
+OUTPUT of code run 31 of at most 150:
+```
+edited tensors ['b0']
+W0 max |cur - orig| 0.0  max|cur - WA| 0.0
+b0 max |cur - orig| 0.19936502259919653  max|cur - WA| 0.0
+W1 max |cur - orig| 0.0  max|cur - WA| 0.0
+b1 max |cur - orig| 0.0  max|cur - WA| 0.0
+W2 max |cur - orig| 0.0  max|cur - WA| 0.0
+b2 max |cur - orig| 0.0  max|cur - WA| 0.0
+2707
+
+```

@@ -1,0 +1,7 @@
+OUTPUT of code run 97 of at most 150:
+```
+Kv 200.0 vthr(C0) 0.012 Kv(Cp0) 200.0 vthr(Cp0) 0.012
+K 400.0 band -0.038 -0.01 Kp 300.0 lift_thr 0.92 G 4.0 b1 -16.0
+arm1 Kv 200.0 vthr 0.012000000000000002 K1 400.0 band -0.038
+
+```

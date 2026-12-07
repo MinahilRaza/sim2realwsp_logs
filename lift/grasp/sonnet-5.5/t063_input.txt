@@ -1,0 +1,21 @@
+OUTPUT of code run 62 of at most 150:
+```
+obs_mean cube_quat [0.005  0.005  0.6211 0.0126]  sd [0.092  0.0887 0.3274 0.7003]
+steps 0-80: max|norm q_xy| pcts [50,90,99] train [0.1 0.1 0.1]  target [0.1 0.1 0.1]  frac>3sigma tr 0.000 tg 0.000
+steps 80-150: max|norm q_xy| pcts [50,90,99] train [0.2 0.8 2.8]  target [0.2 2.  6.3]  frac>3sigma tr 0.006 tg 0.029
+steps 150-500: max|norm q_xy| pcts [50,90,99] train [0.3 0.9 7.8]  target [0.4 2.  6.3]  frac>3sigma tr 0.056 tg 0.052
+tilt 0-1 deg: frac of steps 0.196, median max|norm q_xy| 0.1
+tilt 1-3 deg: frac of steps 0.225, median max|norm q_xy| 0.2
+tilt 3-6 deg: frac of steps 0.389, median max|norm q_xy| 0.3
+tilt 6-12 deg: frac of steps 0.116, median max|norm q_xy| 0.8
+tilt 12-30 deg: frac of steps 0.031, median max|norm q_xy| 1.6
+tilt 30-90 deg: frac of steps 0.017, median max|norm q_xy| 7.7
+tilt 0-1: mean|da7| 0.005  mean|da arm| 0.006  n=9804
+tilt 1-3: mean|da7| 0.024  mean|da arm| 0.018  n=11253
+tilt 3-6: mean|da7| 0.044  mean|da arm| 0.031  n=19454
+tilt 6-12: mean|da7| 0.070  mean|da arm| 0.069  n=5822
+tilt 12-30: mean|da7| 0.161  mean|da arm| 0.143  n=1530
+tilt 30-90: mean|da7| 0.436  mean|da arm| 0.414  n=862
+0
+
+```

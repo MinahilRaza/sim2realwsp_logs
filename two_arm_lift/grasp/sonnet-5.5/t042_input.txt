@@ -1,0 +1,15 @@
+OUTPUT of code run 41 of at most 150:
+```
+NORM keys ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+edited tensors: ['W0', 'b0']
+max|W0 saved - A| 0.0  max|b0 saved - A| 0.0
+W1 unchanged: 0.0
+b1 unchanged: 0.0
+W2 unchanged: 0.0
+b2 unchanged: 0.0
+best_1 W0 diff 0.0
+best_1 b0 diff 0.0
+train equiv err 0.7533648853479809  mean|dA| r0 0.0163  r1 0.0142
+target equiv err 0.974675633629856  mean|dA| r0 0.0292  r1 0.027
+
+```

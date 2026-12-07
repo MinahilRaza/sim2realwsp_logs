@@ -1,0 +1,56 @@
+OUTPUT of code run 75 of at most 150:
+```
+first contacts made with wide fingers (gap > 6.4 cm):
+        env  seed   succ   gap  site_below_top_cm  fwd_cm  side_cm   tilt  close_cmd  model_below_top_cm
+99   target     0   True  0.07               2.22    0.13    -1.00  30.39       0.77                2.90
+105  target     6   True  0.07               2.76    0.18    -0.80  24.29       0.52                3.01
+48    train    48   True  0.07              -0.91   -1.19     1.28  19.06       0.27                2.64
+16    train    16   True  0.07              -0.62    0.05    -1.50  24.12       0.10                2.96
+30    train    30   True  0.07              -0.16   -0.55     0.71  21.47       0.52                2.78
+37    train    37   True  0.07              -0.08    0.36    -1.56  43.45       0.52                3.07
+22    train    22  False  0.06               0.56    0.52     0.81  30.88       0.86                3.13
+4     train     4   True  0.07               0.64    0.97    -1.60  47.12       0.69                3.79
+31    train    31   True  0.06               0.79   -0.45     0.81  20.62       0.41                2.84
+13    train    13   True  0.07               0.84    0.34    -1.86  44.97       0.53                3.08
+98    train    99   True  0.07               0.87   -1.17     0.96  20.63       0.59                2.57
+32    train    32   True  0.07               1.16    0.23    -1.79  44.65       0.90                2.96
+34    train    34   True  0.06               1.42   -0.84     0.09  28.07       0.27                2.41
+0     train     0   True  0.07               1.50   -0.21    -1.16  33.47       0.81                2.64
+1     train     1   True  0.07               1.72    0.51    -1.55  46.27       0.99                3.27
+69    train    70   True  0.07               1.73   -0.25     0.34  19.24       0.50                2.96
+18    train    18   True  0.07               1.81    0.11     0.05  34.38       0.85                2.85
+92    train    93   True  0.07               1.93   -0.91     0.16  18.23       1.00                2.77
+86    train    87   True  0.07               1.98   -0.58     0.24  21.84       0.82                2.75
+14    train    14   True  0.07               2.01   -0.01    -0.73  36.46       0.44                2.75
+17    train    17   True  0.07               2.02    0.09    -0.30  40.08       1.00                2.81
+9     train     9   True  0.07               2.04   -0.42     0.29  26.16       0.68                2.69
+25    train    25   True  0.07               2.09    0.26     0.31  34.19       0.79                2.95
+96    train    97  False  0.07               2.18    1.93    -1.57  52.44       0.70                5.33
+10    train    10   True  0.07               2.18    0.52     0.48  21.23       0.39                3.20
+8     train     8   True  0.07               2.21   -0.18     0.34  24.10       0.86                2.85
+45    train    45   True  0.07               2.40   -0.70    -0.28  14.22       0.79                3.01
+55    train    55   True  0.07               2.44   -0.39    -0.06  24.51       0.84                2.75
+66    train    66   True  0.07               2.62   -0.07    -0.30  29.31       0.33                2.80
+3     train     3   True  0.08               2.79    0.61    -0.60  42.55       0.54                3.29
+79    train    80  False  0.08               3.87    1.36    -0.93  44.29      -0.11                4.06
+50    train    50   True  0.07               4.55    1.44    -0.16  20.85       0.04                3.56
+by environment: wide-finger first contacts, site below top (cm):          count  mean   std   min   25%   50%   75%   max
+env                                                    
+target    2.0  2.49  0.39  2.22  2.35  2.49  2.63  2.76
+train    30.0  1.62  1.19 -0.91  0.85  1.87  2.18  4.55
+deepest grip-site position below the carton top while the carton is still upright on the floor: quantiles 50,75,90,95,max
+        0.50  0.75  0.90  0.95  1.00
+env                                 
+target  2.35  2.95  3.06  3.07  3.09
+train   2.29  2.61  3.11  4.92  5.99
+        env  seed  deepest_site_below_top_cm  fwd_cm   tilt   gap
+111  target    12                       2.57    0.17  22.96  0.05
+101  target     2                       2.60   -0.29  15.97  0.05
+108  target     9                       2.93   -0.01  22.64  0.05
+105  target     6                       2.96    0.26  23.82  0.06
+107  target     8                       3.01    0.01  23.23  0.06
+109  target    10                       3.05    0.55  20.02  0.06
+114  target    25                       3.07   -0.30  10.62  0.05
+106  target     7                       3.09    0.47  26.72  0.05
+
+```

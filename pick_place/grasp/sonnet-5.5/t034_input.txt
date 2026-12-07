@@ -1,0 +1,12 @@
+OUTPUT of code run 33 of at most 150:
+```
+target approach states n 3305
+k=1: frac a7 sign differs from recorded 0.000, frac a7>0 0.57, mean|dhand| mm/step [0. 0. 0.]
+k=2: frac a7 sign differs from recorded 0.020, frac a7>0 0.56, mean|dhand| mm/step [0.28 0.41 0.25]
+k=2.5: frac a7 sign differs from recorded 0.032, frac a7>0 0.56, mean|dhand| mm/step [0.38 0.57 0.34]
+k=3: frac a7 sign differs from recorded 0.042, frac a7>0 0.56, mean|dhand| mm/step [0.46 0.71 0.41]
+train gap vel percentiles 1,5,25,50,75,95,99: [-0.097 -0.019 -0.018  0.     0.018  0.03   0.114]
+target gap vel percentiles 1,5,25,50,75,95,99: [-0.046 -0.04  -0.001  0.     0.001  0.041  0.041]
+target x2.5 gap vel percentiles 1,5,25,50,75,95,99: [-0.114 -0.099 -0.003  0.001  0.003  0.103  0.104]
+
+```

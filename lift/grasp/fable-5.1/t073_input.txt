@@ -1,0 +1,40 @@
+OUTPUT of code run 72 of at most 150:
+```
+TRAIN approach: n=8356 >0.1 0.4% >0.3 0.0% a7flip 0.1% |da_arm| 0.017 | closing: n=1000 >0.1 21.9% >0.3 0.0% a7flip 4.9% |da_arm| 0.030 | lift: n=2656 >0.1 52.0% >0.3 2.3% a7flip 0.6% |da_arm| 0.050 | hold: n=35616 >0.1 78.0% >0.3 0.2% a7flip 1.4% |da_arm| 0.048 | stuck/recovery: n=2372 >0.1 88.3% >0.3 68.1% a7flip 3.1% |da_arm| 0.225
+TARGET approach: n=1650 >0.1 0.1% >0.3 0.0% a7flip 0.0% |da_arm| 0.017 | closing: n=200 >0.1 24.5% >0.3 0.0% a7flip 4.0% |da_arm| 0.030 | lift: n=727 >0.1 67.1% >0.3 35.5% a7flip 0.1% |da_arm| 0.112 | hold: n=5931 >0.1 76.0% >0.3 0.1% a7flip 1.4% |da_arm| 0.056 | stuck/recovery: n=1492 >0.1 82.7% >0.3 74.1% a7flip 24.9% |da_arm| 0.226
+
+TARGET per episode (A'+B+C vs orig)
+ep 0 succ 1 final z 0.858: >0.3 in   0 steps | hold a7>0 orig 0.68 new 0.67
+ep 1 succ 1 final z 0.843: >0.3 in   0 steps | hold a7>0 orig 0.83 new 0.74
+ep 2 succ 1 final z 0.844: >0.3 in   0 steps | hold a7>0 orig 0.93 new 0.93
+ep 3 succ 1 final z 0.868: >0.3 in   0 steps | hold a7>0 orig 0.85 new 0.82
+ep 4 succ 1 final z 0.859: >0.3 in   0 steps | hold a7>0 orig 0.81 new 0.81
+ep 5 succ 1 final z 0.861: >0.3 in   0 steps | hold a7>0 orig 0.69 new 0.69
+ep 6 succ 0 final z 0.827: >0.3 in 346 steps (t96-499) dz -0.06->+0.93 a7 +0.51->+0.51 | hold a7>0 orig nan new nan
+ep 7 succ 1 final z 0.862: >0.3 in   0 steps | hold a7>0 orig 0.97 new 0.97
+ep 8 succ 1 final z 0.853: >0.3 in   0 steps | hold a7>0 orig 0.77 new 0.77
+ep 9 succ 1 final z 0.850: >0.3 in   0 steps | hold a7>0 orig 0.71 new 0.70
+ep10 succ 1 final z 0.855: >0.3 in   0 steps | hold a7>0 orig 0.81 new 0.82
+ep11 succ 1 final z 0.865: >0.3 in   0 steps | hold a7>0 orig 1.00 new 1.00
+ep12 succ 1 final z 0.864: >0.3 in   0 steps | hold a7>0 orig 0.55 new 0.55
+ep13 succ 1 final z 0.864: >0.3 in   0 steps | hold a7>0 orig 0.73 new 0.73
+ep14 succ 1 final z 0.861: >0.3 in   0 steps | hold a7>0 orig 0.80 new 0.80
+ep15 succ 0 final z 0.821: >0.3 in 389 steps (t109-499) dz -0.01->+0.99 a7 +0.55->-0.13 | hold a7>0 orig nan new nan
+ep16 succ 0 final z 0.820: >0.3 in 371 steps (t94-471) dz -0.30->+1.11 a7 +0.75->+0.65 | hold a7>0 orig nan new nan
+ep17 succ 1 final z 0.862: >0.3 in   0 steps | hold a7>0 orig 0.76 new 0.76
+ep18 succ 1 final z 0.858: >0.3 in 261 steps (t90-439) dz -0.45->+0.45 a7 +0.37->+0.37 | hold a7>0 orig 1.00 new 1.00
+ep19 succ 1 final z 0.854: >0.3 in   0 steps | hold a7>0 orig 0.79 new 0.78
+
+TRAIN failures
+ep 8: >0.3 in   5 steps (t465-471) dz +1.45->+1.33 toward +0.46 a7 +0.34->+0.54
+ep22: >0.3 in   0 steps
+ep37: >0.3 in 386 steps (t99-499) dz -0.02->+0.13 toward -0.06 a7 -0.06->-0.17
+ep38: >0.3 in   0 steps
+ep57: >0.3 in 307 steps (t193-499) dz -0.05->+0.27 toward -0.03 a7 +1.00->+0.76
+ep65: >0.3 in 312 steps (t188-499) dz -0.05->+0.24 toward -0.10 a7 +1.00->+0.79
+ep84: >0.3 in 360 steps (t140-499) dz -0.07->+0.38 toward +0.72 a7 -0.35->-0.40
+ep86: >0.3 in 115 steps (t239-499) dz -1.00->-1.42 toward -0.25 a7 +0.01->+0.15
+ep89: >0.3 in 148 steps (t351-499) dz -0.15->+0.32 toward +0.85 a7 +0.97->+0.76
+edited == best_4: True ['b0.npy', 'W0.npy']
+
+```

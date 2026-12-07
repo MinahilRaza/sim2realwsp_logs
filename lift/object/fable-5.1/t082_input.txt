@@ -1,0 +1,20 @@
+OUTPUT of code run 81 of at most 150:
+```
+cur==best_3: True
+target ep  2 succ=0 reopen steps=101 blocks=[(np.int64(1), np.int64(4)), (np.int64(107), np.int64(116)), (np.int64(145), np.int64(145)), (np.int64(153), np.int64(162))] | sum sign a7 [1:41] orig -40 b1 -40 F -40 | a7 mean on reopen steps orig -0.47 b1 -0.55 F -0.41 frac<0 F 0.83
+target ep  6 succ=1 reopen steps=17 blocks=[(np.int64(1), np.int64(6)), (np.int64(101), np.int64(110)), (np.int64(144), np.int64(144))] | sum sign a7 [1:41] orig -40 b1 -40 F -40 | a7 mean on reopen steps orig -0.72 b1 -0.76 F -0.76 frac<0 F 1.00
+target ep 16 succ=1 reopen steps=25 blocks=[(np.int64(1), np.int64(4)), (np.int64(103), np.int64(104)), (np.int64(107), np.int64(116)), (np.int64(207), np.int64(207))] | sum sign a7 [1:41] orig -40 b1 -40 F -40 | a7 mean on reopen steps orig -0.68 b1 -0.71 F -0.72 frac<0 F 0.92
+target ep 18 succ=1 reopen steps=35 blocks=[(np.int64(1), np.int64(4)), (np.int64(97), np.int64(106)), (np.int64(171), np.int64(172)), (np.int64(175), np.int64(184))] | sum sign a7 [1:41] orig -40 b1 -40 F -40 | a7 mean on reopen steps orig -0.72 b1 -0.76 F -0.78 frac<0 F 1.00
+target ep 10 succ=0 reopen steps=4 blocks=[(np.int64(1), np.int64(4))] | sum sign a7 [1:41] orig -40 b1 -40 F -40 | a7 mean on reopen steps orig -0.88 b1 -0.93 F -0.95 frac<0 F 1.00
+target ep 15 succ=0 reopen steps=8 blocks=[(np.int64(3), np.int64(10))] | sum sign a7 [3:43] orig -40 b1 -40 F -40 | a7 mean on reopen steps orig -0.85 b1 -0.87 F -0.89 frac<0 F 1.00
+train ep  8 succ=0 reopen steps=10 blocks=[(np.int64(1), np.int64(4)), (np.int64(462), np.int64(462)), (np.int64(495), np.int64(499))] | sum sign a7 [1:41] orig -40 b1 -40 F -40 | a7 mean on reopen steps orig -0.47 b1 -0.50 F -0.58 frac<0 F 1.00
+train ep 22 succ=0 reopen steps=4 blocks=[(np.int64(1), np.int64(4))] | sum sign a7 [1:41] orig -40 b1 -40 F -40 | a7 mean on reopen steps orig -0.78 b1 -0.81 F -0.82 frac<0 F 1.00
+train ep 37 succ=0 reopen steps=91 blocks=[(np.int64(1), np.int64(4)), (np.int64(136), np.int64(136)), (np.int64(139), np.int64(139)), (np.int64(141), np.int64(141))] | sum sign a7 [1:41] orig -40 b1 -40 F -40 | a7 mean on reopen steps orig -0.64 b1 -0.74 F -0.69 frac<0 F 1.00
+train ep 38 succ=0 reopen steps=4 blocks=[(np.int64(1), np.int64(4))] | sum sign a7 [1:41] orig -40 b1 -40 F -40 | a7 mean on reopen steps orig -0.90 b1 -0.94 F -0.96 frac<0 F 1.00
+train ep 57 succ=0 reopen steps=15 blocks=[(np.int64(1), np.int64(4)), (np.int64(105), np.int64(114)), (np.int64(145), np.int64(145))] | sum sign a7 [1:41] orig -40 b1 -40 F -24 | a7 mean on reopen steps orig -0.71 b1 -0.76 F -0.72 frac<0 F 1.00
+train ep 65 succ=0 reopen steps=9 blocks=[(np.int64(3), np.int64(10)), (np.int64(85), np.int64(85))] | sum sign a7 [3:43] orig -40 b1 -40 F -40 | a7 mean on reopen steps orig -0.75 b1 -0.77 F -0.75 frac<0 F 0.89
+train ep 84 succ=0 reopen steps=14 blocks=[(np.int64(1), np.int64(4)), (np.int64(140), np.int64(149))] | sum sign a7 [1:41] orig -40 b1 -40 F -40 | a7 mean on reopen steps orig -0.80 b1 -0.80 F -0.82 frac<0 F 1.00
+train ep 86 succ=0 reopen steps=34 blocks=[(np.int64(1), np.int64(4)), (np.int64(270), np.int64(279)), (np.int64(372), np.int64(381)), (np.int64(473), np.int64(482))] | sum sign a7 [1:41] orig -40 b1 -40 F -40 | a7 mean on reopen steps orig -0.29 b1 -0.34 F -0.45 frac<0 F 1.00
+train ep 89 succ=0 reopen steps=4 blocks=[(np.int64(1), np.int64(4))] | sum sign a7 [1:41] orig -40 b1 -40 F -40 | a7 mean on reopen steps orig -0.87 b1 -0.90 F -0.89 frac<0 F 1.00
+
+```

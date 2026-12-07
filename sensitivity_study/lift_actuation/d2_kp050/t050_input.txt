@@ -1,0 +1,10 @@
+OUTPUT of code run 49 of at most 150:
+```
+pre Kq diag [-45.12  -9.24 -77.82 -21.74 -34.4  -28.98 -57.44] Kv diag [ -2.53  -1.25 -10.44  -1.84  -7.1   -2.32  -4.71] Ka diag [-0.055 -0.281 -0.039  0.065  0.247 -0.264  0.186]
+  train: rho, top modes (|z|, Hz): (np.float64(0.978903631103577), [(np.float64(0.979), np.float64(0.0)), (np.float64(0.92), np.float64(4.16)), (np.float64(0.92), np.float64(4.16)), (np.float64(0.915), np.float64(0.0)), (np.float64(0.896), np.float64(0.1)), (np.float64(0.896), np.float64(0.1))])
+  target: rho, top modes (|z|, Hz): (np.float64(0.9851978948295377), [(np.float64(0.985), np.float64(0.0)), (np.float64(0.945), np.float64(1.54)), (np.float64(0.945), np.float64(1.54)), (np.float64(0.943), np.float64(2.33)), (np.float64(0.943), np.float64(2.33)), (np.float64(0.933), np.float64(0.92))])
+hold Kq diag [-46.7   -6.6  -64.58 -20.1  -43.89 -28.84 -60.06] Kv diag [ -5.21  -0.   -11.4   -1.9   -6.54  -1.32  -5.9 ] Ka diag [-0.045 -0.217 -0.018 -0.059  0.257 -0.035  0.176]
+  train: rho, top modes (|z|, Hz): (np.float64(0.9384628995886556), [(np.float64(0.938), np.float64(0.0)), (np.float64(0.926), np.float64(8.75)), (np.float64(0.926), np.float64(8.75)), (np.float64(0.913), np.float64(0.0)), (np.float64(0.906), np.float64(0.0)), (np.float64(0.905), np.float64(0.42))])
+  target: rho, top modes (|z|, Hz): (np.float64(0.957787730209292), [(np.float64(0.958), np.float64(0.0)), (np.float64(0.946), np.float64(2.52)), (np.float64(0.946), np.float64(2.52)), (np.float64(0.945), np.float64(1.8)), (np.float64(0.945), np.float64(1.8)), (np.float64(0.937), np.float64(1.45))])
+
+```

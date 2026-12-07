@@ -1,0 +1,34 @@
+OUTPUT of code run 98 of at most 150:
+```
+----- carry_probe 
+ def carry_probe(Wd, obs, act, e, t0, maps, JM, d, K=150):
+    Lc, Ll = maps
+    o = obs[e, t0].copy(); q = o[jp].copy(); vel = o[OBS_FIELDS['joint_vel']].copy(); qprev = obs[e, t0-1, jp].copy()
+    queue = [act[e, t0-k] for k in range(d, 0, -1)]
+    feat = lambda qq: np.r_[1, qq, np.cos(qq), np.sin(qq)]
+    for k in range(K):
+        a = policy_x(Wd, o); queue.append(a); aa = queue.pop(0)
+        if aa[7] < 0: return t0 + k, o[7], o[8], o[9]
+        vel_n = JM[:, 0, 0]*vel + JM[:, 0, 1]*aa[:7]; acc_n = JM[:, 1, 0]*vel + JM[:, 1, 1]*aa[:7]; q_n = q + JM[:, 2, 0]*vel + JM[:, 2, 1]*aa[:7]
+        qprev, q, vel = q, q_n, vel_n
+        o = o.copy(); o[jp] = q; o[OBS_FIELDS['joint_pos_cos']] = np.cos(q); o[OBS_FIELDS['joint_pos_sin']] = np.sin(q)
+        o[OBS_FIELDS['joint_vel']] = vel; o[OBS_FIELDS['joint_acc']] = acc_n
+        o[CARRY_KEYS] = feat(q) @ Lc; o[LAG] = feat(qprev) @ Ll
+    return -1, o[7], o[8], o[9]
+
+----- carry_eval 
+ def carry_eval(Wd, obs, act, ph, eps, JM, d):
+    out = []
+    for e in eps:
+        lf = np.where(ph[e, :, 2])[0]
+        if len(lf) == 0: continue
+        t_l = lf[0]; gs = ph[e, :, 1]
+        off = np.where(~gs[t_l:])[0]; t_rel = t_l + (off[0] if len(off) else 499 - t_l)
+        if t_rel - t_l < 10: continue
+        Lc, Ll, res = carry_map(obs, e, t_l, min(t_rel + 3, 500))
+        r_ = carry_probe(Wd, obs, act, e, t_l + 1, (Lc, Ll), JM, d)
+        out.append([e, t_rel, obs[e, t_rel, 7], obs[e, t_rel, 8], r_[0], r_[1], r_[2], res])
+    return np.array(out)
+
+
+```

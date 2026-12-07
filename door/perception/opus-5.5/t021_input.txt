@@ -1,0 +1,13 @@
+OUTPUT of code run 20 of at most 150:
+```
+TARGET pre-contact (truth known):
+ orig   sys [ 0.042  0.013  0.003  0.146 -0.012 -0.002 -0.065 -0.153] rms 0.091 a7flip 0.123 drift mm/step [ 0.315 -0.016  0.259]
+ A      sys [ 0.     0.003  0.    -0.001 -0.     0.     0.     0.002] rms 0.029 a7flip 0.020 drift mm/step [-0.004  0.005 -0.01 ]
+ B      sys [-0.008  0.012 -0.    -0.036  0.002  0.004  0.011  0.052] rms 0.067 a7flip 0.066 drift mm/step [-0.095  0.022 -0.114]
+ blend  sys [-0.001  0.004  0.    -0.006 -0.     0.001  0.002  0.009] rms 0.027 a7flip 0.021 drift mm/step [-0.018  0.007 -0.026]
+TRAIN env (clean sensor):
+  A approach: per-ep |sys| mean 0.059, rms 0.091, a7flip 0.104 | turn: per-ep |sys| mean 0.080, rms 0.113, a7flip 0.114 | pull: per-ep |sys| mean 0.045, rms 0.060, a7flip 0.021
+  B approach: per-ep |sys| mean 0.036, rms 0.066, a7flip 0.066 | turn: per-ep |sys| mean 0.075, rms 0.155, a7flip 0.154 | pull: per-ep |sys| mean 0.030, rms 0.065, a7flip 0.023
+  blend approach: per-ep |sys| mean 0.051, rms 0.079, a7flip 0.090 | turn: per-ep |sys| mean 0.056, rms 0.086, a7flip 0.088 | pull: per-ep |sys| mean 0.039, rms 0.052, a7flip 0.021
+
+```

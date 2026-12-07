@@ -1,0 +1,12 @@
+OUTPUT of code run 25 of at most 150:
+```
+train d 0 p,q [0.607 0.066] R2 0.761 n 3703
+target d 0 p,q [0.677 0.067] R2 0.834 n 3649
+train d 1 p,q [0.787 0.012] R2 0.663 n 3703
+target d 1 p,q [0.568 0.087] R2 0.85 n 3649
+train d 2 p,q [0.817 0.004] R2 0.661 n 3703
+target d 2 p,q [0.475 0.109] R2 0.825 n 3649
+train d 3 p,q [ 0.825 -0.007] R2 0.662 n 3703
+target d 3 p,q [0.792 0.014] R2 0.691 n 3649
+
+```

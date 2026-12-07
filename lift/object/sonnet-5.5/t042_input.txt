@@ -1,0 +1,12 @@
+OUTPUT of code run 41 of at most 150:
+```
+(100, 500, 60) (20, 500, 60) ['cube_pos', 'cube_quat', 'gripper_to_cube_pos', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'joint_acc', 'eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel']
+target success [1 1 0 1 1 1 1 1 1 1 0 1 1 1 1 0 1 1 1 1] train(0..19) [1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1]
+train vx coef on (gy,gx,gz,1): [0.0305 0.0326 0.0584 0.0055]
+train vy coef on (gy,gx,gz,1): [0.0212 0.0069 0.0127 0.0008]
+train vz coef on (gy,gx,gz,1): [ 0.0147  0.0186  0.0261 -0.0005]
+target vx coef on (gy,gx,gz,1): [0.0273 0.0287 0.0532 0.0051]
+target vy coef on (gy,gx,gz,1): [0.0177 0.0014 0.0056 0.0004]
+target vz coef on (gy,gx,gz,1): [ 0.0125  0.0168  0.0236 -0.0007]
+
+```

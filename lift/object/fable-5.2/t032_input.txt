@@ -1,0 +1,21 @@
+OUTPUT of code run 31 of at most 150:
+```
+files in /work/edited: ['W2.npy', 'b2.npy'] | edited(): ['W2', 'b2']
+  W0  shape (256, 60) ok=True dtype float64 ok=True finite=True changed entries=0
+  b0  shape (256,) ok=True dtype float64 ok=True finite=True changed entries=0
+  W1  shape (256, 256) ok=True dtype float64 ok=True finite=True changed entries=0
+  b1  shape (256,) ok=True dtype float64 ok=True finite=True changed entries=0
+  W2  shape (8, 256) ok=True dtype float64 ok=True finite=True changed entries=7
+  b2  shape (8,) ok=True dtype float64 ok=True finite=True changed entries=7
+  W2.npy identical to /work/best_1 copy: True
+  b2.npy identical to /work/best_1 copy: True
+  W2 ratio to original: min -1.312 max 6.211 (constant ratio would mean a pure rescale)
+  b2 ratio to original: min -0.952 max 3.197 (constant ratio would mean a pure rescale)
+W2 change, column 125, rows 0..7: [ 0.0008 -0.1856 -0.0117  0.0946 -0.0005  0.0921 -0.004   0.    ]
+b2 change: [ 0.0008 -0.1856 -0.0117  0.0946 -0.0005  0.0921 -0.004   0.    ]
+other W2 columns changed: 0
+target reach (t>=15) : mean action change per channel [ 0.    -0.002 -0.     0.001 -0.     0.    -0.     0.   ]
+target carry         : mean action change per channel [ 0.002 -0.35  -0.017  0.171 -0.001  0.175 -0.007  0.   ]
+all_ok = True
+
+```

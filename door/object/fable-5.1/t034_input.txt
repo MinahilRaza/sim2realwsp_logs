@@ -1,0 +1,9 @@
+OUTPUT of code run 33 of at most 150:
+```
+f1: coef on eef-handle x,y,z = [ 0.236  0.531 -0.262], intercept 0.0259, R2 0.925; corr with x,y,z: [np.float64(0.12), np.float64(0.72), np.float64(-0.76)]
+f2: coef on eef-handle x,y,z = [-0.173 -0.464  0.326], intercept -0.0194, R2 0.565; corr with x,y,z: [np.float64(0.06), np.float64(-0.61), np.float64(0.68)]
+gap f1-f2: coef on eef-handle x,y,z = [ 0.409  0.995 -0.588], intercept 0.0453, R2 0.780; corr with x,y,z: [np.float64(0.02), np.float64(0.7), np.float64(-0.75)]
+hand axes (world) mean during training turn: x-axis [ 0.87 -0.36  0.31]  y-axis [-0.43 -0.88  0.18]  z-axis [ 0.22 -0.29 -0.93]
+step0 hand z-axis: [ 0.11 -0.   -0.99]  y-axis [-0.02 -1.   -0.  ]
+
+```

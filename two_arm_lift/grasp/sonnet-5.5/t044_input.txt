@@ -1,0 +1,10 @@
+OUTPUT of code run 43 of at most 150:
+```
+train bad    n= 55  a7 flips 0.000  a15 flips 0.055  max|dA| arm0 2.000 arm1 1.326  mean|dA| arm0 0.252  a7 orig/edit mean +0.60/+0.56
+train bad+1  n= 55  a7 flips 0.018  a15 flips 0.073  max|dA| arm0 1.123 arm1 1.174  mean|dA| arm0 0.170  a7 orig/edit mean +0.57/+0.55
+   train bad & lifted n=6: a7 orig min +0.36 edit min +0.46; a15 orig min -1.00 edit min -1.00
+target bad    n= 16  a7 flips 0.000  a15 flips 0.188  max|dA| arm0 1.225 arm1 0.772  mean|dA| arm0 0.235  a7 orig/edit mean +0.36/+0.29
+target bad+1  n= 16  a7 flips 0.062  a15 flips 0.000  max|dA| arm0 1.225 arm1 0.794  mean|dA| arm0 0.219  a7 orig/edit mean +0.31/+0.30
+   target bad & lifted n=9: a7 orig min -0.28 edit min -0.48; a15 orig min -0.99 edit min -0.78
+
+```

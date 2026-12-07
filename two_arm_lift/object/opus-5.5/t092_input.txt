@@ -1,0 +1,10 @@
+OUTPUT of code run 91 of at most 150:
+```
+r0 stall n=621 gate on frac 0.75 | cmd orig out/side/up [ 30.9   2.3 -24.9] -> gated [21.7  1.7  2.8]; frac gated up>0 0.75, out>0 0.86
+r1 stall n=1378 gate on frac 0.96 | cmd orig out/side/up [ 10.3 -25.2 -12.7] -> gated [ -1.9 -30.5  25.6]; frac gated up>0 0.96, out>0 0.37
+TRAIN r0: gate>0.5 frac t<60 0.105 (succ eps 0.093, fail eps 0.173) | t>=100 0.022 | eps with any gate t<60 0.70
+TRAIN r1: gate>0.5 frac t<60 0.116 (succ eps 0.097, fail eps 0.224) | t>=100 0.017 | eps with any gate t<60 0.57
+TARGET r0: gate>0.5 frac t<60 0.490 (succ eps 0.328, fail eps 0.652) | t>=100 0.111 | eps with any gate t<60 1.00
+TARGET r1: gate>0.5 frac t<60 0.400 (succ eps 0.260, fail eps 0.540) | t>=100 0.191 | eps with any gate t<60 0.85
+
+```

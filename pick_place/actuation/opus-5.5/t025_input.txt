@@ -1,0 +1,53 @@
+OUTPUT of code run 24 of at most 150:
+```
+TRAIN ep0 start
+  t  0 a7 -1.00 sgn -1  f1  20.83mm  df  +0.75  f1vel    +0.0mm/s
+  t  1 a7 -0.68 sgn -1  f1  21.58mm  df  +1.96  f1vel   +16.0mm/s
+  t  2 a7 -1.00 sgn -1  f1  23.55mm  df  +2.84  f1vel   +38.3mm/s
+  t  3 a7 -0.84 sgn -1  f1  26.39mm  df  +3.35  f1vel   +51.7mm/s
+  t  4 a7 -0.55 sgn -1  f1  29.74mm  df  +3.63  f1vel   +59.2mm/s
+  t  5 a7 -0.27 sgn -1  f1  33.36mm  df  +2.42  f1vel   +63.4mm/s
+  t  6 a7 +0.04 sgn +1  f1  35.78mm  df  +0.34  f1vel   +36.6mm/s
+  t  7 a7 -0.05 sgn -1  f1  36.12mm  df  +0.97  f1vel    +0.1mm/s
+  t  8 a7 +0.01 sgn +1  f1  37.09mm  df  +0.10  f1vel   +20.7mm/s
+  t  9 a7 -0.11 sgn -1  f1  37.19mm  df  +0.58  f1vel    -2.5mm/s
+  t 10 a7 -0.03 sgn -1  f1  37.77mm  df  +0.50  f1vel   +13.1mm/s
+  t 11 a7 -0.13 sgn -1  f1  38.27mm  df  +0.29  f1vel    +7.6mm/s
+  t 12 a7 -0.11 sgn -1  f1  38.55mm  df  +0.16  f1vel    +4.4mm/s
+  t 13 a7 -0.10 sgn -1  f1  38.72mm  df  +0.09  f1vel    +2.5mm/s
+TARGET ep0 start
+  t  0 a7 -1.00 sgn -1  f1  20.83mm  df  -0.03  f1vel    +0.0mm/s
+  t  1 a7 -0.23 sgn -1  f1  20.80mm  df  -0.03  f1vel    -0.7mm/s
+  t  2 a7 -0.25 sgn -1  f1  20.77mm  df  +0.76  f1vel    -0.7mm/s
+  t  3 a7 -0.10 sgn -1  f1  21.53mm  df  +2.00  f1vel   +16.5mm/s
+  t  4 a7 +0.02 sgn +1  f1  23.53mm  df  +2.87  f1vel   +38.8mm/s
+  t  5 a7 +0.21 sgn +1  f1  26.40mm  df  +3.37  f1vel   +52.1mm/s
+  t  6 a7 +0.28 sgn +1  f1  29.77mm  df  +0.90  f1vel   +59.5mm/s
+  t  7 a7 +0.08 sgn +1  f1  30.67mm  df  -0.54  f1vel    +4.8mm/s
+  t  8 a7 -0.35 sgn -1  f1  30.13mm  df  -1.88  f1vel   -12.8mm/s
+  t  9 a7 -0.75 sgn -1  f1  28.25mm  df  -2.81  f1vel   -37.1mm/s
+  t 10 a7 -1.00 sgn -1  f1  25.44mm  df  -0.60  f1vel   -51.2mm/s
+  t 11 a7 -0.61 sgn -1  f1  24.83mm  df  +0.72  f1vel    -1.3mm/s
+  t 12 a7 -0.08 sgn -1  f1  25.55mm  df  +1.99  f1vel   +15.8mm/s
+  t 13 a7 +0.15 sgn +1  f1  27.54mm  df  +2.86  f1vel   +38.8mm/s
+  t 14 a7 +0.08 sgn +1  f1  30.40mm  df  +3.36  f1vel   +51.8mm/s
+  t 15 a7 +0.32 sgn +1  f1  33.76mm  df  +0.89  f1vel   +59.4mm/s
+TRAIN ep0 close
+  t 66 a7 -0.44 sgn -1  f1  39.90mm  df  +0.02  f1vel    +0.1mm/s
+  t 67 a7 -0.69 sgn -1  f1  39.92mm  df  +0.01  f1vel    +0.3mm/s
+  t 68 a7 -0.36 sgn -1  f1  39.92mm  df  +0.01  f1vel    +0.1mm/s
+  t 69 a7 -1.00 sgn -1  f1  39.93mm  df  +0.01  f1vel    +0.2mm/s
+  t 70 a7 -0.09 sgn -1  f1  39.94mm  df  +0.01  f1vel    +0.2mm/s
+  t 71 a7 -0.72 sgn -1  f1  39.95mm  df  +0.01  f1vel    +0.2mm/s
+  t 72 a7 +0.49 sgn +1  f1  39.97mm  df  -0.94  f1vel    +0.2mm/s
+  t 73 a7 +1.00 sgn +1  f1  39.03mm  df  -2.25  f1vel   -20.2mm/s
+  t 74 a7 +1.00 sgn +1  f1  36.78mm  df  -3.05  f1vel   -42.8mm/s
+  t 75 a7 +0.43 sgn +1  f1  33.73mm  df  -3.31  f1vel   -54.4mm/s
+  t 76 a7 +1.00 sgn +1  f1  30.42mm  df  -3.68  f1vel   -57.7mm/s
+  t 77 a7 +1.00 sgn +1  f1  26.74mm  df  -3.76  f1vel   -64.3mm/s
+  t 78 a7 +1.00 sgn +1  f1  22.97mm  df  -3.86  f1vel   -65.6mm/s
+  t 79 a7 +1.00 sgn +1  f1  19.11mm  df  -3.69  f1vel   -66.9mm/s
+  t 80 a7 +1.00 sgn +1  f1  15.42mm  df  +0.90  f1vel   -20.3mm/s
+  t 81 a7 +1.00 sgn +1  f1  16.33mm  df  +0.51  f1vel   +18.5mm/s
+
+```

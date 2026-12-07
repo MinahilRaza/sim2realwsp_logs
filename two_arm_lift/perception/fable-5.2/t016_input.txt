@@ -1,0 +1,27 @@
+OUTPUT of code run 15 of at most 150:
+```
+robot0 one-step joint model: residual rms per joint (mrad)  train-all [0.14 0.35 0.56 0.42 0.2  0.25 0.42]
+                                                      train-matched [0.15 0.37 0.56 0.43 0.19 0.25 0.41]
+                                                             target [0.17 0.55 0.67 0.52 0.21 0.37 0.49]
+   robot0 gripper train-matched: mean opening change per step when closing from wide open -3.75 mm (n=213), when opening from mid 4.43 mm (n=146)
+   robot0 gripper target: mean opening change per step when closing from wide open -2.93 mm (n=413), when opening from mid 4.36 mm (n=229)
+robot1 one-step joint model: residual rms per joint (mrad)  train-all [0.15 0.37 0.59 0.59 0.28 0.48 0.52]
+                                                      train-matched [0.15 0.42 0.59 0.61 0.25 0.51 0.48]
+                                                             target [0.17 0.49 0.69 0.68 0.27 0.57 0.5 ]
+   robot1 gripper train-matched: mean opening change per step when closing from wide open -3.33 mm (n=258), when opening from mid 2.63 mm (n=274)
+   robot1 gripper target: mean opening change per step when closing from wide open -3.66 mm (n=264), when opening from mid 3.06 mm (n=327)
+lift->success steps (matched successes): train [57, 55, 41, 23, 52, 57, 31, 24, 21, 22]  target [66, 58, 38, 21, 48, 61, 36, 20, 22, 23]
+   means: train 38.3  target 39.3
+residual error of saved edit on synthetic target observations built from all training states:
+   true bias 0.0060 m, noise 0.003 m: mean|err| bias-only  edit 0.0155 (orig 0.0234) | rms err  edit 0.0434 (orig 0.0504) | gripper sign flips edit 0.61% (orig 0.77%)
+   true bias 0.0060 m, noise 0.006 m: mean|err| bias-only  edit 0.0155 (orig 0.0234) | rms err  edit 0.0757 (orig 0.0789) | gripper sign flips edit 1.14% (orig 1.32%)
+   true bias 0.0080 m, noise 0.003 m: mean|err| bias-only  edit 0.0075 (orig 0.0310) | rms err  edit 0.0379 (orig 0.0593) | gripper sign flips edit 0.58% (orig 0.84%)
+   true bias 0.0080 m, noise 0.006 m: mean|err| bias-only  edit 0.0075 (orig 0.0310) | rms err  edit 0.0726 (orig 0.0846) | gripper sign flips edit 1.22% (orig 1.46%)
+   true bias 0.0099 m, noise 0.003 m: mean|err| bias-only  edit 0.0000 (orig 0.0383) | rms err  edit 0.0359 (orig 0.0684) | gripper sign flips edit 0.61% (orig 0.96%)
+   true bias 0.0099 m, noise 0.006 m: mean|err| bias-only  edit 0.0000 (orig 0.0383) | rms err  edit 0.0711 (orig 0.0908) | gripper sign flips edit 1.25% (orig 1.51%)
+   true bias 0.0120 m, noise 0.003 m: mean|err| bias-only  edit 0.0083 (orig 0.0462) | rms err  edit 0.0380 (orig 0.0791) | gripper sign flips edit 0.62% (orig 1.06%)
+   true bias 0.0120 m, noise 0.006 m: mean|err| bias-only  edit 0.0083 (orig 0.0462) | rms err  edit 0.0719 (orig 0.0987) | gripper sign flips edit 1.30% (orig 1.63%)
+   true bias 0.0140 m, noise 0.003 m: mean|err| bias-only  edit 0.0161 (orig 0.0537) | rms err  edit 0.0434 (orig 0.0895) | gripper sign flips edit 0.64% (orig 1.26%)
+   true bias 0.0140 m, noise 0.006 m: mean|err| bias-only  edit 0.0161 (orig 0.0537) | rms err  edit 0.0748 (orig 0.1074) | gripper sign flips edit 1.26% (orig 1.66%)
+
+```

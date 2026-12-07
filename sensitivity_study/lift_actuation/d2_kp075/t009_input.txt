@@ -1,0 +1,46 @@
+OUTPUT of code run 8 of at most 150:
+```
+approach
+  orig               target med 1.111 p90 1.144 per 9.9 frac>1 1.00 | train med 1.005 p90 1.267 frac>1 0.53
+  acc0               target med 1.100 p90 1.143 per 9.8 frac>1 1.00 | train med 1.000 p90 1.000 frac>1 0.00
+  acc.5              target med 1.103 p90 1.147 per 9.3 frac>1 1.00 | train med 1.000 p90 1.000 frac>1 0.05
+  vel.5              target med 1.102 p90 1.141 per 13.2 frac>1 1.00 | train med 1.001 p90 1.122 frac>1 0.52
+  acc0 vel.5         target med 1.083 p90 1.129 per 10.9 frac>1 1.00 | train med 1.000 p90 1.000 frac>1 0.00
+  acc0 vel0          target med 1.123 p90 1.159 per 12.7 frac>1 1.00 | train med 1.000 p90 1.000 frac>1 0.00
+  tau.05             target med 1.172 p90 1.234 per 7.6 frac>1 1.00 | train med 1.153 p90 1.629 frac>1 0.87
+  tau.1              target med 1.263 p90 1.328 per 7.2 frac>1 1.00 | train med 1.717 p90 2.136 frac>1 0.97
+  tau.15             target med 1.343 p90 1.411 per 7.0 frac>1 1.00 | train med 2.194 p90 2.625 frac>1 0.97
+  acc0 tau.1         target med 1.229 p90 1.303 per 7.5 frac>1 1.00 | train med 1.250 p90 1.593 frac>1 0.85
+  acc.5 tau.1        target med 1.245 p90 1.315 per 7.3 frac>1 1.00 | train med 1.492 p90 1.856 frac>1 0.98
+  acc0 vel.5 tau.1   target med 1.232 p90 1.287 per 7.7 frac>1 1.00 | train med 1.145 p90 1.414 frac>1 0.77
+  acc0 vel1 tau.2    target med 1.375 p90 1.468 per 7.1 frac>1 1.00 | train med 2.139 p90 2.718 frac>1 0.95
+grasp
+  orig               target med 1.157 p90 1.253 per 9.3 frac>1 0.98 | train med 1.190 p90 1.477 frac>1 0.85
+  acc0               target med 1.142 p90 1.245 per 8.6 frac>1 1.00 | train med 1.000 p90 1.004 frac>1 0.12
+  acc.5              target med 1.143 p90 1.251 per 8.4 frac>1 1.00 | train med 1.000 p90 1.247 frac>1 0.45
+  vel.5              target med 1.121 p90 1.207 per 12.5 frac>1 1.00 | train med 1.093 p90 1.230 frac>1 0.77
+  acc0 vel.5         target med 1.113 p90 1.207 per 10.2 frac>1 0.98 | train med 1.000 p90 1.000 frac>1 0.00
+  acc0 vel0          target med 1.155 p90 1.242 per 12.2 frac>1 1.00 | train med 1.000 p90 1.000 frac>1 0.00
+  tau.05             target med 1.227 p90 1.354 per 7.5 frac>1 1.00 | train med 1.535 p90 2.022 frac>1 0.88
+  tau.1              target med 1.312 p90 1.399 per 7.3 frac>1 1.00 | train med 1.951 p90 2.440 frac>1 0.87
+  tau.15             target med 1.390 p90 1.463 per 7.1 frac>1 0.98 | train med 2.367 p90 2.986 frac>1 0.88
+  acc0 tau.1         target med 1.293 p90 1.348 per 7.5 frac>1 1.00 | train med 1.560 p90 1.847 frac>1 0.72
+  acc.5 tau.1        target med 1.305 p90 1.393 per 7.3 frac>1 1.00 | train med 1.777 p90 2.312 frac>1 0.80
+  acc0 vel.5 tau.1   target med 1.266 p90 1.375 per 7.7 frac>1 1.00 | train med 1.269 p90 1.801 frac>1 0.75
+  acc0 vel1 tau.2    target med 1.388 p90 1.501 per 7.2 frac>1 1.00 | train med 2.176 p90 2.969 frac>1 0.88
+hold
+  orig               target med 1.130 p90 1.197 per 9.4 frac>1 0.97 | train med 1.188 p90 1.546 frac>1 0.87
+  acc0               target med 1.187 p90 1.264 per 8.2 frac>1 1.00 | train med 1.000 p90 1.337 frac>1 0.40
+  acc.5              target med 1.154 p90 1.224 per 9.2 frac>1 0.97 | train med 1.029 p90 1.312 frac>1 0.58
+  vel.5              target med 1.078 p90 1.150 per 12.5 frac>1 0.97 | train med 1.050 p90 1.259 frac>1 0.60
+  acc0 vel.5         target med 1.129 p90 1.170 per 10.8 frac>1 0.97 | train med 0.915 p90 0.942 frac>1 0.00
+  acc0 vel0          target med 1.134 p90 1.147 per 14.2 frac>1 1.00 | train med 0.939 p90 0.957 frac>1 0.00
+  tau.05             target med 1.166 p90 1.280 per 8.8 frac>1 0.93 | train med 1.291 p90 1.902 frac>1 0.85
+  tau.1              target med 1.203 p90 1.375 per 8.0 frac>1 0.97 | train med 1.310 p90 2.457 frac>1 0.85
+  tau.15             target med 1.210 p90 1.457 per 7.4 frac>1 0.97 | train med 1.390 p90 2.875 frac>1 0.92
+  acc0 tau.1         target med 1.271 p90 1.481 per 7.7 frac>1 0.98 | train med 1.328 p90 2.863 frac>1 0.82
+  acc.5 tau.1        target med 1.223 p90 1.453 per 8.0 frac>1 0.98 | train med 1.219 p90 2.727 frac>1 0.78
+  acc0 vel.5 tau.1   target med 1.267 p90 1.446 per 7.8 frac>1 0.98 | train med 1.211 p90 2.570 frac>1 0.70
+  acc0 vel1 tau.2    target med 1.323 p90 1.633 per 7.3 frac>1 1.00 | train med 1.711 p90 4.204 frac>1 0.90
+
+```

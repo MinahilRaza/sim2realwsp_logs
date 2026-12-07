@@ -1,0 +1,20 @@
+OUTPUT of code run 56 of at most 150:
+```
+n=20 mean jump 0.397, mean steps between 1.7
+n=100 mean jump 0.507, mean steps between 2.3
+                     target  train
+cube_pos              0.001 -0.001
+cube_quat             0.009 -0.001
+gripper_to_cube_pos   0.014  0.026
+joint_pos             0.009  0.013
+joint_pos_cos         0.021  0.032
+joint_pos_sin        -0.001  0.000
+joint_vel             0.208  0.204
+joint_acc             0.090  0.289
+eef_pos               0.005  0.009
+eef_quat              0.014  0.018
+eef_quat_site         0.005  0.011
+gripper_qpos         -0.000  0.001
+gripper_qvel          0.040 -0.037
+
+```

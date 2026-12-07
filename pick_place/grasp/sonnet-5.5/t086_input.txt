@@ -1,0 +1,10 @@
+OUTPUT of code run 84 of at most 150:
+```
+TRAIN: n=75 best s=0.070/step uc=+0.55 mean|err|=1.08 steps, err pctl [-2. -1.  0.]
+   observed delays (fingers move - open cmd): [np.int64(4), np.int64(4), np.int64(5), np.int64(5), np.int64(5), np.int64(5), np.int64(5), np.int64(5), np.int64(5), np.int64(5), np.int64(5), np.int64(5), np.int64(5), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(7), np.int64(7), np.int64(7)]
+   carton z at open cmd: median 0.989  [0.966 1.009]
+TARGET: n=8 best s=0.045/step uc=+0.10 mean|err|=1.50 steps, err pctl [-3.   0.   1.6]
+   observed delays (fingers move - open cmd): [np.int64(16), np.int64(16), np.int64(19), np.int64(19), np.int64(19), np.int64(21), np.int64(22), np.int64(22)]
+   carton z at open cmd: median 0.994  [0.983 1.017]
+
+```

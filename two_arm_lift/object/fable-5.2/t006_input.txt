@@ -1,0 +1,39 @@
+OUTPUT of code run 5 of at most 150:
+```
+Target failures, window t=30..100: mean arm action, mean |joint vel|, intended eef step (J * 0.05*a), realised eef step per step
+ seed  0 r0 a_mean [-0.1809  0.4532 -0.3238 -0.7047  0.2321 -0.2987  0.6374] |a|mean 0.65 |vel| 0.040 intended eef step/step (m) [ 0.0078 -0.0309 -0.0214]  realised [0.0003 0.0001 0.0001]  grip -0.48
+ seed  0 r1 a_mean [-0.0461  0.9422 -0.1506 -0.6655  0.0804 -0.3773 -0.2068] |a|mean 0.65 |vel| 0.028 intended eef step/step (m) [-0.0043  0.0355 -0.0309]  realised [-0.0001  0.      0.    ]  grip -0.04
+ seed  1 r0 a_mean [-0.2605  0.8074 -0.388  -0.1664  0.0874 -0.0903  0.5193] |a|mean 0.68 |vel| 0.048 intended eef step/step (m) [ 0.013  -0.0197 -0.0213]  realised [ 0.0009 -0.0002 -0.0003]  grip -0.59
+ seed  1 r1 a_mean [ 0.007   0.5456  0.035  -0.8712  0.0453 -0.3027 -0.1625] |a|mean 0.64 |vel| 0.039 intended eef step/step (m) [ 0.0014  0.0354 -0.0235]  realised [ 0.0001  0.0003 -0.0002]  grip +0.13
+ seed  3 r0 a_mean [ 0.3827  1.      0.8967  0.3101 -0.0484  0.3295 -0.9723] |a|mean 0.64 |vel| 0.053 intended eef step/step (m) [-0.0339 -0.0082 -0.0168]  realised [-0.0006  0.0006 -0.0003]  grip -0.34
+ seed  3 r1 a_mean [ 0.1625  0.9956  0.8292  0.4863  0.1427  0.3963 -0.2757] |a|mean 0.57 |vel| 0.018 intended eef step/step (m) [ 0.0265  0.0004 -0.0135]  realised [ 0. -0.  0.]  grip -0.95
+ seed  4 r0 a_mean [-0.2637  0.086  -0.4016 -0.7324  0.2212 -0.1453  0.7049] |a|mean 0.66 |vel| 0.047 intended eef step/step (m) [ 0.0131 -0.0261 -0.0129]  realised [ 0.0004 -0.      0.0002]  grip -0.61
+ seed  4 r1 a_mean [ 0.0706  0.8789  0.1449 -0.3156  0.0485 -0.007  -0.0516] |a|mean 0.67 |vel| 0.036 intended eef step/step (m) [ 0.0063  0.0215 -0.0237]  realised [0.0003 0.     0.    ]  grip -0.09
+ seed  5 r0 a_mean [ 0.1352  0.8074  0.0953  0.8258 -0.0703  0.2938 -0.1512] |a|mean 0.74 |vel| 0.046 intended eef step/step (m) [-0.01    0.0122 -0.0058]  realised [-0.0003  0.0006 -0.    ]  grip -0.21
+ seed  5 r1 a_mean [-0.0315  0.0184  0.1842  0.8551  0.0062  0.138  -0.176 ] |a|mean 0.74 |vel| 0.050 intended eef step/step (m) [ 0.0075 -0.0233  0.0116]  realised [ 0.0005 -0.0011  0.0001]  grip +0.54
+ seed  7 r0 a_mean [ 0.0835  1.      0.3568  0.1494  0.0909  0.1578 -0.5667] |a|mean 0.64 |vel| 0.043 intended eef step/step (m) [-0.0106 -0.0104 -0.0199]  realised [-0.0001  0.0002  0.0001]  grip -0.62
+ seed  7 r1 a_mean [ 0.1584  1.      0.8432  0.0696  0.1726  0.2813 -0.2027] |a|mean 0.68 |vel| 0.030 intended eef step/step (m) [ 0.0261  0.0108 -0.0187]  realised [0. 0. 0.]  grip -0.70
+ seed  8 r0 a_mean [-0.1673  0.3082 -0.0227 -0.0568  0.3332  0.074   0.779 ] |a|mean 0.66 |vel| 0.055 intended eef step/step (m) [ 0.0049 -0.0073 -0.007 ]  realised [ 0.0006 -0.     -0.0001]  grip -0.42
+ seed  8 r1 a_mean [ 0.0354 -0.2748 -0.0564  0.3975 -0.1423  0.0911 -0.3439] |a|mean 0.65 |vel| 0.041 intended eef step/step (m) [ 0.0005 -0.016   0.0114]  realised [-0.0003 -0.0003  0.0005]  grip +0.70
+ seed  9 r0 a_mean [ 0.2703  1.      0.5558  0.3098  0.0498  0.195  -0.709 ] |a|mean 0.62 |vel| 0.043 intended eef step/step (m) [-0.0213 -0.0074 -0.0176]  realised [-0.0003  0.0002  0.0001]  grip -0.74
+ seed  9 r1 a_mean [ 0.1657  1.      0.9043  0.1993  0.2165  0.3538 -0.1646] |a|mean 0.61 |vel| 0.022 intended eef step/step (m) [ 0.0276  0.0083 -0.0171]  realised [ 0. -0.  0.]  grip -0.84
+ seed 10 r0 a_mean [ 0.1698  1.      0.3012 -0.1052  0.0239 -0.0384 -0.4836] |a|mean 0.71 |vel| 0.044 intended eef step/step (m) [-0.009  -0.0192 -0.025 ]  realised [-0.0001  0.0002  0.0001]  grip -0.68
+ seed 10 r1 a_mean [0.0789 1.     0.2445 0.2477 0.0516 0.2966 0.23  ] |a|mean 0.70 |vel| 0.033 intended eef step/step (m) [ 0.0092  0.006  -0.0184]  realised [ 0. -0. -0.]  grip -0.62
+ seed 11 r0 a_mean [ 0.2921 -0.5546  0.2646  0.8482  0.3452  0.4046  0.8078] |a|mean 0.84 |vel| 0.061 intended eef step/step (m) [-0.0188  0.0287  0.0333]  realised [-0.0009  0.0009  0.0016]  grip +0.85
+ seed 11 r1 a_mean [ 0.1006 -0.6446  0.3872  0.0632 -0.1573 -0.0369 -0.3654] |a|mean 0.73 |vel| 0.058 intended eef step/step (m) [ 0.0111 -0.0085  0.013 ]  realised [0.0002 0.0007 0.0009]  grip +0.50
+
+TRAIN reference: free-space descent window t=12..25, same quantities
+ seed  0 r0 a_mean [-0.546   1.      0.1993  0.1769  0.5116  0.7001  0.1919] intended [ 0.0092 -0.0042 -0.0162] realised [ 0.0009 -0.0005 -0.0027]
+ seed  0 r1 a_mean [ 0.1163  0.9727 -0.3582 -0.0705 -0.1166  0.1199 -0.6617] intended [-0.0062  0.015  -0.0217] realised [-0.0013  0.0023 -0.0033]
+ seed  1 r0 a_mean [-0.8597  1.      0.231   0.1792  0.3585  0.8852 -0.0833] intended [ 0.0154 -0.0013 -0.0153] realised [ 0.0021 -0.0002 -0.0023]
+ seed  1 r1 a_mean [ 0.1209  1.     -0.0339  0.1279 -0.1874  0.2146 -0.7337] intended [ 0.0025  0.0091 -0.0191] realised [ 0.0006  0.001  -0.0029]
+ seed  2 r0 a_mean [-0.2451  1.      0.0108 -0.1413 -0.0637  0.9524 -0.3746] intended [ 0.0054 -0.0102 -0.0188] realised [ 0.0001 -0.0015 -0.003 ]
+ seed  2 r1 a_mean [-0.0013  1.     -0.0598  0.2602 -0.2102 -0.0254 -0.8392] intended [-0.001   0.0075 -0.0186] realised [-0.0003  0.001  -0.0031]
+ seed  3 r0 a_mean [ 0.7919  1.      0.7193 -0.0138 -0.7727  1.     -1.    ] intended [-0.0401 -0.0081 -0.0168] realised [-0.0064 -0.0015 -0.0027]
+ seed  3 r1 a_mean [ 0.1691  1.      0.9884  0.6254 -0.3299 -0.3905 -0.8775] intended [ 0.031   0.0035 -0.0146] realised [ 0.005   0.0003 -0.0023]
+ seed  4 r0 a_mean [-1.      1.      0.1156  0.298   0.5667  0.8579  0.3582] intended [ 0.0224  0.0003 -0.0138] realised [ 0.0035  0.0001 -0.0022]
+ seed  4 r1 a_mean [ 0.0195  1.      0.0283  0.7426 -0.048   0.1166 -0.9763] intended [ 0.0016 -0.007  -0.0118] realised [-0.0002 -0.0013 -0.0019]
+ seed  5 r0 a_mean [ 0.9486  1.      0.4519  0.3994 -0.8607  1.     -1.    ] intended [-0.0382  0.0027 -0.0111] realised [-0.0066 -0.     -0.0018]
+ seed  5 r1 a_mean [-0.0759  1.      0.9911  0.5302 -0.186  -0.3207 -0.7977] intended [ 0.0249  0.0047 -0.0157] realised [ 0.0039  0.0007 -0.0023]
+
+```

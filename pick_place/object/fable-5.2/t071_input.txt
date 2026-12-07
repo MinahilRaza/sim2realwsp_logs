@@ -1,0 +1,19 @@
+OUTPUT of code run 70 of at most 150:
+```
+NEAR static open, h 0.110: fwd offset -> cmd fwd / cmd dz: +0.01:+11.3/  -9.3 +0.00: +6.9/ -13.1 -0.01: +2.2/ -17.1 -0.02: -2.5/ -20.8 -0.03: -7.0/ -24.2 | zero at fwd -1.48 cm, slope 0.46/step
+NEAR static open, h 0.090: fwd offset -> cmd fwd / cmd dz: +0.01:+11.5/  -9.3 +0.00: +7.1/ -13.0 -0.01: +2.2/ -17.0 -0.02: -2.7/ -21.0 -0.03: -7.1/ -24.3 | zero at fwd -1.47 cm, slope 0.47/step
+NEAR static open, h 0.070: fwd offset -> cmd fwd / cmd dz: +0.01:+11.0/  -9.7 +0.00: +7.1/ -13.0 -0.01: +2.3/ -17.0 -0.02: -2.6/ -20.9 -0.03: -7.0/ -24.1 | zero at fwd -1.48 cm, slope 0.46/step
+NEAR static open, h 0.055: fwd offset -> cmd fwd / cmd dz: +0.01:+10.5/ -10.2 +0.00: +6.7/ -13.5 -0.01: +2.4/ -17.0 -0.02: -2.2/ -20.6 -0.03: -6.5/ -23.5 | zero at fwd -1.50 cm, slope 0.43/step
+NEAR static open, h 0.045: fwd offset -> cmd fwd / cmd dz: +0.01:+10.1/ -10.6 +0.00: +6.3/ -13.8 -0.01: +2.3/ -17.1 -0.02: -1.9/ -20.2 -0.03: -6.0/ -23.0 | zero at fwd -1.53 cm, slope 0.40/step
+FAR static open, h 0.110: fwd offset -> cmd fwd / cmd dz: +0.01: +3.7/ -18.5 +0.00: +2.9/ -19.9 -0.01: +2.3/ -20.8 -0.02: +1.9/ -21.3 -0.03: +1.6/ -21.4 | zero at fwd -5.98 cm, slope 0.05/step
+FAR static open, h 0.090: fwd offset -> cmd fwd / cmd dz: +0.01: +3.3/ -18.1 +0.00: +2.5/ -19.7 -0.01: +2.0/ -20.6 -0.02: +1.7/ -20.9 -0.03: +1.5/ -21.1 | zero at fwd -5.98 cm, slope 0.04/step
+FAR static open, h 0.070: fwd offset -> cmd fwd / cmd dz: +0.01: +3.1/ -17.7 +0.00: +2.3/ -19.3 -0.01: +1.7/ -20.2 -0.02: +1.4/ -20.7 -0.03: +1.3/ -20.8 | zero at fwd -5.39 cm, slope 0.04/step
+FAR static open, h 0.055: fwd offset -> cmd fwd / cmd dz: +0.01: +2.9/ -17.4 +0.00: +2.1/ -18.9 -0.01: +1.6/ -19.9 -0.02: +1.2/ -20.4 -0.03: +1.0/ -20.6 | zero at fwd -4.74 cm, slope 0.05/step
+FAR static open, h 0.045: fwd offset -> cmd fwd / cmd dz: +0.01: +2.8/ -17.2 +0.00: +2.1/ -18.6 -0.01: +1.4/ -19.7 -0.02: +1.1/ -20.2 -0.03: +0.8/ -20.4 | zero at fwd -4.37 cm, slope 0.05/step
+near-carton states recorded at h 0.085-0.13: n 248 | recorded gap mean 0.076, fwd mean +0.032
+NEAR(high-part states) static open, h 0.110: +0.01:+17.0/  -6.3 +0.00:+14.7/  -8.5 -0.01:+11.6/ -11.4 -0.02: +7.5/ -15.1 -0.03: +2.2/ -20.0 | zero at fwd -3.87 cm, slope 0.37/step
+NEAR(high-part states) static open, h 0.090: +0.01:+16.8/  -6.5 +0.00:+14.7/  -8.5 -0.01:+11.6/ -11.3 -0.02: +7.7/ -14.8 -0.03: +2.6/ -19.3 | zero at fwd -4.02 cm, slope 0.35/step
+NEAR(high-part states) static open, h 0.070: +0.01:+16.5/  -6.7 +0.00:+14.4/  -8.6 -0.01:+11.4/ -11.4 -0.02: +7.5/ -14.8 -0.03: +2.8/ -18.9 | zero at fwd -4.06 cm, slope 0.34/step
+NEAR(high-part states) static open, h 0.050: +0.01:+16.1/  -7.0 +0.00:+14.1/  -8.9 -0.01:+11.0/ -11.6 -0.02: +7.1/ -15.0 -0.03: +2.6/ -18.9 | zero at fwd -3.98 cm, slope 0.34/step
+
+```

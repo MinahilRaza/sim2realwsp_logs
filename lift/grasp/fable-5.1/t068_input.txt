@@ -1,0 +1,16 @@
+OUTPUT of code run 67 of at most 150:
+```
+closed-finger deadlocks: a7 and dz vs virtual raise (cube fixed)
+tr22 eef z 0.869 g2c [-2.1 -0.4 -3.7] | +0cm: a7 +0.45 dz +0.13 | +1cm: a7 +0.41 dz -0.12 | +2cm: a7 +0.35 dz -0.34 | +3cm: a7 +0.30 dz -0.51 | +5cm: a7 +0.21 dz -0.73
+tr57 eef z 0.871 g2c [-0.9 -1.3 -5.1] | +0cm: a7 +0.74 dz +0.24 | +1cm: a7 +0.72 dz +0.03 | +2cm: a7 +0.70 dz -0.14 | +3cm: a7 +0.68 dz -0.29 | +5cm: a7 +0.62 dz -0.55
+tr65 eef z 0.871 g2c [-0.9 -1.4 -5. ] | +0cm: a7 +0.77 dz +0.21 | +1cm: a7 +0.77 dz +0.02 | +2cm: a7 +0.75 dz -0.14 | +3cm: a7 +0.73 dz -0.28 | +5cm: a7 +0.67 dz -0.50
+tr89 eef z 0.861 g2c [-4.  -0.6 -3.9] | +0cm: a7 +0.81 dz +0.40 | +1cm: a7 +0.79 dz +0.14 | +2cm: a7 +0.76 dz -0.08 | +3cm: a7 +0.71 dz -0.28 | +5cm: a7 +0.58 dz -0.58
+tg15 eef z 0.872 g2c [-0.9 -0.7 -5.1] | +0cm: a7 -0.15 dz +1.01 | +1cm: a7 -0.11 dz +0.70 | +2cm: a7 -0.07 dz +0.30 | +3cm: a7 -0.06 dz -0.12 | +5cm: a7 -0.13 dz -0.81
+ep0 recovery ref: g2c_z(cm) [-3.1 -3.1 -3.2 -3.2 -3.4 -3.6 -3.8 -4.1 -4.3 -4.6 -4.9 -5.1 -5.3 -5.6 -5.8 -6.1 -6.3 -6.6]
+                  a7       [ 0.31  0.47  0.19  0.39 -0.06  0.54  0.18  0.1   0.13  0.16  0.1   0.13 -0.01 -0.12 -0.24 -0.41 -0.85 -0.92]
+tr84 orig: fingers [ 0.033 -0.033], g2c mean [ 2.6 -0.3 -4.5] cm, eef z 0.867 | cmd toward cube +0.000 mm/step, dz -0.10, a7 -0.33 f>0 0.00
+tr84 edit: fingers [ 0.033 -0.033], g2c mean [ 2.6 -0.3 -4.5] cm, eef z 0.867 | cmd toward cube +0.001 mm/step, dz +0.35, a7 -0.39 f>0 0.00
+tr86 orig: fingers [ 0.01 -0.01], g2c mean [-3.8 -0.6 -3.9] cm, eef z 0.871 | cmd toward cube +0.000 mm/step, dz +0.03, a7 +0.26 f>0 0.71
+tr86 edit: fingers [ 0.01 -0.01], g2c mean [-3.8 -0.6 -3.9] cm, eef z 0.871 | cmd toward cube -0.000 mm/step, dz -0.09, a7 +0.36 f>0 0.76
+
+```

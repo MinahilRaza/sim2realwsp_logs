@@ -1,0 +1,10 @@
+OUTPUT of code run 37 of at most 150:
+```
+train mean commanded joint displacement over 0-25 (rad) orig [-0.018  1.246  0.509  0.095 -0.396  1.173 -0.798] 
+      A - orig mean [-0.06  -0.    -0.19  -0.006 -0.048 -0.002  0.003]  |A-orig| max ep [0.124 0.033 0.309 0.077 0.121 0.053 0.054]
+target mean commanded joint displacement over 0-25 (rad) orig [-0.114  1.249  0.475  0.232 -0.28   1.176 -0.731] 
+      A - orig mean [-0.068  0.    -0.253 -0.016 -0.067  0.003  0.01 ]  |A-orig| max ep [0.11  0.007 0.382 0.071 0.13  0.017 0.066]
+train spread (std across eps) of robot0 joint pos at t=20 [0.085 0.017 0.03  0.04  0.056 0.019 0.033]
+target recorded joint3 at t20 minus train matched (mean, std) -0.003 0.004
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of code run 13 of at most 150:
+```
+train late-episode first-diff std of pot_pos (mm): [0.92 0.71 0.95]
+target late-episode first-diff std of pot_pos (mm): [4.4  4.16 4.34]
+seed 5: never lifted, quat max change 0.2283; pot z mean 0.8713 std 3.86mm; dx mean by quarter [np.float32(0.0228), np.float32(0.0637), np.float32(0.0684), np.float32(0.0724)], dy [np.float32(-0.0056), np.float32(-0.0263), np.float32(-0.0188), np.float32(-0.0089)]
+seed 37: never lifted, quat max change 0.2143; pot z mean 0.8764 std 3.37mm; dx mean by quarter [np.float32(0.0168), np.float32(0.031), np.float32(0.0328), np.float32(0.0323)], dy [np.float32(-0.0109), np.float32(-0.0192), np.float32(-0.02), np.float32(-0.0195)]
+seed 43: never lifted, quat max change 0.2799; pot z mean 0.8766 std 3.53mm; dx mean by quarter [np.float32(0.0229), np.float32(0.0418), np.float32(0.0441), np.float32(0.0432)], dy [np.float32(-0.0079), np.float32(-0.0158), np.float32(-0.016), np.float32(-0.0171)]
+
+```

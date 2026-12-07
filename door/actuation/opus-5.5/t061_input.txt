@@ -1,0 +1,12 @@
+OUTPUT of code run 55 of at most 150:
+```
+lever tangent dir [ 0.56  0.01 -0.83]
+J^T t (push per unit joint accel): [ 0.1   0.24  0.12  0.03 -0.03 -0.08 -0.05]
+train, orig policy, kp45     push along lever 0.820  perp 1.442  per-joint [ 0.17  0.54  0.17  0.04  0.   -0.09 -0.02]
+target, orig, kp25           push along lever 0.487  perp 0.907  per-joint [ 0.1   0.29  0.12  0.03  0.01 -0.05 -0.01]
+target, k=sqrt2+vel.5        push along lever 0.520  perp 1.107  per-joint [ 0.13  0.3   0.12  0.03  0.02 -0.07 -0.01]
+target, k=2(j0-3,5)+vel.5    push along lever 0.521  perp 1.134  per-joint [ 0.13  0.3   0.12  0.03  0.01 -0.07 -0.01]
+target, k=2+vel.5            push along lever 0.526  perp 1.151  per-joint [ 0.13  0.3   0.12  0.03  0.02 -0.07 -0.01]
+target, vel.5                push along lever 0.499  perp 0.991  per-joint [ 0.12  0.3   0.11  0.03  0.01 -0.06 -0.01]
+
+```

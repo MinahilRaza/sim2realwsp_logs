@@ -1,0 +1,48 @@
+OUTPUT of code run 83 of at most 150:
+```
+def cue(o): return (o[...,9]+o[...,12])/2 - o[...,2] - 0.060
+
+------------------------------------------------------------
+def perceive_gated_lin(o):
+    o = o.copy(); dz = 2*cue(o)[...,None]; k = dz/0.028
+    for r in (0,1):
+        b=50*r; d = DQ[r]*k
+        o[...,19+b:26+b] -= d
+        o[...,26+b:33+b] += d*SINBAR[r]      # cos(q-d) ~ cos q + d sin qbar
+        o[...,33+b:40+b] -= d*COSBAR[r]      # sin(q-d) ~ sin q - d cos qbar
+        o[...,56+b] -= dz[...,0]
+    return o
+
+------------------------------------------------------------
+def edit_perception(W, joints_dq=DQV, nm='up', scale=1.0):
+    W = {k: v.copy() for k,v in W.items()}
+    g = np.zeros(119)                 # raw-unit perceived shift per metre of cue: delta_o = g * cue
+    for r in (0,1):
+        b=50*r; d = joints_dq[(nm,r)]*(2.0/0.028)*scale
+        g[19+b:26+b] = -d; g[26+b:33+b] = d*SINBAR[r]; g[33+b:40+b] = -d*COSBAR[r]; g[56+b] = -2.0*scale
+    v = W['W0'] @ (g/SD)              # (256,) effect on pre-activations per metre of cue
+    for j,c in CUE_C.items(): W['W0'][:,j] += v*c*SD[j]
+    W['b0'] += v*(sum(c*MU[j] for j,c in CUE_C.items()) + CUE_0)
+    return W
+
+------------------------------------------------------------
+def edit_drive(W, k=7, m=150, amps=(0.42,0.60), kappa=2.0):
+    W = {kk: v.copy() for kk,v in W.items()}
+    _,_,H0s,_,H1s,_ = policy_forward(W, Os)
+    W['b1'] += W['W1'][:,k]*H0s[:,k].mean(); W['W1'][:,k] = 0.0     # mean-ablate old h0_k
+    W['b2'] += W['W2'][:,m]*H1s[:,m].mean(); W['W2'][:,m] = 0.0     # mean-ablate old h1_m
+    # h0_k = tanh(kappa*(s - 0.5)), s = cue/CUE_T, cue linear in normalised inputs
+    W['W0'][k,:] = 0.0
+    for j,c in CUE_C.items(): W['W0'][k,j] = kappa*c*SD[j]/CUE_T
+    W['b0'][k] = kappa*((sum(c*MU[j] for j,c in CUE_C.items()) + CUE_0)/CUE_T - 0.5)
+    W['W1'][m,:] = 0.0; W['W1'][m,k] = 1.0; W['b1'][m] = 0.0
+    lo = np.tanh(np.tanh(-kappa*0.5)); hi = np.tanh(np.tanh(kappa*0.5)); span = hi-lo
+    for r in (0,1):
+        dvec = amps[r]*Jz[r]/np.abs(Jz[r]).max()
+        W['W2'][8*r:8*r+7, m] = dvec/span
+        W['b2'][8*r:8*r+7] -= dvec/span*lo
+    return W
+
+------------------------------------------------------------
+
+```

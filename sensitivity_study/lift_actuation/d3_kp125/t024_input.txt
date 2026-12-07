@@ -1,0 +1,19 @@
+OUTPUT of code run 22 of at most 150:
+```
+edited tensors: ['W2', 'b2']
+W0 changed entries 0 of 15360
+b0 changed entries 0 of 256
+W1 changed entries 0 of 65536
+b1 changed entries 0 of 256
+W2 changed entries 1792 of 2048
+b2 changed entries 7 of 8
+row ratios W2 [0.175 0.425 0.175 0.425 0.175 0.425 0.175 1.   ] b2 [0.175 0.425 0.175 0.425 0.175 0.425 0.175 1.   ]
+train far n 7303 sat frac orig/new 0.246 0.07 mean|a| orig/new 0.39 0.23 eef dir cos median/10th 0.682 0.384 a7 max diff 0.0
+train near n 10635 sat frac orig/new 0.09 0.0 mean|a| orig/new 0.34 0.12 eef dir cos median/10th 0.944 0.802 a7 max diff 0.0
+train held n 32062 sat frac orig/new 0.061 0.0 mean|a| orig/new 0.42 0.12 eef dir cos median/10th 0.967 0.887 a7 max diff 0.0
+target far n 3181 sat frac orig/new 0.314 0.015 mean|a| orig/new 0.61 0.22 eef dir cos median/10th 0.942 0.647 a7 max diff 0.0
+target near n 4010 sat frac orig/new 0.252 0.0 mean|a| orig/new 0.56 0.17 eef dir cos median/10th 0.967 0.891 a7 max diff 0.0
+target held n 2809 sat frac orig/new 0.2 0.0 mean|a| orig/new 0.53 0.15 eef dir cos median/10th 0.964 0.888 a7 max diff 0.0
+466
+
+```

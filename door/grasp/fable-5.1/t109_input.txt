@@ -1,0 +1,18 @@
+OUTPUT of code run 107 of at most 150:
+```
+clip_obs 10.0  normalised closed-finger values: [-2.51  1.46 -0.03 -0.01]  open: [ 1.27 -2.39 -0.03 -0.01]
+max |diff| weights-impl vs obs-scaling: 2.0509710152438743e-07
+perception s=0.7 only
+  train: far: arm|da| 0.03 open 0.18->0.14 | preopen: arm|da| 0.01 open 0.20->0.20 | open: arm|da| 0.12 open 0.87->0.95 | turn: arm|da| 0.17 open 0.55->0.74 | pull: arm|da| 0.06 open 0.36->0.53 | done: arm|da| 0.04 open 0.00->0.00 | win: open 0.69->0.86 decisive 0.43->0.63 Δeef_toward_handle -0.41 mm/step
+  target: far: arm|da| 0.04 open 0.18->0.18 | preopen: arm|da| 0.01 open 0.18->0.17 | open: arm|da| 0.08 open 0.43->0.49 | turn: arm|da| 0.16 open 0.60->0.80 | pull: arm|da| 0.06 open 0.29->0.38 | done: arm|da| 0.04 open 0.00->0.00 | win: open 0.67->0.75 decisive 0.39->0.57 Δeef_toward_handle -0.52 mm/step
+readout 136/250 (0.4) only
+  train: far: arm|da| 0.00 open 0.18->0.07 | preopen: arm|da| 0.00 open 0.20->0.23 | open: arm|da| 0.00 open 0.87->0.95 | turn: arm|da| 0.00 open 0.55->0.51 | pull: arm|da| 0.00 open 0.36->0.01 | done: arm|da| 0.00 open 0.00->0.00 | win: open 0.69->0.88 decisive 0.43->0.76 Δeef_toward_handle +0.00 mm/step
+  target: far: arm|da| 0.00 open 0.18->0.11 | preopen: arm|da| 0.00 open 0.18->0.20 | open: arm|da| 0.00 open 0.43->0.51 | turn: arm|da| 0.00 open 0.60->0.58 | pull: arm|da| 0.00 open 0.29->0.01 | done: arm|da| 0.00 open 0.00->0.00 | win: open 0.67->0.88 decisive 0.39->0.67 Δeef_toward_handle +0.00 mm/step
+both: s=0.7 + readout 0.4
+  train: far: arm|da| 0.03 open 0.18->0.07 | preopen: arm|da| 0.01 open 0.20->0.23 | open: arm|da| 0.12 open 0.87->0.98 | turn: arm|da| 0.17 open 0.55->0.62 | pull: arm|da| 0.06 open 0.36->0.01 | done: arm|da| 0.04 open 0.00->0.00 | win: open 0.69->0.94 decisive 0.43->0.82 Δeef_toward_handle -0.41 mm/step
+  target: far: arm|da| 0.04 open 0.18->0.11 | preopen: arm|da| 0.01 open 0.18->0.20 | open: arm|da| 0.08 open 0.43->0.54 | turn: arm|da| 0.16 open 0.60->0.68 | pull: arm|da| 0.06 open 0.29->0.00 | done: arm|da| 0.04 open 0.00->0.00 | win: open 0.67->0.92 decisive 0.39->0.79 Δeef_toward_handle -0.52 mm/step
+both: s=0.8 + readout 0.4
+  train: far: arm|da| 0.02 open 0.18->0.07 | preopen: arm|da| 0.01 open 0.20->0.23 | open: arm|da| 0.08 open 0.87->0.97 | turn: arm|da| 0.11 open 0.55->0.59 | pull: arm|da| 0.04 open 0.36->0.00 | done: arm|da| 0.03 open 0.00->0.00 | win: open 0.69->0.91 decisive 0.43->0.79 Δeef_toward_handle -0.26 mm/step
+  target: far: arm|da| 0.02 open 0.18->0.11 | preopen: arm|da| 0.01 open 0.18->0.20 | open: arm|da| 0.05 open 0.43->0.53 | turn: arm|da| 0.10 open 0.60->0.64 | pull: arm|da| 0.04 open 0.29->0.00 | done: arm|da| 0.03 open 0.00->0.00 | win: open 0.67->0.90 decisive 0.39->0.78 Δeef_toward_handle -0.33 mm/step
+
+```

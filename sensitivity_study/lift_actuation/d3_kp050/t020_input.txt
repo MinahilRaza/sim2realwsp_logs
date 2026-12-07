@@ -1,0 +1,6 @@
+OUTPUT of code run 18 of at most 150:
+```
+edit intact True ['W2', 'b2'] b2 ratio [0.3 1.  0.3 1.  0.3 0.5 0.3 1. ]
+976
+
+```

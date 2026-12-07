@@ -1,0 +1,19 @@
+OUTPUT of code run 64 of at most 150:
+```
+slope of (a_edit - a_orig) vs v per robot0 joint on target states (|v|<0.12 / v>0.18 for j1):
+  j0 slope -1.03  corr -0.70
+  j1 slope -3.36  corr -0.91
+  j2 slope -1.01  corr -0.61
+  j3 slope -1.76  corr -0.62
+  j4 slope -1.41  corr -0.71
+  j5 slope -1.27  corr -0.65
+  j6 slope -1.98  corr -0.71
+j1 fast (v1>0.18, n=861): mean v1 0.265, orig a1 0.90 -> edited a1 -0.78
+ep 5 steps 5-15: v1 [0.259 0.271 0.28  0.285 0.288 0.291 0.292 0.293 0.293 0.294 0.294]
+     a1 orig [1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+     a1 edit [-0.45 -0.5  -0.54 -0.62 -0.67 -0.73 -0.8  -0.87 -0.93 -0.98 -1.  ]
+ep 8 steps 200-211: v1 [0.205 0.24  0.295 0.333 0.356 0.372 0.383 0.36  0.289 0.3   0.184 0.1  ]
+     a1 orig [0.68 1.   1.   1.   1.   1.   0.72 0.3  0.97 0.43 1.   1.  ]
+     a1 edit [-0.93 -1.   -1.   -1.   -1.   -1.   -1.   -1.   -1.   -1.   -0.31  0.37]
+
+```

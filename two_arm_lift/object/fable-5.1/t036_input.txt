@@ -1,0 +1,10 @@
+OUTPUT of code run 35 of at most 150:
+```
+ep 0: out1 t=10: +3.21, t=30: +0.40 | into sat: own_jpos:+2.95 own_vel_acc:+2.99 own_eef:+2.99 own_g2h:+3.14 own_fingers:+3.14 other_arm:+2.65 pot:+3.21 | into decayed: own_jpos:+1.12 own_vel_acc:+1.54 own_eef:+1.37 own_g2h:+0.62 own_fingers:+0.48 other_arm:+1.80 pot:+0.40 
+ep 3: out1 t=10: +3.39, t=42: -1.55 | into sat: own_jpos:+3.36 own_vel_acc:+3.13 own_eef:+3.49 own_g2h:+3.10 own_fingers:+3.17 other_arm:+1.85 pot:+3.38 | into decayed: own_jpos:+0.17 own_vel_acc:-0.89 own_eef:-0.81 own_g2h:-0.45 own_fingers:-0.69 other_arm:+1.43 pot:-1.50 
+ep 9: out1 t=10: +3.71, t=38: +0.16 | into sat: own_jpos:+3.76 own_vel_acc:+2.81 own_eef:+3.65 own_g2h:+3.25 own_fingers:+3.61 other_arm:+2.65 pot:+3.71 | into decayed: own_jpos:+1.28 own_vel_acc:+1.37 own_eef:+0.20 own_g2h:+1.07 own_fingers:-0.68 other_arm:+1.81 pot:+0.16 
+ep 12: out1 t=10: +3.21, t=34: -0.19 | into sat: own_jpos:+3.03 own_vel_acc:+2.65 own_eef:+2.79 own_g2h:+3.13 own_fingers:+2.95 other_arm:+2.33 pot:+3.21 | into decayed: own_jpos:+0.67 own_vel_acc:+0.74 own_eef:+0.54 own_g2h:-0.13 own_fingers:-0.14 other_arm:+1.45 pot:-0.19 
+ep 5: out1 t=10: +3.56, t=40: +0.31 | into sat: own_jpos:+3.40 own_vel_acc:+3.08 own_eef:+3.53 own_g2h:+3.16 own_fingers:+3.58 other_arm:+2.38 pot:+3.56 | into decayed: own_jpos:+1.33 own_vel_acc:+1.16 own_eef:+0.27 own_g2h:+1.12 own_fingers:-0.10 other_arm:+2.18 pot:+0.31 
+ep 7: out1 t=10: +3.66, t=34: -0.32 | into sat: own_jpos:+3.89 own_vel_acc:+3.26 own_eef:+3.62 own_g2h:+3.21 own_fingers:+3.77 other_arm:+2.23 pot:+3.65 | into decayed: own_jpos:+0.76 own_vel_acc:+0.53 own_eef:-0.15 own_g2h:+0.61 own_fingers:-0.46 other_arm:+2.33 pot:-0.30 
+
+```

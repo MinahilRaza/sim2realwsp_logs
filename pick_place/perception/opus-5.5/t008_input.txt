@@ -1,0 +1,16 @@
+OUTPUT of code run 7 of at most 150:
+```
+n 1180
+m2e err (gripper frame) mean [ 0.0076 -0.0181  0.0027] std [0.0041 0.0054 0.0032]
+resid vs R_t^T err_t: mean abs [0.0031 0.0029 0.0013]  vs R_{t-1}^T err_{t-1} [0.0044 0.0046 0.0034]
+linear map err_t -> m2e err:
+ [[ 0.8467 -0.1814  0.3046 -0.0017]
+ [-0.133  -1.0402 -0.0151 -0.0015]
+ [ 0.3242 -0.0288 -0.9181 -0.0015]]
+typical R^T at these steps (first ep, step 1):
+ [[ 0.9961 -0.0387  0.0791]
+ [-0.0392 -0.9992  0.005 ]
+ [ 0.0789 -0.0081 -0.9969]]
+residual std after linear map [0.0026 0.0035 0.0013]
+
+```

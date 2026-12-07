@@ -1,0 +1,36 @@
+OUTPUT of code run 38 of at most 150:
+```
+TRAINING trajectories with TARGET gripper: when/where do the simulated fingers reach the carton width? (reach_vs_ref = steps relative to the training grip step)
+ orig    near n=32: reach vs training grip: median +6 [10-90: +3,+7], min +2 | hand height above carton centre at reach (cm): median 5.3, max 7.9 (final grasp height median 5.0) | margin to carton width while hand high: min -10.0 mm, n<3mm: 1
+ orig    mid  n=29: reach vs training grip: median +6 [10-90: +2,+9], min -1 | hand height above carton centre at reach (cm): median 5.0, max 6.2 (final grasp height median 4.8) | margin to carton width while hand high: min 16.9 mm, n<3mm: 0
+ orig    far  n=23: reach vs training grip: median +9 [10-90: +6,+9], min +3 | hand height above carton centre at reach (cm): median 4.4, max 5.8 (final grasp height median 4.3) | margin to carton width while hand high: min 10.4 mm, n<3mm: 0
+ a=0.5   near n=32: reach vs training grip: median +3 [10-90: +2,+6], min +1 | hand height above carton centre at reach (cm): median 5.2, max 7.8 (final grasp height median 5.0) | margin to carton width while hand high: min -12.4 mm, n<3mm: 1
+ a=0.5   mid  n=29: reach vs training grip: median +3 [10-90: -1,+8], min -5 | hand height above carton centre at reach (cm): median 4.9, max 6.1 (final grasp height median 4.8) | margin to carton width while hand high: min 14.4 mm, n<3mm: 0
+ a=0.5   far  n=23: reach vs training grip: median +5 [10-90: -0,+7], min -2 | hand height above carton centre at reach (cm): median 4.4, max 5.8 (final grasp height median 4.3) | margin to carton width while hand high: min 14.9 mm, n<3mm: 0
+ a=0.75  near n=32: reach vs training grip: median +3 [10-90: +1,+6], min -6 | hand height above carton centre at reach (cm): median 5.2, max 7.8 (final grasp height median 5.0) | margin to carton width while hand high: min -12.4 mm, n<3mm: 1
+ a=0.75  mid  n=29: reach vs training grip: median +2 [10-90: -3,+5], min -8 | hand height above carton centre at reach (cm): median 5.0, max 5.8 (final grasp height median 4.8) | margin to carton width while hand high: min 8.5 mm, n<3mm: 0
+ a=0.75  far  n=23: reach vs training grip: median +1 [10-90: -4,+6], min -12 | hand height above carton centre at reach (cm): median 4.5, max 6.1 (final grasp height median 4.3) | margin to carton width while hand high: min 11.8 mm, n<3mm: 0
+ a=1.0   near n=32: reach vs training grip: median +1 [10-90: +0,+5], min -6 | hand height above carton centre at reach (cm): median 5.2, max 7.8 (final grasp height median 5.0) | margin to carton width while hand high: min -12.4 mm, n<3mm: 1
+ a=1.0   mid  n=29: reach vs training grip: median +1 [10-90: -7,+4], min -8 | hand height above carton centre at reach (cm): median 5.0, max 6.3 (final grasp height median 4.8) | margin to carton width while hand high: min 5.5 mm, n<3mm: 0
+ a=1.0   far  n=23: reach vs training grip: median -1 [10-90: -8,+3], min -12 | hand height above carton centre at reach (cm): median 4.7, max 6.1 (final grasp height median 4.3) | margin to carton width while hand high: min 11.8 mm, n<3mm: 0
+
+ep 66 approach (far carton, grasp width 51.0 mm, training grip at 82, lift onset 78):
+    t | a7 orig | a7 edit | close vote | sim opening | train opening | relz cm | rel y cm
+   40 | -0.62 | -0.64 | -0.80 |  80.0 |  79.3 |  13.0 |  +1.7
+   43 | -0.56 | -0.53 | -0.71 |  80.0 |  79.4 |  12.4 |  +1.7
+   46 | -0.65 | -0.55 | -0.62 |  80.0 |  79.5 |  11.9 |  +1.5
+   49 | -0.46 | -0.26 | -0.48 |  80.0 |  79.5 |  11.3 |  +1.2
+   52 | -0.68 | -0.39 | -0.35 |  79.6 |  79.6 |  10.7 |  +1.2
+   55 | -0.43 | +0.02 | -0.20 |  79.4 |  79.7 |  10.0 |  +1.3
+   58 | -0.11 | +0.33 | -0.21 |  76.2 |  79.7 |   9.3 |  +1.7
+   61 | +0.59 | +0.86 | +0.42 |  70.1 |  77.8 |   8.6 |  +1.7
+   64 | -0.10 | +0.47 | +0.13 |  62.8 |  66.0 |   7.8 |  +1.3
+   67 | -1.18 | -1.33 | +0.17 |  55.3 |  68.0 |   7.0 |  +2.2
+   70 | +0.69 | +0.60 | +0.44 |  51.7 |  74.6 |   6.1 |  +2.2
+   73 | +0.72 | +1.02 | +0.13 |  50.7 |  73.4 |   5.3 |  +0.9
+   76 | -1.26 | -1.41 | +0.48 |  50.1 |  66.2 |   4.5 |  +1.7
+   79 | +4.03 | +4.86 | +0.79 |  48.0 |  60.5 |   4.0 |  +0.7
+   82 | +6.31 | +5.32 | +0.51 |  43.1 |  51.3 |   4.3 |  +1.0
+   85 | +4.60 | +1.85 | +0.63 |  36.4 |  51.1 |   4.3 |  +1.2
+
+```

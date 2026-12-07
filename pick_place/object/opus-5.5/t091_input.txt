@@ -1,0 +1,13 @@
+OUTPUT of code run 90 of at most 150:
+```
+dq_mn shape (93, 7) dq_mn.mean*3.7 [-0.0067 -0.1035  0.0071 -0.0533 -0.0038 -0.0501 -0.0025]
+DQ                [-0.0067 -0.1035  0.0071 -0.0533 -0.0038 -0.0501 -0.0025]
+dq_mn per-config std*3.7 [0.014  0.0058 0.0147 0.0132 0.0073 0.0164 0.004 ]
+DQ eef disp mean (mm) [-2.1  0.5 36.7] std [3.6 1.6 3.4]
+dq_m eef disp mean (mm) [-2.1  0.5 36.7] std [3.6 1.6 3.4]
+weight edit vs transform: max |da| 0.00475882317404408
+F2m weights target good 0.62 above 0.17 | hd med 8.2mm p90 20.5mm | depth med 2.2cm | step 82
+F2m weights train  good 0.97 above 0.00 | hd med 8.1mm p90 15.5mm | depth med 5.9cm | step 82
+grid F2m ['0.43/0.38/0.00/85', '0.56/0.29/0.00/86', '0.63/0.19/0.00/84', '0.81/0.03/0.00/82', '0.96/0.00/0.00/82']
+
+```

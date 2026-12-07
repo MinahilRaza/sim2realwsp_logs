@@ -1,0 +1,29 @@
+OUTPUT of code run 58 of at most 150:
+```
+--- slow gripper, ORIGINAL weights (gap0 = opening minus grasp opening at reversal, mm; karr = finger arrival in steps before reversal)
+       n  gap0_med  gap0_p90   ok5  ok10  w15_p10  w15_med  karr_med  karr_p90  early7
+near  24     11.26     22.33  0.12  0.42    67.60    75.84      57.5      66.0    0.88
+mid   32     10.65     24.04  0.22  0.44    68.29    77.16      68.5      86.8    0.94
+far   28     17.10     26.71  0.07  0.11    72.97    80.00      90.0     109.2    0.82
+ALL   84     13.81     25.25  0.14  0.32    68.30    78.19      66.5     104.0    0.88
+--- slow gripper, gripper output offset +0.3
+       n  gap0_med  gap0_p90   ok5  ok10  w15_p10  w15_med  karr_med  karr_p90  early7
+near  24      6.40     15.83  0.29  0.75    63.95    72.24      57.5      66.0    0.88
+mid   32      7.29     17.08  0.31  0.62    64.82    73.33      68.5      86.8    0.94
+far   28     12.73     18.20  0.14  0.36    66.74    80.00      90.0     109.2    0.82
+ALL   84      8.53     17.43  0.25  0.57    64.26    74.28      66.5     104.0    0.88
+--- slow gripper, gripper output offset +0.6
+       n  gap0_med  gap0_p90   ok5  ok10  w15_p10  w15_med  karr_med  karr_p90  early7
+near  24      2.35     11.76  0.67  0.83    58.88    66.66      57.5      66.0    0.88
+mid   32      4.43     14.68  0.56  0.75    59.88    68.30      68.5      86.8    0.94
+far   28      4.68     13.36  0.50  0.82    57.05    79.01      93.0     112.0    0.86
+ALL   84      3.26     14.32  0.57  0.80    58.15    69.97      68.5     104.7    0.89
+--- slow gripper, gripper output offset +1.0
+       n  gap0_med  gap0_p90   ok5  ok10  w15_p10  w15_med  karr_med  karr_p90  early7
+near  24       0.0      4.42  0.88  0.96    53.70    61.24      57.5      66.0    0.88
+mid   32       0.0      4.55  0.91  0.94    54.23    62.06      68.5      86.8    0.94
+far   28       0.0      4.14  0.89  0.96    51.20    65.76      96.0     112.0    0.96
+ALL   84       0.0      4.93  0.89  0.95    52.11    62.62      72.0     104.7    0.93
+reference, fast gripper model + original weights: gap0 median 0.0, p90 9.9, share<=5mm 0.83
+
+```

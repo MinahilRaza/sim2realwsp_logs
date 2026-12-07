@@ -1,0 +1,9 @@
+OUTPUT of code run 62 of at most 150:
+```
+zeta main 0.42 | orig dev@20/39 102.5 104.3 pk 0.637 | G1 dev@20/39  12.9  22.2 pk 0.401 | j1 LF gain G1 0.64 | j1 worst pole -0.73 (lin 0.49)
+zeta main 0.52 | orig dev@20/39  72.8  78.2 pk 0.544 | G1 dev@20/39   9.1  19.7 pk 0.372 | j1 LF gain G1 0.57 | j1 worst pole -0.73 (lin 0.45)
+zeta main 0.65 | orig dev@20/39  45.1  54.5 pk 0.459 | G1 dev@20/39   9.1  18.3 pk 0.342 | j1 LF gain G1 0.51 | j1 worst pole -0.73 (lin 0.40)
+zeta main 0.78 | orig dev@20/39  24.8  32.7 pk 0.397 | G1 dev@20/39  12.7  22.4 pk 0.316 | j1 LF gain G1 0.46 | j1 worst pole -0.73 (lin 0.36)
+zeta main 1.04 | orig dev@20/39   3.3   4.4 pk 0.313 | G1 dev@20/39  21.6  32.1 pk 0.273 | j1 LF gain G1 0.38 | j1 worst pole -0.72 (lin 0.28)
+
+```

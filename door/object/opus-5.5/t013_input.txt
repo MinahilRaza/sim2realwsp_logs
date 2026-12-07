@@ -1,0 +1,12 @@
+OUTPUT of code run 12 of at most 150:
+```
+nn dist heldout median 1.55 p90 5.62, target median 8.24
+hq 0.0  heldout n  492 y 0.0078 pred 0.0081 | target-in-dist n  388 y 0.0101 pred 0.0113  (all target n 2427 y 0.0030 pred 0.0075)
+hq 0.2  heldout n  261 y 0.0149 pred 0.0152 | target-in-dist n  236 y 0.0168 pred 0.0157  (all target n 799 y 0.0071 pred 0.0112)
+hq 0.4  heldout n  290 y 0.0128 pred 0.0134 | target-in-dist n  295 y 0.0116 pred 0.0122  (all target n 1623 y 0.0007 pred 0.0098)
+hq 0.6  heldout n  341 y 0.0111 pred 0.0121 | target-in-dist n  227 y 0.0102 pred 0.0098  (all target n 1330 y 0.0020 pred 0.0090)
+hq 0.8  heldout n  275 y 0.0131 pred 0.0132 | target-in-dist n  109 y 0.0108 pred 0.0098  (all target n 683 y 0.0025 pred 0.0077)
+hq 1.0  heldout n  222 y 0.0167 pred 0.0168 | target-in-dist n   38 y 0.0174 pred 0.0131  (all target n 479 y 0.0013 pred 0.0065)
+hq 1.2  heldout n  157 y 0.0226 pred 0.0228 | target-in-dist n   22 y 0.0198 pred 0.0167  (all target n 83 y 0.0044 pred 0.0103)
+
+```

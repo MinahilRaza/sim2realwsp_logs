@@ -1,0 +1,17 @@
+OUTPUT of code run 61 of at most 150:
+```
+free steps 1378
+cmd[-1,-0.5) n=  44 df1 mean -0.00024 sd 0.00020
+cmd[-0.5,-0.1) n= 223 df1 mean -0.00040 sd 0.00033
+cmd[-0.1,0) n= 116 df1 mean -0.00036 sd 0.00044
+cmd[0,0.1) n= 163 df1 mean -0.00233 sd 0.00079
+cmd[0.1,0.5) n= 511 df1 mean -0.00176 sd 0.00090
+cmd[0.5,1) n= 217 df1 mean -0.00134 sd 0.00070
+lag 0 corr(df1, cmd_{t-lag}) -0.254  corr with sign -0.62
+lag 1 corr(df1, cmd_{t-lag}) -0.255  corr with sign -0.238
+lag 2 corr(df1, cmd_{t-lag}) -0.067  corr with sign 0.082
+lag 3 corr(df1, cmd_{t-lag}) -0.317  corr with sign -0.305
+lag 4 corr(df1, cmd_{t-lag}) -0.227  corr with sign -0.029
+lag 5 corr(df1, cmd_{t-lag}) -0.01  corr with sign 0.046
+
+```

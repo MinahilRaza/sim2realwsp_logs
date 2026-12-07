@@ -1,0 +1,12 @@
+OUTPUT of code run 105 of at most 150:
+```
+finger sign check train: corr(col65,col66)= -0.488  means [ 0.0189 -0.0146  0.019  -0.0166]  sds [0.0088 0.0099 0.0095 0.0094]
+target gate-on steps c3 vs c4: 2522 3207 | 2240 2310
+train  gate-on steps c3 vs c4: 1744 1743 | 930 928
+early t<10 target: 5 5  (should equal 5,5 genuine onsets)
+gate at stall onsets (c4): [0.97 1.   0.97 0.99 1.   1.   1.   1.   0.99 1.   1.   0.75 0.99 1.
+ 1.   0.49 1.   1.   1.   1.   0.84]
+Q unit at t=0 (target, arm0): [-1. -1. -1. -1. -1. -1. -1. -1. -1. -1. -1. -1. -1. -1. -1. -1. -1. -1.
+ -1. -1.]
+
+```

@@ -1,0 +1,12 @@
+OUTPUT of code run 9 of at most 150:
+```
+lag1 eef_quat median 0.003698 max 0.00996
+lag1 quat_site median 0.095661 max 0.45775
+lag0 eef_quat median 3.4e-05 max 0.00768
+pos lag1 quat lag0 median 0.002975 max 0.00766
+milk lag1 eef lag0 median 0.0 max 0.0
+milk lag0 eef lag1 median 0.003727 max 0.01544
+lag2 eef_quat median 0.007298 max 0.01988
+eef_quat vs site diff 1.8359137
+
+```

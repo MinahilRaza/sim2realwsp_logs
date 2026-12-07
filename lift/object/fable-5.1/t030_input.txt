@@ -1,0 +1,12 @@
+OUTPUT of code run 29 of at most 150:
+```
+A+B+D(0.000): target hover cube z pred: mean 0.8540 min 0.8422  (#<0.845: 2/19) | train pred: mean 0.8652 max 0.8905 #>0.89: 1
+     eps 1,10,15 -> [0.8422 0.8432 0.8452]
+A+B+D(-0.005): target hover cube z pred: mean 0.8590 min 0.8472  (#<0.845: 0/19) | train pred: mean 0.8702 max 0.8955 #>0.89: 1
+     eps 1,10,15 -> [0.8472 0.8482 0.8502]
+A+B+D(-0.010): target hover cube z pred: mean 0.8640 min 0.8522  (#<0.845: 0/19) | train pred: mean 0.8752 max 0.9005 #>0.89: 1
+     eps 1,10,15 -> [0.8522 0.8532 0.8552]
+A+B+D(-0.015): target hover cube z pred: mean 0.8690 min 0.8572  (#<0.845: 0/19) | train pred: mean 0.8802 max 0.9055 #>0.89: 2
+     eps 1,10,15 -> [0.8572 0.8582 0.8602]
+
+```

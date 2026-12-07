@@ -1,0 +1,8 @@
+HYPOTHESIS: In the target environment the handle lever is about 45 mm shorter (tip ends ~20 mm before the handle site instead of 25 mm beyond it), so the policy, which aims its palm and fingers at the handle site, only catches the lever tip, slips off at about 0.8-1.0 rad of handle turn, and the latch never releases.
+
+On the recorded target states the V4 edit behaves as intended: it commands inward motion along the lever in every phase (-11 to -29 mm/step where the original commands about 0), in 73-100% of states per phase, and where the hand sat at the lever tip during turning it commands -14 to -22 mm/step across all hand positions. Before accepting a full 45 mm shift I need one more physical check that the equivalence argument does not cover: the short lever is attached to a handle base at the latch axis (from memory of the robosuite door model, a cylinder of 25 mm radius along the door normal; this is an assumption I cannot confirm from the data because the hand never goes there). With the hand 45 mm closer to the axis, the palm could run into that base when the lever is turned far down. I will take the recorded training hand poses during turning, shift them 45 mm (and smaller amounts) inward along the lever, and compute the clearance between the hand model (palm box and fingers) and the assumed base cylinder as a function of handle angle. If the clearance goes negative before the 1.13 rad release angle, a full shift is physically blocked and a smaller shift is needed.
+
+```python
+for f in [hand_pts_handle_frame, geom, box_dist, in_lever, finger_tracks, gap_series]:
+    print(src(f)[:2600]); print('-----')
+```

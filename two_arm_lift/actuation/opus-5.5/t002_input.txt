@@ -1,0 +1,60 @@
+OUTPUT of code run 1 of at most 150:
+```
+no notes
+['target_rollouts.npz', 'policy.npz', 'rollout_labels.csv', 'edit_rules.json', 'train_rollouts.npz'] ['edited']
+env () <U6
+seed (20,) int64
+success (20,) bool
+episode_return (20,) float64
+obs (20, 500, 119) float32
+actions (20, 500, 16) float32
+rewards (20, 500) float32
+is_success (20, 500) bool
+obs_fields (26,) <U28
+phases (20, 500, 6) bool
+phase_names (6,) <U7
+phase_first_step (20, 6) int64
+                    file  episode  seed    label  episode_return reach0 reach1 grasp0 grasp1 lift success
+100  target_rollouts.npz        0     0  failure          105.83     12     no     no     26   80      no
+101  target_rollouts.npz        1     1  success          435.26     no     30    241     36   42      76
+102  target_rollouts.npz        2     2  success          318.16    118     34     46    154   51     223
+103  target_rollouts.npz        3     3  success          422.05     12     19     32     81   86     101
+104  target_rollouts.npz        4     4  success          131.80     36     no     74    367  423     479
+105  target_rollouts.npz        5     5  failure           66.75     15     18     no     35   no      no
+106  target_rollouts.npz        6     6  success          429.68     no     no     28     39   41      84
+107  target_rollouts.npz        7     7  failure           83.40      9     15     38     no   40      58
+108  target_rollouts.npz        8     8  failure          121.77     no     15     62     no   39     136
+109  target_rollouts.npz        9     9  failure          114.73     12     16     55     no   42      no
+110  target_rollouts.npz       10    10  failure          111.93     29     20     75     no   54      no
+111  target_rollouts.npz       11    11  success          461.14     25     17     26     23   34      56
+112  target_rollouts.npz       12    12  success          410.26     26     no     48     37   58     119
+113  target_rollouts.npz       13    13  success          455.34     13     23     48     40   43      57
+114  target_rollouts.npz       14    14  failure           88.86     23    184     42     no  116      no
+115  target_rollouts.npz       15    15  failure          194.93     no     no     no     38   44      98
+116  target_rollouts.npz       16    16  success          436.62     no     31     28     33   40      76
+117  target_rollouts.npz       17    17  success          453.87     22     17     32     37   41      68
+118  target_rollouts.npz       18    18  failure          318.50     15     16     30     32   38      55
+119  target_rollouts.npz       19    19  failure           71.51     13     18     no     32   no      no
+                  file  episode  seed    label  episode_return reach0 reach1 grasp0 grasp1 lift success
+0   train_rollouts.npz        0     0  success          432.32     19     no     47     36   60     117
+1   train_rollouts.npz        1     1  success          411.58     31     no     70     37   81     136
+2   train_rollouts.npz        2     2  success          430.19     no     40     34     42   50      91
+3   train_rollouts.npz        3     3  success          452.19     19     24     41     43   48      71
+4   train_rollouts.npz        4     4  success          414.32     42     no     69     46   83     135
+5   train_rollouts.npz        5     5  success          404.00     24     21    110     40  118     141
+6   train_rollouts.npz        6     6  success          424.35     21     no     51     40   71     128
+7   train_rollouts.npz        7     7  success          446.26     15     21     49     50   46      70
+8   train_rollouts.npz        8     8  success          447.56     37     21     33     50   46      77
+9   train_rollouts.npz        9     9  success          444.27     18     21     40     41   47      71
+10  train_rollouts.npz       10    10  success          444.35     21     25     41     41   49      70
+11  train_rollouts.npz       11    11  failure          322.64     20     35     34     41   45      82
+12  train_rollouts.npz       12    12  success          415.36     26     no     53     41   65     121
+13  train_rollouts.npz       13    13  success          446.69     21     27     45     52   51      73
+14  train_rollouts.npz       14    14  failure          119.37     32     no     49     no   no      no
+15  train_rollouts.npz       15    15  success          422.68     39     no     57     42   69     122
+16  train_rollouts.npz       16    16  success          427.69     28     no     52     39   65     120
+17  train_rollouts.npz       17    17  success          446.95     22     25     32     47   45      82
+18  train_rollouts.npz       18    18  success          449.27     22     17     43     44   51      73
+19  train_rollouts.npz       19    19  success          447.89     20     23     43     47   53      74
+
+```

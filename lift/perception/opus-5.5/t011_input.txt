@@ -1,0 +1,17 @@
+OUTPUT of code run 10 of at most 150:
+```
+max |pred-recorded| train 2.9793871370031866e-08
+max |pred-recorded| target 2.9792405542572453e-08
+min dist eef-cube in seg (train) 0.044
+noise std per axis [0.003  0.0029 0.0029] mean [0.0002 0.0008 0.0002]
+excess kurtosis per axis [-0.02 -0.15 -0.21] (gauss 0, uniform -1.2)
+max abs [0.0093 0.0096 0.0094]
+lag1 autocorr [0.022 0.019 0.027]
+cross-axis corr
+ [[ 1.    -0.024 -0.025]
+ [-0.024  1.    -0.026]
+ [-0.025 -0.026  1.   ]]
+clip_obs 10.0 eps 1e-08
+obs std (normaliser) cube_pos [0.0253 0.0151 0.0275] g2c [0.0414 0.0084 0.0494] eef [0.0452 0.0135 0.0494]
+
+```

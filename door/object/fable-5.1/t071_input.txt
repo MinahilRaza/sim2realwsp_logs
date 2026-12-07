@@ -1,0 +1,23 @@
+OUTPUT of code run 70 of at most 150:
+```
+TARGET: predicted grip at t=45/50/55 (model on recorded obs) | first t with grip>=0.038
+orig  grip45 0.025 grip50 0.033 grip55 0.035 | t_full median 99 range 51-99
+H1    grip45 0.037 grip50 0.039 grip55 0.040 | t_full median 45 range 43-50
+H2    grip45 0.037 grip50 0.040 grip55 0.040 | t_full median 45 range 39-48
+H3    grip45 0.038 grip50 0.040 grip55 0.040 | t_full median 44 range 40-46
+H4    grip45 0.039 grip50 0.040 grip55 0.040 | t_full median 44 range 39-46
+actual target grip at t=45/50/55: 0.024 0.032 0.035
+TRAIN (first 20): same
+orig  grip45 0.022 | t_full median 99 range 55-99
+H1    grip45 0.033 | t_full median 47 range 43-99
+H2    grip45 0.034 | t_full median 46 range 43-58
+H3    grip45 0.035 | t_full median 45 range 43-56
+H4    grip45 0.036 | t_full median 44 range 40-54
+actual train grip at t=45: 0.02  contact time (d<0.035) median train 44.0 target 42.5
+orig: train opening start (3 consecutive a7<0) median t=34, dist at start median 0.051
+H1: train opening start (3 consecutive a7<0) median t=33, dist at start median 0.055
+H2: train opening start (3 consecutive a7<0) median t=32, dist at start median 0.056
+H3: train opening start (3 consecutive a7<0) median t=32, dist at start median 0.057
+H4: train opening start (3 consecutive a7<0) median t=31, dist at start median 0.058
+
+```

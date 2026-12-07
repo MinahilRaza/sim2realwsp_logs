@@ -1,0 +1,16 @@
+OUTPUT of code run 70 of at most 150:
+```
+orig TGT                          | r0 clean 0.11 (cross-ok 0.11, zone 0.68 @t23) | r1 clean 0.23 (cross-ok 0.23, zone 0.62 @t22) | BOTH clean 0.03
+orig TRAIN                        | r0 clean 0.59 (cross-ok 0.69, zone 0.68 @t29) | r1 clean 0.50 (cross-ok 0.53, zone 0.61 @t30) | BOTH clean 0.40
+transl TGT                        | r0 clean 0.14 (cross-ok 0.14, zone 0.81 @t21) | r1 clean 0.24 (cross-ok 0.24, zone 0.80 @t22) | BOTH clean 0.04
+transl TRAIN                      | r0 clean 0.51 (cross-ok 0.74, zone 0.63 @t25) | r1 clean 0.44 (cross-ok 0.53, zone 0.61 @t26) | BOTH clean 0.27
+transl+g2h1 TGT                   | r0 clean 0.15 (cross-ok 0.15, zone 0.84 @t21) | r1 clean 0.26 (cross-ok 0.26, zone 0.90 @t22) | BOTH clean 0.05
+transl+g2h1 TRAIN                 | r0 clean 0.39 (cross-ok 0.80, zone 0.50 @t24) | r1 clean 0.43 (cross-ok 0.58, zone 0.61 @t25) | BOTH clean 0.17
+transl+g2h2 TGT                   | r0 clean 0.18 (cross-ok 0.18, zone 0.87 @t21) | r1 clean 0.28 (cross-ok 0.28, zone 0.98 @t21) | BOTH clean 0.05
+transl+g2h2 TRAIN                 | r0 clean 0.46 (cross-ok 0.87, zone 0.51 @t24) | r1 clean 0.42 (cross-ok 0.67, zone 0.65 @t24) | BOTH clean 0.18
+transl+g2h3 TGT                   | r0 clean 0.21 (cross-ok 0.21, zone 0.89 @t20) | r1 clean 0.32 (cross-ok 0.32, zone 0.99 @t19) | BOTH clean 0.04
+transl+g2h3 TRAIN                 | r0 clean 0.46 (cross-ok 0.90, zone 0.52 @t24) | r1 clean 0.46 (cross-ok 0.76, zone 0.64 @t22) | BOTH clean 0.16
+transl+g2h2 + j2x0.5 TGT          | r0 clean 0.28 (cross-ok 0.28, zone 0.84 @t21) | r1 clean 0.34 (cross-ok 0.35, zone 0.95 @t23) | BOTH clean 0.08
+transl+g2h2 + j2x0.5 TRAIN        | r0 clean 0.40 (cross-ok 0.90, zone 0.41 @t25) | r1 clean 0.33 (cross-ok 0.66, zone 0.52 @t24) | BOTH clean 0.09
+
+```

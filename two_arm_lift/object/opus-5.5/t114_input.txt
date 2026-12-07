@@ -1,0 +1,10 @@
+OUTPUT of code run 113 of at most 150:
+```
+TARGET pot_z in hold starts p1/p50 [0.984 1.003] | ideal gate on frac r0/r1 [0.0, 0.0]
+TRAIN pot_z in hold starts p1/p50 [0.985 1.018] | ideal gate on frac r0/r1 [0.07, 0.0]
+TARGET lifted steps 4496 gate on frac r0/r1 [0.0, 0.0] | pot_z max when not lifted 0.904
+TRAIN lifted steps 40913 gate on frac r0/r1 [0.0601, 0.0] | pot_z max when not lifted 0.89
+r0 lifted & gate-on target seeds: [] steps 0
+r1 lifted & gate-on target seeds: [] steps 0
+
+```

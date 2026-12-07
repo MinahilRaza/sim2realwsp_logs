@@ -1,0 +1,23 @@
+OUTPUT of code run 67 of at most 150:
+```
+q bin starting 0.3: n eps 94, r mean 0.118 sd 0.0071
+   joint 1: mean load -0.18 (action +0.73) | load vs 1/r: slope -0.0117 per (1/m), r=-0.23, p=0.023 | extrapolated load at r=0.072: -0.24, at r=0.085: -0.21
+   joint 2: mean load -0.20 (action +0.98) | load vs 1/r: slope -0.0941 per (1/m), r=-0.81, p=1.3e-22 | extrapolated load at r=0.072: -0.71, at r=0.085: -0.51
+   joint 3: mean load -0.83 (action +0.46) | load vs 1/r: slope -0.0486 per (1/m), r=-0.23, p=0.025 | extrapolated load at r=0.072: -1.09, at r=0.085: -0.99
+   joint 4: mean load -0.53 (action +0.70) | load vs 1/r: slope +0.2432 per (1/m), r=+0.88, p=3.5e-31 | extrapolated load at r=0.072: +0.79, at r=0.085: +0.28
+   joint 6: mean load +0.21 (action +0.56) | load vs 1/r: slope +0.1522 per (1/m), r=+0.76, p=1e-18 | extrapolated load at r=0.072: +1.04, at r=0.085: +0.71
+   handle rate (mrad/step) vs 1/r: slope +1.784, r=+0.54 | extrapolated at r=0.072: 24.3
+q bin starting 0.7: n eps 94, r mean 0.125 sd 0.0076
+   joint 1: mean load -0.18 (action +0.77) | load vs 1/r: slope +0.0436 per (1/m), r=+0.70, p=4.3e-15 | extrapolated load at r=0.072: +0.08, at r=0.085: -0.02
+   joint 2: mean load -0.17 (action +0.99) | load vs 1/r: slope -0.0763 per (1/m), r=-0.73, p=1.2e-16 | extrapolated load at r=0.072: -0.62, at r=0.085: -0.46
+   joint 3: mean load -0.96 (action +0.66) | load vs 1/r: slope +0.1624 per (1/m), r=+0.57, p=2.9e-09 | extrapolated load at r=0.072: -0.00, at r=0.085: -0.35
+   joint 4: mean load -0.51 (action +0.78) | load vs 1/r: slope +0.2358 per (1/m), r=+0.86, p=2.7e-28 | extrapolated load at r=0.072: +0.88, at r=0.085: +0.38
+   joint 6: mean load +0.27 (action +0.48) | load vs 1/r: slope +0.1072 per (1/m), r=+0.55, p=7.7e-09 | extrapolated load at r=0.072: +0.90, at r=0.085: +0.67
+   handle rate (mrad/step) vs 1/r: slope +3.692, r=+0.82 | extrapolated at r=0.072: 35.5
+mean change in load from q~0.5 to q~0.9 (spring torque +80%): {'L1': -0.004, 'L2': 0.031, 'L3': -0.132, 'L4': 0.016, 'L6': 0.057}
+target ep0: r=0.133 loads j1..4,6: [-0.03 -0.2  -0.36 -0.14  0.22] actions [0.58 0.92 0.06 0.36 0.45]
+target ep1: r=0.113 loads j1..4,6: [-0.17 -0.28 -1.12  0.    0.61] actions [0.7  1.   0.87 0.2  0.1 ]
+target ep7: r=0.137 loads j1..4,6: [-0.04 -0.17 -0.4  -0.23  0.18] actions [0.57 0.87 0.13 0.43 0.47]
+target ep19: r=0.133 loads j1..4,6: [-0.03 -0.18 -0.33 -0.16  0.19] actions [0.55 0.9  0.04 0.39 0.48]
+
+```

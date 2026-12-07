@@ -1,0 +1,13 @@
+OUTPUT of code run 24 of at most 150:
+```
+pre_reach                 a7: frac|d|>0.2 0.0000 >0.5 0.0000  sign flips(where |a|>0.2) 0.0000
+pre_reach                 a15: frac|d|>0.2 0.0000 >0.5 0.0000  sign flips(where |a|>0.2) 0.0000
+pre_reach                 arm dims frac|d|>0.2 0.0027 >0.5 0.0000 99.9pct 0.238
+reach/grasping(no lift)   a7: frac|d|>0.2 0.0005 >0.5 0.0000  sign flips(where |a|>0.2) 0.0000
+reach/grasping(no lift)   a15: frac|d|>0.2 0.0000 >0.5 0.0000  sign flips(where |a|>0.2) 0.0000
+reach/grasping(no lift)   arm dims frac|d|>0.2 0.0044 >0.5 0.0000 99.9pct 0.268
+lifted                    a7: frac|d|>0.2 0.0000 >0.5 0.0000  sign flips(where |a|>0.2) 0.0000
+lifted                    a15: frac|d|>0.2 0.0000 >0.5 0.0000  sign flips(where |a|>0.2) 0.0000
+lifted                    arm dims frac|d|>0.2 0.0011 >0.5 0.0000 99.9pct 0.204
+
+```

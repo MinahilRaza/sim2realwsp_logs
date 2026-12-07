@@ -1,0 +1,7 @@
+HYPOTHESIS: The target pot is about 20% larger and heavier, with a higher rim and handles further out. The policy's approach lands the open fingers on the rim inside the bar and presses down; the heavy pot does not slide, so the gripper parks. The hold set point, tuned to the smaller pot, also leaves the pot only marginally above 10 cm.
+
+The stall states the gate misses sit just outside its radius (13.2-14.3 cm from the pot centre, mainly seed 8 robot0 and seed 3 robot1), never below the band. That radius range overlaps the side-bar grasps, which are a large share of successful target grasps (p25 radius about 13.7 cm). Widening the radius would trade these stalls against real grasps, so I keep 13 cm, derived from the wall position plus finger half-span. The remaining open question is the hold. E1 raises the hold up-command by +3.7/+7.6 mm/step while the policy's height feedback is weak, so I need to check that the held pot settles at a moderately higher height rather than drifting upward. The surrogate core has an `edit_obs` hook. I'll print the rest of its source to see whether I can use it to carry the pot and handles rigidly with the grippers in a free-space hold rollout.
+
+```python
+src_sc = inspect.getsource(_surr_core); print(src_sc[1400:])
+```

@@ -1,0 +1,8 @@
+OUTPUT of code run 108 of at most 150:
+```
+max diff saved vs WG4: 0.0
+TARGET: slope (mm/step per mm) r0/r1 [-0.05  -0.203] | E1 up-cmd gain [3.68 7.6 ] | est. equilibrium rise 44.6 mm
+TRAIN: slope (mm/step per mm) r0/r1 [-0.066 -0.267] | E1 up-cmd gain [5.13 8.91] | est. equilibrium rise 42.2 mm
+saved + notes
+
+```

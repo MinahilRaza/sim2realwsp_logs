@@ -1,0 +1,43 @@
+OUTPUT of code run 2 of at most 150:
+```
+{"editable": ["W0", "b0", "W1", "b1", "W2", "b2"], "blocked_imports": ["torch.optim", "jax", "tensorflow", "mujoco", "robosuite", "pybullet", "gymnasium", "gym", "pinocchio", "roboticstoolbox", "ikpy"], "refuse_whole_tensor_scaling": true}
+train first lift (0-19): [105 100  97  99  90 103 107 102 108  98  97 108 101 100  95 101 194 104
+ 196 104]
+target first lift: [141 144 146 141  -1 142 151 140 139 142 134 140 148 143 136 149 223 149
+ 320 139]
+max abs step0 obs diff per field:
+cube_pos 0.0
+cube_quat 0.0
+gripper_to_cube_pos 0.0
+joint_pos 0.0
+joint_pos_cos 0.0
+joint_pos_sin 0.0
+joint_vel 0.0
+joint_acc 0.0
+eef_pos 0.0
+eef_quat 0.0
+eef_quat_site 0.0
+gripper_qpos 0.0
+gripper_qvel 0.0
+cube_pos [np.float32(0.0), np.float32(0.0), np.float32(0.0), np.float32(0.0115), np.float32(0.0114), np.float32(0.0106)]
+cube_quat [np.float32(0.0), np.float32(0.0), np.float32(0.0), np.float32(0.0254), np.float32(0.0348), np.float32(0.0521)]
+gripper_to_cube_pos [np.float32(0.0087), np.float32(0.0097), np.float32(0.0203), np.float32(0.0272), np.float32(0.0076), np.float32(0.0076)]
+joint_pos [np.float32(0.0117), np.float32(0.0259), np.float32(0.0407), np.float32(0.0548), np.float32(0.0123), np.float32(0.0122)]
+joint_pos_cos [np.float32(0.0028), np.float32(0.0072), np.float32(0.0215), np.float32(0.0373), np.float32(0.0067), np.float32(0.006)]
+joint_pos_sin [np.float32(0.011), np.float32(0.0243), np.float32(0.0337), np.float32(0.0362), np.float32(0.0091), np.float32(0.0094)]
+joint_vel [np.float32(0.041), np.float32(0.0385), np.float32(0.0198), np.float32(0.0749), np.float32(0.0449), np.float32(0.0425)]
+joint_acc [np.float32(0.322), np.float32(0.1589), np.float32(0.1283), np.float32(0.3899), np.float32(0.6773), np.float32(0.6712)]
+eef_pos [np.float32(0.0087), np.float32(0.0097), np.float32(0.0203), np.float32(0.0274), np.float32(0.0064), np.float32(0.0053)]
+eef_quat [np.float32(0.0048), np.float32(0.0064), np.float32(0.0028), np.float32(0.0107), np.float32(0.0037), np.float32(0.0033)]
+eef_quat_site [np.float32(0.006), np.float32(0.0083), np.float32(0.0035), np.float32(0.0126), np.float32(0.0041), np.float32(0.0036)]
+gripper_qpos [np.float32(0.0069), np.float32(1e-04), np.float32(0.0), np.float32(0.0155), np.float32(0.0039), np.float32(0.0037)]
+gripper_qvel [np.float32(0.0124), np.float32(1e-04), np.float32(0.0), np.float32(0.0094), np.float32(0.0041), np.float32(0.0028)]
+0 [0. 0. 0. 0. 0. 0. 0. 0.]
+5 [0.241 0.    0.238 0.18  0.432 0.206 0.191 0.011]
+20 [0.16  0.    0.237 0.209 0.275 0.471 0.133 0.358]
+50 [0.127 0.    0.141 0.007 0.168 0.155 0.115 0.106]
+100 [0.298 1.541 0.621 1.341 0.311 0.483 0.419 1.237]
+200 [0.494 0.515 0.782 0.578 0.675 0.454 0.588 0.578]
+400 [0.436 0.373 0.823 0.323 0.677 0.426 0.761 0.5  ]
+
+```

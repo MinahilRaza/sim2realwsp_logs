@@ -1,0 +1,19 @@
+OUTPUT of code run 18 of at most 150:
+```
+train (L = length of consecutive a7<0, value = max fw growth [m] in the next steps; fingers closed at start)
+   L= 1 n=5910  median 0.0001  max 0.0005  frac growing >0.004: 0.00
+   L= 2 n=  7  median 0.0004  max 0.0006  frac growing >0.004: 0.00
+   L= 3 n=  1  median 0.0007  max 0.0007  frac growing >0.004: 0.00
+target (L = length of consecutive a7<0, value = max fw growth [m] in the next steps; fingers closed at start)
+   L= 1 n= 40  median 0.0002  max 0.0412  frac growing >0.004: 0.17
+   L= 2 n= 40  median 0.0003  max 0.0286  frac growing >0.004: 0.10
+   L= 3 n= 49  median 0.0005  max 0.0323  frac growing >0.004: 0.10
+   L= 4 n= 26  median 0.0009  max 0.0012  frac growing >0.004: 0.00
+   L= 5 n= 19  median 0.0014  max 0.0018  frac growing >0.004: 0.00
+   L= 6 n= 14  median 0.0024  max 0.0182  frac growing >0.004: 0.21
+   L= 7 n=  5  median 0.0066  max 0.0072  frac growing >0.004: 1.00
+   L= 8 n=  2  median 0.0180  max 0.0202  frac growing >0.004: 1.00
+   L= 9 n=  5  median 0.0149  max 0.0339  frac growing >0.004: 1.00
+   L=10 n= 13  median 0.0502  max 0.0640  frac growing >0.004: 1.00
+
+```

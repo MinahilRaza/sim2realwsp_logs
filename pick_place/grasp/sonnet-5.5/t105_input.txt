@@ -1,0 +1,25 @@
+OUTPUT of code run 103 of at most 150:
+```
+train n 78 gap closing-mode med 5.7 cm, lift-mode med 4.7 cm
+top switch h0 units: unit, mean(lift-closing), consistency, |W0 finger-qpos|, |W0 finger-qvel| (normalized-input weights), |W0 joint_vel| max
+  u 51 d +1.30 cons 2.8 qpos 0.13 qvel 0.41 jvel 0.29 | W0 row norm 1.40
+  u 43 d -1.26 cons 2.9 qpos 0.43 qvel 0.30 jvel 0.22 | W0 row norm 1.24
+  u 34 d +1.18 cons 2.5 qpos 0.11 qvel 0.34 jvel 0.37 | W0 row norm 1.38
+  u 15 d +1.25 cons 2.4 qpos 0.18 qvel 0.39 jvel 0.59 | W0 row norm 1.42
+  u163 d +1.14 cons 2.5 qpos 0.10 qvel 0.17 jvel 0.31 | W0 row norm 1.34
+  u234 d -1.16 cons 2.4 qpos 0.23 qvel 0.79 jvel 0.32 | W0 row norm 1.47
+  u176 d -1.05 cons 2.3 qpos 0.23 qvel 0.20 jvel 0.28 | W0 row norm 1.25
+  u 20 d +1.03 cons 2.2 qpos 0.11 qvel 0.27 jvel 0.28 | W0 row norm 1.34
+  u174 d +1.11 cons 2.0 qpos 0.08 qvel 0.08 jvel 0.34 | W0 row norm 1.41
+  u231 d +0.97 cons 2.2 qpos 0.31 qvel 0.15 jvel 0.20 | W0 row norm 1.38
+  u106 d -1.08 cons 2.0 qpos 0.20 qvel 0.17 jvel 0.31 | W0 row norm 1.32
+  u120 d -0.84 cons 2.5 qpos 0.12 qvel 0.04 jvel 0.30 | W0 row norm 1.39
+target seed 0 succ 0: lift-mode score steps 1..12 [ 0.5  0.3  0.2  0.   0.1  0.  -0.   0.5  0.8  0.8  1.   0.9] | gap [8.  7.9 7.7 7.5 7.3 7.1 6.9 6.6 6.4 6.2 5.9 5.7]
+target seed 18 succ 0: lift-mode score steps 1..12 [ 0.5  0.3  0.1 -0.   0.2  0.1  0.2  0.3  0.6  0.7  0.8  0.7] | gap [8.  7.9 7.7 7.5 7.3 7.1 6.9 6.6 6.4 6.2 5.9 5.7]
+target seed 9 succ 0: lift-mode score steps 1..12 [ 0.2  0.5  0.3  0.   0.2 -0.1  0.1  0.3  0.4  0.   0.6  0.9] | gap [7.6 7.5 7.3 7.1 6.9 6.6 6.6 6.5 6.3 6.1 5.9 5.7]
+target seed 22 succ 0: lift-mode score steps 1..12 [ 0.2  0.1  0.1 -0.1 -0.1  0.1  0.4 -0.  -0.1  0.1  0.6  0.3] | gap [7.9 7.8 7.7 7.5 7.3 7.1 6.9 6.6 6.4 6.3 6.2 6.1]
+target seed 1 succ 1: lift-mode score steps 1..12 [0.6 0.4 0.3 0.4 0.4 0.2 0.1 0.4 0.6 0.5 0.6 0.4] | gap [8.  7.9 7.7 7.5 7.3 7.1 6.9 6.7 6.6 6.5 6.3 6.2]
+target seed 5 succ 1: lift-mode score steps 1..12 [0.4 0.4 0.3 0.3 0.4 0.3 0.2 0.3 0.2 0.2 0.1 0.2] | gap [8.  7.9 7.7 7.5 7.3 7.1 6.9 6.6 6.4 6.2 5.9 5.7]
+target seed 13 succ 1: lift-mode score steps 1..12 [0.4 0.3 0.2 0.2 0.2 0.2 0.  0.1 0.2 0.6 0.1 0.6] | gap [8.  7.9 7.7 7.5 7.3 7.1 6.9 6.6 6.5 6.3 6.2 6.1]
+
+```

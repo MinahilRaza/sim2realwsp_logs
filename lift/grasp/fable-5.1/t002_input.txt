@@ -1,0 +1,28 @@
+OUTPUT of code run 1 of at most 150:
+```
+['env', 'seed', 'success', 'episode_return', 'obs', 'actions', 'rewards', 'is_success', 'obs_fields']
+{'cube_pos': slice(0, 3, None), 'cube_quat': slice(3, 7, None), 'gripper_to_cube_pos': slice(7, 10, None), 'joint_pos': slice(10, 17, None), 'joint_pos_cos': slice(17, 24, None), 'joint_pos_sin': slice(24, 31, None), 'joint_vel': slice(31, 38, None), 'joint_acc': slice(38, 45, None), 'eef_pos': slice(45, 48, None), 'eef_quat': slice(48, 52, None), 'eef_quat_site': slice(52, 56, None), 'gripper_qpos': slice(56, 58, None), 'gripper_qvel': slice(58, 60, None)}
+train success rate 0.91 target success rate 0.85
+train returns [413.7 414.2 417.9 418.2 424.2 413.2 410.5 415.6 378.4 417.8 420.1 409.7 414.3 415.8 418.1 315.1 352.7 411.3 349.  413.9]
+target returns [315.8 414.3 417.4 418.2 424.2 413.3 208.9 415.6 318.6 417.8 420.1 409.9 413.9 415.8 418.1 109.6 156.6 410.8 197.8 413.2]
+target success [ True  True  True  True  True  True False  True  True  True  True  True  True  True  True False False  True  True  True]
+                 file  episode  seed    label  episode_return
+0  train_rollouts.npz        0     0  success          413.68
+1  train_rollouts.npz        1     1  success          414.25
+2  train_rollouts.npz        2     2  success          417.92
+3  train_rollouts.npz        3     3  success          418.18
+4  train_rollouts.npz        4     4  success          424.21
+file                 label  
+target_rollouts.npz  success    17
+                     failure     3
+train_rollouts.npz   success    91
+                     failure     9
+Name: count, dtype: int64
+initial obs diff (ep0..4), max abs per field:
+0 {}
+1 {}
+2 {}
+3 {}
+4 {}
+
+```

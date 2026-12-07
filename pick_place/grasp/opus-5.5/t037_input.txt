@@ -1,0 +1,8 @@
+OUTPUT of code run 36 of at most 150:
+```
+k=1.00 onset carry frac 0.75 mean dy 27.0 | constructed pre-contact mean dy 8.9 frac>10 0.45 | train mean|da| 0.000
+k=2.00 onset carry frac 0.65 mean dy 23.6 | constructed pre-contact mean dy -6.8 frac>10 0.20 | train mean|da| 0.066
+k=3.05 onset carry frac 0.60 mean dy 18.8 | constructed pre-contact mean dy -1.0 frac>10 0.30 | train mean|da| 0.121
+k=4.50 onset carry frac 0.42 mean dy 13.1 | constructed pre-contact mean dy 4.8 frac>10 0.45 | train mean|da| 0.188
+
+```

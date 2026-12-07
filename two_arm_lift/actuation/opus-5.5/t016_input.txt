@@ -1,0 +1,22 @@
+OUTPUT of code run 15 of at most 150:
+```
+train
+  share of joint-steps |pre|<=1: 0.72, 1-1.5: 0.17, >1.5: 0.11
+  |pre|<=1      sum sq err unfixed 32.004  A 10.911
+  1<|pre|<=1.5  sum sq err unfixed 24.289  A 12.389
+  |pre|>1.5     sum sq err unfixed 19.079  A 18.964
+  t<20          sum sq err unfixed 14.653  A 9.236  (rms 0.0324 -> 0.0257)
+  20<=t<60      sum sq err unfixed 17.282  A 9.634  (rms 0.0248 -> 0.0185)
+  t>=60         sum sq err unfixed 43.438  A 23.394  (rms 0.0119 -> 0.0087)
+target
+  share of joint-steps |pre|<=1: 0.72, 1-1.5: 0.16, >1.5: 0.12
+  |pre|<=1      sum sq err unfixed 13.757  A 3.373
+  1<|pre|<=1.5  sum sq err unfixed 7.827  A 2.372
+  |pre|>1.5     sum sq err unfixed 6.934  A 6.537
+  t<20          sum sq err unfixed 5.194  A 2.571  (rms 0.0431 -> 0.0303)
+  20<=t<60      sum sq err unfixed 4.509  A 2.016  (rms 0.0284 -> 0.0190)
+  t>=60         sum sq err unfixed 18.814  A 7.696  (rms 0.0175 -> 0.0112)
+train 99th pct |v| robot0 per window [np.float32(0.16), np.float32(0.16), np.float32(0.127)]  frac |v|>0.25: 0.0
+target 99th pct |v| robot0 per window [np.float32(0.294), np.float32(0.263), np.float32(0.241)]  frac |v|>0.25: 0.016
+
+```

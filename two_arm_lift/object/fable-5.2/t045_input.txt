@@ -1,0 +1,46 @@
+OUTPUT of code run 44 of at most 150:
+```
+OA (1000, 119) float32 | r0 g2h_local med [ -5.  64. -68.] mm, horiz |.| med 74, eef z med 0.998, |qvel| med 0.30 | r1 g2h_local med [ 19. -54. -65.] mm, horiz |.| med 67, eef z med 0.995, |qvel| med 0.30 
+OB (1000, 119) float32 | r0 g2h_local med [ -5.  64. -68.] mm, horiz |.| med 74, eef z med 0.998, |qvel| med 0.30 | r1 g2h_local med [ 47. -22. -65.] mm, horiz |.| med 55, eef z med 0.995, |qvel| med 0.30 
+OBB (1000, 119) float32 | r0 g2h_local med [-25.  18. -68.] mm, horiz |.| med 35, eef z med 0.998, |qvel| med 0.30 | r1 g2h_local med [ 47. -22. -65.] mm, horiz |.| med 55, eef z med 0.995, |qvel| med 0.30 
+OH (1000, 119) float32 | r0 g2h_local med [-25.  18. -68.] mm, horiz |.| med 35, eef z med 0.998, |qvel| med 0.00 | r1 g2h_local med [ 47. -22. -65.] mm, horiz |.| med 55, eef z med 0.995, |qvel| med 0.00 
+OMH (1000, 119) float32 | r0 g2h_local med [ -5.  64. -68.] mm, horiz |.| med 74, eef z med 0.998, |qvel| med 0.00 | r1 g2h_local med [ 19. -54. -65.] mm, horiz |.| med 67, eef z med 0.995, |qvel| med 0.00 
+MIS <class 'dict'> dict_keys([0, 1])
+O_up (1000, 119) float32 | r0 g2h_local med [  -5.   64. -108.] mm, horiz |.| med 74, eef z med 1.038, |qvel| med 0.30 | r1 g2h_local med [  20.  -54. -105.] mm, horiz |.| med 67, eef z med 1.035, |qvel| med 0.30 
+O_dn (1000, 119) float32 | r0 g2h_local med [ -5.  64. -38.] mm, horiz |.| med 74, eef z med 0.968, |qvel| med 0.30 | r1 g2h_local med [ 20. -54. -35.] mm, horiz |.| med 67, eef z med 0.965, |qvel| med 0.30 
+oAup (1000, 119) float32 | r0 g2h_local med [ -5.  64. -68.] mm, horiz |.| med 74, eef z med 0.998, |qvel| med 0.30 | r1 g2h_local med [  20.  -54. -105.] mm, horiz |.| med 67, eef z med 1.035, |qvel| med 0.30 
+O (10, 5, 119) float32 | r0 g2h_local med [2. 3. 5.] mm, horiz |.| med 20, eef z med 1.073, |qvel| med 0.05 | r1 g2h_local med [ 46. -22.  12.] mm, horiz |.| med 54, eef z med 1.076, |qvel| med 0.06 
+o_test (3, 119) float32 | r0 g2h_local med [-36.  49. -62.] mm, horiz |.| med 66, eef z med 0.992, |qvel| med 0.24 | r1 g2h_local med [ 56. -52. -25.] mm, horiz |.| med 72, eef z med 0.955, |qvel| med 0.20 
+teacher_obs <class 'function'> <function teacher_obs at 0x7873fd162200>
+EPI (1000,) int64 
+ts_early (10,) int64 
+early (100,) bool 
+rec_a <class 'dict'> dict_keys([0, 1])
+rec_b <class 'dict'> dict_keys([0, 1])
+rec (20, 500, 119) float32 | r0 g2h_local med [-0. 29. -8.] mm, horiz |.| med 49, eef z med 0.987, |qvel| med 0.10 | r1 g2h_local med [ 45. -31.   6.] mm, horiz |.| med 54, eef z med 0.980, |qvel| med 0.09 
+m_early (256,) float64 
+m_close (256,) float64 
+m_app (256,) float64 
+m_grasp (256,) float64 
+m_lift (256,) float64 
+m_hold (256,) float64 
+m_mid (256,) float64 
+m_td (256,) float64 
+m_post (256,) float64 
+mref (256,) float64 
+mref_c2 (256,) float64 
+gam <class 'dict'> dict_keys([0, 1])
+gam0 <class 'dict'> dict_keys([0, 1])
+gam_t <class 'dict'> dict_keys([0, 1])
+DB <class 'float'> 0.014
+DQ_REF <class 'dict'> dict_keys([0, 1])
+QREF <class 'dict'> dict_keys([0, 1])
+TIP <class 'float'> 0.01
+KAPPA <class 'float'> 0.45999999999999996
+def g2h_local(obs, which):
+    R = quat_to_mat(obs[..., F['pot_quat']])
+    g = obs[..., F[f'gripper{which}_to_handle{which}']]
+    return np.einsum('...ji,...j->...i', R, g)   # in pot frame
+
+
+```

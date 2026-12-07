@@ -1,0 +1,44 @@
+OUTPUT of code run 3 of at most 150:
+```
+train 7102
+  j0 v,a         alpha 0.4378 beta 0.0876 ss gain 0.1559 const -0.00027 resid 0.00034
+  j0 v,a,ap,sgn  alpha 0.4483 beta 0.0876 ss gain 0.1588 const -0.00009 prevA 0.0004 sign -0.00049 resid 0.00023
+  j1 v,a         alpha 0.4500 beta 0.0868 ss gain 0.1579 const 0.00033 resid 0.00022
+  j1 v,a,ap,sgn  alpha 0.4511 beta 0.0872 ss gain 0.1589 const 0.00012 prevA 0.0004 sign -0.00079 resid 0.00020
+  j2 v,a         alpha 0.4374 beta 0.0865 ss gain 0.1537 const 0.00092 resid 0.00081
+  j2 v,a,ap,sgn  alpha 0.4702 beta 0.0853 ss gain 0.1611 const 0.00073 prevA -0.0026 sign -0.00066 resid 0.00068
+  j3 v,a         alpha 0.4602 beta 0.0839 ss gain 0.1555 const 0.00104 resid 0.00068
+  j3 v,a,ap,sgn  alpha 0.4835 beta 0.0876 ss gain 0.1696 const 0.00070 prevA -0.0057 sign -0.00117 resid 0.00054
+  j4 v,a         alpha 0.4471 beta 0.0858 ss gain 0.1552 const 0.00217 resid 0.00128
+  j4 v,a,ap,sgn  alpha 0.4287 beta 0.0846 ss gain 0.1482 const 0.00034 prevA 0.0055 sign -0.00247 resid 0.00095
+  j5 v,a         alpha 0.4540 beta 0.0840 ss gain 0.1538 const -0.00062 resid 0.00251
+  j5 v,a,ap,sgn  alpha 0.5052 beta 0.0822 ss gain 0.1661 const -0.00002 prevA -0.0039 sign -0.00213 resid 0.00220
+  j6 v,a         alpha 0.4669 beta 0.0746 ss gain 0.1399 const -0.00154 resid 0.00254
+  j6 v,a,ap,sgn  alpha 0.5838 beta 0.0800 ss gain 0.1922 const -0.00095 prevA -0.0169 sign -0.00180 resid 0.00223
+target 2112
+  j0 v,a         alpha 0.5591 beta 0.0488 ss gain 0.1107 const -0.00039 resid 0.00037
+  j0 v,a,ap,sgn  alpha 0.5741 beta 0.0487 ss gain 0.1145 const -0.00016 prevA 0.0004 sign -0.00054 resid 0.00026
+  j1 v,a         alpha 0.5732 beta 0.0483 ss gain 0.1133 const 0.00011 resid 0.00024
+  j1 v,a,ap,sgn  alpha 0.5738 beta 0.0479 ss gain 0.1125 const 0.00000 prevA 0.0013 sign -0.00082 resid 0.00021
+  j2 v,a         alpha 0.5794 beta 0.0449 ss gain 0.1067 const 0.00102 resid 0.00086
+  j2 v,a,ap,sgn  alpha 0.6153 beta 0.0470 ss gain 0.1222 const 0.00097 prevA -0.0039 sign -0.00063 resid 0.00080
+  j3 v,a         alpha 0.5907 beta 0.0453 ss gain 0.1107 const 0.00068 resid 0.00062
+  j3 v,a,ap,sgn  alpha 0.6128 beta 0.0495 ss gain 0.1278 const 0.00037 prevA -0.0049 sign -0.00137 resid 0.00045
+  j4 v,a         alpha 0.5950 beta 0.0447 ss gain 0.1103 const 0.00244 resid 0.00131
+  j4 v,a,ap,sgn  alpha 0.6499 beta 0.0492 ss gain 0.1405 const 0.00132 prevA -0.0086 sign -0.00150 resid 0.00101
+  j5 v,a         alpha 0.5858 beta 0.0446 ss gain 0.1077 const -0.00104 resid 0.00217
+  j5 v,a,ap,sgn  alpha 0.6880 beta 0.0534 ss gain 0.1711 const -0.00058 prevA -0.0172 sign -0.00200 resid 0.00169
+  j6 v,a         alpha 0.6305 beta 0.0364 ss gain 0.0985 const -0.00243 resid 0.00184
+  j6 v,a,ap,sgn  alpha 0.7493 beta 0.0475 ss gain 0.1894 const -0.00176 prevA -0.0193 sign -0.00097 resid 0.00160
+train from rest: ratio v_next/a by |a| bin (joint 6, 4, 2, 0)
+  j 0 ['0.0850(257)', '0.0867(66)', '0.0870(43)', 'na', 'na']
+  j 2 ['0.0719(686)', '0.0792(95)', '0.0858(11)', 'na', 'na']
+  j 4 ['0.0316(94)', '0.0730(25)', '0.0803(51)', '0.0818(6)', 'na']
+  j 6 ['0.0096(2139)', '0.0566(125)', '0.0695(26)', '0.0796(11)', 'na']
+target from rest: ratio v_next/a by |a| bin (joint 6, 4, 2, 0)
+  j 0 ['0.0474(109)', '0.0467(11)', '0.0439(5)', 'na', 'na']
+  j 2 ['0.0421(572)', '0.0410(21)', '0.0467(9)', 'na', 'na']
+  j 4 ['0.0150(118)', '0.0249(21)', '0.0417(12)', '0.0436(8)', 'na']
+  j 6 ['0.0012(481)', '0.0105(506)', '0.0330(15)', 'na', 'na']
+
+```

@@ -1,0 +1,49 @@
+OUTPUT of code run 30 of at most 150:
+```
+output scale on rows 0,1,2,3,5: 1.5390 ; wrist velocity reading (joints 4, 6): 0.6498
+CHECK 1 delivered force, target turn states: original/training [0.63 0.68 0.78 0.68 0.61]  edited/training [0.8  0.69 0.92 0.73 0.74]
+         stall states: training-env equivalent [ 1.16 -0.37  2.5   2.5  -1.26  1.66 -0.55] 
+         original [ 0.7  -0.22  1.5   1.5  -0.76  1.   -0.33] 
+         edited   [ 1.07 -0.34  1.5   1.5  -0.75  1.42 -0.33]
+
+CHECK 2 clipped commands, edited vs original, by phase: mean original | mean edited | sign-flip fraction (|a|>0.1) | saturated fraction orig -> edited | gripper row max |diff|
+train reach   orig [-0.46 -0.27 -0.86  0.03  0.34  0.07  0.11]
+              edit [-0.53 -0.25 -0.91 -0.1   0.44  0.09  0.08]
+              flips [0.    0.    0.    0.006 0.002 0.    0.01 ]  sat 0.25 -> 0.35  gripper mean|diff| 0.023
+train turn    orig [ 0.68  0.86  0.52  0.76 -0.07  0.52  0.12]
+              edit [ 0.86  0.88  0.67  0.87 -0.06  0.73  0.11]
+              flips [0.    0.    0.    0.    0.    0.    0.001]  sat 0.20 -> 0.42  gripper mean|diff| 0.015
+train pull    orig [ 0.71  0.35  0.84  0.89 -0.33  0.33  0.07]
+              edit [ 0.86  0.43  0.97  0.98 -0.33  0.5   0.07]
+              flips [0. 0. 0. 0. 0. 0. 0.]  sat 0.17 -> 0.38  gripper mean|diff| 0.015
+train hold    orig [ 0.17 -0.05  0.7   0.91 -0.34  0.21 -0.01]
+              edit [ 0.25 -0.07  0.97  1.   -0.34  0.32 -0.01]
+              flips [0. 0. 0. 0. 0. 0. 0.]  sat 0.02 -> 0.24  gripper mean|diff| 0.001
+target reach  orig [-0.33 -0.16 -0.78  0.13  0.27  0.12  0.05]
+              edit [-0.34 -0.14 -0.83  0.02  0.33  0.15  0.03]
+              flips [0.    0.    0.    0.005 0.007 0.    0.004]  sat 0.27 -> 0.38  gripper mean|diff| 0.019
+target turn   orig [ 0.72  0.98  0.68  0.87 -0.12  0.53  0.09]
+              edit [ 0.91  1.    0.8   0.93 -0.11  0.64  0.1 ]
+              flips [0.001 0.    0.    0.    0.004 0.    0.   ]  sat 0.31 -> 0.51  gripper mean|diff| 0.018
+target pull   orig [ 0.6   0.19  0.99  0.98 -0.37  0.33  0.13]
+              edit [ 0.81  0.26  1.    1.   -0.37  0.48  0.13]
+              flips [0. 0. 0. 0. 0. 0. 0.]  sat 0.24 -> 0.39  gripper mean|diff| 0.008
+target hold   orig [ 0.09 -0.04  0.79  1.   -0.33  0.07  0.12]
+              edit [ 0.14 -0.06  1.    1.   -0.33  0.1   0.12]
+              flips [0. 0. 0. 0. 0. 0. 0.]  sat 0.15 -> 0.29  gripper mean|diff| 0.001
+
+CHECK 3 linearised loop
+  target plant delay 2, approach original: vel-mode: med 0.94 p90 1.00 >=1: 0.12 | pos-mode: med 0.86 p90 0.93 >=1: 0.00 | chatter: med 0.80 p90 0.87 | unsat 5.8
+                                 edited  : vel-mode: med 0.93 p90 0.99 >=1: 0.08 | pos-mode: med 0.91 p90 0.99 >=1: 0.05 | chatter: med 0.85 p90 0.93 | unsat 4.9
+  target plant delay 2, turn     original: vel-mode: med 0.96 p90 1.04 >=1: 0.28 | pos-mode: med 0.90 p90 0.98 >=1: 0.07 | chatter: med 0.78 p90 0.88 | unsat 4.8
+                                 edited  : vel-mode: med 0.90 p90 1.01 >=1: 0.12 | pos-mode: med 0.87 p90 1.05 >=1: 0.18 | chatter: med 0.73 p90 0.91 | unsat 3.4
+  target plant delay 2, pull     original: vel-mode: med 0.95 p90 0.98 >=1: 0.05 | pos-mode: med 0.74 p90 0.83 >=1: 0.00 | chatter: med 0.75 p90 0.83 | unsat 5.2
+                                 edited  : vel-mode: med 0.90 p90 0.95 >=1: 0.00 | pos-mode: med 0.81 p90 0.86 >=1: 0.00 | chatter: med 0.79 p90 0.85 | unsat 4.3
+  target plant delay 2, hold     original: vel-mode: med 0.88 p90 0.92 >=1: 0.00 | pos-mode: med 0.48 p90 0.81 >=1: 0.00 | chatter: med 0.77 p90 0.83 | unsat 6.0
+                                 edited  : vel-mode: med 0.87 p90 0.89 >=1: 0.00 | pos-mode: med 0.49 p90 0.84 >=1: 0.00 | chatter: med 0.82 p90 0.86 | unsat 5.0
+  train plant delay 0, approach original: vel-mode: med 0.69 p90 0.80 >=1: 0.00 | pos-mode: med 0.50 p90 0.74 >=1: 0.00 | chatter: med 0.84 p90 1.11 | unsat 6.0
+                                 edited  : vel-mode: med 0.80 p90 0.97 >=1: 0.04 | pos-mode: med 0.62 p90 0.73 >=1: 0.00 | chatter: med 0.95 p90 1.40 | unsat 5.1
+  train plant delay 0, turn     original: vel-mode: med 0.68 p90 0.84 >=1: 0.00 | pos-mode: med 0.77 p90 0.85 >=1: 0.00 | chatter: med 0.82 p90 1.15 | unsat 5.5
+                                 edited  : vel-mode: med 0.66 p90 0.98 >=1: 0.08 | pos-mode: med 0.74 p90 0.88 >=1: 0.00 | chatter: med 0.75 p90 1.29 | unsat 4.1
+
+```

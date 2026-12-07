@@ -1,0 +1,9 @@
+OUTPUT of code run 46 of at most 150:
+```
+eef model R2 per axis [0.948 0.966 0.968]
+gap 0.059 vel 0.048: intended eef cm/step orig [0.097 0.14  0.101] -> cf [0.064 0.102 0.079]; a7 +0.95->+0.98
+gap 0.065 vel 0.048: intended eef cm/step orig [0.097 0.14  0.101] -> cf [0.076 0.105 0.089]; a7 +0.95->+0.98
+gap 0.059 vel 0.0: intended eef cm/step orig [0.097 0.14  0.101] -> cf [0.121 0.146 0.125]; a7 +0.95->+0.97
+train actual gap mean 0.0444 vel mean -0.008
+
+```

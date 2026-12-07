@@ -1,0 +1,16 @@
+OUTPUT of code run 18 of at most 150:
+```
+common-mode vs antisym weight norms (orig): qpos |w56+w57|=2.13 |w56-w57|=2.68 ; qvel |w58+w59|=2.38 |w58-w59|=2.91
+common-mode x56+x57: train hover -0.059+-0.152 | target hover -0.501+-0.253 | approach 0.021+-0.002
+--- Edit A: antisymmetrised finger inputs ---
+  train approach   mean|da|=0.0005 max|da|=0.003  vz -0.00162->-0.00162  a7 -0.657->-0.657
+  target approach  mean|da|=0.0005 max|da|=0.002  vz -0.00162->-0.00162  a7 -0.623->-0.623
+  onset            mean|da|=0.0135 max|da|=0.355  vz -0.00159->-0.00156  a7 +0.442->+0.431
+  train hover      mean|da|=0.0042 max|da|=0.473  vz 0.00009->0.00011  a7 +0.550->+0.549
+  target hover     mean|da|=0.0248 max|da|=0.397  vz 0.00043->0.00058  a7 +0.481->+0.476
+  target hover vz per ep: [0.0007  0.00048 0.00058 0.00076 0.0005  0.00055 0.00046 0.00057 0.0005
+ 0.00065 0.00057 0.00052 0.00058 0.00057 0.00061 0.00051 0.00063 0.00061
+ 0.00073]
+  eps 10,15 (failures): [0.00065 0.00061]  orig: [0.00044 0.0004 ]
+
+```

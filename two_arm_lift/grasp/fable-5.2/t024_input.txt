@@ -1,0 +1,24 @@
+OUTPUT of code run 23 of at most 150:
+```
+== train A2: overall mean|da| arm0 0.0216 grip0 0.0079 arm1 0.0188 grip1 0.0076; sign flips grip0 0.0023 grip1 0.0029
+   0-start(open)                n=  1000 mean|da| arm0 0.116 grip0 0.013 arm1 0.079 grip1 0.017 | grip0 sign flips 0.000 (to close 0.000, to open 0.000)
+   1-before first full close    n=  2953 mean|da| arm0 0.021 grip0 0.008 arm1 0.017 grip1 0.008 | grip0 sign flips 0.006 (to close 0.002, to open 0.004)
+   2-fingers moving             n=  3922 mean|da| arm0 0.143 grip0 0.064 arm1 0.133 grip1 0.053 | grip0 sign flips 0.021 (to close 0.011, to open 0.010)
+   3-after, fingers still       n= 42125 mean|da| arm0 0.008 grip0 0.003 arm1 0.007 grip1 0.003 | grip0 sign flips 0.000 (to close 0.000, to open 0.000)
+== train A3: overall mean|da| arm0 0.0385 grip0 0.0150 arm1 0.0341 grip1 0.0143; sign flips grip0 0.0044 grip1 0.0056
+   0-start(open)                n=  1000 mean|da| arm0 0.197 grip0 0.025 arm1 0.129 grip1 0.042 | grip0 sign flips 0.001 (to close 0.000, to open 0.001)
+   1-before first full close    n=  2953 mean|da| arm0 0.039 grip0 0.016 arm1 0.033 grip1 0.014 | grip0 sign flips 0.011 (to close 0.002, to open 0.008)
+   2-fingers moving             n=  3922 mean|da| arm0 0.239 grip0 0.119 arm1 0.231 grip1 0.095 | grip0 sign flips 0.039 (to close 0.025, to open 0.015)
+   3-after, fingers still       n= 42125 mean|da| arm0 0.016 grip0 0.005 arm1 0.014 grip1 0.006 | grip0 sign flips 0.001 (to close 0.000, to open 0.000)
+== target A2: overall mean|da| arm0 0.0391 grip0 0.0129 arm1 0.0361 grip1 0.0134; sign flips grip0 0.0045 grip1 0.0036
+   0-start(open)                n=   200 mean|da| arm0 0.101 grip0 0.014 arm1 0.072 grip1 0.012 | grip0 sign flips 0.000 (to close 0.000, to open 0.000)
+   1-before first full close    n=   503 mean|da| arm0 0.023 grip0 0.007 arm1 0.018 grip1 0.006 | grip0 sign flips 0.006 (to close 0.004, to open 0.002)
+   2-fingers moving             n=  1770 mean|da| arm0 0.159 grip0 0.056 arm1 0.154 grip1 0.057 | grip0 sign flips 0.019 (to close 0.008, to open 0.011)
+   3-after, fingers still       n=  7527 mean|da| arm0 0.010 grip0 0.003 arm1 0.009 grip1 0.004 | grip0 sign flips 0.001 (to close 0.000, to open 0.001)
+== target A3: overall mean|da| arm0 0.0701 grip0 0.0245 arm1 0.0664 grip1 0.0253; sign flips grip0 0.0078 grip1 0.0093
+   0-start(open)                n=   200 mean|da| arm0 0.181 grip0 0.019 arm1 0.127 grip1 0.015 | grip0 sign flips 0.000 (to close 0.000, to open 0.000)
+   1-before first full close    n=   503 mean|da| arm0 0.045 grip0 0.013 arm1 0.036 grip1 0.012 | grip0 sign flips 0.006 (to close 0.004, to open 0.002)
+   2-fingers moving             n=  1770 mean|da| arm0 0.276 grip0 0.105 arm1 0.278 grip1 0.106 | grip0 sign flips 0.031 (to close 0.012, to open 0.019)
+   3-after, fingers still       n=  7527 mean|da| arm0 0.021 grip0 0.006 arm1 0.017 grip1 0.007 | grip0 sign flips 0.003 (to close 0.001, to open 0.002)
+
+```

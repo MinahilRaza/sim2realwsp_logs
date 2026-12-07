@@ -1,0 +1,16 @@
+OUTPUT of code run 33 of at most 150:
+```
+train: yaw-estimate error (rad): all rms 0.0440 max 0.3114; |q|<0.05&h<0.02: max 0.0212; turn: max 0.0603; h>0.05: max 0.0914; q<-0.05: max 0.3114
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-25>", line 22, in <module>
+    print(f'{nm}: yaw-estimate error (rad): all rms {np.sqrt((e**2).mean()):.4f} max {np.abs(e).max():.4f}; |q|<0.05&h<0.02: max {np.abs(e[(np.abs(q)<0.05)&(h<0.02)]).max():.4f}; turn: max {np.abs(e[(q>0.1)&(q<1.4)&(h<0.05)]).max():.4f}; h>0.05: max {np.abs(e[h>0.05]).max():.4f}; q<-0.05: max {np.abs(e[q<-0.05]).max():.4f}')
+                                                                                                                                                                                                                                                                                                       ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py", line 41, in _amax
+    return umr_maximum(a, axis, None, out, keepdims, initial, where)
+ValueError: zero-size array to reduction operation maximum which has no identity
+
+```

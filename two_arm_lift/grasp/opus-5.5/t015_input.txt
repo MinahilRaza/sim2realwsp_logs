@@ -1,0 +1,19 @@
+OUTPUT of code run 14 of at most 150:
+```
+65 mean 0.0189 sd 0.0088
+66 mean -0.0146 sd 0.0099
+67 mean -0.0000 sd 0.0144
+68 mean 0.0003 sd 0.0142
+115 mean 0.0190 sd 0.0095
+116 mean -0.0166 sd 0.0094
+117 mean -0.0000 sd 0.0147
+118 mean 0.0001 sd 0.0149
+n states 1710 base lz0 0.000054 lz1 0.000001 a7 0.702
+dgap 0.01 vel None  d lz0 -0.000022  d lz1 -0.000005  d a7 -0.034  d a15 0.002
+dgap 0.01 vel 0.039  d lz0 -0.000110  d lz1 -0.000002  d a7 -0.011  d a15 0.001
+dgap 0.02 vel None  d lz0 -0.000044  d lz1 -0.000010  d a7 -0.072  d a15 0.003
+dgap 0.02 vel 0.039  d lz0 -0.000137  d lz1 -0.000008  d a7 -0.048  d a15 0.003
+dgap 0.03 vel None  d lz0 -0.000066  d lz1 -0.000016  d a7 -0.112  d a15 0.004
+dgap 0.03 vel 0.039  d lz0 -0.000164  d lz1 -0.000015  d a7 -0.088  d a15 0.003
+
+```

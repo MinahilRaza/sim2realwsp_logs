@@ -1,0 +1,12 @@
+OUTPUT of code run 9 of at most 150:
+```
+baseline: mean cmd dz per step -8.80 mm, mean grip a7 -0.301
+milk z -1.85cm      : delta cmd dz mean +0.307 mm/step (median +0.077), delta dx +0.217, dy -0.511, delta a7 mean -0.053
+rel z +1.85cm       : delta cmd dz mean +0.884 mm/step (median +0.047), delta dx +1.336, dy +1.531, delta a7 mean -0.065
+both (target-like)  : delta cmd dz mean +1.190 mm/step (median +0.100), delta dx +1.557, dy +1.010, delta a7 mean -0.116
+eef z +1.85cm       : delta cmd dz mean -0.009 mm/step (median -0.009), delta dx +0.175, dy +0.854, delta a7 mean -0.017
+eef z -1.85cm       : delta cmd dz mean +0.007 mm/step (median +0.008), delta dx -0.177, dy -0.860, delta a7 mean +0.017
+both -5cm           : delta cmd dz mean +3.037 mm/step (median +0.273), delta dx +4.136, dy +2.866, delta a7 mean -0.285
+both + eefz+1.85    : delta cmd dz mean +1.182 mm/step (median +0.066), delta dx +1.722, dy +1.810, delta a7 mean -0.131
+
+```

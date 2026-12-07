@@ -1,0 +1,28 @@
+OUTPUT of code run 48 of at most 150:
+```
+<class 'dict'> ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+0 80 joint_vel rms tr 0.086 tg 0.086  99pct|x| tr 0.16 tg 0.16
+0 80 joint_acc rms tr 0.319 tg 0.345  99pct|x| tr 1.14 tg 1.35
+0 80 gripper_qvel rms tr 0.014 tg 0.014  99pct|x| tr 0.06 tg 0.06
+80 150 joint_vel rms tr 0.056 tg 0.054  99pct|x| tr 0.16 tg 0.16
+80 150 joint_acc rms tr 0.568 tg 0.544  99pct|x| tr 1.62 tg 1.59
+80 150 gripper_qvel rms tr 0.016 tg 0.016  99pct|x| tr 0.07 tg 0.07
+150 500 joint_vel rms tr 0.034 tg 0.034  99pct|x| tr 0.08 tg 0.11
+150 500 joint_acc rms tr 0.757 tg 0.716  99pct|x| tr 1.67 tg 1.63
+150 500 gripper_qvel rms tr 0.006 tg 0.007  99pct|x| tr 0.02 tg 0.05
+recon err 2.9802048828742045e-08
+joint_vel            mean|d a7| 0.178  mean|d arm| 0.234
+joint_acc            mean|d a7| 0.270  mean|d arm| 0.209
+gripper_qvel         mean|d a7| 0.012  mean|d arm| 0.015
+gripper_qpos         mean|d a7| 0.059  mean|d arm| 0.139
+joint_pos            mean|d a7| 0.083  mean|d arm| 0.112
+joint_pos_cos        mean|d a7| 0.058  mean|d arm| 0.101
+joint_pos_sin        mean|d a7| 0.067  mean|d arm| 0.117
+eef_pos              mean|d a7| 0.032  mean|d arm| 0.083
+eef_quat             mean|d a7| 0.080  mean|d arm| 0.113
+eef_quat_site        mean|d a7| 0.056  mean|d arm| 0.078
+cube_quat            mean|d a7| 0.073  mean|d arm| 0.114
+cube_pos             mean|d a7| 0.188  mean|d arm| 0.133
+gripper_to_cube_pos  mean|d a7| 0.076  mean|d arm| 0.079
+
+```

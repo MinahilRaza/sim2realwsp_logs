@@ -1,0 +1,8 @@
+OUTPUT of code run 26 of at most 150:
+```
+h0 units with smallest max action change: [170  31  86 121 241 152 153 184] [0.181 0.2   0.202 0.205 0.208 0.215 0.222 0.223] mean [0.0113 0.0091 0.012  0.0107 0.0121 0.0109 0.0119 0.0087] grip max [0.179 0.173 0.158 0.145 0.175 0.157 0.191 0.188]
+h0 units with smallest mean action change: [237 222 229  75  88 139 227 140] [0.0074 0.0076 0.0077 0.0078 0.0079 0.0079 0.008  0.0082] max [0.378 0.301 0.317 0.29  0.373 0.38  0.392 0.301]
+rel z vs (eefz-milkz) prev step, approach/plunge steps 20..110: max abs diff 0.0488
+over all train eps steps 1..199: pct 50/90/99 of |rel z - (eefz-milkz)_{t-1}|: [0.0112 0.0303 0.0544]
+
+```

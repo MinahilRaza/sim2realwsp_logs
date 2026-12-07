@@ -1,0 +1,32 @@
+OUTPUT of code run 23 of at most 150:
+```
+joint mean |diag| [ 1.65  0.14  3.15  1.19 18.19  0.86 46.72]  fro 59.51
+eef mean |diag| [0.76 0.15 0.95 1.55 0.04 0.18 0.06]  fro 4.63
+rel mean |diag| [2.71 0.88 2.   8.82 0.14 0.52 0.06]  fro 17.35
+quat mean |diag| [1.53 0.77 1.93 0.72 1.88 3.37 2.1 ]  fro 15.75
+c=2 a=0.5 without rel terms: {'fast_med': np.float64(0.987), 'fast_p90': np.float64(1.047), 'frac_fast_unst': np.float64(0.4), 'period_med': np.float64(13.0), 'slow_med': np.float64(1.0), 'frac_slow_unst': np.float64(0.04)}
+c=1 a=1 without rel terms: {'fast_med': np.float64(0.893), 'fast_p90': np.float64(0.975), 'frac_fast_unst': np.float64(0.05), 'period_med': np.float64(9.3), 'slow_med': np.float64(1.0), 'frac_slow_unst': np.float64(0.03)}
+a      0.35   0.50   0.70   1.00
+c                               
+1.00  0.736  0.787  0.838  0.899
+1.25  0.924  0.906  0.911  0.966
+1.50  0.955  0.942  0.956  1.017
+1.75  0.977  0.972  0.995  1.062
+2.00  0.998  0.998  1.030  1.103
+a      0.35   0.50   0.70   1.00
+c                               
+1.00  0.660  0.719  0.772  0.858
+1.25  0.725  0.775  0.832  0.922
+1.50  0.874  0.857  0.890  0.974
+1.75  0.896  0.889  0.935  1.022
+2.00  0.917  0.916  0.974  1.066
+a      0.35   0.50   0.70   1.00
+c                               
+1.00  0.938  0.926  0.927  0.979
+1.25  0.973  0.969  0.984  1.041
+1.50  0.999  0.999  1.025  1.101
+1.75  1.023  1.029  1.066  1.153
+2.00  1.044  1.056  1.104  1.200
+training reference turn {'fast_med': np.float64(0.787), 'fast_p90': np.float64(1.024), 'frac_fast_unst': np.float64(0.11), 'period_med': np.float64(2.5), 'slow_med': np.float64(1.0), 'frac_slow_unst': np.float64(0.01)} reach {'fast_med': np.float64(0.745), 'fast_p90': np.float64(0.905), 'frac_fast_unst': np.float64(0.05), 'period_med': np.float64(2.0), 'slow_med': np.float64(1.0), 'frac_slow_unst': np.float64(0.09)}
+
+```

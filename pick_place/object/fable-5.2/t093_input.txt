@@ -1,0 +1,19 @@
+OUTPUT of code run 92 of at most 150:
+```
+<class 'numpy.ndarray'> (256,) <class 'numpy.ndarray'> (256,)
+least important h0 units (mean-ablation rms effect on outputs): [(75, 0.0171), (237, 0.0171), (229, 0.0172), (109, 0.0173), (184, 0.0173), (201, 0.0175), (222, 0.0177), (88, 0.0177)]
+their max effect: [(75, 0.248), (237, 0.32), (229, 0.32), (109, 0.221), (184, 0.198), (201, 0.321), (222, 0.299), (88, 0.311)]
+m0 (mean act) of candidates: [(75, -0.428), (237, 0.552), (229, 0.737), (109, -0.423), (184, -0.235)]
+train  lifted half-gap mm: min 13.0 p10 17.9 med 22.0 p90 26.8 max 27.9
+target lifted half-gap mm: min 17.9 med 22.5 max 27.5 (n=10)
+matched seeds target/train half-gap ratio: median 1.004, range 0.856-1.193 (n=10) | height ratio 0.772
+train first-touch half-gap mm: p10 25.5 med 30.3 p90 33.8 max 39.8 | target: med 25.0 max 32.8
+normalisation of finger inputs: mean [ 0.0245 -0.0255] std [0.0108 0.0109] clip 10.0
+C3 unreleased: target ep 2 seed 2 succ True | depth every 6 steps:  -6.6  -6.0  -5.0  -3.6  -3.1  -5.2  -7.6  -8.7  -9.4 -11.0 -12.1 -13.0 -13.9 -15.2 -17.1
+C3 unreleased: target ep 3 seed 3 succ True | depth every 6 steps:  -8.9  -8.6  -8.2  -7.9  -7.5  -7.1  -6.7  -6.3  -5.8  -5.4  -4.9  -4.4  -3.9  -2.8  -1.3
+C3 unreleased: target ep 8 seed 8 succ True | depth every 6 steps:  -3.4  -2.9  -2.2  -0.8   0.9  -0.1  -2.6  -5.1  -8.0 -11.3 -14.1 -16.0 -18.0 -19.8 -21.5
+C3 unreleased: target ep 16 seed 35 succ False | depth every 6 steps:  -7.9  -7.6  -7.2  -6.8  -6.4  -6.0  -5.6  -5.2  -4.7  -4.3  -3.9  -3.5  -3.2  -2.3  -0.7
+C3 unreleased: target ep 18 seed 39 succ False | depth every 6 steps:  -7.5  -7.2  -6.9  -6.5  -6.2  -5.7  -5.2  -4.7  -4.2  -3.7  -3.3  -2.8  -2.3  -1.9  -1.6
+C3 unreleased: target ep 19 seed 40 succ False | depth every 6 steps:  -9.6  -9.4  -9.1  -8.8  -8.4  -8.0  -7.6  -7.3  -6.9  -6.6  -6.3  -6.0  -5.8  -5.4  -4.1
+
+```

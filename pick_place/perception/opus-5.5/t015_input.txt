@@ -1,0 +1,18 @@
+OUTPUT of code run 14 of at most 150:
+```
+eef_quat percentiles x,y,z,w:
+ [[ 0.645 -0.65   0.043 -0.171]
+ [ 0.891 -0.356  0.105 -0.146]
+ [ 0.977 -0.026  0.157 -0.084]
+ [ 0.99   0.06   0.263  0.014]
+ [ 0.997  0.27   0.521  0.081]]
+w>0 frac 0.14978 x>0 frac 1.0
+sign flips (consecutive dot<0): 0
+quat_site vs quat diff 1.8442495
+m2e bias (gripper frame) pre-grasp mean [ 0.0051 -0.0176  0.0041] std [0.0089 0.0024 0.0024]
+m2e bias hold mean [ 0.0024 -0.0185  0.0056] std [0.0074 0.0015 0.003 ]
+m2e bias all mean [ 0.01   -0.0152  0.0066] std [0.0072 0.0031 0.0027]
+joint pos pre-grasp mean [-0.126  0.625 -0.052 -2.178  0.016  3.2    1.132] std [0.151 0.355 0.193 0.391 0.428 0.235 0.284]
+joint pos hold mean [-0.067  0.742 -0.024 -2.009  0.116  3.239  1.286] std [0.121 0.383 0.274 0.387 0.355 0.175 0.219]
+
+```

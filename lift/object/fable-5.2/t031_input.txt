@@ -1,0 +1,24 @@
+OUTPUT of code run 30 of at most 150:
+```
+reference:
+original                                 | TRAIN r_y slope vs cube_y 0.404 -> 0.404, intercept 0.0059 -> 0.0059, max|r| 0.0194 -> 0.0194, n(|r|>0.012) 22 -> 22 | TARGET slope 0.397 -> 0.397, max|r| 0.0169 -> 0.0169, n(|r|>0.0105) 4 -> 4 | side: d c_x -0.000 d c_z -0.000 d a7 -0.000, solver resid 0.000
+
+L-a: weaken the absolute end-effector y reading (obs 46)
+eef_y column x 0.5                       | TRAIN r_y slope vs cube_y 0.404 -> 0.346, intercept 0.0059 -> 0.0059, max|r| 0.0194 -> 0.0177, n(|r|>0.012) 22 -> 20 | TARGET slope 0.397 -> 0.338, max|r| 0.0169 -> 0.0156, n(|r|>0.0105) 4 -> 4 | side: d c_x +0.005 d c_z +0.003 d a7 -0.003, solver resid 0.000
+   side effects                          | train hold shift (x,y,z) mm [-0.5 -1.7  0. ], a7<0 frac 0.197->0.201, lift-off lift cmd 0.087->0.090 a7 0.539->0.541 | target hold shift (x,y,z) mm [-0.6 -1.7  0.1], a7<0 frac 0.240->0.247, lift-off lift cmd 0.064->0.067 a7 0.489->0.482 |
+eef_y column x 0.0                       | TRAIN r_y slope vs cube_y 0.404 -> 0.276, intercept 0.0059 -> 0.0058, max|r| 0.0194 -> 0.0158, n(|r|>0.012) 22 -> 13 | TARGET slope 0.397 -> 0.264, max|r| 0.0169 -> 0.0140, n(|r|>0.0105) 4 -> 4 | side: d c_x +0.010 d c_z +0.005 d a7 -0.005, solver resid 0.005
+   side effects                          | train hold shift (x,y,z) mm [-1.  -3.4  0.1], a7<0 frac 0.197->0.206, lift-off lift cmd 0.087->0.092 a7 0.539->0.541 | target hold shift (x,y,z) mm [-1.3 -3.5  0.2], a7<0 frac 0.240->0.255, lift-off lift cmd 0.064->0.070 a7 0.489->0.474 |
+
+L-b: strengthen the cube y reading (obs 1)
+cube_y column x 2.0                      | TRAIN r_y slope vs cube_y 0.404 -> 0.326, intercept 0.0059 -> 0.0054, max|r| 0.0194 -> 0.0170, n(|r|>0.012) 22 -> 17 | TARGET slope 0.397 -> 0.318, max|r| 0.0169 -> 0.0148, n(|r|>0.0105) 4 -> 4 | side: d c_x +0.001 d c_z +0.005 d a7 +0.030, solver resid 0.000
+   side effects                          | train hold shift (x,y,z) mm [-1.5 -1.6  1.1], a7<0 frac 0.197->0.205, lift-off lift cmd 0.087->0.074 a7 0.539->0.544 | target hold shift (x,y,z) mm [-1.5 -1.3  0.8], a7<0 frac 0.240->0.245, lift-off lift cmd 0.064->0.057 a7 0.489->0.488 |
+cube_y column x 3.0                      | TRAIN r_y slope vs cube_y 0.404 -> 0.254, intercept 0.0059 -> 0.0050, max|r| 0.0194 -> 0.0148, n(|r|>0.012) 22 -> 9 | TARGET slope 0.397 -> 0.244, max|r| 0.0169 -> 0.0129, n(|r|>0.0105) 4 -> 4 | side: d c_x -0.001 d c_z +0.007 d a7 +0.069, solver resid 0.000
+   side effects                          | train hold shift (x,y,z) mm [-2.8 -3.   2.1], a7<0 frac 0.197->0.218, lift-off lift cmd 0.087->0.062 a7 0.539->0.545 | target hold shift (x,y,z) mm [-3.  -2.5  1.5], a7<0 frac 0.240->0.254, lift-off lift cmd 0.064->0.050 a7 0.489->0.484 |
+
+L-c: strengthen the gripper-to-cube y reading (obs 8), scaled about zero
+g2c_y column x 1.5                       | TRAIN r_y slope vs cube_y 0.404 -> 0.322, intercept 0.0059 -> 0.0047, max|r| 0.0194 -> 0.0155, n(|r|>0.012) 22 -> 13 | TARGET slope 0.397 -> 0.316, max|r| 0.0169 -> 0.0134, n(|r|>0.0105) 4 -> 4 | side: d c_x +0.010 d c_z +0.009 d a7 +0.003, solver resid 0.018
+   side effects                          | train hold shift (x,y,z) mm [ 0.2  0.2 -0.1], a7<0 frac 0.197->0.198, lift-off lift cmd 0.087->0.083 a7 0.539->0.554 | target hold shift (x,y,z) mm [ 0.5  0.7 -0.2], a7<0 frac 0.240->0.237, lift-off lift cmd 0.064->0.061 a7 0.489->0.497 |
+g2c_y column x 2.0                       | TRAIN r_y slope vs cube_y 0.404 -> 0.283, intercept 0.0059 -> 0.0042, max|r| 0.0194 -> 0.0129, n(|r|>0.012) 22 -> 6 | TARGET slope 0.397 -> 0.278, max|r| 0.0169 -> 0.0112, n(|r|>0.0105) 4 -> 2 | side: d c_x +0.029 d c_z +0.021 d a7 +0.029, solver resid 0.493
+   side effects                          | train hold shift (x,y,z) mm [ 0.3  0.3 -0.1], a7<0 frac 0.197->0.198, lift-off lift cmd 0.087->0.079 a7 0.539->0.567 | target hold shift (x,y,z) mm [ 1.1  1.3 -0.5], a7<0 frac 0.240->0.234, lift-off lift cmd 0.064->0.058 a7 0.489->0.505 |
+
+```

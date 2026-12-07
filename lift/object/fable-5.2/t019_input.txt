@@ -1,0 +1,60 @@
+OUTPUT of code run 18 of at most 150:
+```
+mean signed activation by time step, all train episodes (reach part of the episode)
+   t  u125   u64    u191   u82    u168   u13    | g(125) g(125,64) g(all6) | open
+    0  +0.058 -0.529 -0.496 -0.993 -0.771 -0.922 | +0.058 -0.236 -0.609 | 0.0417
+    1  +0.005 -0.616 -0.972 -0.992 -0.940 -0.938 | +0.005 -0.305 -0.742 | 0.0426
+    2  -0.510 -0.840 -0.995 -0.976 -0.981 -0.885 | -0.510 -0.675 -0.864 | 0.0457
+    3  -0.752 -0.916 -0.998 -0.980 -0.990 -0.802 | -0.752 -0.834 -0.906 | 0.0505
+    5  -0.938 -0.987 -1.000 -0.997 -0.995 -0.743 | -0.938 -0.963 -0.943 | 0.0635
+    8  -0.996 -0.996 -1.000 -1.000 -0.997 -0.936 | -0.996 -0.996 -0.987 | 0.0738
+   12  -0.999 -0.998 -1.000 -1.000 -0.997 -0.960 | -0.999 -0.999 -0.992 | 0.0774
+   16  -1.000 -0.998 -1.000 -1.000 -0.997 -0.986 | -1.000 -0.999 -0.997 | 0.0781
+   20  -1.000 -0.999 -1.000 -1.000 -0.997 -0.992 | -1.000 -1.000 -0.998 | 0.0784
+   30  -1.000 -1.000 -1.000 -1.000 -0.995 -0.992 | -1.000 -1.000 -0.998 | 0.0790
+   40  -1.000 -0.999 -1.000 -1.000 -0.993 -0.992 | -1.000 -1.000 -0.997 | 0.0793
+   50  -1.000 -0.999 -1.000 -1.000 -0.990 -0.988 | -1.000 -0.999 -0.996 | 0.0796
+   60  -1.000 -0.997 -0.999 -0.999 -0.983 -0.986 | -1.000 -0.999 -0.994 | 0.0797
+   70  -1.000 -0.991 -0.994 -0.992 -0.963 -0.977 | -1.000 -0.995 -0.986 | 0.0798
+   74  -0.995 -0.978 -0.975 -0.981 -0.948 -0.974 | -0.995 -0.986 -0.975 | 0.0796
+   76  -0.982 -0.957 -0.962 -0.970 -0.937 -0.972 | -0.982 -0.969 -0.963 | 0.0794
+   78  -0.975 -0.942 -0.931 -0.956 -0.922 -0.968 | -0.975 -0.959 -0.949 | 0.0791
+
+gate units [125]
+  train  reach(t>=15): mean -0.969, 99th pct +0.420, max +1.000 | reach(t<15) mean -0.799 | carry: mean +0.992, 1st pct +0.936, 5th pct +0.973, min -0.922 | on-table-after-contact mean +0.160
+  target reach(t>=15): mean -0.990, 99th pct -0.903, max +0.899 | reach(t<15) mean -0.795 | carry: mean +0.935, 1st pct +0.458, 5th pct +0.715, min -0.303 | on-table-after-contact mean -0.150
+
+gate units [125, 64]
+  train  reach(t>=15): mean -0.954, 99th pct +0.559, max +0.999 | reach(t<15) mean -0.860 | carry: mean +0.979, 1st pct +0.864, 5th pct +0.937, min -0.925 | on-table-after-contact mean +0.139
+  target reach(t>=15): mean -0.977, 99th pct -0.619, max +0.927 | reach(t<15) mean -0.855 | carry: mean +0.891, 1st pct +0.368, 5th pct +0.596, min -0.264 | on-table-after-contact mean -0.159
+
+gate units [125, 64, 191, 82]
+  train  reach(t>=15): mean -0.947, 99th pct +0.550, max +0.999 | reach(t<15) mean -0.920 | carry: mean +0.955, 1st pct +0.668, 5th pct +0.812, min -0.632 | on-table-after-contact mean +0.181
+  target reach(t>=15): mean -0.973, 99th pct -0.525, max +0.830 | reach(t<15) mean -0.918 | carry: mean +0.836, 1st pct +0.206, 5th pct +0.468, min -0.207 | on-table-after-contact mean -0.139
+
+gate units [125, 64, 191, 82, 168, 13]
+  train  reach(t>=15): mean -0.950, 99th pct +0.169, max +0.927 | reach(t<15) mean -0.926 | carry: mean +0.912, 1st pct +0.573, 5th pct +0.711, min -0.523 | on-table-after-contact mean +0.176
+  target reach(t>=15): mean -0.969, 99th pct -0.513, max +0.301 | reach(t<15) mean -0.920 | carry: mean +0.813, 1st pct +0.345, 5th pct +0.499, min -0.004 | on-table-after-contact mean -0.156
+
+per target episode, carry phase: mean gate (1+g)/2 for unit sets
+  ep  0 n=402  [125] 0.973  [125,64] 0.941  [4 units] 0.943  [6 units] 0.940   opening 0.0691  cube_z 0.8486
+  ep  1 n=383  [125] 0.917  [125,64] 0.871  [4 units] 0.837  [6 units] 0.807   opening 0.0494  cube_z 0.8402
+  ep  3 n=361  [125] 0.902  [125,64] 0.901  [4 units] 0.827  [6 units] 0.843   opening 0.0644  cube_z 0.8419
+  ep  4 n=412  [125] 0.972  [125,64] 0.928  [4 units] 0.870  [6 units] 0.845   opening 0.0567  cube_z 0.8494
+  ep  5 n=320  [125] 0.970  [125,64] 0.959  [4 units] 0.939  [6 units] 0.919   opening 0.0499  cube_z 0.8528
+  ep  6 n=354  [125] 0.960  [125,64] 0.942  [4 units] 0.931  [6 units] 0.919   opening 0.0523  cube_z 0.8486
+  ep  7 n=403  [125] 0.999  [125,64] 0.992  [4 units] 0.989  [6 units] 0.964   opening 0.0500  cube_z 0.8648
+  ep  8 n=400  [125] 0.974  [125,64] 0.950  [4 units] 0.937  [6 units] 0.934   opening 0.0700  cube_z 0.8493
+  ep  9 n=406  [125] 0.947  [125,64] 0.929  [4 units] 0.909  [6 units] 0.887   opening 0.0500  cube_z 0.8474
+  ep 10 n=393  [125] 0.922  [125,64] 0.896  [4 units] 0.746  [6 units] 0.767   opening 0.0693  cube_z 0.8393
+  ep 11 n=394  [125] 1.000  [125,64] 0.996  [4 units] 0.992  [6 units] 0.949   opening 0.0502  cube_z 0.8553
+  ep 12 n=402  [125] 0.991  [125,64] 0.983  [4 units] 0.953  [6 units] 0.937   opening 0.0488  cube_z 0.8595
+  ep 13 n=402  [125] 0.986  [125,64] 0.979  [4 units] 0.973  [6 units] 0.967   opening 0.0500  cube_z 0.8584
+  ep 14 n=408  [125] 0.992  [125,64] 0.972  [4 units] 0.889  [6 units] 0.876   opening 0.0508  cube_z 0.8550
+  ep 15 n=406  [125] 0.952  [125,64] 0.913  [4 units] 0.896  [6 units] 0.877   opening 0.0573  cube_z 0.8425
+  ep 16 n=279  [125] 0.978  [125,64] 0.935  [4 units] 0.949  [6 units] 0.948   opening 0.0608  cube_z 0.8510
+  ep 17 n=396  [125] 0.984  [125,64] 0.957  [4 units] 0.964  [6 units] 0.964   opening 0.0504  cube_z 0.8590
+  ep 18 n=214  [125] 0.981  [125,64] 0.972  [4 units] 0.958  [6 units] 0.959   opening 0.0575  cube_z 0.8552
+  ep 19 n=401  [125] 0.983  [125,64] 0.957  [4 units] 0.962  [6 units] 0.952   opening 0.0584  cube_z 0.8517
+
+```

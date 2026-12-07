@@ -1,0 +1,6 @@
+OUTPUT of code run 35 of at most 150:
+```
+post-release n 6450 frac fingers<0.06: 0.12 | arm |da| (closed-finger states) 0.260 | hand dp diff mm (closed) mean [7.48 6.14 7.91] | |dp diff| mm [10.5   8.13 11.95]
+early n 2700 frac fingers<0.06: 0.08 | arm |da| (closed-finger states) 0.112 | hand dp diff mm (closed) mean [0.74 1.32 0.11] | |dp diff| mm [1.17 9.7  0.48]
+
+```

@@ -1,0 +1,23 @@
+OUTPUT of code run 14 of at most 150:
+```
+door_pos           W0 column norms [1.74 1.65 1.43]
+handle_pos         W0 column norms [1.77 1.75 1.63]
+hinge_qpos         W0 column norms [1.7]
+door_to_eef_pos    W0 column norms [1.6  1.53 1.49]
+handle_to_eef_pos  W0 column norms [1.78 1.51 1.5 ]
+handle_qpos        W0 column norms [1.65]
+joint_pos          W0 column norms [1.56 1.5  1.42 1.66 1.78 1.62 1.88]
+joint_pos_cos      W0 column norms [1.63 1.51 1.66 1.61 1.83 1.56 1.88]
+joint_pos_sin      W0 column norms [1.64 1.45 1.47 1.58 1.68 1.56 1.82]
+joint_vel          W0 column norms [1.87 1.78 1.77 1.77 2.08 2.01 2.04]
+joint_acc          W0 column norms [2.08 1.98 1.93 1.95 2.01 1.93 2.05]
+eef_pos            W0 column norms [1.61 1.51 1.46]
+eef_quat           W0 column norms [1.66 1.56 1.64 1.58]
+eef_quat_site      W0 column norms [1.59 1.62 1.71 1.52]
+gripper_qpos       W0 column norms [1.56 1.98]
+gripper_qvel       W0 column norms [1.93 2.04]
+pre-activation L2 sensitivity to 1 cm: handle_pos [0.5  0.41 0.33]  h2e [1.   0.28 0.82]  door_pos [  2.66   0.55 141.61]  door_to_eef [0.48 0.29 0.27]  eef_pos [0.48 0.24 0.27]
+edited tensors: ['b0']
+max |b0 change| 0.23747715896306318  mean 0.058797440182536034
+
+```

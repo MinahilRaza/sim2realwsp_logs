@@ -1,0 +1,39 @@
+OUTPUT of code run 9 of at most 150:
+```
+pooled K eig [-91.06 +0.j   -64.95 +0.j   -46.3 +13.42j -46.3 -13.42j  -4.21 +0.j   -19.07 +0.j   -26.26 +0.j  ]
+cond V 5.977101692976633
+modal 13 0.84 s= [0.143 0.2   0.27  0.27  0.84  0.682 0.495]
+modal 13 0.5 s= [0.143 0.2   0.27  0.27  0.5   0.5   0.495]
+modal 13 0.35 s= [0.143 0.2   0.27  0.27  0.35  0.35  0.35 ]
+modal 20 0.5 s= [0.22  0.308 0.415 0.415 0.5   0.5   0.5  ]
+uniform .15 
+   rho (med,p90,max) {'tr approach': (np.float64(1.0), np.float64(1.0), np.float64(1.001)), 'tr near': (np.float64(0.992), np.float64(0.995), np.float64(0.997)), 'tr lifted': (np.float64(0.993), np.float64(0.995), np.float64(0.998)), 'te approach': (np.float64(0.999), np.float64(1.0), np.float64(1.001)), 'te near': (np.float64(0.994), np.float64(0.997), np.float64(0.999)), 'te lifted': (np.float64(0.996), np.float64(0.999), np.float64(1.004))}
+   offset [x,y,z mm, |dq|] at 30-50,70-85,85-95: [[-3.68, -0.07, -3.94, 0.02], [26.73, -0.82, -32.51, 0.17], [3.1, -0.47, 2.54, 0.03]]
+uniform .25 
+   rho (med,p90,max) {'tr approach': (np.float64(1.0), np.float64(1.001), np.float64(1.001)), 'tr near': (np.float64(0.986), np.float64(0.993), np.float64(1.028)), 'tr lifted': (np.float64(0.987), np.float64(0.992), np.float64(0.996)), 'te approach': (np.float64(0.998), np.float64(1.0), np.float64(1.001)), 'te near': (np.float64(0.99), np.float64(0.995), np.float64(0.998)), 'te lifted': (np.float64(0.993), np.float64(0.998), np.float64(1.007))}
+   offset [x,y,z mm, |dq|] at 30-50,70-85,85-95: [[-3.75, -0.07, -4.01, 0.02], [26.32, -0.8, -31.95, 0.17], [2.85, -0.47, 2.51, 0.03]]
+modal k*=13 slow=0.84 
+   rho (med,p90,max) {'tr approach': (np.float64(1.007), np.float64(1.041), np.float64(1.103)), 'tr near': (np.float64(1.024), np.float64(1.086), np.float64(1.093)), 'tr lifted': (np.float64(1.004), np.float64(1.108), np.float64(1.165)), 'te approach': (np.float64(0.996), np.float64(1.0), np.float64(1.081)), 'te near': (np.float64(0.974), np.float64(0.994), np.float64(1.133)), 'te lifted': (np.float64(0.989), np.float64(1.015), np.float64(1.034))}
+   offset [x,y,z mm, |dq|] at 30-50,70-85,85-95: [[-0.37, -0.24, -0.75, 0.02], [37.46, -0.86, -39.59, 0.23], [2.93, -4.08, -14.76, 0.08]]
+modal k*=13 slow=0.5 
+   rho (med,p90,max) {'tr approach': (np.float64(0.999), np.float64(1.008), np.float64(1.022)), 'tr near': (np.float64(0.98), np.float64(0.999), np.float64(1.044)), 'tr lifted': (np.float64(0.984), np.float64(1.034), np.float64(1.097)), 'te approach': (np.float64(0.997), np.float64(1.0), np.float64(1.002)), 'te near': (np.float64(0.98), np.float64(0.994), np.float64(1.024)), 'te lifted': (np.float64(0.987), np.float64(0.998), np.float64(1.012))}
+   offset [x,y,z mm, |dq|] at 30-50,70-85,85-95: [[-1.78, -0.1, -2.07, 0.02], [35.74, -1.0, -41.35, 0.23], [6.63, -2.48, -4.93, 0.05]]
+modal k*=13 slow=0.35 
+   rho (med,p90,max) {'tr approach': (np.float64(0.999), np.float64(1.001), np.float64(1.002)), 'tr near': (np.float64(0.981), np.float64(0.99), np.float64(0.996)), 'tr lifted': (np.float64(0.984), np.float64(1.0), np.float64(1.018)), 'te approach': (np.float64(0.998), np.float64(1.0), np.float64(1.001)), 'te near': (np.float64(0.986), np.float64(0.993), np.float64(0.997)), 'te lifted': (np.float64(0.989), np.float64(0.997), np.float64(1.006))}
+   offset [x,y,z mm, |dq|] at 30-50,70-85,85-95: [[-2.15, 0.03, -2.39, 0.02], [35.26, -0.92, -41.79, 0.23], [7.35, -1.55, -2.58, 0.04]]
+modal k*=20 slow=0.5 
+   rho (med,p90,max) {'tr approach': (np.float64(1.001), np.float64(1.025), np.float64(1.045)), 'tr near': (np.float64(1.019), np.float64(1.062), np.float64(1.09)), 'tr lifted': (np.float64(1.042), np.float64(1.091), np.float64(1.114)), 'te approach': (np.float64(0.997), np.float64(1.0), np.float64(1.002)), 'te near': (np.float64(0.981), np.float64(0.993), np.float64(1.053)), 'te lifted': (np.float64(0.99), np.float64(1.009), np.float64(1.044))}
+   offset [x,y,z mm, |dq|] at 30-50,70-85,85-95: [[-2.21, 0.05, -2.44, 0.02], [35.19, -0.9, -41.86, 0.23], [7.4, -1.38, -1.58, 0.04]]
+[[ 0.29 -0.02 -0.02  0.02 -0.04  0.    0.04]
+ [-0.07  0.47  0.01  0.03 -0.    0.02  0.01]
+ [-0.13  0.06  0.13 -0.06 -0.03 -0.04 -0.01]
+ [-0.01  0.09 -0.    0.42 -0.05 -0.06  0.01]
+ [ 0.02 -0.01  0.14  0.01  0.4  -0.02 -0.11]
+ [-0.04  0.15 -0.   -0.13 -0.01  0.41  0.11]
+ [ 0.12 -0.06 -0.02  0.04 -0.08  0.02  0.26]]
+predictor only tau 0.1 {'approach': (np.float64(1.384), np.float64(1.458)), 'near': (np.float64(1.443), np.float64(1.521)), 'lifted': (np.float64(1.383), np.float64(1.478))}
+predictor only tau 0.2 {'approach': (np.float64(1.494), np.float64(1.587)), 'near': (np.float64(1.558), np.float64(1.648)), 'lifted': (np.float64(1.475), np.float64(1.582))}
+uniform .15 + pred 0.1 {'approach': (np.float64(1.0), np.float64(1.0)), 'near': (np.float64(0.992), np.float64(0.995)), 'lifted': (np.float64(0.993), np.float64(0.996))}
+modal 13/.5 + pred 0.1 {'approach': (np.float64(1.0), np.float64(1.052)), 'near': (np.float64(0.992), np.float64(1.028)), 'lifted': (np.float64(1.026), np.float64(1.057))}
+
+```

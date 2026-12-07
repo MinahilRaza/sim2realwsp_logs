@@ -1,0 +1,12 @@
+OUTPUT of code run 38 of at most 150:
+```
+edited: ['W0', 'W1', 'W2', 'b0', 'b1', 'b2'] | shapes ok True | finite True | reproduces checked outputs: max diff 1.78e-15
+copied to /work/best_4: ['W0.npy', 'W1.npy', 'W2.npy', 'b0.npy', 'b1.npy', 'b2.npy']
+not a pure rescale of any tensor: ratio spread (std of edited/original over nonzero entries): {'W0': 0.1634885462760078, 'b0': 0.17893197229154242, 'W1': 8.633209401433458, 'b1': 74.39502797614375, 'W2': 60.75653077027824, 'b2': 2.9538106511715196}
+initial states: joint-1 raw original median 2.33 (10-90% 2.07..2.59) -> edited output median 0.90 (10-90% 0.75..1.09)
+initial states: mean |change| of executed action per output: [0.038 0.112 0.03  0.043 0.121 0.024 0.038 0.028 0.013 0.    0.065 0.098 0.026 0.025 0.004 0.016]
+initial states: gripper commands original vs edited (mean): robot0 -0.14 -> -0.14, robot1 -0.99 -> -0.97 ; sign agreement 0.97 / 1.00
+training reach states (steps 6-21): joint-1 speed median 0.159, edited command median 0.62 (10-90% 0.39..0.90) ; command that holds the training cruise speed under target dynamics: 0.57
+notes updated
+
+```

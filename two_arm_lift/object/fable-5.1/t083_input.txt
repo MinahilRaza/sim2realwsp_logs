@@ -1,0 +1,69 @@
+OUTPUT of code run 82 of at most 150:
+```
+['d_full', 'd_hold', 'd_plat', 'd_tg', 'da', 'da2', 'da_hold', 'dd', 'defaultdict', 'degeom', 'delta', 'df', 'df_', 'dh', 'dh_T', 'dq', 'dq_f', 'dq_for_shift', 'dqtr', 'drop_edit', 'dt', 'du', 'dv', 'dz', 'dz0', 'dz1', 'dzp0', 'e', 'e2', 'edited', 'edited_weights', 'eef_of', 'eef_pos', 'eef_speed', 'eefc', 'eefz_hook', 'eff', 'ep', 'ep2', 'ep_idx', 'eps', 'err', 'err_q', 'err_v', 'errs', 'errs1', 'es', 'est0', 'est1', 'eval_edit', 'evaluate', 'evaluate_hook', 'expm', 'f', 'f1', 'f2', 'fd', 'finger_positions', 'first', 'first_cross', 'fix_sign', 'fk', 'fk_T', 'fk_flange', 'frac', 'fractr', 'frame_motion', 'frame_res', 'g', 'g_traj', 'ga', 'gact', 'gain_at', 'gate', 'gate_cond', 'gate_val', 'gate_weights', 'gc', 'geom', 'glob', 'gon', 'gon2', 'gon_e', 'gon_e2', 'gq', 'gr', 'grasping', 'groups', 'grp', 'gs', 'gu', 'gv', 'h', 'h0', 'h0c', 'h0e', 'h1', 'h1_app', 'h1_hold', 'h1c', 'h1e', 'h1i', 'h1l', 'h1n', 'h1s', 'h1t', 'h1tr', 'h1tr_n', 'hand_axes', 'handle_frame', 'hi', 'hold', 'hold_q', 'holding', 'hop_travel', 'i', 'i0', 'i1', 'i_', 'ids', 'idx', 'idx0', 'ig', 'infl0', 'infl1', 'intended', 'intended_batch', 'intended_motion', 'io', 'j', 'jac', 'joint_fiction', 'json', 'k', 'kd', 'key', 'lab', 'label', 'labels', 'lim_hi', 'lim_lo', 'line', 'lo', 'load', 'load_original', 'low', 'm', 'm0', 'm0_', 'm1', 'm1_', 'm_ap', 'm_app', 'm_gr', 'm_ho', 'm_hold', 'ma', 'mabs', 'make_obs', 'mask', 'mean', 'mind', 'minimize', 'model', 'mot', 'motf', 'motion_change', 'mu', 'mv', 'n', 'n1', 'n2', 'n_', 'n_app', 'n_hold', 'name', 'names', 'net_stall', 'nm', 'normalize', 'np', 'o', 'o0', 'o2', 'o_d', 'o_s', 'o_test', 'o_tg', 'o_tg_mod', 'o_tr', 'ob', 'ob_still', 'on', 'on2', 'one_step', 'onm', 'order', 'order0', 'order1', 'order2', 'os', 'out', 'out2', 'out_n', 'out_t', 'out_tr_n', 'out_tr_o', 'outl', 'outn', 'outo', 'outs', 'outs_', 'p', 'pa', 'pd', 'per', 'per_joint_motion', 'pert', 'pf', 'ph', 'pinv_dir', 'pn', 'policy_act', 'policy_forward', 'pos', 'pos1', 'pre', 'pre0', 'pre1', 'pre1_new', 'pre_out', 'preds', 'prev0', 'pz', 'q', 'q0', 'q1', 'q2', 'q_des', 'q_f', 'q_shift_hook', 'q_tg', 'q_tr', 'qn', 'qp', 'qs', 'qtr', 'quat_to_R', 'r', 'r0', 'r2', 'ramp_hook', 'ramp_weights', 'rel', 'rel_in_handle_frame', 'rel_sens', 'rel_traj', 'relf', 'relw', 'rem', 'replace_acc', 'res', 'res2', 'res_lift', 'res_still', 'resid', 'resid2', 'resp', 'rf', 'rms', 'rng', 'rng_', 'robot', 'row', 'rows', 'rr', 'rs', 'rv', 's', 's1', 's2', 's_app', 's_hold', 'sat', 'sat_frac', 'save_edit', 'sc', 'scaled_rel_W', 'score_rollout', 'sd', 'seeds_tg', 'seeds_tr', 'sel', 'sens_out', 'sens_up', 'sep', 'sep_tg', 'sep_tr', 'series', 'set_up_unit', 'set_vel_unit', 'sgn', 'shift_joint', 'shift_q2', 'shift_weights_affine', 'shutil', 'sl', 'slide', 'son', 'sp', 'spec', 'specs', 'st', 'st_', 'stall', 'stall_point', 'stall_q', 'stall_up', 'stall_xy', 'stalls', 'std', 'step_joint', 'store', 'strad', 'stuck', 'sub', 'succ_eps', 'succ_tr', 'summarize', 'surrogate_rollout', 'sys', 't', 't_', 't_dec', 't_idx', 't_sat', 'tg', 'thr', 'tmax', 'tmin', 'to_frame', 'to_hf', 'top', 'tot', 'tot_h', 'tr', 'tr_', 'tr_succ', 'train_geom_obs', 'ts', 'ts_', 'tt', 'ttg', 'types', 'tz', 'u', 'u0', 'ub', 'units', 'up0', 'up_hold', 'ups', 'v', 'v_', 'var', 'vmag', 'vn', 'vnet', 'vp', 'vs', 'vt', 'which', 'which_s', 'wn', 'x', 'x2', 'x_', 'xh', 'xy_hold', 'yaw', 'yaw0', 'yaw_of_quat', 'yax', 'ycomp', 'yh', 'zax', 'zd', 'zd0', 'zh']
+---- build_float 1150
+def build_float(d0,d1, band=(-0.038,-0.010), vthr=0.006, K=400.0, Kv=200.0, Kp=300.0, G=4.0, lift_thr=0.92):
+    Wn={n:a.copy() for n,a in Wo.items()}
+    for u in [A0,B0,C0,Cp0,A1,B1,C1,Cp1,LU]:
+        Wn['b1'] += Wn['W1'][:,u]*m0[u]; Wn['W1'][:,u]=0.0; Wn['W0'][u,:]=0.0; Wn['b0'][u]=0.0
+    for g in [G0,G1]:
+        Wn['b2'] += Wn['W2'][:,g]*m1[g]; Wn['W2'][:,g]=0.0; Wn['W1'][g,:]=0.0; Wn['b1'][g]=0.0
+    for u,col,sign,thr in [(A0,15,+1,band[0]),(B0,15,-1,band[1]),(A1,18,+1,band[0]),(B1,18,-1,band[1])]:
+        Wn['W0'][u,col]=K*sign*sd[col]; Wn['b0'][u]=K*sign*(mu[col]-thr)
+    for u,cols,Jz,sign,thr in [(C0,slice(40,47),Jz0m,+1,-vthr),(Cp0,slice(40,47),Jz0m,-1,+vthr),(C1,slice(90,97),Jz1m,+1,-vthr),(Cp1,slice(90,97),Jz1m,-1,+vthr)]:
+        Wn['W0'][u,cols]=sign*Kv*Jz*sd[cols]; Wn['b0'][u]=sign*Kv*(Jz@mu[cols]-thr)   # +1 when sign*(zdot-thr)>0
+    Wn['W0'][LU,2]=-Kp*sd[2]; Wn['b0'][LU]=Kp*(lift_thr-mu[2])
+    for g,units in [(G0,[A0,B0,C0,Cp0,LU]),(G1,[A1,B1,C1,Cp1,LU])]:
+        Wn['W1'][g,units]=G; Wn['b1'][g]=-4*G
+    Wn['W2'][0:7,G0]=d0/2; Wn['b2'][0:7]+=d0/2
+    Wn['W2'][8:15,G1]=d1/2; Wn['b2'][8:15]+=d1/2
+    return Wn
+
+---- build 1040
+def build(v=0.040, band=(-0.035,-0.010), vthr=-0.006, K=400.0, Kv=200.0, Kp=300.0, G=3.0, lift_thr=0.90):
+    Wn={n:a.copy() for n,a in Wo.items()}
+    for u in [A0,B0,C0,A1,B1,C1,LU]:
+        Wn['b1'] += Wn['W1'][:,u]*m0[u]; Wn['W1'][:,u]=0.0; Wn['W0'][u,:]=0.0; Wn['b0'][u]=0.0
+    for g in [G0,G1]:
+        Wn['b2'] += Wn['W2'][:,g]*m1[g]; Wn['W2'][:,g]=0.0; Wn['W1'][g,:]=0.0; Wn['b1'][g]=0.0
+    for u,col,sign,thr in [(A0,15,+1,band[0]),(B0,15,-1,band[1]),(A1,18,+1,band[0]),(B1,18,-1,band[1])]:
+        Wn['W0'][u,col]=K*sign*sd[col]; Wn['b0'][u]=K*sign*(mu[col]-thr)
+    for u,cols,Jz in [(C0,slice(40,47),Jz0m),(C1,slice(90,97),Jz1m)]:
+        Wn['W0'][u,cols]=Kv*Jz*sd[cols]; Wn['b0'][u]=Kv*(Jz@mu[cols]-vthr)
+    Wn['W0'][LU,2]=-Kp*sd[2]; Wn['b0'][LU]=Kp*(lift_thr-mu[2])
+    for g,units in [(G0,[A0,B0,C0,LU]),(G1,[A1,B1,C1,LU])]:
+        Wn['W1'][g,units]=G; Wn['b1'][g]=-3*G
+    Dv0=(v/0.05)*D0; Dv1=(v/0.05)*D1
+    Wn['W2'][0:7,G0]=Dv0/2; Wn['b2'][0:7]+=Dv0/2
+    Wn['W2'][8:15,G1]=Dv1/2; Wn['b2'][8:15]+=Dv1/2
+    return Wn
+
+---- build_dir 1008
+def build_dir(Dv0, Dv1, band=(-0.030,-0.010), vthr=-0.006, K=400.0, Kv=200.0, Kp=300.0, G=3.0, lift_thr=0.92):
+    Wn={n:a.copy() for n,a in Wo.items()}
+    for u in [A0,B0,C0,A1,B1,C1,LU]:
+        Wn['b1'] += Wn['W1'][:,u]*m0[u]; Wn['W1'][:,u]=0.0; Wn['W0'][u,:]=0.0; Wn['b0'][u]=0.0
+    for g in [G0,G1]:
+        Wn['b2'] += Wn['W2'][:,g]*m1[g]; Wn['W2'][:,g]=0.0; Wn['W1'][g,:]=0.0; Wn['b1'][g]=0.0
+    for u,col,sign,thr in [(A0,15,+1,band[0]),(B0,15,-1,band[1]),(A1,18,+1,band[0]),(B1,18,-1,band[1])]:
+        Wn['W0'][u,col]=K*sign*sd[col]; Wn['b0'][u]=K*sign*(mu[col]-thr)
+    for u,cols,Jz in [(C0,slice(40,47),Jz0m),(C1,slice(90,97),Jz1m)]:
+        Wn['W0'][u,cols]=Kv*Jz*sd[cols]; Wn['b0'][u]=Kv*(Jz@mu[cols]-vthr)
+    Wn['W0'][LU,2]=-Kp*sd[2]; Wn['b0'][LU]=Kp*(lift_thr-mu[2])
+    for g,units in [(G0,[A0,B0,C0,LU]),(G1,[A1,B1,C1,LU])]:
+        Wn['W1'][g,units]=G; Wn['b1'][g]=-3*G
+    Wn['W2'][0:7,G0]=Dv0/2; Wn['b2'][0:7]+=Dv0/2
+    Wn['W2'][8:15,G1]=Dv1/2; Wn['b2'][8:15]+=Dv1/2
+    return Wn
+
+---- crossing_stats 249
+def crossing_stats(O, eps, h):
+    rows=[]
+    for e in eps:
+        for r in (0,1):
+            R=rel_traj(O,e,r); tt=np.where(R[:,2]<h)[0]
+            if len(tt): rows.append([r, tt[0], R[tt[0],0]*1000, R[tt[0],1]*1000])
+    return np.array(rows)
+
+
+```

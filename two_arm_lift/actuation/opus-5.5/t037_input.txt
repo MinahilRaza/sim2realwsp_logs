@@ -1,0 +1,12 @@
+OUTPUT of code run 36 of at most 150:
+```
+train  robot0 kd=14.14 one-step err mean 0.00027 | multi-step err at t=10 0.0033 t=20 0.0092 t=40 0.0226  (per joint t=20: [0.001 0.002 0.005 0.002 0.017 0.005 0.032])
+train  robot0 kd= 7.07 one-step err mean 0.00088 | multi-step err at t=10 0.0312 t=20 0.0819 t=40 0.1429  (per joint t=20: [0.056 0.115 0.066 0.03  0.074 0.117 0.114])
+train  robot1 kd=14.14 one-step err mean 0.00025 | multi-step err at t=10 0.0043 t=20 0.0087 t=40 0.0205  (per joint t=20: [0.001 0.002 0.005 0.002 0.013 0.009 0.029])
+train  robot1 kd= 7.07 one-step err mean 0.00074 | multi-step err at t=10 0.0351 t=20 0.0772 t=40 0.1094  (per joint t=20: [0.031 0.112 0.077 0.067 0.059 0.055 0.139])
+target robot0 kd=14.14 one-step err mean 0.00088 | multi-step err at t=10 0.0214 t=20 0.0490 t=40 0.0596  (per joint t=20: [0.051 0.094 0.033 0.02  0.006 0.1   0.039])
+target robot0 kd= 7.07 one-step err mean 0.00056 | multi-step err at t=10 0.0086 t=20 0.0291 t=40 0.0762  (per joint t=20: [0.006 0.018 0.024 0.009 0.047 0.007 0.093])
+target robot1 kd=14.14 one-step err mean 0.00031 | multi-step err at t=10 0.0045 t=20 0.0089 t=40 0.0250  (per joint t=20: [0.001 0.002 0.005 0.002 0.014 0.009 0.029])
+target robot1 kd= 7.07 one-step err mean 0.00079 | multi-step err at t=10 0.0350 t=20 0.0758 t=40 0.1085  (per joint t=20: [0.038 0.113 0.07  0.053 0.068 0.049 0.139])
+
+```

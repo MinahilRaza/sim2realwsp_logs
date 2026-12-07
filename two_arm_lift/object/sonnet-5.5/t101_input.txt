@@ -1,0 +1,8 @@
+OUTPUT of code run 100 of at most 150:
+```
+TR r0 n 961 eps 28: a0.0: z -3.9 (frac>0 0.45) a1.0: z +13.0 (frac>0 0.54) a1.2: z +14.7 (frac>0 0.57) a1.5: z +16.6 (frac>0 0.72)
+TR r1 n 50 eps 8: a0.0: z -14.5 (frac>0 0.16) a1.0: z -5.3 (frac>0 0.34) a1.2: z -3.2 (frac>0 0.44) a1.5: z -0.1 (frac>0 0.52)
+TG r0 n 560 eps 3: a0.0: z -31.9 (frac>0 0.00) a1.0: z -24.8 (frac>0 0.03) a1.2: z -20.8 (frac>0 0.14) a1.5: z -14.4 (frac>0 0.24)
+TG 1 n 0
+
+```

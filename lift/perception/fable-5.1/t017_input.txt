@@ -1,0 +1,8 @@
+OUTPUT of code run 16 of at most 150:
+```
+joint2: cmd rms 0.77, step-to-step cmd std 1.51 | joint pos step-to-step std 0.00073 rad, vel rms 0.0476 rad/s, pos std within hold 0.0020
+corr(cmd, next dvel): 0.994  slope rad/s per unit cmd: 0.1187
+train eef step-to-step std (mm): [0.44 0.55 0.51] eef std within hold (mm): [3.7 1.6 3.2]
+target eef step-to-step std (mm): [0.6  0.85 0.87] eef std within hold (mm): [5.  3.  5.8]
+
+```

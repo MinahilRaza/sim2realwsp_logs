@@ -1,0 +1,16 @@
+OUTPUT of code run 75 of at most 150:
+```
+clip_obs 10.0 eps 1e-08
+R^T e_z mean [ 0.3182 -0.1924 -0.9053] std [0.1281 0.1323 0.0906]
+max |x| of affected inputs (pre-clip, raw normalised): [ 4.22  6.98  2.82  1.96  2.43  2.81  3.19  4.4   6.75  2.86  4.95  2.27  4.16  4.28  3.88 17.11  1.36  2.98  2.44  2.48  3.    3.75  2.74  3.01
+ 11.29  2.48]
+TRAIN
+   F2 .037 + F1g delta 0.3: release shift median -1 p10 -2 | >5 early 0.02 | over compartment orig 0.95 new 0.90
+   F2 .037 + F1g delta 0.5: release shift median -1 p10 -2 | >5 early 0.02 | over compartment orig 0.95 new 0.90
+   F2 .037 + F1g delta 0.8: release shift median -1 p10 -2 | >5 early 0.02 | over compartment orig 0.95 new 0.90
+TARGET
+   F2 .037 + F1g delta 0.3: release shift median -1 p10 -4 | >5 early 0.00 | over compartment orig 0.83 new 0.83
+   F2 .037 + F1g delta 0.5: release shift median -1 p10 -4 | >5 early 0.00 | over compartment orig 0.83 new 0.83
+   F2 .037 + F1g delta 0.8: release shift median -1 p10 -4 | >5 early 0.00 | over compartment orig 0.83 new 0.83
+
+```

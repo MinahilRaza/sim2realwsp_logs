@@ -1,0 +1,13 @@
+OUTPUT of code run 29 of at most 150:
+```
+tr n 7333 finger opening pct 10/50/90: [0.029  0.0343 0.0388]
+  fing [0.015,0.025) frac+ 0.0-0.3: n    0 dfing +nan | frac+ 0.3-0.7: n   81 dfing -0.00028 | frac+ 0.7-1.0: n    8 dfing -0.00019
+  fing [0.025,0.033) frac+ 0.0-0.3: n   30 dfing +0.00051 | frac+ 0.3-0.7: n 2693 dfing -0.00014 | frac+ 0.7-1.0: n   50 dfing -0.00029
+  fing [0.033,0.045) frac+ 0.0-0.3: n  466 dfing +0.00006 | frac+ 0.3-0.7: n 3896 dfing -0.00009 | frac+ 0.7-1.0: n  109 dfing -0.00022
+tg n 5725 finger opening pct 10/50/90: [0.0124 0.018  0.03  ]
+  fing [0.000,0.015) frac+ 0.0-0.3: n    0 dfing +nan | frac+ 0.3-0.7: n 1319 dfing -0.00004 | frac+ 0.7-1.0: n    4 dfing -0.00206
+  fing [0.015,0.025) frac+ 0.0-0.3: n    2 dfing +0.00269 | frac+ 0.3-0.7: n 2684 dfing -0.00010 | frac+ 0.7-1.0: n   20 dfing -0.00192
+  fing [0.025,0.033) frac+ 0.0-0.3: n   13 dfing +0.00202 | frac+ 0.3-0.7: n 1385 dfing -0.00016 | frac+ 0.7-1.0: n   25 dfing -0.00198
+  fing [0.033,0.045) frac+ 0.0-0.3: n    8 dfing +0.00055 | frac+ 0.3-0.7: n  259 dfing -0.00020 | frac+ 0.7-1.0: n    6 dfing -0.00194
+
+```

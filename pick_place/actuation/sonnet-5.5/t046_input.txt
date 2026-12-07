@@ -1,0 +1,48 @@
+OUTPUT of code run 42 of at most 150:
+```
+file                 label  
+target_rollouts.npz  success    11
+                     failure     9
+train_rollouts.npz   success    86
+                     failure    14
+== target
+   grasp  n=  1467 frac a7>0: orig 0.941 edit 0.950   mean a7 orig +0.84 edit +0.86
+   lift   n=   467 frac a7>0: orig 0.874 edit 0.919   mean a7 orig +0.75 edit +0.81
+   carry  n=    71 frac a7>0: orig 0.437 edit 0.634   mean a7 orig +0.03 edit +0.26
+   placed n=  2973 frac a7>0: orig 0.310 edit 0.346   mean a7 orig -0.43 edit -0.31
+   10 steps before grasp onset (n=16): frac a7>0 orig 0.806 edit 0.662; mean |m2e| 0.051
+ ep  sus_orig  d_orig  sus_edit  d_edit  grasp_onset  success
+  0         4   0.298       104   0.067          113        1
+  1         4   0.339       137   0.053          242        0
+  2        13   0.176        47   0.094           -1        0
+  3         4   0.294         4   0.294          142        1
+  4         5   0.360       137   0.068          141        1
+  5         6   0.377       113   0.080          120        0
+  6         6   0.229       106   0.055          114        1
+  7        11   0.284        93   0.069          106        1
+  8         4   0.239        87   0.053           84        1
+  9         4   0.234       109   0.037          121        0
+ 10        14   0.195        50   0.123          173        0
+ 11         4   0.311       120   0.087           -1        1
+ 12        12   0.233        76   0.084           98        1
+ 13         4   0.303       124   0.072          140        0
+ 14         5   0.264       102   0.101          175        1
+ 15         8   0.181        55   0.123          209        1
+ 16         4   0.200       141   0.048           -1        0
+ 17         5   0.312       124   0.076          148        1
+ 18         4   0.276       105   0.072           -1        0
+ 19         7   0.205         8   0.204          147        0
+== train
+   grasp  n=  5105 frac a7>0: orig 0.905 edit 0.904   mean a7 orig +0.80 edit +0.80
+   lift   n=  2494 frac a7>0: orig 0.870 edit 0.891   mean a7 orig +0.74 edit +0.78
+   carry  n=   462 frac a7>0: orig 0.383 edit 0.470   mean a7 orig -0.09 edit +0.04
+   placed n= 31858 frac a7>0: orig 0.485 edit 0.488   mean a7 orig -0.05 edit +0.00
+   10 steps before grasp onset (n=93): frac a7>0 orig 0.696 edit 0.508; mean |m2e| 0.061
+      sus_orig  d_orig  sus_edit  d_edit  grasp_onset
+mean     62.57   0.084     71.38   0.059        74.88
+25%      51.75   0.062     56.75   0.052        56.75
+50%      60.00   0.076     66.00   0.057        70.50
+75%      76.25   0.092     86.25   0.063        90.00
+   corr(sus_orig, grasp_onset) 0.381
+
+```

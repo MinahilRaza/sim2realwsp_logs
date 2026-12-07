@@ -1,0 +1,17 @@
+OUTPUT of code run 28 of at most 150:
+```
+raw a7 by time-to-close: {-12: -0.45, -10: -0.39, -8: -0.3, -6: -0.21, -4: -0.09, -2: 0.04, 0: 0.44}
+d a7 / (+10mm g2c_z): mean 0.038   (-10mm): -0.037
+ rel -10 a7 base -0.39, +10mm -0.36, -10mm -0.42
+ rel -6 a7 base -0.21, +10mm -0.17, -10mm -0.25
+ rel -3 a7 base -0.18, +10mm -0.14, -10mm -0.22
+ rel -1 a7 base -0.12, +10mm -0.08, -10mm -0.16
+ablate joint_vel            a7 change: mean 0.084 rms 0.232 ; arm rms 0.478
+ablate joint_acc            a7 change: mean -0.092 rms 0.148 ; arm rms 0.156
+ablate gripper_qpos         a7 change: mean -0.157 rms 0.215 ; arm rms 0.496
+ablate eef_pos              a7 change: mean -0.001 rms 0.105 ; arm rms 0.171
+ablate gripper_to_cube_pos  a7 change: mean -0.113 rms 0.186 ; arm rms 0.270
+ablate cube_pos             a7 change: mean 0.304 rms 0.382 ; arm rms 0.263
+mean eef z drop per step in window (mm): [-2.29 -2.3  -2.3  -2.31 -2.31 -2.31 -2.3  -2.29 -2.26 -2.22 -2.15 -2.11 -2.06]
+
+```

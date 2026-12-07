@@ -1,0 +1,36 @@
+OUTPUT of code run 33 of at most 150:
+```
+TARGET ep 5 (F) tangent [ 0.49 -0.13 -0.86]
+   projection r_j (m/rad)         [ 0.051  0.212  0.188  0.042 -0.048 -0.051 -0.   ]
+   load (action units; capacity 1) [ 0.24  0.09  1.09  0.88 -0.33  0.09 -0.04]
+   command original | edited       [ 0.71  0.75  0.78  0.97 -0.29  0.65 -0.05] | [ 0.94  0.84  0.83  1.   -0.27  0.84 -0.05]
+   tangent speed by joint original [ 3.1 18.5 -7.3  0.1 -0.3 -3.5  0. ] sum 10.6 mm/s
+   tangent speed by joint edited   [ 4.5 20.5 -6.2  0.  -0.4 -4.8  0. ] sum 13.7 mm/s
+   TRAIN ep 5: r_j [ 0.054  0.255  0.138  0.003 -0.025 -0.038  0.   ]  load (action units) [ 0.18  0.13  0.8   0.7  -0.1   0.02  0.06]  command [ 0.83  0.99  0.37  0.97 -0.04  0.63  0.05]
+   tangent speed by joint (train)  [ 5.6 35.6 -9.2  0.1 -0.2 -3.8 -0. ] sum 28.1 mm/s
+TARGET ep 14 (F) tangent [ 0.48 -0.12 -0.87]
+   projection r_j (m/rad)         [ 0.058  0.213  0.207  0.036 -0.051 -0.051 -0.   ]
+   load (action units; capacity 1) [ 0.24  0.1   1.11  0.88 -0.32  0.09 -0.03]
+   command original | edited       [ 0.7   0.76  0.81  0.97 -0.27  0.63 -0.04] | [ 0.93  0.85  0.85  0.99 -0.25  0.82 -0.05]
+   tangent speed by joint original [ 3.4 18.6 -7.7  0.  -0.3 -3.5  0. ] sum 10.6 mm/s
+   tangent speed by joint edited   [ 5.1 20.7 -6.7 -0.  -0.4 -4.7  0. ] sum 13.8 mm/s
+   TRAIN ep 14: r_j [ 0.062  0.251  0.16  -0.002 -0.029 -0.042  0.   ]  load (action units) [ 0.2   0.16  0.96  0.65 -0.11 -0.08  0.08]  command [ 0.81  1.    0.57  0.85 -0.06  0.58  0.06]
+   tangent speed by joint (train)  [ 6.1 33.4 -9.8  0.1 -0.3 -4.4 -0. ] sum 25.1 mm/s
+TARGET ep 12 (F) tangent [ 0.5  -0.1  -0.86]
+   projection r_j (m/rad)         [ 0.073  0.224  0.184  0.02  -0.039 -0.043  0.   ]
+   load (action units; capacity 1) [ 0.2   0.22  1.05  0.78 -0.21 -0.08  0.05]
+   command original | edited       [ 0.72  0.97  0.75  0.92 -0.16  0.58  0.05] | [ 0.93  1.    0.84  0.97 -0.15  0.72  0.05]
+   tangent speed by joint original [ 4.8 21.4 -7.   0.4 -0.2 -3.6 -0. ] sum 15.7 mm/s
+   tangent speed by joint edited   [ 6.7 22.2 -4.9  0.3 -0.4 -4.4 -0. ] sum 19.6 mm/s
+   TRAIN ep 12: r_j [ 0.066  0.266  0.156 -0.019 -0.027 -0.045  0.   ]  load (action units) [ 0.18  0.14  0.8   0.72 -0.08 -0.01  0.09]  command [ 0.78  0.99  0.42  0.97 -0.02  0.64  0.08]
+   tangent speed by joint (train)  [ 6.4 36.3 -9.4 -0.7 -0.2 -4.7 -0. ] sum 27.7 mm/s
+TARGET ep 6 (S) tangent [ 0.46 -0.08 -0.88]
+   projection r_j (m/rad)         [ 0.068  0.253  0.166 -0.012 -0.036 -0.056 -0.   ]
+   load (action units; capacity 1) [ 0.21  0.28  1.05  0.75 -0.2  -0.19  0.09]
+   command original | edited       [ 0.71  0.97  0.75  0.89 -0.15  0.44  0.09] | [ 0.88  1.    0.84  0.96 -0.14  0.53  0.1 ]
+   tangent speed by joint original [ 4.3 22.4 -6.3 -0.2 -0.3 -4.5 -0. ] sum 15.4 mm/s
+   tangent speed by joint edited   [ 5.8 23.1 -4.7 -0.3 -0.3 -5.1 -0. ] sum 18.5 mm/s
+   TRAIN ep 6: r_j [ 0.077  0.263  0.151 -0.012 -0.027 -0.043  0.   ]  load (action units) [ 0.19  0.21  0.89  0.53 -0.07 -0.14  0.16]  command [ 0.78  0.99  0.53  0.76 -0.04  0.52  0.15]
+   tangent speed by joint (train)  [ 7.2 32.9 -8.7 -0.3 -0.2 -4.6 -0. ] sum 26.4 mm/s
+
+```

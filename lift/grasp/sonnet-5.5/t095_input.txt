@@ -1,0 +1,18 @@
+OUTPUT of code run 93 of at most 150:
+```
+TRAIN n 100
+  |yawrel| in [0,15) n= 40 success=0.95
+  |yawrel| in [15,30) n= 27 success=1.00
+  |yawrel| in [30,38) n= 20 success=0.85
+  |yawrel| in [38,46) n= 13 success=0.69
+TARGET n 20
+  |yawrel| in [0,15) n=  8 success=1.00
+  |yawrel| in [15,30) n=  4 success=0.75
+  |yawrel| in [30,38) n=  3 success=0.67
+  |yawrel| in [38,46) n=  5 success=0.80
+target failures (e, t, yawrel): [(6, 88, np.float64(-21.0)), (15, 83, np.float64(35.5)), (16, 81, np.float64(-40.2))]
+train failures (e, t, yawrel): [(8, 87, np.float64(44.7)), (22, 88, np.float64(35.8)), (37, 86, np.float64(43.9)), (38, 91, np.float64(41.7)), (57, 73, np.float64(-13.1)), (65, 77, np.float64(-8.6)), (84, 96, np.float64(-42.9)), (86, 85, np.float64(-34.3)), (89, 80, np.float64(36.3))]
+corr(mean a6 in 20 steps before close, yawrel) train: -0.181568708856006  slope a6 per deg: -0.00016771738148981617
+joint7 total rotation during descent vs yawrel: corr -0.11661429707737883
+
+```

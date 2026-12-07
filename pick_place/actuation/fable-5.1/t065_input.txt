@@ -1,0 +1,7 @@
+OUTPUT of code run 64 of at most 150:
+```
+mean d a_j / d x_vel_j (normalised) on approach states (negative = damping): [-0.393  0.451 -0.15   0.046 -0.284  0.064  0.165]
+fraction negative: [0.99 0.07 0.83 0.43 0.93 0.39 0.35]
+edited: ['W0']  check scale: 1.389
+
+```

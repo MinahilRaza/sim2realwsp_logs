@@ -1,0 +1,17 @@
+OUTPUT of code run 27 of at most 150:
+```
+reference: intended raw action vs its own slow comp: arm 0.138 a7 0.111
+ config                      arm|d slow|  a7|d slow|  a7 sign dis  arm sign agree
+ orig                        0.300       0.442       0.231        0.834
+ v,a x1.4                    0.310       0.342       0.139        0.832
+ v x1.4 only                 0.304       0.350       0.143        0.836
+ v,a x1.4 + avgv             0.309       0.347       0.142        0.833
+ avgv                        0.297       0.431       0.233        0.835
+ avgv acc x0.5               0.296       0.433       0.229        0.833
+ avgv acc x0.3               0.295       0.437       0.227        0.833
+ v x1.4, acc x0.5            0.299       0.368       0.156        0.836
+ v,a x1.4, arm out x0.7      0.295       0.342       0.139        0.832
+ v,a x1.4, arm out x0.5      0.300       0.342       0.139        0.832
+ orig, arm out x0.5          0.300       0.442       0.231        0.834
+
+```

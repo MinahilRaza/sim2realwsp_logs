@@ -1,0 +1,33 @@
+OUTPUT of code run 8 of at most 150:
+```
+              n    t  bar_mean  ...  z_mean   z_std  grasp10
+env    rob                      ...                         
+target 0     20  0.0   -0.0025  ...  0.0777  0.0105      0.0
+       1     20  0.0   -0.0014  ...  0.0829  0.0100      0.0
+train  0    100  0.0   -0.0051  ...  0.0806  0.0098      0.0
+       1    100  0.0   -0.0023  ...  0.0822  0.0119      0.0
+
+[4 rows x 9 columns]
+        env   s  rob  t    bar  across      z  grasp_within10   succ
+200  target   0    0  0  0.045  -0.039  0.080           False   True
+202  target   1    0  0  0.092  -0.053  0.064           False   True
+204  target   2    0  0  0.006  -0.080  0.082           False   True
+206  target   3    0  0 -0.091  -0.105  0.078           False   True
+208  target   4    0  0  0.085  -0.116  0.066           False   True
+210  target   5    0  0 -0.143  -0.099  0.073           False  False
+212  target   6    0  0  0.056  -0.043  0.083           False   True
+214  target   7    0  0 -0.054  -0.031  0.072           False  False
+216  target   8    0  0 -0.005  -0.046  0.060           False   True
+218  target   9    0  0 -0.057  -0.062  0.081           False   True
+220  target  10    0  0 -0.024  -0.097  0.093           False   True
+222  target  11    0  0 -0.018  -0.031  0.087           False  False
+224  target  12    0  0  0.081  -0.088  0.085           False  False
+226  target  13    0  0 -0.082  -0.091  0.071           False   True
+228  target  28    0  0  0.083  -0.069  0.075           False  False
+230  target  30    0  0  0.113  -0.096  0.080           False  False
+232  target  33    0  0 -0.050  -0.076  0.059           False  False
+234  target  36    0  0 -0.003  -0.058  0.087           False  False
+236  target  37    0  0 -0.018  -0.082  0.081           False  False
+238  target  43    0  0 -0.065  -0.107  0.098           False  False
+
+```

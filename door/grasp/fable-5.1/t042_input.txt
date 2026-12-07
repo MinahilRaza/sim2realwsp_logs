@@ -1,0 +1,53 @@
+OUTPUT of code run 41 of at most 150:
+```
+file                 label  
+target_rollouts.npz  success    17
+                     failure     3
+train_rollouts.npz   success    94
+                     failure     6
+Name: count, dtype: int64
+train success 0.94 target success 0.85
+train return 346.5288385073954 target return 315.3568320226473
+matched returns (train vs target) for first 20:
+[[358.1 347.    1.    1. ]
+ [341.1 192.    1.    0. ]
+ [369.  373.5   1.    1. ]
+ [364.9 363.1   1.    1. ]
+ [376.6 372.6   1.    1. ]
+ [378.2  85.7   1.    0. ]
+ [377.9 367.8   1.    1. ]
+ [377.4 321.8   1.    1. ]
+ [372.2 366.1   1.    1. ]
+ [ 79.1  99.3   0.    1. ]
+ [363.4 362.    1.    1. ]
+ [120.7 375.6   0.    1. ]
+ [374.  371.    1.    1. ]
+ [372.4 375.4   1.    1. ]
+ [371.1 127.    1.    0. ]
+ [376.  375.    1.    1. ]
+ [363.4 353.7   1.    1. ]
+ [350.5 348.1   1.    1. ]
+ [373.5 370.1   1.    1. ]
+ [367.1 360.3   1.    1. ]]
+0 first diverge t= 4 fields [('gripper_qvel', np.int64(63), np.float32(0.00032)), ('gripper_qvel', np.int64(62), np.float32(0.00019)), ('joint_acc', np.int64(44), np.float32(0.00018)), ('joint_acc', np.int64(48), np.float32(6e-05)), ('gripper_qpos', np.int64(61), np.float32(5e-05))]
+1 first diverge t= 4 fields [('gripper_qvel', np.int64(63), np.float32(0.00033)), ('joint_acc', np.int64(44), np.float32(0.00019)), ('gripper_qvel', np.int64(62), np.float32(0.00018)), ('joint_acc', np.int64(48), np.float32(7e-05)), ('joint_acc', np.int64(46), np.float32(6e-05))]
+2 first diverge t= 2 fields [('joint_acc', np.int64(44), np.float32(0.00146)), ('gripper_qvel', np.int64(62), np.float32(0.00074)), ('gripper_qvel', np.int64(63), np.float32(0.00054)), ('joint_acc', np.int64(48), np.float32(0.00053)), ('joint_acc', np.int64(42), np.float32(0.00036))]
+3 first diverge t= 2 fields [('joint_acc', np.int64(44), np.float32(0.00137)), ('gripper_qvel', np.int64(62), np.float32(0.00074)), ('gripper_qvel', np.int64(63), np.float32(0.00055)), ('joint_acc', np.int64(42), np.float32(0.00033)), ('joint_acc', np.int64(48), np.float32(0.0003))]
+4 first diverge t= 4 fields [('gripper_qvel', np.int64(63), np.float32(0.00031)), ('gripper_qvel', np.int64(62), np.float32(0.00019)), ('joint_acc', np.int64(44), np.float32(0.00016)), ('joint_acc', np.int64(48), np.float32(6e-05)), ('gripper_qpos', np.int64(61), np.float32(5e-05))]
+5 first diverge t= 5 fields [('handle_qpos', np.int64(13), np.float32(0.0)), ('joint_acc', np.int64(45), np.float32(0.0)), ('joint_acc', np.int64(46), np.float32(0.0)), ('handle_to_eef_pos', np.int64(12), np.float32(0.0)), ('joint_acc', np.int64(47), np.float32(0.0))]
+6 first diverge t= 4 fields [('gripper_qvel', np.int64(63), np.float32(0.00033)), ('joint_acc', np.int64(44), np.float32(0.00019)), ('gripper_qvel', np.int64(62), np.float32(0.00018)), ('joint_acc', np.int64(48), np.float32(7e-05)), ('joint_acc', np.int64(46), np.float32(5e-05))]
+7 first diverge t= 5 fields [('handle_qpos', np.int64(13), np.float32(0.0)), ('handle_to_eef_pos', np.int64(12), np.float32(0.0)), ('joint_acc', np.int64(46), np.float32(0.0)), ('joint_acc', np.int64(45), np.float32(0.0)), ('handle_pos', np.int64(5), np.float32(0.0))]
+8 first diverge t= 4 fields [('gripper_qvel', np.int64(63), np.float32(0.00032)), ('joint_acc', np.int64(44), np.float32(0.00019)), ('gripper_qvel', np.int64(62), np.float32(0.00018)), ('joint_acc', np.int64(48), np.float32(7e-05)), ('gripper_qpos', np.int64(61), np.float32(5e-05))]
+9 first diverge t= 2 fields [('joint_acc', np.int64(44), np.float32(0.00146)), ('gripper_qvel', np.int64(62), np.float32(0.00074)), ('gripper_qvel', np.int64(63), np.float32(0.00054)), ('joint_acc', np.int64(42), np.float32(0.00037)), ('joint_acc', np.int64(48), np.float32(0.00032))]
+10 first diverge t= 4 fields [('gripper_qvel', np.int64(63), np.float32(0.00032)), ('gripper_qvel', np.int64(62), np.float32(0.00018)), ('joint_acc', np.int64(44), np.float32(0.00018)), ('joint_acc', np.int64(48), np.float32(6e-05)), ('joint_acc', np.int64(46), np.float32(5e-05))]
+11 first diverge t= 5 fields [('handle_qpos', np.int64(13), np.float32(0.0)), ('handle_to_eef_pos', np.int64(12), np.float32(0.0)), ('handle_pos', np.int64(5), np.float32(0.0)), ('joint_acc', np.int64(46), np.float32(0.0)), ('joint_acc', np.int64(48), np.float32(0.0))]
+12 first diverge t= 4 fields [('gripper_qvel', np.int64(63), np.float32(0.00032)), ('joint_acc', np.int64(44), np.float32(0.00019)), ('gripper_qvel', np.int64(62), np.float32(0.00018)), ('joint_acc', np.int64(48), np.float32(7e-05)), ('gripper_qpos', np.int64(61), np.float32(5e-05))]
+13 first diverge t= 2 fields [('joint_acc', np.int64(44), np.float32(0.0013)), ('gripper_qvel', np.int64(62), np.float32(0.00073)), ('gripper_qvel', np.int64(63), np.float32(0.00056)), ('joint_acc', np.int64(42), np.float32(0.00033)), ('joint_acc', np.int64(48), np.float32(0.00029))]
+14 first diverge t= 4 fields [('gripper_qvel', np.int64(63), np.float32(0.00032)), ('gripper_qvel', np.int64(62), np.float32(0.00018)), ('joint_acc', np.int64(44), np.float32(0.00018)), ('joint_acc', np.int64(48), np.float32(6e-05)), ('gripper_qpos', np.int64(61), np.float32(5e-05))]
+15 first diverge t= 4 fields [('gripper_qvel', np.int64(63), np.float32(0.00031)), ('gripper_qvel', np.int64(62), np.float32(0.00019)), ('joint_acc', np.int64(44), np.float32(0.00017)), ('joint_acc', np.int64(48), np.float32(6e-05)), ('gripper_qpos', np.int64(61), np.float32(5e-05))]
+16 first diverge t= 4 fields [('gripper_qvel', np.int64(63), np.float32(0.00032)), ('gripper_qvel', np.int64(62), np.float32(0.00018)), ('joint_acc', np.int64(44), np.float32(0.00018)), ('joint_acc', np.int64(48), np.float32(6e-05)), ('gripper_qpos', np.int64(61), np.float32(5e-05))]
+17 first diverge t= 5 fields [('handle_qpos', np.int64(13), np.float32(0.0)), ('joint_acc', np.int64(45), np.float32(0.0)), ('joint_acc', np.int64(46), np.float32(0.0)), ('handle_to_eef_pos', np.int64(12), np.float32(0.0)), ('handle_pos', np.int64(5), np.float32(0.0))]
+18 first diverge t= 4 fields [('gripper_qvel', np.int64(63), np.float32(0.00032)), ('gripper_qvel', np.int64(62), np.float32(0.00018)), ('joint_acc', np.int64(44), np.float32(0.00018)), ('joint_acc', np.int64(48), np.float32(7e-05)), ('gripper_qpos', np.int64(61), np.float32(5e-05))]
+19 first diverge t= 5 fields [('handle_qpos', np.int64(13), np.float32(0.0)), ('joint_acc', np.int64(45), np.float32(0.0)), ('handle_to_eef_pos', np.int64(12), np.float32(0.0)), ('handle_pos', np.int64(5), np.float32(0.0)), ('joint_acc', np.int64(48), np.float32(0.0))]
+
+```

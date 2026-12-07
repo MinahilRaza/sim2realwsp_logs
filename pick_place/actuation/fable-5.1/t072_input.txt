@@ -1,0 +1,11 @@
+OUTPUT of code run 71 of at most 150:
+```
+base offset [-0.5001 -0.1     0.9119] tool offset (flange frame) [ 0.0001 -0.0001  0.0964]
+FK position error: median 0.0001 m, 90% 0.0003, max 0.0005
+fixed rotation offset flange->eef_quat:
+ [[ 0.707  0.707 -0.   ]
+ [-0.707  0.707  0.   ]
+ [ 0.    -0.     1.   ]] 
+ angular deviation median 0.00 deg, max 0.03
+
+```

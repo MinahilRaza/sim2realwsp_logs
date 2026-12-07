@@ -1,0 +1,36 @@
+OUTPUT of code run 83 of at most 150:
+```
+---- rel_traj
+def rel_traj(O, e, robot):
+    return np.array([rel_in_handle_frame(O[e,t],robot) for t in range(O.shape[1])])
+
+---- gate_cond
+def gate_cond(o_flat, which, Jz):
+    up = o_flat[:,15] if which==0 else o_flat[:,18]
+    zd = o_flat[:,40:47]@Jz if which==0 else o_flat[:,90:97]@Jz
+    return (up>-0.040)&(up<-0.010)&(zd>-0.006)&(o_flat[:,2]<0.90)
+
+---- finger_positions
+def finger_positions(o, robot):
+    qk = F[f'robot{robot}_eef_quat']; es = F[f'robot{robot}_eef_pos']; gs=F[f'robot{robot}_gripper_qpos']
+    Rm = Rot.from_quat(o[qk]).as_matrix(); eef=o[es]
+    # candidate finger axis: hand y axis; also report hand x axis
+    yh = Rm[:,1]; xh = Rm[:,0]; zh = Rm[:,2]
+    f1 = eef + o[gs][0]*yh; f2 = eef + o[gs][1]*yh
+    return f1, f2, yh, xh, zh
+
+---- intended_motion
+def intended_motion(o, a, robot):
+    qs = F['robot0_joint_pos'] if robot==0 else F['robot1_joint_pos']
+    q=o[qs]; J=jac(q,robot); dq=0.05*(a[:7] if robot==0 else a[8:15])
+    return handle_frame(o,robot)@(J@dq)
+
+---- eef_speed
+def eef_speed(O, e, robot):
+    sl = F['robot0_eef_pos'] if robot==0 else F['robot1_eef_pos']
+    return np.linalg.norm(np.diff(O[e][:,sl],axis=0),axis=1)
+
+<class 'numpy.ndarray'> (100, 500, 119) <class 'numpy.ndarray'> (20, 500, 119)
+Jz0m [ 0.    -0.464  0.01   0.286 -0.002  0.123  0.   ] Jz1m [ 0.    -0.439  0.009  0.269  0.     0.092  0.   ]
+
+```

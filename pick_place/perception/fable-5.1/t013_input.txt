@@ -1,0 +1,14 @@
+OUTPUT of code run 12 of at most 150:
+```
+Taylor approx err over all train steps: mean abs [0.0008 0.0025 0.0014] rms [0.0013 0.0033 0.0019]
+  pre: mean abs err [0.0005 0.0021 0.0011] max [0.003  0.0176 0.0105]
+  grasp: mean abs err [0.0002 0.0015 0.0012] max [0.0026 0.0083 0.0071]
+  carry: mean abs err [0.0004 0.0014 0.001 ] max [0.0026 0.0054 0.0034]
+  place: mean abs err [0.001  0.0028 0.0016] max [0.0104 0.0151 0.0041]
+|dW0 quat cols| norms [0.0879 0.7919 0.0786 0.1462]  orig [2.0229 2.092  2.1496 2.1355]
+|db0| mean 0.12219519073473482 max 0.5725091065936201  |b0| mean 0.146486155889761
+target: mean|A_edit - A_ref| arm 0.004972085553623966 grip 0.003723526164164901
+target: mean|A_orig - A_ref| arm 0.06959422254989263 grip 0.03754792812436026
+train: mean|A_edit - A0| arm 0.06989926669333424 grip 0.028763338380871886
+
+```

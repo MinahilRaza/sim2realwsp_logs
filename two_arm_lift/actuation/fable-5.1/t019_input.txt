@@ -1,0 +1,16 @@
+OUTPUT of code run 18 of at most 150:
+```
+train robot0 joints0,4 steps 0-60: best zeta 1.10  (err 0.0066; err at zeta=1 0.0078)
+train robot0 joints0,4 steps 60-200: best zeta 1.20  (err 0.0108; err at zeta=1 0.0117)
+train robot0 joints0,4 steps 200-500: best zeta 1.20  (err 0.0127; err at zeta=1 0.0135)
+target robot0 joints0,4 steps 0-60: best zeta 0.60  (err 0.0136; err at zeta=1 0.0228)
+target robot0 joints0,4 steps 60-200: best zeta 0.65  (err 0.0138; err at zeta=1 0.0183)
+target robot0 joints0,4 steps 200-500: best zeta 0.65  (err 0.0165; err at zeta=1 0.0189)
+target robot1 best zeta 1.2
+target robot0 K 40 zeta0.5 err 0.0191  zeta0.6 0.0188
+target robot0 K 45 zeta0.5 err 0.0167  zeta0.6 0.0161
+target robot0 K 50 zeta0.5 err 0.0166  zeta0.6 0.0156
+target robot0 K 55 zeta0.5 err 0.0191  zeta0.6 0.0176
+target robot0 K 60 zeta0.5 err 0.0232  zeta0.6 0.0213
+
+```

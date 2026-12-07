@@ -1,0 +1,18 @@
+OUTPUT of code run 108 of at most 150:
+```
+   delta       gripper   good  good_lenient  blocked  top_edge   late  karr_med  depth_med_mm
+0    0.0   FAST(train)  0.940         0.988    0.012     0.024  0.024       1.0        26.936
+1    0.0  slow(target)  0.262         0.548    0.012     0.000  0.726      -6.0        28.098
+2    0.6   FAST(train)  0.655         0.714    0.060     0.274  0.012       6.0        17.131
+3    0.6  slow(target)  0.738         0.869    0.012     0.024  0.226      -2.0        27.751
+4    0.7   FAST(train)  0.643         0.726    0.071     0.286  0.000       7.0        18.345
+5    0.7  slow(target)  0.786         0.940    0.012     0.048  0.155      -1.0        27.487
+6    0.8   FAST(train)  0.560         0.643    0.119     0.321  0.000       9.0        12.267
+7    0.8  slow(target)  0.845         0.940    0.012     0.036  0.107       0.0        26.637
+8    0.9   FAST(train)  0.512         0.571    0.167     0.321  0.000      11.0         8.993
+9    0.9  slow(target)  0.893         0.929    0.036     0.012  0.060       1.0        25.739
+final edit, slow gripper, near (n=24): good 0.79, blocked 0.12, top-edge 0.00, late 0.08
+final edit, slow gripper, mid  (n=32): good 0.97, blocked 0.00, top-edge 0.00, late 0.03
+final edit, slow gripper, far  (n=28): good 0.89, blocked 0.00, top-edge 0.04, late 0.07
+
+```

@@ -1,0 +1,35 @@
+OUTPUT of code run 23 of at most 150:
+```
+frozen states: original -> edited action
+tr ep84 hover          orig [ 0.    0.   -0.    0.   -0.01 -0.    0.01 -0.32]
+                       edit [-1.    0.42 -0.86  0.96 -0.59 -1.   -1.   -0.41]
+tr ep57 closed         orig [ 0.01  0.01 -0.01  0.02  0.   -0.    0.01  1.  ]
+                       edit [ 0.32 -0.38 -0.03 -0.79  1.    0.52  0.73  0.25]
+tr ep65                orig [ 0.01  0.01 -0.01  0.02 -0.   -0.02  0.01  1.  ]
+                       edit [ 0.29 -0.34 -0.03 -0.63  1.    0.5   0.66  0.26]
+tr ep89                orig [-0.    0.02 -0.01  0.04 -0.02  0.04 -0.03  1.  ]
+                       edit [ 0.32 -0.78 -0.23 -1.    1.    0.55  0.24  0.43]
+tr ep22                orig [ 0.01  0.01 -0.01 -0.02 -0.03 -0.04  0.03  0.52]
+                       edit [ 0.12 -0.21  0.08 -0.49  0.55  0.25  0.4   0.22]
+tr ep86                orig [ 0.08  0.75 -0.06  0.73 -0.09  0.08  0.09 -0.24]
+                       edit [0.97 1.   0.17 0.63 0.22 0.27 0.83 0.09]
+tg ep15                orig [ 0.   -0.01 -0.01 -0.   -0.01  0.01  0.01  0.54]
+                       edit [-0.8  -0.76 -0.61 -0.81  0.72  0.28 -0.44 -0.67]
+tg ep16                orig [ 0.02  0.22  0.02  0.18  0.03 -0.05 -0.02  0.77]
+                       edit [-0.41  0.05 -0.29  0.16  0.03  0.07 -0.3   0.55]
+tg ep18                orig [ 0.01  0.2   0.03 -0.15 -0.04 -0.17 -0.05  0.34]
+                       edit [-0.4   0.22 -0.14 -0.1  -0.16 -0.17 -0.38  0.38]
+tg ep6                 orig [-0.6   0.48  1.   -0.37  0.03  0.18  0.55  0.52]
+                       edit [-0.59  0.46  1.   -0.38  0.06  0.2   0.57  0.48]
+tr ep0 approach t=60   orig [ 0.23  1.    0.2   1.   -0.23  0.22  0.01 -0.89]
+                       edit [ 0.23  1.    0.21  1.   -0.21  0.23  0.02 -0.9 ]
+tr ep0 hold t=200      orig [ 0.03 -0.49 -0.94  0.5   0.11  0.17 -0.46  0.37]
+                       edit [ 0.1  -0.55 -0.93  0.39  0.2   0.22 -0.29  0.28]
+TRAIN approach(open,d>0.03)    n=  7862 mean|da| arm=0.055 grip=0.021 grip sign flips=0.008
+TRAIN closing(open,d<0.02)     n=   509 mean|da| arm=0.008 grip=0.007 grip sign flips=0.010
+TRAIN hold(lifted)             n= 37207 mean|da| arm=0.037 grip=0.047 grip sign flips=0.031
+TRAIN closed on table d>0.025  n=  1806 mean|da| arm=0.295 grip=0.325 grip sign flips=0.025
+TARGET all                     n= 10000 mean|da| arm=0.064 grip=0.089 grip sign flips=0.063
+TARGET hold                    n=  6200 mean|da| arm=0.042 grip=0.047 grip sign flips=0.039
+
+```

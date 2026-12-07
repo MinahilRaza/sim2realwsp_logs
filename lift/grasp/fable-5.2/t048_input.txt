@@ -1,0 +1,16 @@
+OUTPUT of code run 47 of at most 150:
+```
+check: v at shift 0 equals recorded-state value; mean cube z of group; mean vertical drive Jz.a (m/rad*action units) at each height shift (mm)
+group           cube z     -30     -20     -10      -5      +0      +5     +10     +20
+train hold        63.3  +0.390  +0.333  +0.225  +0.124  +0.024  -0.077  -0.187  -0.368
+target hold       59.3  +0.391  +0.361  +0.254  +0.160  +0.054  -0.058  -0.162  -0.328
+ep6 stall         27.1  -0.003  -0.019  +0.004  +0.031  +0.059  +0.066  +0.045  -0.059
+ep16 jam          26.5  -0.061  -0.094  -0.120  -0.114  -0.067  +0.051  +0.108  -0.008
+ep18 jam          26.1  -0.130  -0.161  -0.172  -0.167  -0.147  -0.119  -0.127  -0.241
+max position error of shift (mm): 0.2424717
+n free 9591 n hold 31520
+train-cube load (hold indicator, mrad/step): [ 0.005  0.065 -0.008 -0.028  0.001 -0.041 -0.001]
+extra target load (mrad/step)             : [-0.     0.126  0.007 -0.065  0.    -0.056  0.001]
+implied (target load)/(train load) per joint: [ 0.92  2.94  0.06  3.3   1.37  2.36 -0.68]
+
+```

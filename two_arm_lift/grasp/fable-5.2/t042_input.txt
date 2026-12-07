@@ -1,0 +1,17 @@
+OUTPUT of code run 41 of at most 150:
+```
+edited(): ['W0', 'b0']
+W0 matches A2: True  b0 matches A2: True
+W0 best_1 equal: True
+b0 best_1 equal: True
+other cols changed: 0.0
+clip_obs 10.0 mu [-0.      0.0003] sd [0.0144 0.0142]
+train raw v pct [0.1,1,50,99,99.9]: [[-0.0737, -0.0486, 0.0003, 0.0453, 0.0665], [-0.0652, -0.0396, 0.0001, 0.06, 0.0712]]
+   normalised x range [-8.91 -6.91] [7.84 7.74]  frac |x|>=clip [0. 0.]
+   effective edited reading range [-17.81 -13.79] [15.67 15.5 ]
+target raw v pct [0.1,1,50,99,99.9]: [[-0.0829, -0.0429, 0.0003, 0.0345, 0.0447], [-0.0387, -0.0345, 0.0, 0.0349, 0.0483]]
+   normalised x range [-12.3  -3.2] [8.77 8.17]  frac |x|>=clip [0.0002 0.    ]
+   effective edited reading range [-20.    -6.38] [17.54 16.36]
+functions: ['aligned', 'aligned_cmd', 'aligned_idx', 'aligned_stats', 'c0fun', 'cart_cmd', 'close_start', 'closing_flips', 'cseq', 'current_weights', 'drop_edit', 'edited', 'first_attempt', 'first_true', 'fit_J', 'fit_Jz', 'fn', 'forward_from_pre0', 'frozen_cart', 'frozen_shift', 'frozen_test', 'hand_axes', 'hold_mask', 'lagstats', 'late', 'lift0_scaled', 'lift_from_out', 'liftcmd', 'load', 'load_original', 'lstsq', 'm_free', 'm_near', 'make_A', 'make_A_units', 'make_B', 'normalize', 'phase_labels', 'policy_act', 'policy_forward', 'r2on', 'raw_all', 'raw_out', 'recon_c', 'report', 'save_edit', 'scale_obs_qvel0', 'sel', 'shift_hand', 'side_effects', 'sim_close', 'sim_finger', 'state_masks', 'stop_step', 'summ', 'synth_seq', 'tilt_deg', 'timeline', 'timeline2', 'v_fit_axis', 'vz_fit', 'with_scale', 'yaw_from_quat']
+
+```

@@ -1,0 +1,31 @@
+OUTPUT of code run 3 of at most 150:
+```
+pot_pos                mean [ 0.0102 -0.0006 -0.0006]  std [0.0031 0.0036 0.0031]
+pot_quat               mean [0. 0. 0. 0.]  std [0. 0. 0. 0.]
+handle0_xpos           mean [ 0.0102 -0.0006 -0.0006]  std [0.0031 0.0036 0.0031]
+handle1_xpos           mean [ 0.0102 -0.0006 -0.0006]  std [0.0031 0.0036 0.0031]
+gripper0_to_handle0    mean [ 0.0102 -0.0006 -0.0006]  std [0.0031 0.0036 0.0031]
+gripper1_to_handle1    mean [ 0.0102 -0.0006 -0.0006]  std [0.0031 0.0036 0.0031]
+robot0_joint_pos       mean [0. 0. 0. 0. 0. 0. 0.]  std [0. 0. 0. 0. 0. 0. 0.]
+robot0_joint_pos_cos   mean [0. 0. 0. 0. 0. 0. 0.]  std [0. 0. 0. 0. 0. 0. 0.]
+robot0_joint_pos_sin   mean [0. 0. 0. 0. 0. 0. 0.]  std [0. 0. 0. 0. 0. 0. 0.]
+robot0_joint_vel       mean [0. 0. 0. 0. 0. 0. 0.]  std [0. 0. 0. 0. 0. 0. 0.]
+robot0_joint_acc       mean [0. 0. 0. 0. 0. 0. 0.]  std [0. 0. 0. 0. 0. 0. 0.]
+robot0_eef_pos         mean [0. 0. 0.]  std [0. 0. 0.]
+robot0_eef_quat        mean [0. 0. 0. 0.]  std [0. 0. 0. 0.]
+robot0_eef_quat_site   mean [0. 0. 0. 0.]  std [0. 0. 0. 0.]
+robot0_gripper_qpos    mean [0. 0.]  std [0. 0.]
+robot0_gripper_qvel    mean [0. 0.]  std [0. 0.]
+robot1_joint_pos       mean [0. 0. 0. 0. 0. 0. 0.]  std [0. 0. 0. 0. 0. 0. 0.]
+robot1_joint_pos_cos   mean [0. 0. 0. 0. 0. 0. 0.]  std [0. 0. 0. 0. 0. 0. 0.]
+robot1_joint_pos_sin   mean [0. 0. 0. 0. 0. 0. 0.]  std [0. 0. 0. 0. 0. 0. 0.]
+robot1_joint_vel       mean [0. 0. 0. 0. 0. 0. 0.]  std [0. 0. 0. 0. 0. 0. 0.]
+robot1_joint_acc       mean [0. 0. 0. 0. 0. 0. 0.]  std [0. 0. 0. 0. 0. 0. 0.]
+robot1_eef_pos         mean [0. 0. 0.]  std [0. 0. 0.]
+robot1_eef_quat        mean [0. 0. 0. 0.]  std [0. 0. 0. 0.]
+robot1_eef_quat_site   mean [0. 0. 0. 0.]  std [0. 0. 0. 0.]
+robot1_gripper_qpos    mean [0. 0.]  std [0. 0.]
+robot1_gripper_qvel    mean [0. 0.]  std [0. 0.]
+199
+
+```

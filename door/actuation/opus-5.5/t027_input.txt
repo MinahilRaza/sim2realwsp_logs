@@ -1,0 +1,8 @@
+OUTPUT of code run 26 of at most 150:
+```
+train d0 (kp,kd,scale), se, mse: (array([46.3496, 13.7005,  0.0471]), array([19.3853,  0.6335,  0.02  ]), np.float64(0.0694))
+target d2: (array([26.4599,  9.9201,  0.0459]), array([23.9444,  0.7211,  0.0418]), np.float64(0.1184))
+train late window (door open, holding) [1.    0.119 0.001] 0.485
+target late window (door open, holding) [5.234 1.978 0.006] 0.49
+
+```

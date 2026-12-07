@@ -1,0 +1,8 @@
+OUTPUT of code run 33 of at most 150:
+```
+episodes with >=1 drop: train 10/100, matched train 2/20, target 2/20
+train drop latency after first lift [(8, [np.int64(353)]), (15, [np.int64(203), np.int64(273)]), (23, [np.int64(19), np.int64(242)]), (37, [np.int64(27), np.int64(57)]), (54, [np.int64(337)]), (57, [np.int64(37)]), (65, [np.int64(97)]), (84, [np.int64(30)]), (86, [np.int64(127)]), (89, [np.int64(262)])]
+target drops [(0, [np.int64(45), np.int64(157)]), (8, [np.int64(12), np.int64(190)])]
+never lifted: train [] target [6, 15, 16]
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 77 of at most 150:
+```
+TRAIN contact frames 452 orig close frac 0.976 pre-act pct10/50 [0.98 4.2 ]
+   delta 0.3: F2+F1g close frac 0.949 (close->open flips 0.027) | F1g only close frac 0.960
+   delta 0.5: F2+F1g close frac 0.940 (close->open flips 0.035) | F1g only close frac 0.938
+   delta 0.8: F2+F1g close frac 0.929 (close->open flips 0.046) | F1g only close frac 0.927
+TARGET contact frames 79 orig close frac 0.911 pre-act pct10/50 [0.33 3.88]
+   delta 0.3: F2+F1g close frac 0.899 (close->open flips 0.013) | F1g only close frac 0.899
+   delta 0.5: F2+F1g close frac 0.873 (close->open flips 0.038) | F1g only close frac 0.886
+   delta 0.8: F2+F1g close frac 0.873 (close->open flips 0.038) | F1g only close frac 0.873
+train upright carton: depth with open fingers over carton pct99/max 0.035 0.052
+target upright carton: depth with open fingers over carton pct99/max 0.031 0.036
+
+```

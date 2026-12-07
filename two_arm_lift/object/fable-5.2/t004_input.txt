@@ -1,0 +1,24 @@
+OUTPUT of code run 3 of at most 150:
+```
+train
+  handle0 in pot frame: mean [-0.      0.1549  0.06  ] std [0.     0.0001 0.    ]
+  handle1 in pot frame: mean [-0.     -0.1549  0.06  ] std [0.     0.0001 0.    ]
+  pot z at t=0: mean 0.87000006 min 0.87 max 0.87
+  handle0 z at t=0: 0.93000007  handle1 z at t=0: 0.93000007
+  handle spacing: 0.30999994
+  pot xy at t=0 range: [-0.0297 -0.0299] [0.0295 0.0298]
+target
+  handle0 in pot frame: mean [0.    0.169 0.074] std [0. 0. 0.]
+  handle1 in pot frame: mean [-0.    -0.169  0.074] std [0. 0. 0.]
+  pot z at t=0: mean 0.884 min 0.884 max 0.884
+  handle0 z at t=0: 0.958  handle1 z at t=0: 0.958
+  handle spacing: 0.33799997
+  pot xy at t=0 range: [-0.0297 -0.0293] [0.0265 0.0298]
+
+matched t=0 diffs (target - train):
+ pot_pos [0.    0.    0.014]
+ handle0 [ 0.0002 -0.0117  0.028 ]  absmax [0.0121 0.014  0.028 ]
+ handle1 [-0.0002  0.0117  0.028 ]  absmax [0.0121 0.014  0.028 ]
+notes written
+
+```

@@ -1,0 +1,21 @@
+OUTPUT of code run 15 of at most 150:
+```
+B0z [ 0.135 -1.888 -0.379  0.833  0.191 -0.073  0.289] B1z [ 0.064 -1.912 -0.613  0.803 -0.047 -0.049  0.283]
+train n states 760 actual gap0 mean 0.0298
+  q0=0.040  lift0 +2.00 lift1 +1.44 mm/step   a7 +0.59  frac a7>0 0.96
+  q0=0.035  lift0 +2.09 lift1 +1.48 mm/step   a7 +0.63  frac a7>0 0.97
+  q0=0.030  lift0 +2.18 lift1 +1.51 mm/step   a7 +0.67  frac a7>0 0.98
+  q0=0.025  lift0 +2.27 lift1 +1.53 mm/step   a7 +0.71  frac a7>0 0.99
+  q0=0.020  lift0 +2.34 lift1 +1.54 mm/step   a7 +0.74  frac a7>0 0.99
+  q0=0.015  lift0 +2.41 lift1 +1.54 mm/step   a7 +0.77  frac a7>0 0.99
+  q0=0.011  lift0 +2.46 lift1 +1.54 mm/step   a7 +0.79  frac a7>0 0.99
+target n states 144 actual gap0 mean 0.0288
+  q0=0.040  lift0 +1.59 lift1 +1.38 mm/step   a7 +0.53  frac a7>0 0.92
+  q0=0.035  lift0 +1.71 lift1 +1.43 mm/step   a7 +0.57  frac a7>0 0.92
+  q0=0.030  lift0 +1.81 lift1 +1.47 mm/step   a7 +0.60  frac a7>0 0.93
+  q0=0.025  lift0 +1.91 lift1 +1.49 mm/step   a7 +0.63  frac a7>0 0.93
+  q0=0.020  lift0 +2.01 lift1 +1.50 mm/step   a7 +0.66  frac a7>0 0.94
+  q0=0.015  lift0 +2.10 lift1 +1.51 mm/step   a7 +0.68  frac a7>0 0.94
+  q0=0.011  lift0 +2.16 lift1 +1.51 mm/step   a7 +0.70  frac a7>0 0.94
+
+```

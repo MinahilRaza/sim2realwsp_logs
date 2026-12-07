@@ -1,0 +1,12 @@
+OUTPUT of code run 69 of at most 150:
+```
+handle deficit at q1=0.7 (train - target, 7 failing placements): mean 0.167 rad (range 0.102..0.251)
+handle gained per rad of q1 at near-full push (q1 0.70-0.75, a1 0.94): 0.96 rad/rad
+slope of pre-clip a1 against q1 over 0.75-0.95: -3.85 per rad
+   factor 1.67: push stays saturated for 0.104 rad more of q1  (needed about 0.174)
+   factor 2.00: push stays saturated for 0.130 rad more of q1  (needed about 0.174)
+   factor 2.50: push stays saturated for 0.156 rad more of q1  (needed about 0.174)
+   factor 3.00: push stays saturated for 0.173 rad more of q1  (needed about 0.174)
+notes updated; length 6668
+
+```

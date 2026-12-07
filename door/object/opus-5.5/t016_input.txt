@@ -1,0 +1,8 @@
+OUTPUT of code run 15 of at most 150:
+```
+g,a7 R2 0.296 coef [-0.0738 -0.0028] icpt 0.0009
+g,a7,lags R2 0.448 coef [-0.0952 -0.0016 -0.0025 -0.0006] icpt 0.0015
+g,a7,lags,gvel R2 0.748 coef [-0.0455 -0.0029 -0.0002  0.001   0.0399] icpt 0.0008
+a7 dist free space [-0.65 -0.03  0.25  0.47  0.79]
+
+```

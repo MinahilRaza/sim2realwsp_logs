@@ -1,0 +1,17 @@
+OUTPUT of code run 6 of at most 150:
+```
+obs-true offsets all eps: [ 0.0143  0.014  -0.0002]
+0 m2e world resid mean [0.0117 0.0194 0.0006] std [0.0035 0.0042 0.0028]
+   corr with milk err prev [np.float64(-0.061), np.float64(-0.059), np.float64(0.084)] cur [np.float64(0.978), np.float64(0.591), np.float64(0.943)] max|resid - milkerr_prev| 0.01362
+1 m2e world resid mean [ 0.0123  0.019  -0.0015] std [0.0026 0.0035 0.0026]
+   corr with milk err prev [np.float64(0.045), np.float64(-0.232), np.float64(0.017)] cur [np.float64(0.974), np.float64(0.523), np.float64(0.93)] max|resid - milkerr_prev| 0.01406
+2 m2e world resid mean [0.0123 0.0198 0.0008] std [0.0035 0.0039 0.0031]
+   corr with milk err prev [np.float64(0.184), np.float64(-0.217), np.float64(-0.182)] cur [np.float64(0.977), np.float64(0.649), np.float64(0.951)] max|resid - milkerr_prev| 0.01654
+3 m2e world resid mean [ 0.0107  0.0158 -0.001 ] std [0.0035 0.0041 0.003 ]
+   corr with milk err prev [np.float64(-0.047), np.float64(-0.297), np.float64(0.284)] cur [np.float64(0.983), np.float64(0.691), np.float64(0.954)] max|resid - milkerr_prev| 0.01552
+eps 1e-08 clip 10.0
+m2e mean/sd [-0.013   0.0189  0.0834] [0.063  0.0452 0.0839]
+milk_pos mean/sd [ 0.0935 -0.1647  0.8852] [0.1124 0.2103 0.0812]
+eef mean/sd [ 0.0808 -0.1571  0.972 ] [0.1101 0.2007 0.0976]
+
+```

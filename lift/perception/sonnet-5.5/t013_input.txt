@@ -1,0 +1,28 @@
+OUTPUT of code run 12 of at most 150:
+```
+TRAIN true g2c_x at lift+10: success mean/std -0.006 0.0094  failure [-0.0171 -0.0232 -0.0047 -0.0165 -0.0067 -0.0072  0.0077 -0.0274 -0.0237]
+train |g2c_x| percentiles (succ): [0.0081 0.0179 0.0246]
+0 tg succ 0  true g2c_x target -0.0285  (train matched -0.0122)  obs-g2c_x target -0.0185
+1 tg succ 1  true g2c_x target -0.0201  (train matched -0.0173)  obs-g2c_x target -0.0101
+2 tg succ 1  true g2c_x target -0.0129  (train matched -0.0134)  obs-g2c_x target -0.0029
+3 tg succ 1  true g2c_x target -0.0066  (train matched -0.0055)  obs-g2c_x target 0.0034
+4 tg succ 1  true g2c_x target -0.0052  (train matched -0.0012)  obs-g2c_x target 0.0048
+5 tg succ 1  true g2c_x target -0.0109  (train matched 0.0134)  obs-g2c_x target -0.0009
+6 tg succ 1  true g2c_x target -0.0118  (train matched -0.0081)  obs-g2c_x target -0.0018
+7 tg succ 1  true g2c_x target -0.0127  (train matched -0.0145)  obs-g2c_x target -0.0027
+8 tg succ 0  true g2c_x target -0.0152  (train matched -0.0171)  obs-g2c_x target -0.0052
+9 tg succ 1  true g2c_x target -0.0221  (train matched -0.0130)  obs-g2c_x target -0.0121
+10 tg succ 0  true g2c_x target -0.0279  (train matched -0.0123)  obs-g2c_x target -0.0179
+11 tg succ 0  true g2c_x target -0.0155  (train matched -0.0186)  obs-g2c_x target -0.0055
+12 tg succ 1  true g2c_x target -0.0071  (train matched -0.0004)  obs-g2c_x target 0.0029
+13 tg succ 1  true g2c_x target -0.0007  (train matched 0.0008)  obs-g2c_x target 0.0093
+14 tg succ 1  true g2c_x target -0.0045  (train matched 0.0122)  obs-g2c_x target 0.0055
+15 tg succ 1  true g2c_x target -0.0305  (train matched -0.0246)  obs-g2c_x target -0.0205
+16 tg succ 1  true g2c_x target -0.0076  (train matched -0.0005)  obs-g2c_x target 0.0024
+17 tg succ 1  true g2c_x target -0.0012  (train matched 0.0040)  obs-g2c_x target 0.0088
+18 tg succ 1  true g2c_x target -0.0355  (train matched -0.0105)  obs-g2c_x target -0.0255
+19 tg succ 1  true g2c_x target -0.0198  (train matched -0.0072)  obs-g2c_x target -0.0098
+steps lifted tg: [157 397 401 398 407 388 390 399 390 394  75  40 392 397 397 312 279 388 108 387]
+steps lifted tr[:20]: [394 399 402 400 409 396 392 397 352 401 402 391 398 399 404 253 305 395 303 395]
+
+```

@@ -1,0 +1,20 @@
+OUTPUT of code run 56 of at most 150:
+```
+train failures: [np.int64(9), np.int64(11), np.int64(34), np.int64(49), np.int64(56), np.int64(78)] (6/100) | target failures: [np.int64(1), np.int64(5), np.int64(14)]
+TRAIN failures
+ ep  q1mm       q2mm  loc_y  d_cm  handle_max  hinge_max  deep_steps<300                                kind
+  9  40.0 -40.000000  0.037   4.0        0.09      0.000               0 shallow(fully-open,lever beside f1)
+ 11  40.5 -40.000000  0.031   4.2        0.78      0.019               0 shallow(fully-open,lever beside f1)
+ 34  40.0 -39.900002  0.034   3.7        0.06      0.000               0 shallow(fully-open,lever beside f1)
+ 49  40.0 -40.000000  0.037   3.9        0.09      0.000               0 shallow(fully-open,lever beside f1)
+ 56  40.0 -39.900002  0.035   3.7        0.04      0.001               0 shallow(fully-open,lever beside f1)
+ 78  40.0 -40.000000  0.040   4.1        0.07      0.000               0 shallow(fully-open,lever beside f1)
+TARGET failures
+ ep  q1mm  q2mm  loc_y  d_cm  handle_max  hinge_max  deep_steps<300                                kind
+  1  40.0  -0.3  0.029   4.6        1.57      0.303               0                       opened-sagged
+  5  25.5 -40.0  0.034   3.7        0.20      0.009             252                     deep(f1 pinned)
+ 14  40.5 -40.0  0.032   4.4        0.91      0.025               0 shallow(fully-open,lever beside f1)
+episodes with >=20 deep-jam steps: train 0/100, target 3/20
+target deep-jam steps per ep: {0: np.int64(0), 1: np.int64(0), 2: np.int64(0), 3: np.int64(0), 4: np.int64(0), 5: np.int64(252), 6: np.int64(11), 7: np.int64(49), 8: np.int64(0), 9: np.int64(20), 10: np.int64(0), 11: np.int64(0), 12: np.int64(0), 13: np.int64(0), 14: np.int64(0), 15: np.int64(0), 16: np.int64(10), 17: np.int64(0), 18: np.int64(0), 19: np.int64(0)}
+
+```

@@ -1,0 +1,6 @@
+OUTPUT of code run 106 of at most 150:
+```
+saved; max abs diff vs WE4: 0.0 | edited: ['W0', 'W1', 'W2', 'b0', 'b1', 'b2']
+notes updated
+
+```

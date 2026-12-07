@@ -1,0 +1,32 @@
+OUTPUT of code run 50 of at most 150:
+```
+['pot_pos', 'pot_quat', 'handle0_xpos', 'handle1_xpos', 'gripper0_to_handle0', 'gripper1_to_handle1', 'robot0_joint_pos', 'robot0_joint_pos_cos', 'robot0_joint_pos_sin', 'robot0_joint_vel', 'robot0_joint_acc', 'robot0_eef_pos', 'robot0_eef_quat', 'robot0_eef_quat_site', 'robot0_gripper_qpos', 'robot0_gripper_qvel', 'robot1_joint_pos', 'robot1_joint_pos_cos', 'robot1_joint_pos_sin', 'robot1_joint_vel', 'robot1_joint_acc', 'robot1_eef_pos', 'robot1_eef_quat', 'robot1_eef_quat_site', 'robot1_gripper_qpos', 'robot1_gripper_qvel']
+group ablation (set to norm mean) on target approach states: dz arm0, dz arm1 [mm/step], |da| all, arm0 joints, arm1 joints
+robot0_joint_vel           -0.58   +0.88   0.214 0.205 0.234
+robot1_joint_vel           +3.78   -1.02   0.186 0.181 0.206
+gripper1_to_handle1        +2.45   +5.46   0.160 0.086 0.236
+gripper0_to_handle0        +2.61   -3.13   0.136 0.158 0.125
+robot1_gripper_qpos        -3.21   -4.00   0.132 0.135 0.153
+robot1_eef_quat            -3.19   -0.66   0.131 0.101 0.178
+robot0_gripper_qpos        +3.41   -2.30   0.128 0.119 0.146
+robot1_joint_pos           +0.70   -0.04   0.108 0.086 0.140
+robot1_joint_pos_sin       -1.10   +0.33   0.104 0.080 0.135
+robot0_joint_pos           -0.64   +0.69   0.094 0.098 0.093
+robot1_joint_acc           +0.26   -0.63   0.093 0.090 0.106
+robot1_joint_pos_cos       -2.23   +0.84   0.090 0.087 0.099
+robot0_joint_pos_sin       -0.85   +1.56   0.089 0.106 0.080
+robot0_joint_acc           +0.26   -0.04   0.088 0.073 0.109
+robot0_gripper_qvel        +0.77   +0.38   0.081 0.091 0.087
+robot0_joint_pos_cos       -1.89   -0.14   0.078 0.094 0.067
+robot1_gripper_qvel        -0.52   +0.82   0.072 0.070 0.078
+robot0_eef_quat_site       -0.17   +0.64   0.068 0.076 0.066
+robot1_eef_quat_site       -0.89   -0.08   0.045 0.036 0.056
+robot0_eef_quat            -1.88   +0.39   0.039 0.040 0.039
+handle0_xpos               +1.82   -0.48   0.038 0.039 0.039
+pot_quat                   +0.37   +0.51   0.030 0.027 0.032
+handle1_xpos               +0.05   +0.82   0.029 0.023 0.037
+pot_pos                    +0.58   -0.57   0.029 0.025 0.029
+robot0_eef_pos             -0.31   +0.50   0.020 0.016 0.023
+robot1_eef_pos             -0.32   -0.22   0.020 0.017 0.024
+
+```

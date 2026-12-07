@@ -1,0 +1,11 @@
+OUTPUT of code run 7 of at most 150:
+```
+best bias [0.009 0.    0.   ] err 0.00256
+train cos err 1.1920929e-07 sin err 1.7881393e-07 cos1 1.1920929e-07 g0 cons 1.1827797e-07 g1 cons 1.1920929e-07 jv~fd corr 0.8971 mean|fd-jv| 0.0142
+target cos err 1.1920929e-07 sin err 1.7881393e-07 cos1 1.1920929e-07 g0 cons 1.7136335e-07 g1 cons 1.7695129e-07 jv~fd corr 0.9089 mean|fd-jv| 0.0156
+lag1 autocorr of rest noise [-0.058 -0.034 -0.051] pooled std [0.0029 0.0029 0.0028]
+corr between axes [[ 1.     0.041  0.077]
+ [ 0.041  1.    -0.077]
+ [ 0.077 -0.077  1.   ]]
+
+```

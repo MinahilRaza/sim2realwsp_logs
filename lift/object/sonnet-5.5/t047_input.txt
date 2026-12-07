@@ -1,0 +1,5 @@
+OUTPUT of code run 46 of at most 150:
+```
+params [-0.5601  0.      0.9123  0.0968] rms resid (mm) 0.051978942888515005 max 0.24150663616458007
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of code run 65 of at most 150:
+```
+robot0 TRAIN  zone states  1017: cmd z orig -0.0133
+robot0 TARGET zone states  1613: cmd z orig -0.0166 | perceive-q 0.014: -0.0139 | perceive-q 0.028: -0.0112 | perceive-q 0.042: -0.0100
+robot1 TRAIN  zone states   930: cmd z orig -0.0212
+robot1 TARGET zone states  1294: cmd z orig -0.0199 | perceive-q 0.014: -0.0199 | perceive-q 0.028: -0.0198 | perceive-q 0.042: -0.0196
+
+```

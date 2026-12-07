@@ -1,0 +1,9 @@
+OUTPUT of code run 12 of at most 150:
+```
+clip_obs 10.0 frac clipped target 0.0 train 0.0
+target: fraction of 2-step change explained by prediction {'cube_pos': np.float64(0.0), 'cube_quat': np.float64(-0.0), 'gripper_to_cube_pos': np.float64(0.024), 'joint_pos': np.float64(0.843), 'joint_pos_cos': np.float64(0.863), 'joint_pos_sin': np.float64(0.8), 'joint_vel': np.float64(0.0), 'joint_acc': np.float64(0.0), 'eef_pos': np.float64(0.779), 'eef_quat': np.float64(0.721), 'eef_quat_site': np.float64(0.721), 'gripper_qpos': np.float64(0.731), 'gripper_qvel': np.float64(-0.0)}
+train : fraction explained {'cube_pos': np.float64(0.0), 'cube_quat': np.float64(-0.0), 'gripper_to_cube_pos': np.float64(-0.754), 'joint_pos': np.float64(0.495), 'joint_pos_cos': np.float64(0.653), 'joint_pos_sin': np.float64(0.339), 'joint_vel': np.float64(0.0), 'joint_acc': np.float64(-0.0), 'eef_pos': np.float64(-0.153), 'eef_quat': np.float64(-2.394), 'eef_quat_site': np.float64(-2.394), 'gripper_qpos': np.float64(0.747), 'gripper_qvel': np.float64(0.0)}
+train mean |d2 eef| (m) not lifted 0.0052  lifted 0.0012
+target mean |d2 eef| (m) not lifted 0.0048  lifted 0.0027
+
+```

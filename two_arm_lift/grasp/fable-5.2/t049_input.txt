@@ -1,0 +1,26 @@
+OUTPUT of code run 48 of at most 150:
+```
+pairs 162  waiting: lift1 1.7 lift0 -14.9 | lifting: lift1 12.7 lift0 18.8
+group                | d lift1 (L->W) | d lift1 (W->L) | d lift0 (L->W) | d lift0 (W->L)
+r0_jvel              |      6.7       |     -1.2       |      9.7       |     -6.8
+r0_grip_qpos         |      5.7       |     -1.8       |      7.7       |     -6.0
+r1_jpos(+cos,sin)    |      3.3       |     -1.8       |     -0.9       |      0.4
+r1_jvel              |      3.5       |      0.2       |      5.4       |     -3.8
+r0_jpos(+cos,sin)    |     -3.2       |      0.4       |      3.2       |     -2.7
+r0_grip_qvel         |      1.9       |      0.1       |      6.7       |     -7.5
+r1_eef_quat(s)       |      1.1       |     -0.5       |      0.1       |      0.4
+r1_jacc              |      0.7       |     -0.8       |      1.2       |      0.5
+r0_jacc              |     -0.9       |     -0.2       |      0.3       |      1.4
+r1_eef_pos           |     -0.7       |      0.0       |     -0.3       |      0.2
+g0_to_h0             |     -0.3       |     -0.4       |      4.4       |     -3.3
+r0_eef_quat(s)       |     -0.1       |      0.5       |      0.8       |     -0.1
+r1_grip_qvel         |      0.2       |     -0.2       |      0.0       |     -0.1
+r0_eef_pos           |      0.2       |     -0.2       |      0.6       |     -0.3
+g1_to_h1             |     -0.3       |      0.1       |     -0.1       |      0.0
+r1_grip_qpos         |      0.2       |      0.0       |     -0.0       |      0.0
+pot_quat             |     -0.2       |      0.0       |     -0.3       |      0.2
+pot_pos              |      0.1       |      0.0       |      0.2       |     -0.1
+handle1              |     -0.0       |      0.1       |      0.1       |     -0.1
+handle0              |      0.1       |     -0.0       |      0.0       |     -0.0
+
+```

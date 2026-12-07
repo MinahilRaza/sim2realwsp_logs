@@ -1,0 +1,9 @@
+OUTPUT of code run 54 of at most 150:
+```
+oracle 2-step lookahead: mean |delta a| (j0-6) [0.131 0.08  0.089 0.101 0.182 0.241 0.114]  overall 0.134
+q+tau*dq extrapolation : mean |delta a| (j0-6) [0.01  0.005 0.012 0.004 0.028 0.009 0.031]  overall 0.014
+gain g=1.75            : mean |delta a| (j0-6) [0.187 0.079 0.108 0.051 0.259 0.191 0.132]  overall 0.144
+critical frames j1: orig 0.77 ; extrapolated 0.76 ; gain1.75 0.95
+typical |dq| in critical frames (rad/s): [0.061 0.092 0.037 0.013 0.007 0.073 0.005]  -> shift tau*dq (rad): [0.006 0.009 0.004 0.001 0.001 0.007 0.001]
+
+```

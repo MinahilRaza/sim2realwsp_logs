@@ -1,0 +1,13 @@
+OUTPUT of code run 19 of at most 150:
+```
+train n 100  t_close mean 89.8 | eef above cube center at close: mean 0.0052 sd 0.0102 | above cube top: mean -0.0155 sd 0.0102 | eef above table 0.0259 | g2c x -0.0027 y 0.0047
+target n 20  t_close mean 87.3 | eef above cube center at close: mean 0.0089 sd 0.0140 | above cube top: mean -0.0154 sd 0.0140 | eef above table 0.0334 | g2c x 0.0011 y 0.0039
+target per-ep: center-dist [-0.005  0.024  0.032  0.008  0.014 -0.008  0.032 -0.002 -0.005  0.012  0.011 -0.005  0.006 -0.005  0.015  0.007  0.028 -0.008  0.032 -0.005]
+target per-ep: top-dist [-0.029 -0.     0.007 -0.016 -0.011 -0.032  0.008 -0.026 -0.029 -0.012 -0.013 -0.03  -0.018 -0.03  -0.01  -0.017  0.004 -0.032  0.008 -0.03 ]
+train matched 0-19 center-dist [-0.007  0.025  0.018  0.005  0.016 -0.008  0.002 -0.001 -0.007  0.013  0.012 -0.004  0.008 -0.005  0.016  0.008  0.015 -0.006  0.02  -0.004]
+cube z -3.5mm descent window: mean d a_grip -0.024 (abs 0.024), mean d a_arm [ 0.0231 -0.0001  0.0016 -0.0007  0.016  -0.0072  0.0135]
+g2c z -3.5mm descent window: mean d a_grip -0.011 (abs 0.011), mean d a_arm [ 0.0025  0.0007 -0.0006 -0.0001  0.0022 -0.0029  0.0031]
+both descent window: mean d a_grip -0.035 (abs 0.035), mean d a_arm [ 0.0256  0.0006  0.001  -0.0008  0.0182 -0.0099  0.0166]
+both +3.5mm descent window: mean d a_grip 0.036 (abs 0.036), mean d a_arm [-0.0252 -0.0008 -0.0013  0.0006 -0.0178  0.0106 -0.0169]
+
+```

@@ -1,0 +1,21 @@
+OUTPUT of code run 82 of at most 150:
+```
+--- train: open-hand-far mask: early (t<70) n=6350, mean|d arm| 0.0004, max 0.004, cube tilt max 0.00 deg
+    late (t>=70) n=1776, mean|d arm| 0.2303, tilt median 0.0 deg; episodes: [(0, 9, 0.001, 0.0, True), (1, 18, 0.001, 0.0, True), (2, 12, 0.001, 0.0, True), (3, 8, 0.001, 0.0, True), (4, 5, 0.001, 0.0, True), (5, 13, 0.001, 0.0, True), (6, 15, 0.001, 0.0, True), (7, 8, 0.001, 0.0, True), (8, 10, 0.001, 0.0, False), (9, 10, 0.001, 0.0, True), (10, 6, 0.001, 0.0, True), (11, 13, 0.001, 0.0, True), (12, 14, 0.001, 0.0, True), (13, 11, 0.001, 0.0, True), (14, 12, 0.001, 0.0, True), (15, 27, 0.001, 0.0, True), (16, 33, 0.002, 0.0, True), (17, 17, 0.001, 0.0, True), (18, 33, 0.003, 0.0, True), (19, 10, 0.001, 0.0, True), (20, 1, 0.001, 0.0, True), (21, 14, 0.001, 0.0, True), (22, 12, 0.001, 0.0, False), (23, 56, 0.001, 0.0, True), (24, 9, 0.001, 0.0, True)]
+      tilt   0-  2 deg: n= 1200 mean|d arm| 0.0011
+      tilt   2- 10 deg: n=    8 mean|d arm| 0.0344
+      tilt  45-181 deg: n=  568 mean|d arm| 0.7172
+train  clean episodes (n_ep= 88) near/grasp n=  2696 | mean|d arm| 0.0243 | d a1 -0.017 d a3 +0.007 d a5 +0.007 | a7>0 0.555 -> 0.553 | a7 mean +0.108 -> +0.102
+train  clean episodes (n_ep= 88) lifted     n= 34701 | mean|d arm| 0.0505 | d a1 -0.075 d a3 +0.016 d a5 +0.006 | a7>0 0.805 -> 0.796 | a7 mean +0.554 -> +0.529
+train  other episodes (n_ep= 12) near/grasp n=  2062 | mean|d arm| 0.3364 | d a1 -0.213 d a3 -0.264 d a5 +0.188 | a7>0 0.819 -> 0.811 | a7 mean +0.498 -> +0.214
+train  other episodes (n_ep= 12) lifted     n=  2415 | mean|d arm| 0.0818 | d a1 -0.117 d a3 -0.022 d a5 +0.045 | a7>0 0.929 -> 0.911 | a7 mean +0.639 -> +0.590
+--- target: open-hand-far mask: early (t<70) n=1272, mean|d arm| 0.0005, max 0.004, cube tilt max 0.00 deg
+    late (t>=70) n=321, mean|d arm| 0.0018, tilt median 0.0 deg; episodes: [(0, 42, 0.001, 0.0, True), (1, 18, 0.001, 0.0, True), (2, 12, 0.001, 0.0, True), (3, 8, 0.001, 0.0, True), (4, 5, 0.001, 0.0, True), (5, 13, 0.001, 0.0, True), (6, 15, 0.001, 0.0, False), (7, 8, 0.001, 0.0, True), (8, 42, 0.002, 0.0, True), (9, 10, 0.001, 0.0, True), (10, 6, 0.001, 0.0, True), (11, 13, 0.001, 0.0, True), (12, 14, 0.001, 0.0, True), (13, 11, 0.001, 0.0, True), (14, 12, 0.001, 0.0, True), (15, 5, 0.001, 0.0, False), (16, 29, 0.003, 0.0, False), (17, 17, 0.001, 0.0, True), (18, 31, 0.006, 0.0, True), (19, 10, 0.001, 0.0, True)]
+      tilt   0-  2 deg: n=  318 mean|d arm| 0.0014
+      tilt   2- 10 deg: n=    3 mean|d arm| 0.0387
+target clean episodes (n_ep= 16) near/grasp n=   630 | mean|d arm| 0.0261 | d a1 -0.004 d a3 +0.009 d a5 +0.017 | a7>0 0.559 -> 0.557 | a7 mean +0.092 -> +0.093
+target clean episodes (n_ep= 16) lifted     n=  6105 | mean|d arm| 0.0904 | d a1 -0.067 d a3 +0.010 d a5 +0.021 | a7>0 0.797 -> 0.773 | a7 mean +0.524 -> +0.499
+target other episodes (n_ep=  4) near/grasp n=  1594 | mean|d arm| 0.4563 | d a1 -0.632 d a3 -0.159 d a5 -0.090 | a7>0 0.945 -> 0.692 | a7 mean +0.498 -> +0.137
+target other episodes (n_ep=  4) lifted     n=    78 | mean|d arm| 0.1626 | d a1 -0.267 d a3 +0.030 d a5 -0.070 | a7>0 1.000 -> 0.987 | a7 mean +0.751 -> +0.648
+
+```

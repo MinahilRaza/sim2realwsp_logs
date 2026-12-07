@@ -1,0 +1,13 @@
+OUTPUT of code run 36 of at most 150:
+```
+q2 +0.1                    TARGET: cross t med 14.0, inward med  43.7 (90%  75.4), frac>30 0.72, no-cross 0.00 | TRAIN: cross t med 21.0, inward med  13.1 (90%  50.2), frac>30 0.28, no-cross 0.00
+q2 +0.2                    TARGET: cross t med 12.5, inward med  42.7 (90%  71.3), frac>30 0.68, no-cross 0.00 | TRAIN: cross t med 19.0, inward med   7.7 (90%  42.3), frac>30 0.22, no-cross 0.08
+q2 +0.3                    TARGET: cross t med 12.0, inward med  40.6 (90%  69.3), frac>30 0.65, no-cross 0.03 | TRAIN: cross t med 19.0, inward med  -0.5 (90%  38.7), frac>30 0.12, no-cross 0.18
+q2 -0.1                    TARGET: cross t med 16.0, inward med  49.6 (90%  82.9), frac>30 0.85, no-cross 0.00 | TRAIN: cross t med 23.5, inward med  25.1 (90%  58.3), frac>30 0.44, no-cross 0.00
+q2 -0.2                    TARGET: cross t med 16.5, inward med  52.2 (90%  83.2), frac>30 0.85, no-cross 0.00 | TRAIN: cross t med 24.5, inward med  34.1 (90%  65.5), frac>30 0.56, no-cross 0.00
+q4 +0.1                    TARGET: cross t med 14.0, inward med  47.5 (90%  78.2), frac>30 0.75, no-cross 0.00 | TRAIN: cross t med 22.0, inward med  16.2 (90%  55.7), frac>30 0.34, no-cross 0.00
+q4 +0.2                    TARGET: cross t med 12.5, inward med  47.0 (90%  75.7), frac>30 0.78, no-cross 0.00 | TRAIN: cross t med 21.0, inward med  14.0 (90%  52.5), frac>30 0.30, no-cross 0.00
+eef_z -0.03                TARGET: cross t med 15.0, inward med  46.4 (90%  78.6), frac>30 0.80, no-cross 0.00 | TRAIN: cross t med 22.0, inward med  15.6 (90%  54.1), frac>30 0.40, no-cross 0.00
+eef_z -0.06                TARGET: cross t med 15.0, inward med  46.4 (90%  76.9), frac>30 0.75, no-cross 0.00 | TRAIN: cross t med 22.0, inward med  15.6 (90%  53.3), frac>30 0.40, no-cross 0.02
+
+```

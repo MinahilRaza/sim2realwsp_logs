@@ -1,0 +1,24 @@
+OUTPUT of code run 4 of at most 150:
+```
+seed  0 | train close@6 eefz@close=0.9961 rel=0.1153 xyd=0.2520 succ=True | target close@71 eefz@close=0.9505 rel=0.0881 xyd=0.0132 succ=True
+seed  1 | train close@6 eefz@close=1.0083 rel=0.1275 xyd=0.2924 succ=True | target close@6 eefz@close=1.0083 rel=0.1459 xyd=0.2925 succ=False
+seed  2 | train close@6 eefz@close=1.0000 rel=0.1192 xyd=0.1320 succ=True | target close@28 eefz@close=0.9852 rel=0.1228 xyd=0.0084 succ=True
+seed  3 | train close@6 eefz@close=1.0116 rel=0.1308 xyd=0.2481 succ=True | target close@6 eefz@close=1.0115 rel=0.1491 xyd=0.2482 succ=True
+seed  4 | train close@6 eefz@close=1.0114 rel=0.1305 xyd=0.3147 succ=True | target close@6 eefz@close=1.0114 rel=0.1489 xyd=0.3147 succ=False
+seed  5 | train close@5 eefz@close=1.0107 rel=0.1298 xyd=0.3396 succ=False | target close@6 eefz@close=1.0103 rel=0.1478 xyd=0.3317 succ=False
+seed  6 | train close@53 eefz@close=1.0048 rel=0.1239 xyd=0.0080 succ=True | target close@53 eefz@close=1.0045 rel=0.1421 xyd=0.0103 succ=True
+seed  7 | train close@6 eefz@close=0.9979 rel=0.1170 xyd=0.2597 succ=True | target close@6 eefz@close=0.9979 rel=0.1354 xyd=0.2597 succ=True
+seed  8 | train close@46 eefz@close=0.9538 rel=0.0729 xyd=0.0107 succ=True | target close@46 eefz@close=0.9538 rel=0.0914 xyd=0.0108 succ=True
+seed  9 | train close@56 eefz@close=0.9737 rel=0.0928 xyd=0.0070 succ=True | target close@56 eefz@close=0.9735 rel=0.1110 xyd=0.0091 succ=True
+seed 10 | train close@39 eefz@close=0.9942 rel=0.1133 xyd=0.0021 succ=True | target close@40 eefz@close=0.9937 rel=0.1312 xyd=0.0020 succ=True
+seed 11 | train close@78 eefz@close=0.9871 rel=0.1062 xyd=0.0101 succ=True | target close@77 eefz@close=0.9873 rel=0.1249 xyd=0.0149 succ=True
+seed 12 | train close@45 eefz@close=0.9859 rel=0.1051 xyd=0.0117 succ=True | target close@45 eefz@close=0.9860 rel=0.1236 xyd=0.0114 succ=True
+seed 15 | train close@37 eefz@close=1.0050 rel=0.1242 xyd=0.0104 succ=True | target close@37 eefz@close=1.0050 rel=0.1426 xyd=0.0116 succ=False
+seed 24 | train close@6 eefz@close=1.0207 rel=0.1398 xyd=0.3170 succ=False | target close@6 eefz@close=1.0207 rel=0.1582 xyd=0.3172 succ=False
+seed 25 | train close@6 eefz@close=1.0179 rel=0.1371 xyd=0.2915 succ=True | target close@6 eefz@close=1.0179 rel=0.1555 xyd=0.2916 succ=False
+seed 35 | train close@5 eefz@close=1.0020 rel=0.1211 xyd=0.2890 succ=True | target close@6 eefz@close=1.0016 rel=0.1391 xyd=0.2833 succ=False
+seed 37 | train close@6 eefz@close=1.0147 rel=0.1338 xyd=0.2357 succ=True | target close@6 eefz@close=1.0146 rel=0.1521 xyd=0.2358 succ=False
+seed 39 | train close@5 eefz@close=0.9990 rel=0.1181 xyd=0.3632 succ=False | target close@5 eefz@close=0.9990 rel=0.1365 xyd=0.3633 succ=False
+seed 40 | train close@6 eefz@close=1.0195 rel=0.1387 xyd=0.3607 succ=False | target close@6 eefz@close=1.0195 rel=0.1571 xyd=0.3611 succ=False
+
+```

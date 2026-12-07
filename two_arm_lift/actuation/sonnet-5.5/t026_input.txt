@@ -1,0 +1,27 @@
+OUTPUT of code run 25 of at most 150:
+```
+b2[1]=0.128  z1 mean reach 3.00 grasp 0.07 hold -0.03
+top units by reach-specific joint-1 drive:
+83 W2[1,u]=-0.095 h1 reach -0.66 grasp 0.27 hold 0.58 | contrib reach 0.062 grasp -0.026 hold -0.055 | |W2[:,u]| other rows max 0.105
+37 W2[1,u]=-0.080 h1 reach -0.97 grasp -0.14 hold 0.45 | contrib reach 0.078 grasp 0.011 hold -0.036 | |W2[:,u]| other rows max 0.054
+112 W2[1,u]=0.058 h1 reach 0.97 grasp -0.23 hold -0.73 | contrib reach 0.057 grasp -0.014 hold -0.043 | |W2[:,u]| other rows max 0.092
+52 W2[1,u]=-0.075 h1 reach -0.91 grasp 0.20 hold 0.12 | contrib reach 0.069 grasp -0.015 hold -0.009 | |W2[:,u]| other rows max 0.111
+23 W2[1,u]=-0.070 h1 reach -0.92 grasp -0.06 hold 0.48 | contrib reach 0.064 grasp 0.004 hold -0.034 | |W2[:,u]| other rows max 0.097
+164 W2[1,u]=-0.122 h1 reach -0.20 grasp 0.49 hold 0.32 | contrib reach 0.024 grasp -0.060 hold -0.039 | |W2[:,u]| other rows max 0.073
+175 W2[1,u]=0.080 h1 reach 0.55 grasp 0.16 hold -0.87 | contrib reach 0.044 grasp 0.013 hold -0.070 | |W2[:,u]| other rows max 0.075
+27 W2[1,u]=0.068 h1 reach 0.92 grasp 0.19 hold -0.46 | contrib reach 0.062 grasp 0.013 hold -0.031 | |W2[:,u]| other rows max 0.088
+34 W2[1,u]=-0.082 h1 reach -0.97 grasp -0.16 hold -0.09 | contrib reach 0.079 grasp 0.013 hold 0.007 | |W2[:,u]| other rows max 0.079
+94 W2[1,u]=-0.063 h1 reach -0.89 grasp -0.52 hold 0.82 | contrib reach 0.056 grasp 0.033 hold -0.052 | |W2[:,u]| other rows max 0.060
+177 W2[1,u]=0.083 h1 reach 0.71 grasp 0.20 hold -0.36 | contrib reach 0.059 grasp 0.017 hold -0.030 | |W2[:,u]| other rows max 0.099
+154 W2[1,u]=0.065 h1 reach 0.83 grasp 0.30 hold -0.61 | contrib reach 0.054 grasp 0.019 hold -0.040 | |W2[:,u]| other rows max 0.084
+103 W2[1,u]=0.064 h1 reach 0.59 grasp -0.02 hold -0.72 | contrib reach 0.038 grasp -0.001 hold -0.046 | |W2[:,u]| other rows max 0.082
+210 W2[1,u]=0.046 h1 reach 0.93 grasp -0.17 hold -0.66 | contrib reach 0.043 grasp -0.008 hold -0.030 | |W2[:,u]| other rows max 0.068
+64 W2[1,u]=0.054 h1 reach 0.72 grasp -0.40 hold -0.41 | contrib reach 0.038 grasp -0.021 hold -0.022 | |W2[:,u]| other rows max 0.075
+141 W2[1,u]=-0.070 h1 reach -0.76 grasp -0.54 hold 0.71 | contrib reach 0.054 grasp 0.038 hold -0.050 | |W2[:,u]| other rows max 0.102
+196 W2[1,u]=0.046 h1 reach 0.96 grasp 0.17 hold -0.81 | contrib reach 0.044 grasp 0.008 hold -0.037 | |W2[:,u]| other rows max 0.080
+5 W2[1,u]=-0.067 h1 reach -0.66 grasp -0.17 hold 0.60 | contrib reach 0.044 grasp 0.012 hold -0.041 | |W2[:,u]| other rows max 0.101
+102 W2[1,u]=-0.053 h1 reach -0.73 grasp 0.24 hold 0.52 | contrib reach 0.039 grasp -0.013 hold -0.027 | |W2[:,u]| other rows max 0.088
+144 W2[1,u]=0.049 h1 reach 0.78 grasp -0.26 hold -0.55 | contrib reach 0.038 grasp -0.013 hold -0.027 | |W2[:,u]| other rows max 0.085
+cumulative reach-specific drive of top 5/10/20: 0.44 0.79 1.4  total 2.99
+
+```

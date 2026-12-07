@@ -1,0 +1,21 @@
+OUTPUT of code run 27 of at most 150:
+```
+future-reference check on TARGET recordings. columns: approach arm | approach gripper | approach grip-sign || hold arm | hold gripper | hold sign || all arm | all gripper | all sign
+  velocity reading only (X)          0.329 0.372 0.816 || 0.179 0.077 0.958 || 0.445 0.449 0.760
+  v + 0.03*acc                       0.328 0.380 0.815 || 0.178 0.075 0.960 || 0.444 0.457 0.759
+  v + 0.063*acc                      0.332 0.389 0.808 || 0.185 0.077 0.961 || 0.450 0.466 0.752
+  v + 0.10*acc                       0.341 0.404 0.801 || 0.198 0.080 0.963 || 0.461 0.473 0.755
+  acc x0.5                           0.328 0.372 0.812 || 0.179 0.080 0.956 || 0.447 0.443 0.750
+  acc x0 (mean)                      0.334 0.376 0.806 || 0.184 0.090 0.954 || 0.460 0.444 0.759
+  finger vel x0.5                    0.313 0.373 0.810 || 0.177 0.078 0.956 || 0.434 0.450 0.758
+  finger vel x0                      0.317 0.362 0.820 || 0.175 0.079 0.956 || 0.436 0.447 0.763
+  finger pos + 0.1*fvel              0.333 0.350 0.823 || 0.180 0.078 0.957 || 0.447 0.444 0.764
+  finger pos + 0.1*fvel, fvel x0.5   0.313 0.353 0.822 || 0.177 0.078 0.956 || 0.434 0.445 0.764
+  joint vel x0.8                     0.345 0.434 0.789 || 0.196 0.073 0.965 || 0.453 0.472 0.754
+  acc x0, fvel x0.5                  0.314 0.371 0.811 || 0.182 0.091 0.952 || 0.442 0.437 0.768
+  v+0.063acc, acc x0, fvel x0.5      0.311 0.370 0.810 || 0.173 0.077 0.956 || 0.429 0.431 0.756
+
+2-step autocorrelation in target: joint_vel [0.61 0.97 0.61 0.89 0.75 0.89 0.8 ]  joint_acc [-0.11  0.   -0.17  0.   -0.17 -0.15 -0.18]  finger vel [0.36 0.34]
+2-step autocorrelation in training: joint_vel [0.88 0.96 0.91 0.88 0.92 0.95 0.94]  joint_acc [0.89 0.32 0.93 0.09 0.92 0.9  0.92]  finger vel [0.6  0.58]
+
+```

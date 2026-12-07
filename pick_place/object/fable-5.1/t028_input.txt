@@ -1,0 +1,25 @@
+OUTPUT of code run 27 of at most 150:
+```
+max |delta| per output: [0.16  0.128 0.161 0.219 0.205 0.22  0.168 2.   ]  mean: [0.0166 0.0111 0.0085 0.0239 0.0086 0.0362 0.0049 0.7599]
+grip sign flips: 7400 of 20000 samples; rel z at flips pct 1/10/50: [0.04  0.051 0.166]
+flips where original closes (a7>0) and edited opens: 7400; where original opens and edited closes: 0
+joint action max |delta| (all samples): 0.220, frac > 0.05: 0.0999
+recorded training hold steps: frac rel z > thr: 0.713 (these grasps would be made deeper by the edit, see check 3)
+target ep (seed): tc, first edited-close step, rel z there, hand height above carton top (world) there, success(orig)
+   0 ( 0): tc=72, close@85, relz=0.037, eefz - top = -0.022, orig succ=True
+   1 ( 1): tc=95, close@94, relz=0.065, eefz - top = +0.021, orig succ=False
+   3 ( 3): tc=100, close@104, relz=0.037, eefz - top = -0.019, orig succ=True
+   4 ( 4): tc=93, close@113, relz=0.037, eefz - top = -0.016, orig succ=False
+   5 ( 5): tc=75, close@74, relz=0.093, eefz - top = +0.047, orig succ=False
+   6 ( 6): tc=73, close@84, relz=0.037, eefz - top = -0.023, orig succ=True
+  11 (11): tc=88, close@102, relz=0.036, eefz - top = -0.016, orig succ=True
+  12 (12): tc=67, close@74, relz=0.035, eefz - top = -0.024, orig succ=True
+  13 (15): tc=203, close@206, relz=0.035, eefz - top = -0.029, orig succ=False
+  14 (24): tc=89, close@109, relz=0.036, eefz - top = -0.018, orig succ=False
+  15 (25): tc=87, close@93, relz=0.037, eefz - top = -0.016, orig succ=False
+  16 (35): tc=93, close@92, relz=0.070, eefz - top = +0.013, orig succ=False
+  17 (37): tc=85, close@84, relz=0.080, eefz - top = +0.039, orig succ=False
+  18 (39): tc=112, close@134, relz=0.037, eefz - top = -0.039, orig succ=False
+  19 (40): tc=99, close@98, relz=0.095, eefz - top = +0.041, orig succ=False
+
+```

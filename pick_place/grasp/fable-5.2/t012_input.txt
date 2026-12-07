@@ -1,0 +1,43 @@
+OUTPUT of code run 11 of at most 150:
+```
+            x     y   yaw    tc  w_tc  wmin  w_grasp
+x        1.00 -0.19  0.17  0.91  0.62  0.50     0.00
+y       -0.19  1.00 -0.10 -0.45 -0.37 -0.31     0.05
+yaw      0.17 -0.10  1.00  0.18  0.05  0.17    -0.30
+tc       0.91 -0.45  0.18  1.00  0.58  0.44    -0.01
+w_tc     0.62 -0.37  0.05  0.58  1.00  0.82     0.07
+wmin     0.50 -0.31  0.17  0.44  0.82  1.00     0.03
+w_grasp  0.00  0.05 -0.30 -0.01  0.07  0.03     1.00
+
+share of training episodes with pre-closing (<75 mm at firm close): 0.68
+              x      y    yaw      tc  w_grasp   succ
+preclose                                             
+False     0.177 -0.292  57.81  88.906   45.775  0.656
+True      0.067 -0.221  45.72  60.779   46.485  0.956
+
+by carton y tercile:
+                        w_tc     tc  preclose  succ
+ybin                                               
+(-0.417, -0.286]   71.660004  79.38      0.47  0.65
+(-0.286, -0.198]   68.690002  69.06      0.70  1.00
+(-0.198, -0.0807]  61.669998  60.61      0.88  0.94
+
+by carton x tercile:
+                        w_tc     tc  preclose  succ
+xbin                                               
+(-0.0204, 0.0618]  61.279999  52.38      1.00  0.97
+(0.0618, 0.146]    64.320000  67.39      0.88  0.91
+(0.146, 0.219]     76.730003  90.09      0.15  0.70
+
+Descriptive linear model of a7 pre-activation during approach (training), R^2 = 0.23425262796744972
+  relz(m)          coef    -22.99   coef*std -0.816
+  width(m)         coef    -20.96   coef*std -0.117
+  closing vel sum  coef     +3.85   coef*std +0.095
+  relx             coef     +6.43   coef*std +0.366
+  rely             coef     +1.70   coef*std +0.058
+  eef z            coef    +17.58   coef*std +0.378
+  milk x           coef     -0.75   coef*std -0.050
+  milk y           coef     +0.77   coef*std +0.074
+  const            coef     +0.62   coef*std +0.000
+
+```

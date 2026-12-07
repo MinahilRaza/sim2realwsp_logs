@@ -1,0 +1,19 @@
+OUTPUT of code run 51 of at most 150:
+```
+E1
+   train: appr mean|da| 0.0000 p99 0.003 | close-step shift med +0 |>3| 0.00 | carry a7>0 0.817->0.817 | rise mm med 3.1 [2.9,6.0]
+   target: appr mean|da| 0.0001 p99 0.004 | close-step shift med +0 |>3| 0.00 | carry a7>0 0.857->0.857 | rise mm med 3.5 [2.9,4.8]
+E2
+   train: appr mean|da| 0.0000 p99 0.004 | close-step shift med +0 |>3| 0.00 | carry a7>0 0.817->0.817 | rise mm med 4.5 [4.2,8.7]
+   target: appr mean|da| 0.0001 p99 0.005 | close-step shift med +0 |>3| 0.00 | carry a7>0 0.857->0.857 | rise mm med 5.0 [4.2,7.0]
+R_add
+   train: appr mean|da| 0.0711 p99 0.197 | close-step shift med +0 |>3| 0.00 | carry a7>0 0.817->0.807 | rise mm med 2.4 [0.5,5.9]
+   target: appr mean|da| 0.0703 p99 0.206 | close-step shift med +0 |>3| 0.00 | carry a7>0 0.857->0.850 | rise mm med 2.8 [1.2,4.5]
+R_mul
+   train: appr mean|da| 0.1180 p99 0.322 | close-step shift med +1 |>3| 0.00 | carry a7>0 0.817->0.807 | rise mm med 2.0 [0.2,4.0]
+   target: appr mean|da| 0.1157 p99 0.332 | close-step shift med +0 |>3| 0.00 | carry a7>0 0.857->0.848 | rise mm med 3.1 [1.5,6.2]
+E1+R_add
+   train: appr mean|da| 0.0712 p99 0.197 | close-step shift med +0 |>3| 0.00 | carry a7>0 0.817->0.807 | rise mm med 5.6 [3.7,9.8]
+   target: appr mean|da| 0.0704 p99 0.206 | close-step shift med +0 |>3| 0.00 | carry a7>0 0.857->0.850 | rise mm med 6.1 [4.6,8.6]
+
+```

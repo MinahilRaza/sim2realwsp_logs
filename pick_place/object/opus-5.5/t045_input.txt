@@ -1,0 +1,74 @@
+OUTPUT of code run 44 of at most 150:
+```
+train min eef_z per-episode pct [0.8296 0.875  0.9302] | tipped(>70deg) milk z values pct [0.8123 0.8376 0.8379 0.8568] | n eps tipped 22 | upright resting z median 0.8809
+target min eef_z per-episode pct [0.8309 0.834  0.8884] | tipped(>70deg) milk z values pct [0.8254 0.8379 0.8382 0.8514] | n eps tipped 6 | upright resting z median 0.8624
+seed 1
+ t40 TG eef_z 0.989 rel [-0.115  0.088  0.127] grip -1.00 fq 0.040 tilt 0 | TR eef_z 0.989 rel [-0.115  0.088  0.108] grip -1.00 fq 0.039
+ t50 TG eef_z 0.982 rel [-0.088  0.08   0.119] grip -0.97 fq 0.040 tilt 0 | TR eef_z 0.982 rel [-0.089  0.08   0.101] grip -0.86 fq 0.040
+ t60 TG eef_z 0.975 rel [-0.063  0.073  0.112] grip -0.79 fq 0.040 tilt 0 | TR eef_z 0.974 rel [-0.063  0.075  0.094] grip -0.72 fq 0.040
+ t70 TG eef_z 0.967 rel [-0.043  0.053  0.105] grip -0.76 fq 0.040 tilt 0 | TR eef_z 0.967 rel [-0.042  0.056  0.086] grip -0.66 fq 0.040
+ t80 TG eef_z 0.960 rel [-0.028  0.024  0.097] grip -1.00 fq 0.040 tilt 0 | TR eef_z 0.959 rel [-0.027  0.029  0.079] grip -0.91 fq 0.040
+ t90 TG eef_z 0.952 rel [-0.019 -0.007  0.089] grip -0.40 fq 0.040 tilt 0 | TR eef_z 0.952 rel [-0.016  0.     0.071] grip -0.44 fq 0.040
+ t100 TG eef_z 0.923 rel [-0.016 -0.013  0.061] grip -0.67 fq 0.023 tilt 0 | TR eef_z 0.930 rel [-0.01  -0.003  0.046] grip +0.70 fq 0.027
+ t110 TG eef_z 0.928 rel [-0.013 -0.011  0.062] grip +1.00 fq 0.007 tilt 9 | TR eef_z 0.934 rel [-0.011 -0.007  0.045] grip +1.00 fq 0.024
+ t120 TG eef_z 0.937 rel [-0.007 -0.019  0.063] grip +1.00 fq 0.004 tilt 17 | TR eef_z 0.943 rel [-0.007 -0.008  0.046] grip +1.00 fq 0.024
+ t130 TG eef_z 0.948 rel [-0.001 -0.02   0.064] grip +1.00 fq 0.004 tilt 18 | TR eef_z 0.958 rel [-0.004 -0.01   0.047] grip +1.00 fq 0.024
+ t140 TG eef_z 0.960 rel [ 0.006 -0.018  0.065] grip +1.00 fq 0.004 tilt 19 | TR eef_z 0.983 rel [-0.002 -0.011  0.048] grip +1.00 fq 0.024
+ t150 TG eef_z 0.972 rel [ 0.012 -0.015  0.065] grip +1.00 fq 0.004 tilt 21 | TR eef_z 1.017 rel [-0.001 -0.013  0.048] grip +1.00 fq 0.024
+ t160 TG eef_z 0.986 rel [0.001 0.035 0.123] grip +1.00 fq 0.001 tilt 0 | TR eef_z 1.034 rel [ 0.003 -0.015  0.048] grip +0.80 fq 0.024
+ t170 TG eef_z 1.008 rel [-0.009  0.061  0.146] grip -1.00 fq 0.010 tilt 0 | TR eef_z 1.015 rel [ 0.01  -0.015  0.057] grip -0.36 fq 0.025
+ t180 TG eef_z 0.990 rel [0.002 0.026 0.128] grip -0.74 fq 0.028 tilt 0 | TR eef_z 1.030 rel [ 0.085 -0.045  0.155] grip +0.45 fq 0.034
+ t190 TG eef_z 0.960 rel [ 0.005 -0.     0.097] grip +1.00 fq 0.033 tilt 0 | TR eef_z 1.005 rel [ 0.04 -0.04  0.13] grip +0.08 fq 0.035
+seed 4
+ t40 TG eef_z 0.992 rel [-0.105  0.11   0.129] grip -1.00 fq 0.040 tilt 0 | TR eef_z 0.992 rel [-0.106  0.109  0.111] grip -1.00 fq 0.040
+ t50 TG eef_z 0.984 rel [-0.081  0.097  0.122] grip -1.00 fq 0.040 tilt 0 | TR eef_z 0.984 rel [-0.081  0.097  0.104] grip -1.00 fq 0.040
+ t60 TG eef_z 0.977 rel [-0.059  0.079  0.115] grip -1.00 fq 0.040 tilt 0 | TR eef_z 0.977 rel [-0.059  0.082  0.096] grip -0.89 fq 0.040
+ t70 TG eef_z 0.971 rel [-0.043  0.052  0.108] grip -1.00 fq 0.040 tilt 0 | TR eef_z 0.970 rel [-0.042  0.056  0.09 ] grip -1.00 fq 0.040
+ t80 TG eef_z 0.964 rel [-0.033  0.018  0.102] grip -1.00 fq 0.040 tilt 0 | TR eef_z 0.964 rel [-0.031  0.023  0.083] grip -0.95 fq 0.040
+ t90 TG eef_z 0.957 rel [-0.026 -0.011  0.095] grip -0.42 fq 0.040 tilt 0 | TR eef_z 0.958 rel [-0.023 -0.006  0.077] grip -0.52 fq 0.040
+ t100 TG eef_z 0.923 rel [-0.024 -0.01   0.06 ] grip -1.00 fq 0.022 tilt 0 | TR eef_z 0.945 rel [-0.009 -0.004  0.066] grip +1.00 fq 0.023
+ t110 TG eef_z 0.911 rel [-0.017 -0.007  0.046] grip +1.00 fq 0.027 tilt 12 | TR eef_z 0.953 rel [-0.006 -0.004  0.066] grip +1.00 fq 0.019
+ t120 TG eef_z 0.915 rel [-0.01  -0.013  0.046] grip -0.72 fq 0.015 tilt 27 | TR eef_z 0.958 rel [-0.001 -0.009  0.067] grip +1.00 fq 0.019
+ t130 TG eef_z 0.901 rel [-0.04   0.007  0.063] grip -0.63 fq 0.038 tilt 90 | TR eef_z 0.965 rel [ 0.004 -0.012  0.067] grip +1.00 fq 0.019
+ t140 TG eef_z 0.893 rel [-0.033 -0.003  0.055] grip -0.09 fq 0.040 tilt 90 | TR eef_z 0.975 rel [ 0.01  -0.013  0.067] grip +1.00 fq 0.019
+ t150 TG eef_z 0.886 rel [-0.028 -0.013  0.048] grip -0.01 fq 0.040 tilt 90 | TR eef_z 1.001 rel [ 0.013 -0.016  0.066] grip +1.00 fq 0.019
+ t160 TG eef_z 0.865 rel [-0.038 -0.03   0.026] grip +0.74 fq 0.035 tilt 90 | TR eef_z 1.026 rel [ 0.018 -0.006  0.069] grip +1.00 fq 0.028
+ t170 TG eef_z 0.857 rel [-0.044 -0.035  0.019] grip +0.89 fq 0.011 tilt 90 | TR eef_z 1.040 rel [ 0.022 -0.007  0.067] grip +1.00 fq 0.027
+ t180 TG eef_z 0.854 rel [-0.044 -0.038  0.016] grip +0.12 fq 0.007 tilt 90 | TR eef_z 1.002 rel [ 0.031 -0.01   0.068] grip -1.00 fq 0.024
+ t190 TG eef_z 0.851 rel [-0.045 -0.04   0.013] grip +0.04 fq 0.011 tilt 90 | TR eef_z 1.005 rel [-0.005 -0.019  0.128] grip -0.10 fq 0.027
+seed 35
+ t40 TG eef_z 0.982 rel [-0.124  0.09   0.119] grip -1.00 fq 0.039 tilt 0 | TR eef_z 0.982 rel [-0.125  0.09   0.101] grip -1.00 fq 0.039
+ t50 TG eef_z 0.975 rel [-0.097  0.082  0.112] grip -1.00 fq 0.040 tilt 0 | TR eef_z 0.974 rel [-0.097  0.083  0.093] grip -1.00 fq 0.040
+ t60 TG eef_z 0.968 rel [-0.071  0.073  0.105] grip -1.00 fq 0.040 tilt 0 | TR eef_z 0.967 rel [-0.071  0.074  0.086] grip -1.00 fq 0.040
+ t70 TG eef_z 0.960 rel [-0.05   0.053  0.098] grip -1.00 fq 0.040 tilt 0 | TR eef_z 0.960 rel [-0.049  0.058  0.079] grip -1.00 fq 0.040
+ t80 TG eef_z 0.954 rel [-0.036  0.02   0.091] grip -1.00 fq 0.040 tilt 0 | TR eef_z 0.953 rel [-0.035  0.027  0.072] grip -1.00 fq 0.040
+ t90 TG eef_z 0.942 rel [-0.024  0.002  0.08 ] grip -0.39 fq 0.040 tilt 0 | TR eef_z 0.945 rel [-0.023  0.003  0.064] grip -0.68 fq 0.040
+ t100 TG eef_z 0.914 rel [-0.02  -0.002  0.053] grip +0.40 fq 0.015 tilt 3 | TR eef_z 0.917 rel [-0.015  0.005  0.036] grip +1.00 fq 0.024
+ t110 TG eef_z 0.924 rel [-0.013  0.001  0.059] grip -1.00 fq 0.002 tilt 8 | TR eef_z 0.924 rel [-0.014  0.004  0.035] grip +1.00 fq 0.022
+ t120 TG eef_z 0.930 rel [-0.021 -0.001  0.068] grip +1.00 fq 0.001 tilt 0 | TR eef_z 0.931 rel [-0.012  0.002  0.037] grip +1.00 fq 0.022
+ t130 TG eef_z 0.944 rel [-0.024  0.039  0.081] grip +1.00 fq 0.001 tilt 0 | TR eef_z 0.940 rel [-0.01   0.     0.037] grip +1.00 fq 0.022
+ t140 TG eef_z 0.974 rel [-0.021  0.04   0.112] grip +1.00 fq 0.002 tilt 0 | TR eef_z 0.948 rel [-0.008 -0.002  0.038] grip +1.00 fq 0.022
+ t150 TG eef_z 0.992 rel [-0.022  0.044  0.13 ] grip +1.00 fq 0.004 tilt 0 | TR eef_z 0.967 rel [-0.005  0.     0.04 ] grip +1.00 fq 0.027
+ t160 TG eef_z 0.992 rel [-0.007  0.034  0.13 ] grip -1.00 fq 0.033 tilt 0 | TR eef_z 0.986 rel [-0.002  0.007  0.042] grip +1.00 fq 0.033
+ t170 TG eef_z 0.977 rel [-0.003 -0.004  0.115] grip +0.38 fq 0.039 tilt 0 | TR eef_z 1.003 rel [-0.002  0.011  0.044] grip +1.00 fq 0.035
+ t180 TG eef_z 0.924 rel [-0.028 -0.019  0.062] grip -1.00 fq 0.024 tilt 0 | TR eef_z 1.037 rel [-0.006  0.001  0.043] grip +1.00 fq 0.027
+ t190 TG eef_z 0.921 rel [-0.023 -0.027  0.056] grip -0.21 fq 0.019 tilt 12 | TR eef_z 1.060 rel [-0.017 -0.014  0.117] grip +0.05 fq 0.009
+seed 39
+ t40 TG eef_z 0.978 rel [-0.157  0.123  0.116] grip -0.79 fq 0.039 tilt 0 | TR eef_z 0.979 rel [-0.157  0.122  0.098] grip -0.68 fq 0.039
+ t50 TG eef_z 0.970 rel [-0.132  0.114  0.107] grip -0.87 fq 0.040 tilt 0 | TR eef_z 0.970 rel [-0.132  0.114  0.089] grip -0.77 fq 0.039
+ t60 TG eef_z 0.961 rel [-0.107  0.111  0.099] grip -0.97 fq 0.040 tilt 0 | TR eef_z 0.962 rel [-0.107  0.11   0.081] grip -0.82 fq 0.040
+ t70 TG eef_z 0.953 rel [-0.084  0.104  0.091] grip -1.00 fq 0.040 tilt 0 | TR eef_z 0.953 rel [-0.084  0.104  0.073] grip -1.00 fq 0.040
+ t80 TG eef_z 0.945 rel [-0.068  0.083  0.083] grip -1.00 fq 0.040 tilt 0 | TR eef_z 0.946 rel [-0.067  0.086  0.065] grip -0.94 fq 0.040
+ t90 TG eef_z 0.938 rel [-0.056  0.056  0.076] grip -0.94 fq 0.040 tilt 0 | TR eef_z 0.939 rel [-0.054  0.062  0.058] grip -0.78 fq 0.040
+ t100 TG eef_z 0.933 rel [-0.048  0.031  0.07 ] grip -0.61 fq 0.040 tilt 0 | TR eef_z 0.933 rel [-0.046  0.036  0.052] grip -0.58 fq 0.040
+ t110 TG eef_z 0.929 rel [-0.037  0.018  0.066] grip +0.37 fq 0.040 tilt 0 | TR eef_z 0.929 rel [-0.035  0.024  0.048] grip +0.46 fq 0.040
+ t120 TG eef_z 0.914 rel [-0.038 -0.005  0.05 ] grip +0.40 fq 0.021 tilt 5 | TR eef_z 0.905 rel [-0.041  0.002  0.023] grip -1.00 fq 0.019
+ t130 TG eef_z 0.901 rel [-0.042 -0.014  0.034] grip +0.57 fq 0.023 tilt 19 | TR eef_z 0.876 rel [-0.048  0.001 -0.008] grip -0.80 fq 0.018
+ t140 TG eef_z 0.874 rel [-0.059 -0.002  0.011] grip +0.85 fq 0.023 tilt 48 | TR eef_z 0.851 rel [-0.069  0.01  -0.03 ] grip +1.00 fq 0.018
+ t150 TG eef_z 0.858 rel [-0.06  -0.004 -0.004] grip +1.00 fq 0.023 tilt 50 | TR eef_z 0.854 rel [-0.07   0.005 -0.027] grip -1.00 fq 0.018
+ t160 TG eef_z 0.859 rel [-0.058 -0.003 -0.004] grip +1.00 fq 0.003 tilt 51 | TR eef_z 0.857 rel [-0.07   0.001 -0.024] grip +1.00 fq 0.018
+ t170 TG eef_z 0.857 rel [-0.056 -0.005 -0.006] grip -0.13 fq 0.002 tilt 51 | TR eef_z 0.857 rel [-0.069  0.002 -0.024] grip +1.00 fq 0.015
+ t180 TG eef_z 0.856 rel [-0.057 -0.009 -0.007] grip +1.00 fq 0.007 tilt 51 | TR eef_z 0.857 rel [-0.07   0.003 -0.024] grip +1.00 fq 0.015
+ t190 TG eef_z 0.854 rel [-0.057 -0.012 -0.008] grip +1.00 fq 0.007 tilt 51 | TR eef_z 0.856 rel [-0.07   0.004 -0.025] grip +1.00 fq 0.015
+
+```

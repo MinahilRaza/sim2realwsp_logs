@@ -1,0 +1,14 @@
+OUTPUT of code run 50 of at most 150:
+```
+finger qpos mean [ 0.0246 -0.0249] sd [0.0083 0.0083] | qvel mean [ 0.0001 -0.    ] sd [0.0151 0.0158] clip 10.0
+ train  approach gap mm pct5/50/95 [66.9 79.4 79.9]  x56 pct5/50/95 [1.07 1.81 1.84] x57 [-1.83 -1.79 -1.04]
+ train  carry    gap mm pct5/50/95 [25.  41.6 56.1]  x56 pct5/50/95 [-1.45 -0.51  0.22] x57 [-0.43  0.45  1.49]
+ target approach gap mm pct5/50/95 [66.9 79.1 79.9]  x56 pct5/50/95 [1.07 1.79 1.84] x57 [-1.83 -1.78 -1.04]
+ target carry    gap mm pct5/50/95 [48.7 51.  70. ]  x56 pct5/50/95 [-0.25 -0.01  1.14] x57 [-1.45 -0.3   0.03]
+half_tr range 0.02 0.022  half_tg 0.024 0.025
+train carry gap/(2*half) pct 5/25/50/75/95 [0.505 0.948 0.98  1.012 1.239]
+target carry gap/(2*half) pct 5/25/50/75/95 [1.005 1.013 1.056 1.244 1.436]
+finger-effect action (median over eps): [ 0.102 -0.125  0.204 -0.119 -0.022  0.093 -0.208 -0.092]
+equilibrium displacement if train-like fingers: dx,dy,dz mm, rot deg (median): [-7.81  1.99  4.35  0.33]  |dx|,|dy| median [7.81 1.99]
+
+```

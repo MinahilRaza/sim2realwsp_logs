@@ -1,0 +1,22 @@
+OUTPUT of code run 13 of at most 150:
+```
+a7<0 fraction and long opening runs (>=5) on lifted steps:
+ raw 0.219, 44
+ lateral smoothed 0.073, 13
+ in-plane smoothed 0.191, 35
+ all joints smoothed 0.025, 5
+train hold
+        eefz      fw      dz   cubez  |g2c_xy|      wy
+5%   0.8552  0.0284 -0.0150  0.8523    0.0009  0.0301
+50%  0.8627  0.0416  0.0001  0.8632    0.0101  0.0339
+95%  0.8728  0.0562  0.0079  0.8713    0.0229  0.0388 
+target hold
+        eefz      fw      dz   cubez  |g2c_xy|      wy
+5%   0.8521  0.0389 -0.0188  0.8454    0.0009  0.0201
+50%  0.8647  0.0415 -0.0014  0.8613    0.0087  0.0363
+95%  0.8790  0.0517  0.0078  0.8754    0.0176  0.0531
+train a7 by fw bins (lifted):  [(0.03, 0.64), (0.038, 0.53), (0.041, 0.61), (0.043, 0.63), (0.046, 0.5)]
+target a7 by fw bins (lifted):  [(0.03, 0.16), (0.038, 0.6), (0.041, 0.45), (0.043, 0.49), (0.046, 0.33)]
+grip-row |dout/dx|*std summed per field at lifted target states: {'cube_pos': 0.45, 'cube_quat': 0.36, 'gripper_to_cube_pos': 0.3, 'joint_pos': 0.4, 'joint_pos_cos': 0.4, 'joint_pos_sin': 0.38, 'joint_vel': 0.71, 'joint_acc': 0.73, 'eef_pos': 0.1, 'eef_quat': 0.3, 'eef_quat_site': 0.3, 'gripper_qpos': 0.08, 'gripper_qvel': 0.2}
+
+```

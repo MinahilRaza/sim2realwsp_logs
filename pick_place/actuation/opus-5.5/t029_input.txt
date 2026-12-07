@@ -1,0 +1,15 @@
+OUTPUT of code run 28 of at most 150:
+```
+target states: scale(acc, vel)   far a7>0 | at-grasp a7>0 | mean |da_joints|
+   acc x1.0 vel x1.0            0.292 | 0.958 | 0.000
+   acc x1.3 vel x1.2            0.215 | 0.938 | 0.063
+   acc x1.6 vel x1.4            0.180 | 0.906 | 0.114
+   acc x1.8 vel x1.4            0.178 | 0.917 | 0.124
+   acc x1.6 vel x1.0            0.301 | 0.948 | 0.063
+   acc x1.0 vel x1.4            0.175 | 0.938 | 0.089
+   acc x2.0 vel x1.8            0.161 | 0.896 | 0.185
+train states (should stay sensible):
+   acc x1.0 vel x1.0            0.225 | 0.989 | 0.000
+   acc x1.6 vel x1.4            0.173 | 0.956 | 0.121
+
+```

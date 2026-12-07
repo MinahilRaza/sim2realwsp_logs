@@ -1,0 +1,13 @@
+OUTPUT of code run 45 of at most 150:
+```
+train: contact lag (steps) mean 2.0; |off| at close 11.2 mm, at contact 11.0 mm; lateral speed at close 1.31 mm/step
+corr(off_contact, off_close+v*lag) x 0.98 y 0.97 ; corr(off_contact, off_close) x 0.99 y 0.99
+mean eef velocity at close (x,y) [1.2  0.21] mm/step; mean commanded lateral (x,y) [0.77 0.25] mm/step; mean off at contact [-2.7  4.5]
+a7 first positive (3 consecutive) at t_close mean 88.6; eef z at close 0.8287
+pre-close near states: 735
+k=1.0: centring slope x 0.002 y 0.009 (mm/step per mm); approach frac a7>0 0.117; mean first-close t 83.7 (orig data 88.6); d at first close 25.9 mm
+k=1.5: centring slope x 0.003 y 0.028 (mm/step per mm); approach frac a7>0 0.138; mean first-close t 82.9 (orig data 88.6); d at first close 26.4 mm
+k=2.0: centring slope x 0.005 y 0.046 (mm/step per mm); approach frac a7>0 0.168; mean first-close t 81.4 (orig data 88.6); d at first close 29.0 mm
+k=3.0: centring slope x 0.008 y 0.073 (mm/step per mm); approach frac a7>0 0.230; mean first-close t 76.5 (orig data 88.6); d at first close 39.7 mm
+
+```

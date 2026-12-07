@@ -1,0 +1,22 @@
+OUTPUT of code run 74 of at most 150:
+```
+importance rank of unit 61 in layer 0: 0 of 256 ; chosen UB=191 (imp 0.3944, median 0.7698) ; UC=164 (imp 0.0101, median 0.0533)
+lag states n=1127 (frictional, f0>8mm: 627). raw (pre-clip) output of depth joint 3 in frictional lag states: q50 2.04 q90 2.36 q99 3.00 max 3.23 ; relief on joint 3 = -3.01
+frictional lag states with candidate: depth cmd q05 7.5 q50 33.5 q95 34.4 ; frac >= -5: 0.986 ; a7 q50 -1.92 q95 -1.31 max -0.02
+   sideways cmd mean -10.7 (reread-only -10.6) ; along-handle cmd mean 3.6 (reread-only 11.5)
+TRAIN gates off (n=48883): candidate vs reread-only commanded displacement difference: mean abs [x y z] [0.13 0.42 0.11] mm/step, q99 of norm 2.15 ; action diff norm mean 0.0257 max 0.175 ; a7 diff mean abs 0.0038, sign flips of a7 vs reread-only: 0.0017
+TARGET gates off (n=8978): candidate vs reread-only commanded displacement difference: mean abs [x y z] [0.11 0.61 0.11] mm/step, q99 of norm 2.15 ; action diff norm mean 0.0318 max 0.136 ; a7 diff mean abs 0.0045, sign flips of a7 vs reread-only: 0.0019
+
+per jam set with final candidate: [x y z] a7 | gates A B C
+  tg5 (persist)    [ 32. -12.   2.] -1.97 | 1.00 0.00 1.00
+  tg14 (persist)   [11.  2. 13.] -1.93 | 0.88 0.00 0.98
+  tr11 (persist)   [ 8. -5. 14.] -1.63 | 0.66 0.00 0.89
+  tg6 (brief)      [30. -5.  2.] -1.95 | 0.96 0.00 0.97
+  tg16 (brief)     [ 23. -14.   4.] -1.73 | 0.98 0.15 0.85
+  tg18/19 (brief)  [25. -3.  4.] -1.17 | 0.63 0.00 0.84
+  tr53 (brief)     [ 17. -15.   1.] -1.10 | 0.90 0.37 0.59
+  tg7 (pinned)     [-14. -22.   8.] -0.56 | 0.99 0.83 0.16
+  tg9 (pinned)     [  2. -28.  -1.] -0.23 | 1.00 0.97 0.03
+  tr9 (pinned)     [ 12. -30.  -5.] -0.05 | 0.99 0.96 0.04
+
+```

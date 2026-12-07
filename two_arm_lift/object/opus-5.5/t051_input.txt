@@ -1,0 +1,11 @@
+OUTPUT of code run 50 of at most 150:
+```
+max |policy - recorded| train: 0.0
+max |policy - recorded| target: 0.0
+TRAIN open-loop replay robot 0 median err cm t=5,10,15,20,25,30: [0.05 0.17 0.27 0.47 0.62 1.12] 90pct [0.09 0.31 0.58 0.95 1.27 2.42]
+TRAIN open-loop replay robot 1 median err cm t=5,10,15,20,25,30: [0.11 0.25 0.35 0.46 0.58 0.8 ] 90pct [0.19 0.38 0.55 0.66 0.85 3.41]
+TARGET open-loop replay robot 0 median err cm t=5,10,15,20,25,30: [0.05 0.23 0.51 1.62 3.71 4.43] 90pct [0.1  0.46 1.69 3.64 6.33 9.26]
+TARGET open-loop replay robot 1 median err cm t=5,10,15,20,25,30: [0.14 0.34 0.47 0.61 1.33 3.87] 90pct [ 0.22  0.72  2.49  5.88  9.02 12.94]
+max normalized abs err per field (steps1-5): {'pot_pos': np.float64(0.001), 'pot_quat': np.float64(0.0), 'handle0_xpos': np.float64(0.001), 'handle1_xpos': np.float64(0.001), 'gripper0_to_handle0': np.float64(0.051), 'gripper1_to_handle1': np.float64(0.027), 'robot0_joint_pos': np.float64(0.053), 'robot0_joint_pos_cos': np.float64(0.02), 'robot0_joint_pos_sin': np.float64(0.053), 'robot0_joint_vel': np.float64(0.461), 'robot0_joint_acc': np.float64(0.319), 'robot0_eef_pos': np.float64(0.012), 'robot0_eef_quat': np.float64(0.009), 'robot0_eef_quat_site': np.float64(1.835), 'robot0_gripper_qpos': np.float64(0.29), 'robot0_gripper_qvel': np.float64(1.44), 'robot1_joint_pos': np.float64(0.044), 'robot1_joint_pos_cos': np.float64(0.018), 'robot1_joint_pos_sin': np.float64(0.044), 'robot1_joint_vel': np.float64(0.496), 'robot1_joint_acc': np.float64(0.245), 'robot1_eef_pos': np.float64(0.007), 'robot1_eef_quat': np.float64(0.03), 'robot1_eef_quat_site': np.float64(0.023), 'robot1_gripper_qpos': np.float64(0.201), 'robot1_gripper_qvel': np.float64(1.145)}
+
+```

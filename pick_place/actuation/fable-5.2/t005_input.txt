@@ -1,0 +1,60 @@
+OUTPUT of code run 4 of at most 150:
+```
+saturated-run length >= 6: median dq per step (rad) train | target | ratio | n
+  joint 0: 0.00803 | 0.00575 | 0.72 | 2625, 616
+  joint 1: 0.00800 | 0.00569 | 0.71 | 11681, 4005
+  joint 2: 0.00764 | 0.00236 | 0.31 | 3217, 1110
+  joint 3: 0.00788 | 0.00559 | 0.71 | 6977, 2819
+  joint 4: 0.00727 | 0.00509 | 0.70 | 4572, 2006
+  joint 5: 0.00754 | 0.00526 | 0.70 | 8360, 3183
+  joint 6: 0.00699 | 0.00486 | 0.69 | 10967, 4132
+saturated-run length >= 10: median dq per step (rad) train | target | ratio | n
+  joint 0: 0.00803 | 0.00580 | 0.72 | 1983, 302
+  joint 1: 0.00801 | 0.00570 | 0.71 | 10245, 3562
+  joint 2: 0.00763 | 0.00159 | 0.21 | 2509, 939
+  joint 3: 0.00788 | 0.00560 | 0.71 | 5952, 2330
+  joint 4: 0.00727 | 0.00511 | 0.70 | 3590, 1489
+  joint 5: 0.00754 | 0.00526 | 0.70 | 7222, 2894
+  joint 6: 0.00697 | 0.00488 | 0.70 | 9511, 3486
+saturated-run length >= 15: median dq per step (rad) train | target | ratio | n
+  joint 0: 0.00803 | 0.00580 | 0.72 | 1355, 199
+  joint 1: 0.00801 | 0.00570 | 0.71 | 8835, 3213
+  joint 2: 0.00759 | 0.00111 | 0.15 | 1877, 806
+  joint 3: 0.00788 | 0.00560 | 0.71 | 5056, 2044
+  joint 4: 0.00723 | 0.00508 | 0.70 | 2749, 1122
+  joint 5: 0.00754 | 0.00527 | 0.70 | 6090, 2604
+  joint 6: 0.00696 | 0.00486 | 0.70 | 8133, 3028
+TRAIN corr of joint_vel[t] with (q[t+k+1]-q[t+k])/dt for k=-3..2 (all joints pooled)
+   k=-4: corr 0.7155  rms diff 0.0568
+   k=-3: corr 0.8316  rms diff 0.0440
+   k=-2: corr 0.7725  rms diff 0.0509
+   k=-1: corr 0.9086  rms diff 0.0331
+   k=+0: corr 0.8081  rms diff 0.0468
+   k=+1: corr 0.8580  rms diff 0.0406
+   k=+2: corr 0.7343  rms diff 0.0546
+TARGET corr of joint_vel[t] with (q[t+k+1]-q[t+k])/dt for k=-3..2 (all joints pooled)
+   k=-4: corr 0.7253  rms diff 0.0509
+   k=-3: corr 0.7852  rms diff 0.0451
+   k=-2: corr 0.8929  rms diff 0.0318
+   k=-1: corr 0.9861  rms diff 0.0115
+   k=+0: corr 0.9761  rms diff 0.0151
+   k=+1: corr 0.8766  rms diff 0.0341
+   k=+2: corr 0.7713  rms diff 0.0464
+
+FK fit rms on train (m): 5.429349e-05
+  target: eef_pos[t] vs FK(joint_pos[t-3]) rms 0.00549
+  target: eef_pos[t] vs FK(joint_pos[t-2]) rms 0.00376
+  target: eef_pos[t] vs FK(joint_pos[t-1]) rms 0.00203
+  target: eef_pos[t] vs FK(joint_pos[t+0]) rms 0.00090
+  target: eef_pos[t] vs FK(joint_pos[t+1]) rms 0.00210
+  target: eef_pos[t] vs FK(joint_pos[t+2]) rms 0.00383
+  target: eef_pos[t] vs FK(joint_pos[t+3]) rms 0.00555
+  train : eef_pos[t] vs FK(joint_pos[t-3]) rms 0.00628
+  train : eef_pos[t] vs FK(joint_pos[t-2]) rms 0.00422
+  train : eef_pos[t] vs FK(joint_pos[t-1]) rms 0.00211
+  train : eef_pos[t] vs FK(joint_pos[t+0]) rms 0.00006
+  train : eef_pos[t] vs FK(joint_pos[t+1]) rms 0.00217
+  train : eef_pos[t] vs FK(joint_pos[t+2]) rms 0.00426
+  train : eef_pos[t] vs FK(joint_pos[t+3]) rms 0.00629
+
+```

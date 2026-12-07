@@ -1,0 +1,117 @@
+OUTPUT of code run 42 of at most 150:
+```
+def build_edit_G(G, kappa, w=0.0):
+    L, c0 = shift_linear_map2(kappa, w)
+    W0 = load_original('W0'); b0 = load_original('b0')
+    M = (G / sig[:, None]) @ L * sig[None, :]
+    Wd = {k: load_original(k) for k in NAMES}
+    Wd['W0'] = W0 @ (np.eye(64) + M); Wd['b0'] = b0 + W0 @ ((G / sig[:, None]) @ (L @ mu + c0))
+    return Wd
+
+-----
+def G_from_A(Aq, Qxy, Qz):
+    G = np.zeros((64, 3)); G[10:13] = np.eye(3); G[7:10] = np.eye(3); G[49:52] = -np.eye(3)
+    G[14:21] = -Aq
+    G[21:28, :2] = np.sin(Qxy)[:, None] * Aq[:, :2]; G[21:28, 2] = np.sin(Qz) * Aq[:, 2]
+    G[28:35, :2] = -np.cos(Qxy)[:, None] * Aq[:, :2]; G[28:35, 2] = -np.cos(Qz) * Aq[:, 2]
+    return G
+
+-----
+def apply_inject(O, delta, mode):
+    O2 = O.copy()
+    if mode == 'T1 HP+H2E':
+        O2[:, 3:6] += delta; O2[:, 10:13] += delta
+    elif mode == 'T3 H2E':
+        O2[:, 10:13] += delta
+    elif mode == 'T2 H2E+D2E-EEF':
+        O2[:, 10:13] += delta; O2[:, 7:10] += delta; O2[:, 49:52] -= delta
+    elif mode == 'T4 HP+H2E+D2E-EEF':
+        O2[:, 3:6] += delta; O2[:, 10:13] += delta; O2[:, 7:10] += delta; O2[:, 49:52] -= delta
+    elif mode == 'T5 H2E+D2E':
+        O2[:, 10:13] += delta; O2[:, 7:10] += delta
+    elif mode == 'none':
+        pass
+    return O2
+
+-----
+def equiv_test(Wd, O, l, nn, SGRID=np.array([-0.075, -0.06, -0.045, -0.03, -0.015, 0.0, 0.015])):
+    up = np.cross(l, nn); tw0, a0 = twist_net(W, O)
+    vl = []; out = {}
+    for s in SGRID:
+        Oc = cf_obs(O, s * l[:, :]); tw, a = twist_net(Wd, Oc)
+        vl.append((((tw[:, :3] - tw0[:, :3]) * l).sum(1)).mean() * 1000)
+        if abs(s + 0.045) < 1e-9:
+            out['res'] = np.sqrt(((tw[:, :3] - tw0[:, :3]) ** 2).sum(1).mean()) * 1000
+            out['dn'] = (((tw[:, :3] - tw0[:, :3]) * nn).sum(1)).mean() * 1000
+            out['dup'] = (((tw[:, :3] - tw0[:, :3]) * up).sum(1)).mean() * 1000
+            out['da7'] = (a[:, 7] - a0[:, 7]).mean(); out['abs_da7'] = np.abs(a[:, 7] - a0[:, 7]).mean()
+    vl = np.array(vl)
+    out['sstar'] = np.interp(0.0, vl[::-1], SGRID[::-1]) * 1000 if (vl.max() > 0 and vl.min() < 0) else np.nan
+    return out
+
+-----
+def cf_obs(O, disp):
+    O2 = O.copy()
+    q2 = ik_displace(O[:, 14:21], disp)
+    O2[:, 14:21] = q2; O2[:, 21:28] = np.cos(q2); O2[:, 28:35] = np.sin(q2)
+    E2 = fk_full(q2)[0]
+    O2[:, 49:52] = E2; O2[:, 10:13] = O[:, 3:6] - E2; O2[:, 7:10] = O[:, 0:3] - E2
+    return O2
+
+-----
+def shift_linear_map4(kappa, yaw_gain=1.0):
+    # Delta = kappa*LAM*[(D - S) + c_est],  c_est = cbar + hinge*C_SEC + dpsi_hat * CPRIME   (z part exact)
+    # dpsi_hat = [ (S-D)_xy . ub - a_hat(q) - F_SEC*hinge ] / 0.10 ,  a_hat(q) = -0.05 - 0.125*(ALPHA_Q*q + BETA_S*sin q), sin q = -(S_z - D_z + 0.025)/0.125
+    L = np.zeros((3, 64)); c0 = np.zeros(3)
+    L[:, 0:3] += np.eye(3); L[:, 3:6] -= np.eye(3)
+    c0 += CBAR; L[:, 6] += C_SEC
+    F_SEC = (-0.175 * (np.cos(H_SEC) - 1) + 0.10 * np.sin(H_SEC)) / H_SEC
+    dl = np.zeros(64); d0 = 0.0                                        # dpsi_hat = dl . obs + d0
+    dl[3:5] += ub[:2] / 0.10; dl[0:2] -= ub[:2] / 0.10                  # (S-D)_xy . ub / 0.10
+    d0 += 0.05 / 0.10                                                   # - a_hat constant part: -(-0.05)/0.10
+    dl[13] += 0.125 * ALPHA_Q / 0.10                                    # + 0.125*ALPHA_Q*q / 0.10
+    # + 0.125*BETA_S*sin q / 0.10, with sin q = -(S_z - D_z + 0.025)/0.125
+    dl[5] += -BETA_S / 0.10; dl[2] += BETA_S / 0.10; d0 += -BETA_S * 0.025 / 0.10
+    dl[6] += -F_SEC / 0.10
+    L += yaw_gain * np.outer(np.r_[CPRIME[:2], 0.0], dl); c0 += yaw_gain * np.r_[CPRIME[:2], 0.0] * d0
+    return kappa * LAM * L, kappa * LAM * c0, dl, d0
+
+-----
+def build_from(G, L, c0):
+    W0 = load_original('W0'); b0 = load_original('b0')
+    M = (G / sig[:, None]) @ L * sig[None, :]
+    Wd = {k: load_original(k) for k in NAMES}
+    Wd['W0'] = W0 @ (np.eye(64) + M); Wd['b0'] = b0 + W0 @ ((G / sig[:, None]) @ (L @ mu + c0))
+    return Wd
+
+-----
+def composite_from(mask_xy_fn, mask_z_fn, weights=False, seed=5):
+    Jp_all = Jpb; q_ = qb
+    if weights:
+        wc_ = np.cos(q_) ** 2; ws_ = np.sin(q_) ** 2
+    else:
+        wc_ = mask_xy_fn(q_).astype(float); ws_ = mask_z_fn(q_).astype(float)
+    Axy = (Jp_all[:, :, :2] * wc_[:, None, None]).sum(0) / wc_.sum(); Az = (Jp_all[:, :, 2] * ws_[:, None]).sum(0) / ws_.sum()
+    Qxy = (Ob[:, 14:21] * wc_[:, None]).sum(0) / wc_.sum(); Qz = (Ob[:, 14:21] * ws_[:, None]).sum(0) / ws_.sum()
+    return Axy, Az, Qxy, Qz
+
+-----
+LAM 0.36 PHI0 -2.0344439357957027 PSIBAR 3.016592653589793 c4 [ 0.046  0.078 -0.009] p0 [-0.175 -0.1   -0.025]
+A_v1
+ [[ 0.323  3.394  2.169]
+ [ 1.69  -0.642 -2.85 ]
+ [ 0.519 -1.464 -2.335]
+ [ 2.921 -1.407 -1.179]
+ [ 0.506 -0.925 -0.01 ]
+ [-1.407  0.346 -1.854]
+ [ 0.588  2.82  -0.732]]
+A_v2
+ [[ 0.476  1.697  1.713]
+ [ 2.09  -1.064 -3.014]
+ [ 0.661 -0.109 -1.872]
+ [ 2.861 -1.522 -1.413]
+ [ 0.772 -2.782  0.182]
+ [-0.861  0.529 -1.682]
+ [ 0.525  4.187 -1.112]]
+
+```

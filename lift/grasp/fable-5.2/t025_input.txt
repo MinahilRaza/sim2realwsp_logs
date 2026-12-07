@@ -1,0 +1,18 @@
+OUTPUT of code run 24 of at most 150:
+```
+cube y range (train): -29.9 .. 29.4 mm; cube x range -28.3 .. 29.8 mm; initial eef y mean -0.4 sd 13.3 mm, eef x mean -103.3 sd 13.6
+ g2c y at arrival (g2c z = -32 mm)            = +0.386 * cube y  +5.59 mm ; residual sd 1.53 mm ; range of fit over +-30 mm: [-6.0, +17.2] mm ; corr +0.97
+ closing starts at step: mean 87.8 sd 6.0 ; g2c z at closing mean -8.4 mm sd 10.9
+ g2c y at start of closing                    = +0.338 * cube y  +5.02 mm ; residual sd 1.23 mm ; range of fit over +-30 mm: [-5.1, +15.2] mm ; corr +0.98
+ g2c y at first lift-off                      = +0.084 * cube y  +0.27 mm ; residual sd 1.98 mm ; range of fit over +-30 mm: [-2.2, +2.8] mm ; corr +0.58
+
+ g2c x at arrival                             = +0.638 * cube x +10.39 mm ; residual sd 6.56 mm ; range of fit over +-30 mm: [-8.8, +29.5] mm ; corr +0.85
+ g2c x at start of closing                    = +0.442 * cube x  -0.64 mm ; residual sd 5.73 mm ; range of fit over +-30 mm: [-13.9, +12.6] mm ; corr +0.79
+ g2c x at first lift-off                      = +0.434 * cube x  -6.93 mm ; residual sd 6.38 mm ; range of fit over +-30 mm: [-19.9, +6.1] mm ; corr +0.75
+ g2c x at first lift-off vs cube y            = +0.100 * cube y  -6.74 mm ; residual sd 9.47 mm ; range of fit over +-30 mm: [-9.7, -3.7] mm ; corr +0.17
+
+target: arrival g2c y minus training fit (mm): [ 1.3 -2.1 -1.1 -0.1 -2.   0.   0.4  0.7  0.7  0.2 -1.6  0.8 -0.6  0.6 -2.7 -0.   1.8  2.3  0.8  0.4]
+gripper y at arrival = 0.615 * cube y -5.59 mm
+held cube y at step 150: mean -13.6 mm sd 5.6 ; at step 499: mean -13.7 mm sd 3.9 (n=85)
+
+```

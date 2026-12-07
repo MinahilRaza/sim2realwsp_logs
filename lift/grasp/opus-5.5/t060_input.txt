@@ -1,0 +1,12 @@
+OUTPUT of code run 59 of at most 150:
+```
+def uz(Aact): return (Aact[...,:7]*0.05)@Jz
+
+J <class 'numpy.ndarray'> (3, 7)
+Jz <class 'numpy.ndarray'> (7,)
+Jx <class 'numpy.ndarray'> (7,)
+us <class 'numpy.ndarray'> (17, 3)
+dA <class 'numpy.ndarray'> (7,)
+Jz [-0.04376 -0.53497 -0.00334  0.26128  0.00434  0.10274  0.00823]
+
+```

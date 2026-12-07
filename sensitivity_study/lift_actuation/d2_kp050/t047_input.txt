@@ -1,0 +1,13 @@
+OUTPUT of code run 46 of at most 150:
+```
+TARGET: orig onset, onset with v*1.43 (open-loop on recorded states), mean pre-a7 in 6 steps before orig onset
+v*1 acc*1: onset shift mean +0.0 steps, per-ep [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], pre-a7 before onset -0.301
+v*1.43 acc*1: onset shift mean +0.2 steps, per-ep [0, 0, 5, -1, 0, -1, 0, 0, 0, 1, 0, 7, 1, 0, 0, 0, 3, 0, -11, 0], pre-a7 before onset -0.389
+v*1.43 acc*1.43: onset shift mean +0.9 steps, per-ep [0, 0, 5, -1, 9, -1, 0, 0, 0, 1, 0, -1, 1, 0, 0, 0, 3, 0, -12, 14], pre-a7 before onset -0.364
+v*1 acc*1.43: onset shift mean +0.4 steps, per-ep [0, 0, 5, 0, 0, -1, 0, 0, 0, -2, 0, 4, 0, 0, 0, 0, 3, -1, 0, 0], pre-a7 before onset -0.274
+TRAIN:
+v*1 acc*1: onset shift mean +0.00 median 0.0, pre-a7 before onset -0.020
+v*0.7 acc*1: onset shift mean -1.01 median -1.0, pre-a7 before onset 0.042
+v*0.7 acc*0.7: onset shift mean -0.74 median 0.0, pre-a7 before onset 0.013
+
+```

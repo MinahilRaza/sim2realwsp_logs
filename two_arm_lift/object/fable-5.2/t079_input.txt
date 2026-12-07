@@ -1,0 +1,10 @@
+OUTPUT of code run 78 of at most 150:
+```
+TRAIN  robot0 grasping alone (pot on table, t<150), n=547: orig shoulder -0.25 [-1.78,+0.82] | B shoulder -0.25 [-1.78,+0.82] | FINAL shoulder -0.58 [-1.43,+0.49] | phi +0.01 [-0.24,+0.38] | intended dz mm/step orig +8.0, B +8.0, FINAL +15.5 | recorded tilt deg med 0.7 p90 3.1
+TRAIN  robot1 grasping alone (pot on table, t<150), n=971: orig shoulder -0.17 [-1.07,+0.84] | B shoulder -0.15 [-1.07,+0.86] | FINAL shoulder -0.36 [-1.28,+0.67] | phi +0.13 [-0.05,+0.31] | intended dz mm/step orig +2.4, B +2.2, FINAL +6.2 | recorded tilt deg med 2.6 p90 8.8
+TARGET robot0 grasping alone (pot on table, t<150), n=23: orig shoulder -0.28 [-1.58,+0.74] | B shoulder -0.91 [-2.04,+0.02] | FINAL shoulder -0.87 [-1.66,-0.07] | phi -0.08 [-0.27,+0.28] | intended dz mm/step orig +13.3, B +12.0, FINAL +14.7 | recorded tilt deg med 0.2 p90 1.2
+TARGET robot1 grasping alone (pot on table, t<150), n=595: orig shoulder -0.14 [-1.36,+0.80] | B shoulder -0.81 [-1.71,+0.03] | FINAL shoulder -1.01 [-1.83,-0.17] | phi +0.12 [-0.03,+0.29] | intended dz mm/step orig +5.4, B +12.1, FINAL +13.7 | recorded tilt deg med 2.1 p90 9.4
+TARGET robot0 first 20 steps after own grasp while other arm still without grasp (n episodes 1): shoulder orig +0.23, B -0.46, FINAL -0.87; phi +0.09 (range +0.09..+0.09)
+TARGET robot1 first 20 steps after own grasp while other arm still without grasp (n episodes 10): shoulder orig -0.07, B -0.66, FINAL -0.86; phi +0.14 (range +0.09..+0.22)
+
+```

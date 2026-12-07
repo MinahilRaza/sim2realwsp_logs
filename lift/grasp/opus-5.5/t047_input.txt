@@ -1,0 +1,21 @@
+OUTPUT of code run 46 of at most 150:
+```
+ep 0 tr lifted [(106, 500)] 
+ep 0 tg lifted [(106, 151), (219, 262), (331, 500)] | drop@151: off(cz-ez) +0.0032->-0.0104 w 0.0462 chatter 0.565 a7 +0.50| drop@262: off(cz-ez) -0.0012->-0.0042 w 0.0452 chatter 0.603 a7 +0.38
+ep 8 tr lifted [(109, 461)] | drop@461: off(cz-ez) +0.0026->-0.0201 w 0.0108 chatter 0.560 a7 +0.83
+ep 8 tg lifted [(108, 120), (192, 298), (356, 500)] | drop@120: off(cz-ez) +0.0053->+0.0009 w 0.0455 chatter 0.154 a7 +0.68| drop@298: off(cz-ez) +0.0033->-0.0160 w 0.0387 chatter 0.907 a7 +0.63
+ep15 tr lifted [(102, 302), (372, 374), (449, 500)] | drop@302: off(cz-ez) -0.0048->-0.0143 w 0.0132 chatter 0.628 a7 +0.69| drop@374: off(cz-ez) -0.0140->-0.0027 w 0.0084 chatter 0.394 a7 +0.89
+ep15 tg lifted [] 
+ep16 tr lifted [(195, 500)] 
+ep16 tg lifted [] 
+ep18 tr lifted [(197, 500)] 
+ep18 tg lifted [(422, 500)] 
+ep 6 tr lifted [(108, 500)] 
+ep 6 tg lifted [] 
+ep 3 tr lifted [(100, 500)] 
+ep 3 tg lifted [(99, 500)] 
+ep10 tr lifted [(98, 500)] 
+ep10 tg lifted [(97, 500)] 
+typical held chatter train 0.791 target 0.818
+
+```

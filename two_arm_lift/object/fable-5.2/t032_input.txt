@@ -1,0 +1,12 @@
+OUTPUT of code run 31 of at most 150:
+```
+robot0: joint offsets (virtual - real) mean [  9.565   0.      0.    -14.489   0.      2.823   0.   ] std [189.387   0.      0.    170.335   0.    203.682   0.   ]; orientation difference deg mean 60.8 max 179.6; position error 1.17552
+robot1: joint offsets (virtual - real) mean [ -6.28    0.      0.     -0.19    0.    -19.867   0.   ] std [161.413   0.      0.    219.699   0.    568.935   0.   ]; orientation difference deg mean 64.4 max 179.9; position error 1.25676
+
+constant virtual shift expressed in base rotation/elbow/wrist (shoulder truthful), exact, TARGET starts (100 seeds), b=0.084
+ shift via joints 0,3,5 r0: touch in 1.00; t_touch 10/50/90 [10.  14.5 21. ]; sd mm 10/25/50/75 [-19.3  -8.6  -5.    2.6]; share sd>4mm 0.23; straddle 0.69; g2h_local at touch median [ 11.3  73.6 -19.7] mm
+ shift via joints 0,3,5 r1: touch in 1.00; t_touch 10/50/90 [ 7.9 13.  18.1]; sd mm 10/25/50/75 [-9.  -6.1 -0.5  7.4]; share sd>4mm 0.37; straddle 0.80; g2h_local at touch median [-10.1  57.9 -19.1] mm
+     path r0 median eef (radial y, z) mm in pot frame at t=(0, 5, 10, 15, 20, 25, 30, 40): (85,127) (85,119) (89,105) (97,92) (106,77) (113,63) (120,49) (138,21)
+     path r1 median eef (radial y, z) mm in pot frame at t=(0, 5, 10, 15, 20, 25, 30, 40): (88,129) (93,119) (103,104) (113,88) (124,72) (135,57) (147,41) (170,13)
+
+```

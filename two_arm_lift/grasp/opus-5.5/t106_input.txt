@@ -1,0 +1,13 @@
+OUTPUT of code run 104 of at most 150:
+```
+F1g.30 contact lag bins [np.float64(0.14), np.float64(0.06), np.float64(0.62), np.float64(0.18), np.float64(0.0)] median 0.0 | y<0/y>0 median 0.0 2.0
+late 0.26 early 0.03 | high/mid 0.07/0.10 hover high 0.12 nonhover high 0.05 | tg-traj high 0.15 ok 0.75
+F1g.30     far-reach min gap<0.06: 1.00 (<0.065 1.00) | retry->close 0.015 | hold flips 0.0000 lift flips 0.0027 | hold a7 p1 +0.23
+           TRAIN env (train gripper): lag median -3.0, lag<-6 0.15, high close 0.23 (orig 0.04)
+pre-onset approach (act) offset median 0.299
+hover states offset median 0.274
+hold offset median -0.0004  far offset median 0.301
+changes: W2 [(7, 31, -0.0802), (7, 202, -0.0802)]  b2 [(7, 0.1566)]
+saved; edited = ['W2', 'b2']  max diff vs W30: 0.0 0.0
+
+```

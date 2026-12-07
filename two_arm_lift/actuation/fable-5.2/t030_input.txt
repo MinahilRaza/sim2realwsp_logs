@@ -1,0 +1,19 @@
+OUTPUT of code run 29 of at most 150:
+```
+fold with mean over all training states:
+  reach 0-25  mean change of raw: robot0 arm [ 0.101 -0.071 -0.078  0.066  0.043 -0.085  0.029] grip0 -0.103 | robot1 arm [-0.059 -0.065  0.112  0.123  0.11   0.105  0.172] grip1 +0.071 || rms all outputs 0.127
+  lift 40-80  mean change of raw: robot0 arm [-0.015  0.027 -0.006  0.005  0.021 -0.017  0.005] grip0 +0.030 | robot1 arm [ 0.011  0.019 -0.032 -0.039 -0.068 -0.028 -0.052] grip1 -0.040 || rms all outputs 0.090
+  hold 150+   mean change of raw: robot0 arm [-0.005  0.003  0.004  0.008 -0.004  0.012 -0.004] grip0 +0.005 | robot1 arm [-0.007 -0.007  0.004 -0.005  0.009  0.007 -0.012] grip1 +0.019 || rms all outputs 0.068
+fold with mean over hold states (steps 150+):
+  reach 0-25  mean change of raw: robot0 arm [ 0.104 -0.075 -0.079  0.068  0.054 -0.098  0.026] grip0 -0.101 | robot1 arm [-0.057 -0.066  0.115  0.122  0.103  0.104  0.183] grip1 +0.064 || rms all outputs 0.129
+  lift 40-80  mean change of raw: robot0 arm [-0.012  0.022 -0.008  0.007  0.031 -0.033  0.002] grip0 +0.033 | robot1 arm [ 0.011  0.018 -0.027 -0.037 -0.074 -0.031 -0.042] grip1 -0.046 || rms all outputs 0.090
+  hold 150+   mean change of raw: robot0 arm [-0.001 -0.001  0.003  0.006  0.008 -0.002 -0.006] grip0 +0.006 | robot1 arm [-0.007 -0.006  0.009 -0.003  0.001  0.006 -0.002] grip1 +0.012 || rms all outputs 0.068
+fold with mean over hold states of successful episodes:
+  reach 0-25  mean change of raw: robot0 arm [ 0.105 -0.071 -0.088  0.072  0.062 -0.087  0.038] grip0 -0.104 | robot1 arm [-0.06  -0.067  0.117  0.12   0.104  0.103  0.177] grip1 +0.060 || rms all outputs 0.129
+  lift 40-80  mean change of raw: robot0 arm [-0.01   0.027 -0.016  0.008  0.039 -0.024  0.015] grip0 +0.029 | robot1 arm [ 0.006  0.018 -0.025 -0.037 -0.072 -0.034 -0.047] grip1 -0.047 || rms all outputs 0.091
+  hold 150+   mean change of raw: robot0 arm [ 0.002  0.003 -0.003  0.007  0.017  0.008  0.009] grip0 +0.000 | robot1 arm [-0.013 -0.003  0.012 -0.006 -0.     0.006 -0.005] grip1 +0.009 || rms all outputs 0.068
+mean activity of freed layer-0 units: all states [-0.51  0.67 -0.44  0.22 -0.11 -0.2  -0.14] | hold [-0.62  0.66 -0.44  0.23 -0.09 -0.23 -0.23] | reach [-0.52  0.59 -0.77 -0.28  0.2   0.54  0.98]
+mean activity of freed layer-1 units: all states [-0.14  0.57 -0.46  0.37 -0.48 -0.3   0.16  0.21  0.02] | hold [-0.11  0.58 -0.6   0.28 -0.5  -0.16  0.22  0.34 -0.  ] | reach [-0.68  0.93  0.97  0.4  -0.75 -0.18 -0.41 -0.57 -0.18]
+hold-state mean |raw| per robot0 joint: [0.74 0.28 1.08 0.81 0.28 0.63 0.34]  robot1: [0.49 0.27 1.32 1.47 0.36 1.2  0.71]
+
+```

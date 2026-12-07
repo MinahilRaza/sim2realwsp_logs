@@ -1,0 +1,12 @@
+OUTPUT of code run 30 of at most 150:
+```
+hold orig {'train': (np.float64(1.501), np.float64(0.487), np.float64(0.98)), 'target': (np.float64(1.084), np.float64(0.114), np.float64(0.9))}
+hold look0.1 {'train': (np.float64(2.405), np.float64(0.5), np.float64(1.0)), 'target': (np.float64(1.247), np.float64(0.138), np.float64(1.0))}
+hold look0.1+v {'train': (np.float64(3.296), np.float64(0.5), np.float64(1.0)), 'target': (np.float64(1.281), np.float64(0.149), np.float64(0.99))}
+hold gain2 {'train': (np.float64(3.175), np.float64(0.5), np.float64(1.0)), 'target': (np.float64(1.326), np.float64(0.137), np.float64(1.0))}
+approach orig {'train': (np.float64(1.139), np.float64(0.402), np.float64(0.76)), 'target': (np.float64(1.039), np.float64(0.081), np.float64(0.9))}
+approach look0.1 {'train': (np.float64(1.749), np.float64(0.5), np.float64(0.96)), 'target': (np.float64(1.181), np.float64(0.132), np.float64(0.98))}
+approach look0.1+v {'train': (np.float64(2.552), np.float64(0.5), np.float64(1.0)), 'target': (np.float64(1.209), np.float64(0.144), np.float64(0.99))}
+approach gain2 {'train': (np.float64(2.249), np.float64(0.46), np.float64(1.0)), 'target': (np.float64(1.283), np.float64(0.126), np.float64(1.0))}
+
+```

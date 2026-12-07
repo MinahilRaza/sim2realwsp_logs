@@ -1,0 +1,31 @@
+OUTPUT of code run 98 of at most 150:
+```
+orig       far-reach min gap<0.06: 1.00 (<0.065 1.00) | retry->close 0.000 | hold flips 0.0000 lift flips 0.0000 | hold a7 p1 +0.23
+           TRAIN env (train gripper): lag median +0.0, lag<-6 0.00, high close 0.04 (orig 0.04)
+best3      far-reach min gap<0.06: 1.00 (<0.065 1.00) | retry->close 0.021 | hold flips 0.0000 lift flips 0.0034 | hold a7 p1 +0.24
+           TRAIN env (train gripper): lag median -6.0, lag<-6 0.41, high close 0.34 (orig 0.04)
+C2         far-reach min gap<0.06: 1.00 (<0.065 1.00) | retry->close 0.048 | hold flips 0.0000 lift flips 0.0052 | hold a7 p1 +0.23
+           TRAIN env (train gripper): lag median -4.0, lag<-6 0.28, high close 0.30 (orig 0.04)
+target traj per seed (C2): seed succ | hz, tcl-trise  [best3 for ref]
+  0 1 | -0.002   +3  [-0.002   +3]  orig [-0.003   +6]
+  1 1 | -0.005  -12  [-0.006  -14]  orig [-0.003   +3]
+  2 1 | +0.016   -5  [+0.016   -5]  orig [+0.017   -2]
+  3 1 | +0.009  -11  [+0.012   -9]  orig [+0.014   -5]
+  4 1 | +0.006   -1  [-0.002  -12]  orig [+0.006   -1]
+  5 1 | -0.019  -17  [-0.018  -15]  orig [-0.027   -3]
+  6 1 | -0.002   -3  [-0.010   -9]  orig [-0.000   +2]
+  7 1 | +0.003  -11  [+0.006  -10]  orig [+0.004   -2]
+  8 1 | +0.016  -10  [+0.016  -10]  orig [+0.017   -8]
+  9 1 | +0.008   -8  [+0.010   -7]  orig [+0.010   -2]
+ 11 0 | -0.016   -3  [-0.011   -6]  orig [-0.023   +0]
+ 14 0 | +0.011  +61  [+0.006  +58]  orig [+0.016  +66]
+ 28 0 | -0.007 -411  [-0.007 -411]  orig [+0.004 -407]
+ 53 0 | -0.019  +34  [-0.020  +30]  orig [-0.020  +39]
+ 56 0 | +0.008   +2  [+0.012   +1]  orig [-0.005   +4]
+ 65 0 | +0.013  -10  [+0.007  -12]  orig [+0.009   -5]
+ 68 0 | -0.000  -11  [-0.000  -11]  orig [+0.001  -10]
+ 72 0 | +0.010   +3  [+0.010   +3]  orig [+0.004   +9]
+ 73 0 | -0.014  -12  [-0.010   -6]  orig [-0.011   -4]
+ 79 0 | +0.009  -10  [+0.009  -11]  orig [+0.008   -6]
+
+```

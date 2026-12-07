@@ -1,0 +1,8 @@
+OUTPUT of code run 56 of at most 150:
+```
+n ref states 152 ref mean g2c_z -0.0042 ez 0.8301
+tg16: base uz -3.1 | cube_pos:+5.6 cube_quat:+5.4 gripper_to_cube_pos:+7.4 joint_pos:+3.0 joint_pos_cos:+5.7 joint_pos_sin:+0.5 joint_vel:+2.5 joint_acc:+1.9 eef_pos:-1.1 eef_quat:-1.9 eef_quat_site:+1.0 gripper_qpos:+10.0 gripper_qvel:-1.0
+tg6: base uz -18.5 | cube_pos:+3.2 cube_quat:+5.2 gripper_to_cube_pos:+9.8 joint_pos:+1.5 joint_pos_cos:+1.9 joint_pos_sin:-0.2 joint_vel:+0.6 joint_acc:+20.9 eef_pos:-0.7 eef_quat:-0.5 eef_quat_site:+0.2 gripper_qpos:+7.3 gripper_qvel:-0.4
+ref base uz 24.3
+
+```

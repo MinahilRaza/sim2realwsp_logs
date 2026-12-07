@@ -1,0 +1,9 @@
+OUTPUT of code run 11 of at most 150:
+```
+quat norms 1.0 0.99999994 [ 0.9985 -0.0088  0.0544  0.0001  0.7122  0.6998  0.0384  0.0385]
+eef_quat corr of clamp centre with local h components: [np.float64(0.135), np.float64(0.912), np.float64(-0.413)]  mean local h [0.0265 0.0096 0.0033]  mean centre 0.0087
+   turn phase corr: [np.float64(-0.244), np.float64(-0.124), np.float64(0.06)]  mean local h [0.0035 0.012  0.0006]  mean centre 0.0036  mean f0 0.033  mean f1 -0.0258
+eef_quat_site corr of clamp centre with local h components: [np.float64(-0.912), np.float64(0.135), np.float64(-0.413)]  mean local h [-0.0096  0.0265  0.0033]  mean centre 0.0087
+   turn phase corr: [np.float64(0.124), np.float64(-0.244), np.float64(0.06)]  mean local h [-0.012   0.0035  0.0006]  mean centre 0.0036  mean f0 0.033  mean f1 -0.0258
+
+```

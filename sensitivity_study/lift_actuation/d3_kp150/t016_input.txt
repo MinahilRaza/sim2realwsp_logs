@@ -1,0 +1,37 @@
+OUTPUT of code run 15 of at most 150:
+```
+train windows 6847 episodes 99
+   open frac (-0.01,0.00] n=1397 eps=49 slip mm med 0.33 p90 0.84 | acc 0.77 vel 0.027 |g0| 0.0184
+   open frac (0.00,0.20] n=2316 eps=90 slip mm med 0.18 p90 0.58 | acc 0.75 vel 0.027 |g0| 0.0123
+   open frac (0.20,0.50] n=3134 eps=79 slip mm med 0.11 p90 0.44 | acc 0.78 vel 0.027 |g0| 0.0111
+   open frac (0.50,1.01] n=0 eps=0 slip mm med nan p90 nan | acc nan vel nan |g0| nan
+target windows 519 episodes 17
+   open frac (-0.01,0.00] n=35 eps=4 slip mm med 0.98 p90 1.19 | acc 0.75 vel 0.075 |g0| 0.0260
+   open frac (0.00,0.20] n=161 eps=14 slip mm med 0.70 p90 1.38 | acc 0.71 vel 0.081 |g0| 0.0166
+   open frac (0.20,0.50] n=322 eps=16 slip mm med 0.63 p90 1.56 | acc 0.69 vel 0.081 |g0| 0.0142
+   open frac (0.50,1.01] n=1 eps=1 slip mm med 2.13 p90 2.13 | acc 0.63 vel 0.088 |g0| 0.0218
+train closed windows: corr slip-acc -0.19 slip-vel -0.25 slip-width -0.38 slip-|g0| 0.35 calmest third slip med 0.57 vel there 0.022
+target closed windows: corr slip-acc 0.03 slip-vel -0.15 slip-width -0.23 slip-|g0| 0.23 calmest third slip med 0.89 vel there 0.071
+per-episode median slip, target closed windows: [0.98 1.17 0.36 0.22]  train quantiles [0.08 0.34 0.77]
+train finger width change after effective close command, steps 0-4 (mm): [  0.    -1.6   -5.58 -11.12 -17.28] n 98
+target finger width change after effective close command, steps 0-4 (mm): [  0.    -1.41  -5.42 -10.94 -17.51] n 20
+target seed 0 succ 0 lifted n 44 static a7<0 frac 0.25 g2c x med -9.3 mm cube z 0.860
+target seed 2 succ 0 lifted n 292 static a7<0 frac 0.00 g2c x med 24.3 mm cube z 0.889
+target seed 3 succ 0 lifted n 203 static a7<0 frac 0.13 g2c x med -1.0 mm cube z 0.859
+target seed 4 succ 1 lifted n 45 static a7<0 frac 0.27 g2c x med -0.9 mm cube z 0.857
+target seed 5 succ 0 lifted n 30 static a7<0 frac 0.27 g2c x med -13.3 mm cube z 0.846
+target seed 7 succ 0 lifted n 191 static a7<0 frac 0.12 g2c x med 5.8 mm cube z 0.858
+target seed 8 succ 0 lifted n 357 static a7<0 frac 0.07 g2c x med 2.4 mm cube z 0.851
+target seed 10 succ 0 lifted n 187 static a7<0 frac 0.10 g2c x med 9.9 mm cube z 0.857
+target seed 15 succ 1 lifted n 249 static a7<0 frac 0.14 g2c x med 11.0 mm cube z 0.855
+target seed 19 succ 1 lifted n 296 static a7<0 frac 0.06 g2c x med 1.0 mm cube z 0.856
+target seed 27 succ 1 lifted n 186 static a7<0 frac 0.03 g2c x med -12.2 mm cube z 0.863
+target seed 29 succ 1 lifted n 56 static a7<0 frac 0.16 g2c x med -9.4 mm cube z 0.852
+target seed 64 succ 1 lifted n 282 static a7<0 frac 0.11 g2c x med -2.2 mm cube z 0.861
+target seed 68 succ 1 lifted n 82 static a7<0 frac 0.00 g2c x med 13.9 mm cube z 0.860
+target seed 73 succ 1 lifted n 218 static a7<0 frac 0.06 g2c x med -13.1 mm cube z 0.863
+target seed 74 succ 1 lifted n 206 static a7<0 frac 0.05 g2c x med 13.7 mm cube z 0.876
+target seed 79 succ 1 lifted n 253 static a7<0 frac 0.07 g2c x med 10.4 mm cube z 0.865
+690
+
+```

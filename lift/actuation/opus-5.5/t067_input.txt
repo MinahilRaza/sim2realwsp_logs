@@ -1,0 +1,22 @@
+OUTPUT of code run 66 of at most 150:
+```
+per-joint factors: [0.657 0.873 0.477 0.815 0.626 0.775 0.641]
+TARGET
+            cos  norm_ratio  sat_old  sat_new  d_a7
+phase                                              
+approach  0.988       0.868    0.218    0.151   0.0
+hold      0.989       0.725    0.136    0.025   0.0
+reach     0.990       0.916    0.292    0.221   0.0
+TRAIN
+            cos  norm_ratio  sat_old  sat_new  d_a7
+phase                                              
+approach  0.988       0.801    0.113    0.068   0.0
+hold      0.985       0.692    0.058    0.003   0.0
+reach     0.994       0.934    0.263    0.208   0.0
+train hold sign agreement 1.0
+per-episode factors mean [0.634 0.866 0.436 0.801 0.589 0.77  0.635]  sd [0.066 0.045 0.023 0.053 0.039 0.048 0.042]
+<prelude>:33: ComplexWarning: Casting complex values to real discards the imaginary part
+pre a7lf target (np.float64(2.0685), np.float64(2.3063)) train (np.float64(2.1938), np.float64(14.113))
+hold a7lf target (np.float64(3.2932), np.float64(2.6792)) train (np.float64(4.8361), np.float64(17.2501))
+
+```

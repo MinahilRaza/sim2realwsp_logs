@@ -1,0 +1,10 @@
+OUTPUT of code run 93 of at most 150:
+```
+orig a7 preact: far p1/p10/p50 [-1.99 -1.71 -1.28] | hold p1/p5 [0.23 0.42] | lift p1 0.07
+orig         late 0.84 early 0.00 | high/mid: all 0.03/0.08 y<0 0.02/0.04 y>0nh 0.00/0.12 hov 0.08/0.12 | tg-traj high 0.15 ok 0.80 | flips far 0.000 hold 0.0000 lift 0.0000 all 0.0000 tgt-all 0.0000
+best3        late 0.12 early 0.08 | high/mid: all 0.12/0.15 y<0 0.08/0.13 y>0nh 0.12/0.12 hov 0.21/0.21 | tg-traj high 0.10 ok 0.65 | flips far 0.004 hold 0.0000 lift 0.0034 all 0.0386 tgt-all 0.0526
+C1 V.50      late 0.32 early 0.05 | high/mid: all 0.07/0.08 y<0 0.06/0.06 y>0nh 0.08/0.08 hov 0.08/0.12 | tg-traj high 0.20 ok 0.75 | flips far 0.016 hold 0.0000 lift 0.0052 all 0.0255 tgt-all 0.0467
+C2 A.2+V.35  late 0.17 early 0.06 | high/mid: all 0.09/0.13 y<0 0.08/0.08 y>0nh 0.08/0.17 hov 0.12/0.21 | tg-traj high 0.20 ok 0.70 | flips far 0.018 hold 0.0000 lift 0.0052 all 0.0318 tgt-all 0.0506
+C3 A.35+V.2  late 0.07 early 0.11 | high/mid: all 0.18/0.13 y<0 0.10/0.10 y>0nh 0.17/0.12 hov 0.38/0.21 | tg-traj high 0.25 ok 0.60 | flips far 0.015 hold 0.0000 lift 0.0052 all 0.0363 tgt-all 0.0605
+
+```

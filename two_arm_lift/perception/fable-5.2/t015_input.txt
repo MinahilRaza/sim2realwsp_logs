@@ -1,0 +1,31 @@
+OUTPUT of code run 14 of at most 150:
+```
+b0 dtype float64  |shift| mean 0.0574 max 0.2012 ; |b0| mean 0.0487
+edited tensors: ['b0']
+  W0 changed: False
+  b0 changed: True
+  W1 changed: False
+  b1 changed: False
+  W2 changed: False
+  b2 changed: False
+check 1: max |act_edit(obs) - act_orig(obs - bias)| = 1.78e-15   (orig vs de-biased: rms 0.0628, max 0.436)
+check 2: steps 0..0 rms to train action: orig 0.0542  edit 0.0310
+check 2: steps 0..2 rms to train action: orig 0.0668  edit 0.0546
+target: action change of the edit, by stage (n steps | rms all dims | mean change r0 joints 0,2 | r1 joints 0,2 | grip0, grip1 sign flips %)
+   approach (no reach, no grasp)     656 | 0.0625 | +0.039 +0.070 | -0.069 -0.128 | 0.76 0.15
+   reach, no grasp                  3007 | 0.0623 | +0.049 +0.051 | -0.060 -0.092 | 1.70 0.40
+   one grasp                        2521 | 0.0682 | +0.028 +0.062 | -0.060 -0.150 | 1.43 0.36
+   both grasp, not yet up            566 | 0.0553 | +0.020 +0.043 | -0.043 -0.073 | 1.94 0.88
+   pot up (success)                 4410 | 0.0572 | +0.036 +0.039 | -0.041 -0.072 | 0.25 0.70
+   per-episode rms change: min 0.0498 median 0.0620 max 0.0759
+train: action change of the edit, by stage (n steps | rms all dims | mean change r0 joints 0,2 | r1 joints 0,2 | grip0, grip1 sign flips %)
+   approach (no reach, no grasp)    2526 | 0.0632 | +0.050 +0.077 | -0.065 -0.131 | 0.79 0.20
+   reach, no grasp                  4430 | 0.0675 | +0.045 +0.058 | -0.066 -0.105 | 1.87 0.61
+   one grasp                        5656 | 0.0680 | +0.029 +0.058 | -0.059 -0.142 | 1.91 0.69
+   both grasp, not yet up           3311 | 0.0540 | +0.016 +0.042 | -0.046 -0.075 | 0.85 0.18
+   pot up (success)                35969 | 0.0595 | +0.038 +0.041 | -0.045 -0.072 | 0.01 0.87
+   per-episode rms change: min 0.0511 median 0.0606 max 0.0865
+saved copy: ['b0.npy']
+1219
+
+```

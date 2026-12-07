@@ -1,0 +1,23 @@
+OUTPUT of code run 78 of at most 150:
+```
+gripper-speed sensitivity (train trajectories, model ramp rate r):
+  TRAIN gripper r=.211   | orig: late 0.00 early 0.01 good 0.99 closed@lift 0.93 | edit: late 0.00 early 0.68 good 0.32 closed@lift 0.94 | F1g.55: late 0.00 early 0.77 good 0.23 closed@lift 0.94
+  target r x1.3 (.144)   | orig: late 0.14 early 0.00 good 0.86 closed@lift 0.87 | edit: late 0.00 early 0.23 good 0.77 closed@lift 0.94 | F1g.55: late 0.00 early 0.32 good 0.68 closed@lift 0.94
+  target r x1.15         | orig: late 0.37 early 0.00 good 0.63 closed@lift 0.75 | edit: late 0.02 early 0.13 good 0.85 closed@lift 0.93 | F1g.55: late 0.00 early 0.25 good 0.75 closed@lift 0.94
+  target r=.111          | orig: late 0.84 early 0.00 good 0.16 closed@lift 0.30 | edit: late 0.12 early 0.08 good 0.80 closed@lift 0.89 | F1g.55: late 0.03 early 0.19 good 0.78 closed@lift 0.93
+  target r x0.85         | orig: late 0.91 early 0.00 good 0.09 closed@lift 0.08 | edit: late 0.29 early 0.05 good 0.65 closed@lift 0.76 | F1g.55: late 0.18 early 0.15 good 0.67 closed@lift 0.87
+  target r x0.7          | orig: late 0.94 early 0.00 good 0.06 closed@lift 0.03 | edit: late 0.62 early 0.01 good 0.37 closed@lift 0.56 | F1g.55: late 0.55 early 0.12 good 0.34 closed@lift 0.63
+yaw rel (deg)
+   [-10.00,+10.00) n=  9 orig good 0.22 late 0.78 | edit good 1.00 late 0.00 early 0.00 | train succ 1.00
+   [+10.00,+30.00) n= 16 orig good 0.06 late 0.94 | edit good 0.81 late 0.00 early 0.19 | train succ 1.00
+   [+30.00,+90.00) n= 51 orig good 0.14 late 0.78 | edit good 0.78 late 0.08 early 0.06 | train succ 0.84
+pot x
+   [-0.04,-0.01) n= 39 orig good 0.21 late 0.74 | edit good 0.72 late 0.05 early 0.18 | train succ 0.82
+   [-0.01,+0.01) n= 37 orig good 0.11 late 0.84 | edit good 0.81 late 0.14 early 0.00 | train succ 0.89
+   [+0.01,+0.04) n= 24 orig good 0.12 late 0.83 | edit good 0.75 late 0.17 early 0.04 | train succ 0.83
+pot y
+   [-0.04,-0.01) n= 35 orig good 0.14 late 0.71 | edit good 0.77 late 0.03 early 0.06 | train succ 0.83
+   [-0.01,+0.01) n= 31 orig good 0.00 late 1.00 | edit good 0.74 late 0.23 early 0.03 | train succ 0.90
+   [+0.01,+0.04) n= 34 orig good 0.29 late 0.71 | edit good 0.76 late 0.09 early 0.15 | train succ 0.82
+
+```

@@ -1,0 +1,32 @@
+OUTPUT of code run 41 of at most 150:
+```
+TARGET
+0 {'t_close': np.int64(94), 'relyaw': np.float32(44.451), 'off': array([-5.765,  3.521], dtype=float32), 'first_lift': np.int64(106), 'n_drops': np.int64(2), 'final_z': np.float32(0.858), 'min_sep': np.float32(0.002), 'asym_hold': np.float32(0.015), 'succ': np.True_}
+1 {'t_close': np.int64(88), 'relyaw': np.float32(4.963), 'off': array([-17.392,   4.128], dtype=float32), 'first_lift': np.int64(101), 'n_drops': np.int64(0), 'final_z': np.float32(0.843), 'min_sep': np.float32(0.042), 'asym_hold': np.float32(-0.006), 'succ': np.True_}
+2 {'t_close': np.int64(83), 'relyaw': np.float32(-29.828), 'off': array([-9.567, 12.979], dtype=float32), 'first_lift': np.int64(99), 'n_drops': np.int64(0), 'final_z': np.float32(0.844), 'min_sep': np.float32(0.042), 'asym_hold': np.float32(-0.006), 'succ': np.True_}
+3 {'t_close': np.int64(85), 'relyaw': np.float32(-35.769), 'off': array([ 2.103, -3.377], dtype=float32), 'first_lift': np.int64(99), 'n_drops': np.int64(0), 'final_z': np.float32(0.868), 'min_sep': np.float32(0.041), 'asym_hold': np.float32(0.01), 'succ': np.True_}
+4 {'t_close': np.int64(78), 'relyaw': np.float32(-26.77), 'off': array([4.007, 6.747], dtype=float32), 'first_lift': np.int64(91), 'n_drops': np.int64(0), 'final_z': np.float32(0.859), 'min_sep': np.float32(0.042), 'asym_hold': np.float32(-0.006), 'succ': np.True_}
+5 {'t_close': np.int64(90), 'relyaw': np.float32(-2.21), 'off': array([17.944, -5.005], dtype=float32), 'first_lift': np.int64(104), 'n_drops': np.int64(0), 'final_z': np.float32(0.861), 'min_sep': np.float32(0.042), 'asym_hold': np.float32(-0.002), 'succ': np.True_}
+6 {'t_close': np.int64(88), 'relyaw': np.float32(-20.988), 'off': array([-1.235,  7.256], dtype=float32), 'first_lift': np.int64(-1), 'n_drops': np.int64(0), 'final_z': np.float32(0.827), 'min_sep': np.float32(0.039), 'asym_hold': np.float32(-0.021), 'succ': np.False_}
+7 {'t_close': np.int64(90), 'relyaw': np.float32(0.343), 'off': array([-4.463, -0.571], dtype=float32), 'first_lift': np.int64(103), 'n_drops': np.int64(0), 'final_z': np.float32(0.862), 'min_sep': np.float32(0.042), 'asym_hold': np.float32(-0.0), 'succ': np.True_}
+8 {'t_close': np.int64(95), 'relyaw': np.float32(44.242), 'off': array([-7.432,  0.27 ], dtype=float32), 'first_lift': np.int64(108), 'n_drops': np.int64(2), 'final_z': np.float32(0.853), 'min_sep': np.float32(0.002), 'asym_hold': np.float32(0.011), 'succ': np.True_}
+9 {'t_close': np.int64(84), 'relyaw': np.float32(-11.923), 'off': array([-9.525,  7.785], dtype=float32), 'first_lift': np.int64(99), 'n_drops': np.int64(0), 'final_z': np.float32(0.85), 'min_sep': np.float32(0.041), 'asym_hold': np.float32(-0.001), 'succ': np.True_}
+10 {'t_close': np.int64(81), 'relyaw': np.float32(38.982), 'off': array([-1.892, -1.553], dtype=float32), 'first_lift': np.int64(97), 'n_drops': np.int64(0), 'final_z': np.float32(0.855), 'min_sep': np.float32(0.042), 'asym_hold': np.float32(-0.003), 'succ': np.True_}
+11 {'t_close': np.int64(96), 'relyaw': np.float32(25.991), 'off': array([-9.172,  1.024], dtype=float32), 'first_lift': np.int64(109), 'n_drops': np.int64(0), 'final_z': np.float32(0.865), 'min_sep': np.float32(0.042), 'asym_hold': np.float32(-0.004), 'succ': np.True_}
+12 {'t_close': np.int64(89), 'relyaw': np.float32(5.733), 'off': array([6.103, 8.115], dtype=float32), 'first_lift': np.int64(103), 'n_drops': np.int64(0), 'final_z': np.float32(0.864), 'min_sep': np.float32(0.041), 'asym_hold': np.float32(0.0), 'succ': np.True_}
+13 {'t_close': np.int64(90), 'relyaw': np.float32(13.029), 'off': array([7.629, 6.801], dtype=float32), 'first_lift': np.int64(101), 'n_drops': np.int64(0), 'final_z': np.float32(0.864), 'min_sep': np.float32(0.042), 'asym_hold': np.float32(0.001), 'succ': np.True_}
+14 {'t_close': np.int64(83), 'relyaw': np.float32(-13.175), 'off': array([16.036,  8.592], dtype=float32), 'first_lift': np.int64(96), 'n_drops': np.int64(0), 'final_z': np.float32(0.861), 'min_sep': np.float32(0.042), 'asym_hold': np.float32(-0.007), 'succ': np.True_}
+15 {'t_close': np.int64(82), 'relyaw': np.float32(35.581), 'off': array([-7.745,  0.049], dtype=float32), 'first_lift': np.int64(-1), 'n_drops': np.int64(0), 'final_z': np.float32(0.821), 'min_sep': np.float32(0.001), 'asym_hold': np.float32(-0.0), 'succ': np.False_}
+16 {'t_close': np.int64(87), 'relyaw': np.float32(-40.809), 'off': array([ 6.795, 10.559], dtype=float32), 'first_lift': np.int64(-1), 'n_drops': np.int64(0), 'final_z': np.float32(0.82), 'min_sep': np.float32(0.004), 'asym_hold': np.float32(-0.017), 'succ': np.False_}
+17 {'t_close': np.int64(93), 'relyaw': np.float32(-8.535), 'off': array([17.401,  8.757], dtype=float32), 'first_lift': np.int64(106), 'n_drops': np.int64(0), 'final_z': np.float32(0.862), 'min_sep': np.float32(0.042), 'asym_hold': np.float32(-0.002), 'succ': np.True_}
+18 {'t_close': np.int64(82), 'relyaw': np.float32(-41.42), 'off': array([ 1.089, 10.866], dtype=float32), 'first_lift': np.int64(422), 'n_drops': np.int64(0), 'final_z': np.float32(0.858), 'min_sep': np.float32(0.003), 'asym_hold': np.float32(-0.009), 'succ': np.True_}
+19 {'t_close': np.int64(92), 'relyaw': np.float32(-33.266), 'off': array([ 0.628, -2.695], dtype=float32), 'first_lift': np.int64(106), 'n_drops': np.int64(0), 'final_z': np.float32(0.854), 'min_sep': np.float32(0.042), 'asym_hold': np.float32(0.002), 'succ': np.True_}
+TRAIN relyaw at close (deg), success:
+hist relyaw (bins of 15deg from -45): [17  8 17 22 20 16]
+train fail eps relyaw: [ 44.2  35.3  43.9  41.5 -15.7  -8.7 -42.8 -34.7  36.3]  offs: [ 7.4 12.7 10.1  4.4  7.9  8.4 12.4 14.6 12.9]
+train succ offs pct: [11.5003 17.8755 19.9806]
+ep6 hold fingers [ 0.0117 -0.0326] eef z 0.838501 cube z 0.8266348
+orig action mean [-0.    -0.103  0.     0.005  0.03   0.055  0.016  0.409]
+sym  action mean [-0.094 -0.421 -0.197  0.037  0.197 -0.106 -0.073  0.431]
+
+```

@@ -1,0 +1,50 @@
+OUTPUT of code run 23 of at most 150:
+```
+t= 5 robot0 (median g2h_z -74 mm): shoulder pre-clip vs own height shift [-0.04 -0.02  0.    0.02  0.04]: [2.81 2.95 3.03 3.05 3.04]
+t= 5 robot1 (median g2h_z -70 mm): shoulder pre-clip vs own height shift [-0.04 -0.02  0.    0.02  0.04]: [1.32 1.6  1.81 2.02 2.19]
+t=12 robot0 (median g2h_z -58 mm): shoulder pre-clip vs own height shift [-0.04 -0.02  0.    0.02  0.04]: [3.17 3.37 3.53 3.49 3.4 ]
+t=12 robot1 (median g2h_z -55 mm): shoulder pre-clip vs own height shift [-0.04 -0.02  0.    0.02  0.04]: [2.06 2.41 2.65 2.92 3.14]
+t=20 robot0 (median g2h_z -36 mm): shoulder pre-clip vs own height shift [-0.04 -0.02  0.    0.02  0.04]: [1.92 2.43 2.72 2.89 2.8 ]
+t=20 robot1 (median g2h_z -34 mm): shoulder pre-clip vs own height shift [-0.04 -0.02  0.    0.02  0.04]: [1.43 1.96 2.38 2.74 3.03]
+t=28 robot0 (median g2h_z -13 mm): shoulder pre-clip vs own height shift [-0.04 -0.02  0.    0.02  0.04]: [0.61 1.17 1.69 2.02 2.09]
+t=28 robot1 (median g2h_z -6 mm): shoulder pre-clip vs own height shift [-0.04 -0.02  0.    0.02  0.04]: [0.53 1.12 1.69 2.21 2.59]
+lift t=45..90 robot0: mean action [ 0.23 -0.64  0.2   0.73  0.33  0.28  0.82]; per-joint vertical contribution (mm) [ 0.  15.8  0.1 12.1 -0.1  2.1  0. ]; total 30.1; share |a|>0.98 [0.63 0.48 0.49 0.62 0.33 0.51 0.6 ]
+lift t=45..90 robot1: mean action [ 0.09 -0.84  0.33  0.17 -0.03 -0.18 -0.2 ]; per-joint vertical contribution (mm) [ 0.  18.3  0.3  3.6  0.  -0.8 -0. ]; total 21.5; share |a|>0.98 [0.34 0.75 0.67 0.53 0.31 0.72 0.27]
+hold t=300.. robot0: mean action [ 0.16 -0.12  0.57  0.71 -0.12  0.33  0.08]; per-joint vertical contribution (mm) [ 0.   3.5 -0.1 15.5  0.   3.   0. ]; total 22.0; share |a|>0.98 [0.27 0.   0.48 0.42 0.02 0.19 0.04]
+hold t=300.. robot1: mean action [ 0.17 -0.1   0.57  0.52 -0.04  0.5  -0.36]; per-joint vertical contribution (mm) [ 0.   1.7  0.8 10.5  0.   2.8 -0. ]; total 15.8; share |a|>0.98 [0.12 0.01 0.71 0.7  0.07 0.31 0.21]
+
+robot0 shoulder: bias +0.13; sum of unit contributions: approach +3.14, near-grasp +0.34, lift -0.91, hold -0.17
+   approach-minus-hold difference total 3.31; top units: number needed for 50% / 80% of it: 18 / 33; negative-contributing units sum -1.35
+   top 12 units (idx: w2, h1 approach, h1 grasp, h1 lift, h1 hold):
+      83: w -0.095  h1 -0.81 +0.19 +0.55 +0.55  diff +0.129
+     175: w +0.080  h1 +0.64 +0.14 -0.17 -0.87  diff +0.120
+      37: w -0.080  h1 -0.98 -0.44 +0.53 +0.47  diff +0.115
+      94: w -0.063  h1 -0.90 -0.60 +0.13 +0.82  diff +0.108
+     141: w -0.070  h1 -0.77 -0.73 +0.20 +0.72  diff +0.105
+     154: w +0.065  h1 +0.93 +0.33 +0.04 -0.65  diff +0.102
+     112: w +0.058  h1 +1.00 -0.05 -0.72 -0.72  diff +0.100
+      27: w +0.068  h1 +0.97 +0.20 +0.07 -0.51  diff +0.100
+      23: w -0.070  h1 -0.93 -0.18 +0.26 +0.48  diff +0.099
+     103: w +0.064  h1 +0.69 +0.11 -0.34 -0.70  diff +0.090
+     177: w +0.083  h1 +0.71 +0.42 -0.37 -0.37  diff +0.090
+       5: w -0.067  h1 -0.69 -0.24 +0.10 +0.64  diff +0.090
+
+robot1 shoulder: bias +0.08; sum of unit contributions: approach +2.30, near-grasp +0.56, lift -1.33, hold -0.13
+   approach-minus-hold difference total 2.44; top units: number needed for 50% / 80% of it: 12 / 23; negative-contributing units sum -1.76
+   top 12 units (idx: w2, h1 approach, h1 grasp, h1 lift, h1 hold):
+      88: w +0.120  h1 +0.76 +0.41 -0.74 -0.74  diff +0.180
+     141: w -0.102  h1 -0.77 -0.73 +0.20 +0.72  diff +0.152
+     232: w +0.080  h1 +0.75 +0.41 -0.70 -0.79  diff +0.124
+      52: w -0.111  h1 -0.97 -0.03 +0.72 +0.06  diff +0.114
+     194: w +0.133  h1 +0.99 -0.29 -0.61 +0.15  diff +0.112
+     112: w +0.055  h1 +1.00 -0.05 -0.72 -0.72  diff +0.094
+      82: w +0.058  h1 +0.98 +0.34 -0.45 -0.58  diff +0.090
+     210: w +0.053  h1 +0.99 -0.03 -0.58 -0.70  diff +0.090
+     101: w +0.054  h1 +0.92 +0.56 -0.24 -0.65  diff +0.085
+     244: w -0.056  h1 -0.88 -0.76 -0.16 +0.64  diff +0.084
+      18: w -0.049  h1 -1.00 -0.55 +0.17 +0.63  diff +0.079
+     103: w +0.056  h1 +0.69 +0.11 -0.34 -0.70  diff +0.078
+
+|W2| row norms: [0.69 0.62 0.75 0.65 0.7  0.68 0.75 0.6  0.72 0.67 0.75 0.76 0.75 0.81 0.71 0.52]
+
+```

@@ -1,0 +1,20 @@
+OUTPUT of code run 18 of at most 150:
+```
+train fail ep 8 lifted frac 0.70 transitions at [107, 459] max cube z 0.868
+train fail ep 22 lifted frac 0.40 transitions at [118, 318] max cube z 0.860
+train fail ep 37 lifted frac 0.07 transitions at [106, 128, 149, 162] max cube z 0.852
+train fail ep 38 lifted frac 0.75 transitions at [114, 490] max cube z 0.856
+train fail ep 57 lifted frac 0.07 transitions at [153, 190] max cube z 0.853
+train fail ep 65 lifted frac 0.19 transitions at [88, 184] max cube z 0.858
+train fail ep 84 lifted frac 0.06 transitions at [107, 137] max cube z 0.855
+train fail ep 86 lifted frac 0.25 transitions at [107, 232] max cube z 0.871
+train fail ep 89 lifted frac 0.43 transitions at [95, 311] max cube z 0.864
+target fails:
+ ep 6 lifted frac 0.00 transitions [] max cube z 0.833
+ ep 15 lifted frac 0.00 transitions [] max cube z 0.832
+ ep 16 lifted frac 0.00 transitions [] max cube z 0.833
+first attempt success (cube>0.84 at t=130): train 0.93 (n=100), train first20 0.90, target 0.75
+never above 0.84 within first 160: train 3 /100 ; target 4 /20
+train eps with max cube z in 0.825..0.84 (partial lift) : [16 18 67]  target: [ 6 15 16 18]
+
+```

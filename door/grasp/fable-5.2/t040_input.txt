@@ -1,0 +1,26 @@
+OUTPUT of code run 39 of at most 150:
+```
+dtypes {'W0': 'float64', 'b0': 'float64', 'W1': 'float64', 'b1': 'float64', 'W2': 'float64', 'b2': 'float64'}  mean_act 0.22  |v| 13.18  ref n 2568
+symmetric fingers: max |d action| part-1 only 0.0 ; full edit 0.4412
+stuck-entry push (target ep 5,14,7): base +31.6 -> edit -8.8 mm/step ; a7 -0.27 -> -1.52
+train : episodes with detector > 0.5: [7, 9, 11, 24, 47, 49, 53, 56, 57, 63, 64, 66, 69, 74, 78, 98]
+   reach t<25           detector mean 0.005 max 0.02 | mean|d arm| 0.008 | pull  -37.2-> -37.4 | adv   -2.6->  -2.8 | a7 sign flips 0.3%
+   approach 25-45       detector mean 0.027 max 1.00 | mean|d arm| 0.015 | pull  -63.6-> -66.4 | adv   -2.6->  -3.7 | a7 sign flips 1.2%
+   entry h<0.3,t45-90   detector mean 0.031 max 1.00 | mean|d arm| 0.023 | pull  +14.3-> +14.2 | adv  +17.0-> +17.2 | a7 sign flips 3.3%
+   turn .3<h<1.4        detector mean 0.000 max 0.16 | mean|d arm| 0.024 | pull  +59.3-> +65.6 | adv  +17.3-> +19.8 | a7 sign flips 5.1%
+   pull hinge .05-.3    detector mean 0.000 max 0.00 | mean|d arm| 0.026 | pull +101.6->+108.3 | adv  +23.8-> +26.0 | a7 sign flips 11.5%
+   hold hinge>.3        detector mean 0.000 max 0.00 | mean|d arm| 0.037 | pull  +98.6->+108.2 | adv  +28.4-> +31.5 | a7 sign flips 0.2%
+   stuck t>150,h<1.4    detector mean 0.029 max 0.25 | mean|d arm| 0.018 | pull  +50.4-> +47.8 | adv  +27.9-> +27.2 | a7 sign flips 1.6%
+target : episodes with detector > 0.5: [5, 6, 7, 9, 14, 16, 18, 19]
+   reach t<25           detector mean 0.005 max 0.01 | mean|d arm| 0.008 | pull  -34.4-> -34.7 | adv   -1.1->  -1.3 | a7 sign flips 0.2%
+   approach 25-45       detector mean 0.067 max 1.00 | mean|d arm| 0.033 | pull  -62.8-> -70.4 | adv   -1.6->  -4.7 | a7 sign flips 2.3%
+   entry h<0.3,t45-90   detector mean 0.281 max 1.00 | mean|d arm| 0.138 | pull  +13.1-> -20.3 | adv  +19.2->  +7.4 | a7 sign flips 9.6%
+   turn .3<h<1.4        detector mean 0.002 max 0.60 | mean|d arm| 0.027 | pull  +77.4-> +82.2 | adv  +21.6-> +23.7 | a7 sign flips 5.0%
+   pull hinge .05-.3    detector mean 0.000 max 0.00 | mean|d arm| 0.063 | pull  +92.2->+109.6 | adv  +22.6-> +28.5 | a7 sign flips 14.6%
+   hold hinge>.3        detector mean 0.000 max 0.00 | mean|d arm| 0.085 | pull  +87.7->+111.9 | adv  +26.0-> +33.6 | a7 sign flips 0.2%
+   stuck t>150,h<1.4    detector mean 0.494 max 1.00 | mean|d arm| 0.239 | pull  +63.2->  -0.9 | adv  +25.9->  +7.0 | a7 sign flips 12.3%
+edited tensors: ['W0', 'W1', 'b0', 'b1']
+saved == built: True  W2/b2 untouched: True
+['b0.npy', 'W0.npy', 'b1.npy', 'W1.npy']
+
+```

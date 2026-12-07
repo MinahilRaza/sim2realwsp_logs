@@ -1,0 +1,17 @@
+OUTPUT of code run 24 of at most 150:
+```
+group                                         train   target
+total |pi(o_t+k)-pi(o_t)|                     0.0515  0.1341
+task_static(door,handle pos,hinge,handle_q)   0.0023  0.0019
+rel(door_to_eef,handle_to_eef,eef_pos)        0.0052  0.0054
+joint_pos+cos+sin                             0.0094  0.0130
+quats                                         0.0050  0.0062
+joint_vel                                     0.0263  0.0648
+joint_acc                                     0.0273  0.0389
+gripper_qpos                                  0.0059  0.0153
+gripper_qvel                                  0.0287  0.0882
+ALL dyn (vel,acc,gripper_qvel)                0.0487  0.1295
+train mean |a_t+1 - a_t| [0.074 0.028 0.053 0.068 0.075 0.106 0.064]
+target mean |a_t+1 - a_t| [0.081 0.052 0.06  0.068 0.111 0.144 0.077]
+
+```

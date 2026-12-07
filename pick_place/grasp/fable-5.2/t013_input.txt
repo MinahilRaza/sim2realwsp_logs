@@ -1,0 +1,27 @@
+OUTPUT of code run 12 of at most 150:
+```
+Episode start (free opening), RMS error (mm) of finger position for integrator speed s and tracking lag tau:
+  train: best RMS 0.735 mm at s=0.2, tau=3.0 steps;   s=0.2,tau=1.5: 1.301 mm;  s=0.06,tau=2: 7.005 mm
+  target: best RMS 0.366 mm at s=0.06, tau=3.0 steps;   s=0.2,tau=1.5: 7.485 mm;  s=0.06,tau=2: 0.956 mm
+
+Release check (episodes with a lift): open-cmd step, held half-width (mm), step where p* exceeds held half-width, observed step where opening grew 3 mm
+  train ep  0: open cmd 126, held  17.2, p* passes at 130, observed opening +3mm at 132
+  train ep  1: open cmd 163, held  22.6, p* passes at 168, observed opening +3mm at 170
+  train ep  2: open cmd  86, held  21.6, p* passes at  91, observed opening +3mm at  93
+  train ep  3: open cmd 183, held  20.7, p* passes at 187, observed opening +3mm at 189
+  train ep  4: open cmd 174, held  21.7, p* passes at 179, observed opening +3mm at 181
+  train ep  6: open cmd 115, held  22.7, p* passes at 120, observed opening +3mm at 122
+  train ep  7: open cmd 136, held  21.4, p* passes at 141, observed opening +3mm at 143
+  train ep  8: open cmd 102, held  27.3, p* passes at 108, observed opening +3mm at 110
+  target ep  1: open cmd 173, held  23.3, p* passes at 192, observed opening +3mm at 196
+  target ep  2: open cmd  87, held  12.5, p* passes at  96, observed opening +3mm at 100
+  target ep  4: open cmd 226, held  19.8, p* passes at 242, observed opening +3mm at 246
+  target ep  5: open cmd 150, held  22.2, p* passes at 168, observed opening +3mm at 172
+  target ep  7: open cmd 125, held  21.4, p* passes at 142, observed opening +3mm at 144
+  target ep 11: open cmd 147, held  18.5, p* passes at 162, observed opening +3mm at 166
+  target ep 12: open cmd 110, held  20.2, p* passes at 126, observed opening +3mm at 127
+  target ep 13: open cmd 167, held   9.6, p* passes at 174, observed opening +3mm at 179
+  target ep 15: open cmd  99, held  22.5, p* passes at 117, observed opening +3mm at 121
+  target ep 16: open cmd 203, held  18.9, p* passes at 218, observed opening +3mm at 222
+
+```

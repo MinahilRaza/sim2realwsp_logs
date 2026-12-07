@@ -1,0 +1,32 @@
+OUTPUT of code run 24 of at most 150:
+```
+pre-lift steps25-60 robot0: n=725 base cmd (out,lat,up) mm [ 7.5 -4.9 -7.7]  grip a 0.17
+   g2h_z only                     d cmd mm [-0.34 -0.58  0.91]  d grip 0.082
+   own handle_z abs only          d cmd mm [-0.16 -0.22  0.08]  d grip 0.02
+   pot+handles z abs (no g2h)     d cmd mm [-0.26 -0.39  0.3 ]  d grip 0.036
+   objects z all (incl g2h)       d cmd mm [-1.2  -0.58  2.01]  d grip 0.123
+   own joints+eef +1cm z          d cmd mm [-1.86  2.68 -1.26]  d grip -0.217
+   g2h_out only                   d cmd mm [ 2.39  0.45 -0.37]  d grip -0.01
+hold (success) 150-500 robot0: n=765 base cmd (out,lat,up) mm [ 14.6 -11.3  23.1]  grip a 0.7
+   g2h_z only                     d cmd mm [ 0.62 -0.24  1.95]  d grip 0.064
+   own handle_z abs only          d cmd mm [ 0.25  0.06 -0.09]  d grip 0.014
+   pot+handles z abs (no g2h)     d cmd mm [0.33 0.01 0.11]  d grip 0.027
+   objects z all (incl g2h)       d cmd mm [ 0.14 -0.41  3.39]  d grip 0.096
+   own joints+eef +1cm z          d cmd mm [-2.58 -0.02 -3.64]  d grip -0.119
+   g2h_out only                   d cmd mm [ 1.68  0.7  -1.23]  d grip -0.008
+pre-lift steps25-60 robot1: n=725 base cmd (out,lat,up) mm [ 12.9  -1.3 -11.3]  grip a 0.26
+   g2h_z only                     d cmd mm [-0.6   0.23  0.91]  d grip 0.059
+   own handle_z abs only          d cmd mm [0.03 0.13 0.  ]  d grip 0.012
+   pot+handles z abs (no g2h)     d cmd mm [-0.2   0.08  0.26]  d grip 0.033
+   objects z all (incl g2h)       d cmd mm [-1.26  1.    1.51]  d grip 0.1
+   own joints+eef +1cm z          d cmd mm [ 0.66 -3.2  -1.23]  d grip -0.136
+   g2h_out only                   d cmd mm [ 4.74 -0.15 -1.42]  d grip -0.007
+hold (success) 150-500 robot1: n=765 base cmd (out,lat,up) mm [ 17.5 -11.2  16.4]  grip a 0.44
+   g2h_z only                     d cmd mm [-0.6  -0.37  1.72]  d grip 0.031
+   own handle_z abs only          d cmd mm [-0.13 -0.06  0.1 ]  d grip 0.004
+   pot+handles z abs (no g2h)     d cmd mm [-0.1  -0.1   0.54]  d grip 0.019
+   objects z all (incl g2h)       d cmd mm [-0.78 -0.64  3.25]  d grip 0.056
+   own joints+eef +1cm z          d cmd mm [ 1.16  0.7  -4.06]  d grip -0.081
+   g2h_out only                   d cmd mm [ 2.58  1.17 -0.96]  d grip 0.012
+
+```

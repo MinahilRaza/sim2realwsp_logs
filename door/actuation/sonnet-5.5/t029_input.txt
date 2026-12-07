@@ -1,0 +1,48 @@
+OUTPUT of code run 28 of at most 150:
+```
+ep  outcome  door_x door_y  rel_x rel_y rel_z  rotangle  h2e0 xyz
+0 succ tr: ok  [-0.19  -0.34   0.058  0.095 -0.025  1.021 -0.026 -0.236  0.074]
+1 succ tr: ok  [-0.204 -0.356  0.051  0.1   -0.025  1.1   -0.055 -0.272  0.059]
+2 FAIL tr: ok  [-0.194 -0.34   0.071  0.086 -0.025  0.884 -0.027 -0.266  0.061]
+3 succ tr: ok  [-0.194 -0.354  0.057  0.096 -0.025  1.035 -0.024 -0.263  0.08 ]
+4 FAIL tr: ok  [-0.189 -0.338  0.068  0.089 -0.025  0.914 -0.013 -0.246  0.063]
+5 FAIL tr: ok  [-0.19  -0.323  0.073  0.085 -0.025  0.863 -0.008 -0.231  0.071]
+6 succ tr: ok  [-0.2   -0.335  0.066  0.09  -0.025  0.938 -0.031 -0.239  0.059]
+7 succ tr: ok  [-0.191 -0.338  0.062  0.093 -0.025  0.986 -0.029 -0.215  0.06 ]
+8 succ tr: ok  [-0.201 -0.337  0.063  0.092 -0.025  0.971 -0.037 -0.232  0.065]
+9 FAIL tr: FAIL [-0.197 -0.324  0.071  0.086 -0.025  0.88  -0.045 -0.218  0.051]
+10 succ tr: ok  [-0.198 -0.347  0.058  0.096 -0.025  1.028 -0.042 -0.235  0.054]
+11 FAIL tr: FAIL [-0.192 -0.326  0.07   0.087 -0.025  0.89  -0.016 -0.236  0.056]
+12 FAIL tr: ok  [-0.191 -0.337  0.068  0.088 -0.025  0.913 -0.018 -0.25   0.063]
+13 FAIL tr: ok  [-0.196 -0.323  0.071  0.087 -0.025  0.887 -0.033 -0.264  0.056]
+14 FAIL tr: ok  [-0.19  -0.338  0.072  0.085 -0.025  0.865 -0.018 -0.266  0.063]
+15 FAIL tr: ok  [-0.195 -0.344  0.068  0.089 -0.025  0.92  -0.036 -0.241  0.046]
+16 succ tr: ok  [-0.198 -0.353  0.057  0.096 -0.025  1.04  -0.038 -0.242  0.066]
+17 succ tr: ok  [-0.202 -0.33   0.065  0.091 -0.025  0.945 -0.021 -0.24   0.078]
+18 succ tr: ok  [-0.199 -0.339  0.061  0.094 -0.025  0.995 -0.036 -0.238  0.063]
+19 succ tr: ok  [-0.191 -0.346  0.059  0.095 -0.025  1.02  -0.013 -0.245  0.081]
+door_x  stall mean -0.192  ok mean -0.197  (std all 0.004)
+door_y  stall mean -0.334  ok mean -0.343  (std all 0.010)
+rel_x   stall mean 0.070  ok mean 0.060  (std all 0.006)
+rel_y   stall mean 0.087  ok mean 0.094  (std all 0.004)
+rel_z   stall mean -0.025  ok mean -0.025  (std all 0.000)
+rot     stall mean 0.892  ok mean 1.007  (std all 0.068)
+h2e_x   stall mean -0.021  ok mean -0.032  (std all 0.012)
+h2e_y   stall mean -0.250  ok mean -0.241  (std all 0.015)
+h2e_z   stall mean 0.060  ok mean 0.067  (std all 0.009)
+train: initial door_y corr w/ time of handle>1.0:
+door_x -0.22
+door_y 0.48
+rel_x 0.36
+rel_y -0.37
+/opt/python/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/opt/python/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+rel_z nan
+rot -0.36
+h2e_x 0.3
+h2e_y 0.23
+h2e_z 0.38
+
+```

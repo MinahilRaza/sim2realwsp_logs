@@ -1,0 +1,9 @@
+OUTPUT of code run 17 of at most 150:
+```
+original: target pre-contact residual |mean| max 0.099 (rms mean 0.051) | damage on clean train approach (rms action change, mean over dims) 0.000 max 0.000 | robot0 target-approach cmd disp (mm) [-5.44 -4.67 -9.48] grip0 -0.117
+Fix A (b0 shift, 5 x inputs): target pre-contact residual |mean| max 0.004 (rms mean 0.023) | damage on clean train approach (rms action change, mean over dims) 0.062 max 0.223 | robot0 target-approach cmd disp (mm) [ -8.13  -6.75 -10.8 ] grip0 -0.064
+Fix B (b0 shift, g2h x only): target pre-contact residual |mean| max 0.029 (rms mean 0.027) | damage on clean train approach (rms action change, mean over dims) 0.052 max 0.178 | robot0 target-approach cmd disp (mm) [ -7.6   -6.99 -10.92] grip0 -0.084
+Fix C (x columns x0.5): target pre-contact residual |mean| max 0.205 (rms mean 0.141) | damage on clean train approach (rms action change, mean over dims) 0.096 max 0.231 | robot0 target-approach cmd disp (mm) [-5.32 -5.16 -9.86] grip0 -0.132
+Fix C (x columns x0.25): target pre-contact residual |mean| max 0.252 (rms mean 0.198) | damage on clean train approach (rms action change, mean over dims) 0.143 max 0.343 | robot0 target-approach cmd disp (mm) [ -5.27  -5.4  -10.04] grip0 -0.137
+
+```

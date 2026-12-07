@@ -1,0 +1,10 @@
+OUTPUT of code run 23 of at most 150:
+```
+train opening plateau f1 median 0.0634 [0.0587 0.0641]  f2 0.0634
+target opening plateau f1 median 0.0208 [0.0207 0.0213]  f2 0.0206
+train closing peak per-finger median -0.0574  target -0.0216
+train |qvel| p99 0.0633 p99.9 0.0876
+target |qvel| p99 0.0413 p99.9 0.0860
+k from opening plateau 3.05
+
+```

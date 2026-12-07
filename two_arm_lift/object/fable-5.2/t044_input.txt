@@ -1,0 +1,177 @@
+OUTPUT of code run 43 of at most 150:
+```
+===== aligned_twin =====
+def aligned_twin(obsA, ep_idx, r, frac=1.0, dz_extra=0.0):
+    """twin of early state(s) obsA [n,119] (episodes ep_idx): robot r's posture moved a fraction `frac` of the way (joint space) to its own
+    touchdown posture raised to the same gripper height (+dz_extra); velocities, accelerations, finger state, pot and other robot unchanged"""
+    o = obsA.copy()
+    tt = rec_a[r]['t'][ep_idx]
+    q_td = obs_tr[ep_idx, tt][:, F[f'robot{r}_joint_pos']].astype(float)
+    zA = obsA[:, 56 + 50*r]; z_td = obs_tr[ep_idx, tt][:, 56 + 50*r]
+    dzv = np.zeros((len(ep_idx), 3)); dzv[:, 2] = zA - z_td + dz_extra
+    qB = ik_shift(q_td, r, dzv)
+    qA = obsA[:, F[f'robot{r}_joint_pos']].astype(float)
+    qf = qA + frac * (qB - qA)
+    p = rebuild_robot_fields(o, r, qf, obsA[:, F[f'robot{r}_eef_quat']])
+    o[:, F[f'gripper{r}_to_handle{r}']] = o[:, F[f'handle{r}_xpos']] - p
+    return o
+
+
+===== free_rollout =====
+def free_rollout(act_fn, obs0, n_steps, pot19=None):
+    """contact-free prediction with finger model; act_fn(obs)->actions [N,16]"""
+    pot19 = obs0[:, :19].copy() if pot19 is None else pot19.copy(); st = {}; gs = {}
+    for r in (0, 1):
+        g = obs0[:, 65 + 50*r].astype(float).copy(); gv = obs0[:, 67 + 50*r].astype(float).copy()
+        gs[r] = (np.zeros(len(g)), g, gv)
+        st[r] = (obs0[:, F[f'robot{r}_joint_pos']].astype(float).copy(), obs0[:, F[f'robot{r}_joint_vel']].astype(float).copy(), obs0[:, F[f'robot{r}_joint_acc']].astype(float).copy(),
+                 np.stack([g, -g, gv, -gv], 1), obs0[:, F[f'robot{r}_eef_quat']].astype(float).copy())
+    O, A = [], []
+    for t in range(n_steps + 1):
+        o = build_obs(pot19, st); a = np.clip(act_fn(o), -1, 1); O.append(o); A.append(a)
+        for r in (0, 1):
+            q, v, ac, g4, qe = st[r]; d = 0.05 * a[:, 8*r:8*r+7]; c = RESP[r]
+            s, g, gv = gs[r]; s = np.clip(s + GRIP['speed'] * np.sign(a[:, 8*r+7]), -1, 1); tgt = 0.02 * (1 - s)
+            cp, cv = GRIP['coefs'][r][0], GRIP['coefs'][r][1]
+            g2 = np.clip(cp[0] * g + cp[1] * gv + cp[2] * tgt + cp[3], 0.0, 0.0405); gv2 = cv[0] * g + cv[1] * gv + cv[2] * tgt + cv[3]
+            gs[r] = (s, g2, gv2)
+            st[r] = (q + c[:, 0] * d + c[:, 1] * v, c[:, 2] * v + c[:, 3] * d, c[:, 4] * v + c[:, 5] * d, np.stack([g2, -g2, gv2, -gv2], 1), qe)
+    return np.stack(O, 1), np.stack(A, 1)
+
+
+===== touchdown =====
+def touchdown(obs_seq, r, b, tmax=None):
+    """obs_seq [N,T,119]. Returns dict: t_touch (first step where lower fingertip <= bar top), sd at touch (min over fingers of signed distance of pad to solid),
+    straddle at touch (a bar lies between the pads), eef local at touch"""
+    N, T = obs_seq.shape[:2]; T = T if tmax is None else min(T, tmax)
+    loc, eloc = tips_local(obs_seq[:, :T], r, tip=TIP)          # tips [N,T,2,3]
+    low = loc[..., 2].min(-1)                                    # lower tip height
+    crossed = low <= b + 0.0005
+    tt = np.where(crossed.any(1), crossed.argmax(1), -1)
+    out = dict(t=tt, sd=np.full(N, np.nan), straddle=np.zeros(N, bool), eloc=np.full((N, 3), np.nan), minlow=low.min(1) - b)
+    ii = np.where(tt >= 0)[0]
+    pts = loc[ii, tt[ii]]                                        # [n,2,3]
+    sdv = solid_sd(pts[..., 0], pts[..., 1], b)                  # [n,2]
+    out['sd'][ii] = sdv.min(-1); out['eloc'][ii] = eloc[ii, tt[ii]]
+    p, q = pts[:, 0, :2], pts[:, 1, :2]
+    st = seg_hits_rect(p, q, 0.035, 0.055, b, b + 0.09) | seg_hits_rect(p, q, -0.055, -0.035, b, b + 0.09) | seg_hits_rect(p, q, -0.055, 0.055, b + 0.08, b + 0.10)
+    out['straddle'][ii] = st
+    return out
+
+
+===== target_init_from_train =====
+def target_init_from_train(o_tr0, db=DB):
+    """target-geometry initial observation for a training initial observation (same pot centre xy/yaw, same robot state)"""
+    o = o_tr0.copy(); b0 = 0.07; hy = 0.1549
+    R = quat_to_mat(o[..., F['pot_quat']]); c = o[..., F['pot_pos']] + np.array([0, 0, db])
+    o[..., F['pot_pos']] = c
+    for k, sgn in ((0, 1.0), (1, -1.0)):
+        h = c + np.einsum('...ij,j->...i', R, np.array([0, sgn * (hy + db), 0.06 + db]))
+        o[..., F[f'handle{k}_xpos']] = h
+        o[..., F[f'gripper{k}_to_handle{k}']] = h - o[..., F[f'robot{k}_eef_pos']]
+    return o
+
+
+===== h1_of =====
+h1_of = lambda o: policy_forward(W_orig, o.reshape(-1, 119))[4]
+
+
+===== collect =====
+def collect(obs, act, r, sl):
+    q = obs[:, :, F[f'robot{r}_joint_pos']]; v = obs[:, :, F[f'robot{r}_joint_vel']]; ac = obs[:, :, F[f'robot{r}_joint_acc']]
+    d = 0.05 * act[:, :, 8*r:8*r+7]
+    t0, t1 = sl
+    return (q[:, t0+1:t1+1] - q[:, t0:t1]).reshape(-1, 7), v[:, t0:t1].reshape(-1, 7), d[:, t0:t1].reshape(-1, 7), v[:, t0+1:t1+1].reshape(-1, 7), ac[:, t0+1:t1+1].reshape(-1, 7), ac[:, t0:t1].reshape(-1, 7)
+
+
+===== summarize =====
+def summarize(name, obs, act, sel, steps=(10, 20, 30, 40, 60, 100, 200, 400, 499)):
+    print(f'--- {name} (n={len(sel)})')
+    g0 = g2h_local(obs[sel], 0); g1 = g2h_local(obs[sel], 1)
+    d0 = np.linalg.norm(obs[sel][..., F['gripper0_to_handle0']], axis=-1)
+    d1 = np.linalg.norm(obs[sel][..., F['gripper1_to_handle1']], axis=-1)
+    for t in steps:
+        print(f' t={t:3d} g2h0_local {np.median(g0[:, t], 0)} |d0| {np.median(d0[:, t]):.3f}  g2h1_local {np.median(g1[:, t], 0)} |d1| {np.median(d1[:, t]):.3f}'
+              f'  potz {np.median(obs[sel][:, t, 2]):.3f} eef0z {np.median(obs[sel][:, t, 56]):.3f} eef1z {np.median(obs[sel][:, t, 106]):.3f}'
+              f'  grip0 {np.median(act[sel][:, t, 7]):+.2f} grip1 {np.median(act[sel][:, t, 15]):+.2f}')
+
+
+===== make_dir =====
+def make_dir(m_hi, m_lo, flat_classes):
+    """direction along (m_hi - m_lo) with the differences (m_c - m_lo) of the classes that should stay flat projected out (Gram-Schmidt on class means)"""
+    d = m_hi - m_lo; B = []
+    for mc in flat_classes:
+        v = mc - m_lo
+        for bvec in B: v = v - (v @ bvec) * bvec
+        if np.linalg.norm(v) > 1e-9: B.append(unit(v))
+    for bvec in B: d = d - (d @ bvec) * bvec
+    scale = d @ (m_hi - m_lo)          # projection value at m_hi is 1 after normalisation: phi(h) = d.(h - m_lo)/scale
+    return d / scale
+
+
+===== hold_stats =====
+def hold_stats(obs, act, sel, sl=slice(350, 499)):
+    out = []
+    for r in (0, 1):
+        Jp, _ = jac_pos(obs[sel][:, sl, F[f'robot{r}_joint_pos']], r)
+        iz = np.einsum('...ij,...j->...i', Jp, 0.05 * act[sel][:, sl, 8*r:8*r+7])
+        out.append(np.median(iz.reshape(-1, 3), 0) * 1000)
+    return out
+
+
+===== hold_sens =====
+def hold_sens(obs_h, label):
+    i0b, i1b, g0b, g1b = intended(W_orig, obs_h)
+    print(f'{label}: baseline intended vertical offset r0 {np.median(i0b[..., 2])*1000:+.1f} mm, r1 {np.median(i1b[..., 2])*1000:+.1f} mm; grip cmds {np.median(g0b):+.2f} {np.median(g1b):+.2f}')
+    def rep(name, o):
+        i0, i1, g0, g1 = intended(W_orig, o)
+        print(f'   {name:46s}: d vertical r0 {np.median((i0 - i0b)[..., 2])*1000:+6.1f} mm, r1 {np.median((i1 - i1b)[..., 2])*1000:+6.1f} mm | grip r0 {np.median(g0):+.2f} (share>0 {(g0 > 0).mean():.2f}), r1 {np.median(g1):+.2f} ({(g1 > 0).mean():.2f})')
+    d = 0.028
+    o = obs_h.copy(); o[..., 9] -= d; o[..., 12] -= d; rep('handle z -2.8cm only', o)
+    o = obs_h.copy(); o[..., 2] -= d; rep('pot z -2.8cm only', o)
+    o = obs_h.copy(); o[..., 9] -= d; o[..., 12] -= d; o[..., 2] -= 0.014; rep('handles -2.8, pot -1.4 (pot-side shift)', o)
+    o = obs_h.copy(); o[..., 15] -= d; o[..., 18] -= d; rep('g2h z -2.8cm only', o)
+    o = move_robot(move_robot(obs_h, 0, np.array([0, 0, -d])), 1, np.array([0, 0, -d])); rep('robots perceived 2.8cm lower (joints,eef,g2h)', o)
+    o2 = o.copy(); o2[..., 15] = obs_h[..., 15]; o2[..., 18] = obs_h[..., 18]; rep('robots lower, g2h kept', o2)
+    o3 = o2.copy(); o3[..., 9] -= d; o3[..., 12] -= d; o3[..., 2] -= 0.014; rep('full shift: robots + handles + pot, g2h kept', o3)
+    o = obs_h.copy()
+    for r in (0, 1):
+        full = move_robot(obs_h, r, np.array([0, 0, -d]))
+        for k in ('joint_pos', 'joint_po
+
+===== build_obs =====
+def build_obs(pot19, st):
+    """pot19: [N,19] pot/handle fields (g2h recomputed); st: dict per robot r -> (q, v, acc, grip4, qsign)"""
+    N = pot19.shape[0]; o = np.zeros((N, 119)); o[:, :13] = pot19[:, :13]
+    for r in (0, 1):
+        q, v, ac, g4, prevq = st[r]
+        p, R7w = fk_eef(q, r); Re = R7w @ Rtool
+        qe = mat_to_quat(Re); sgn = np.sign((qe * prevq).sum(-1, keepdims=True)); sgn[sgn == 0] = 1; qe = qe * sgn
+        qs = mat_to_quat(Re @ Rsite); qs = qs * np.where(qs[:, 3:4] < 0, -1.0, 1.0)
+        o[:, F[f'robot{r}_joint_pos']] = q; o[:, F[f'robot{r}_joint_pos_cos']] = np.cos(q); o[:, F[f'robot{r}_joint_pos_sin']] = np.sin(q)
+        o[:, F[f'robot{r}_joint_vel']] = v; o[:, F[f'robot{r}_joint_acc']] = ac; o[:, F[f'robot{r}_eef_pos']] = p
+        o[:, F[f'robot{r}_eef_quat']] = qe; o[:, F[f'robot{r}_eef_quat_site']] = qs
+        o[:, F[f'robot{r}_gripper_qpos']] = g4[:, :2]; o[:, F[f'robot{r}_gripper_qvel']] = g4[:, 2:]
+        o[:, F[f'gripper{r}_to_handle{r}']] = o[:, F[f'handle{r}_xpos']] - p
+        st[r] = (q, v, ac, g4, qe)
+    return o
+
+
+===== rebuild_robot_fields =====
+def rebuild_robot_fields(o, r, qn, ref_quat):
+    p, R7w = fk_eef(qn, r); Re = R7w @ Rtool
+    qe = mat_to_quat(Re); sgn = np.sign((qe * ref_quat).sum(-1, keepdims=True)); sgn[sgn == 0] = 1; qe = qe * sgn
+    qs = mat_to_quat(Re @ Rsite); qs = qs * np.where(qs[..., 3:4] < 0, -1.0, 1.0)
+    o[..., F[f'robot{r}_joint_pos']] = qn; o[..., F[f'robot{r}_joint_pos_cos']] = np.cos(qn); o[..., F[f'robot{r}_joint_pos_sin']] = np.sin(qn)
+    o[..., F[f'robot{r}_eef_pos']] = p; o[..., F[f'robot{r}_eef_quat']] = qe; o[..., F[f'robot{r}_eef_quat_site']] = qs
+    return p
+
+
+===== move_robot =====
+def move_robot(obs, r, dp):
+    """obs variant with robot r's gripper displaced by dp (world), all dependent fields updated"""
+    o = obs.copy(); q = o[..., F[f'robot{r}_joint_pos']]
+    qn = ik_shift(q, r, np.broadcast_to(dp, q.shape[:-1] + (3,)))
+    o[.
+[output cut at 10,000 characters]
+```

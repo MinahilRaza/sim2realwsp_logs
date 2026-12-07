@@ -1,0 +1,21 @@
+OUTPUT of code run 11 of at most 150:
+```
+['b0']
+train failures: [ 8 22 37 38 57 65 84 86 89]
+8 return 378.4 lifted steps 352 first/last (np.int64(108), np.int64(459)) final cube z 0.82 hold finger 0.0208 min dist 0.001
+22 return 270.9 lifted steps 200 first/last (np.int64(119), np.int64(318)) final cube z 0.832 hold finger 0.0119 min dist 0.005
+37 return 143.3 lifted steps 35 first/last (np.int64(107), np.int64(162)) final cube z 0.821 hold finger None min dist 0.014
+38 return 399.7 lifted steps 376 first/last (np.int64(115), np.int64(490)) final cube z 0.834 hold finger 0.0191 min dist 0.005
+57 return 134.9 lifted steps 37 first/last (np.int64(154), np.int64(190)) final cube z 0.821 hold finger None min dist 0.025
+65 return 181.5 lifted steps 96 first/last (np.int64(89), np.int64(184)) final cube z 0.821 hold finger 0.0195 min dist 0.024
+84 return 132.4 lifted steps 30 first/last (np.int64(108), np.int64(137)) final cube z 0.822 hold finger None min dist 0.021
+86 return 193.1 lifted steps 125 first/last (np.int64(108), np.int64(232)) final cube z 0.821 hold finger 0.0101 min dist 0.012
+89 return 278.6 lifted steps 216 first/last (np.int64(96), np.int64(311)) final cube z 0.821 hold finger 0.0132 min dist 0.018
+cube_x rms dA per action (all steps): [0.009 0.007 0.013 0.019 0.006 0.017 0.018 0.018]
+cube_y rms dA per action (all steps): [0.009 0.016 0.033 0.01  0.008 0.016 0.031 0.011]
+cube_z rms dA per action (all steps): [0.026 0.012 0.005 0.006 0.015 0.014 0.011 0.02 ]
+g2c_x rms dA per action (all steps): [0.002 0.003 0.002 0.008 0.004 0.003 0.007 0.004]
+g2c_y rms dA per action (all steps): [0.07  0.053 0.223 0.019 0.074 0.027 0.035 0.053]
+g2c_z rms dA per action (all steps): [0.003 0.005 0.002 0.003 0.003 0.003 0.003 0.007]
+
+```

@@ -1,0 +1,18 @@
+OUTPUT of code run 27 of at most 150:
+```
+orig p(a7>0): {'tr_appr': np.float64(0.783), 'tr_turn': np.float64(0.496), 'tg_turn': np.float64(0.514), 'tr_pull': np.float64(0.955), 'tg_pull': np.float64(0.8)}
+b2[7]-0.1: {'tr_appr': np.float64(0.682), 'tr_turn': np.float64(0.439), 'tg_turn': np.float64(0.475), 'tr_pull': np.float64(0.908), 'tg_pull': np.float64(0.754)}
+b2[7]-0.2: {'tr_appr': np.float64(0.588), 'tr_turn': np.float64(0.381), 'tg_turn': np.float64(0.443), 'tr_pull': np.float64(0.825), 'tg_pull': np.float64(0.7)}
+b2[7]-0.3: {'tr_appr': np.float64(0.483), 'tr_turn': np.float64(0.322), 'tg_turn': np.float64(0.402), 'tr_pull': np.float64(0.719), 'tg_pull': np.float64(0.638)}
+b2[7]-0.5: {'tr_appr': np.float64(0.253), 'tr_turn': np.float64(0.221), 'tg_turn': np.float64(0.328), 'tr_pull': np.float64(0.546), 'tg_pull': np.float64(0.262)}
+a7 std tr_turn/tg_turn: 0.56 0.64
+tg_turn obs[6] +0.1: d a7 +0.187, d a3 +0.049, d a1 -0.048, p(a7>0) 0.620
+tg_turn obs[6] +0.3: d a7 +0.482, d a3 +0.134, d a1 -0.175, p(a7>0) 0.876
+tg_turn obs[13] +0.3: d a7 +0.068, d a3 +0.043, d a1 +0.111, p(a7>0) 0.553
+tg_turn obs[13] +0.6: d a7 +0.133, d a3 +0.083, d a1 +0.207, p(a7>0) 0.596
+tg_turn obs[12] -0.01: d a7 +0.039, d a3 -0.044, d a1 +0.091, p(a7>0) 0.534
+tg_turn obs[12] -0.02: d a7 +0.076, d a3 -0.090, d a1 +0.170, p(a7>0) 0.556
+tg_turn obs[11] +0.01: d a7 -0.011, d a3 +0.006, d a1 +0.032, p(a7>0) 0.507
+tg_turn obs[11] +0.02: d a7 -0.022, d a3 +0.011, d a1 +0.063, p(a7>0) 0.501
+
+```

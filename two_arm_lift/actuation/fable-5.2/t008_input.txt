@@ -1,0 +1,22 @@
+OUTPUT of code run 7 of at most 150:
+```
+joint 0: train kp 50.9 kd 14.56 | target kp 50.2 kd 7.36 | lost damping in action units per rad/s: 2.88 | r2v train 1.000 target 1.000
+joint 1: train kp 50.3 kd 14.35 | target kp 50.0 kd 7.14 | lost damping in action units per rad/s: 2.88 | r2v train 1.000 target 1.000
+joint 2: train kp 51.2 kd 15.41 | target kp 50.8 kd 8.43 | lost damping in action units per rad/s: 2.79 | r2v train 1.000 target 0.999
+joint 3: train kp 50.7 kd 14.95 | target kp 50.4 kd 7.62 | lost damping in action units per rad/s: 2.93 | r2v train 1.000 target 1.000
+joint 4: train kp 49.7 kd 17.71 | target kp 48.4 kd 12.37 | lost damping in action units per rad/s: 2.14 | r2v train 0.997 target 0.988
+joint 5: train kp 49.2 kd 14.45 | target kp 48.4 kd 7.14 | lost damping in action units per rad/s: 2.92 | r2v train 0.999 target 0.999
+joint 6: train kp 46.6 kd 18.31 | target kp 31.4 kd 9.07 | lost damping in action units per rad/s: 3.70 | r2v train 0.942 target 0.785
+train  alpha 0.440 beta 0.0871 gamma 0.0341 delta 0.00255
+target alpha 0.636 beta 0.1017 gamma 0.0404 delta 0.00283
+step-matched compensation: a_new = 0.856 * a - 1.93 * v ; continuous-time damping replacement: a_new = a - 2.86 * v
+RMS mismatch of next-step joint velocity (rad/s), robot0 joints; training speeds are about 0.05 rad/s rms
+no edit                            train reach 0-25 rms 0.0310 | train 25-80 rms 0.0230 | train hold 150+ rms 0.0095 | target reach 0-25 rms 0.0402 | target 25-80 rms 0.0263 | target hold 150+ rms 0.0155
+gain 0.556 (steady-state speed)    train reach 0-25 rms 0.0231 | train 25-80 rms 0.0203 | train hold 150+ rms 0.0169 | target reach 0-25 rms 0.0317 | target 25-80 rms 0.0236 | target hold 150+ rms 0.0198
+gain 0.853 (first-step response)   train reach 0-25 rms 0.0282 | train 25-80 rms 0.0208 | train hold 150+ rms 0.0075 | target reach 0-25 rms 0.0374 | target 25-80 rms 0.0242 | target hold 150+ rms 0.0135
+damping: r - 1.9 v                 train reach 0-25 rms 0.0257 | train 25-80 rms 0.0183 | train hold 150+ rms 0.0084 | target reach 0-25 rms 0.0299 | target 25-80 rms 0.0189 | target hold 150+ rms 0.0110
+damping: r - 2.86 v                train reach 0-25 rms 0.0241 | train 25-80 rms 0.0174 | train hold 150+ rms 0.0088 | target reach 0-25 rms 0.0279 | target 25-80 rms 0.0179 | target hold 150+ rms 0.0109
+step-matched: 0.853 r - 1.9 v      train reach 0-25 rms 0.0231 | train 25-80 rms 0.0155 | train hold 150+ rms 0.0053 | target reach 0-25 rms 0.0271 | target 25-80 rms 0.0158 | target hold 150+ rms 0.0075
+ideal (clip first): .853clip(r)-1.9v train reach 0-25 rms 0.0003 | train 25-80 rms 0.0014 | train hold 150+ rms 0.0005 | target reach 0-25 rms 0.0017 | target 25-80 rms 0.0031 | target hold 150+ rms 0.0014
+
+```

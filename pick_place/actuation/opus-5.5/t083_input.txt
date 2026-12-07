@@ -1,0 +1,94 @@
+OUTPUT of code run 82 of at most 150:
+```
+----- make_edit 
+ def make_edit(scale_in=None, scale_out=None, base=None):
+    Wd = {k: v.copy() for k, v in (base or W).items()}
+    for g, s in (scale_in or {}).items():
+        sl = OBS_FIELDS[g]
+        # raw rescale o' = s*o  ->  x' = s*x + (s-1)*mu/sd
+        Wd['b0'] = Wd['b0'] + Wd['W0'][:, sl] @ ((s-1)*mu[sl]/sdv[sl])
+        Wd['W0'][:, sl] = Wd['W0'][:, sl]*s
+    for rows, s in (scale_out or {}).items():
+        Wd['W2'][rows] = Wd['W2'][rows]*s; Wd['b2'][rows] = Wd['b2'][rows]*s
+    return Wd
+
+----- add_qpos_predictor 
+ def add_qpos_predictor(Wd, tau):
+    W_ = {k: v.copy() for k, v in Wd.items()}
+    for pj, vj in [(60, 62), (61, 63)]:
+        col = W_['W0'][:, pj].copy()
+        W_['W0'][:, vj] += col * tau * sdv[vj] / sdv[pj]
+        W_['b0'] += col * tau * mu[vj] / sdv[pj]
+    return W_
+
+----- closure_probe 
+ def closure_probe(Wd, e, JM, d, fdkey, maps, t0=10, K=260):
+    (p_df, q_df), (r1, s1, u1) = FD[fdkey]; Lk, Ll = maps
+    so, sa = obs_tr, act_tr
+    o = so[e, t0].copy(); q = o[jp].copy(); vel = o[OBS_FIELDS['joint_vel']].copy(); qprev = so[e, t0-1, jp].copy()
+    c = recon_c(sa[e:e+1], d)[0, t0]; f1 = o[60]; dfp = so[e, t0, 60] - so[e, t0-1, 60]
+    queue = [sa[e, t0-k] for k in range(d, 0, -1)]
+    feat = lambda qq: np.r_[1, qq, np.cos(qq), np.sin(qq)]
+    peaked = False
+    for k in range(K):
+        a = policy_x(Wd, o); queue.append(a); aa = queue.pop(0)
+        vel_n = JM[:, 0, 0]*vel + JM[:, 0, 1]*aa[:7]; acc_n = JM[:, 1, 0]*vel + JM[:, 1, 1]*aa[:7]; q_n = q + JM[:, 2, 0]*vel + JM[:, 2, 1]*aa[:7]
+        c = np.clip(c + 0.25*np.sign(aa[7]), -1, 1); tgt = 0.02*(1-c)
+        df = p_df*dfp + q_df*(tgt - f1); f1n = np.clip(f1 + df, 0, 0.04); df = f1n - f1
+        fv = r1*df + s1*dfp + u1*(tgt - f1n)
+        qprev, q, vel, f1, dfp = q, q_n, vel_n, f1n, df
+        o = o.copy(); o[jp] = q; o[OBS_FIELDS['joint_pos_cos']] = np.cos(q); o[OBS_FIELDS['joint_pos_sin']] = np.sin(q)
+        o[OBS_FIELDS['joint_vel']] = vel; o[OBS_FIELDS['joint_acc']] = acc_n
+        o[KIN] = feat(q) @ Lk; 
+----- closure_summary 
+ def closure_summary(Wd, JM, d, fdkey):
+    R_ = [closure_probe(Wd, e, JM, d, fdkey, MAPS100[e]) for e in range(100)]
+    cnt = {c_: sum(r_[0] == c_ for r_ in R_) for c_ in ['good', 'high', 'offset', 'none']}
+    steps = [r_[1] for r_ in R_ if r_[0] == 'good']
+    return cnt, (np.median(steps) if steps else np.nan), R_
+
+----- probe100 
+ def probe100(Wd, env='tg'):
+    r20 = np.array([arrival_probe2(Wd, e, env, obs_tr, act_tr, KM[e][:2]) for e in range(20)])
+    r80 = np.array([arrival_probe2(Wd, e, env, obs_tr, act_tr, KMT[e]) for e in range(20, 100)])
+    r_ = np.r_[r20, r80]; ok = r_[:, 0] >= 0
+    return r_, dict(arr=int(ok.sum()), med=float(np.median(r_[ok, 0])), open_med=round(float(np.nanmedian(r_[:, 1])), 1),
+                    lt55=int((r_[ok, 1] < 55).sum()), min10_lt50=int((r_[ok, 3] < 50).sum()), lat=round(float(np.nanmedian(r_[:, 2])), 2),
+                    lat_gt3=int((r_[ok, 2] > 3).sum()))
+
+----- summ100 
+ def summ100(Wd, env, eps, maps):
+    r_ = np.array([arrival_probe2(Wd, e, env, obs_tr, act_tr, maps[e] if not isinstance(maps[e], tuple) or len(maps[e]) == 2 else maps[e][:2]) for e in eps])
+    ok = r_[:, 0] >= 0
+    return r_, dict(arr=int(ok.sum()), n=len(eps), med=float(np.median(r_[ok, 0])) if ok.any() else np.nan, open_med=round(float(np.nanmedian(r_[:, 1])), 1),
+                    lt55=int((r_[ok, 1] < 55).sum()), min10_lt50=int((r_[ok, 3] < 50).sum()), lat=round(float(np.nanmedian(r_[:, 2])), 2))
+
+----- descent_rate_probe 
+ def descent_rate_probe(Wd, JM, d, fdkey):
+    out = []
+    for e in range(100):
+        tr_ = closure_trace(Wd, e, JM, d, fdkey, MAPS100[e])
+        relz = tr_[:, 3]; lat = tr_[:, 4]
+        m = np.where((relz < 10) & (relz > 7.5) & (lat < 4))[0]
+        if len(m) >= 3:
+            out.append([np.diff(relz)[m[:-1]].mean(), len(m)])
+    out = np.array(out)
+    return np.median(out[:, 0]), np.median(out[:, 1]), len(out)
+
+----- rec_first_closure 
+ def rec_first_closure(obs, ph, n):
+    out = []
+    for e in range(n):
+        op = opening(obs[e]); relz = (obs[e, :, 51] - obs[e, :, 9]) * 100; lat = np.linalg.norm(obs[e, :, 49:51] - obs[e, :, 7:9], axis=1) * 100
+        tl = np.array([tiltdeg(obs[e, t]) for t in range(500)])
+        peaked = False; res_ = ('none', -1)
+        for t in range(1, 500):
+            if op[t] > 70: peaked = True
+            if peaked and op[t] < 50 and lat[t] < 4:
+                cls = 'good' if (relz[t] < 7.5 and lat[t] < 2.5) else ('high' if relz[t] >= 7.5 else 'offset')
+                res_ = (cls, t); break
+        out.append(res_)
+    return out
+
+
+```

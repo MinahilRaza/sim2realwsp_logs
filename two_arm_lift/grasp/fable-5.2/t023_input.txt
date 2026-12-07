@@ -1,0 +1,10 @@
+OUTPUT of code run 22 of at most 150:
+```
+train: close start median 31.0 full0 median 40.0 duration median 9.0
+target: close start median 32.5 full0 median 54.0 duration median 21.0
+delta=0.25: closing advance steps median 2 (10-90%: 0-4), hand-handle dist at new start median 33 mm (max 80); sign flips: train 0.022 target 0.040; frac a7<0 after step100 train 0.048->0.033
+delta=0.5: closing advance steps median 4 (10-90%: 2-7), hand-handle dist at new start median 38 mm (max 82); sign flips: train 0.047 target 0.086; frac a7<0 after step100 train 0.048->0.018
+delta=0.75: closing advance steps median 6 (10-90%: 3-12), hand-handle dist at new start median 42 mm (max 101); sign flips: train 0.067 target 0.107; frac a7<0 after step100 train 0.048->0.007
+delta=1.0: closing advance steps median 10 (10-90%: 5-26), hand-handle dist at new start median 56 mm (max 188); sign flips: train 0.084 target 0.132; frac a7<0 after step100 train 0.048->0.002
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of code run 23 of at most 150:
+```
+saved A2: mean|A-A_ref| target 0.002266348246277139  arm 0.002155537757609336
+h0: mean|edited-ref| 0.001442299009766326  mean|orig-ref| 0.04093432733496465 | h1: 0.001250773867480671 0.03411208027255511
+noise std per axis [0.003  0.0029 0.0028] excess kurtosis [-0.0208 -0.2828 -0.2765] corr xy,xz,yz [-0.0048  0.0322  0.0156]
+['W0', 'b0']
+
+```

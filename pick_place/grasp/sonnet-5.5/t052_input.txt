@@ -1,0 +1,10 @@
+OUTPUT of code run 51 of at most 150:
+```
+a7 pre around OPEN  (t-15..t+5) median: [ 2.28  2.24  2.08  1.97  1.84  1.72  1.66  1.55  1.35  0.88  0.82  0.48
+  0.19 -0.11 -0.35 -0.62 -0.79 -0.87 -1.02 -0.92 -0.64]
+a7 pre around CLOSE (t-15..t+5) median: [-0.5  -0.17 -0.35 -0.44 -0.37 -0.2  -0.17 -0.19  0.14 -0.26 -0.29  0.22
+  0.74 -0.03 -0.15  1.58  1.87  2.65  3.65  4.3   4.36]
+top inputs for a7 pre (+0.5 std) at release: [('joint_acc[2]', np.float64(0.22)), ('joint_vel[1]', np.float64(-0.22)), ('joint_acc[5]', np.float64(0.21)), ('milk_to_eef_pos[2]', np.float64(-0.21)), ('joint_vel[4]', np.float64(0.21)), ('joint_acc[3]', np.float64(-0.17)), ('joint_vel[2]', np.float64(0.16)), ('milk_pos[1]', np.float64(-0.16)), ('joint_pos_cos[2]', np.float64(0.15)), ('joint_acc[1]', np.float64(-0.13)), ('milk_pos[2]', np.float64(0.13)), ('joint_pos[0]', np.float64(-0.11)), ('gripper_qpos[0]', np.float64(0.11)), ('eef_quat_site[0]', np.float64(0.11))]
+top inputs for arm motion at release (cm/step): [('milk_to_eef_pos[0]', np.float64(0.029)), ('joint_acc[2]', np.float64(0.024)), ('milk_to_eef_pos[1]', np.float64(0.024)), ('joint_vel[1]', np.float64(0.021)), ('milk_pos[0]', np.float64(0.018)), ('gripper_qvel[0]', np.float64(0.018)), ('joint_vel[6]', np.float64(0.016)), ('eef_pos[2]', np.float64(0.015)), ('milk_to_eef_quat[3]', np.float64(0.013)), ('gripper_qvel[1]', np.float64(0.013))]
+
+```

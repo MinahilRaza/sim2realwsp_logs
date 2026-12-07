@@ -1,0 +1,18 @@
+OUTPUT of code run 30 of at most 150:
+```
+R2 of linear action->deef model (x,y,z): [0.81 0.44 0.7 ]
+B (rows j1..j7,bias; cols x,y,z):
+[[-0.0014  0.0044 -0.0007]
+ [-0.0045  0.0012 -0.014 ]
+ [-0.004   0.0013 -0.0025]
+ [ 0.0139 -0.005   0.0063]
+ [-0.0043  0.0051 -0.001 ]
+ [ 0.0046 -0.0012  0.004 ]
+ [ 0.0069  0.0016  0.0051]
+ [-0.0037  0.0046 -0.0006]]
+k=1.0: n=3040 lateral cmd toward cube: mean 3.27 mm/4steps, frac positive 0.79; vertical cmd mean -7.5 mm; P(a_grip>0) 0.034; mean|a| arm 0.33
+k=1.5: n=3040 lateral cmd toward cube: mean 3.46 mm/4steps, frac positive 0.80; vertical cmd mean -7.6 mm; P(a_grip>0) 0.068; mean|a| arm 0.37
+k=2.0: n=3040 lateral cmd toward cube: mean 3.66 mm/4steps, frac positive 0.81; vertical cmd mean -7.6 mm; P(a_grip>0) 0.118; mean|a| arm 0.43
+k=3.0: n=3040 lateral cmd toward cube: mean 4.26 mm/4steps, frac positive 0.83; vertical cmd mean -7.1 mm; P(a_grip>0) 0.238; mean|a| arm 0.51
+
+```

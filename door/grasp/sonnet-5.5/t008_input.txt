@@ -1,0 +1,54 @@
+OUTPUT of code run 7 of at most 150:
+```
+both [0, 1, 2, 3, 4, 6, 7, 8, 10, 12, 13, 15, 16, 17, 18, 19]
+                field  offset  dim  mean_diff        z
+0           joint_pos     -30    3     0.0054   1.8183
+1           joint_pos       0    6     0.0008   2.3166
+2           joint_pos      20    2    -0.0064  -1.9695
+3           joint_pos      40    4    -0.0012  -3.4947
+4           joint_pos      80    6     0.0056   7.8364
+5           joint_pos     150    6     0.0064   8.4707
+6           joint_vel     -30    4     0.0100   1.8468
+7           joint_vel       0    2     0.0062   0.8558
+8           joint_vel      20    2     0.0085   1.5718
+9           joint_vel      40    5    -0.0099  -3.0796
+10          joint_vel      80    6     0.0164   4.0619
+11          joint_vel     150    0    -0.0021  -2.6905
+12            eef_pos     -30    0     0.0027   1.9593
+13            eef_pos       0    1     0.0007   2.4242
+14            eef_pos      20    2     0.0013   1.8638
+15            eef_pos      40    1    -0.0011  -1.5685
+16            eef_pos      80    1     0.0059   9.8215
+17            eef_pos     150    1     0.0117  13.8171
+18  handle_to_eef_pos     -30    0    -0.0027  -1.9433
+19  handle_to_eef_pos       0    1    -0.0006  -2.0915
+20  handle_to_eef_pos      20    1     0.0004   1.2389
+21  handle_to_eef_pos      40    0    -0.0006  -0.9675
+22  handle_to_eef_pos      80    1    -0.0122  -6.1597
+23  handle_to_eef_pos     150    1    -0.0136 -12.1761
+24       gripper_qpos     -30    0     0.0007   1.5136
+25       gripper_qpos       0    0     0.0007   2.3691
+26       gripper_qpos      20    1     0.0013   2.3463
+27       gripper_qpos      40    1     0.0017   1.7636
+28       gripper_qpos      80    0     0.0115   5.6855
+29       gripper_qpos     150    0     0.0141  11.9456
+30       gripper_qvel     -30    1     0.0073   1.4723
+31       gripper_qvel       0    1     0.0090   1.9910
+32       gripper_qvel      20    1    -0.0084  -1.1906
+33       gripper_qvel      40    1    -0.0024  -0.3493
+34       gripper_qvel      80    0    -0.0051  -2.3922
+35       gripper_qvel     150    1    -0.0001  -1.0366
+36        handle_qpos     -30    0    -0.0067  -0.9890
+37        handle_qpos       0    0     0.0010   0.7091
+38        handle_qpos      20    0    -0.0095  -2.3956
+39        handle_qpos      40    0    -0.0133  -1.6547
+40        handle_qpos      80    0    -0.0010  -8.0475
+41        handle_qpos     150    0    -0.0126  -3.2984
+42         hinge_qpos     -30    0     0.0009   1.8086
+43         hinge_qpos       0    0     0.0004   0.7313
+44         hinge_qpos      20    0    -0.0003  -2.7947
+45         hinge_qpos      40    0    -0.0024  -1.8863
+46         hinge_qpos      80    0    -0.0151  -3.3923
+47         hinge_qpos     150    0    -0.0039  -2.4193
+
+```

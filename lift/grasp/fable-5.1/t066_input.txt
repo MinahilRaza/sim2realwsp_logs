@@ -1,0 +1,17 @@
+OUTPUT of code run 65 of at most 150:
+```
+s=1.0 || tr22 |arm| 0.07 dz +0.01 a7 +0.57 | tr57 |arm| 0.04 dz +0.01 a7 +1.00 | tr65 |arm| 0.04 dz +0.03 a7 +1.00 | tr89 |arm| 0.09 dz -0.07 a7 +0.91 | tg15 |arm| 0.04 dz +0.11 a7 +0.56
+       holds: tg1 a7 +0.65 f>0 1.00 | tg2 a7 +0.80 f>0 1.00 | tg19 a7 +0.53 f>0 0.80 | TRAIN tilt>10: a7 +0.46 f>0 0.73 (orig +0.45 0.73)
+s=0.5 || tr22 |arm| 0.17 dz +0.15 a7 +0.49 | tr57 |arm| 0.28 dz +0.26 a7 +0.76 | tr65 |arm| 0.26 dz +0.23 a7 +0.79 | tr89 |arm| 0.28 dz +0.27 a7 +0.74 | tg15 |arm| 0.38 dz +1.00 a7 -0.16
+       holds: tg1 a7 +0.56 f>0 1.00 | tg2 a7 +0.74 f>0 1.00 | tg19 a7 +0.48 f>0 0.77 | TRAIN tilt>10: a7 +0.42 f>0 0.74 (orig +0.45 0.73)
+s=0.3 || tr22 |arm| 0.22 dz +0.22 a7 +0.43 | tr57 |arm| 0.42 dz +0.35 a7 +0.61 | tr65 |arm| 0.39 dz +0.32 a7 +0.64 | tr89 |arm| 0.40 dz +0.51 a7 +0.64 | tg15 |arm| 0.50 dz +1.37 a7 -0.38
+       holds: tg1 a7 +0.52 f>0 0.96 | tg2 a7 +0.72 f>0 1.00 | tg19 a7 +0.46 f>0 0.76 | TRAIN tilt>10: a7 +0.39 f>0 0.74 (orig +0.45 0.73)
+s=0.2 || tr22 |arm| 0.25 dz +0.26 a7 +0.40 | tr57 |arm| 0.47 dz +0.34 a7 +0.52 | tr65 |arm| 0.43 dz +0.34 a7 +0.55 | tr89 |arm| 0.44 dz +0.62 a7 +0.58 | tg15 |arm| 0.55 dz +1.56 a7 -0.48
+       holds: tg1 a7 +0.51 f>0 0.79 | tg2 a7 +0.71 f>0 1.00 | tg19 a7 +0.45 f>0 0.75 | TRAIN tilt>10: a7 +0.37 f>0 0.75 (orig +0.45 0.73)
+s=0.1 || tr22 |arm| 0.28 dz +0.31 a7 +0.36 | tr57 |arm| 0.52 dz +0.35 a7 +0.42 | tr65 |arm| 0.47 dz +0.37 a7 +0.43 | tr89 |arm| 0.48 dz +0.76 a7 +0.51 | tg15 |arm| 0.60 dz +1.75 a7 -0.56
+       holds: tg1 a7 +0.49 f>0 0.58 | tg2 a7 +0.70 f>0 1.00 | tg19 a7 +0.44 f>0 0.75 | TRAIN tilt>10: a7 +0.35 f>0 0.75 (orig +0.45 0.73)
+s=0.0 || tr22 |arm| 0.31 dz +0.37 a7 +0.32 | tr57 |arm| 0.56 dz +0.39 a7 +0.29 | tr65 |arm| 0.51 dz +0.41 a7 +0.30 | tr89 |arm| 0.51 dz +0.91 a7 +0.42 | tg15 |arm| 0.65 dz +1.92 a7 -0.65
+       holds: tg1 a7 +0.47 f>0 0.53 | tg2 a7 +0.69 f>0 1.00 | tg19 a7 +0.43 f>0 0.75 | TRAIN tilt>10: a7 +0.32 f>0 0.76 (orig +0.45 0.73)
+quat x,y norm mean/std: [0.005 0.005] [0.092 0.089]  side-lying quat x,y in tg15: [-0.432  0.56 ]  tr22: [-0.27  -0.242]
+
+```

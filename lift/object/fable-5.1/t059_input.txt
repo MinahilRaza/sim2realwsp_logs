@@ -1,0 +1,22 @@
+OUTPUT of code run 58 of at most 150:
+```
+base per-episode predictor error: mean -0.141 cm sd 0.234 cm max 0.754
+corr(L04 settle, cx       ) = +0.08   corr(base predictor error, cx) = -0.05
+corr(L04 settle, cy       ) = +0.01   corr(base predictor error, cy) = +0.51
+corr(L04 settle, rel      ) = +0.18   corr(base predictor error, rel) = +0.13
+corr(L04 settle, g2cz_on  ) = +0.24   corr(base predictor error, g2cz_on) = -0.18
+corr(L04 settle, g2cz_late) = +0.22   corr(base predictor error, g2cz_late) = -0.10
+corr(L04 settle, hs       ) = +0.02   corr(base predictor error, hs) = +0.13
+corr(L04 settle, off_p    ) = +0.02   corr(base predictor error, off_p) = -0.08
+L04 settle = -0.0023 + 0.016*(cx-mean) + 0.002*(cy-mean); resid sd 0.0035 (raw sd 0.0035)
+        pg  pg_base     rec      cx      cy      rel  g2cz_late
+7  -0.0104  -0.0076 -0.0001 -0.0002 -0.0151   1.0437    -0.0295
+11 -0.0095  -0.0063  0.0007 -0.0020 -0.0134  26.7275    -0.0294
+26 -0.0093  -0.0031  0.0033 -0.0023 -0.0064  20.0592    -0.0331
+38 -0.0093  -0.0063  0.0006  0.0167 -0.0136  42.1440    -0.0156
+31  0.0024   0.0106  0.0110  0.0213  0.0108  22.7234    -0.0201
+34  0.0027   0.0057  0.0064  0.0059 -0.0016  11.1635    -0.0222
+97  0.0029   0.0030  0.0038  0.0236 -0.0084 -13.9954    -0.0112
+48  0.0031  -0.0032 -0.0025  0.0271 -0.0257 -16.0475    -0.0113
+
+```

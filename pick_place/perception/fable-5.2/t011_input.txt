@@ -1,0 +1,47 @@
+OUTPUT of code run 10 of at most 150:
+```
+CHECK 3: rms / max action difference at steps 0,1,2 between edited(target obs) and original(matched train obs)
+  strength 0.00: step0 rms 0.0259 max 0.238 | step1 rms 0.0565 | step2 rms 0.0866
+  strength 0.25: step0 rms 0.0206 max 0.207 | step1 rms 0.0430 | step2 rms 0.0676
+  strength 0.50: step0 rms 0.0164 max 0.178 | step1 rms 0.0305 | step2 rms 0.0498
+  strength 0.75: step0 rms 0.0134 max 0.153 | step1 rms 0.0214 | step2 rms 0.0350
+  strength 1.00: step0 rms 0.0115 max 0.132 | step1 rms 0.0193 | step2 rms 0.0280
+  strength 1.25: step0 rms 0.0109 max 0.115 | step1 rms 0.0258 | step2 rms 0.0335
+  strength 1.50: step0 rms 0.0117 max 0.103 | step1 rms 0.0361 | step2 rms 0.0464
+  strength 2.00: step0 rms 0.0200 max 0.100 | step1 rms 0.0608 | step2 rms 0.0775
+  expected floor from 3 mm noise alone at step 0: rms 0.009736386855087587
+
+direction sweep at step 0 (|b| = 2.12 cm): rms action difference
+  angle   0 deg: 0.0450
+  angle  45 deg: 0.0122
+  angle  90 deg: 0.0682
+  angle 135 deg: 0.1177
+  angle 180 deg: 0.1141
+  angle 225 deg: 0.0642
+  angle 270 deg: 0.0441
+  angle 315 deg: 0.0620
+
+TRAIN: carton centre in gripper frame at first grasp: mean [-0.0212  0.0056  0.0449] std [0.0113 0.0059 0.0118]
+       10/50/90 pct of y (finger-closing axis): [-0.0017  0.0052  0.0139]  of x: [-0.0349 -0.0218 -0.0096]
+TARGET, steps where hand is low and close before the first grasp (observed |m2e_xy| < 4 cm):
+  seed  0 succ=True  n= 42 observed xyz [-0.0225  0.009   0.066 ]  true xyz [-0.0244  0.0294  0.061 ]  |true xy| 4.2 cm
+  seed  1 succ=False n= 66 observed xyz [-0.0033 -0.0082  0.0455]  true xyz [0.0028 0.0109 0.0393]  |true xy| 3.2 cm
+  seed  2 succ=False n=117 observed xyz [-0.0184 -0.0051  0.0493]  true xyz [-0.0258  0.0143  0.0457]  |true xy| 3.2 cm
+  seed  3 succ=True  n= 42 observed xyz [-0.0179  0.0157  0.0761]  true xyz [-0.0176  0.0348  0.0677]  |true xy| 4.2 cm
+  seed  4 succ=True  n= 23 observed xyz [-0.0181  0.0198  0.0838]  true xyz [-0.0164  0.0401  0.078 ]  |true xy| 4.6 cm
+  seed  5 succ=True  n= 21 observed xyz [-0.0172  0.0156  0.0993]  true xyz [-0.0192  0.0361  0.0951]  |true xy| 4.4 cm
+  seed  6 succ=True  n= 64 observed xyz [-0.0077  0.0111  0.0817]  true xyz [-0.0114  0.0305  0.0753]  |true xy| 3.5 cm
+  seed  7 succ=True  n= 27 observed xyz [-0.0111  0.019   0.0839]  true xyz [-0.0162  0.039   0.0798]  |true xy| 4.6 cm
+  seed  8 succ=False n=119 observed xyz [-0.0096  0.0002  0.0532]  true xyz [-0.0095  0.0201  0.0476]  |true xy| 2.7 cm
+  seed  9 succ=True  n= 59 observed xyz [-0.0133  0.0082  0.0693]  true xyz [-0.0182  0.0276  0.0632]  |true xy| 3.6 cm
+  seed 10 succ=True  n= 37 observed xyz [-0.0145  0.0048  0.0972]  true xyz [-0.0237  0.0233  0.0932]  |true xy| 3.7 cm
+  seed 12 succ=True  n= 25 observed xyz [-0.0107  0.0125  0.104 ]  true xyz [-0.0174  0.0319  0.0995]  |true xy| 4.1 cm
+  seed 15 succ=False n=153 observed xyz [-0.0097  0.0098  0.0616]  true xyz [-0.0183  0.0279  0.0553]  |true xy| 3.7 cm
+  seed 18 succ=False n=197 observed xyz [ 0.0151 -0.0152  0.04  ]  true xyz [0.0188 0.005  0.0355]  |true xy| 2.8 cm
+  seed 19 succ=False n= 44 observed xyz [-0.0162  0.0077  0.0858]  true xyz [-0.0242  0.0256  0.0785]  |true xy| 3.9 cm
+  seed 20 succ=False n= 53 observed xyz [-0.017   0.0111  0.0837]  true xyz [-0.0251  0.0297  0.0784]  |true xy| 4.2 cm
+  seed 24 succ=False n= 42 observed xyz [-0.0109  0.0022  0.0573]  true xyz [-0.0063  0.022   0.0534]  |true xy| 3.3 cm
+  seed 26 succ=False n= 79 observed xyz [ 0.0008 -0.006   0.045 ]  true xyz [0.0062 0.0135 0.0404]  |true xy| 3.3 cm
+  seed 31 succ=False n=305 observed xyz [-0.0162  0.007   0.0493]  true xyz [-0.0219  0.0266  0.0442]  |true xy| 3.6 cm
+
+```

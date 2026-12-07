@@ -1,0 +1,30 @@
+OUTPUT of code run 64 of at most 150:
+```
+ep 13: state t68: dz +14.5 g +1.00 | state t66: dz -12.5 g +0.13
+   swap rel_pos   from t66: dz  +11.8  g +1.00
+   swap rel_quat  from t66: dz  +14.5  g +1.00
+   swap milk      from t66: dz  +14.7  g +1.00
+   swap joint_pos from t66: dz  +14.7  g +1.00
+   swap joint_vel from t66: dz  -22.6  g +1.00
+   swap joint_acc from t66: dz  -18.9  g +1.00
+   swap eef       from t66: dz  +14.3  g +1.00
+   swap grip_q    from t66: dz  +14.5  g +1.00
+   swap grip_v    from t66: dz  -11.6  g +1.00
+   joint_vel t_to [-0.099  0.137 -0.034  0.014  0.094 -0.035  0.123] 
+   joint_vel t_from [ 0.111  0.158 -0.054  0.153  0.044  0.088  0.143]
+   grip q/v t_to [ 0.0306 -0.031 ] [ 0.0066 -0.0833]  t_from [ 0.0313 -0.0308] [ 0.0015 -0.0014]
+ep 13: state t67: dz -46.8 g -0.68 | state t64: dz -17.5 g -0.50
+   swap rel_pos   from t64: dz  -42.7  g -0.83
+   swap rel_quat  from t64: dz  -46.8  g -0.68
+   swap milk      from t64: dz  -46.8  g -0.68
+   swap joint_pos from t64: dz  -46.4  g -0.66
+   swap joint_vel from t64: dz  -35.3  g -0.39
+   swap joint_acc from t64: dz  -25.8  g -0.24
+   swap eef       from t64: dz  -47.1  g -0.66
+   swap grip_q    from t64: dz  -46.8  g -1.00
+   swap grip_v    from t64: dz  -19.1  g -1.00
+   joint_vel t_to [-0.035  0.158 -0.111  0.155  0.055  0.073  0.137] 
+   joint_vel t_from [ 0.025  0.158 -0.024  0.135  0.002  0.081  0.139]
+   grip q/v t_to [ 0.0305 -0.0302] [-0.017   0.0138]  t_from [ 0.0278 -0.0273] [ 0.0389 -0.0385]
+
+```

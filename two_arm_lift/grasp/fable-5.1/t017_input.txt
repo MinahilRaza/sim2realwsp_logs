@@ -1,0 +1,27 @@
+OUTPUT of code run 16 of at most 150:
+```
+n pre-contact target obs 90 orig mean lift proj 1.65 orig mean joint1 a -0.22
+lift proj (mean) as function of q (rows) and v (cols: 0, -0.033, -0.066, -0.10)
+q=0.035 [ 1.54  1.11  0.46 -0.12]
+q=0.030 [1.7  1.29 0.63 0.01]
+q=0.025 [1.85 1.47 0.8  0.15]
+q=0.020 [2.   1.63 0.96 0.28]
+q=0.015 [2.14 1.78 1.12 0.41]
+q=0.012 [2.23 1.87 1.21 0.49]
+train pre-contact: n 400 mean lift proj 0.91 mean joint1 a 0.14
+train pre-contact q,v distribution: q mean 0.0213, v mean -0.0335 ; target: q mean 0.0208 v mean -0.0303
+target pre-contact mean lift proj / joint1 action for (k, tau):
+k=1.0 tau=0.0: target lift  1.65 j1 -0.22 frac j1<-0.5 0.39 | train pre-contact lift  0.91 j1  0.14 frac j1<-0.5 0.29
+k=1.0 tau=0.1: target lift  1.56 j1 -0.19 frac j1<-0.5 0.34 | train pre-contact lift  0.82 j1  0.16 frac j1<-0.5 0.29
+k=1.0 tau=0.2: target lift  1.46 j1 -0.16 frac j1<-0.5 0.33 | train pre-contact lift  0.73 j1  0.18 frac j1<-0.5 0.29
+k=1.0 tau=0.3: target lift  1.35 j1 -0.12 frac j1<-0.5 0.32 | train pre-contact lift  0.64 j1  0.21 frac j1<-0.5 0.28
+k=2.0 tau=0.0: target lift  1.04 j1  0.14 frac j1<-0.5 0.22 | train pre-contact lift  0.58 j1  0.26 frac j1<-0.5 0.30
+k=2.0 tau=0.1: target lift  0.95 j1  0.17 frac j1<-0.5 0.21 | train pre-contact lift  0.53 j1  0.27 frac j1<-0.5 0.29
+k=2.0 tau=0.2: target lift  0.86 j1  0.20 frac j1<-0.5 0.20 | train pre-contact lift  0.48 j1  0.28 frac j1<-0.5 0.29
+k=2.0 tau=0.3: target lift  0.77 j1  0.23 frac j1<-0.5 0.19 | train pre-contact lift  0.43 j1  0.29 frac j1<-0.5 0.29
+k=3.0 tau=0.0: target lift  0.51 j1  0.37 frac j1<-0.5 0.11 | train pre-contact lift  0.32 j1  0.29 frac j1<-0.5 0.30
+k=3.0 tau=0.1: target lift  0.44 j1  0.40 frac j1<-0.5 0.11 | train pre-contact lift  0.30 j1  0.29 frac j1<-0.5 0.30
+k=3.0 tau=0.2: target lift  0.38 j1  0.42 frac j1<-0.5 0.11 | train pre-contact lift  0.27 j1  0.30 frac j1<-0.5 0.30
+k=3.0 tau=0.3: target lift  0.31 j1  0.44 frac j1<-0.5 0.11 | train pre-contact lift  0.25 j1  0.30 frac j1<-0.5 0.29
+
+```

@@ -1,0 +1,12 @@
+OUTPUT of code run 27 of at most 150:
+```
+train
+  delta 0.3 lead steps median 3.0 p10 0.0 p90 17.8  spurious early-positive steps 229  hold neg->pos 200 of 36757
+  delta 0.5 lead steps median 6.0 p10 3.0 p90 24.4  spurious early-positive steps 397  hold neg->pos 256 of 36757
+  delta 0.7 lead steps median 8.0 p10 4.0 p90 31.4  spurious early-positive steps 590  hold neg->pos 301 of 36757
+target
+  delta 0.3 lead steps median 2.5 p10 0.0 p90 12.7  spurious early-positive steps 50  hold neg->pos 223 of 5965
+  delta 0.5 lead steps median 5.0 p10 1.8 p90 28.1  spurious early-positive steps 89  hold neg->pos 371 of 5965
+  delta 0.7 lead steps median 8.0 p10 3.9 p90 33.1  spurious early-positive steps 131  hold neg->pos 382 of 5965
+
+```

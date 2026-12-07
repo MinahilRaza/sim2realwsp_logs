@@ -1,0 +1,12 @@
+OUTPUT of code run 11 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-11>", line 12, in <module>
+    tt=min(range(40,tst+5), key=lambda t: np.linalg.norm(ot[t,7:10]-o[ts,7:10]))
+ValueError: min() iterable argument is empty
+
+```

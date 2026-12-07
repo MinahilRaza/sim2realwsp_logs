@@ -1,0 +1,39 @@
+OUTPUT of code run 39 of at most 150:
+```
+== orig
+   stall out : [ 0.45 -0.17  1.63  1.83 -0.5   0.69 -0.23 -0.12]
+   band ratio: [1. 1. 1. 1. 1. 1. 1. 1.]
+   torque ratio mean over joints/phases: {'pre-contact (h<0.1)': 0.69, 'turn 0.1-0.6': 0.72, 'turn 0.6-1.2': 0.67, 'late (h>=1.2)': 0.59}
+   mean|d a| on TRAIN obs 0.000  on TARGET obs 0.000
+== A: g1.5 only
+   stall out : [ 0.68 -0.25  2.45  2.75 -0.75  1.03 -0.34 -0.12]
+   band ratio: [0.58 0.91 1.41 1.16 1.93 1.33 2.2  1.  ]
+   torque ratio mean over joints/phases: {'pre-contact (h<0.1)': 0.88, 'turn 0.1-0.6': 0.93, 'turn 0.6-1.2': 0.87, 'late (h>=1.2)': 0.79}
+   mean|d a| on TRAIN obs 0.113  on TARGET obs 0.108
+   rho(kp30,d2): 0.913
+== B: dyn s=0.5 only
+   stall out : [ 0.47 -0.17  1.63  1.83 -0.51  0.69 -0.23 -0.11]
+   band ratio: [0.08 0.18 0.48 0.6  0.38 0.31 0.44 0.44]
+   torque ratio mean over joints/phases: {'pre-contact (h<0.1)': 0.75, 'turn 0.1-0.6': 0.75, 'turn 0.6-1.2': 0.72, 'late (h>=1.2)': 0.61}
+   mean|d a| on TRAIN obs 0.062  on TARGET obs 0.076
+   rho(kp30,d2): 0.664
+== C: g1.5 + s=1/g
+   stall out : [ 0.69 -0.26  2.45  2.75 -0.76  1.03 -0.34 -0.12]
+   band ratio: [0.04 0.32 1.   0.92 1.1  0.55 1.4  0.68]
+   torque ratio mean over joints/phases: {'pre-contact (h<0.1)': 0.92, 'turn 0.1-0.6': 0.9, 'turn 0.6-1.2': 0.9, 'late (h>=1.2)': 0.81}
+   mean|d a| on TRAIN obs 0.143  on TARGET obs 0.140
+   rho(kp30,d2): 0.81
+== D: g1.5 + s=0.5
+   stall out : [ 0.7  -0.26  2.45  2.75 -0.77  1.03 -0.34 -0.11]
+   band ratio: [0.01 0.17 0.69 0.73 0.66 0.26 0.98 0.44]
+   torque ratio mean over joints/phases: {'pre-contact (h<0.1)': 0.94, 'turn 0.1-0.6': 0.93, 'turn 0.6-1.2': 0.92, 'late (h>=1.2)': 0.82}
+   mean|d a| on TRAIN obs 0.160  on TARGET obs 0.161
+   rho(kp30,d2): 0.745
+== E: g1.3 + s=1/g
+   stall out : [ 0.6  -0.22  2.12  2.38 -0.66  0.89 -0.3  -0.12]
+   band ratio: [0.21 0.44 1.03 0.95 1.12 0.77 1.26 0.8 ]
+   torque ratio mean over joints/phases: {'pre-contact (h<0.1)': 0.84, 'turn 0.1-0.6': 0.83, 'turn 0.6-1.2': 0.82, 'late (h>=1.2)': 0.73}
+   mean|d a| on TRAIN obs 0.096  on TARGET obs 0.093
+   rho(kp30,d2): 0.81
+
+```

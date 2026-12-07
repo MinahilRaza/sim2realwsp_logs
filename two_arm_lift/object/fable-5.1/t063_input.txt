@@ -1,0 +1,27 @@
+OUTPUT of code run 62 of at most 150:
+```
+train: gate condition true in pre-grasp states 1261/8985 (14.0%), post-grasp states 1902/90015 (2.11%)
+top train pre-grasp gate counts (count, ep, arm, grasp step): [(250, 28, 1, 362), (129, 14, 1, -1), (96, 33, 0, -1), (93, 95, 0, -1), (74, 97, 0, -1), (56, 87, 1, -1), (54, 98, 0, -1), (52, 89, 0, -1), (50, 20, 1, -1), (33, 5, 0, 110)]
+target stall states covered: 0.84
+target seed 0 succ False gate-on pre-grasp steps: ['arm0: 346/495', 'arm1: 491/495']
+target seed 1 succ False gate-on pre-grasp steps: ['arm0: 452/495', 'arm1: 19/42']
+target seed 2 succ True gate-on pre-grasp steps: ['arm0: 37/75', 'arm1: 0/26']
+target seed 3 succ False gate-on pre-grasp steps: ['arm0: 34/495', 'arm1: 477/495']
+target seed 4 succ False gate-on pre-grasp steps: ['arm0: 316/495', 'arm1: 85/264']
+target seed 5 succ False gate-on pre-grasp steps: ['arm0: 272/495', 'arm1: 0/26']
+target seed 6 succ True gate-on pre-grasp steps: ['arm0: 14/44', 'arm1: 0/22']
+target seed 7 succ False gate-on pre-grasp steps: ['arm0: 487/495', 'arm1: 486/495']
+target seed 8 succ False gate-on pre-grasp steps: ['arm0: 447/495', 'arm1: 0/27']
+target seed 9 succ False gate-on pre-grasp steps: ['arm0: 338/495', 'arm1: 481/495']
+target seed 10 succ False gate-on pre-grasp steps: ['arm0: 251/495', 'arm1: 472/495']
+target seed 11 succ False gate-on pre-grasp steps: ['arm0: 0/26', 'arm1: 23/40']
+target seed 13 succ True gate-on pre-grasp steps: ['arm0: 0/42', 'arm1: 0/41']
+target seed 17 succ True gate-on pre-grasp steps: ['arm0: 0/23', 'arm1: 0/22']
+target seed 19 succ True gate-on pre-grasp steps: ['arm0: 17/46', 'arm1: 0/25']
+target seed 21 succ True gate-on pre-grasp steps: ['arm0: 37/75', 'arm1: 0/27']
+target seed 22 succ True gate-on pre-grasp steps: ['arm0: 46/369', 'arm1: 23/43']
+target seed 26 succ True gate-on pre-grasp steps: ['arm0: 11/373', 'arm1: 0/26']
+target seed 30 succ True gate-on pre-grasp steps: ['arm0: 82/143', 'arm1: 121/146']
+target seed 36 succ True gate-on pre-grasp steps: ['arm0: 0/22', 'arm1: 0/27']
+
+```

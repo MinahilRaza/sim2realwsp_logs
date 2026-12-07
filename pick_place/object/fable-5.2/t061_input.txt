@@ -1,0 +1,18 @@
+OUTPUT of code run 60 of at most 150:
+```
+orig                       TARGET open-finger dive states, h: mean raw gripper / close frac   0.070:+1.6/1.00 0.065:+1.7/1.00 0.060:+1.7/1.00 0.055:+1.7/1.00 0.050:+1.7/1.00 0.047:+1.8/1.00 0.045:+1.8/1.00 0.043:+1.8/1.00 0.040:+1.8/1.00 0.035:+1.8/1.00 0.030:+1.8/1.00
+C1 saved (d0 .0114, c 6)   TARGET open-finger dive states, h: mean raw gripper / close frac   0.070:-4.3/0.00 0.065:-4.3/0.01 0.060:-4.3/0.01 0.055:-4.2/0.01 0.050:-4.2/0.01 0.047:-3.9/0.01 0.045:-2.8/0.02 0.043:-0.9/0.14 0.040:+1.1/0.91 0.035:+1.8/1.00 0.030:+1.9/1.00
+C2 (d0 .008, c 10)         TARGET open-finger dive states, h: mean raw gripper / close frac   0.070:-8.3/0.00 0.065:-8.3/0.00 0.060:-8.2/0.00 0.055:-8.2/0.00 0.050:-7.5/0.00 0.047:-3.7/0.01 0.045:-0.8/0.17 0.043:+0.8/0.77 0.040:+1.6/1.00 0.035:+1.8/1.00 0.030:+1.9/1.00
+orig                       TRAIN   0.070:+1.5/0.99 0.065:+1.5/0.99 0.060:+1.5/0.99 0.055:+1.6/0.99 0.050:+1.6/0.99 0.047:+1.6/0.99 0.045:+1.6/0.99 0.043:+1.6/0.99 0.040:+1.6/0.99 0.035:+1.7/0.99 0.030:+1.7/0.99
+C1 saved (d0 .0114, c 6)   TRAIN   0.070:-4.5/0.00 0.065:-4.3/0.00 0.060:-1.0/0.17 0.055:+1.3/0.95 0.050:+1.6/0.99 0.047:+1.6/0.99 0.045:+1.6/0.99 0.043:+1.7/0.99 0.040:+1.7/0.99 0.035:+1.7/0.99 0.030:+1.7/0.99
+C2 (d0 .008, c 10)         TRAIN   0.070:-8.4/0.00 0.065:-5.4/0.00 0.060:+0.6/0.65 0.055:+1.5/0.98 0.050:+1.6/0.99 0.047:+1.6/0.99 0.045:+1.6/0.99 0.043:+1.7/0.99 0.040:+1.7/0.99 0.035:+1.7/0.99 0.030:+1.7/0.99
+TRAIN hold upright near floor            n  1249 | close frac orig 0.950  C1 0.922  C2 0.928 | mean raw orig +3.75 C1 +3.47 C2 +3.52
+TRAIN hold lifted                        n  3402 | close frac orig 0.879  C1 0.882  C2 0.882 | mean raw orig +2.90 C1 +2.91 C2 +2.91
+TRAIN hold tipped (tilt>45) near floor   n   317 | close frac orig 0.729  C1 0.735  C2 0.735 | mean raw orig +0.51 C1 +0.52 C2 +0.52
+TRAIN orig raw close > 4 and not held    n   222 | close frac orig 1.000  C1 0.878  C2 0.883 | mean raw orig +4.95 C1 +3.73 C2 +3.69
+TARGET hold upright near floor            n   228 | close frac orig 0.996  C1 0.961  C2 0.965 | mean raw orig +4.75 C1 +4.47 C2 +4.42
+TARGET hold lifted                        n   410 | close frac orig 0.880  C1 0.885  C2 0.885 | mean raw orig +2.87 C1 +2.86 C2 +2.86
+TARGET hold tipped (tilt>45) near floor   n   399 | close frac orig 0.845  C1 0.847  C2 0.847 | mean raw orig +0.51 C1 +0.50 C2 +0.50
+TARGET orig raw close > 4 and not held    n   153 | close frac orig 1.000  C1 0.745  C2 0.765 | mean raw orig +4.76 C1 +2.66 C2 +2.37
+
+```

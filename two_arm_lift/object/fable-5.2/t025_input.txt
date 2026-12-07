@@ -1,0 +1,27 @@
+OUTPUT of code run 24 of at most 150:
+```
+counterfactual: vertical component of clipped arm command scaled (both arms), TARGET starts, b=0.084
+ orig vert x0.6 r0: touch in 0.99; t_touch 10/50/90 [14. 24. 33.]; sd mm 10/25/50/75 [-8.  -4.2  2.4 11.8]; share sd>4mm 0.43; straddle 0.85; g2h_local at touch median [-15.1  39.5 -20.3] mm
+ orig vert x0.6 r1: touch in 1.00; t_touch 10/50/90 [15.  23.  33.1]; sd mm 10/25/50/75 [-5.4  3.7 11.5 17.5]; share sd>4mm 0.73; straddle 1.00; g2h_local at touch median [-48.8  42.8 -20.7] mm
+ orig vert x0.5 r0: touch in 1.00; t_touch 10/50/90 [17.  28.  38.1]; sd mm 10/25/50/75 [-8.4 -4.6  4.3 14.5]; share sd>4mm 0.51; straddle 0.92; g2h_local at touch median [-15.   35.2 -20.5] mm
+ orig vert x0.5 r1: touch in 1.00; t_touch 10/50/90 [17.9 28.  38. ]; sd mm 10/25/50/75 [-4.3  1.9  7.8 14.6]; share sd>4mm 0.69; straddle 1.00; g2h_local at touch median [-51.6  37.9 -21. ] mm
+ orig vert x0.4 r0: touch in 0.99; t_touch 10/50/90 [20.8 34.  45. ]; sd mm 10/25/50/75 [-5.6 -2.   6.9 15.7]; share sd>4mm 0.59; straddle 0.92; g2h_local at touch median [-21.3  30.3 -20.8] mm
+ orig vert x0.4 r1: touch in 1.00; t_touch 10/50/90 [22. 35. 46.]; sd mm 10/25/50/75 [-5.  -1.5  5.4 10. ]; share sd>4mm 0.56; straddle 0.97; g2h_local at touch median [-56.   33.3 -21.3] mm
+  target vert x0.5 r0 median eef (radial y, z) mm in pot frame at t=(0, 10, 20, 30, 40, 50): (85,127) (97,118) (120,105) (137,92) (152,81) (158,82)
+  target vert x0.5 r1 median eef (radial y, z) mm in pot frame at t=(0, 10, 20, 30, 40, 50): (88,129) (104,120) (118,106) (144,91) (163,77) (180,68)
+
+|m_app - m_post| = 14.19 (of max 32)
+  train approach t=3..18  : projection pct 1/10/50/90/99: [0.82 0.91 1.01 1.08 1.1 ]
+  train t=19..24          : projection pct 1/10/50/90/99: [0.62 0.76 0.91 1.01 1.06]
+  train t=25..30          : projection pct 1/10/50/90/99: [0.43 0.56 0.73 0.88 0.95]
+  train t=31..40          : projection pct 1/10/50/90/99: [0.21 0.34 0.52 0.71 0.83]
+  train t=41..50          : projection pct 1/10/50/90/99: [0.11 0.18 0.34 0.56 0.67]
+  train lift t=50..90     : projection pct 1/10/50/90/99: [-0.14 -0.08  0.13  0.38  0.56]
+  train hold t=300..      : projection pct 1/10/50/90/99: [-0.13 -0.12 -0.03  0.07  0.2 ]
+  train t=0..2            : projection pct 1/10/50/90/99: [0.66 0.72 0.85 0.97 1.02]
+  target approach t=3..12        : [0.75 0.85 0.97 1.03 1.07]
+  target fail stall t=30..200    : [0.01 0.32 0.6  0.82 0.87]
+  target succ hold t=300..       : [-0.12 -0.11 -0.    0.08  0.23]
+  readout of each output along the direction, W2 @ e * |m_app-m_post| (= mean pre-clip difference approach - post): [-0.3   3.45  0.02 -0.83 -0.48  1.02 -1.84 -1.89 -0.33  2.69 -0.15 -0.33 -0.36 -1.16 -0.92 -1.38]
+
+```

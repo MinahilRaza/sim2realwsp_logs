@@ -1,0 +1,31 @@
+OUTPUT of code run 17 of at most 150:
+```
+--- k=2.0
+train   approach  n=  5000 mean|da| 0.054  frac|da|>0.3 0.298  per-comp mean da: [-0.02 -0.01 -0.1  -0.   -0.02  0.    0.    0.01 -0.04 -0.    0.02 -0.01 -0.03 -0.02  0.    0.  ]
+train   closing   n= 15173 mean|da| 0.024  frac|da|>0.3 0.066  per-comp mean da: [ 0.01  0.01  0.02  0.    0.01 -0.02 -0.03 -0.    0.01  0.   -0.01 -0.    0.02  0.02 -0.01 -0.  ]
+train   hold      n= 29827 mean|da| 0.010  frac|da|>0.3 0.021  per-comp mean da: [-0.  0.  0.  0.  0. -0. -0. -0. -0.  0. -0.  0. -0. -0. -0. -0.]
+target  approach  n=   718 mean|da| 0.050  frac|da|>0.3 0.323  per-comp mean da: [-0.04  0.   -0.18 -0.01 -0.05  0.    0.   -0.   -0.06 -0.    0.02 -0.   -0.07 -0.07  0.   -0.  ]
+target  closing   n=  2642 mean|da| 0.032  frac|da|>0.3 0.116  per-comp mean da: [ 0.02  0.04  0.04  0.    0.02 -0.02 -0.03 -0.    0.02  0.   -0.01 -0.01  0.03  0.03 -0.01 -0.  ]
+target  hold      n=  6640 mean|da| 0.034  frac|da|>0.3 0.146  per-comp mean da: [-0.    0.    0.    0.    0.   -0.   -0.01 -0.   -0.01 -0.   -0.   -0.    0.   -0.   -0.    0.  ]
+train: robot0 grip sign flips frac 0.0023 (approach 0.0098, closing 0.0020, hold 0.0012); robot1 0.0029
+target: robot0 grip sign flips frac 0.0045 (approach 0.0056, closing 0.0019, hold 0.0054); robot1 0.0036
+--- k=2.5
+train   approach  n=  5000 mean|da| 0.076  frac|da|>0.3 0.380  per-comp mean da: [-0.03 -0.02 -0.14 -0.01 -0.03  0.    0.    0.01 -0.06 -0.    0.02 -0.01 -0.04 -0.03  0.    0.  ]
+train   closing   n= 15173 mean|da| 0.033  frac|da|>0.3 0.087  per-comp mean da: [ 0.01  0.02  0.03 -0.    0.02 -0.02 -0.04 -0.01  0.01  0.01 -0.02 -0.01  0.03  0.03 -0.01 -0.01]
+train   hold      n= 29827 mean|da| 0.015  frac|da|>0.3 0.034  per-comp mean da: [-0.    0.01  0.    0.    0.   -0.   -0.    0.   -0.    0.   -0.    0.   -0.   -0.   -0.   -0.  ]
+target  approach  n=   718 mean|da| 0.071  frac|da|>0.3 0.398  per-comp mean da: [-0.06  0.   -0.25 -0.01 -0.07  0.    0.01 -0.   -0.09 -0.    0.03 -0.01 -0.1  -0.1   0.01 -0.  ]
+target  closing   n=  2642 mean|da| 0.046  frac|da|>0.3 0.139  per-comp mean da: [ 0.02  0.06  0.05  0.    0.03 -0.03 -0.04 -0.01  0.02  0.01 -0.02 -0.01  0.04  0.05 -0.02 -0.01]
+target  hold      n=  6640 mean|da| 0.049  frac|da|>0.3 0.182  per-comp mean da: [-0.    0.01  0.01  0.01  0.01 -0.   -0.01  0.   -0.01 -0.   -0.   -0.    0.   -0.01 -0.    0.  ]
+train: robot0 grip sign flips frac 0.0034 (approach 0.0162, closing 0.0024, hold 0.0017); robot1 0.0043
+target: robot0 grip sign flips frac 0.0061 (approach 0.0070, closing 0.0034, hold 0.0071); robot1 0.0062
+--- k=3.0
+train   approach  n=  5000 mean|da| 0.095  frac|da|>0.3 0.429  per-comp mean da: [-0.04 -0.02 -0.16 -0.01 -0.03  0.01  0.    0.02 -0.07 -0.    0.03 -0.01 -0.05 -0.03  0.    0.01]
+train   closing   n= 15173 mean|da| 0.042  frac|da|>0.3 0.111  per-comp mean da: [ 0.01  0.02  0.03 -0.    0.02 -0.03 -0.04 -0.01  0.01  0.01 -0.02 -0.01  0.03  0.03 -0.01 -0.01]
+train   hold      n= 29827 mean|da| 0.019  frac|da|>0.3 0.046  per-comp mean da: [-0.    0.01  0.    0.    0.   -0.   -0.01  0.   -0.    0.   -0.    0.   -0.   -0.   -0.01 -0.  ]
+target  approach  n=   718 mean|da| 0.089  frac|da|>0.3 0.433  per-comp mean da: [-0.08  0.   -0.31 -0.01 -0.09  0.    0.01 -0.   -0.11 -0.    0.04 -0.01 -0.12 -0.12  0.01  0.  ]
+target  closing   n=  2642 mean|da| 0.059  frac|da|>0.3 0.164  per-comp mean da: [ 0.03  0.07  0.06  0.    0.04 -0.04 -0.06 -0.01  0.02  0.01 -0.03 -0.01  0.05  0.06 -0.02 -0.01]
+target  hold      n=  6640 mean|da| 0.062  frac|da|>0.3 0.200  per-comp mean da: [-0.    0.01  0.01  0.01  0.01 -0.01 -0.01  0.   -0.01 -0.01 -0.   -0.    0.   -0.01 -0.    0.01]
+train: robot0 grip sign flips frac 0.0044 (approach 0.0222, closing 0.0025, hold 0.0023); robot1 0.0056
+target: robot0 grip sign flips frac 0.0078 (approach 0.0084, closing 0.0042, hold 0.0092); robot1 0.0093
+
+```

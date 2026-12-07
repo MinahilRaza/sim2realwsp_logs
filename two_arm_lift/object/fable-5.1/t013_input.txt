@@ -1,0 +1,17 @@
+OUTPUT of code run 12 of at most 150:
+```
+seed 0 robot0: intended eef motion per step (inward, along, up) [m], and eef rel handle
+t=  0 TARGET intend [  4.6  -4.4 -11.9] mm  rel [53. 43. 52.] | TRAIN intend [  6.8  -6.  -10.3] rel [39. 43. 80.]
+t=  8 TARGET intend [-17.9 -45.3  -8.5] mm  rel [53. 33. 39.] | TRAIN intend [  7.5  -5.  -10.7] rel [33. 23. 68.]
+t= 16 TARGET intend [ -8.9 -12.7 -15.4] mm  rel [38.  8. 21.] | TRAIN intend [-10.8 -23.8 -11.9] rel [31. 23. 47.]
+t= 24 TARGET intend [-23.   -9.9 -17.1] mm  rel [39.  0. 22.] | TRAIN intend [-23.  -33.8 -13.3] rel [20. 14. 26.]
+t= 32 TARGET intend [-21.5   0.6 -14.5] mm  rel [39. -6. 23.] | TRAIN intend [-18.3 -40.3   4.5] rel [14.  6. 21.]
+t= 40 TARGET intend [  1.7  39.4 -26.5] mm  rel [ 38. -10.  24.] | TRAIN intend [ -7.2  13.2 -11.9] rel [-19. -25.   9.]
+t= 60 TARGET intend [-59.  -13.3 -35.4] mm  rel [ 41. -14.  26.] | TRAIN intend [ 8.  -3.3 12.6] rel [-4. -5.  4.]
+t=100 TARGET intend [-24.2  19.7 -23.7] mm  rel [ 31. -26.  27.] | TRAIN intend [ 21.9 -13.3  17.6] rel [-2. -5.  5.]
+t=200 TARGET intend [-45.1  13.5 -36. ] mm  rel [ 23. -34.  26.] | TRAIN intend [ 1.2 -3.3 -4.2] rel [-2. -3.  7.]
+t=300 TARGET intend [-26.   28.1 -39.1] mm  rel [ 22. -38.  27.] | TRAIN intend [14.5 41.7 19.8] rel [-4. -3.  7.]
+t=400 TARGET intend [-62.    1.6 -44.1] mm  rel [ 21. -39.  27.] | TRAIN intend [  3.1 -13.    0.2] rel [-5. -3.  7.]
+achieved eef motion target t=100..101 [ 0.79 -0.45 -0.1 ]
+
+```

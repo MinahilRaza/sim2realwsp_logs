@@ -1,0 +1,12 @@
+OUTPUT of code run 46 of at most 150:
+```
+kinematic fit held-out abs error: eef pos mm [0.028 0.043 0.023] max [0.2  0.23 0.2 ]
+   eef_quat abs err [0. 0. 0. 0.]  eef_quat_site [0. 0. 0. 0.]
+hold states: eef pos abs err mm [0.031 0.05  0.026] max [0.13 0.17 0.1 ] | quat err [0. 0. 0. 0. 0. 0. 0. 0.]
+example Jacobian d eef_pos / d q (m/rad):
+[[ 0.017 -0.391  0.006  0.548  0.006  0.186 -0.   ]
+ [ 0.562 -0.008  0.668  0.002 -0.079  0.022  0.002]
+ [-0.002 -0.562 -0.02   0.276  0.005  0.117  0.002]]
+gripper_to_cube consistency: cube_pos - eef_pos vs obs g2c, max abs diff mm: 1e-04
+
+```

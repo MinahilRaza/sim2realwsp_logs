@@ -1,0 +1,7 @@
+OUTPUT of code run 28 of at most 150:
+```
+least important layer0 units [(np.int64(129), np.float64(0.4856), np.float64(0.455)), (np.int64(230), np.float64(0.4751), np.float64(0.436)), (np.int64(20), np.float64(0.4895), np.float64(0.666)), (np.int64(227), np.float64(0.4741), np.float64(0.421)), (np.int64(198), np.float64(0.4714), np.float64(0.399)), (np.int64(72), np.float64(0.458), np.float64(0.378)), (np.int64(7), np.float64(0.4862), np.float64(0.762)), (np.int64(143), np.float64(0.5215), np.float64(0.598))]
+least important layer1 units [(np.int64(150), np.float64(0.5907), np.float64(0.533)), (np.int64(224), np.float64(0.588), np.float64(0.566)), (np.int64(203), np.float64(0.694), np.float64(0.794)), (np.int64(155), np.float64(0.6914), np.float64(0.821)), (np.int64(71), np.float64(0.5895), np.float64(0.585)), (np.int64(107), np.float64(0.6325), np.float64(0.699)), (np.int64(115), np.float64(0.6323), np.float64(0.531)), (np.int64(166), np.float64(0.5798), np.float64(0.694))]
+imp0 percentiles [0.7396 0.8804 1.0794]  imp1 [0.0657 0.0881 0.121 ]
+
+```

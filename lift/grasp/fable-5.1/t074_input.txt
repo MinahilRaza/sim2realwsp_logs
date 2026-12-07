@@ -1,0 +1,14 @@
+OUTPUT of code run 73 of at most 150:
+```
+ep1 hold flips: n=36 at t=[116 139 155 259 261 263 265 267 269 271 273 275 277 279 281 283 285 287 289 291 293 295 297 299 301 303 305 307 309 311 313 315 317 319 321 323]
+   |a7 orig| at flips: median 0.069 max 0.139 ; a7 new at flips mean -0.051
+   ep1 hold a7 mean orig +0.550 new +0.487 ; late window t359-500 f>0 orig 1.00 new 1.00
+   orig    ep1 hold f>0 0.83 mean a7 +0.550
+   A'      ep1 hold f>0 0.76 mean a7 +0.494
+   A'+B    ep1 hold f>0 0.75 mean a7 +0.488
+   A'+B+C  ep1 hold f>0 0.74 mean a7 +0.487
+   orig    ep3 hold f>0 0.85 mean a7 +0.531
+   A'+B+C  ep3 hold f>0 0.82 mean a7 +0.529
+   ep18 lift window t417-437: 2 steps >0.3
+
+```

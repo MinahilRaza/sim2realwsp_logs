@@ -1,0 +1,50 @@
+OUTPUT of code run 84 of at most 150:
+```
+[('O0_tg', (100, 119)), ('O0_tr', (100, 119)), ('O0', (100, 119)), ('syn', (20, 119)), ('Oall', (10477, 119)), ('Otg', (20, 500, 119)), ('Otr', (100, 500, 119))]
+<class 'dict'> ['TARGET none', 'TARGET vert', 'TARGET full', 'TRAIN none', 'TRAIN full']
+===== _surr_core 1879
+def surrogate(W, O0, T=40, edit_obs=None):
+    n = len(O0); O = O0.copy(); traj = [O.copy()]; acts = []
+    st = {r: dict(q=O[:, cs[r][0]].copy(), v=O[:, sl('robot%d_joint_vel'%r)].copy(), up=np.zeros((n,7)),
+                  g=O[:, sl('robot%d_gripper_qpos'%r)][:,0].copy(), gv=O[:, sl('robot%d_gripper_qvel'%r)][:,0].copy()) for r in (0,1)}
+    for t in range(T):
+        a = np.clip(np.asarray(policy_act(W, O)), -1, 1); acts.append(a)
+        O = O.copy()
+        for r in (0,1):
+            s = st[r]; u = 0.05*a[:, 8*r:8*r+7]
+            qn = s['q'].copy(); vn = s['v'].copy()
+            for j in range(7):
+                c1, c2 = JM[r][j][0], JM[r][j][1]
+                qn[:, j] = s['q'][:, j] + c1[0]*s['v'][:, j] + c1[1]*u[:, j] + c1[2]*s['up'][:, j]
+                vn[:, j] = c2[0]*s['v'][:, j] + c2[1]*u[:, j] + c2[2]*s['up'][:, j]
+            acc = 0.55*(vn - s['v'])/dt
+            c1g, c2g = GM2[r]; tgt = 0.02 - 0.02*a[:, 8*r+7]
+            gn = np.clip(s['g'] + c1g[0]*(tgt - s['g']) + c1g[1]*s['gv'] + c1g[2], 0, 0.0397)
+            gvn = c2g[0]*(tgt - s['g']) + c2g[1]*s['gv'] + c2g[2]
+            s.update(q=qn, v=vn, up=u, g=gn, gv=gvn)
+            p, Rm = fk(qn, r)
+            O[:, cs[r][0]] = qn; O[:, cs[r][1]] = np.cos(qn); O[:, cs[r][2]] = np.sin(qn)
+            O[:, sl('robot%d_joint_vel'%r)] = vn; O[:, sl('robot%d_joint_acc'%r)] = acc
+            O[:, cs[r][3]] = p
+            O[:, sl('robot%d_eef_quat'%r)] = quat_like(Rm @ QOFF[r], O[:, sl('robot%d_eef_quat'%r)]
+===== to_target_geom 393
+def to_target_geom(O):
+    O = O.copy(); p = O[:, 0:3].copy(); p[:, 2] += 0.014; O[:, 0:3] = p
+    for r in (0,1):
+        h = O[:, sl('handle%d_xpos'%r)]; d = h - (p - np.array([0,0,0.014]))
+        hn = np.concatenate([p[:, :2] + d[:, :2]*KXY, p[:, 2:3] + 0.074], 1)
+        O[:, sl('handle%d_xpos'%r)] = hn
+        O[:, sl('gripper%d_to_handle%d'%(r,r))] = hn - O[:, cs[r][3]]
+    return O
+
+===== clean_metric 335
+def clean_metric(TR, r, T=60):
+    oc_, first, R = approach_metrics(TR, r, thr=0.02)
+    crossok = oc_ > -0.025
+    zone = (np.abs(R[:, :T+1, 0]) < 0.025) & (R[:, :T+1, 2] < 0.015) & (np.abs(R[:, :T+1, 1]) < 0.05)
+    reached = zone.any(1); tz = np.where(reached, zone.argmax(1), -1)
+    return crossok & reached, crossok, reached, tz
+
+<class 'dict'> ['W0', 'b0', 'W1', 'b1', 'W2', 'b2'] {0: array([0.        , 0.08160925, 0.        , 0.01596709, 0.        , 0.06606075, 0.        ]), 1: array([0.        , 0.08495404, 0.        , 0.00661394, 0.        , 0.07662508, 0.        ])}
+
+```

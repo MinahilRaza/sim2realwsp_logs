@@ -1,0 +1,37 @@
+OUTPUT of code run 36 of at most 150:
+```
+robot0: exact joint offset for a 2.8 cm lower gripper (orientation kept), mean per phase:
+   home t=0                     mean [-0.0001  0.0894  0.0001  0.0151  0.0001  0.0743 -0.0001]  std [0.0032 0.0019 0.0045 0.0018 0.0057 0.001  0.0045]
+   approach t=10..25            mean [ 0.0149  0.0924 -0.0168  0.0254 -0.0081  0.0674  0.006 ]  std [0.0123 0.0037 0.0135 0.0047 0.0063 0.0026 0.0057]
+   grasp t=35..50               mean [ 0.0114  0.0942 -0.0122  0.0335 -0.0021  0.0612 -0.0002]  std [0.0131 0.0035 0.0131 0.003  0.0017 0.0035 0.0029]
+   lift t=55..90                mean [ 0.0034  0.086  -0.004   0.0218 -0.0015  0.0643 -0.0028]  std [0.0092 0.0076 0.01   0.0082 0.0037 0.0051 0.0042]
+   hold t=150..                 mean [-0.0266  0.0723  0.0301  0.0111  0.0105  0.0621 -0.0143]  std [0.013  0.0056 0.0153 0.0037 0.0118 0.0044 0.0117]
+   target approach t=0..12      mean [ 0.0035  0.0904 -0.0044  0.0184 -0.0038  0.0721  0.0027]  std [0.007  0.0023 0.0087 0.0028 0.0075 0.002  0.0062]
+   target hold (succ) t=300..   mean [-0.0355  0.075   0.0407  0.0134  0.0185  0.0632 -0.0224]  std [0.0215 0.0079 0.0247 0.0055 0.0147 0.005  0.0141]
+robot1: exact joint offset for a 2.8 cm lower gripper (orientation kept), mean per phase:
+   home t=0                     mean [ 0.0003  0.0892 -0.0004  0.0147 -0.0005  0.0745  0.0004]  std [0.0035 0.0023 0.0049 0.0022 0.0066 0.0012 0.0051]
+   approach t=10..25            mean [ 0.0108  0.0879 -0.0138  0.0219 -0.0135  0.066   0.0098]  std [0.0054 0.0038 0.0069 0.0044 0.0067 0.0031 0.0035]
+   grasp t=35..50               mean [ 0.0122  0.0905 -0.0145  0.0308 -0.0098  0.0599  0.007 ]  std [0.0098 0.0054 0.0121 0.0029 0.0084 0.0044 0.0037]
+   lift t=55..90                mean [ 0.0104  0.0882 -0.0149  0.0189 -0.0221  0.069   0.0161]  std [0.01   0.012  0.0132 0.0096 0.019  0.0092 0.0125]
+   hold t=150..                 mean [-0.0173  0.0951  0.0045 -0.0001 -0.0551  0.0934  0.0401]  std [0.0346 0.031  0.0265 0.0056 0.0319 0.0306 0.0235]
+   target approach t=0..12      mean [ 0.0035  0.0894 -0.0047  0.0164 -0.0059  0.0729  0.0046]  std [0.0041 0.0025 0.0057 0.0028 0.0073 0.0021 0.0055]
+   target hold (succ) t=300..   mean [-0.0372  0.1158  0.0238 -0.0033 -0.0495  0.1186  0.0383]  std [0.0446 0.0265 0.0324 0.0085 0.0416 0.029  0.0292]
+robot0: reference offset [ 0.0008  0.0863 -0.0007  0.0229 -0.0003  0.0638 -0.0028]
+   home t=0                     position error of fixed offset (mm): mean [0.03 3.06 2.54], rms 4.05, max 4.08; orientation change deg mean 0.21
+   approach t=10..25            position error of fixed offset (mm): mean [-1.48 -0.19  2.12], rms 3.26, max 4.54; orientation change deg mean 0.42
+   grasp t=35..50               position error of fixed offset (mm): mean [-1.17 -2.94  1.85], rms 4.08, max 5.75; orientation change deg mean 0.43
+   lift t=55..90                position error of fixed offset (mm): mean [-0.79  0.37  0.33], rms 3.24, max 5.09; orientation change deg mean 0.22
+   hold t=150..                 position error of fixed offset (mm): mean [ 1.17  3.29 -3.24], rms 5.43, max 7.12; orientation change deg mean 0.61
+   target approach t=0..12      position error of fixed offset (mm): mean [-0.39  2.05  2.3 ], rms 3.35, max 3.60; orientation change deg mean 0.25
+   target hold (succ) t=300..   position error of fixed offset (mm): mean [ 1.86  3.01 -2.52], rms 5.51, max 7.89; orientation change deg mean 0.79
+robot1: reference offset [ 0.004   0.0904 -0.0097  0.0179 -0.0251  0.0721  0.0182]
+   home t=0                     position error of fixed offset (mm): mean [-1.55 -0.95  0.11], rms 2.06, max 2.98; orientation change deg mean 0.39
+   approach t=10..25            position error of fixed offset (mm): mean [-0.11  1.81 -1.41], rms 3.01, max 5.16; orientation change deg mean 0.23
+   grasp t=35..50               position error of fixed offset (mm): mean [ 0.06  4.95 -1.31], rms 5.66, max 7.09; orientation change deg mean 0.43
+   lift t=55..90                position error of fixed offset (mm): mean [ 0.5   0.64 -0.61], rms 4.88, max 6.87; orientation change deg mean 0.54
+   hold t=150..                 position error of fixed offset (mm): mean [ 3.2  -5.59  3.53], rms 11.34, max 14.72; orientation change deg mean 0.84
+   target approach t=0..12      position error of fixed offset (mm): mean [-1.13 -0.33 -0.14], rms 1.74, max 2.63; orientation change deg mean 0.29
+   target hold (succ) t=300..   position error of fixed offset (mm): mean [ 3.48 -6.26  9.87], rms 14.74, max 15.21; orientation change deg mean 0.71
+reference postures: [ 0.059  0.357  0.058 -2.51   0.046  3.14   0.895] [ 0.002  0.25   0.119 -2.575 -0.043  2.86   0.638]
+
+```

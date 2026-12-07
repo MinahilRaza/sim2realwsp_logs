@@ -1,0 +1,15 @@
+OUTPUT of code run 52 of at most 150:
+```
+consistency recorded vs recomputed orig lat (max abs diff): 0.0
+             s_orig_cf       s_A1       s_a0.5      
+                   sum count  sum count    sum count
+band                                                
+deep<25            297   342   18   342    230   342
+shallow25-34        45    99   38    99     43    99
+ep         0   2   3   4    5   6   7   8   9   10  11  12  13  14  15  16  17  18  19
+s_orig_cf   0   0   1   1  247   6  37   0   2   1   1   0   0  39   0   6   0   1   0
+s_A1        0   0   1   1   17   1   0   0   0   1   1   0   0  33   0   0   0   1   0
+s_a0.5      0   0   1   1  228   1   0   0   0   1   1   0   0  38   0   1   0   1   0
+TRAIN opening states lat>30: orig 50, A1 45, a0.5 47 of 278
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of code run 81 of at most 150:
+```
+797 globals; ['A_v4', 'G_from_A', 'L4', 'LAM', 'Qxy4', 'Qz4', 'build_general', 'c4', 'cf_obs', 'tg', 'tr']
+/work/edited ['W0.npy', 'b0.npy']
+/work/best_1 ['W0.npy', 'b0.npy']
+W0 edited==best_1: True | max|edit-orig| 6.830551000507813 | dtype float64 (256, 64)
+b0 edited==best_1: True | max|edit-orig| 1.4357592555912184 | dtype float64 (256,)
+NORM keys: ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+train clip_obs 10.0 | fraction of states with any clipped input: 0.00046
+   clipped dims: [(44, 'joint_acc', 0.0003), (45, 'joint_acc', 0.0001), (48, 'joint_acc', 0.0001), (62, 'gripper_qvel', 0.0)]
+target clip_obs 10.0 | fraction of states with any clipped input: 0.0076
+   clipped dims: [(38, 'joint_vel', 0.0002), (42, 'joint_acc', 0.0026), (43, 'joint_acc', 0.0003), (44, 'joint_acc', 0.0038), (45, 'joint_acc', 0.0071), (46, 'joint_acc', 0.003), (47, 'joint_acc', 0.0065), (48, 'joint_acc', 0.0013), (62, 'gripper_qvel', 0.0003)]
+train mean |action change| per dim: [0.286 0.194 0.32  0.132 0.785 0.144 0.841 0.505] | reproduces recorded actions (orig): 2.980223123838499e-08
+target mean |action change| per dim: [0.285 0.277 0.229 0.562 0.572 0.169 0.685 0.69 ] | reproduces recorded actions (orig): 2.9798720713181126e-08
+
+```

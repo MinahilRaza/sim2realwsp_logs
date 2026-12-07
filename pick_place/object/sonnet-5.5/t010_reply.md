@@ -1,0 +1,8 @@
+HYPOTHESIS: The target carton is about 3.8 cm shorter (same width, same floor; centre 1.9 cm lower, top about 3.8 cm lower), and the policy closes its gripper when the grip site is about 5 cm above the reported carton centre, as it learned on the 16 cm carton. On the shorter carton that point is only ~1 cm below the top, so the fingers pinch the tapered top or miss (seeds 25, 35, 1) or hold too little of the carton and it slips out during lift (seed 15).
+
+Three more target-specific failures share one pattern. The gripper closes with the carton centre about 4.4-5.7 cm ahead along the approach axis. The fingers then either close past the carton (width 0.008, seed 35), pinch the narrow top (width 0.03 → 0.019, carton dragged then dropped, seed 25), or grip at body width but slip off when lifted high (seed 15, dropped at ~step 100). Target successes grip with the site only ~2.8-3.2 cm above the centre, about 3 cm below the top, which matches how far below the top training grips sit (5.2 cm above a centre whose top is 8.1 cm up). So the needed behaviour is "grip ~1.9 cm lower relative to the reported centre". Next I'll quantify, in both environments, where the policy decides to close: relative position (gripper frame), eef z and carton z at the first sustained close command after the approach. I'll also look at the normalisation constants for milk_pos z and milk_to_eef_pos, to judge which inputs could set the grip height.
+
+```python
+mean = NORM['obs_mean'] if 'obs_mean' in NORM else None
+print(NORM.keys())
+```

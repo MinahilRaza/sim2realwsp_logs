@@ -1,0 +1,35 @@
+OUTPUT of code run 9 of at most 150:
+```
+velocity model v_{t+1} ~ a_{t-d}, v_t  (d=0 train, d=2 target): d_a, d_v, R2   | remembered theory kp50: 0.0878 0.454 ; kp25: 0.0487 0.584
+  j0 train  d_a 0.0872 d_v 0.437 R2 0.9994  j0 target d_a 0.0480 d_v 0.572 R2 0.9989
+  j1 train  d_a 0.0867 d_v 0.445 R2 0.9970  j1 target d_a 0.0410 d_v 0.629 R2 0.9937
+  j2 train  d_a 0.0848 d_v 0.416 R2 0.9935  j2 target d_a 0.0467 d_v 0.560 R2 0.9814
+  j3 train  d_a 0.0861 d_v 0.447 R2 0.9980  j3 target d_a 0.0414 d_v 0.622 R2 0.9958
+  j4 train  d_a 0.0836 d_v 0.411 R2 0.9983  j4 target d_a 0.0472 d_v 0.536 R2 0.9992
+  j5 train  d_a 0.0836 d_v 0.436 R2 0.9964  j5 target d_a 0.0447 d_v 0.555 R2 0.9944
+  j6 train  d_a 0.0802 d_v 0.381 R2 0.9953  j6 target d_a 0.0456 d_v 0.503 R2 0.9974
+
+joint_acc observation: acc_t ~ (v_t - v_{t-1})/0.05 ; and acc_t ~ a_{t-1-d}, v_t
+  train j2: acc vs finite-diff velocity: slope 0.674 R2 0.998
+  train j2: acc_t ~ a_applied_{t-1}, v_t, v_{t-1}: coef [  0.118  11.659 -13.322] R2 0.998
+  target j2: acc vs finite-diff velocity: slope 0.754 R2 0.968
+  target j2: acc_t ~ a_applied_{t-1}, v_t, v_{t-1}: coef [  0.07   13.32  -14.656] R2 0.973
+
+constant Jacobian fit (all steps): R2 eef_pos [0.9727 0.9811 0.9866] eef_quat [0.925 0.989 0.995 0.941] eef_quat_site [0.988 0.988 0.983 0.984]
+J_pos (rows x,y,z; cols joints):
+ [[-0.021 -0.35  -0.016  0.54  -0.061  0.223  0.093]
+ [ 0.519  0.013  0.597 -0.02  -0.059  0.015  0.018]
+ [-0.017 -0.537 -0.026  0.278 -0.048  0.152  0.07 ]]
+pre-grasp: d g2c vs d eef: diag of fit [-1. -1. -1.] R2 [1. 1. 1.]
+
+2-step-ahead joint displacement q_{t+2}-q_t ~ alpha*v_t (alpha in s), and ~ alpha*v_t + beta*acc_t
+ train alpha [0.018 0.092 0.007 0.086 0.026 0.067 0.018] R2 [0.13  0.896 0.025 0.825 0.131 0.607 0.099] | R2 with alpha fixed 0.10: [-2.547  0.889 -7.628  0.802 -1.123  0.447 -2.105]
+ train with acc: alpha [0.048 0.095 0.046 0.093 0.023 0.083 0.025] beta [-0.0016 -0.0026 -0.0017 -0.0031  0.0003 -0.0026 -0.0005] R2 [0.289 0.946 0.285 0.924 0.135 0.752 0.112]
+ target alpha [0.081 0.099 0.07  0.099 0.084 0.091 0.084] R2 [0.736 0.976 0.591 0.978 0.78  0.869 0.77 ] | R2 with alpha fixed 0.10: [0.694 0.975 0.478 0.978 0.754 0.86  0.74 ]
+ target with acc: alpha [0.073 0.099 0.057 0.1   0.078 0.089 0.077] beta [0.0051 0.0012 0.005  0.002  0.0062 0.0043 0.0063] R2 [0.912 0.978 0.877 0.982 0.971 0.927 0.966]
+ target horizon 1 steps: alpha [0.047 0.05  0.044 0.05  0.047 0.048 0.047] R2 [0.915 0.992 0.863 0.993 0.932 0.957 0.928]
+ target horizon 2 steps: alpha [0.081 0.099 0.07  0.099 0.084 0.091 0.084] R2 [0.736 0.976 0.591 0.978 0.78  0.869 0.77 ]
+ target horizon 3 steps: alpha [0.097 0.147 0.069 0.147 0.105 0.126 0.102] R2 [0.519 0.956 0.305 0.961 0.578 0.759 0.561]
+ target horizon 4 steps: alpha [0.095 0.193 0.048 0.194 0.105 0.152 0.101] R2 [0.322 0.937 0.104 0.943 0.364 0.65  0.346]
+
+```

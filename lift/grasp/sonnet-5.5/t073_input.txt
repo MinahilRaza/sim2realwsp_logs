@@ -1,0 +1,14 @@
+OUTPUT of code run 72 of at most 150:
+```
+gz in held states (cm) pcts [0.1,1,5,50,95,99]: train [-2.44 -1.85 -1.52  0.03  0.78  0.86]  target [-2.05 -1.99 -1.71 -0.4   0.67  0.78]
+gate A (fs>72 & gz<-1.5) steps: train 6209 in 100 eps; target 1226 in 20 eps; orig a7>0 on those: train 0.03
+gate A (fs>72 & gz<-1.0) steps: train 6388 in 100 eps; target 1263 in 20 eps; orig a7>0 on those: train 0.04
+gate A (fs>72 & gz<-2.0) steps: train 5990 in 100 eps; target 1178 in 20 eps; orig a7>0 on those: train 0.02
+gate B (fs<62 & gz<-2.0) steps: train 1871 in 15 eps; target 856 in 6 eps; of which in eps ending success: train 0.40; steps while held (cube z>.84): 170
+gate B (fs<62 & gz<-2.5) steps: train 1642 in 15 eps; target 601 in 5 eps; of which in eps ending success: train 0.40; steps while held (cube z>.84): 11
+gate B (fs<62 & gz<-3.0) steps: train 1538 in 15 eps; target 512 in 5 eps; of which in eps ending success: train 0.40; steps while held (cube z>.84): 2
+clip_obs 10.0 eps 1e-08
+layer0 least influential units: [153 152 167 231   1  44 124 221] [0.0057 0.006  0.006  0.0061 0.0063 0.0065 0.0066 0.0067]  median 0.0113
+layer1 least influential units: [168  24  70 163  41  19 169 137] [0.0021 0.0026 0.0027 0.0044 0.0047 0.0051 0.0053 0.0055]  median 0.0147
+
+```

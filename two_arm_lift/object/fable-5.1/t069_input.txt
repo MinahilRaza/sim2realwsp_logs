@@ -1,0 +1,18 @@
+OUTPUT of code run 68 of at most 150:
+```
+stall: gate on 0.79 ; gate-on states net intended out 23.9, up 8.1 (10/50/90: [ 2.2  9.2 14.6]), frac up>0 0.94
+train: gate on frac approach 0.026 grasping 0.014 holding 0.000 all 0.052 ; mean|da| gate-off: approach 0.0316 grasp 0.0348 hold 0.0237
+train episodes: mean gate-on steps (succ) 6.8 (fail) 134.0
+  stall rel_up [-3.5,-3.0) cm: n= 21, gate on 0.00
+  stall rel_up [-3.0,-2.5) cm: n= 51, gate on 0.80
+  stall rel_up [-2.5,-2.0) cm: n=128, gate on 0.92
+  stall rel_up [-2.0,-1.5) cm: n=194, gate on 0.99
+  stall rel_up [-1.5,-1.0) cm: n= 21, gate on 0.90
+  stall rel_up [-1.0,+0.0) cm: n= 17, gate on 0.00
+  stall rel_up [+0.0,+1.0) cm: n= 34, gate on 0.00
+stall level -17mm, hop top -35mm, net up 8.7: hop ~-18 steps, outward travel ~-49.1 mm
+stall level -17mm, hop top -30mm, net up 8.1: hop ~-12 steps, outward travel ~-34.4 mm
+stall level -25mm, hop top -35mm, net up 8.7: hop ~-8 steps, outward travel ~-22.3 mm
+stall level -25mm, hop top -30mm, net up 8.1: hop ~-2 steps, outward travel ~-6.3 mm
+
+```

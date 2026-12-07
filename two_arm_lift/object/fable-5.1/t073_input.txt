@@ -1,0 +1,10 @@
+OUTPUT of code run 72 of at most 150:
+```
+arm0 j1 -3.5           : net (out,side,up) mean [13.3 -5.6 15. ], up pct10/50/90 [ 2.7 12.9 26.8], frac up>5 0.79, frac up>10 0.62
+arm0 j1 -3.5 w5 +0.8   : net (out,side,up) mean [10.7 -4.2 18.4], up pct10/50/90 [ 7.2 16.5 31.2], frac up>5 0.97, frac up>10 0.77
+arm0 j1 -4.5 w5 +0.8   : net (out,side,up) mean [ 9.8 -4.8 20.4], up pct10/50/90 [ 7.8 18.  37.1], frac up>5 0.99, frac up>10 0.80
+arm0 j1 -4.5 w5 +1.2   : net (out,side,up) mean [ 8.6 -3.7 22. ], up pct10/50/90 [10.4 18.7 37.6], frac up>5 1.00, frac up>10 0.92
+original policy in stall states arm0: (out,side,up) mean [ 21.4  -7.6 -22. ]
+original policy in stall states arm1: (out,side,up) mean [ 19.2 -19.8 -17.6]
+
+```

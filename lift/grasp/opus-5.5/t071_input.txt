@@ -1,0 +1,9 @@
+OUTPUT of code run 70 of at most 150:
+```
+cand              | approach |da|arm tr/tg  | duz mm/step: liftoff stall held_tr held_tg c-empty | hold dh(mm) | max|da7|
+FixA              |0.0000 0.0000   | +0.96 +1.61 +1.66 +1.64 +1.60 | +2.8 | 0.000
+FixA2(hold gate)  |0.0000 0.0000   | +0.92 +0.71 +1.66 +1.65 +1.21 | +2.8 | 0.000
+FixA x2           |0.0000 0.0000   | +1.86 +3.22 +3.31 +3.27 +3.18 | +5.6 | 0.000
+FixB k1.5         |0.0145 0.0160   | +2.41 -1.11 +0.06 +0.79 +0.32 | +1.4 | 0.000
+
+```

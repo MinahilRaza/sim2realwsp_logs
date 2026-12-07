@@ -1,0 +1,31 @@
+OUTPUT of code run 3 of at most 150:
+```
+0 settled z train 0.8198 target 0.8238 | half side est train 0.0198 target 0.0238
+1 settled z train 0.8200 target 0.8239 | half side est train 0.0200 target 0.0239
+2 settled z train 0.8214 target 0.8245 | half side est train 0.0214 target 0.0245
+3 settled z train 0.8213 target 0.8245 | half side est train 0.0213 target 0.0245
+4 settled z train 0.8217 target 0.8247 | half side est train 0.0217 target 0.0247
+5 settled z train 0.8208 target 0.8242 | half side est train 0.0208 target 0.0242
+6 settled z train 0.8205 target 0.8241 | half side est train 0.0205 target 0.0241
+7 settled z train 0.8213 target 0.8245 | half side est train 0.0213 target 0.0245
+8 settled z train 0.8204 target 0.8241 | half side est train 0.0204 target 0.0241
+9 settled z train 0.8209 target 0.8243 | half side est train 0.0209 target 0.0243
+10 settled z train 0.8214 target 0.8246 | half side est train 0.0214 target 0.0246
+11 settled z train 0.8209 target 0.8243 | half side est train 0.0209 target 0.0243
+12 settled z train 0.8201 target 0.8239 | half side est train 0.0201 target 0.0239
+13 settled z train 0.8214 target 0.8245 | half side est train 0.0214 target 0.0245
+14 settled z train 0.8211 target 0.8244 | half side est train 0.0211 target 0.0244
+15 settled z train 0.8204 target 0.8241 | half side est train 0.0204 target 0.0241
+16 settled z train 0.8199 target 0.8238 | half side est train 0.0199 target 0.0238
+17 settled z train 0.8208 target 0.8243 | half side est train 0.0208 target 0.0243
+18 settled z train 0.8203 target 0.8240 | half side est train 0.0203 target 0.0240
+19 settled z train 0.8203 target 0.8240 | half side est train 0.0203 target 0.0240
+train all settled z range 0.8197732 0.8216947
+gripper_qpos at end (train succ): [ 0.01990347 -0.02068537] [ 0.00758733 -0.03381118] [ 0.0280754  -0.00771409]
+gripper_qpos at end (target succ): [ 0.02458581 -0.02901102]
+gripper_qpos at end (target fail): [[ 0.03906471 -0.03909616]
+ [ 0.03148307 -0.03748164]
+ [ 0.02326237 -0.03194986]]
+gripper_qpos at step0: [ 0.020833 -0.020833]
+
+```

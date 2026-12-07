@@ -1,0 +1,28 @@
+OUTPUT of code run 62 of at most 150:
+```
+
+train: n=80; lag open-cmd -> opening grows 3 mm: median 7 (p10 6, p90 8); hand speed at open cmd 10.7 mm/step; hold time 41 steps
+  carton at open cmd  x: [0.022, 0.077, 0.11]  y: [0.027, 0.078, 0.125]  z: [0.966, 0.988, 1.011]
+  carton at release   x: [-0.021, 0.025, 0.059]  y: [0.081, 0.136, 0.182]  z: [0.904, 0.949, 0.975]
+  carton at the end   x: [-0.05, -0.004, 0.037]  y: [0.107, 0.176, 0.225]
+  a7 pre-activation 12/8/4 steps before open cmd (median): 2.33 1.7 0.88
+
+target: n=8; lag open-cmd -> opening grows 3 mm: median 20 (p10 18, p90 22); hand speed at open cmd 11.2 mm/step; hold time 54 steps
+  carton at open cmd  x: [-0.045, 0.085, 0.107]  y: [0.058, 0.109, 0.148]  z: [0.983, 0.994, 1.017]
+  carton at release   x: [-0.165, -0.048, -0.009]  y: [0.157, 0.172, 0.2]  z: [0.877, 0.908, 0.945]
+  carton at the end   x: [-0.122, -0.027, 0.005]  y: [0.181, 0.198, 0.225]
+  a7 pre-activation 12/8/4 steps before open cmd (median): 2.78 1.55 1.08
+
+TARGET rows:
+       env  seed   succ  t_open  lag_w  lag_g  hand_mm_step  mx_open  my_open  mz_open  mx_rel  my_rel  mz_rel  mx_end  my_end  mz_end  a7_m12  a7_m8  a7_m4  hold
+80  target     1   True     173     23     14        12.077    0.101    0.103    0.987  -0.032   0.188   0.918  -0.005   0.222   0.855   4.525  3.389  1.319    66
+81  target     4  False     226     20     17         5.770   -0.059    0.159    1.023  -0.171   0.162   0.944  -0.122   0.188   0.020   1.374  0.648  0.535   111
+82  target     5   True     150     22     12        10.683    0.083    0.116    0.991  -0.005   0.221   0.866   0.003   0.221   0.856   3.228  1.524  1.120    59
+83  target     7   True     125     19     17        11.990    0.097    0.060    0.997  -0.049   0.158   0.913   0.008   0.176   0.857   2.327  1.947  1.094    49
+84  target    11   True     147     19     13        11.872    0.121    0.096    0.990  -0.010   0.182   0.881  -0.032   0.183   0.881   4.268  1.575  1.066    50
+85  target    12   True     110     17      6        11.076    0.078    0.115    1.006  -0.048   0.191   0.945  -0.022   0.232   0.878   1.968  1.351  0.685    43
+86  target    15   True      99     22     17        11.253    0.086    0.054    0.975  -0.056   0.156   0.886  -0.068   0.203   0.873   4.116  4.100  1.710    33
+87  target    17  False     203     19     15         7.158   -0.039    0.144    1.015  -0.162   0.159   0.903  -0.122   0.194   0.020   0.886  0.792  0.567    91
+compartment: x in [-0.095, 0.100], y in [0.035, 0.280]
+
+```

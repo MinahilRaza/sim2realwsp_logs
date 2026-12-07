@@ -1,0 +1,92 @@
+OUTPUT of code run 45 of at most 150:
+```
+def attractor3d(inject_fn, O, l, nn, up, shift=SHIFT, iters=3):
+    # find mean 3D displacement s (lever, normal, up coords) at which edited policy's mean Cartesian command equals original's mean command
+    B = np.stack([l, nn, up], -1)                              # world <- local columns
+    tw0, a0 = twist_of(O, O); v0 = np.einsum('nij,ni->nj', B, tw0[:, :3])
+    s = np.array([-shift, 0.0, 0.0])
+    delta = -shift * l
+    def vmean(sv):
+        Oc = cf_obs(O, B @ sv)
+        tw, a = twist_of(inject_fn(Oc, delta), Oc)
+        return (np.einsum('nij,ni->nj', B, tw[:, :3]) - v0).mean(0), tw, a
+    for _ in range(iters):
+        f0, _, _ = vmean(s); K = np.zeros((3, 3)); h = 0.005
+        for k in range(3):
+            e = np.zeros(3); e[k] = h
+            K[:, k] = (vmean(s + e)[0] - vmean(s - e)[0]) / (2 * h)
+        s = s - np.linalg.solve(K, f0)
+    f, tw, a = vmean(s)
+    Oc = cf_obs(O, B @ s)
+    res = np.sqrt(((np.einsum('nij,ni->nj', B, tw[:, :3]) - v0) ** 2).sum(1).mean()) * 1000
+    return s, res, np.abs(a[:, 7] - a0[:, 7]).mean(), K
+
+-----
+def sstar_generic(make_virtual, O, l, SGRID=np.array([-0.075, -0.06, -0.045, -0.03, -0.015, 0.0])):
+    # make_virtual(Oc, O_orig, s) -> network input for the displaced true state Oc
+    tw0, a0 = twist_net(W, O); vl = []; res = None
+    for s in SGRID:
+        Oc = cf_obs(O, s * l); J, _, _ = jac6(Oc[:, 14:21])
+        a = policy_act(W, make_virtual(Oc, O, s)); tw = np.einsum('nij,nj->ni', J, 0.05 * a[:, :7])
+        vl.append((((tw[:, :3] - tw0[:, :3]) * l).sum(1)).mean() * 1000)
+        if abs(s + 0.045) < 1e-9: res = np.sqrt(((tw[:, :3] - tw0[:, :3]) ** 2).sum(1).mean()) * 1000
+    vl = np.array(vl)
+    return (np.interp(0.0, vl[::-1], SGRID[::-1]) * 1000 if (vl.max() > 0 and vl.min() < 0) else np.nan), res
+
+-----
+def equiv_bounds(O, l, nn):
+    # reference bounds: at the displaced state, restore joints exactly; shift Cartesian inputs by (i) exact shift, (ii) linearised shift
+    tw0, a0 = twist_net(W, O); Oc = cf_obs(O, -0.045 * l); J, _, _ = jac6(Oc[:, 14:21]); out = {}
+    for nm in ('exact shift', 'linear shift'):
+        dl = -0.045 * l if nm == 'exact shift' else lin_shift(Oc, 1.0, 'secant')
+        Ov = Oc.copy(); Ov[:, 14:35] = O[:, 14:35]; Ov[:, 10:13] += dl; Ov[:, 7:10] += dl; Ov[:, 49:52] -= dl
+        a = policy_act(W, Ov); tw = np.einsum('nij,nj->ni', J, 0.05 * a[:, :7])
+        out[nm] = (np.sqrt(((tw[:, :3] - tw0[:, :3]) ** 2).sum(1).mean()) * 1000, (a[:, 7] - a0[:, 7]).mean(), np.abs(a[:, 7] - a0[:, 7]).mean())
+    return out
+
+-----
+def report(tag, O, l, nn):
+    for cn, (Aq, G) in CG.items():
+        r = self_consistent(Aq, G, L4, c4, O, l, nn)
+        print(f'  {tag:30s} {cn:3s}: hand moved along {r["along"]:6.1f} [sd {r["along_sd"]:3.1f}] normal {r["normal"]:5.1f} up {r["up"]:5.1f} mm | cmd mismatch rms {r["res"]:4.1f} (along {r["dv_l"]:+5.1f} normal {r["dv_n"]:+5.1f} up {r["dv_u"]:+5.1f}) mm/step | a7 diff {r["da7"]:+.2f} (abs {r["abs_da7"]:.2f}) | joint-action rms {r["act_rms"]:.3f}')
+
+-----
+def shift_err_states(D, lev, w):
+    O = D['obs']; n_ep = O.shape[0]; L, c0 = shift_linear_map2(1.0, w)
+    err = (O.reshape(-1, 64) @ L.T + c0).reshape(n_ep, 500, 3) + 0.045 * lev
+    return np.linalg.norm(err, axis=-1) * 1000
+
+-----
+def true_state_from(O_hab, Aq, L, c0):
+    delta = O_hab @ L.T + c0
+    q2 = O_hab[:, 14:21] + delta @ Aq.T
+    Ot = O_hab.copy(); Ot[:, 14:21] = q2; Ot[:, 21:28] = np.cos(q2); Ot[:, 28:35] = np.sin(q2)
+    p1_, R1_ = fk_full(q2); p0_, R0_ = fk_full(O_hab[:, 14:21])
+    Ot[:, 49:52] = p1_; Ot[:, 10:13] = O_hab[:, 3:6] - p1_; Ot[:, 7:10] = O_hab[:, 0:3] - p1_
+    dR = np.einsum('nij,nkj->nik', R1_, R0_)                         # world rotation taking habitual hand orientation to the true one
+    Re_h = quat_to_R_batch(O_hab[:, 52:56]); Rs_h = quat_to_R_batch(O_hab[:, 56:60])
+    Ot[:, 52:56] = R_to_quat_batch(np.einsum('nij,njk->nik', dR, Re_h), O_hab[:, 52:56])
+    Ot[:, 56:60] = R_to_quat_batch(np.einsum('nij,njk->nik', dR, Rs_h), O_hab[:, 56:60])
+    return Ot, delta
+
+-----
+def handle_frames(D, i):
+    o = D['obs'][i]
+    v = o[0, 3:6] - o[0, 0:3]; psi = np.arctan2(v[1], v[0]) - PHI0 + o[:, 6]
+    c, s = np.cos(psi), np.sin(psi); z0 = np.zeros_like(c); o1 = np.ones_like(c)
+    Rz = np.stack([c, -s, z0, s, c, z0, z0, z0, o1], -1).reshape(-1, 3, 3)
+    q = o[:, 13]; cq, sq = np.cos(q), np.sin(q)
+    Ry = np.stack([cq, z0, sq, z0, o1, z0, -sq, z0, cq], -1).reshape(-1, 3, 3)
+    return Rz @ Ry                                   # handle frame -> world, per step
+
+-----
+def eef_local(D, i):
+    o = D['obs'][i]; Rw = handle_frames(D, i)
+    return np.einsum('tji,tj->ti', Rw, o[:, 49:52] - o[:, 3:6])
+
+-----
+<class 'dict'> ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+CAND5 V1 == build_from(G_V1, L4, c4): {'W0': 0.0, 'b0': 0.0, 'W1': 0.0, 'b1': 0.0, 'W2': 0.0, 'b2': 0.0}
+sig defined: True ub: [-0.992  0.125  0.   ] CBAR [ 0.186  0.077 -0.025] C_SEC [-0.108  0.169  0.   ] CPRIME [-0.077  0.186  0.   ] H_SEC 0.35 ALPHA_Q 1.27 BETA_S -0.995
+
+```

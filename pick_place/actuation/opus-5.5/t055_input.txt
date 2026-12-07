@@ -1,0 +1,10 @@
+OUTPUT of code run 54 of at most 150:
+```
+orig KM maps: {'arr': 20, 'n': 20, 'med': 82.5, 'open_med': 63.8, 'lt55': 9, 'min10_lt50': 11, 'lat': 3.49} 
+      trainonly: {'arr': 20, 'n': 20, 'med': 83.5, 'open_med': 65.4, 'lt55': 7, 'min10_lt50': 11, 'lat': 3.45} 
+      open@arr corr 0.58
+vel1.9 KM maps: {'arr': 20, 'n': 20, 'med': 88.0, 'open_med': 80.0, 'lt55': 4, 'min10_lt50': 4, 'lat': 3.66} 
+      trainonly: {'arr': 20, 'n': 20, 'med': 89.0, 'open_med': 80.0, 'lt55': 1, 'min10_lt50': 1, 'lat': 3.84} 
+      open@arr corr 0.72
+
+```

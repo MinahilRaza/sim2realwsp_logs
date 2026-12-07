@@ -1,0 +1,26 @@
+OUTPUT of code run 3 of at most 150:
+```
+train max |pred-act| 2.9802048828742045e-08 mean 6.36011436070795e-09
+target max |pred-act| 2.98018755229279e-08 mean 6.18637675454507e-09
+0 ['cube_pos@101', 'eef_pos@102', 'gripper_qpos@101', 'joint_pos@102', 'joint_vel@99']
+1 ['cube_pos@98', 'eef_pos@102', 'gripper_qpos@111', 'joint_pos@93', 'joint_vel@91']
+2 ['cube_pos@91', 'eef_pos@93', 'gripper_qpos@91', 'joint_pos@89', 'joint_vel@87']
+3 ['cube_pos@90', 'eef_pos@91', 'gripper_qpos@90', 'joint_pos@90', 'joint_vel@88']
+4 ['cube_pos@93', 'eef_pos@92', 'gripper_qpos@100', 'joint_pos@87', 'joint_vel@82']
+5 ['cube_pos@95', 'eef_pos@96', 'gripper_qpos@96', 'joint_pos@96', 'joint_vel@94']
+6 ['cube_pos@94', 'eef_pos@86', 'gripper_qpos@85', 'joint_pos@83', 'joint_vel@82']
+7 ['cube_pos@100', 'eef_pos@101', 'gripper_qpos@100', 'joint_pos@98', 'joint_vel@96']
+8 ['cube_pos@101', 'eef_pos@104', 'gripper_qpos@101', 'joint_pos@101', 'joint_vel@97']
+9 ['cube_pos@94', 'eef_pos@95', 'gripper_qpos@94', 'joint_pos@94', 'joint_vel@90']
+10 ['cube_pos@86', 'eef_pos@87', 'gripper_qpos@88', 'joint_pos@87', 'joint_vel@85']
+11 ['cube_pos@102', 'eef_pos@103', 'gripper_qpos@103', 'joint_pos@102', 'joint_vel@100']
+12 ['cube_pos@98', 'eef_pos@99', 'gripper_qpos@98', 'joint_pos@98', 'joint_vel@95']
+13 ['cube_pos@97', 'eef_pos@95', 'gripper_qpos@110', 'joint_pos@95', 'joint_vel@93']
+14 ['cube_pos@92', 'eef_pos@93', 'gripper_qpos@92', 'joint_pos@93', 'joint_vel@88']
+15 ['cube_pos@95', 'eef_pos@93', 'gripper_qpos@89', 'joint_pos@89', 'joint_vel@87']
+16 ['cube_pos@82', 'eef_pos@82', 'gripper_qpos@91', 'joint_pos@81', 'joint_vel@80']
+17 ['cube_pos@103', 'eef_pos@104', 'gripper_qpos@111', 'joint_pos@101', 'joint_vel@99']
+18 ['cube_pos@81', 'eef_pos@80', 'gripper_qpos@80', 'joint_pos@79', 'joint_vel@78']
+19 ['cube_pos@97', 'eef_pos@104', 'gripper_qpos@97', 'joint_pos@97', 'joint_vel@61']
+
+```

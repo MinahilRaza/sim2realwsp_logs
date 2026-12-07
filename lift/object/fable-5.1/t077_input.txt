@@ -1,0 +1,22 @@
+OUTPUT of code run 76 of at most 150:
+```
+f0.5 k1.3 ref=hover        early pos-a7: mean 0.080 max 2.721 eps>0.5 4 | j2 sat 0.023 | approach a7 mean -0.585
+   settle                    | train: valid 300/300 settle g2c_y mean +0.0020 sd 0.0047 max|.| 0.0139 slope 0.177 | target: valid 60/60 settle g2c_y mean +0.0020 sd 0.0059 max|.| 0.0141 slope 0.171
+   hover profile train [ 0.0315  0.0218  0.0108 -0.0003 -0.0107] | target [ 0.0359  0.0246  0.0105 -0.003  -0.0152] ; hover vz tr 0.00081 tg 0.00122
+f0.5 k1.3 ref=late-desc    early pos-a7: mean 0.025 max 1.715 eps>0.5 1 | j2 sat 0.027 | approach a7 mean -0.636
+   settle                    | train: valid 300/300 settle g2c_y mean +0.0039 sd 0.0048 max|.| 0.0156 slope 0.186 | target: valid 60/60 settle g2c_y mean +0.0039 sd 0.0059 max|.| 0.0158 slope 0.179
+   hover profile train [ 0.0259  0.0143  0.0017 -0.01   -0.0207] | target [ 0.0304  0.016   0.     -0.014  -0.0262] ; hover vz tr 0.00095 tg 0.00134
+f0.5 k1.3 ref=approach     early pos-a7: mean 0.039 max 2.117 eps>0.5 2 | j2 sat 0.025 | approach a7 mean -0.615
+   settle                    | train: valid 300/300 settle g2c_y mean +0.0031 sd 0.0048 max|.| 0.0148 slope 0.186 | target: valid 60/60 settle g2c_y mean +0.0031 sd 0.0059 max|.| 0.0149 slope 0.180
+   hover profile train [ 0.0291  0.0181  0.0057 -0.0063 -0.0175] | target [ 0.0336  0.0204  0.0046 -0.0099 -0.0227] ; hover vz tr 0.00089 tg 0.00129
+f0.5 k1.0 ref=late-desc    early pos-a7: mean 0.009 max 0.896 eps>0.5 1 | j2 sat 0.027 | approach a7 mean -0.682
+   settle                    | train: valid 300/300 settle g2c_y mean +0.0047 sd 0.0058 max|.| 0.0188 slope 0.225 | target: valid 60/60 settle g2c_y mean +0.0048 sd 0.0071 max|.| 0.0190 slope 0.218
+   hover profile train [ 0.0259  0.0142  0.0016 -0.0101 -0.0208] | target [ 0.0294  0.0146 -0.0014 -0.0154 -0.0275] ; hover vz tr 0.00095 tg 0.00136
+f0.7 k1.5 ref=late-desc    early pos-a7: mean 0.022 max 1.503 eps>0.5 1 | j2 sat 0.026 | approach a7 mean -0.602
+   settle                    | train: valid 300/300 settle g2c_y mean +0.0037 sd 0.0049 max|.| 0.0135 slope 0.228 | target: valid 60/60 settle g2c_y mean +0.0036 sd 0.0056 max|.| 0.0128 slope 0.223
+   hover profile train [ 0.0365  0.0232  0.0054 -0.0131 -0.0297] | target [ 0.0409  0.0266  0.0048 -0.017  -0.0354] ; hover vz tr 0.00089 tg 0.00128
+f0.6 k1.5 ref=late-desc    early pos-a7: mean 0.033 max 1.889 eps>0.5 1 | j2 sat 0.027 | approach a7 mean -0.605
+   settle                    | train: valid 300/300 settle g2c_y mean +0.0036 sd 0.0046 max|.| 0.0132 slope 0.198 | target: valid 60/60 settle g2c_y mean +0.0036 sd 0.0054 max|.| 0.0133 slope 0.193
+   hover profile train [ 0.0317  0.0189  0.0036 -0.0115 -0.0253] | target [ 0.0365  0.022   0.0029 -0.015  -0.0306] ; hover vz tr 0.00092 tg 0.00130
+
+```

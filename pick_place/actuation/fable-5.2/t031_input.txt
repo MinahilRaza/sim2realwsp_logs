@@ -1,0 +1,17 @@
+OUTPUT of code run 30 of at most 150:
+```
+anticipation edit (tau=0.1 s): mean |change of output| exact advance 0.139  linearised edit 0.131  corr of changes 0.979
+                       start_grip_shift  start_arm_diff  tg_appr_close  tg_match_close  tg_hold_open  rel_shift  fut_arm  fut_grip_sign  tr_change  tr_appr_close  tr_pregrasp_close  tr_hold_open  tr_sat
+edit                                                                                                                                                                                                      
+original                          0.441           0.334          0.305           0.279         0.034        0.0    0.357          0.747      0.000          0.188              0.862         0.043   0.618
+A1 vel/0.71                       0.063           0.211          0.129           0.034         0.029        1.0    0.329          0.816      0.065          0.092              0.661         0.045   0.623
+A1 vel/0.65                      -0.070           0.256          0.113           0.016         0.027        2.0    0.331          0.817      0.081          0.083              0.618         0.047   0.630
+A1 vel/0.78                       0.186           0.223          0.155           0.065         0.029        1.0    0.334          0.812      0.047          0.106              0.717         0.045   0.621
+A2 grip bias -0.45               -0.009           0.334          0.154           0.046         0.067       -3.0    0.357          0.808      0.020          0.122              0.748         0.084   0.618
+A2 grip bias -0.9                -0.459           0.334          0.086           0.012         0.237       -5.5    0.357          0.821      0.042          0.087              0.671         0.139   0.618
+A3 anticipate 2 steps             0.448           0.323          0.337           0.343         0.036       -1.0    0.360          0.733      0.022          0.191              0.823         0.045   0.607
+A4 arm gain x1.41                 0.441           1.060          0.305           0.279         0.034        0.0    0.371          0.747      0.044          0.188              0.862         0.043   0.712
+
+training references: approach close share 0.188, matched-approach close share 0.10, hold open share 0.043, pre-grasp close share 0.862
+
+```

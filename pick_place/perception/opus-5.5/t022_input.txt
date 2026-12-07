@@ -1,0 +1,9 @@
+OUTPUT of code run 21 of at most 150:
+```
+edited: ['W0', 'b0']
+target: |fixB(raw) - orig(bias-removed)| mean arm/grip 0.0027 0.0023 max 0.099
+target: |orig(raw) - orig(bias-removed)| mean arm/grip 0.0696 0.0375
+static target steps n 1445 : fixB vs truth arm/grip 0.015 0.0246 | orig vs truth 0.0961 0.0783
+['b0.npy', 'W0.npy']
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of code run 7 of at most 150:
+```
+train reward-vs-obs offset MAE {-1: np.float32(0.02338), 0: np.float32(0.00906), 1: np.float32(0.0), 2: np.float32(0.01059), 3: np.float32(0.02125), 4: np.float32(0.03202), 5: np.float32(0.04288)}
+target reward-vs-obs offset MAE {-1: np.float32(0.01363), 0: np.float32(0.00689), 1: np.float32(0.0), 2: np.float32(0.00698), 3: np.float32(0.01462), 4: np.float32(0.02216), 5: np.float32(0.02948)}
+train is_success mismatch vs z[t+k] {0: np.float64(0.0025), 1: np.float64(0.0), 2: np.float64(0.00251), 3: np.float64(0.00503), 4: np.float64(0.00736)}
+target is_success mismatch vs z[t+k] {0: np.float64(0.0032), 1: np.float64(0.0), 2: np.float64(0.00321), 3: np.float64(0.00624), 4: np.float64(0.00907)}
+
+```

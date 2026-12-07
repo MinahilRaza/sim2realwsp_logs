@@ -1,0 +1,10 @@
+OUTPUT of code run 38 of at most 150:
+```
+polarity 1: units with turn>0.6 both envs and appr,pull<-0.3 (opposite): [ 92 186 251]
+   unit 92: means {'tr_appr': np.float64(-0.5), 'tr_turn': np.float64(0.85), 'tg_turn': np.float64(0.82), 'tr_pull': np.float64(-0.66), 'tg_pull': np.float64(-0.17), 'tr_early': np.float64(-0.95)} stds turn 0.22 0.29  W2[:,j] [ 0.061  0.06   0.034  0.042 -0.001 -0.037 -0.001 -0.012]
+   unit 186: means {'tr_appr': np.float64(-0.9), 'tr_turn': np.float64(0.82), 'tg_turn': np.float64(0.8), 'tr_pull': np.float64(-0.81), 'tg_pull': np.float64(-0.32), 'tr_early': np.float64(-0.83)} stds turn 0.3 0.33  W2[:,j] [-0.001  0.017 -0.02   0.005  0.02   0.009 -0.037  0.055]
+   unit 251: means {'tr_appr': np.float64(-0.41), 'tr_turn': np.float64(0.84), 'tg_turn': np.float64(0.64), 'tr_pull': np.float64(-0.93), 'tg_pull': np.float64(-0.9), 'tr_early': np.float64(0.21)} stds turn 0.26 0.52  W2[:,j] [-0.02   0.004 -0.056  0.025 -0.024 -0.009  0.071  0.027]
+polarity -1: units with turn>0.6 both envs and appr,pull<-0.3 (opposite): [79]
+   unit 79: means {'tr_appr': np.float64(0.95), 'tr_turn': np.float64(-0.94), 'tg_turn': np.float64(-0.65), 'tr_pull': np.float64(0.87), 'tg_pull': np.float64(0.82), 'tr_early': np.float64(0.9)} stds turn 0.27 0.52  W2[:,j] [-0.002 -0.071  0.034  0.061 -0.025 -0.023 -0.05   0.067]
+
+```

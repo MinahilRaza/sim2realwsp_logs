@@ -1,0 +1,16 @@
+OUTPUT of code run 69 of at most 150:
+```
+F2(.036) eps closing <0.5cm below top: [0, 1, 13, 14, 17, 24, 26, 32, 40, 47, 53, 58, 63, 69, 92]
+ their depth in TRAIN-geom baseline (width .0245 surrogate): [0.03, 0.028, 0.02, 0.071, 0.025, 0.009, 0.028, 0.022, 0.01, 0.009, 0.024, 0.052, 0.043, 0.026, 0.002]
+ their target-geom baseline depth: [-0.003, -0.009, -0.009, -0.002, -0.01, -0.029, -0.01, -0.014, -0.027, -0.025, -0.012, -0.016, 0.011, -0.011, -0.033]  F2 depth [0.005, -0.002, -0.006, 0.004, -0.003, -0.016, -0.005, -0.004, -0.019, -0.015, -0.002, -0.001, 0.003, 0.0, -0.003]  F2 step [80.0, 102.0, 95.0, 94.0, 95.0, 95.0, 95.0, 98.0, 106.0, 102.0, 98.0, 50.0, 73.0, 104.0, 120.0]  base step [79.0, 99.0, 94.0, 92.0, 93.0, 91.0, 93.0, 94.0, 103.0, 99.0, 94.0, 45.0, 75.0, 101.0, 114.0]
+F2 .036 + F1 -0.3 | TARGET               cross rate 1.00 depth median +0.0417 p10 +0.0115 p90 +0.0760 | frac depth>=1.5cm 0.83 | frac above top 0.02 | median step 89
+F2 .036 + F1 -0.3 | TRAIN                cross rate 1.00 depth median +0.0644 p10 +0.0356 p90 +0.0958 | frac depth>=1.5cm 0.98 | frac above top 0.01 | median step 82
+F2 .036 + F1 -0.5 | TARGET               cross rate 1.00 depth median +0.0514 p10 +0.0215 p90 +0.0796 | frac depth>=1.5cm 0.93 | frac above top 0.03 | median step 90
+F2 .036 + F1 -0.5 | TRAIN                cross rate 1.00 depth median +0.0786 p10 +0.0421 p90 +0.1108 | frac depth>=1.5cm 0.97 | frac above top 0.01 | median step 90
+F2 .05 | TARGET                          cross rate 1.00 depth median +0.0331 p10 -0.0005 p90 +0.0612 | frac depth>=1.5cm 0.70 | frac above top 0.11 | median step 86
+F2 .05 | TRAIN                           cross rate 1.00 depth median +0.0639 p10 +0.0304 p90 +0.1008 | frac depth>=1.5cm 1.00 | frac above top 0.00 | median step 83
+F2 .05 + F1 -0.3 | TARGET                cross rate 1.00 depth median +0.0469 p10 +0.0128 p90 +0.0856 | frac depth>=1.5cm 0.89 | frac above top 0.02 | median step 92
+F2 .05 + F1 -0.3 | TRAIN                 cross rate 1.00 depth median +0.0770 p10 +0.0433 p90 +0.1053 | frac depth>=1.5cm 0.99 | frac above top 0.00 | median step 89
+437
+
+```

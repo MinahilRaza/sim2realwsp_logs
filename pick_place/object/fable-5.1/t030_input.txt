@@ -1,0 +1,17 @@
+OUTPUT of code run 29 of at most 150:
+```
+phase counts: {np.str_('carry'): 210, np.str_('done'): 9852, np.str_('grasp'): 1450, np.str_('lift'): 709, np.str_('plunge'): 4395, np.str_('pre'): 3384}
+h0 unit: max|delta joint action| in relevant phases, mean, per-phase max (pre, plunge, grasp, lift, carry, place)
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-29>", line 22, in <module>
+    per = [d[labs==l].max() for l in ['pre','plunge','grasp','lift','carry','place']]
+           ~~~~~~~~~~~~~~^^
+  File "/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py", line 41, in _amax
+    return umr_maximum(a, axis, None, out, keepdims, initial, where)
+ValueError: zero-size array to reduction operation maximum which has no identity
+
+```

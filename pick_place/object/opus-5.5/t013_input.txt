@@ -1,0 +1,13 @@
+OUTPUT of code run 12 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-12>", line 7, in <module>
+    summarize(O, shift_milk_z(O,dz), f'milk z {dz:+.4f} abs+rel')
+    ^^^^^^^^^
+NameError: name 'summarize' is not defined
+
+```

@@ -1,0 +1,5 @@
+OUTPUT of code run 83 of at most 150:
+```
+kernel names: ['A', 'ALL', 'APP', 'B', 'Bh', 'Bi', 'CS', 'C_', 'EH', 'GS', 'Ga', 'Go', 'Gr', 'Gs', 'H', 'HT', 'HTs', 'Htg', 'Htr', 'IH', 'J', 'J0', 'J16', 'J18', 'Jh', 'Jx', 'Jx_app', 'Jx_hold', 'Jy', 'Jy_h', 'Jy_hold', 'Jz', 'Jz_hold', 'LG', 'LM', 'LS', 'LT', 'L_target', 'L_train', 'LinearRegression', 'O', 'O2', 'Oc', 'Oeq', 'Og', 'Oh', 'Oh_', 'Om', 'On', 'Os', 'Osym', 'Otest', 'Ou', 'P', 'PL', 'PLe', 'PolynomialFeatures', 'Q', 'R', 'Rall', 'Rg', 'Ridge', 'Rs', 'S', 'S6', 'SA', 'SAidx', 'SG', 'SH', 'SH2', 'ST', 'S_', 'Sx', 'T', 'Ta', 'To', 'Tr', 'Tr_', 'Ts', 'U', 'U2', 'U3', 'Uu', 'V', 'Vb', 'W0o', 'W1o', 'W2o', 'X', 'Xa', 'Xall', 'Xb', 'Xf', 'Xf2', 'Xh2', 'Xs', 'Xt', 'Xte', 'Xtg', 'Xtr', 'Xz', 'Y', 'Ya', 'Yall', 'Yb', 'Yf', 'Yf2', 'Yh2', 'Yt', 'Yz', 'a', 'a0', 'a0_', 'a0g', 'a0m', 'a1', 'a13', 'a14', 'a1_', 'a1c']
+
+```

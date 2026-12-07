@@ -1,0 +1,9 @@
+OUTPUT of code run 15 of at most 150:
+```
+['b0']
+J fit R2 per axis [np.float32(0.98), np.float32(0.994), np.float32(0.999)]
+true g2c_x < -0.015    n= 150 cmd eef dx orig +4.94mm  fixA +1.36mm | a7 orig 0.70 fixA 0.76
+|true g2c_x|<0.005     n= 238 cmd eef dx orig +6.07mm  fixA +3.56mm | a7 orig 0.20 fixA 0.30
+true g2c_x > 0.01      n=  94 cmd eef dx orig +8.54mm  fixA +7.32mm | a7 orig -0.36 fixA -0.24
+
+```

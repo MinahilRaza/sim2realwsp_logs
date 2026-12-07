@@ -1,0 +1,7 @@
+HYPOTHESIS: Robot0's joint damping in the target environment is about half the training value, so robot0 moves too fast and overshoots, disturbing the pot during reach, grasp and hold.
+
+Across target plant dampings of 5.7-8.5, A at K=2.0 lowers the closed-loop mismatch from 1.02, 0.74, 0.51 to 0.63, 0.49, 0.40. K=1.5 and K=2.5 give nearly the same numbers, so the choice of strength is not critical. But A has a floor of about 0.36-0.40 that does not vanish even on the plant it was designed for, and on the training plant it costs 0.40. I want to know what this floor consists of. Candidates are the clipping limitation (no damping while a command is saturated), the frozen units, or the gain change itself. I will compute three references at kd = 7.07 and 14.14: an ideal outside-the-network law, s*clip(pre) - K*v; the best achievable in-network law, clip(s*pre - K*v); and A with only the 14 units frozen and nothing else changed. If the clipped law alone accounts for most of the 0.49, saturation is the real limit and a different mechanism for saturated commands would be worth building. If the frozen units dominate, I should use fewer or better relay units.
+
+```python
+print(inspect.getsource(jac_virtual)[:1500]); print(inspect.getsource(jac_virtual_V1)[:1200])
+```

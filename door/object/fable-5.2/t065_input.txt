@@ -1,0 +1,25 @@
+OUTPUT of code run 64 of at most 150:
+```
+TRAIN initial hand position in handle frame (mm rel. site): along lever mean -0.4 sd 28.4 range [-63.5, 52.7] | normal mean -247.8 sd 15.4 range [-291.8, -204.6] | up mean -62.8 sd 9.0 range [-83.6, -41.0]
+  virtual start under the edit = +45 mm along lever: range [-18.5, 97.7]; fraction of episodes whose virtual start lies inside the training range: 0.55
+  t= 0: along-lever pos mean    0.3 sd  28.1 range [ -63.5,  52.7] | distance to site mean  257.6
+  t= 5: along-lever pos mean   -4.1 sd  24.4 range [ -57.2,  42.5] | distance to site mean  228.3
+  t=10: along-lever pos mean   -8.3 sd  19.4 range [ -49.9,  28.4] | distance to site mean  189.7
+  t=15: along-lever pos mean   -8.9 sd  15.8 range [ -45.7,  20.5] | distance to site mean  151.7
+  t=20: along-lever pos mean   -6.6 sd  13.0 range [ -39.0,  17.5] | distance to site mean  118.2
+  t=25: along-lever pos mean   -0.1 sd  11.8 range [ -31.0,  19.4] | distance to site mean   92.7
+  t=30: along-lever pos mean   11.2 sd  12.1 range [ -28.4,  30.0] | distance to site mean   73.0
+  t=35: along-lever pos mean   22.9 sd  12.0 range [ -21.1,  36.1] | distance to site mean   59.8
+  t=40: along-lever pos mean   28.8 sd   9.4 range [  -9.8,  42.1] | distance to site mean   48.5
+
+ORIGINAL policy: change of commanded hand motion (mm/step of joint-target offset) when the hand is displaced outward along the lever by d; components along / normal / up, and gripper change
+  t= 0: d=15: (  -1.5, -1.4, +0.5) grip -0.04 sat 0.52 | d=30: (  -4.8, -3.4, +2.0) grip -0.18 sat 0.46 | d=45: (  -9.5, -5.5, +4.1) grip -0.38 sat 0.44 |
+  t= 5: d=15: (  -1.7, -1.4, +0.3) grip -0.27 sat 0.43 | d=30: (  -3.4, -2.9, +0.7) grip -0.45 sat 0.43 | d=45: (  -5.8, -4.6, +1.3) grip -0.55 sat 0.44 |
+  t=10: d=15: (  -3.6, -0.9, +1.7) grip -0.29 sat 0.40 | d=30: (  -6.2, -2.1, +2.6) grip -0.46 sat 0.44 | d=45: (  -8.3, -3.8, +3.1) grip -0.57 sat 0.50 |
+  t=15: d=15: (  -4.5, -0.7, +2.5) grip -0.28 sat 0.37 | d=30: (  -7.5, -2.0, +3.7) grip -0.49 sat 0.43 | d=45: (  -9.4, -4.7, +4.0) grip -0.65 sat 0.47 |
+  t=20: d=15: (  -3.5, -1.6, +2.3) grip -0.27 sat 0.30 | d=30: (  -7.0, -3.9, +4.1) grip -0.51 sat 0.38 | d=45: ( -10.0, -6.1, +5.1) grip -0.76 sat 0.42 |
+  t=25: d=15: (  -5.0, -0.8, +4.6) grip -0.30 sat 0.21 | d=30: (  -9.0, -1.4, +8.1) grip -0.62 sat 0.28 | d=45: ( -12.3, -2.0,+10.5) grip -0.90 sat 0.33 |
+  t=30: d=15: (  -5.4, +1.9, +6.5) grip -0.41 sat 0.19 | d=30: (  -9.3, +2.9,+10.9) grip -0.68 sat 0.25 | d=45: ( -12.8, +3.0,+14.4) grip -0.83 sat 0.32 |
+  t=35: d=15: (  -7.2, +2.7, +9.0) grip -0.35 sat 0.15 | d=30: ( -11.7, +4.5,+14.9) grip -0.51 sat 0.24 | d=45: ( -14.6, +5.3,+18.8) grip -0.60 sat 0.30 |
+
+```

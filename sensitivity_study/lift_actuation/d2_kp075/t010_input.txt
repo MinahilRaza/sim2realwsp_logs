@@ -1,0 +1,60 @@
+OUTPUT of code run 9 of at most 150:
+```
+approach
+  g1.00                      target med 1.111 p90 1.144 per 9.9 frac>1.005 1.00 | train med 1.005 p90 1.267
+  g1.00 acc0                 target med 1.100 p90 1.143 per 9.8 frac>1.005 1.00 | train med 1.000 p90 1.000
+  g0.70                      target med 1.007 p90 1.033 per 11.0 frac>1.005 0.62 | train med 1.000 p90 1.000
+  g0.70 acc0                 target med 1.000 p90 1.033 per 10.0 frac>1.005 0.42 | train med 1.000 p90 1.000
+  g0.50                      target med 1.000 p90 1.000 per 0.0 frac>1.005 0.00 | train med 1.000 p90 1.000
+  g0.50 acc0                 target med 1.000 p90 1.000 per 0.0 frac>1.005 0.00 | train med 1.000 p90 1.000
+  g0.35                      target med 0.998 p90 1.001 per 0.0 frac>1.005 0.27 | train med 0.998 p90 1.001
+  g0.35 acc0                 target med 0.998 p90 1.001 per 0.0 frac>1.005 0.25 | train med 0.998 p90 1.001
+  g0.25                      target med 0.999 p90 1.001 per 0.0 frac>1.005 0.27 | train med 0.999 p90 1.001
+  g0.25 acc0                 target med 0.999 p90 1.001 per 0.0 frac>1.005 0.25 | train med 0.998 p90 1.001
+  g0.50 tau.05               target med 1.000 p90 1.000 per 8.0 frac>1.005 0.03 | train med 1.000 p90 1.000
+  g0.50 tau.1                target med 1.003 p90 1.056 per 7.6 frac>1.005 0.53 | train med 1.000 p90 1.000
+  g0.50 acc0 vel0            target med 1.000 p90 1.023 per 15.0 frac>1.005 0.40 | train med 1.000 p90 1.000
+  g0.35 tau.05               target med 0.998 p90 1.001 per 0.0 frac>1.005 0.25 | train med 0.998 p90 1.001
+  g0.35 tau.1                target med 0.998 p90 1.001 per 0.0 frac>1.005 0.25 | train med 0.998 p90 1.001
+  g0.35 acc0 vel0            target med 0.997 p90 1.000 per 0.0 frac>1.005 0.08 | train med 0.996 p90 1.000
+grasp
+  g1.00                      target med 1.157 p90 1.253 per 9.3 frac>1.005 0.98 | train med 1.190 p90 1.477
+  g1.00 acc0                 target med 1.142 p90 1.245 per 8.6 frac>1.005 1.00 | train med 1.000 p90 1.004
+  g0.70                      target med 1.042 p90 1.118 per 9.5 frac>1.005 0.85 | train med 0.980 p90 1.000
+  g0.70 acc0                 target med 1.020 p90 1.128 per 9.2 frac>1.005 0.78 | train med 0.980 p90 1.000
+  g0.50                      target med 0.978 p90 1.010 per 10.4 frac>1.005 0.12 | train med 0.973 p90 0.983
+  g0.50 acc0                 target med 0.979 p90 1.026 per 9.9 frac>1.005 0.17 | train med 0.973 p90 0.983
+  g0.35                      target med 0.984 p90 0.990 per 0.0 frac>1.005 0.00 | train med 0.982 p90 0.989
+  g0.35 acc0                 target med 0.984 p90 0.989 per 10.3 frac>1.005 0.02 | train med 0.982 p90 0.988
+  g0.25                      target med 0.989 p90 0.993 per 0.0 frac>1.005 0.00 | train med 0.988 p90 0.992
+  g0.25 acc0                 target med 0.989 p90 0.992 per 0.0 frac>1.005 0.00 | train med 0.988 p90 0.991
+  g0.50 tau.05               target med 0.988 p90 1.065 per 7.7 frac>1.005 0.37 | train med 0.974 p90 0.983
+  g0.50 tau.1                target med 1.059 p90 1.147 per 7.5 frac>1.005 0.73 | train med 0.976 p90 1.071
+  g0.50 acc0 vel0            target med 1.026 p90 1.089 per 14.4 frac>1.005 0.87 | train med 0.967 p90 0.975
+  g0.35 tau.05               target med 0.985 p90 0.990 per 9.4 frac>1.005 0.02 | train med 0.982 p90 0.988
+  g0.35 tau.1                target med 0.985 p90 1.020 per 7.9 frac>1.005 0.15 | train med 0.983 p90 0.988
+  g0.35 acc0 vel0            target med 0.982 p90 1.025 per 14.3 frac>1.005 0.17 | train med 0.977 p90 0.983
+hold
+  g1.00                      target med 1.130 p90 1.197 per 9.4 frac>1.005 0.97 | train med 1.188 p90 1.546
+  g1.00 acc0                 target med 1.187 p90 1.264 per 8.2 frac>1.005 1.00 | train med 1.000 p90 1.337
+  g0.70                      target med 1.020 p90 1.071 per 10.9 frac>1.005 0.72 | train med 0.968 p90 1.023
+  g0.70 acc0                 target med 1.075 p90 1.129 per 8.6 frac>1.005 0.93 | train med 0.952 p90 0.968
+  g0.50                      target med 0.979 p90 0.990 per 12.3 frac>1.005 0.07 | train med 0.975 p90 0.984
+  g0.50 acc0                 target med 0.983 p90 1.021 per 9.2 frac>1.005 0.32 | train med 0.965 p90 0.975
+  g0.35                      target med 0.985 p90 0.991 per 0.0 frac>1.005 0.00 | train med 0.984 p90 0.990
+  g0.35 acc0                 target med 0.980 p90 0.986 per 0.0 frac>1.005 0.00 | train med 0.978 p90 0.984
+  g0.25                      target med 0.990 p90 0.994 per 0.0 frac>1.005 0.00 | train med 0.988 p90 0.993
+  g0.25 acc0                 target med 0.987 p90 0.990 per 0.0 frac>1.005 0.00 | train med 0.985 p90 0.989
+  g0.50 tau.05               target med 0.983 p90 1.029 per 7.4 frac>1.005 0.22 | train med 0.978 p90 0.984
+  g0.50 tau.1                target med 1.029 p90 1.122 per 7.3 frac>1.005 0.63 | train med 0.982 p90 1.081
+  g0.50 acc0 vel0            target med 1.012 p90 1.026 per 18.2 frac>1.005 0.77 | train med 0.968 p90 0.975
+  g0.35 tau.05               target med 0.987 p90 0.991 per 0.0 frac>1.005 0.00 | train med 0.985 p90 0.990
+  g0.35 tau.1                target med 0.988 p90 1.009 per 7.4 frac>1.005 0.12 | train med 0.986 p90 0.991
+  g0.35 acc0 vel0            target med 0.980 p90 0.984 per 0.0 frac>1.005 0.00 | train med 0.978 p90 0.982
+approach frac saturated per joint [0.     1.     0.     0.8333 0.     0.     0.    ] rms raw [0.2041 2.1996 0.2729 1.4007 0.1734 0.1894 0.0796]
+grasp frac saturated per joint [0.     0.5667 0.1    0.3333 0.     0.0667 0.    ] rms raw [0.3107 1.1668 0.5531 1.0304 0.2348 0.5138 0.2696]
+hold frac saturated per joint [0.     0.     0.25   0.05   0.05   0.     0.0333] rms raw [0.4147 0.4517 0.8706 0.505  0.478  0.415  0.4858]
+approach DC loop gain eigenvalues (per rad, median) [-58.0417 -39.1468 -31.3583 -17.2689 -14.0209   0.       0.    ]  x0.007 per step
+hold DC loop gain eigenvalues (per rad, median) [-49.3609 -28.893  -20.9028 -17.5843 -15.4067  -9.944   -5.4402]  x0.007 per step
+
+```

@@ -1,0 +1,18 @@
+OUTPUT of code run 43 of at most 150:
+```
+TRAIN asym max 0.0363 asym>2mm frac 0.82 width pct [0.0016 0.0206 0.0356 0.0673 0.08  ]
+   cmd[-1,-0.5) n=3704 mean dwidth/step 0.0008 width mean 0.0587
+   cmd[-0.5,-0.05) n=5866 mean dwidth/step 0.0007 width mean 0.0548
+   cmd[0.05,0.5) n=17618 mean dwidth/step -0.0003 width mean 0.0369
+   cmd[0.5,1) n=20084 mean dwidth/step -0.0001 width mean 0.0302
+TARGET asym max 0.0226 asym>2mm frac 0.075 width pct [0.001  0.0096 0.0363 0.0603 0.0758]
+   cmd[-1,-0.5) n=2009 mean dwidth/step 0.0008 width mean 0.0389
+   cmd[-0.5,-0.05) n=2195 mean dwidth/step 0.0011 width mean 0.0380
+   cmd[0.05,0.5) n=2565 mean dwidth/step -0.0009 width mean 0.0298
+   cmd[0.5,1) n=1577 mean dwidth/step -0.0006 width mean 0.0403
+TRAIN ep0 width t0..40 [0.0417 0.0386 0.033  0.0301 0.0247 0.0178 0.0145 0.0089 0.0046 0.004  0.0026 0.0022 0.0032 0.0035 0.0039 0.0028 0.0034 0.0024 0.0021 0.0032 0.0076]
+TRAIN ep0 grip cmd t0..40 [ 1.    0.42 -0.14  0.14  0.52 -0.21  0.04  0.23 -0.12  0.09  0.66 -0.39 -0.27  0.02  0.38 -0.04  0.1   0.12 -0.01 -0.43  0.37]
+TARGET ep0 width t0..40 [0.0417 0.0386 0.033  0.0301 0.0247 0.0178 0.0145 0.0089 0.0046 0.004  0.0026 0.0022 0.002  0.0018 0.0032 0.004  0.0083 0.0146 0.0177 0.0284 0.0327]
+TARGET ep0 grip cmd t0..40 [ 1.    0.42 -0.14  0.14  0.52 -0.21  0.04  0.23 -0.12  0.09  0.25  0.18  0.17  0.1   0.4  -0.09 -0.6   0.04 -0.82  0.19 -0.55]
+
+```

@@ -1,0 +1,27 @@
+OUTPUT of code run 53 of at most 150:
+```
+KM keys: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] <class 'tuple'> [(22, 11), (22, 7), (), ()]
+def kin_map_global(e, lam=1e-4):
+    Qs=[]; Ys=[]; Qms=[]; Yls=[]
+    for obs, pf in [(obs_tr, tr['phase_first_step']), (obs_tg, tg['phase_first_step'])]:
+        end = pf[e,1] if pf[e,1]>=0 else 500
+        tipped = np.where(tilt(obs[e:e+1])[0] < 0.95)[0]; end = min(end, tipped[0] if len(tipped) else 500)
+        q = obs[e, 1:end, jp]; qm = obs[e, 0:end-1, jp]
+        Qs.append(np.c_[np.ones(len(q)), q, np.cos(q), np.sin(q)]); Ys.append(obs[e,1:end][:, KIN])
+        Qms.append(np.c_[np.ones(len(qm)), qm, np.cos(qm), np.sin(qm)]); Yls.append(obs[e,1:end][:, LAG])
+    Q = np.vstack(Qs); Y = np.vstack(Ys); Qm = np.vstack(Qms); Yl = np.vstack(Yls)
+    R = lam*np.eye(Q.shape[1]); R[0,0] = 0
+    Lk = np.linalg.solve(Q.T@Q+R, Q.T@Y); Ll = np.linalg.solve(Qm.T@Qm+R, Qm.T@Yl)
+    rk = Y - Q@Lk; rl = Yl - Qm@Ll
+    return Lk, Ll, np.abs(rk[:, :3]).max(), np.abs(rl[:, :3]).max()
+
+def kin_map(obs, e, t0, pf):
+    end = pf[e,1] if pf[e,1]>=0 else 500
+    lo, hi = max(t0-25, 1), min(t0+25, end)
+    Q = np.c_[np.ones(hi-lo), obs[e, lo:hi, jp]]; Qm = np.c_[np.ones(hi-lo), obs[e, lo-1:hi-1, jp]]
+    lam = 1e-6*np.eye(8); lam[0,0]=0
+    Lk = np.linalg.solve(Q.T@Q+lam, Q.T@obs[e, lo:hi][:, KIN]); Ll = np.linalg.solve(Qm.T@Qm+lam, Qm.T@obs[e, lo:hi][:, LAG])
+    return Lk, Ll
+
+
+```

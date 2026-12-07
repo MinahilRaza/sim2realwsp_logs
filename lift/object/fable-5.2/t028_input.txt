@@ -1,0 +1,60 @@
+OUTPUT of code run 27 of at most 150:
+```
+
+=== A1: unit 125 boost, f = 4 x d_load ===
+  TARGET (19 held eps): dz mean +13.6 mm [+11.8, +15.6]; cube_z mean 0.8641, min 0.8542, n<0.850: 0; eef_z mean 0.8679 max 0.8802; gate mean 0.994 min 0.982; max resid 0.0002
+  TRAIN  (91 held eps): dz mean +13.3 mm [+11.7, +20.7]; cube_z mean 0.8767, min 0.8649, n<0.850: 0; eef_z mean 0.8775 max 0.8923; gate mean 0.999 min 0.997; max resid 0.0014
+    train  reach t>=15             n= 7608: mean|d arm| 0.0014, 99th pct max-joint |d| 0.263, d lift cmd +0.0037, d sideways cmd -0.0003, max|d a7| 0.0000
+    train  reach t<15              n= 1500: mean|d arm| 0.0037, 99th pct max-joint |d| 0.186, d lift cmd +0.0046, d sideways cmd -0.0011, max|d a7| 0.0000
+    train  on-table after contact  n= 2776: mean|d arm| 0.0591, 99th pct max-joint |d| 0.371, d lift cmd +0.1410, d sideways cmd -0.0092, max|d a7| 0.0000
+    train  closing->lift-off       n= 1405: mean|d arm| 0.0441, 99th pct max-joint |d| 0.370, d lift cmd +0.0934, d sideways cmd -0.0090, max|d a7| 0.0000
+    target reach t>=15             n= 1437: mean|d arm| 0.0004, 99th pct max-joint |d| 0.015, d lift cmd +0.0011, d sideways cmd -0.0001, max|d a7| 0.0000
+    target reach t<15              n=  300: mean|d arm| 0.0038, 99th pct max-joint |d| 0.188, d lift cmd +0.0049, d sideways cmd -0.0013, max|d a7| 0.0000
+    target on-table after contact  n=  900: mean|d arm| 0.0368, 99th pct max-joint |d| 0.371, d lift cmd +0.0812, d sideways cmd -0.0067, max|d a7| 0.0000
+    target closing->lift-off       n=  199: mean|d arm| 0.0431, 99th pct max-joint |d| 0.370, d lift cmd +0.0958, d sideways cmd -0.0077, max|d a7| 0.0000
+    lift stiffness (u per m): original at recorded states 13.05 ; edited at new equilibrium 13.52 ; smallest real part of eig(K): orig 5.19 edited 5.05
+
+=== A1: unit 125 boost, f = 5 x d_load ===
+  TARGET (19 held eps): dz mean +17.2 mm [+15.0, +19.4]; cube_z mean 0.8676, min 0.8579, n<0.850: 0; eef_z mean 0.8714 max 0.8841; gate mean 0.996 min 0.988; max resid 0.0003
+  TRAIN  (91 held eps): dz mean +17.0 mm [+14.9, +26.9]; cube_z mean 0.8804, min 0.8685, n<0.850: 0; eef_z mean 0.8812 max 0.8982; gate mean 1.000 min 0.998; max resid 0.0024
+    train  reach t>=15             n= 7608: mean|d arm| 0.0018, 99th pct max-joint |d| 0.329, d lift cmd +0.0046, d sideways cmd -0.0004, max|d a7| 0.0000
+    train  reach t<15              n= 1500: mean|d arm| 0.0046, 99th pct max-joint |d| 0.233, d lift cmd +0.0059, d sideways cmd -0.0014, max|d a7| 0.0000
+    train  on-table after contact  n= 2776: mean|d arm| 0.0733, 99th pct max-joint |d| 0.464, d lift cmd +0.1742, d sideways cmd -0.0115, max|d a7| 0.0000
+    train  closing->lift-off       n= 1405: mean|d arm| 0.0540, 99th pct max-joint |d| 0.463, d lift cmd +0.1133, d sideways cmd -0.0113, max|d a7| 0.0000
+    target reach t>=15             n= 1437: mean|d arm| 0.0005, 99th pct max-joint |d| 0.019, d lift cmd +0.0014, d sideways cmd -0.0001, max|d a7| 0.0000
+    target reach t<15              n=  300: mean|d arm| 0.0047, 99th pct max-joint |d| 0.235, d lift cmd +0.0061, d sideways cmd -0.0016, max|d a7| 0.0000
+    target on-table after contact  n=  900: mean|d arm| 0.0455, 99th pct max-joint |d| 0.464, d lift cmd +0.0997, d sideways cmd -0.0084, max|d a7| 0.0000
+    target closing->lift-off       n=  199: mean|d arm| 0.0527, 99th pct max-joint |d| 0.463, d lift cmd +0.1154, d sideways cmd -0.0097, max|d a7| 0.0000
+    lift stiffness (u per m): original at recorded states 13.05 ; edited at new equilibrium 13.34 ; smallest real part of eig(K): orig 5.19 edited 4.99
+
+sensitivity: boost 30%% weaker / stronger than k=4 (i.e. k=2.8, 5.2)
+k = 2.8
+  TARGET (19 held eps): dz mean +9.5 mm [+8.2, +11.3]; cube_z mean 0.8600, min 0.8497, n<0.850: 2; eef_z mean 0.8638 max 0.8759; gate mean 0.990 min 0.971; max resid 0.0001
+  TRAIN  (91 held eps): dz mean +9.1 mm [+8.1, +13.9]; cube_z mean 0.8725, min 0.8607, n<0.850: 0; eef_z mean 0.8733 max 0.8869; gate mean 0.999 min 0.995; max resid 0.0012
+k = 5.2
+  TARGET (19 held eps): dz mean +17.9 mm [+15.7, +20.3]; cube_z mean 0.8683, min 0.8587, n<0.850: 0; eef_z mean 0.8722 max 0.8849; gate mean 0.997 min 0.989; max resid 0.0003
+  TRAIN  (91 held eps): dz mean +17.8 mm [+15.5, +28.1]; cube_z mean 0.8811, min 0.8692, n<0.850: 0; eef_z mean 0.8820 max 0.8995; gate mean 1.000 min 0.998; max resid 0.0027
+
+TARGET per-episode table for k=4:
+ ep      dx      dy      dz  cube_z0  cube_z  eef_z  opening   gate  resid     a7  a7neg    sat
+  0 -2.2416 -0.6568 13.1964   0.8478  0.8610 0.8573   0.0690 0.9956 0.0000 0.7460 0.0900 0.0271
+  1 -1.1656 -1.3854 14.7861   0.8396  0.8544 0.8746   0.0493 0.9840 0.0000 0.6013 0.1966 0.0538
+  3 -3.8088 -0.4794 14.5978   0.8424  0.8570 0.8647   0.0624 0.9823 0.0000 0.5836 0.2250 0.0293
+  4 -2.9027 -0.8982 15.2111   0.8496  0.8648 0.8770   0.0541 0.9967 0.0000 0.7222 0.1000 0.0650
+  5 -0.6738 -0.8311 13.5861   0.8522  0.8658 0.8673   0.0498 0.9944 0.0000 0.6125 0.1900 0.0557
+  6 -1.7315 -1.0034 12.6209   0.8483  0.8609 0.8658   0.0508 0.9929 0.0000 0.5799 0.2300 0.0536
+  7 -1.5416 -0.6062 12.3701   0.8634  0.8757 0.8722   0.0500 0.9998 0.0000 0.7816 0.0250 0.0371
+  8 -2.7437 -0.3561 13.4901   0.8483  0.8618 0.8584   0.0700 0.9951 0.0000 0.6903 0.1550 0.0321
+  9 -0.7732 -1.0113 14.3750   0.8468  0.8612 0.8683   0.0489 0.9914 0.0000 0.5843 0.2050 0.0586
+ 10 -3.2022 -0.5510 15.3443   0.8388  0.8542 0.8657   0.0691 0.9880 0.0000 0.7056 0.0750 0.0336
+ 11 -1.5013 -1.4268 14.0502   0.8521  0.8662 0.8716   0.0497 1.0000 0.0000 0.6811 0.0000 0.0100
+ 12 -1.5222 -0.9376 13.2760   0.8593  0.8726 0.8738   0.0487 0.9987 0.0000 0.7781 0.0300 0.0679
+ 13 -1.6809 -0.7649 11.8205   0.8584  0.8702 0.8670   0.0499 0.9967 0.0001 0.5896 0.2150 0.0314
+ 14 -3.8900 -0.4076 13.9824   0.8539  0.8679 0.8802   0.0495 0.9988 0.0000 0.6078 0.2050 0.0729
+ 15 -1.8474 -1.3171 15.5616   0.8402  0.8558 0.8614   0.0561 0.9929 0.0000 0.6163 0.2200 0.0657
+ 16 -2.2839 -0.5553 13.1503   0.8514  0.8646 0.8655   0.0614 0.9943 0.0000 0.6681 0.1550 0.0257
+ 17 -2.1142 -0.5768 12.7700   0.8591  0.8718 0.8732   0.0502 0.9953 0.0002 0.5176 0.2400 0.0250
+ 18 -2.8657 -0.3192 12.5673   0.8560  0.8686 0.8652   0.0578 0.9955 0.0002 0.5351 0.2350 0.0207
+ 19 -1.1717 -0.9479 12.1856   0.8510  0.8631 0.8613   0.0547 0.9974 0.0000 0.6426 0.1750 0.0471
+
+```

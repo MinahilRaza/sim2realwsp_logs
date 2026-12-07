@@ -1,0 +1,17 @@
+OUTPUT of code run 3 of at most 150:
+```
+cube_pos             mean diff [ 0.0099 -0.0008 -0.0001]  std [0.0029 0.0037 0.0032]
+cube_quat            mean diff [0. 0. 0. 0.]  std [0. 0. 0. 0.]
+gripper_to_cube_pos  mean diff [ 0.0099 -0.0008 -0.0001]  std [0.0029 0.0037 0.0032]
+joint_pos            mean diff [0. 0. 0. 0. 0. 0. 0.]  std [0. 0. 0. 0. 0. 0. 0.]
+joint_pos_cos        mean diff [0. 0. 0. 0. 0. 0. 0.]  std [0. 0. 0. 0. 0. 0. 0.]
+joint_pos_sin        mean diff [0. 0. 0. 0. 0. 0. 0.]  std [0. 0. 0. 0. 0. 0. 0.]
+joint_vel            mean diff [0. 0. 0. 0. 0. 0. 0.]  std [0. 0. 0. 0. 0. 0. 0.]
+joint_acc            mean diff [0. 0. 0. 0. 0. 0. 0.]  std [0. 0. 0. 0. 0. 0. 0.]
+eef_pos              mean diff [0. 0. 0.]  std [0. 0. 0.]
+eef_quat             mean diff [0. 0. 0. 0.]  std [0. 0. 0. 0.]
+eef_quat_site        mean diff [0. 0. 0. 0.]  std [0. 0. 0. 0.]
+gripper_qpos         mean diff [0. 0.]  std [0. 0.]
+gripper_qvel         mean diff [0. 0.]  std [0. 0.]
+
+```

@@ -1,0 +1,18 @@
+OUTPUT of code run 25 of at most 150:
+```
+approach  robot0 joints: mean a [ 0.01  0.79  0.24  0.1  -0.08  0.58 -0.29] | mean pre [-0.03  2.06  0.29  0.1  -0.07  0.8  -0.62] | frac |pre|>1.67 [0.12 0.66 0.1  0.01 0.01 0.13 0.32]
+          robot1 joints: mean a [-0.02  0.81  0.18  0.16 -0.18 -0.05 -0.52] | frac |pre|>1.67 [0.02 0.62 0.16 0.08 0.06 0.14 0.18]
+grasping  robot0 joints: mean a [ 0.    0.23  0.04 -0.05  0.1  -0.2   0.31] | mean pre [-0.02  0.23  0.12 -0.04  0.14 -0.29  0.47] | frac |pre|>1.67 [0.21 0.05 0.28 0.01 0.02 0.09 0.1 ]
+          robot1 joints: mean a [ 0.05  0.02 -0.13 -0.29 -0.01 -0.13 -0.12] | frac |pre|>1.67 [0.01 0.09 0.17 0.15 0.05 0.41 0.14]
+lifting   robot0 joints: mean a [ 0.14 -0.43  0.11  0.48  0.16  0.17  0.48] | mean pre [ 0.26 -0.56 -0.01  0.66  0.3   0.28  0.67] | frac |pre|>1.67 [0.39 0.1  0.22 0.09 0.1  0.11 0.11]
+          robot1 joints: mean a [ 0.06 -0.65  0.27 -0.15 -0.05 -0.07 -0.17] | frac |pre|>1.67 [0.02 0.44 0.23 0.2  0.09 0.38 0.04]
+holding   robot0 joints: mean a [ 0.19 -0.11  0.54  0.77 -0.07  0.38  0.17] | mean pre [ 0.23 -0.11  0.54  0.92 -0.06  0.46  0.18] | frac |pre|>1.67 [0.14 0.   0.1  0.03 0.   0.05 0.01]
+          robot1 joints: mean a [ 0.15 -0.18  0.59  0.51 -0.04  0.47 -0.45] | frac |pre|>1.67 [0.03 0.   0.31 0.51 0.03 0.25 0.08]
+per-episode mean robot0 joint action while holding: mean [ 0.19 -0.11  0.51  0.75 -0.06  0.38  0.17]  min [ 0.04 -0.28  0.05  0.16 -0.23  0.11 -0.39]  max [ 0.35 -0.02  0.97  1.    0.21  0.65  0.6 ]
+s=1.0: approach frac |s*pre|>1 robot0 joints 0.38; holding mean |a| robot0 0.523 (orig 0.523)
+s=0.8: approach frac |s*pre|>1 robot0 joints 0.30; holding mean |a| robot0 0.456 (orig 0.523)
+s=0.7: approach frac |s*pre|>1 robot0 joints 0.25; holding mean |a| robot0 0.413 (orig 0.523)
+s=0.6: approach frac |s*pre|>1 robot0 joints 0.19; holding mean |a| robot0 0.363 (orig 0.523)
+s=0.5: approach frac |s*pre|>1 robot0 joints 0.14; holding mean |a| robot0 0.308 (orig 0.523)
+
+```

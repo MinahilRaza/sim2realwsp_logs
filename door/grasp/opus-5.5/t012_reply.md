@@ -1,0 +1,7 @@
+HYPOTHESIS: The target gripper's finger force limit is lower (speed capped near 0.05 m/s). During the final approach the hand often brushes the handle with a finger, and the weak finger is then pushed shut and stays blocked (target episodes 5, 7, 9, 16 have finger 1 at 0.016–0.024 while finger 2 is fully open at 3.5 cm). The policy keeps pressing in instead of making room, so the grasp is delayed or never happens.
+
+The timing table rules out "opening starts too late". Opening starts at the same step and distance in both environments, and the fingers are equally open (about 0.011) at 4.5 cm. The distinctive target signature is asymmetry at 3.5 cm: finger 1 lags far behind finger 2 in exactly the delayed or failed episodes 5, 7, 9 and 16. Finger-handle contact also happens in training (training episodes 7 and 11 show the same early asymmetry, and 11 failed), but there the stronger finger usually opens through it. So contact during the approach is part of the learned behaviour, and only the weaker finger turns it into a jam. The remaining failure, episode 1, opened the door and let it fall back. I'll trace its last 300 steps to see whether a weak grip loses the door while pulling or holding, which would be a second effect of the weak fingers.
+
+```python
+trace(1, list(range(140,500,15))+[499])
+```

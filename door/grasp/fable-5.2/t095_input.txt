@@ -1,0 +1,32 @@
+OUTPUT of code run 94 of at most 150:
+```
+target lagging non-pinned states n 571: finger-0 speed histogram (<-0.005, 0-0.005, 0.005-0.01, 0.01-0.02, 0.02-0.03, 0.03-0.04, 0.04-0.046, >0.046): [ 26 468  19  20   2   1   0  35]
+    veto 0.02 m/s, lag threshold 2.5 mm: relief states in successes  26 (episodes  5, longest share of one episode  13) | in failures 516
+    veto 0.02 m/s, lag threshold 3.5 mm: relief states in successes  26 (episodes  5, longest share of one episode  13) | in failures 507
+    veto 0.02 m/s, lag threshold 4.5 mm: relief states in successes  21 (episodes  3, longest share of one episode  12) | in failures 490
+    veto 0.03 m/s, lag threshold 2.5 mm: relief states in successes  31 (episodes  6, longest share of one episode  14) | in failures 516
+    veto 0.03 m/s, lag threshold 3.5 mm: relief states in successes  28 (episodes  6, longest share of one episode  14) | in failures 507
+    veto 0.03 m/s, lag threshold 4.5 mm: relief states in successes  22 (episodes  3, longest share of one episode  13) | in failures 490
+    veto 0.04 m/s, lag threshold 2.5 mm: relief states in successes  37 (episodes  7, longest share of one episode  15) | in failures 516
+    veto 0.04 m/s, lag threshold 3.5 mm: relief states in successes  29 (episodes  6, longest share of one episode  15) | in failures 507
+    veto 0.04 m/s, lag threshold 4.5 mm: relief states in successes  23 (episodes  3, longest share of one episode  14) | in failures 490
+  target successes, entry phase: lag q50 0.17 q90 26.28 q99 38.13 mm ; share above 3.5 mm 0.258
+train lagging non-pinned states n 67: finger-0 speed histogram (<-0.005, 0-0.005, 0.005-0.01, 0.01-0.02, 0.02-0.03, 0.03-0.04, 0.04-0.046, >0.046): [ 6 32  5  2  2  1  2 17]
+    veto 0.02 m/s, lag threshold 2.5 mm: relief states in successes  38 (episodes 15, longest share of one episode  11) | in failures 199
+    veto 0.02 m/s, lag threshold 3.5 mm: relief states in successes  20 (episodes  9, longest share of one episode  11) | in failures  25
+    veto 0.02 m/s, lag threshold 4.5 mm: relief states in successes  13 (episodes  4, longest share of one episode  10) | in failures   1
+    veto 0.03 m/s, lag threshold 2.5 mm: relief states in successes  40 (episodes 15, longest share of one episode  12) | in failures 199
+    veto 0.03 m/s, lag threshold 3.5 mm: relief states in successes  22 (episodes  9, longest share of one episode  12) | in failures  25
+    veto 0.03 m/s, lag threshold 4.5 mm: relief states in successes  14 (episodes  4, longest share of one episode  10) | in failures   1
+    veto 0.04 m/s, lag threshold 2.5 mm: relief states in successes  42 (episodes 15, longest share of one episode  12) | in failures 200
+    veto 0.04 m/s, lag threshold 3.5 mm: relief states in successes  23 (episodes  9, longest share of one episode  12) | in failures  25
+    veto 0.04 m/s, lag threshold 4.5 mm: relief states in successes  15 (episodes  5, longest share of one episode  10) | in failures   1
+  train successes, entry phase: lag q50 0.01 q90 0.19 q99 2.97 mm ; share above 3.5 mm 0.008
+
+b1 change = mean contribution of the three replaced units (training data) + B injection column (cancels its off state)? max abs residual 0.0102 (max |db1| 0.299)
+b2 change = relief column (cancels relay off state) + mean contribution of the replaced layer-1 unit? max abs residual 0.0000
+relief column / ux = [0.825 0.825 0.825 0.825 0.825 0.825 0.825]  ; relay on adds 2 x column: joints 1.65 x ux, a7 -1.50
+importance of replaced units (|outgoing weight| x activation std, rank among 256): layer 0: [(61, 0), (191, 1), (215, 2)]  layer 1: (164, 0)
+B injection (2 x column) vs mean layer-1 input shift original-minus-reread in pinned target states: cosine 0.986, norm ratio 0.86
+
+```

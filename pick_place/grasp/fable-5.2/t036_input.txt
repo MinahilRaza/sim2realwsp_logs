@@ -1,0 +1,32 @@
+OUTPUT of code run 35 of at most 150:
+```
+GRASP on real target approaches (finger replay with target gripper model):
+orig                              | deficit at lift onset: median  10.9, max  35.3, n>13mm 8/17 | fingers reach carton width at lift onset +5 [min -4, max +15], n later than +5: 8, n earlier than -6: 0 | min margin to carton while hand high  11.9 mm
+A1 bias +0.8                      | deficit at lift onset: median   2.6, max  25.6, n>13mm 2/17 | fingers reach carton width at lift onset -4 [min -63, max +11], n later than +5: 1, n earlier than -6: 6 | min margin to carton while hand high   0.3 mm
+A2 bias -2.0                      | deficit at lift onset: median  32.6, max  41.9, n>13mm 17/17 | fingers reach carton width at lift onset +15 [min +10, max +15], n later than +5: 17, n earlier than -6: 0 | min margin to carton while hand high  22.7 mm
+B  qvel input x3.33               | deficit at lift onset: median  11.1, max  35.3, n>13mm 8/17 | fingers reach carton width at lift onset +5 [min -4, max +15], n later than +5: 8, n earlier than -6: 0 | min margin to carton while hand high  14.1 mm
+D  votes a=0.75 b=1.75            | deficit at lift onset: median   2.4, max  20.7, n>13mm 1/17 | fingers reach carton width at lift onset -1 [min -36, max +9], n later than +5: 2, n earlier than -6: 4 | min margin to carton while hand high   5.2 mm
+D  votes a=0.75 b=2.0             | deficit at lift onset: median   2.4, max  20.7, n>13mm 1/17 | fingers reach carton width at lift onset -1 [min -36, max +9], n later than +5: 2, n earlier than -6: 4 | min margin to carton while hand high   5.2 mm
+
+RELEASE and GRIP timing on training trajectories with the TARGET gripper model:
+orig                      | grip delay med  +7.0 [+3,+12] | release vs training release: med +13.3 [10-90: +11,+16] min +8 max +16 | n within [-6,+6]: 0/84, n < -8: 0, n > +8: 81
+A1 bias +0.8              | grip delay med  +1.0 [-5,+5] | release vs training release: med +17.4 [10-90: +13,+22] min -37 max +23 | n within [-6,+6]: 1/84, n < -8: 1, n > +8: 81
+A2 bias -2.0              | grip delay med +14.0 [+10,+18] | release vs training release: med  +0.4 [10-90: -8,+7] min -23 max +11 | n within [-6,+6]: 62/84, n < -8: 8, n > +8: 3
+B  qvel input x3.33       | grip delay med  +8.0 [+3,+11] | release vs training release: med +13.3 [10-90: +11,+17] min +8 max +20 | n within [-6,+6]: 0/84, n < -8: 0, n > +8: 81
+D  votes a=0.75 b=1.75    | grip delay med  +3.0 [-2,+7] | release vs training release: med  +0.0 [10-90: -7,+6] min -60 max +16 | n within [-6,+6]: 68/84, n < -8: 5, n > +8: 3
+D  votes a=0.75 b=2.0     | grip delay med  +3.0 [-2,+7] | release vs training release: med  -1.0 [10-90: -8,+5] min -60 max +16 | n within [-6,+6]: 66/84, n < -8: 8, n > +8: 2
+
+Same on training trajectories with the TRAINING gripper model (what the edit does in the training environment):
+orig                      | grip delay med  +0.0 [-2,+1] | release vs training release: med  +0.0 [10-90: +0,+0] min -64 max +0 | n within [-6,+6]: 80/84, n < -8: 4, n > +8: 0
+A1 bias +0.8              | grip delay med  -6.0 [-11,-2] | release vs training release: med  +3.9 [10-90: +0,+6] min -62 max +7 | n within [-6,+6]: 63/84, n < -8: 8, n > +8: 0
+A2 bias -2.0              | grip delay med  +3.0 [+1,+7] | release vs training release: med  -9.0 [10-90: -14,-5] min -33 max +0 | n within [-6,+6]: 14/84, n < -8: 51, n > +8: 0
+B  qvel input x3.33       | grip delay med  +0.0 [-2,+3] | release vs training release: med  +0.0 [10-90: +0,+2] min -64 max +6 | n within [-6,+6]: 81/84, n < -8: 1, n > +8: 0
+D  votes a=0.75 b=1.75    | grip delay med  -4.0 [-11,+0] | release vs training release: med -14.0 [10-90: -20,-7] min -84 max +4 | n within [-6,+6]: 6/84, n < -8: 71, n > +8: 0
+D  votes a=0.75 b=2.0     | grip delay med  -4.0 [-11,+0] | release vs training release: med -14.0 [10-90: -22,-8] min -84 max +4 | n within [-6,+6]: 4/84, n < -8: 74, n > +8: 0
+
+C arm slow-down (scale arm rows by 0.3): share of arm command components (before task completion) with |pre-clip| > 1: 0.65, > 3.33 (still saturated after scaling): 0.17
+  per joint share |pre|>3.33: [0.   0.03 0.   0.28 0.02 0.26 0.61]  share |pre| in (1, 3.33) (direction distorted): [0.45 0.82 0.39 0.37 0.51 0.53 0.27]
+  time budget: training success steps (back_off first): median 118, 90th pct 171; share with 3.33 x step > 500: 0.26
+B input rescale: mean |change of clipped arm action| on target steps where fingers move: 0.286 ; on all steps: 0.101
+
+```

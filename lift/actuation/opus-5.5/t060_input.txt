@@ -1,0 +1,19 @@
+OUTPUT of code run 59 of at most 150:
+```
+avg       diag [0.82  0.963 0.762 0.917 0.847 0.888 0.803]  max|diff from avg| 0.000
+     pre  | train: rho 0.979 osc - slow 0.979 a7lf 1.8281 | target: rho 0.985 osc (np.float64(0.906), np.float64(0.81)) slow 0.985 a7lf 2.6983
+     hold | train: rho 0.941 osc - slow 0.941 a7lf 4.4727 | target: rho 0.959 osc (np.float64(0.917), np.float64(1.8)) slow 0.959 a7lf 4.9651
+pre_only  diag [0.824 0.961 0.745 0.914 0.86  0.889 0.804]  max|diff from avg| 0.029
+     pre  | train: rho 0.979 osc - slow 0.979 a7lf 1.8176 | target: rho 0.985 osc (np.float64(0.907), np.float64(0.81)) slow 0.985 a7lf 2.6312
+     hold | train: rho 0.942 osc - slow 0.942 a7lf 4.548 | target: rho 0.959 osc (np.float64(0.92), np.float64(1.79)) slow 0.959 a7lf 5.1683
+hold_only diag [0.816 0.964 0.778 0.919 0.834 0.887 0.801]  max|diff from avg| 0.030
+     pre  | train: rho 0.979 osc - slow 0.979 a7lf 1.8408 | target: rho 0.986 osc (np.float64(0.905), np.float64(0.81)) slow 0.986 a7lf 2.7698
+     hold | train: rho 0.941 osc - slow 0.941 a7lf 4.4053 | target: rho 0.959 osc (np.float64(0.914), np.float64(1.81)) slow 0.959 a7lf 4.808
+P*0.5     diag [0.902 0.982 0.865 0.956 0.918 0.941 0.89 ]  max|diff from avg| 0.103
+     pre  | train: rho 0.979 osc - slow 0.979 a7lf 1.7965 | target: rho 0.985 osc (np.float64(0.918), np.float64(0.86)) slow 0.985 a7lf 3.5463
+     hold | train: rho 0.940 osc - slow 0.94 a7lf 4.6525 | target: rho 0.959 osc (np.float64(0.933), np.float64(1.81)) slow 0.959 a7lf 7.5392
+P*1.5     diag [0.751 0.944 0.681 0.882 0.785 0.841 0.733]  max|diff from avg| 0.081
+     pre  | train: rho 0.980 osc - slow 0.98 a7lf 1.874 | target: rho 0.986 osc (np.float64(0.896), np.float64(0.76)) slow 0.986 a7lf 2.2942
+     hold | train: rho 0.943 osc - slow 0.943 a7lf 4.3572 | target: rho 0.960 osc (np.float64(0.899), np.float64(1.79)) slow 0.96 a7lf 3.9768
+
+```

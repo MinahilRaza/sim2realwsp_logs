@@ -1,0 +1,12 @@
+OUTPUT of code run 106 of at most 150:
+```
+r0 k2=2.0: TG stall (n=621, gate-on 0.61) frac up>0 0.57 med out/side/up [24.   5.8  1.6] | TR approach gate-on (n=586) frac up>0 0.68 med [23.9 -2.9  5.3]
+r0 k2=3.0: TG stall (n=621, gate-on 0.61) frac up>0 0.91 med out/side/up [21.8  2.9  2.5] | TR approach gate-on (n=586) frac up>0 0.81 med [20.5 -0.4  8.2]
+r0 k2=4.0: TG stall (n=621, gate-on 0.61) frac up>0 1.00 med out/side/up [19.5  2.9  8.1] | TR approach gate-on (n=586) frac up>0 0.92 med [17.5  0.2 10.2]
+r0 k2=5.0: TG stall (n=621, gate-on 0.61) frac up>0 1.00 med out/side/up [19.5  2.9  8.1] | TR approach gate-on (n=586) frac up>0 0.96 med [16.2  0.1 11. ]
+r1 k2=2.0: TG stall (n=1378, gate-on 0.67) frac up>0 0.95 med out/side/up [  6.  -26.1  12.2] | TR approach gate-on (n=482) frac up>0 0.36 med [19.2 -3.7 -6.3]
+r1 k2=3.0: TG stall (n=1378, gate-on 0.67) frac up>0 1.00 med out/side/up [  1.1 -28.5  21.7] | TR approach gate-on (n=482) frac up>0 0.79 med [12.2  1.5  9.8]
+r1 k2=4.0: TG stall (n=1378, gate-on 0.67) frac up>0 1.00 med out/side/up [  1.1 -28.5  21.7] | TR approach gate-on (n=482) frac up>0 0.93 med [ 8.1  4.2 13.6]
+r1 k2=5.0: TG stall (n=1378, gate-on 0.67) frac up>0 1.00 med out/side/up [  1.1 -28.5  21.7] | TR approach gate-on (n=482) frac up>0 0.99 med [ 7.   5.2 14.3]
+
+```

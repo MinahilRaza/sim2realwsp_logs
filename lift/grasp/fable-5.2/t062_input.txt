@@ -1,0 +1,20 @@
+OUTPUT of code run 61 of at most 150:
+```
+frozen states: (z,w) of cube quat, |(z,w)|; original policy on equivalent upright cube vs tilt-removed policy on the real reading
+ train ep 8: quat (-0.12,-0.35,+0.33,+0.87) |zw| 0.93 | upright-equivalent: a7 +0.36 vel (+0.2,+3.2,+0.6) | tilt removed: a7 +0.39 vel (+0.3,+3.5,+0.8) | mean |d arm a| 0.03
+ train ep22: quat (-0.27,-0.24,+0.27,+0.89) |zw| 0.93 | upright-equivalent: a7 +0.21 vel (-1.3,+0.5,+0.1) | tilt removed: a7 +0.22 vel (-1.3,+0.6,+0.1) | mean |d arm a| 0.01
+ train ep57: quat (-0.71,+0.00,+0.00,-0.71) |zw| 0.71 | upright-equivalent: a7 +0.31 vel (-1.5,+1.0,+0.6) | tilt removed: a7 +0.25 vel (-1.6,+0.9,+0.5) | mean |d arm a| 0.03
+ train ep65: quat (-0.71,-0.02,-0.02,-0.71) |zw| 0.71 | upright-equivalent: a7 +0.32 vel (-0.8,+0.8,+0.8) | tilt removed: a7 +0.26 vel (-0.9,+0.8,+0.7) | mean |d arm a| 0.03
+ train ep84: quat (+0.24,+0.66,+0.66,+0.24) |zw| 0.71 | upright-equivalent: a7 -0.55 vel (+1.0,-9.6,-1.1) | tilt removed: a7 -0.41 vel (+1.5,-9.7,-0.7) | mean |d arm a| 0.06
+ train ep86: quat (+0.10,-0.70,+0.10,+0.70) |zw| 0.71 | upright-equivalent: a7 -0.03 vel (+0.1,+3.9,-1.0) | tilt removed: a7 -0.01 vel (+0.2,+4.1,-0.8) | mean |d arm a| 0.02
+ train ep89: quat (-0.71,+0.03,-0.03,+0.71) |zw| 0.71 | upright-equivalent: a7 +0.33 vel (-1.4,-0.4,+1.6) | tilt removed: a7 +0.39 vel (-1.3,-0.2,+1.8) | mean |d arm a| 0.01
+ target ep15: quat (-0.43,+0.56,+0.43,+0.56) |zw| 0.71 | upright-equivalent: a7 -0.77 vel (-0.6,-8.0,+2.0) | tilt removed: a7 -0.67 vel (-0.9,-7.7,+2.0) | mean |d arm a| 0.08
+
+range of cube quat (z,w) in training data at t=5: z min 0.00 max 1.00, w min -1.00 max 1.00
+  approach t=30-75    : shrinking (z,w): x0.9: d|arm| 0.014 a7 flips 0.001 | x0.71: d|arm| 0.041 a7 flips 0.001 | x0.5: d|arm| 0.071 a7 flips 0.002
+  pre-close t=76-84   : shrinking (z,w): x0.9: d|arm| 0.013 a7 flips 0.016 | x0.71: d|arm| 0.039 a7 flips 0.039 | x0.5: d|arm| 0.068 a7 flips 0.059
+  train hold          : shrinking (z,w): x0.9: d|arm| 0.016 a7 flips 0.003 | x0.71: d|arm| 0.048 a7 flips 0.017 | x0.5: d|arm| 0.082 a7 flips 0.025
+
+natural closed-on-nothing states: g2c x mean -4 sd 9, y mean -2 sd 5 mm; corr(vy, gy) 0.11; corr(vx, gx) -0.20
+
+```

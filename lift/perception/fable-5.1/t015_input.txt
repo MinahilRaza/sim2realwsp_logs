@@ -1,0 +1,15 @@
+OUTPUT of code run 14 of at most 150:
+```
+slope of bias_x vs true x: [-0.0042  0.01  ]  vs true y: [0.0049 0.01  ]  corr: -0.146
+train ep11 lifted 108 499 a7 mean 0.732 frac<0 0.008 frac<-0.3 0.000
+target ep11 lifted 192 230 a7 mean 0.430 frac<0 0.211 frac<-0.3 0.132
+ep      0      1      2      3      4   ...     15     16     17     18     19
+env                                     ...                                   
+tg   0.238  0.191  0.160  0.348  0.130  ...  0.260  0.271  0.272  0.317  0.134
+tr   0.020  0.298  0.114  0.315  0.183  ...  0.138  0.062  0.248  0.096  0.127
+
+[2 rows x 20 columns]
+mean action change due to noise (hold): [ 0.0007  0.0003  0.0014  0.0012  0.0014  0.0004 -0.0006 -0.0024]
+mean action change due to noise (reach+grasp): [-0.0017  0.0007 -0.0004 -0.0001  0.0006  0.0005  0.0002 -0.0004]
+
+```

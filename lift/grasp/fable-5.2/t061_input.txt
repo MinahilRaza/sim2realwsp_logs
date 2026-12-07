@@ -1,0 +1,30 @@
+OUTPUT of code run 60 of at most 150:
+```
+natural "closed on nothing, cube upright on table" states in training: n = 81 from episodes [15, 16, 18, 23, 54, 57, 67]
+   g2c z in [-100,-70) mm: n= 13 a7 mean -0.03 (frac<0 0.46) | commanded velocity mm/step x -1.91 y -0.43 z +1.53 | mean |arm a| 0.31
+   g2c z in [-70,-55) mm: n= 33 a7 mean +0.20 (frac<0 0.12) | commanded velocity mm/step x -1.61 y -0.57 z +2.05 | mean |arm a| 0.34
+   g2c z in [-55,-45) mm: n= 20 a7 mean +0.18 (frac<0 0.30) | commanded velocity mm/step x -0.81 y +0.19 z +2.11 | mean |arm a| 0.35
+   g2c z in [-45,-35) mm: n=  9 a7 mean +0.65 (frac<0 0.00) | commanded velocity mm/step x -0.81 y -0.58 z +2.70 | mean |arm a| 0.36
+   g2c z in [-35,-20) mm: n=  6 a7 mean +0.73 (frac<0 0.00) | commanded velocity mm/step x -0.13 y -0.76 z +1.83 | mean |arm a| 0.31
+
+frozen states (last 40 steps): original vs tilt-reading removed; then hand moved up by 15 / 30 mm with tilt removed
+ train ep 8: opening  3.0 g2c mm ( -38,  -8, -54) | original a7 +0.20 vel (-0.7,-0.6,+0.7) | + 0mm: a7 +0.39 vel (+0.3,+3.5,+0.8) | +15mm: a7 +0.28 vel (-1.3,+4.0,-1.0) | +30mm: a7 +0.19 vel (-2.7,+4.3,-2.7)
+ train ep22: opening  1.0 g2c mm ( -21,  -5, -37) | original a7 +0.52 vel (-0.2,-0.0,-0.1) | + 0mm: a7 +0.22 vel (-1.3,+0.6,+0.1) | +15mm: a7 +0.05 vel (-3.1,+2.6,-2.4) | +30mm: a7 -0.12 vel (-4.6,+4.2,-4.5)
+ train ep57: opening  1.0 g2c mm ( -10, -13, -51) | original a7 +1.00 vel (+0.0,-0.0,-0.0) | + 0mm: a7 +0.25 vel (-1.6,+0.9,+0.5) | +15mm: a7 +0.20 vel (-3.4,+3.4,-1.7) | +30mm: a7 +0.05 vel (-4.6,+4.8,-3.7)
+ train ep65: opening  1.0 g2c mm (  -9, -14, -50) | original a7 +1.00 vel (+0.0,-0.0,-0.0) | + 0mm: a7 +0.26 vel (-0.9,+0.8,+0.7) | +15mm: a7 +0.21 vel (-2.7,+3.0,-1.5) | +30mm: a7 +0.09 vel (-4.6,+4.7,-3.8)
+ train ep84: opening 80.0 g2c mm ( +24,  -3, -44) | original a7 -0.32 vel (-0.0,+0.0,-0.0) | + 0mm: a7 -0.41 vel (+1.5,-9.7,-0.7) | +15mm: a7 -0.56 vel (-0.4,-5.6,-3.5) | +30mm: a7 -0.50 vel (+0.1,+2.0,-3.3)
+ train ep86: opening 39.2 g2c mm ( -31,  -4, -66) | original a7 -0.18 vel (-0.1,-0.0,-0.5) | + 0mm: a7 -0.01 vel (+0.2,+4.1,-0.8) | +15mm: a7 -0.16 vel (-0.9,+3.7,-1.9) | +30mm: a7 -0.29 vel (-2.1,+3.8,-3.0)
+ train ep89: opening  1.0 g2c mm ( -35,  -6, -39) | original a7 +1.00 vel (+0.1,+0.0,-0.1) | + 0mm: a7 +0.39 vel (-1.3,-0.2,+1.8) | +15mm: a7 +0.27 vel (-3.0,+2.3,-0.6) | +30mm: a7 +0.14 vel (-4.3,+4.0,-2.8)
+ target ep15: opening  1.0 g2c mm (  -9,  -7, -51) | original a7 +0.55 vel (-0.0,-0.0,+0.0) | + 0mm: a7 -0.67 vel (-0.9,-7.7,+2.0) | +15mm: a7 -0.78 vel (-2.6,-7.0,-0.0) | +30mm: a7 -0.09 vel (-3.8,-0.8,+0.9)
+
+same frozen states, tilt removed, hand +30 mm and gripper set fully open:
+ train ep 8: g2c mm ( -38,  -8, -84) | tilt removed: a7 +0.08 vel (-0.6,+0.7,-2.5) | original: a7 +0.04 vel (-0.4,-4.9,-1.8)
+ train ep22: g2c mm ( -21,  -5, -67) | tilt removed: a7 +0.12 vel (+0.3,-7.7,-2.9) | original: a7 +0.53 vel (+0.1,-9.8,-3.1)
+ train ep57: g2c mm ( -10, -13, -81) | tilt removed: a7 -0.08 vel (-4.5,-4.8,-5.6) | original: a7 +0.87 vel (-1.4,-6.3,-3.9)
+ train ep65: g2c mm (  -9, -14, -80) | tilt removed: a7 -0.08 vel (-4.2,-4.6,-5.1) | original: a7 +0.90 vel (-2.0,-6.6,-4.2)
+ train ep84: g2c mm ( +24,  -3, -74) | tilt removed: a7 -0.50 vel (+0.1,+2.0,-3.3) | original: a7 -0.59 vel (-1.0,+7.4,-3.8)
+ train ep86: g2c mm ( -31,  -4, -96) | tilt removed: a7 -0.31 vel (-1.8,+3.7,-3.7) | original: a7 -0.48 vel (-1.1,-1.3,-2.9)
+ train ep89: g2c mm ( -35,  -6, -69) | tilt removed: a7 +0.36 vel (-2.5,-7.5,-4.5) | original: a7 +1.00 vel (+0.5,-7.0,-3.0)
+ target ep15: g2c mm ( -17,  -7, -57) | tilt removed: a7 -0.04 vel (-3.1,-1.6,+1.5) | original: a7 +0.28 vel (-2.9,-1.1,+1.5)
+
+```

@@ -1,0 +1,25 @@
+OUTPUT of code run 72 of at most 150:
+```
+build2(sym=0) == saved: True
+max |build2(obs) - (E1+F2)(symmetrised obs)| = 1.629323846590434
+max |build2 - saved| on states with exactly symmetric fingers = 1.6451076704119187
+   shift cube+fingers by +5 mm: max |action change| new edit 1.20e-07 | saved edit 0.234 | original 0.890
+   shift cube+fingers by +10 mm: max |action change| new edit 1.21e-07 | saved edit 0.467 | original 1.634
+   shift cube+fingers by -10 mm: max |action change| new edit 2.30e-07 | saved edit 0.492 | original 1.554
+
+vertical drive: original -> saved (G1+E1+F2) -> new (G1+S1+E1+F2); mean |d arm a| of new vs original; a7>0
+  train hold                  : +0.012 -> +0.055 -> -0.078 | 0.5031 | a7>0 0.80 -> 0.83
+  target hold                 : +0.059 -> +0.103 -> -0.075 | 0.5043 | a7>0 0.81 -> 0.84
+  ep6 stall                   : +0.052 -> +0.221 -> +0.262 | 0.5662 | a7>0 0.97 -> 0.89
+  ep16 jam                    : -0.067 -> +0.261 -> +0.183 | 0.5805 | a7>0 1.00 -> 1.00
+  ep18 jam                    : -0.145 -> -0.015 -> +0.044 | 0.5483 | a7>0 0.90 -> 0.91
+  approach t=30-75            : -0.245 -> -0.245 -> -0.295 | 0.2571 | a7>0 0.00 -> 0.01
+  pre-close t=76-84           : -0.286 -> -0.284 -> -0.323 | 0.3047 | a7>0 0.19 -> 0.25
+  closing/lift t=85-104       : +0.105 -> +0.123 -> +0.059 | 0.4145 | a7>0 0.81 -> 0.84
+  frozen (8 eps)              : +0.000 -> +0.092 -> +0.049 | 0.5696 | a7>0 0.77 -> 0.70
+  closed on nothing (natural) : +0.232 -> +0.253 -> +0.327 | 0.5916 | a7>0 0.80 -> 0.89
+stall settles at: new 48.3 mm (heavy cube), 50.8 mm (light cube); saved 47.5 mm
+train hold: settling shift original -0.34 mm, saved +1.73 mm, new -4.77 mm
+target hold: settling shift original +0.26 mm, saved +2.20 mm, new -7.40 mm
+
+```

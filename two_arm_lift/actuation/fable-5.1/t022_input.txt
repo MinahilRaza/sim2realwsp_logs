@@ -1,0 +1,33 @@
+OUTPUT of code run 21 of at most 150:
+```
+ep tgtSucc | yaw0 | peak|v0| tr/tg (first 60) | pot disp before first grasp tr/tg (cm) | max tilt before first grasp tr/tg | d0 overshoot (max d0 after first <5cm) tg
+ 0 0 | -145.5 | 0.16/0.29 | 0.2/0.6 | 0.9/5.8 | 0.086
+ 1 1 | -145.5 | 0.16/0.30 | 0.2/0.9 | 1.7/4.6 | nan
+ 2 1 | -155.8 | 0.16/0.29 | 0.1/1.8 | 1.2/6.1 | 0.053
+ 3 1 |  137.6 | 0.16/0.30 | 0.4/1.3 | 1.9/6.1 | 0.045
+ 4 1 | -130.2 | 0.16/0.29 | 0.3/1.3 | 1.4/6.8 | 0.047
+ 5 0 |  130.3 | 0.16/0.29 | 0.0/2.7 | 0.2/9.1 | 0.092
+ 6 1 | -144.0 | 0.16/0.29 | 0.2/0.2 | 0.8/1.9 | nan
+ 7 0 |  163.4 | 0.21/0.33 | 1.0/0.4 | 1.8/5.8 | 0.054
+ 8 0 |  173.9 | 0.22/0.38 | 0.2/7.5 | 1.4/14.0 | nan
+ 9 0 |  152.1 | 0.16/0.34 | 0.4/3.0 | 0.6/23.4 | 0.056
+10 0 |  148.0 | 0.17/0.29 | 0.2/4.0 | 0.6/27.1 | 0.050
+11 1 |  175.2 | 0.16/0.30 | 0.1/0.9 | 0.5/5.5 | 0.049
+12 1 | -131.3 | 0.17/0.29 | 0.9/0.5 | 3.4/0.8 | 0.049
+13 1 |  120.2 | 0.19/0.29 | 1.1/2.1 | 7.8/15.0 | 0.046
+14 0 | -138.6 | 0.16/0.29 | 0.0/0.3 | 0.4/2.4 | 0.048
+15 0 | -137.5 | 0.16/0.29 | 0.1/0.8 | 0.4/4.8 | nan
+16 1 | -148.2 | 0.16/0.29 | 0.3/0.2 | 0.7/0.6 | nan
+17 1 |  178.7 | 0.17/0.35 | 0.2/0.5 | 0.8/2.7 | 0.051
+18 0 |  136.2 | 0.17/0.29 | 0.3/1.2 | 1.8/6.5 | 0.046
+19 0 |  137.1 | 0.16/0.29 | 0.2/2.8 | 1.1/7.9 | 0.073
+train approach  n=  4573 mean|da| robot0 joints 0.104  grip0 0.044  robot1 0.049  mean|v0| 0.079
+train grasping  n=  4423 mean|da| robot0 joints 0.075  grip0 0.052  robot1 0.055  mean|v0| 0.045
+train lifting   n=  5035 mean|da| robot0 joints 0.080  grip0 0.034  robot1 0.051  mean|v0| 0.059
+train holding   n= 35969 mean|da| robot0 joints 0.041  grip0 0.017  robot1 0.029  mean|v0| 0.022
+target approach  n=  2267 mean|da| robot0 joints 0.115  grip0 0.044  robot1 0.064  mean|v0| 0.069
+target grasping  n=  1782 mean|da| robot0 joints 0.088  grip0 0.066  robot1 0.054  mean|v0| 0.049
+target lifting   n=  1823 mean|da| robot0 joints 0.122  grip0 0.040  robot1 0.053  mean|v0| 0.085
+target holding   n=  4128 mean|da| robot0 joints 0.054  grip0 0.025  robot1 0.032  mean|v0| 0.034
+
+```

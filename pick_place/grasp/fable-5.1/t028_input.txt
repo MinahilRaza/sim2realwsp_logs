@@ -1,0 +1,13 @@
+OUTPUT of code run 27 of at most 150:
+```
+Jacobian fit R2 per axis: [0.9823 0.9912 0.9893]
+J^T (m per rad) rows=xyz:
+ [[-0.259 -0.188 -0.248  0.442  0.055  0.117  0.016]
+ [ 0.521 -0.017  0.528  0.14  -0.041  0.064  0.012]
+ [ 0.011 -0.528  0.04   0.377  0.002  0.11   0.007]]
+n 86
+edited hover creep (cm/s): vx median -0.15, vy 0.33, vz 0.16 ; toward-carton component median -0.14 (10/90 [-0.85  0.36])
+original hover motion (cm/s): vz median 0.35, toward-carton median -0.02
+fraction of episodes with edited creep toward carton > 0.3 cm/s: 0.13953488372093023  downward > 0.3 cm/s: 0.011627906976744186
+
+```

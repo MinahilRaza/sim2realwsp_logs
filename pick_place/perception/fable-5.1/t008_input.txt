@@ -1,0 +1,11 @@
+OUTPUT of code run 7 of at most 150:
+```
+max |A0-recorded| 10.596717702456786
+bias abs only                pre-grasp mean|dA| arm 0.0295 grip 0.0230 | grasped arm 0.0200 grip 0.0185
+bias rel only                pre-grasp mean|dA| arm 0.0000 grip 0.0000 | grasped arm 0.0000 grip 0.0000
+bias both                    pre-grasp mean|dA| arm 0.2014 grip 0.1184 | grasped arm 0.1390 grip 0.1007
+noise 3mm only               pre-grasp mean|dA| arm 0.0391 grip 0.0328 | grasped arm 0.0272 grip 0.0238
+bias both + noise            pre-grasp mean|dA| arm 0.2040 grip 0.1212 | grasped arm 0.1413 grip 0.1025
+typical |A0| pre-grasp arm 2.0836505359819926 grip 0.9879290506055834
+
+```

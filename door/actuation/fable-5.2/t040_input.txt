@@ -1,0 +1,16 @@
+OUTPUT of code run 39 of at most 150:
+```
+s_out = 1.53900, g_wrist = 0.64977 ; edited tensors: ['W0', 'W2', 'b0', 'b2']
+W0: shape (256, 64), entries changed 512, max |change| 0.1232
+b0: shape (256,), entries changed 256, max |change| 0.0153
+W1: shape (256, 256), entries changed 0, max |change| 0.0000
+b1: shape (256,), entries changed 0, max |change| 0.0000
+W2: shape (8, 256), entries changed 1024, max |change| 0.0601
+b2: shape (8,), entries changed 4, max |change| 0.0504
+W2 row scale check (rows 0..7): [1.539, 1.539, 1.539, 1.539, 1.0, 1.0, 1.0, 1.0]
+W0 column scale check (vel cols 35..41): [1.0, 1.0, 1.0, 1.0, 0.6498, 1.0, 0.6498]
+saved policy vs candidate F2 on target turn states: max |diff| 1.78e-15
+stall states: ratio edited/original pre-clip per row (should be 1.539 on rows 0-3, ~1 on rows 4-7): [1.54  1.538 1.539 1.538 0.994 1.002 1.001 0.996]
+copied to /work/best_1: ['b0.npy', 'W0.npy', 'b2.npy', 'W2.npy']
+
+```

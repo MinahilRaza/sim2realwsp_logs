@@ -1,0 +1,15 @@
+OUTPUT of code run 46 of at most 150:
+```
+J shape (3, 7) Jp shape (7, 3)
+descent lateral vel proxy mean (x,y,z): [ 8.990e-03  7.000e-05 -1.315e-02]  |vy| mean 0.00722
+d(vx,vy) per +1cm on g2c_y (8):       [0.00185 0.02404]
+d(vx,vy) per +1cm on cube_y (1):      [0.00083 0.00389]
+d(vx,vy) per +1cm on cube_y+g2c_y:    [0.0027  0.02711]   (cube moved +y)
+d(vx,vy) per +1cm on eef_y (46):      [ 0.00031 -0.00958]
+d(vx,vy) per +1cm eef_y, -1cm g2c_y:  [-0.00141 -0.03706]  (gripper moved +y, joints fixed)
+d(vx,vy) per +1cm on g2c_x (7):       [0.00035 0.00015]
+d(vx,vy) per +1cm on cube_x (0):      [ 0.00091 -0.00061]
+d(vx,vy) per +1cm on cube_x+g2c_x:    [ 0.00099 -0.00044]
+d(vx,vy) arm moved +1cm y (joints+eef+g2c): [-0.00041 -0.04245]
+
+```

@@ -1,0 +1,12 @@
+OUTPUT of code run 32 of at most 150:
+```
+W0 max abs change 0.2949243307113647
+b0 max abs change 0.11360761418957394
+W1 max abs change 0.0
+b1 max abs change 0.0
+W2 max abs change 0.12267027050256729
+b2 max abs change 0.18339574337005615
+edited tensors: ['W0', 'W2', 'b0', 'b2']
+saved
+
+```

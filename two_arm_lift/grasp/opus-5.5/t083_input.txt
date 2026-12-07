@@ -1,0 +1,54 @@
+OUTPUT of code run 81 of at most 150:
+```
+def sim_gripper(W, O, r, alpha, use_model_obs=True):
+    """semi-closed loop: robot0 finger obs replaced by ramp model driven by network a7 (contact ignored); returns sim gap [E,T], a7 [E,T]"""
+    E,T,_=O.shape; c=np.full(E,-1.0); s=O[:,0,65].copy(); gaps=np.zeros((E,T)); a7s=np.zeros((E,T)); vprev=np.zeros(E)
+    for t in range(T):
+        o=O[:,t].copy()
+        if use_model_obs:
+            o[:,65]=s; o[:,66]=-s; o[:,67]=vprev; o[:,68]=-vprev
+        a7=pre_out(W,o[:,None,:])[:,0,7]; a7s[:,t]=a7
+        c=np.clip(c+r*np.sign(a7),-1,1); tgt=0.02*(1-c); s_new=s+alpha*(tgt-s); vprev=(s_new-s)/0.05; s=s_new; gaps[:,t]=2*s
+    return gaps,a7s
+
+-----
+def t_closed_sim(W, O, r, a):
+    gs=sim_gripper(W,O,r,a)[0]; return first_below(gs,0.03,5)
+
+-----
+def proxies(W, r, a, O=obs_tr):
+    gs=sim_gripper(W,O,r,a)[0]; el=early_late(gs,O,tm_tr,ezmin_tr); cl=gap_at(gs,ls_tr)
+    return el, cl
+
+-----
+def yaw_of(q):  # q = (x,y,z,w)
+    x,y,z,w=q[...,0],q[...,1],q[...,2],q[...,3]; return np.degrees(np.arctan2(2*(w*z+x*y),1-2*(y*y+z*z)))
+
+-----
+def lead_eval(Wd, d, idx, r, alpha):
+    out=[]
+    for e in idx:
+        o=d['obs'][e]; tc=close_onset(W,o)
+        if tc<0: continue
+        ct=window_loop(Wd,o,r,alpha,max(tc-12,1))
+        if ct<0: continue
+        disp=np.linalg.norm(o[ct,54:57]-o[tc,54:57]); d0c=np.linalg.norm(o[ct,13:16]); d0tc=np.linalg.norm(o[tc,13:16])
+        out.append((ct-tc, disp, d0c-d0tc))
+    return np.array(out)
+
+-----
+def offset(W, o): return pre_out(W,o)[...,7]-pre_out(W_orig,o)[...,7]
+
+-----
+def two_term(a, unit, b):
+    W={k:v.copy() for k,v in W_orig.items()}
+    if a>0:
+        Wa,_=gated_edit2([202,31],[1,1],amp=a); W['W2'][7]+=Wa['W2'][7]-W_orig['W2'][7]; W['b2'][7]+=Wa['b2'][7]-W_orig['b2'][7]
+    if b>0:
+        z=H[:,unit]; m_a=np.median(z[appr2_all]); m_c=np.median(z[hold_all]); k=b/(m_a-m_c)
+        W['W2'][7,unit]+=k; W['b2'][7]+=-k*m_c
+    return W
+
+-----
+
+```

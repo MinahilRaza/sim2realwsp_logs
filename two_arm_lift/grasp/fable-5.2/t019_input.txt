@@ -1,0 +1,29 @@
+OUTPUT of code run 18 of at most 150:
+```
+mean lift0 base 9.11 all units doubled -5.8
+sum of single-unit effects -14.94
+top units (most negative effect on lift0):
+52 effect -1.48 W0[qvel0] [-0.1  0.3] W0[qpos0] [ 0.04 -0.02] mean h0 0.27 mean contrib 0.95
+22 effect -1.39 W0[qvel0] [-0.21  0.08] W0[qpos0] [0.09 0.02] mean h0 0.3 mean contrib 0.67
+114 effect -0.95 W0[qvel0] [-0.15  0.19] W0[qpos0] [0.01 0.01] mean h0 -0.18 mean contrib 0.8
+26 effect -0.82 W0[qvel0] [ 0.14 -0.14] W0[qpos0] [-0.03  0.11] mean h0 0.3 mean contrib -0.67
+210 effect -0.82 W0[qvel0] [ 0.04 -0.19] W0[qpos0] [-0.06  0.1 ] mean h0 0.03 mean contrib -0.53
+18 effect -0.81 W0[qvel0] [ 0.17 -0.22] W0[qpos0] [0.   0.01] mean h0 -0.33 mean contrib -0.9
+180 effect -0.7 W0[qvel0] [ 0.12 -0.16] W0[qpos0] [ 0.09 -0.04] mean h0 -0.23 mean contrib -0.67
+162 effect -0.66 W0[qvel0] [ 0.08 -0.19] W0[qpos0] [-0.02 -0.02] mean h0 0.28 mean contrib -0.62
+37 effect -0.66 W0[qvel0] [-0.03 -0.4 ] W0[qpos0] [-0.12  0.  ] mean h0 -0.45 mean contrib -0.87
+11 effect -0.58 W0[qvel0] [0.01 0.15] W0[qpos0] [ 0.12 -0.04] mean h0 -0.02 mean contrib 0.34
+69 effect -0.54 W0[qvel0] [0.24 0.03] W0[qpos0] [ 0.03 -0.03] mean h0 0.12 mean contrib -0.47
+132 effect -0.53 W0[qvel0] [ 0.02 -0.11] W0[qpos0] [ 0.   -0.05] mean h0 0.08 mean contrib -0.31
+167 effect -0.52 W0[qvel0] [-0.21 -0.04] W0[qpos0] [-0.01  0.04] mean h0 -0.45 mean contrib 0.4
+187 effect -0.48 W0[qvel0] [ 0.17 -0.  ] W0[qpos0] [-0.05  0.05] mean h0 -0.13 mean contrib -0.4
+40 effect -0.45 W0[qvel0] [-0.07  0.08] W0[qpos0] [ 0.2  -0.08] mean h0 -0.04 mean contrib 0.35
+top positive:
+19 0.34
+206 0.37
+235 0.37
+68 0.38
+117 0.72
+cumulative effect of top 5/10/20/50 units: [ -5.46  -8.87 -13.39 -20.52] total -14.94
+
+```

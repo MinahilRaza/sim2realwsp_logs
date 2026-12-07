@@ -1,0 +1,42 @@
+OUTPUT of code run 2 of at most 150:
+```
+train
+0 d=0.254 handle=0.000 hinge=0.000
+20 d=0.113 handle=-0.003 hinge=-0.000
+50 d=0.029 handle=0.035 hinge=0.000
+100 d=0.017 handle=0.607 hinge=0.014
+150 d=0.025 handle=1.297 hinge=0.120
+200 d=0.030 handle=1.439 hinge=0.324
+300 d=0.030 handle=1.434 hinge=0.357
+499 d=0.031 handle=1.429 hinge=0.358
+target
+0 d=0.254 handle=0.000 hinge=0.000
+20 d=0.111 handle=-0.001 hinge=0.000
+50 d=0.025 handle=0.031 hinge=0.000
+100 d=0.031 handle=0.603 hinge=0.015
+150 d=0.044 handle=0.971 hinge=0.033
+200 d=0.057 handle=0.734 hinge=0.054
+300 d=0.041 handle=0.397 hinge=0.057
+499 d=0.047 handle=0.517 hinge=0.060
+4 handle_pos[1] tr 1.628 tg -0.125
+6 hinge_qpos[0] tr 1.618 tg -0.133
+21 joint_pos_cos[0] tr -1.727 tg 0.018
+1 door_pos[1] tr 1.612 tg -0.065
+13 handle_qpos[0] tr 1.101 tg -0.016
+26 joint_pos_cos[5] tr 0.598 tg -0.502
+10 handle_to_eef_pos[0] tr 0.527 tg -0.530
+14 joint_pos[0] tr 1.204 tg 0.156
+53 eef_quat[1] tr 1.090 tg 0.050
+3 handle_pos[0] tr 1.064 tg 0.036
+50 eef_pos[1] tr 0.946 tg -0.051
+28 joint_pos_sin[0] tr 1.163 tg 0.168
+12 handle_to_eef_pos[2] tr 0.378 tg 1.248
+56 eef_quat_site[0] tr -0.869 tg -0.003
+5 handle_pos[2] tr -0.934 tg -0.075
+t=0 diffs max abs [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
+ 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
+ 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+actions mean tr [ 0.262  0.142  0.45   0.809 -0.217  0.302  0.004  0.257]
+actions mean tg [ 0.067  0.132 -0.003  0.315 -0.017  0.105  0.002  0.092]
+
+```

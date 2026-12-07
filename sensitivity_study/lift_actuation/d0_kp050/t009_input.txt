@@ -1,0 +1,13 @@
+OUTPUT of code run 8 of at most 150:
+```
+R_acc 2.137 Q_v -0.728
+edit vs input-map action diff 2.466300862147275e-08
+orig on real target median crossing relz 0.0235  (10-90%: 0.0119..0.0319)
+orig on converted train median crossing relz 0.0119  (10-90%: -0.0005..0.0235)
+orig on real train median crossing relz 0.0121  (10-90%: -0.0009..0.0252)
+calibrated v+acc converted train crossing median 0.0121 | real target descents crossing median 0.0255
+calibrated v only converted train crossing median 0.0094 | real target descents crossing median 0.0211
+b7 -0.1 converted train crossing median 0.0077 | real target descents crossing median 0.0191
+cal + b7 -.1 converted train crossing median 0.0080 | real target descents crossing median 0.0206
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of code run 37 of at most 150:
+```
+target turning, hand on lever (rad<13.5cm), n 3669
+fing [0.000,0.015) n  358  dhq -0.0171  drad -0.344 mm  dax -0.841 mm | Frad    1.9 Ftang    3.7 Fax   -4.0 | hq mean 0.43
+fing [0.015,0.020) n 1207  dhq 0.0015  drad +0.251 mm  dax -0.060 mm | Frad    3.8 Ftang   -3.2 Fax    0.1 | hq mean 0.50
+fing [0.020,0.025) n  788  dhq 0.0093  drad +0.500 mm  dax +0.179 mm | Frad    1.0 Ftang   -8.7 Fax    6.0 | hq mean 0.40
+fing [0.025,0.030) n  743  dhq 0.0067  drad +0.234 mm  dax +0.175 mm | Frad  -12.7 Ftang   -0.3 Fax    5.8 | hq mean 0.21
+fing [0.030,0.035) n  440  dhq 0.0062  drad -0.911 mm  dax +0.442 mm | Frad  -14.3 Ftang   -2.2 Fax    4.3 | hq mean 0.17
+fing [0.035,0.045) n  133  dhq 0.0052  drad -1.413 mm  dax +0.444 mm | Frad  -17.9 Ftang    1.5 Fax    6.6 | hq mean 0.20
+
+```

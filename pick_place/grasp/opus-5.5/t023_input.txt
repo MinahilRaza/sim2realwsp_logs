@@ -1,0 +1,25 @@
+OUTPUT of code run 22 of at most 150:
+```
+126
+back             2      3
+e            49.00  51.00
+v_now        -0.00  -0.00
+v_prev       -0.08  -0.08
+dy0          11.76  16.91
+dy_qvelSwap   8.97   7.98
+dy_wSwap     14.60  18.18
+dz0           4.90   5.53
+dz_qvelSwap  -3.56  -4.81
+dz_wSwap      6.28   6.16
+back             2      3
+e            49.57  48.46
+v_now        -0.00  -0.00
+v_prev       -0.08  -0.08
+dy0           5.76   4.86
+dy_qvelSwap   2.11   4.00
+dy_wSwap      7.67   8.28
+dz0           0.61   2.25
+dz_qvelSwap -15.07 -14.78
+dz_wSwap      4.54   5.82
+
+```

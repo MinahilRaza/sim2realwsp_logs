@@ -1,0 +1,9 @@
+OUTPUT of code run 103 of at most 150:
+```
+NORM keys ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+m_ matches obs_mean: True
+WV reproduced: max diff 0.0
+WG2 reproduced: max diff 0.0
+functions referencing overwritten globals: {'fold_into_W0': ['s_'], 'build_gate': ['s_'], 'build_gate_band': ['s_']}
+
+```

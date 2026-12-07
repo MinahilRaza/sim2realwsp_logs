@@ -1,0 +1,49 @@
+OUTPUT of code run 82 of at most 150:
+```
+<class 'dict'> ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+
+== target == per episode: success | relay-on states Q (longest run) | Q3 (longest run) | first step relay on | mean|da| arm joints Q, Q3 vs original
+  ep  0 succ 1 | Q   0 (run   0) | Q3   0 (run   0) | first  -1 | 0.065 0.066
+  ep  1 succ 0 | Q   0 (run   0) | Q3   0 (run   0) | first  -1 | 0.095 0.097
+  ep  2 succ 1 | Q   0 (run   0) | Q3   0 (run   0) | first  -1 | 0.051 0.052
+  ep  3 succ 1 | Q   0 (run   0) | Q3   0 (run   0) | first  -1 | 0.067 0.070
+  ep  4 succ 1 | Q   0 (run   0) | Q3   0 (run   0) | first  -1 | 0.050 0.051
+  ep  5 succ 0 | Q 455 (run 455) | Q3 455 (run 455) | first  45 | 0.797 0.797
+  ep  6 succ 1 | Q  18 (run  18) | Q3  13 (run  10) | first  42 | 0.107 0.100
+  ep  7 succ 1 | Q  10 (run   9) | Q3   1 (run   1) | first  36 | 0.081 0.066
+  ep  8 succ 1 | Q   0 (run   0) | Q3   0 (run   0) | first  -1 | 0.078 0.079
+  ep  9 succ 1 | Q  10 (run  10) | Q3   1 (run   1) | first 344 | 0.056 0.046
+  ep 10 succ 1 | Q   0 (run   0) | Q3   0 (run   0) | first  -1 | 0.075 0.077
+  ep 11 succ 1 | Q   0 (run   0) | Q3   0 (run   0) | first  -1 | 0.051 0.051
+  ep 12 succ 1 | Q   0 (run   0) | Q3   0 (run   0) | first  -1 | 0.055 0.055
+  ep 13 succ 1 | Q   0 (run   0) | Q3   0 (run   0) | first  -1 | 0.058 0.059
+  ep 14 succ 0 | Q  51 (run  51) | Q3  51 (run  51) | first  52 | 0.111 0.113
+  ep 15 succ 1 | Q   0 (run   0) | Q3   0 (run   0) | first  -1 | 0.063 0.064
+  ep 16 succ 1 | Q  18 (run  10) | Q3   9 (run   8) | first  38 | 0.109 0.094
+  ep 17 succ 1 | Q   0 (run   0) | Q3   0 (run   0) | first  -1 | 0.061 0.062
+  ep 18 succ 1 | Q   2 (run   1) | Q3   0 (run   0) | first  42 | 0.083 0.080
+  ep 19 succ 1 | Q   2 (run   1) | Q3   0 (run   0) | first  50 | 0.065 0.064
+  successes: episodes with any relay-on state: Q 6 of 17, Q3 4 of 17 ; total relay-on states Q 60, Q3 24 ; longest run Q 18, Q3 10
+  successes: mean |da| (7 arm joints) vs original: Q 0.0690  Q3 0.0668 ; relay-off states only: Q 0.0631  Q3 0.0644
+
+== train == per episode: success | relay-on states Q (longest run) | Q3 (longest run) | first step relay on | mean|da| arm joints Q, Q3 vs original
+  ep  7 succ 1 | Q   4 (run   4) | Q3   2 (run   1) | first  33 | 0.031 0.028
+  ep  9 succ 0 | Q   3 (run   3) | Q3   0 (run   0) | first 113 | 0.014 0.014
+  ep 11 succ 0 | Q  20 (run  18) | Q3  20 (run  18) | first  54 | 0.059 0.062
+  ep 24 succ 1 | Q   2 (run   2) | Q3   1 (run   1) | first  39 | 0.039 0.038
+  ep 47 succ 1 | Q   3 (run   2) | Q3   1 (run   1) | first  39 | 0.032 0.030
+  ep 49 succ 0 | Q   2 (run   2) | Q3   1 (run   1) | first  36 | 0.008 0.010
+  ep 53 succ 1 | Q  13 (run  12) | Q3  12 (run  12) | first  43 | 0.053 0.050
+  ep 56 succ 0 | Q   4 (run   4) | Q3   0 (run   0) | first  59 | 0.013 0.010
+  ep 57 succ 1 | Q   1 (run   1) | Q3   1 (run   1) | first  37 | 0.029 0.030
+  ep 63 succ 1 | Q   1 (run   1) | Q3   1 (run   1) | first  40 | 0.035 0.036
+  ep 64 succ 1 | Q   2 (run   2) | Q3   1 (run   1) | first  40 | 0.029 0.029
+  ep 66 succ 1 | Q   1 (run   1) | Q3   1 (run   1) | first  39 | 0.035 0.036
+  ep 69 succ 1 | Q   1 (run   1) | Q3   0 (run   0) | first  40 | 0.036 0.035
+  ep 74 succ 1 | Q   1 (run   1) | Q3   0 (run   0) | first  37 | 0.033 0.032
+  ep 78 succ 0 | Q   3 (run   3) | Q3   2 (run   2) | first  39 | 0.009 0.012
+  ep 98 succ 1 | Q   3 (run   3) | Q3   2 (run   2) | first  34 | 0.046 0.045
+  successes: episodes with any relay-on state: Q 11 of 94, Q3 9 of 94 ; total relay-on states Q 32, Q3 22 ; longest run Q 12, Q3 12
+  successes: mean |da| (7 arm joints) vs original: Q 0.0330  Q3 0.0337 ; relay-off states only: Q 0.0325  Q3 0.0333
+
+```

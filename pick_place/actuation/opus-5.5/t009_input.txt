@@ -1,0 +1,12 @@
+OUTPUT of code run 8 of at most 150:
+```
+max |policy - recorded| train 2.9795257372455808e-08
+max |policy - recorded| target 2.9798177036965967e-08
+pre-clip |out| quantiles per dim (50,75,90)
+ [[1.16 0.21 1.4  0.2  1.76 0.85 3.51 1.4 ]
+ [1.61 1.28 1.86 1.02 2.67 1.18 4.86 1.73]
+ [1.84 2.27 2.13 3.58 3.14 3.26 6.66 2.32]]
+frac saturated (|out|>1) [0.61 0.29 0.66 0.25 0.77 0.3  0.91 0.74]
+NORM keys ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+
+```

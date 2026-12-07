@@ -1,0 +1,14 @@
+OUTPUT of code run 38 of at most 150:
+```
+orig                     TARGET {'arrived': 20, 'med_step': 89.5, 'open_med': 65.92439452596636, 'open_lt60': 9, 'minopen10_lt55': 12, 'lat_med': 3.1058857440948486}
+                         TRAIN  {'arrived': 20, 'med_step': 65.0, 'open_med': 71.15354297837253, 'open_lt60': 3, 'minopen10_lt55': 2, 'lat_med': 1.878428339958191}
+A: vel x1.4              TARGET {'arrived': 20, 'med_step': 94.0, 'open_med': 76.89319908947044, 'open_lt60': 7, 'minopen10_lt55': 9, 'lat_med': 1.9637105464935303}
+                         TRAIN  {'arrived': 19, 'med_step': 68.0, 'open_med': 73.19096101316882, 'open_lt60': 3, 'minopen10_lt55': 3, 'lat_med': 2.9500885009765625}
+A2: vel x1.4, acc x1.6   TARGET {'arrived': 20, 'med_step': 95.5, 'open_med': 72.95304953413014, 'open_lt60': 8, 'minopen10_lt55': 9, 'lat_med': 1.764817476272583}
+                         TRAIN  {'arrived': 18, 'med_step': 65.5, 'open_med': 72.77501817182137, 'open_lt60': 2, 'minopen10_lt55': 1, 'lat_med': 3.1245360374450684}
+B: joint out x2          TARGET {'arrived': 20, 'med_step': 90.5, 'open_med': 51.44596865291984, 'open_lt60': 12, 'minopen10_lt55': 12, 'lat_med': 3.002590775489807}
+                         TRAIN  {'arrived': 20, 'med_step': 63.0, 'open_med': 67.7318937818112, 'open_lt60': 2, 'minopen10_lt55': 1, 'lat_med': 1.9494807124137878}
+C: A + B                 TARGET {'arrived': 20, 'med_step': 95.5, 'open_med': 73.42147550454803, 'open_lt60': 6, 'minopen10_lt55': 8, 'lat_med': 2.0058233737945557}
+                         TRAIN  {'arrived': 18, 'med_step': 65.5, 'open_med': 73.31805673161337, 'open_lt60': 4, 'minopen10_lt55': 0, 'lat_med': 3.012603521347046}
+
+```

@@ -1,0 +1,20 @@
+OUTPUT of code run 104 of at most 150:
+```
+WG2 r0: built vs ideal corr 0.979 mean|diff| 0.0098
+WG3 r0: built vs ideal corr 0.979 mean|diff| 0.0098
+WG2 r1: built vs ideal corr 0.996 mean|diff| 0.0021
+WG3 r1: built vs ideal corr 0.996 mean|diff| 0.0021
+  t<80 WG2 vs WV+ideal: rms 0.0842 p99 0.269 j2 bias -0.001/-0.002
+  t<80 WG3 vs WV+ideal: rms 0.0784 p99 0.244 j2 bias 0.012/-0.001
+  t>=100 WG2 vs WV+ideal: rms 0.0591 p99 0.191 j2 bias 0.004/-0.004
+  t>=100 WG3 vs WV+ideal: rms 0.0645 p99 0.213 j2 bias -0.002/-0.005
+TRAIN r0: WG2 built gate on in grasped states 0.0194, mean G in grasped 0.0193
+TRAIN r1: WG2 built gate on in grasped states 0.0000, mean G in grasped 0.0006
+TARGET r0: WG2 built gate on in grasped states 0.0000, mean G in grasped 0.0000
+TARGET r1: WG2 built gate on in grasped states 0.0000, mean G in grasped 0.0005
+TG WG3                    | r0 P(wedge) 0.188 wall<2.5 0.49 zone 0.82 @t23 | r1 P(wedge) 0.096 wall<2.5 0.06 zone 0.72 @t26 | P(no wedge both) 0.734
+TG WG3                    | r0 cross  -3.0 ok(>-2.5) 0.30 grasp-pose reached 0.65 at t~24 t60 [-4.3 -3.7  4. ] | r1 cross  -3.0 ok(>-2.5) 0.37 grasp-pose reached 0.62 at t~27 t60 [-2.5 -5.4  2.8] 
+TR WG3                    | r0 P(wedge) 0.091 wall<2.5 0.02 zone 0.83 @t30 | r1 P(wedge) 0.075 wall<2.5 0.00 zone 0.69 @t29 | P(no wedge both) 0.840
+TR WG3                    | r0 cross   0.2 ok(>-2.5) 0.94 grasp-pose reached 0.73 at t~34 t60 [-3.4 -3.1  5.2] | r1 cross  -1.1 ok(>-2.5) 0.83 grasp-pose reached 0.58 at t~30 t60 [-1.6 -4.4  3.4] 
+
+```

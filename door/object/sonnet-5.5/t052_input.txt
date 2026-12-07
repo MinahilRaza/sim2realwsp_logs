@@ -1,0 +1,35 @@
+OUTPUT of code run 32 of at most 150:
+```
+    dim                  name   dmean       z  TRmean
+0    60       gripper_qpos[0] -0.0139 -1.3436  0.0355
+1     2           door_pos[2] -0.0000 -1.2609  1.1000
+2    12  handle_to_eef_pos[2]  0.0223  1.2177  0.0075
+3    36          joint_vel[1] -0.0687 -1.1932  0.0926
+4    35          joint_vel[0] -0.0491 -1.0424  0.0686
+5    40          joint_vel[5] -0.0485 -1.0055  0.0669
+6    61       gripper_qpos[1]  0.0093  0.9213 -0.0312
+7    28      joint_pos_sin[0]  0.1425  0.7603  0.0020
+8    38          joint_vel[3] -0.0263 -0.7385  0.0315
+9    14          joint_pos[0]  0.1430  0.7347  0.0025
+10   37          joint_vel[2]  0.0370  0.7024 -0.0477
+11   33      joint_pos_sin[5] -0.2119 -0.6800  0.0880
+12   19          joint_pos[5]  0.2136  0.6619  3.0528
+13   55           eef_quat[3]  0.0539  0.6206  0.0667
+14   23      joint_pos_cos[2] -0.0332 -0.6150  0.9015
+15   58      eef_quat_site[2] -0.0171 -0.6039  0.0403
+16   51            eef_pos[2] -0.0331 -0.6034  1.0329
+17    9    door_to_eef_pos[2]  0.0331  0.6034  0.0671
+18   59      eef_quat_site[3]  0.0590  0.5884  0.1346
+19   29      joint_pos_sin[1]  0.1561  0.5548  0.2294
+20   53           eef_quat[1]  0.0527  0.5305 -0.2425
+21   15          joint_pos[1]  0.1613  0.5098  0.2370
+TR turn S pre/clip (orig): (np.float64(1.2058179100139856), np.float64(0.9999999999999987))
+none                         TG turn S pre 0.35 clip 0.32 | TR reach mean|da| 0.000
+grip(60-63)                  TG turn S pre 0.81 clip 0.70 | TR reach mean|da| 0.276
+grip+h2e+d2e                 TG turn S pre 1.14 clip 0.97 | TR reach mean|da| 0.360
+grip+h2e+d2e+jvel            TG turn S pre 1.26 clip 1.02 | TR reach mean|da| 0.259
+grip+h2e+d2e+jvel+jacc       TG turn S pre 1.41 clip 1.04 | TR reach mean|da| 0.275
+jvel+jacc                    TG turn S pre 0.48 clip 0.36 | TR reach mean|da| 0.281
+grip+jvel+jacc               TG turn S pre 1.00 clip 0.73 | TR reach mean|da| 0.245
+
+```

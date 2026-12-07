@@ -1,0 +1,39 @@
+OUTPUT of code run 10 of at most 150:
+```
+matched episodes, approach phase: mean over episodes of (true handle - eef) [x y z]
+  steps  0- 1: train [-0.0284 -0.2437  0.0634]  target TRUE-train [0. 0. 0.]  target OBSERVED-train [ 0.0099 -0.0008 -0.0001]
+  steps 20-30: train [-0.0099 -0.0883  0.0006]  target TRUE-train [-0.0036  0.0036 -0.0035]  target OBSERVED-train [ 0.0063  0.0038 -0.0039]
+  steps 40-50: train [ 0.0225 -0.0252  0.0098]  target TRUE-train [-0.0052 -0.0104 -0.004 ]  target OBSERVED-train [ 0.0048 -0.0105 -0.004 ]
+  steps 55-65: train [ 0.0006 -0.0164  0.0093]  target TRUE-train [ 0.0036 -0.0135 -0.0031]  target OBSERVED-train [ 0.0134 -0.0136 -0.0027]
+  steps 65-75: train [-0.01   -0.0142  0.0084]  target TRUE-train [ 0.0055 -0.0145 -0.0029]  target OBSERVED-train [ 0.0155 -0.0145 -0.0028]
+  steps 75-85: train [-0.0099 -0.0134  0.0064]  target TRUE-train [ 0.0051 -0.014  -0.0024]  target OBSERVED-train [ 0.0149 -0.0145 -0.0024]
+
+per-episode (TRUE handle - eef) target minus train, steps 70-80, with target outcome:
+  ep  0 succ_tg 1 succ_tr 1  d = [ 0.0309 -0.0389 -0.0018]   yaw 1.484
+  ep  1 succ_tg 1 succ_tr 1  d = [-0.0044 -0.0003 -0.0002]   yaw 1.564
+  ep  2 succ_tg 1 succ_tr 1  d = [-0.0161  0.0059 -0.0051]   yaw 1.348
+  ep  3 succ_tg 1 succ_tr 1  d = [ 0.0386 -0.0269  0.0048]   yaw 1.498
+  ep  4 succ_tg 1 succ_tr 1  d = [-0.0034  0.0008 -0.001 ]   yaw 1.378
+  ep  5 succ_tg 0 succ_tr 1  d = [ 0.0187 -0.0362 -0.0092]   yaw 1.326
+  ep  6 succ_tg 1 succ_tr 1  d = [-0.0125  0.0011  0.0007]   yaw 1.402
+  ep  7 succ_tg 0 succ_tr 1  d = [ 0.0219 -0.0387 -0.0069]   yaw 1.450
+  ep  8 succ_tg 1 succ_tr 1  d = [ 0.0252 -0.0374 -0.002 ]   yaw 1.435
+  ep  9 succ_tg 0 succ_tr 0  d = [-0.0073 -0.0038 -0.0007]   yaw 1.344
+  ep 10 succ_tg 1 succ_tr 1  d = [-0.0104 -0.0013 -0.0019]   yaw 1.491
+  ep 11 succ_tg 0 succ_tr 0  d = [-0.0036 -0.0234 -0.0235]   yaw 1.354
+  ep 12 succ_tg 0 succ_tr 1  d = [ 0.022  -0.0124 -0.0006]   yaw 1.377
+  ep 13 succ_tg 1 succ_tr 1  d = [-0.005   0.0015 -0.0015]   yaw 1.351
+  ep 14 succ_tg 1 succ_tr 1  d = [-0.0027  0.0004 -0.0007]   yaw 1.329
+  ep 15 succ_tg 1 succ_tr 1  d = [-0.0099 -0.0003 -0.0024]   yaw 1.383
+  ep 16 succ_tg 1 succ_tr 1  d = [ 0.0266 -0.0417  0.0051]   yaw 1.504
+  ep 17 succ_tg 1 succ_tr 1  d = [-0.0097  0.0033  0.0021]   yaw 1.409
+  ep 18 succ_tg 1 succ_tr 1  d = [-0.0103 -0.0006  0.    ]   yaw 1.459
+  ep 19 succ_tg 0 succ_tr 1  d = [ 0.0266 -0.0389 -0.0064]   yaw 1.483
+
+eef_pos: rms deviation from 5-step moving average  train 0.000166  target 0.000170
+   steps 0-60 only: train 0.000393  target 0.000392
+
+joint_pos: rms deviation from 5-step moving average  train 0.000245  target 0.000240
+   steps 0-60 only: train 0.000559  target 0.000517
+
+```

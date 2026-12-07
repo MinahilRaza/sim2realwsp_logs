@@ -1,0 +1,25 @@
+OUTPUT of code run 36 of at most 150:
+```
+states used for V2: xy 353  z 734
+NEAR APPROACH by yaw tercile
+  yaw [-0.130,-0.045) V1 cos2/sin2 + L4     : s*  -42.5 res  6.2 d_normal  -0.9 d_up  -0.3 a7 diff -0.11 (abs 0.11)
+  yaw [-0.130,-0.045) V2 rest/turned + L4   : s*  -46.6 res  4.8 d_normal  -0.2 d_up  -0.2 a7 diff -0.00 (abs 0.05)
+  yaw [-0.130,-0.045) V1 + fixed yaw (w=0)  : s*  -37.1 res  8.4 d_normal  -0.9 d_up   0.9 a7 diff -0.19 (abs 0.20)
+  yaw [-0.045,+0.045) V1 cos2/sin2 + L4     : s*  -45.0 res  5.7 d_normal  -0.8 d_up  -0.3 a7 diff -0.07 (abs 0.08)
+  yaw [-0.045,+0.045) V2 rest/turned + L4   : s*  -46.8 res  4.3 d_normal   0.1 d_up  -0.3 a7 diff -0.00 (abs 0.04)
+  yaw [-0.045,+0.045) V1 + fixed yaw (w=0)  : s*  -44.0 res  6.1 d_normal  -0.9 d_up  -0.3 a7 diff -0.08 (abs 0.08)
+  yaw [+0.045,+0.130) V1 cos2/sin2 + L4     : s*  -47.4 res  5.1 d_normal   0.4 d_up   0.2 a7 diff -0.05 (abs 0.06)
+  yaw [+0.045,+0.130) V2 rest/turned + L4   : s*  -47.2 res  4.5 d_normal   1.0 d_up  -0.1 a7 diff -0.01 (abs 0.05)
+  yaw [+0.045,+0.130) V1 + fixed yaw (w=0)  : s*  -55.9 res  6.6 d_normal   0.4 d_up   0.3 a7 diff -0.00 (abs 0.05)
+OTHER PHASES
+  turn (0.1<q<1.4,h<0.05)    V1 cos2/sin2 + L4     : s*  -40.8 res  7.3 d_normal  -2.0 d_up  -0.6 a7 diff +0.25 (abs 0.25)
+  turn (0.1<q<1.4,h<0.05)    V2 rest/turned + L4   : s*  -35.4 res 11.9 d_normal   0.7 d_up   0.9 a7 diff +0.40 (abs 0.40)
+  turn (0.1<q<1.4,h<0.05)    V1 + fixed yaw (w=0)  : s*  -41.0 res  7.6 d_normal  -2.5 d_up  -0.6 a7 diff +0.20 (abs 0.23)
+  pull (0.05<h<0.3)          V1 cos2/sin2 + L4     : s*  -71.3 res  5.9 d_normal  -0.1 d_up  -2.4 a7 diff -0.17 (abs 0.23)
+  pull (0.05<h<0.3)          V2 rest/turned + L4   : s*  -64.0 res  6.7 d_normal   1.7 d_up  -0.8 a7 diff +0.13 (abs 0.27)
+  pull (0.05<h<0.3)          V1 + fixed yaw (w=0)  : s*  -70.3 res  6.5 d_normal   0.6 d_up  -2.3 a7 diff -0.20 (abs 0.22)
+  hold (h>0.3)               V1 cos2/sin2 + L4     : s*    nan res 12.1 d_normal  -3.8 d_up  -7.1 a7 diff -0.49 (abs 0.49)
+  hold (h>0.3)               V2 rest/turned + L4   : s*    nan res 11.0 d_normal  -4.0 d_up  -5.7 a7 diff -0.30 (abs 0.34)
+  hold (h>0.3)               V1 + fixed yaw (w=0)  : s*    nan res 12.0 d_normal  -5.0 d_up  -7.5 a7 diff -0.41 (abs 0.41)
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of code run 59 of at most 150:
+```
+arm0: intended z mean -14.8 mm/step, actual dz mean -2.28; ratio actual/intended (sum) 0.154; horizontal: intended 27.7, actual 3.46, ratio 0.125
+arm1: intended z mean -17.3 mm/step, actual dz mean -2.31; ratio actual/intended (sum) 0.134; horizontal: intended 24.8, actual 2.96, ratio 0.119
+arm0 close cmd vs rel_up (pre-grasp, horiz<4cm):  [('[-6.0,-4.0)cm', -0.77, 201), ('[-4.0,-3.0)cm', -0.57, 158), ('[-3.0,-2.0)cm', -0.43, 457), ('[-2.0,-1.0)cm', -0.16, 543), ('[-1.0,+0.0)cm', 0.35, 318), ('[+0.0,+1.0)cm', 0.65, 233), ('[+1.0,+2.0)cm', 0.76, 100)]
+arm1 close cmd vs rel_up (pre-grasp, horiz<4cm):  [('[-6.0,-4.0)cm', -0.52, 250), ('[-4.0,-3.0)cm', -0.46, 105), ('[-3.0,-2.0)cm', -0.33, 96), ('[-2.0,-1.0)cm', -0.13, 155), ('[-1.0,+0.0)cm', 0.39, 166), ('[+0.0,+1.0)cm', 0.55, 141), ('[+1.0,+2.0)cm', 0.68, 399)]
+
+```

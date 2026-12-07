@@ -1,0 +1,58 @@
+OUTPUT of code run 83 of at most 150:
+```
+def finger_tracks(D, i):
+    o = D['obs'][i]; ts = np.arange(500)
+    Rw = handle_frames(D, i); Re = quat_to_R_batch(o[:, 52:56])
+    origin = o[:, 49:52] - 0.097 * Re[:, :, 2]
+    A = np.einsum('tji,tjk->tik', Rw, Re); off = np.einsum('tji,tj->ti', Rw, origin - o[:, 3:6])
+    # finger 1 inner-face centre near the tip (z=0.097 along approach axis) and finger 2
+    f1 = off + np.einsum('tik,tk->ti', A, np.c_[np.zeros(500), o[:, 60], np.full(500, 0.097)])
+    f2 = off + np.einsum('tik,tk->ti', A, np.c_[np.zeros(500), o[:, 61], np.full(500, 0.097)])
+    xdir = A[:, :, 0]                      # finger width direction in handle frame
+    return f1, f2, xdir, A
+
+-----
+def finger_phase_stats(D, eps, tip_mm):
+    rows = []
+    for i in eps:
+        f1, f2, xdir, A_ = finger_tracks(D, i); o = D['obs'][i]; q = o[:, 13]; h_ = o[:, 6]
+        for nm_, mk in [('early turn 0.15<q<0.7', (q > 0.15) & (q < 0.7) & (h_ < 0.02)), ('late turn 0.7<q<1.13', (q >= 0.7) & (q < 1.13) & (h_ < 0.05)), ('release q>1.13,h<0.05', (q >= 1.13) & (h_ < 0.05)),
+                        ('pull 0.05<h<0.3', (h_ >= 0.05) & (h_ < 0.3)), ('hold h>0.3', h_ >= 0.3)]:
+            if mk.sum() < 2: continue
+            rows.append(dict(ep=i, phase=nm_, overlap=tip_mm - f1[mk, 0].mean() * 1e3 + 10.5, min_overlap=tip_mm - f1[mk, 0].max() * 1e3 + 10.5, f1y=f1[mk, 1].mean() * 1e3, f2y=f2[mk, 1].mean() * 1e3,
+                             f1z=f1[mk, 2].mean() * 1e3, gap=(o[mk, 60] - o[mk, 61]).mean() * 1e3))
+    return pd.DataFrame(rows)
+
+-----
+def margins(Dt, tip_mm):
+    cs_ = crossing_stats(Dt, 100, tip_mm / 1e3); hk_ = np.array([hook_x(Dt, i) for i in range(100)])
+    cs_['hook_x'] = hk_[:, 0]; cs_['hook_y'] = hk_[:, 1]
+    S2 = cs_[(cs_.succ == 1) & cs_.t.notna()].copy()
+    S2['cross_clear'] = S2.f1x - tip_mm - S2.f1_halfwidth_x; S2['overlap'] = tip_mm - S2.hook_x + 10.5
+    return S2
+
+-----
+def hook_x(D, i, qlo=0.15, qhi=0.7):
+    f1, f2, xdir, A = finger_tracks(D, i); o = D['obs'][i]
+    mk = (o[:, 13] > qlo) & (o[:, 13] < qhi) & (o[:, 6] < 0.02) & (np.arange(500) < 200)
+    return (f1[mk, 0].mean() * 1e3, f1[mk, 1].mean() * 1e3, f2[mk, 1].mean() * 1e3) if mk.sum() else (np.nan, np.nan, np.nan)
+
+-----
+def eef_local(D, i):
+    o = D['obs'][i]; Rw = handle_frames(D, i)
+    return np.einsum('tji,tj->ti', Rw, o[:, 49:52] - o[:, 3:6])
+
+-----
+def handle_frames(D, i):
+    o = D['obs'][i]
+    v = o[0, 3:6] - o[0, 0:3]; psi = np.arctan2(v[1], v[0]) - PHI0 + o[:, 6]
+    c, s = np.cos(psi), np.sin(psi); z0 = np.zeros_like(c); o1 = np.ones_like(c)
+    Rz = np.stack([c, -s, z0, s, c, z0, z0, z0, o1], -1).reshape(-1, 3, 3)
+    q = o[:, 13]; cq, sq = np.cos(q), np.sin(q)
+    Ry = np.stack([cq, z0, sq, z0, o1, z0, -sq, z0, cq], -1).reshape(-1, 3, 3)
+    return Rz @ Ry                                   # handle frame -> world, per step
+
+-----
+loc_true4 (100, 500, 3) delta4 (100, 500, 3) loc_tr (100, 500, 3)
+
+```

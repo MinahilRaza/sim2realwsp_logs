@@ -1,0 +1,25 @@
+OUTPUT of code run 2 of at most 150:
+```
+0 succ tr/tg 1 1 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+1 succ tr/tg 1 0 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+2 succ tr/tg 1 0 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+3 succ tr/tg 1 1 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+4 succ tr/tg 1 1 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+5 succ tr/tg 0 0 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+6 succ tr/tg 1 1 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+7 succ tr/tg 1 1 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+8 succ tr/tg 1 1 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+9 succ tr/tg 1 0 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+10 succ tr/tg 1 0 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+11 succ tr/tg 1 1 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+12 succ tr/tg 1 1 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+13 succ tr/tg 1 0 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+14 succ tr/tg 1 1 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+15 succ tr/tg 1 1 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+16 succ tr/tg 1 0 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+17 succ tr/tg 1 1 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+18 succ tr/tg 1 0 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+19 succ tr/tg 0 0 first obs diff step 1 first act diff 1 ['eef_pos', 'eef_quat', 'eef_quat_site', 'gripper_qpos', 'gripper_qvel', 'joint_acc', 'joint_pos', 'joint_pos_cos', 'joint_pos_sin', 'joint_vel', 'milk_to_eef_pos', 'milk_to_eef_quat']
+init obs max diff 0.0
+
+```

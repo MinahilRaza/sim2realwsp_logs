@@ -1,0 +1,9 @@
+OUTPUT of code run 35 of at most 150:
+```
+a[3] total change +0.366; sum of single-unit effects +0.479; top units: [(187, np.float64(0.024)), (243, np.float64(0.02)), (232, np.float64(0.014)), (180, np.float64(0.014)), (16, np.float64(0.013)), (39, np.float64(0.012)), (200, np.float64(0.011)), (152, np.float64(0.01)), (149, np.float64(0.01)), (107, np.float64(0.01))]
+a[5] total change +0.153; sum of single-unit effects +0.154; top units: [(187, np.float64(0.013)), (160, np.float64(0.013)), (243, np.float64(0.008)), (252, np.float64(0.007)), (164, np.float64(0.007)), (8, np.float64(-0.006)), (224, np.float64(0.006)), (207, np.float64(-0.006)), (212, np.float64(0.005)), (79, np.float64(0.005))]
+a[1] total change -0.093; sum of single-unit effects -0.087; top units: [(16, np.float64(-0.015)), (160, np.float64(0.013)), (91, np.float64(0.011)), (118, np.float64(-0.009)), (58, np.float64(-0.009)), (243, np.float64(0.008)), (201, np.float64(-0.008)), (149, np.float64(-0.007)), (166, np.float64(-0.007)), (212, np.float64(0.007))]
+a[7] total change +0.223; sum of single-unit effects +0.238; top units: [(243, np.float64(0.011)), (100, np.float64(0.011)), (39, np.float64(0.008)), (227, np.float64(0.008)), (159, np.float64(0.008)), (205, np.float64(0.007)), (164, np.float64(0.007)), (171, np.float64(0.007)), (235, np.float64(0.007)), (34, np.float64(0.007))]
+a[3]: units needed for 50%/80% of positive sum: 28 65  positive sum 0.547
+
+```

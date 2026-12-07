@@ -1,0 +1,6 @@
+OUTPUT of code run 8 of at most 150:
+```
+0 [ 1.5709  0.0001 -0.56    0.912   0.2035] err mm median/max 0.04 0.46
+1 [-1.5707 -0.      0.56    0.9119  0.2034] err mm median/max 0.03 0.37
+
+```

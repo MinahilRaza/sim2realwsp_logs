@@ -1,0 +1,21 @@
+[The harness was restarted: the Python kernel is new and its variables are lost; files in /work are kept.]
+
+OUTPUT of code run 2 of at most 150:
+```
+['pot_pos', 'pot_quat', 'handle0_xpos', 'handle1_xpos', 'gripper0_to_handle0', 'gripper1_to_handle1', 'robot0_joint_pos', 'robot0_joint_pos_cos', 'robot0_joint_pos_sin', 'robot0_joint_vel', 'robot0_joint_acc', 'robot0_eef_pos', 'robot0_eef_quat', 'robot0_eef_quat_site', 'robot0_gripper_qpos', 'robot0_gripper_qvel', 'robot1_joint_pos', 'robot1_joint_pos_cos', 'robot1_joint_pos_sin', 'robot1_joint_vel', 'robot1_joint_acc', 'robot1_eef_pos', 'robot1_eef_quat', 'robot1_eef_quat_site', 'robot1_gripper_qpos', 'robot1_gripper_qvel']
+seed 0 max |obs0 diff| 0.028 act0 diff 0.2592417
+seed 1 max |obs0 diff| 0.028000005 act0 diff 0.34339356
+seed 2 max |obs0 diff| 0.028000005 act0 diff 0.25046328
+seed 3 max |obs0 diff| 0.028000005 act0 diff 0.25357813
+seed 4 max |obs0 diff| 0.028 act0 diff 0.39282805
+0 pot_pos:0.0140 robot0_joint_pos:0.0000 robot0_joint_vel:0.0000 robot0_eef_pos:0.0000 robot0_gripper_qpos:0.0000 robot1_joint_pos:0.0000 robot1_joint_vel:0.0000 robot1_eef_pos:0.0000
+1 pot_pos:0.0141 robot0_joint_pos:0.0004 robot0_joint_vel:0.0148 robot0_eef_pos:0.0001 robot0_gripper_qpos:0.0011 robot1_joint_pos:0.0006 robot1_joint_vel:0.0211 robot1_eef_pos:0.0002
+2 pot_pos:0.0141 robot0_joint_pos:0.0019 robot0_joint_vel:0.0517 robot0_eef_pos:0.0008 robot0_gripper_qpos:0.0024 robot1_joint_pos:0.0013 robot1_joint_vel:0.0336 robot1_eef_pos:0.0006
+3 pot_pos:0.0140 robot0_joint_pos:0.0041 robot0_joint_vel:0.0472 robot0_eef_pos:0.0017 robot0_gripper_qpos:0.0033 robot1_joint_pos:0.0029 robot1_joint_vel:0.0427 robot1_eef_pos:0.0012
+5 pot_pos:0.0140 robot0_joint_pos:0.0072 robot0_joint_vel:0.0369 robot0_eef_pos:0.0038 robot0_gripper_qpos:0.0043 robot1_joint_pos:0.0063 robot1_joint_vel:0.0425 robot1_eef_pos:0.0026
+8 pot_pos:0.0140 robot0_joint_pos:0.0088 robot0_joint_vel:0.0844 robot0_eef_pos:0.0043 robot0_gripper_qpos:0.0019 robot1_joint_pos:0.0097 robot1_joint_vel:0.0619 robot1_eef_pos:0.0042
+12 pot_pos:0.0140 robot0_joint_pos:0.0163 robot0_joint_vel:0.0636 robot0_eef_pos:0.0066 robot0_gripper_qpos:0.0009 robot1_joint_pos:0.0165 robot1_joint_vel:0.0612 robot1_eef_pos:0.0067
+20 pot_pos:0.0142 robot0_joint_pos:0.0431 robot0_joint_vel:0.1205 robot0_eef_pos:0.0164 robot0_gripper_qpos:0.0024 robot1_joint_pos:0.0383 robot1_joint_vel:0.1050 robot1_eef_pos:0.0142
+30 pot_pos:0.0142 robot0_joint_pos:0.0944 robot0_joint_vel:0.1395 robot0_eef_pos:0.0358 robot0_gripper_qpos:0.0073 robot1_joint_pos:0.0796 robot1_joint_vel:0.1427 robot1_eef_pos:0.0277
+
+```

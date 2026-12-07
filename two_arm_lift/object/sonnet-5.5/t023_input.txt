@@ -1,0 +1,14 @@
+OUTPUT of code run 22 of at most 150:
+```
+r 0 chosen speed 0.2 res v 0.00863
+r 1 chosen speed 0.2 res v 0.00559
+train t 5 eef err mm r0 median 0.68 max 1.46  r1 median 0.77 max 1.28
+train t 10 eef err mm r0 median 2.19 max 6.48  r1 median 1.23 max 2.18
+train t 15 eef err mm r0 median 3.56 max 7.53  r1 median 1.05 max 3.47
+train t 20 eef err mm r0 median 4.93 max 12.11  r1 median 1.76 max 6.18
+target t 5 eef err mm r0 median 0.81 max 4.3  r1 median 0.74 max 1.91
+target t 10 eef err mm r0 median 2.86 max 24.11  r1 median 1.51 max 11.09
+target t 15 eef err mm r0 median 5.51 max 56.97  r1 median 1.69 max 30.78
+target t 20 eef err mm r0 median 23.05 max 87.97  r1 median 8.26 max 62.31
+
+```

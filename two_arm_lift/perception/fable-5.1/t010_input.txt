@@ -1,0 +1,43 @@
+OUTPUT of code run 9 of at most 150:
+```
+                     n      t     bar  bar_sd  across  across_sd       z    z_sd
+env    rob grasp15                                                              
+target 0   False     5   43.0  0.0063  0.0217 -0.0148     0.0124  0.0176  0.0090
+           True     10   38.0  0.0097  0.0292  0.0067     0.0238 -0.0033  0.0085
+       1   False     4  111.5 -0.0384  0.0383  0.0214     0.0403  0.0102  0.0205
+           True      9   38.0 -0.0367  0.0219  0.0100     0.0243 -0.0121  0.0068
+train  0   False    10   37.0  0.0105  0.0230 -0.0049     0.0381  0.0088  0.0141
+           True     62   33.0  0.0202  0.0281  0.0019     0.0220 -0.0004  0.0080
+       1   False     9   37.0 -0.0389  0.0326  0.0087     0.0295  0.0072  0.0214
+           True     70   35.0 -0.0328  0.0244  0.0107     0.0244 -0.0064  0.0079
+        env   s  rob    t    bar  across      z  grasp15   succ
+151  target   1    1   32 -0.057   0.036 -0.016     True   True
+152  target   2    0   30  0.027  -0.047 -0.005     True   True
+153  target   3    0   37  0.001   0.022 -0.012     True   True
+154  target   3    1   39 -0.007  -0.017 -0.006     True   True
+155  target   4    0   58 -0.018   0.008 -0.003     True   True
+156  target   5    0   41 -0.026  -0.005  0.020    False  False
+157  target   5    1  142 -0.036   0.009  0.025    False  False
+158  target   6    0   49 -0.026   0.013  0.004     True   True
+159  target   6    1   38 -0.061   0.040 -0.014     True   True
+160  target   7    0  257  0.006  -0.018  0.030    False  False
+161  target   8    0   28  0.056   0.000 -0.016     True   True
+162  target   8    1   34 -0.038  -0.001  0.000     True   True
+163  target  10    0   35  0.032   0.021 -0.012     True   True
+164  target  10    1   39 -0.006  -0.004 -0.005     True   True
+165  target  11    0   33  0.026  -0.006  0.009    False  False
+166  target  11    1   27 -0.055   0.007 -0.016     True  False
+167  target  12    0   48 -0.005   0.022  0.004     True  False
+168  target  12    1   40 -0.056   0.047 -0.020     True  False
+169  target  13    0   39 -0.022   0.025 -0.008     True   True
+170  target  13    1   44  0.015  -0.025 -0.020    False   True
+171  target  28    0   43 -0.000  -0.010  0.009    False  False
+172  target  28    1   81 -0.071   0.072  0.017    False  False
+173  target  30    0   51  0.005   0.026  0.009     True  False
+174  target  33    0   90  0.026  -0.035  0.020    False  False
+175  target  33    1  145 -0.061   0.030  0.018    False  False
+176  target  36    0   26  0.047  -0.022  0.005     True  False
+177  target  37    1   39 -0.020  -0.011 -0.016     True  False
+178  target  43    1   34 -0.031  -0.007 -0.015     True  False
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of code run 12 of at most 150:
+```
+tr max |z| handle_pos [3.02 3.31 2.09] handle_to_eef [4.03 4.79 4.27] frac clipped any field 1e-05
+tr fields with clipping: ['joint_acc', 'gripper_qvel']
+tg max |z| handle_pos [3.41 3.41 1.78] handle_to_eef [3.38 4.49 4.17] frac clipped any field 0.0
+tg fields with clipping: ['joint_acc', 'gripper_qvel']
+pooled bias estimate [ 0.01    0.     -0.0002] SE [0.0001 0.0001 0.0001] n 672
+|dpre0| stats: mean 0.059 max 0.237; top units [232  73 214 110  97 224   3 169  72  24] [-0.237 -0.228 -0.214 -0.193 -0.186 -0.183 -0.18  -0.18  -0.161 -0.16 ]
+contribution via handle_pos col vs handle_to_eef col (rms): 0.031 0.063
+
+```

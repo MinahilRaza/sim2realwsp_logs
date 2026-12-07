@@ -1,0 +1,6 @@
+OUTPUT of code run 70 of at most 150:
+```
+opening train n 1114 median 0.1040 | target n 908 median 0.0411 | ratio 2.53
+closing train n 661 median 0.1022 | target n 679 median 0.0407 | ratio 2.51
+
+```

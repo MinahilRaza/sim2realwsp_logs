@@ -1,0 +1,16 @@
+OUTPUT of code run 28 of at most 150:
+```
+hover intended dpz mm [-13.2 -20.2 -23.7 -39.3 -15.3 -41.8 -50.8 -17.2 -45.6 -17.1 -40.2 -17.
+ -34.8 -17.  -12.6 -26.  -13.9]
+hover g_pre [ 0.58  0.99  1.52  1.23  1.56  1.46 -0.32  1.17 -1.33  2.06 -1.55  1.54
+ -1.93  0.76 -0.72 -0.73 -0.25]
+carton shift -0.04: both dpz med  -18.5  g  0.70 | rel-only dpz med  -18.6
+carton shift -0.03: both dpz med  -18.8  g  0.71 | rel-only dpz med  -18.9
+carton shift -0.02: both dpz med  -19.2  g  0.72 | rel-only dpz med  -19.3
+carton shift -0.01: both dpz med  -19.6  g  0.74 | rel-only dpz med  -19.7
+carton shift +0.00: both dpz med  -20.2  g  0.76 | rel-only dpz med  -20.2
+carton shift +0.01: both dpz med  -20.7  g  0.78 | rel-only dpz med  -20.6
+carton shift +0.02: both dpz med  -21.3  g  0.80 | rel-only dpz med  -21.1
+carton shift +0.03: both dpz med  -21.9  g  0.82 | rel-only dpz med  -21.6
+
+```

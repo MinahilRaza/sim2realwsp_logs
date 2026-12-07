@@ -1,0 +1,8 @@
+OUTPUT of code run 69 of at most 150:
+```
+v=0.05: gate-on net up  +8.1 (10/50/90 [ 2.2  9.2 14.6]), out +23.9, side -10.2; sat frac 0.45; W2 col max |.| 1.56, b2 shift joint1 -1.56
+v=0.08: gate-on net up  +7.4 (10/50/90 [ 2.6  7.1 12.8]), out +26.3, side  -9.1; sat frac 0.51; W2 col max |.| 2.49, b2 shift joint1 -2.49
+v=0.12: gate-on net up  +6.2 (10/50/90 [ 2.5  5.5 10.6]), out +28.2, side  -8.5; sat frac 0.52; W2 col max |.| 3.74, b2 shift joint1 -3.74
+v=0.15: gate-on net up  +5.5 (10/50/90 [2.5 4.9 9.2]), out +29.3, side  -8.3; sat frac 0.55; W2 col max |.| 4.68, b2 shift joint1 -4.68
+
+```

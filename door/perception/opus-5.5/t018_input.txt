@@ -1,0 +1,15 @@
+OUTPUT of code run 17 of at most 150:
+```
+max joint diff matched t<16: 0.0108 rad
+mean|a_orig(tg)-a(tr)| [0.031 0.    0.    0.09  0.088 0.155 0.087 0.203] 0.0817
+mean|a_A(tg)-a(tr)|    [0.027 0.    0.    0.083 0.085 0.15  0.091 0.161] 0.0746
+signed mean diff orig [ 0.003  0.     0.     0.069 -0.018 -0.008 -0.012 -0.039] 
+signed mean diff A    [-0.007  0.     0.    -0.046 -0.018 -0.001  0.047  0.097]
+a7 in [-1.0,-0.5): mean dg 0.00036  n=3704
+a7 in [-0.5,-0.1): mean dg 0.00029  n=5171
+a7 in [-0.1,0.0): mean dg 0.00026  n=1524
+a7 in [0.0,0.1): mean dg -0.00022  n=2580
+a7 in [0.1,0.5): mean dg -0.00009  n=15999
+a7 in [0.5,1.0): mean dg -0.00004  n=20922
+
+```

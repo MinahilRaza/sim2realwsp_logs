@@ -1,0 +1,29 @@
+OUTPUT of code run 35 of at most 150:
+```
+TRAIN signed gripper_to_cube offsets (m): mean / std
+      cube_x0  cube_y0  gx@0.9  gy@0.9  gx@0.87  gy@0.87  gx@0.85  gy@0.85  gx@0.83  gy@0.83  gx@close  gy@close  gz@close  eefz@close
+mean   0.0006   0.0008  0.0399  0.0082   0.0199   0.0065   0.0096   0.0058   0.0109   0.0048   -0.0027    0.0047   -0.0052      0.8259
+std    0.0167   0.0167  0.0130  0.0076   0.0128   0.0071   0.0124   0.0065   0.0288   0.0077    0.0093    0.0055    0.0102      0.0103
+corr of offset at 0.85 with cube position:
+          cube_x0  cube_y0
+gx@0.85      0.85    -0.30
+gy@0.85      0.14     0.97
+gx@close     0.78     0.01
+gy@close     0.11     0.97
+TARGET mean
+cube_x0       0.0007
+cube_y0      -0.0009
+gx@0.9        0.0401
+gy@0.9        0.0073
+gx@0.87       0.0203
+gy@0.87       0.0057
+gx@0.85       0.0100
+gy@0.85       0.0051
+gx@0.83       0.0208
+gy@0.83       0.0065
+gx@close     -0.0018
+gy@close      0.0040
+gz@close     -0.0072
+eefz@close    0.8283
+
+```

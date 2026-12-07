@@ -1,0 +1,26 @@
+OUTPUT of code run 53 of at most 150:
+```
+def still_open_motion(D):
+    Do = open_fingers(D); o = raw_out(f32(orig), Do); J = jac(D[:, 14:21])[:, :3]
+    v = np.einsum('nij,nj->ni', J, 0.008 * clipa(o[:, :7]))          # world, m/step (steady-response model)
+    o_n = raw_out(f32(orig), D); v_n = np.einsum('nij,nj->ni', J, 0.008 * clipa(o_n[:, :7]))
+    R = Rot.from_quat(D[:, 52:56]); vg = R.inv().apply(v); vg_n = R.inv().apply(v_n)
+    xp, yp, rel = pad_offset(D)
+    return v, vg, v_n, vg_n, xp, yp, rel
+
+def pad_offset(o):
+    """where the carton's vertical axis crosses the gripper z=0 plane (pad plane), in gripper-frame x,y. Uses current eef pose and milk_pos (not the lagged rel field)."""
+    R = Rot.from_quat(o[..., 52:56]); rel = R.inv().apply(o[..., 7:10] - o[..., 49:52]); u = R.inv().apply(np.array([0, 0, 1.0]) * np.ones_like(rel))
+    lam = -rel[..., 2] / u[..., 2]
+    return rel[..., 0] + lam * u[..., 0], rel[..., 1] + lam * u[..., 1], rel
+
+def descent_states(obs, act, fc):
+    X = []; idx = []
+    for e in range(obs.shape[0]):
+        r = contact_stats(obs, act, e); tc = int(r[0]) if r is not None else 500
+        for t in range(fc[e] + 2, tc - 1):
+            X.append(obs[e, t]); idx.append((e, t))
+    return np.array(X), idx
+
+
+```

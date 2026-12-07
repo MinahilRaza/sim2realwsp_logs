@@ -1,0 +1,38 @@
+OUTPUT of code run 1 of at most 150:
+```
+['env', 'seed', 'success', 'episode_return', 'obs', 'actions', 'rewards', 'is_success', 'obs_fields']
+{'env': (), 'seed': (100,), 'success': (100,), 'episode_return': (100,), 'obs': (100, 500, 60), 'actions': (100, 500, 8), 'rewards': (100, 500), 'is_success': (100, 500), 'obs_fields': (13,)}
+{'env': (), 'seed': (20,), 'success': (20,), 'episode_return': (20,), 'obs': (20, 500, 60), 'actions': (20, 500, 8), 'rewards': (20, 500), 'is_success': (20, 500), 'obs_fields': (13,)}
+{'cube_pos': slice(0, 3, None), 'cube_quat': slice(3, 7, None), 'gripper_to_cube_pos': slice(7, 10, None), 'joint_pos': slice(10, 17, None), 'joint_pos_cos': slice(17, 24, None), 'joint_pos_sin': slice(24, 31, None), 'joint_vel': slice(31, 38, None), 'joint_acc': slice(38, 45, None), 'eef_pos': slice(45, 48, None), 'eef_quat': slice(48, 52, None), 'eef_quat_site': slice(52, 56, None), 'gripper_qpos': slice(56, 58, None), 'gripper_qvel': slice(58, 60, None)}
+train success 0.91 target success 0.85
+train return 395.20237248673914 target return 356.4904668927668
+train seeds[:20] [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19]
+target seeds [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19]
+                 file  episode  seed    label  episode_return
+0  train_rollouts.npz        0     0  success          413.68
+1  train_rollouts.npz        1     1  success          414.25
+2  train_rollouts.npz        2     2  success          417.92
+3  train_rollouts.npz        3     3  success          418.18
+4  train_rollouts.npz        4     4  success          424.21
+0 train True 413.7 target True 315.8
+1 train True 414.2 target True 414.3
+2 train True 417.9 target True 417.4
+3 train True 418.2 target True 418.2
+4 train True 424.2 target True 424.2
+5 train True 413.2 target True 413.3
+6 train True 410.5 target False 208.9
+7 train True 415.6 target True 415.6
+8 train False 378.4 target True 318.6
+9 train True 417.8 target True 417.8
+10 train True 420.1 target True 420.1
+11 train True 409.7 target True 409.9
+12 train True 414.3 target True 413.9
+13 train True 415.8 target True 415.8
+14 train True 418.1 target True 418.1
+15 train True 315.1 target False 109.6
+16 train True 352.7 target False 156.6
+17 train True 411.3 target True 410.8
+18 train True 349.0 target True 197.8
+19 train True 413.9 target True 413.2
+
+```

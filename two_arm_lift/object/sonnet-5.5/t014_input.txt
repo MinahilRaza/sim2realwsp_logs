@@ -1,0 +1,25 @@
+OUTPUT of code run 13 of at most 150:
+```
+0 0 TG bottom@[150,300,499] [0.8 0.8 0.8] max 0.8 tilt end 0.1 | TR bottom [0.926 0.938 0.943] tilt end 13.2 | TG eefz end [0.984 0.976] TR [1.044 1.085]
+1 0 TG bottom@[150,300,499] [0.8 0.8 0.8] max 0.822 tilt end 0.1 | TR bottom [0.915 0.939 0.94 ] tilt end 10.3 | TG eefz end [0.971 0.961] TR [1.055 1.075]
+2 1 TG bottom@[150,300,499] [0.815 0.916 0.954] max 0.954 tilt end 11.1 | TR bottom [0.932 0.929 0.929] tilt end 13.8 | TG eefz end [1.097 1.124] TR [1.056 1.046]
+3 0 TG bottom@[150,300,499] [0.8 0.8 0.8] max 0.8 tilt end 0.1 | TR bottom [0.971 0.958 0.963] tilt end 3.7 | TG eefz end [0.953 0.979] TR [1.095 1.078]
+4 0 TG bottom@[150,300,499] [0.8   0.803 0.806] max 0.808 tilt end 3.0 | TR bottom [0.915 0.94  0.942] tilt end 10.8 | TG eefz end [0.96  0.973] TR [1.046 1.083]
+5 0 TG bottom@[150,300,499] [0.804 0.812 0.827] max 0.827 tilt end 15.4 | TR bottom [0.932 0.981 0.976] tilt end 5.9 | TG eefz end [0.94  1.029] TR [1.113 1.125]
+6 1 TG bottom@[150,300,499] [0.9  0.92 0.92] max 0.924 tilt end 9.4 | TR bottom [0.915 0.935 0.94 ] tilt end 12.4 | TG eefz end [1.041 1.085] TR [1.042 1.083]
+7 0 TG bottom@[150,300,499] [0.8 0.8 0.8] max 0.8 tilt end 0.0 | TR bottom [0.974 0.983 0.982] tilt end 2.0 | TG eefz end [0.992 0.977] TR [1.113 1.102]
+8 0 TG bottom@[150,300,499] [0.813 0.808 0.806] max 0.814 tilt end 4.4 | TR bottom [0.936 0.94  0.94 ] tilt end 25.9 | TG eefz end [0.964 0.96 ] TR [1.058 1.071]
+9 0 TG bottom@[150,300,499] [0.8 0.8 0.8] max 0.8 tilt end 0.0 | TR bottom [0.974 0.979 0.98 ] tilt end 6.9 | TG eefz end [0.966 0.979] TR [1.094 1.113]
+10 0 TG bottom@[150,300,499] [0.8 0.8 0.8] max 0.801 tilt end 0.1 | TR bottom [0.973 0.974 0.976] tilt end 8.8 | TG eefz end [0.964 0.975] TR [1.089 1.117]
+11 0 TG bottom@[150,300,499] [0.904 0.903 0.897] max 0.912 tilt end 11.4 | TR bottom [0.94  0.945 0.8  ] tilt end 0.0 | TG eefz end [1.07  1.037] TR [1.025 0.97 ]
+13 1 TG bottom@[150,300,499] [0.938 0.922 0.92 ] max 0.95 tilt end 7.1 | TR bottom [0.989 0.975 0.976] tilt end 5.6 | TG eefz end [1.078 1.071] TR [1.11  1.091]
+17 1 TG bottom@[150,300,499] [0.901 0.915 0.911] max 0.923 tilt end 5.6 | TR bottom [0.941 0.941 0.931] tilt end 8.7 | TG eefz end [1.097 1.032] TR [1.077 1.038]
+19 1 TG bottom@[150,300,499] [0.947 0.94  0.938] max 0.948 tilt end 6.7 | TR bottom [0.981 0.973 0.974] tilt end 2.5 | TG eefz end [1.101 1.1  ] TR [1.11  1.091]
+21 1 TG bottom@[150,300,499] [0.817 0.82  0.931] max 0.931 tilt end 12.5 | TR bottom [0.936 0.935 0.93 ] tilt end 12.2 | TG eefz end [1.047 1.104] TR [1.062 1.044]
+22 1 TG bottom@[150,300,499] [0.887 0.916 0.914] max 0.917 tilt end 10.8 | TR bottom [0.917 0.918 0.922] tilt end 13.3 | TG eefz end [1.031 1.087] TR [1.02  1.078]
+26 1 TG bottom@[150,300,499] [0.905 0.943 0.933] max 0.943 tilt end 5.4 | TR bottom [0.896 0.936 0.946] tilt end 10.3 | TG eefz end [1.075 1.086] TR [1.064 1.093]
+30 1 TG bottom@[150,300,499] [0.8   0.907 0.917] max 0.92 tilt end 5.6 | TR bottom [0.927 0.944 0.854] tilt end 42.8 | TG eefz end [1.056 1.074] TR [1.003 1.042]
+36 1 TG bottom@[150,300,499] [0.914 0.912 0.904] max 0.915 tilt end 7.4 | TR bottom [0.941 0.823 0.826] tilt end 24.9 | TG eefz end [1.069 1.043] TR [1.006 0.932]
+train final bottom height successes: median 0.95
+
+```

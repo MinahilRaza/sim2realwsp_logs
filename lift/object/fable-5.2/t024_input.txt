@@ -1,0 +1,48 @@
+OUTPUT of code run 23 of at most 150:
+```
+collisions on top of cube: train 10/100, target 4/20
+
+TRAIN: fit r_y = a + b*cube_y: b=0.350 a=0.0034 (resid sd 0.0027)
+TARGET: fit r_y = a + b*cube_y: b=0.352 a=0.0048
+
+train: collision rate by sideways offset r_y bin
+   r_y in [-0.020, -0.006): n=  3 collisions= 0  fails=0  median first lift 103
+   r_y in [-0.006, +0.000): n= 28 collisions= 0  fails=2  median first lift 100
+   r_y in [+0.000, +0.006): n= 41 collisions= 1  fails=5  median first lift 100
+   r_y in [+0.006, +0.010): n=  5 collisions= 0  fails=0  median first lift 98
+   r_y in [+0.010, +0.012): n=  6 collisions= 0  fails=0  median first lift 102
+   r_y in [+0.012, +0.014): n=  6 collisions= 3  fails=1  median first lift 100
+   r_y in [+0.014, +0.016): n= 10 collisions= 5  fails=1  median first lift 109
+   r_y in [+0.016, +0.030): n=  1 collisions= 1  fails=0  median first lift 99
+
+target: collision rate by sideways offset r_y bin
+   r_y in [-0.006, +0.000): n=  5 collisions= 0  fails=2  median first lift 115
+   r_y in [+0.000, +0.006): n=  7 collisions= 0  fails=0  median first lift 99
+   r_y in [+0.006, +0.010): n=  4 collisions= 0  fails=0  median first lift 96
+   r_y in [+0.014, +0.016): n=  4 collisions= 4  fails=1  median first lift 162
+
+TRAIN collisions:
+ ep  cube_y  cube_x    r_y     r_x  eef_z_at_move    top  coll  t_move  t_close  first_lift            kind
+  6  0.0232 -0.0049 0.0151  0.0047         0.8488 0.8410     1      83       89         107         success
+ 16  0.0181  0.0104 0.0141  0.0113         0.8477 0.8399     1      80       79         194         success
+ 18  0.0228 -0.0067 0.0154  0.0044         0.8492 0.8407     1      78       83         196         success
+ 35  0.0152 -0.0213 0.0121 -0.0045         0.8518 0.8433     1      77       81          99         success
+ 37  0.0177 -0.0082 0.0132  0.0018         0.8474 0.8398     1      80       86         107 lost_after_lift
+ 57  0.0163 -0.0258 0.0049 -0.0098         0.8516 0.8429     1      77       70         154 lost_after_lift
+ 67  0.0216 -0.0103 0.0155  0.0007         0.8489 0.8416     1      77       79         159         success
+ 73  0.0256 -0.0061 0.0138 -0.0004         0.8479 0.8406     1      79       78          97         success
+ 84  0.0238  0.0052 0.0158  0.0118         0.8487 0.8426     1      77       83         108 lost_after_lift
+ 88  0.0291 -0.0004 0.0182  0.0090         0.8489 0.8423     1      76       85          99         success
+
+TARGET collisions:
+ ep  cube_y  cube_x    r_y     r_x  eef_z_at_move    top  coll  t_move  t_close  first_lift         kind
+  2  0.0231 -0.0179 0.0141 -0.0015         0.8586 0.8492     1      77       77          -1 never_lifted
+  6  0.0232 -0.0049 0.0155  0.0077         0.8567 0.8483     1      80       81         148      success
+ 16  0.0181  0.0104 0.0149  0.0137         0.8557 0.8478     1      77       77         162      success
+ 18  0.0228 -0.0067 0.0158  0.0074         0.8569 0.8481     1      75       75         290      success
+
+range of r_y: train [-0.0076, 0.0182], target [-0.0050, 0.0158]; cube_y range train [-0.030, 0.029]
+train after collision: 7 success, 3 fail; first lift steps [97, 99, 99, 107, 107, 108, 154, 159, 194, 196]
+target after collision: 3 success, 1 fail; first lift steps [-1, 148, 162, 290]
+
+```

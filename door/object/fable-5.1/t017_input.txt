@@ -1,0 +1,16 @@
+OUTPUT of code run 16 of at most 150:
+```
+TRAIN mean dq | a7>0: -7e-05  a7<0: 0.00031 corr(dg, a7): -0.21 corr(dg, sign a7): -0.29
+   mean sign(a7) steps 40-150: -0.036  frac a7>0: 0.482
+TARGET mean dq | a7>0: -0.00039  a7<0: 0.00049 corr(dg, a7): -0.403 corr(dg, sign a7): -0.566
+   mean sign(a7) steps 40-150: 0.014  frac a7>0: 0.507
+a7 in [-1,-0.7): mean dq +0.00110 n=546
+a7 in [-0.7,-0.3): mean dq +0.00064 n=907
+a7 in [-0.3,0): mean dq +0.00040 n=1387
+a7 in [0,0.3): mean dq -0.00022 n=4119
+a7 in [0.3,0.7): mean dq -0.00003 n=12759
+a7 in [0.7,1.01): mean dq -0.00003 n=10916
+a[7]: target mean 0.101 train-matched mean 0.031
+[('gripper_qpos', np.float64(0.316)), ('gripper_qvel', np.float64(0.269)), ('handle_to_eef_pos', np.float64(-0.213)), ('joint_acc', np.float64(-0.132)), ('eef_pos', np.float64(-0.107)), ('door_to_eef_pos', np.float64(-0.091)), ('joint_pos_cos', np.float64(-0.057)), ('joint_vel', np.float64(-0.05))]
+
+```

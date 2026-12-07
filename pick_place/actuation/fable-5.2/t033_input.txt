@@ -1,0 +1,49 @@
+OUTPUT of code run 32 of at most 150:
+```
+gripper command (pre-clip) on recorded target states, steps 0-12. R = recorded/original, E = edited (vel/0.71). States are identical for both until the first step where the signs of any command differ.
+ ep 0 R [-1.38 -0.23 -0.25 -0.1   0.02  0.21  0.28  0.08 -0.35 -0.75 -1.27 -0.61 -0.08]
+      E [-1.38 -0.23 -0.25 -0.18 -0.2  -0.22 -0.25 -0.14 -0.4  -0.85 -1.23 -0.86 -0.71]   first differing command at step 3; first close cmd: recorded step 4, edited step -1; edited a7 at recorded trigger -0.20
+ ep 1 R [-1.48 -0.57 -0.58 -0.24  0.05  0.28  0.34 -0.02 -0.4  -0.97 -0.32  0.11  0.29]
+      E [-1.48 -0.57 -0.58 -0.28 -0.06 -0.03 -0.04 -0.11 -0.4  -0.85 -0.38 -0.35 -0.2 ]   first differing command at step 3; first close cmd: recorded step 4, edited step -1; edited a7 at recorded trigger -0.06
+ ep 2 R [-1.85  0.32  0.28 -0.34  0.03 -0.78 -0.94 -1.93 -1.29 -1.33 -0.98 -0.66 -0.37]
+      E [-1.85  0.32  0.28 -0.54 -0.04 -1.09 -1.   -2.19 -1.63 -1.98 -1.81 -1.58 -1.31]   first differing command at step 3; first close cmd: recorded step 1, edited step 1; edited a7 at recorded trigger +0.32
+ ep 3 R [-1.15 -0.02 -0.03 -0.11  0.59  0.74  0.69  0.31 -0.07 -0.68 -1.48 -0.3   0.02]
+      E [-1.15 -0.02 -0.03 -0.3   0.42  0.48  0.3   0.19 -0.07 -0.8  -1.4  -0.28 -0.18]   first differing command at step 3; first close cmd: recorded step 4, edited step 4; edited a7 at recorded trigger +0.42
+ ep 4 R [-1.25 -0.57 -0.58  0.   -0.17  0.13  0.06  0.32 -0.16 -0.95 -1.26 -0.77 -0.3 ]
+      E [-1.25 -0.57 -0.58 -0.09 -0.36 -0.27 -0.24 -0.12 -0.38 -1.11 -1.26 -1.12 -0.88]   first differing command at step 3; first close cmd: recorded step 3, edited step -1; edited a7 at recorded trigger -0.09
+ ep 5 R [-1.16 -0.12 -0.14 -0.07 -0.29 -0.02  0.24  0.39  0.61  0.49  0.06 -0.4  -0.98]
+      E [-1.16 -0.12 -0.14 -0.07 -0.62 -0.61 -0.32 -0.21 -0.05  0.19 -0.29 -0.88 -1.34]   first differing command at step 6; first close cmd: recorded step 6, edited step 9; edited a7 at recorded trigger -0.32
+ ep 6 R [-1.12 -0.27 -0.28 -0.72 -0.58 -0.04  0.11  0.13  0.48  0.19 -0.4  -1.27 -1.61]
+      E [-1.12 -0.27 -0.28 -0.98 -1.01 -0.73 -0.55 -0.55 -0.37 -0.19 -0.62 -1.37 -1.6 ]   first differing command at step 3; first close cmd: recorded step 6, edited step -1; edited a7 at recorded trigger -0.55
+ ep 7 R [-1.47  0.2   0.18  0.16 -0.56 -1.02 -1.56 -1.22 -0.91 -0.23 -0.23  0.02  0.28]
+      E [-1.47  0.2   0.18  0.03 -0.56 -1.24 -1.8  -1.83 -1.62 -1.09 -1.24 -1.01 -0.63]   first differing command at step 3; first close cmd: recorded step 1, edited step 1; edited a7 at recorded trigger +0.20
+ ep 8 R [-2.   -0.2  -0.23 -0.28  0.41  0.6   0.15  0.31 -0.02 -1.45 -2.19 -0.67 -0.1 ]
+      E [-2.   -0.2  -0.23 -0.28  0.28  0.29 -0.26  0.05 -0.25 -1.41 -2.31 -1.17 -0.87]   first differing command at step 3; first close cmd: recorded step 4, edited step 4; edited a7 at recorded trigger +0.28
+ ep 9 R [-1.31 -0.   -0.01 -0.3   0.11  0.38  0.38 -0.01 -0.37 -1.17 -0.33 -0.08  0.08]
+      E [-1.31 -0.   -0.01 -0.48 -0.2  -0.07 -0.18 -0.28 -0.42 -1.24 -0.69 -0.71 -0.67]   first differing command at step 3; first close cmd: recorded step 4, edited step -1; edited a7 at recorded trigger -0.20
+ ep10 R [-1.23  0.62  0.61 -0.27  0.97 -0.35 -0.98 -2.01 -1.39 -1.54 -1.14 -0.7  -0.58]
+      E [-1.23  0.62  0.61 -0.43  0.65 -0.49 -1.23 -2.14 -1.69 -2.03 -1.91 -1.72 -1.63]   first differing command at step 3; first close cmd: recorded step 1, edited step 1; edited a7 at recorded trigger +0.62
+ ep11 R [-1.46 -0.48 -0.49 -0.33  0.08  0.1   0.08  0.03 -0.26 -0.97 -1.68 -0.55 -0.29]
+      E [-1.46 -0.48 -0.49 -0.34 -0.2  -0.31 -0.36 -0.13 -0.25 -0.89 -1.82 -0.85 -0.73]   first differing command at step 3; first close cmd: recorded step 4, edited step -1; edited a7 at recorded trigger -0.20
+ ep12 R [-1.2   0.18  0.17 -0.39 -0.34 -1.1  -0.75 -1.46 -0.92 -0.75 -0.38 -0.13  0.19]
+      E [-1.2   0.18  0.17 -0.49 -0.59 -1.32 -1.31 -2.31 -1.78 -1.64 -1.36 -1.2  -0.52]   first differing command at step 3; first close cmd: recorded step 1, edited step 1; edited a7 at recorded trigger +0.18
+ ep13 R [-1.58 -0.58 -0.59 -0.26  0.27  0.49  0.32  0.08 -0.11 -0.94 -1.66 -0.25  0.02]
+      E [-1.58 -0.58 -0.59 -0.24  0.13  0.22 -0.02  0.17 -0.02 -0.83 -1.52 -0.22 -0.04]   first differing command at step 3; first close cmd: recorded step 4, edited step 4; edited a7 at recorded trigger +0.13
+ ep14 R [-1.49 -0.55 -0.56 -0.47 -0.02  0.17  0.11  0.17  0.22  0.12 -0.97 -2.03 -2.23]
+      E [-1.49 -0.55 -0.56 -0.49 -0.25 -0.23 -0.28 -0.38  0.15  0.07 -0.9  -1.74 -2.04]   first differing command at step 3; first close cmd: recorded step 5, edited step 8; edited a7 at recorded trigger -0.23
+ ep15 R [-1.35 -0.39 -0.42 -1.08 -0.24  0.1  -0.27 -0.34  0.09  0.24  0.27 -0.64 -0.81]
+      E [-1.35 -0.39 -0.42 -1.37 -0.79 -0.61 -0.88 -0.93 -0.46 -0.53 -0.52 -1.02 -0.97]   first differing command at step 3; first close cmd: recorded step 5, edited step 55; edited a7 at recorded trigger -0.61
+ ep16 R [-1.72 -0.25 -0.26 -0.4   0.05  0.32  0.34  0.12 -0.29 -1.46 -1.96 -0.41  0.07]
+      E [-1.72 -0.25 -0.26 -0.78 -0.42 -0.19 -0.18 -0.2  -0.46 -1.32 -1.88 -1.02 -0.63]   first differing command at step 3; first close cmd: recorded step 4, edited step 33; edited a7 at recorded trigger -0.42
+ ep17 R [-1.21 -0.61 -0.62 -0.44 -0.29  0.04  0.27  0.48  0.21 -0.14 -0.7  -1.05 -0.34]
+      E [-1.21 -0.61 -0.62 -0.46 -0.46 -0.31 -0.17  0.07  0.07 -0.07 -0.66 -1.03 -0.35]   first differing command at step 3; first close cmd: recorded step 5, edited step 7; edited a7 at recorded trigger -0.31
+ ep18 R [-1.37 -0.33 -0.34 -0.31  0.06  0.44  0.49  0.06 -0.26 -0.89 -1.36 -0.38 -0.1 ]
+      E [-1.37 -0.33 -0.34 -0.39 -0.12  0.08  0.07  0.02 -0.07 -0.88 -1.42 -0.37 -0.24]   first differing command at step 3; first close cmd: recorded step 4, edited step 5; edited a7 at recorded trigger -0.12
+ ep19 R [-1.35 -0.27 -0.3  -0.55 -0.12  0.26 -0.05  0.07  0.61  0.65  0.62 -0.29 -1.04]
+      E [-1.35 -0.27 -0.3  -0.92 -0.6  -0.23 -0.55 -0.45  0.13  0.05  0.36 -0.52 -1.01]   first differing command at step 3; first close cmd: recorded step 5, edited step 8; edited a7 at recorded trigger -0.23
+
+edited command is "open" at the step of the recorded first close command in 13/20 episodes
+first close command step: recorded median 4.0  edited (on recorded states) median 2.5
+training: first close command step median 6.0  share of episodes with a close command in steps 1-12: 0.65 | target recorded: 1.0 | target edited (recorded states): 0.6
+
+```

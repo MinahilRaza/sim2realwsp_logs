@@ -1,0 +1,13 @@
+OUTPUT of code run 39 of at most 150:
+```
+n start-bin 20055 n target-side 37058
+unit 99 sep -0.996 start+ | start p1 -0.880 p99 0.993 | target p1 -0.997 p99 0.857
+unit 248 sep -0.997 start- | start p1 -0.999 p99 0.979 | target p1 -0.623 p99 0.997
+unit 49 sep -0.997 start+ | start p1 -0.962 p99 0.998 | target p1 -0.999 p99 0.562
+unit 98 sep -0.997 start+ | start p1 -0.961 p99 0.998 | target p1 -0.977 p99 0.869
+unit 188 sep -0.998 start+ | start p1 -0.976 p99 1.000 | target p1 -1.000 p99 -0.662
+unit 127 sep -0.998 start+ | start p1 -0.950 p99 0.996 | target p1 -0.961 p99 0.976
+unit 58 sep -0.999 start+ | start p1 -0.980 p99 0.998 | target p1 -0.997 p99 0.654
+unit 223 sep -0.999 start+ | start p1 -0.961 p99 0.998 | target p1 -0.998 p99 0.929
+
+```

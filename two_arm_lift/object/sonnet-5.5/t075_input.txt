@@ -1,0 +1,8 @@
+OUTPUT of code run 74 of at most 150:
+```
+approach t10-40 pre-grasp  r0 n=250: mean d trans [ 0.0008 -0.0155 -0.0052] |d trans| 0.0228 |d rot| 0.0552 | base |trans| 0.0399 |rot| 0.1065 | mean|da| 0.355
+approach t10-40 pre-grasp  r1 n=250: mean d trans [-0.012   0.0095 -0.003 ] |d trans| 0.0207 |d rot| 0.1153 | base |trans| 0.0332 |rot| 0.0875 | mean|da| 0.523
+held                       r0 n=871: mean d trans [-0.0025 -0.0078  0.0046] |d trans| 0.0176 |d rot| 0.0409 | base |trans| 0.0418 |rot| 0.0827 | mean|da| 0.399
+held                       r1 n=871: mean d trans [-0.0013 -0.0025  0.0091] |d trans| 0.0159 |d rot| 0.0748 | base |trans| 0.0306 |rot| 0.0906 | mean|da| 0.421
+
+```

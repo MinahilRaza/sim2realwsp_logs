@@ -1,0 +1,30 @@
+OUTPUT of code run 11 of at most 150:
+```
+pre-activation shift from bias: |dpre| mean 0.0588  max 0.2375 ; from handle_pos-x column: mean 0.0250 ; from handle_to_eef-x column: mean 0.0496
+share of sum |dpre| in top 10/20/50/100 units: [0.128, 0.223, 0.448, 0.712]
+top 12 units [232  73 214 110  97 224   3 169  72  24 220  80] [ 0.237  0.228  0.214  0.193 -0.186 -0.183  0.18  -0.18   0.161  0.16   0.156 -0.152]
+
+correction strength sweep  b0 <- b0 - s*dpre : rms error vs intended action (joints 1-7, gripper) | max abs diff vs original-on-bias-removed-obs
+  s=0.00  [0.0544 0.0461 0.0193 0.1892 0.0502 0.0406 0.0754 0.1573]  total 0.0974 | 4.42e-01
+  s=0.25  [0.0433 0.0416 0.0154 0.1479 0.0395 0.0321 0.0591 0.1222]  total 0.0764 | 3.33e-01
+  s=0.50  [0.033  0.0381 0.0118 0.1081 0.0292 0.0241 0.0437 0.0889]  total 0.0566 | 2.22e-01
+  s=0.75  [0.0248 0.0358 0.0091 0.0739 0.0204 0.0176 0.0308 0.0606]  total 0.0400 | 1.10e-01
+  s=1.00  [0.0215 0.0352 0.0081 0.0587 0.0167 0.015  0.0254 0.0473]  total 0.0328 | 2.28e-06
+  s=1.25  [0.0254 0.0363 0.0093 0.0765 0.0214 0.0181 0.0319 0.0602]  total 0.0408 | 1.09e-01
+  s=1.50  [0.0342 0.0392 0.012  0.1131 0.0312 0.0249 0.0458 0.0882]  total 0.0582 | 2.14e-01
+  s=2.00  [0.0565 0.0488 0.0191 0.2008 0.0556 0.0419 0.0806 0.1555]  total 0.1011 | 4.14e-01
+
+single-column corrections (s=1):
+  handle_pos x only (obs 3)      total rms vs intended 0.0782
+  handle_to_eef x only (obs 10)  total rms vs intended 0.0415
+
+correct only the k most-shifted first-layer units:
+  k=  5 total rms vs intended 0.0915
+  k= 10 total rms vs intended 0.0793
+  k= 20 total rms vs intended 0.0670
+  k= 50 total rms vs intended 0.0472
+  k=100 total rms vs intended 0.0356
+  k=150 total rms vs intended 0.0335
+  k=256 total rms vs intended 0.0328
+
+```

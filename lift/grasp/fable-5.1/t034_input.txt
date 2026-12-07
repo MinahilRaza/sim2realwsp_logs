@@ -1,0 +1,23 @@
+OUTPUT of code run 33 of at most 150:
+```
+frozen/hover states: eef command (mm/4steps) x,y,z and grip, original vs edited; cube offset direction given
+tr ep84 hover    offset(cube-eef) [ 24.  -3. -44.] | orig cmd [-3.6  4.6 -0.5] grip -0.32 | edit cmd [ 3.7 -8.6 -6.1] grip -0.41
+tr ep57 closed   offset(cube-eef) [-10. -13. -51.] | orig cmd [-3.4  4.5 -0.6] grip +1.00 | edit cmd [-10.2  15.    4.5] grip +0.25
+tr ep65          offset(cube-eef) [ -9. -14. -50.] | orig cmd [-3.4  4.5 -0.6] grip +1.00 | edit cmd [-8.6 14.   4.5] grip +0.26
+tr ep89          offset(cube-eef) [-36.  -6. -38.] | orig cmd [-3.1  4.2 -0.5] grip +1.00 | edit cmd [-13.8  14.6   6.8] grip +0.43
+tr ep22          offset(cube-eef) [-21.  -5. -37.] | orig cmd [-3.8  4.6 -0.7] grip +0.52 | edit cmd [-8.6 10.5  1.5] grip +0.22
+tr ep86          offset(cube-eef) [-32.  -6. -49.] | orig cmd [ 4.7  1.7 -5.6] grip -0.24 | edit cmd [ 4.6  9.1 -6.7] grip +0.09
+tg ep15          offset(cube-eef) [ -9.  -7. -51.] | orig cmd [-3.5  4.5 -0.4] grip +0.54 | edit cmd [-12.9   6.1   5.3] grip -0.67
+tg ep16          offset(cube-eef) [ 10.  10. -13.] | orig cmd [-2.8  4.2 -3. ] grip +0.77 | edit cmd [-1.8  1.3 -0.6] grip +0.55
+tg ep18          offset(cube-eef) [  1.  11. -25.] | orig cmd [-7.8  5.6 -5.3] grip +0.34 | edit cmd [-7.6  2.2 -6.1] grip +0.38
+tg ep6           offset(cube-eef) [ -3.  11. -12.] | orig cmd [-9.7  6.5 -8.3] grip +0.52 | edit cmd [-9.6  6.7 -7.9] grip +0.48
+TRAIN approach(open,d>0.03)        n=  7862 frac(max|da|>0.2)=0.067; among those, median |quat xy|=0.665; frac with |quat xy|<0.1 and changed=0.000
+TRAIN closing(open,d<0.02)         n=   509 frac(max|da|>0.2)=0.000; among those, median |quat xy|=nan; frac with |quat xy|<0.1 and changed=0.000
+TRAIN hold(lifted)                 n= 37207 frac(max|da|>0.2)=0.043; among those, median |quat xy|=0.129; frac with |quat xy|<0.1 and changed=0.015
+TRAIN closed on table d>0.025      n=  1806 frac(max|da|>0.2)=0.626; among those, median |quat xy|=0.707; frac with |quat xy|<0.1 and changed=0.000
+TRAIN all                          n= 50000 frac(max|da|>0.2)=0.077; among those, median |quat xy|=0.274; frac with |quat xy|<0.1 and changed=0.011
+TARGET all                         n= 10000 frac(max|da|>0.2)=0.133; among those, median |quat xy|=0.196; frac with |quat xy|<0.1 and changed=0.022
+TARGET hold                        n=  6200 frac(max|da|>0.2)=0.044; among those, median |quat xy|=0.082; frac with |quat xy|<0.1 and changed=0.035
+TARGET cube on table               n=  2729 frac(max|da|>0.2)=0.143; among those, median |quat xy|=0.560; frac with |quat xy|<0.1 and changed=0.000
+
+```

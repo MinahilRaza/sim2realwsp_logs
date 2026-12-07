@@ -1,0 +1,13 @@
+OUTPUT of code run 50 of at most 150:
+```
+vel1.0 acc1.7    TG arr 20 med  89.0 open 45.6 lt55 11 min10<50 12 lat 2.94 | TR arr 20 med  61.5 open 71.5 lt55 1 lat 1.89
+vel1.4 acc1.0    TG arr 20 med  94.0 open 76.9 lt55 7 min10<50  8 lat 1.96 | TR arr 19 med  68.0 open 73.2 lt55 3 lat 2.95
+vel1.4 acc1.7    TG arr 20 med  95.5 open 73.0 lt55 7 min10<50  8 lat 1.77 | TR arr 18 med  65.0 open 76.1 lt55 1 lat 2.81
+vel1.7 acc1.0    TG arr 20 med  96.0 open 80.0 lt55 3 min10<50  5 lat 2.33 | TR arr 11 med  70.0 open 65.2 lt55 1 lat 3.15
+vel1.7 acc1.7    TG arr 20 med  95.0 open 79.0 lt55 6 min10<50  7 lat 2.46 | TR arr 13 med  71.0 open 70.0 lt55 1 lat 3.84
+vel1.9 acc1.0    TG arr 20 med  98.0 open 80.0 lt55 4 min10<50  4 lat 3.11 | TR arr  8 med  75.5 open 72.7 lt55 1 lat 3.37
+vel1.9 acc1.7    TG arr 20 med  98.0 open 80.0 lt55 4 min10<50  5 lat 3.06 | TR arr  9 med  69.0 open 73.7 lt55 1 lat 3.31
+vel2.2 acc1.7    TG arr 18 med 104.0 open 62.8 lt55 6 min10<50 10 lat 3.82 | TR arr  6 med  72.0 open 75.1 lt55 0 lat 3.94
+vel1.9 acc2.2    TG arr 20 med  98.5 open 77.8 lt55 4 min10<50  5 lat 3.02 | TR arr  9 med  70.0 open 75.6 lt55 1 lat 3.47
+
+```

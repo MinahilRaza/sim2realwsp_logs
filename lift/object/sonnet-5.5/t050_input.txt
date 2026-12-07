@@ -1,0 +1,12 @@
+OUTPUT of code run 49 of at most 150:
+```
+train n 8279
+  mean dA_i/dgy (per m): [ 19.05   0.16  65.71  -0.37 -19.9    8.63   9.29  13.89]
+  mean realised-y contrib per joint (1/step): [ 0.0346 -0.      0.086  -0.      0.0088  0.001   0.    ]  total 0.1305
+  mean commanded-y contrib (J*0.05, no lag) total (1/step): 2.5155
+target n 1623
+  mean dA_i/dgy (per m): [ 18.82   0.09  65.26  -0.43 -20.64   8.35   8.4   13.68]
+  mean realised-y contrib per joint (1/step): [ 0.034  -0.      0.0849 -0.      0.0091  0.001   0.    ]  total 0.1289
+  mean commanded-y contrib (J*0.05, no lag) total (1/step): 2.4829
+
+```

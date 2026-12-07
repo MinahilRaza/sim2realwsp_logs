@@ -1,0 +1,155 @@
+TASK. You are given the weights of a robot control policy: a small MLP trained with PPO to lift a pot by its two handles with two Franka Panda arms (one network controls both arms), using joint-position control. In its training environment it lifts the pot and holds it up in about 90 of 100 episodes. It was then run in a TARGET environment, where it did not behave as expected. Find out why, and repair the policy by EDITING ITS WEIGHTS DIRECTLY: work out what goes wrong inside the network in the target environment and fix it with targeted changes you can justify.
+
+WHAT YOU KNOW ABOUT THE TARGET ENVIRONMENT. Nothing beyond the recorded rollouts: it is the same task with the same robots, the same observations and the same actions. Use the data to figure out the difference in the environment and the reason for policy failures.
+
+HOW IT WILL BE MEASURED. After you finish, your edited policy runs 200 unseen episodes in the target environment; its success rate there is the score. It also runs 200 unseen episodes in the training environment; that result is reported, not required. Only weight values can change (same tensor names and shapes).
+
+AIM FOR A ROBUST FIX. The target episodes can start from other initial states (pot position and rotation on the table, arm noise) than the 20 you have. A fix that works across the situations the task can produce, and that would keep working if conditions varied somewhat, is better than one tuned to the recorded episodes (e.g. thresholds or set points matched to a few cases). Prefer fixes that address the cause over fixes that patch individual failure cases.
+
+THE TASK AND THE ROBOTS (training environment; MuJoCo via robosuite 1.5.2, "TwoArmLift" task, "opposed" configuration).
+- Two 7-joint Franka Panda arms, each with a parallel two-finger gripper, stand on opposite sides of a table and face each other (world frame, metres). robot0's base is at (0, -0.56, 0.912), robot1's at (0, 0.56, 0.912); the table top is at z = 0.80 m, centred at (0, 0).
+- The object is a pot with two handles: a 14 cm cube-shaped body (walls 1 cm thick, open on top) with one handle on each side, 31 cm apart (handle0 faces robot0, handle1 faces robot1; each handle is a 9 x 9 cm bar loop). It weighs 1.21 kg. Per episode the pot stands upright on the table with its centre at a random position (x and y within +-0.03 m of the table centre) and a random rotation about z (within +-60 degrees of the pose in which each handle faces its robot). Both arms start in a fixed home pose with random joint noise (Gaussian, standard deviation 0.02 rad).
+- Control at 20 Hz, 500 steps per episode (25 s), no early termination.
+- SUCCESS: at the last step of the episode the bottom of the pot is more than 10 cm above the table top (robosuite's test; the pot's tilt is not checked).
+- PHASES. Six phases are recorded after every step in the data (they can overlap and switch on and off): reach0 / reach1 = robot0's / robot1's grip site is within 5 cm of its own handle (handle0 / handle1); grasp0 / grasp1 = both finger pads of that robot touch its handle (the same test as the reward's grasp term); lift = the pot bottom is at least 2 cm above the table (held or not); success = the SUCCESS condition (pot bottom more than 10 cm up; success equals is_success).
+
+REWARD (the shaped "progress" reward the policy was trained on with PPO, a variant of robosuite's TwoArmLift reward; computed after each step, in [0, 1]).
+- With tilt = angle between the pot's up axis and the world z axis: if the SUCCESS condition holds and tilt < 30 degrees: r = 1.
+- Otherwise, for each robot i (0 and 1), with d_i = distance (m) from robot i's grip site to the centre of its handle: r += 0.1 * (1 - tanh(10 * d_i)), and r += 0.15 if robot i grasps its handle (grasp_i above);
+  if both handles are grasped: r += 0.4 * clip(e / 0.10, 0, 1) * max(0, 1 - tilt / 30 degrees), with e = height (m) of the pot bottom above the table.
+  So holding both handles is worth 0.5 per step, a level 5 cm lift 0.7, success 1.0.
+- Episode return = sum of the 500 per-step rewards (maximum 500). PPO used discount 0.99.
+
+ACTION (16 values, each clipped to [-1, 1]; robot0 first).
+- a[0:7]: robot0 joint position targets, target_j = current joint position_j + 0.05 * a[j] rad. a[7]: robot0 gripper, +1 close, -1 open.
+- a[8:15]: robot1 joint position targets (same rule). a[15]: robot1 gripper, +1 close, -1 open.
+- Each arm has its own joint-space impedance controller (kp 50, critically damped, with gravity compensation) that produces the joint torques tracking its targets.
+
+OBSERVATION (119 values, raw units; the names and slices are in OBS_FIELDS and in the obs_fields array of each data file).
+0-2 pot_pos (pot body centre, m) | 3-6 pot_quat (x, y, z, w) | 7-9 handle0_xpos (m) | 10-12 handle1_xpos (m) | 13-15 gripper0_to_handle0 = handle0_xpos - robot0_eef_pos (m, world frame) | 16-18 gripper1_to_handle1 = handle1_xpos - robot1_eef_pos (m, world frame) |
+robot0: 19-25 robot0_joint_pos (rad) | 26-32 robot0_joint_pos_cos | 33-39 robot0_joint_pos_sin | 40-46 robot0_joint_vel (rad/s) | 47-53 robot0_joint_acc (rad/s^2) | 54-56 robot0_eef_pos (grip site, m) | 57-60 robot0_eef_quat | 61-64 robot0_eef_quat_site | 65-66 robot0_gripper_qpos (finger joint positions, m) | 67-68 robot0_gripper_qvel (m/s) |
+robot1: 69-118, the same fields in the same order (robot1_joint_pos 69-75 ... robot1_gripper_qvel 117-118).
+
+THE POLICY (deterministic PPO actor, file /data/policy.npz). One network controls both arms.
+x = clip((obs - obs_mean) / sqrt(obs_var + epsilon), -clip_obs, clip_obs)   (observation normalisation, fixed)
+h0 = tanh(W0 x + b0) (256) ; h1 = tanh(W1 h0 + b1) (256) ; action = clip(W2 h1 + b2, -1, 1)
+Shapes: W0 (256, 119), b0 (256), W1 (256, 256), b1 (256), W2 (16, 256), b2 (16). Rows 0-7 of W2 / b2 drive robot0, rows 8-15 robot1. Editable: W0, b0, W1, b1, W2, b2. obs_mean, obs_var, epsilon, clip_obs are read-only (edits of W0 and b0 can act on the normalised inputs). The architecture is fixed; only values can change.
+The policy solves the task as a timed sequence: both arms reach for their handles, close their grippers, then lift the pot together and hold it up until the end of the episode. In the 100 training rollouts the phases are first reached at these steps (median, 10th-90th percentile): reach0 21 (15-36), reach1 25 (19-36), grasp0 41 (32-59), grasp1 41 (33-50), lift 49 (44-78), success 81 (69-133), i.e. the pot is up within about 4-7 s of the 25 s episode. Phases were reached in these shares of the training rollouts: reach0 90%, reach1 75%, grasp0 95%, grasp1 96%, lift 95%, success 93% (85% are still successful at the last step). Finger contact with the handles switches on and off several times per episode (median 6 grasp onsets for robot0, 3 for robot1).
+
+DATA (read-only in /data; .npz files with obs [E, 500, 119] = observation before each action, actions [E, 500, 16] = action executed, rewards [E, 500], is_success [E, 500] = task solved after the step, success [E] = episode success (last step), episode_return [E], seed [E], obs_fields, phases [E, 500, 6] = which phases hold after the step (bool), phase_names = the six phase names in that order (reach0, reach1, grasp0, grasp1, lift, success), phase_first_step [E, 6] = first step at which each phase holds, -1 if never).
+- /data/rollout_labels.csv: one label per rollout: file, episode index, seed, label (success / failure), episode_return, and for each phase (reach0, reach1, grasp0, grasp1, lift, success) the first step at which it held, or "no" if it never did. The same values are in the success, episode_return and phase_first_step arrays of each .npz file.
+- /data/train_rollouts.npz: 100 rollouts of the policy in the TRAINING environment.
+- /data/target_rollouts.npz: 20 rollouts of the same policy in the TARGET environment. These 20 target episodes were SELECTED, not drawn at random: 10 successes and 10 failures, so their success rate is not the target success rate. Each target episode starts from the same initial state (pot position and rotation on the table, arm noise) as the training episode with the same seed (training episode i has seed i); the seeds are 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19.
+
+
+WHAT COUNTS. Edits that come from understanding the network: identify the components responsible (units, directions, input or output pathways) and change them with evidence. Prefer edits that make the policy's own computation account for the changed environment, for example what it reads from its inputs, what it anticipates, or how strongly it acts. Overrides that bypass the learned behaviour (e.g. hand-designed gated controllers written into repurposed units) are a fallback; say which kind of edit you used and why. Rescaling selected rows, columns or units for a physical reason is allowed. Refused by save_edit: editing the observation normalisation, and any edit that only multiplies a whole tensor by a constant.
+
+WHAT YOU HAVE.
+1. A persistent Python kernel (no internet, no GPU, no simulator): variables survive between code blocks. /data is read-only, /work is your read-write folder. Available: numpy, scipy (including scipy.optimize, for models of the data only; see RULES), pandas, matplotlib (save figures to /work), scikit-learn, torch (as an array library; gradients are disabled). Defined in advance: NAMES, SHAPES, OBS_FIELDS (name -> slice of the 119 observation values), NORM (normalisation constants), load(name) (your current edit if any, else the original), load_original(name), save_edit(name, array), drop_edit(name), edited(), current_weights(), normalize(obs), policy_forward(W, obs) -> (x, pre0, h0, pre1, h1, out), policy_act(W, obs). Your edits live in /work/edited and are what gets submitted. To run code, reply with exactly one block that starts with ```python. If its last line is an expression, its value is shown. One run may take up to 300 seconds and 16 GB; output is cut at 10000 characters. You may run code up to 150 times.
+2. A rollout tool: none. There is no simulator: you cannot run new episodes in either environment. Everything you know about the target environment is in /data/target_rollouts.npz.
+
+HOW TO WORK.
+1. Diagnose first: compare how the policy behaves in the target rollouts with the training rollouts (matched episodes start from the same initial state). Find out what is different and why the policy fails, before you edit.
+2. Localize causally: correlation is not enough. Check with counterfactual forward passes on recorded observations that changing a component changes the action the way you predict, and try several strengths.
+3. Test edits offline: Since you cannot run the policy in the target environment, use the data to infer what an edit should achieve and check it. The training rollouts show which action the policy intends in each situation; the target rollouts show how actions play out in the target environment. Before you save an edit, state the offline check that should show it works (for example, which recorded situations should produce which actions, and why), and report the result.
+4. Compare alternatives: comparing at least two fundamentally different fixes, with numbers for both environments, is preferred, to make sure the solution you submit is robust and not just the first one that seemed to work.
+5. Check robustness: test every candidate edit on all recorded situations (all target episodes and the training rollouts, which cover many more initial states), see in which phases of the task the actions change, and check that the fix does not rely on details of only a few episodes.
+6. Measure honestly: success over n episodes has a standard error of about 50/sqrt(n) percentage points. You cannot measure success yourself; predict the effect of edits with forward passes on recorded observations and say how confident you are.
+7. Keep /work/notes.md up to date (findings with numbers, edits tried and their measured or predicted effect, the current best edit). It is shown to you again when the conversation is restarted. Keep copies of good edits (e.g. copy /work/edited to /work/best_1/).
+
+FORMAT OF EVERY REPLY.
+Line 1: HYPOTHESIS: <one sentence: your current best explanation of why the policy does not behave as expected in the target environment, naming the specific cause or causes; or "HYPOTHESIS: unknown" if you have none yet>
+Then, in plain English (3-8 sentences): what the last result showed, what you conclude, what you will do now and why, and what outcome would confirm or refute your hypothesis.
+Then exactly one code block (```python, or ```rollout if you have a rollout budget). Replies without the HYPOTHESIS line or without an explanation are sent back unrun.
+
+RULES. The data is for gaining insight and identifying fixes; the weights are then set by edits you compute from those insights. Not allowed: (a) automatic differentiation through the policy network (autograd, backpropagation), optimizers or any training of its weights, fitting its weights to data by least squares or any other optimization method (e.g. least squares on a layer, behaviour cloning, minimizing a loss over weight values), and automated search over weights (no loop that scores many candidate weight sets and keeps the best); (b) physics simulators or simulation libraries; (c) internet. Allowed: Remembered values may be used, but treat them as assumptions, not facts: the real system may differ, so check them against the data before relying on them, and say where you used them. CODE: run all code through the ```python blocks of your replies; do not hide code in strings (exec, eval), in files you import, or in subprocesses. Use fixed random seeds. Every block is logged, every optimizer call and every saved edit is recorded, and the audit re-runs all your blocks in order to check that they reproduce your submitted edit exactly.
+
+HOW THE SESSION RUNS. It ends when you reply with FINAL ANSWER, or when all 150 code runs are used (at most 250 turns). When you finish, the tensors in /work/edited are submitted. Your last reply has no code block: the HYPOTHESIS line, then FINAL ANSWER, followed by five labelled parts: DIAGNOSIS (what is different in the target environment and why the policy fails there), EVIDENCE (the numbers that support it), FIX (what you changed in the weights, which kind of edit it is, why, and which alternatives you compared), EXPECTED (the effect you expect in the target environment, and how robust the fix is), CODE (the numbers of the code runs that computed and saved the submitted edit).
+
+
+THIS IS A CONTINUATION. Earlier conversation was closed to keep the context short. Used so far: 40 of 150 code runs, rollouts {'training': 0, 'target': 0}. Current edit (/work/edited): ['W0.npy', 'W1.npy', 'W2.npy', 'b0.npy', 'b1.npy', 'b2.npy']. Files in /work: ['best_1', 'best_2', 'best_3', 'best_4', 'edited', 'notes.md'].
+YOUR NOTEBOOK (/work/notes.md, last 8,000 characters):
+```
+# Notes (updated after code run 21)
+
+## Diagnosis
+- Target env: robot0 joint controller damping roughly halved (fit: kp 50.4 unchanged, kd 7.65 vs 14.8 train; robot1, grippers, pot unchanged).
+  Step response fits (free motion, steps 0-12): train v+ = 0.440 v + 0.0871 a ; target v+ = 0.636 v + 0.1017 a (coupled 7-joint fit: same on all joints, r2>=0.99).
+  Steady speed per unit command 0.155 (train) vs 0.279 (target); coast distance per unit speed 0.061 s vs 0.111 s.
+- Policy commands are often beyond the clip (28% of robot0 joint-steps, median |raw| 1.37; joint 1 raw ~3.3 through the reach). Training damping capped the speed at 0.159 rad/s;
+  in target the arm runs at 0.29 rad/s -> grip site reaches handle height at step ~18 instead of ~28, still moving 6-11 cm/s, pot pushed/rotated by step 20 (train: untouched until ~34).
+- Lift: handle0 leads handle1 by 2.0 cm (train 1.1), tilt 14.5 deg (train 6.4). Hold: joint speeds doubled.
+- Policy's own velocity sensitivity on robot0: diag -3.9,-0.1,-1.6,-4.2,-3.9,-2.2,-1.6 action per rad/s.
+
+## Candidates compared (one-step mismatch of next joint speed, rad/s; unsaturated steps, train states / target states)
+- no edit 0.0109 / 0.0161 ; A gain 0.556 on robot0 rows 0.0163 / 0.0193 (worse, halves static force) ;
+  B velocity input columns x1.82 0.0180 / 0.0246 (worse, changes robot1 commands by 0.2 rms) ;
+  C damping path: law 0.856 raw - 1.93 v 0.0001 / 0.0005 (exact inside clip range) ; law 0.856 raw - 2.86 v 0.0038 / 0.0063.
+- Saturated steps cannot be fixed by output-side edits (clip swallows the term). Pace of robot0 vs training (steady speed for issued commands):
+  no edit 1.79 everywhere; c=1.93: 1.36/1.28/1.33/1.15 (reach/approach/lift/hold); c=2.86: 1.24/1.14/1.17/1.00; c=4: 1.12/0.99/1.01/0.85.
+- Descent recursion, joint-1 speed at handle height: train 0.155, target unedited 0.276, c=1.93 0.20, c=2.86 0.175, c=4 0.15.
+
+## Saved edit (best_1, run 21)
+- Units freed: layer0 [20, 7, 124, 230, 198, 177, 73], layer1 [150, 155, 107, 71, 203, 224, 76] (lowest per-sample first-order attribution; cost 0.055 rms train / 0.067 target on executed actions).
+- h0[u0_j] = tanh(v_j / 2.0) for robot0 joint j ; h1[u1_j] = tanh(h0[u0_j]) ; W2[j, u1_j] = -2.86*2.0 ; rows 0-6 of W2 and b2 scaled by 0.856 ; mean contribution of freed units folded into b1, b2.
+- Checks: network vs law rms 0.0004 (train) 0.0017 (target); unsat mismatch 0.0072 / 0.0094; pace 1.22/1.14/1.17/0.98.
+
+## Open
+- Does joint 1's command near contact in TARGET states match the training profile (raw ~1.2-1.4) or stay near 3 (then braking before contact is not guaranteed)?
+
+## Update after code runs 22-26
+- Group swap (run 22): robot0's joint-1 (descent) command is held up most strongly by ROBOT1's state (-1.0 / +1.5 when swapped), so the arms are timed on each other;
+  in target states near contact the command is 1.6-1.8 (train 1.2-1.4) because robot0 is ahead. Restoring robot0's cruise speed in the reach matters.
+- Under best_1 the pace was 0.8-1.3 for all joints/phases except joint 1 in the reach (1.77; command > 2 in 94% of reach steps) and joint 6 reach (1.41).
+- Analytic average-slope linearisation of layer 1 read from layer 0 tracks the true commands (corr 0.92-0.98, joint 1: 0.976 train / 0.969 target), no fitting.
+- best_2 (run 25 built, run 26 saved) = best_1 + two more layer-1 units [84, 197] that read the joint-1 proxy and subtract a two-step ramp from row 1
+  (starts where the command passes 1.15, amplitude 1.09 each, centres 1.47 / 2.72 in proxy units, width 0.52).
+  Joint-1 static command for base commands 1.15-3.5: median 0.98-1.12 (10-90% 0.74-1.32); pace 1.03 / 1.05 / 1.09 / 0.84 (reach/approach/lift/hold);
+  joint-1 saturated overspeed on target states +0.045 (none) -> +0.025 (best_1) -> +0.005 (best_2). Other outputs: 0.056 / 0.070 rms from original (train / target).
+- Not done on purpose: compression for joints 0, 2, 6 (would swap a 20-40% pace error for ~35% proxy spread).
+- Current submission: /work/edited == /work/best_2.
+
+## Update after code runs 27-34
+- Hold phase (run 27): joints 2,3 carry the pot (mean executed cmd 0.57 / 0.73, at the limit in 50% / 44% of hold steps, nearly blocked: carry-over 0.19 / 0.06).
+  Policy reacts weakly to sag (-4 cmd per rad on joint 3, <0.1 per cm pot height) -> a 0.856 static gain would cost ~1-2 cm at handle0 (10th pct margin of train successes 3.1 cm).
+  => joints 2,3 use s=1.0, c=3.93 (same steady speed per command 0.133 and same saturation point as 0.856 / 2.86).
+- Freed units (runs 29-31): all-states attribution picked phase-specific units (reach mean shift up to 0.10 robot0 arm, 0.17 robot1 arm).
+  Phase-balanced attribution (4 phases, equal weight) halves the reach effect (executed rms 0.090 -> 0.049 train) for a higher hold effect (0.056 -> 0.071). Used.
+- Decoder of velocities from existing layer-0 units (run 32): residual 0.012-0.026 rad/s -> rejected.
+- best_3 (run 33 built, run 34 saved) = current submission:
+  layer0 velocity units [7,124,171,88,20,41,13]; layer1 velocity units [150,155,71,203,224,70,197]; joint-1 compression units [254,74].
+  s = [0.856,0.856,1,1,0.856,0.856,0.856] on W2/b2 rows 0-6; c = [2.86,2.86,3.93,3.93,2.86,2.86,2.86]; V0 = 2.0; compression cap 1.15, centres 1.477/2.776, width 0.541, amplitude 1.091.
+  Pace all joints: 1.08 / 1.08 / 1.16 / 0.97 (reach/approach/lift/hold), unedited 1.79. Joint-1 static cmd for over-limit commands: median 0.96-1.12.
+  Saturated overspeed target states +0.0074 (unedited +0.0176). Gripper/robot1 action change 0.04-0.09 rms.
+
+## Update after code runs 35-38
+- Velocity-loop eigenvalues (v_next = carry-over*v + response*J*v with the policy's own velocity Jacobian J, 3000 train + 1500 target states):
+  training: spectral radius median 0.58, 95% 0.76, share>0.9 0.4%, share>1 0 ; target unedited: 0.79, 0.99, 16-17% >0.9, 4-5% >1.0 (near-unstable = oscillation).
+- Constants compared on margins + pace (run 36): exact (0.856,1.93) = training loop, pace 1.23/1.23/1.32/1.15 ; (0.856,2.86) shift -0.095, pace 1.08/1.08/1.17/1.00 ;
+  static gain 1.0 with 3.93 on joints 2,3 (best_3) had 0.8% of states >1.0 and 5th pct -0.81 -> dropped. Hold torque deficit with 0.856 is 7-9% (clipping), ~1 cm at handle0.
+- best_4 (run 37 built, run 38 saved) = CURRENT SUBMISSION:
+  layer0 velocity units [7,124,171,88,20,41,13]; layer1 velocity units [150,155,71,203,224,70,197]; joint-1 compression units [254,74];
+  rows 0-6 of W2/b2 x 0.856; velocity term -2.86 per rad/s on each robot0 joint (W2[j,u1_j] = -5.72 with h = tanh(tanh(v_j/2)));
+  joint-1 compression: proxy = analytic average-slope linearisation, calibration 1.018*raw-0.343, cap 1.15, centres 1.477/2.776, width 0.541, amplitude 1.091.
+  With the actual network: target loop radius median 0.48-0.49, 95% 0.64-0.67, none >1.0; pace 1.08/1.08/1.16/0.97; joint-1 over-limit static cmd median 1.02;
+  saturated overspeed on target states +0.0068 (unedited +0.0176); unsat mismatch 0.0081 train / 0.0103 target (unedited 0.0109 / 0.0161);
+  gripper / robot1 action change 0.03-0.09 rms by phase.
+
+```
+Continue from here.
+
+Last result:
+OUTPUT of code run 40 of at most 150:
+```
+train
+  gripper0 | 0-25: sign differs 0.008 (natural step-to-step flips 0.037), mean |executed change| 0.020, mean executed -0.76 -> -0.76 | 25-80: sign differs 0.016 (natural step-to-step flips 0.069), mean |executed change| 0.044, mean executed 0.50 -> 0.52 | 80-150: sign differs 0.007 (natural step-to-step flips 0.049), mean |executed change| 0.040, mean executed 0.62 -> 0.64 | 150+: sign differs 0.005 (natural step-to-step flips 0.022), mean |executed change| 0.026, mean executed 0.63 -> 0.63
+  gripper1 | 0-25: sign differs 0.004 (natural step-to-step flips 0.020), mean |executed change| 0.021, mean executed -0.70 -> -0.70 | 25-80: sign differs 0.016 (natural step-to-step flips 0.080), mean |executed change| 0.051, mean executed 0.48 -> 0.44 | 80-150: sign differs 0.006 (natural step-to-step flips 0.021), mean |executed change| 0.038, mean executed 0.53 -> 0.51 | 150+: sign differs 0.022 (natural step-to-step flips 0.076), mean |executed change| 0.029, mean executed 0.39 -> 0.40
+target
+  gripper0 | 0-25: sign differs 0.018 (natural step-to-step flips 0.098), mean |executed change| 0.033, mean executed -0.50 -> -0.50 | 25-80: sign differs 0.021 (natural step-to-step flips 0.115), mean |executed change| 0.046, mean executed 0.42 -> 0.43 | 80-150: sign differs 0.012 (natural step-to-step flips 0.095), mean |executed change| 0.036, mean executed 0.47 -> 0.47 | 150+: sign differs 0.010 (natural step-to-step flips 0.058), mean |executed change| 0.045, mean executed 0.53 -> 0.51
+  gripper1 | 0-25: sign differs 0.020 (natural step-to-step flips 0.048), mean |executed change| 0.036, mean executed -0.70 -> -0.70 | 25-80: sign differs 0.034 (natural step-to-step flips 0.153), mean |executed change| 0.051, mean executed 0.25 -> 0.22 | 80-150: sign differs 0.035 (natural step-to-step flips 0.124), mean |executed change| 0.050, mean executed 0.17 -> 0.16 | 150+: sign differs 0.027 (natural step-to-step flips 0.102), mean |executed change| 0.039, mean executed 0.13 -> 0.15
+first positive gripper0 command after step 10 (training states): original median 27, edited median 26, |difference| median 0, 90th pct 2
+first positive gripper1 command after step 10 (training states): original median 28, edited median 28, |difference| median 0, 90th pct 2
+extreme random inputs: outputs finite True, max |raw| 5.3 (original network max |raw| 5.1)
+files in /work/edited: ['W0.npy', 'W1.npy', 'W2.npy', 'b0.npy', 'b1.npy', 'b2.npy'] | identical to best_4: True
+
+```

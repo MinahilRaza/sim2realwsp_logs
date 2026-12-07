@@ -1,0 +1,41 @@
+OUTPUT of code run 2 of at most 150:
+```
+[ 0  1  2  3  4  5  6  7  8  9 10 11 12 15 18 19 20 24 26 31]
+    seed label_tg  episode_return_tg reach_tg grasp_tg lift_tg carry_tg place_tg back_off_tg label_tr  episode_return_tr reach_tr grasp_tr lift_tr carry_tr place_tr back_off_tr
+0      0  success             378.70       no      100     104       no      135         135  success             390.22       no       80     100      124      133         133
+1      1  failure              43.23      102      156      no       no       no          no  success             354.88       99      103     139       no      171         171
+2      2  failure              34.13      104      179     247       no       no          no  success             420.13       no       53      65       88      106         106
+3      3  success             338.64      105      108     155      183      196         196  success             344.14       97      107     152      174      189         189
+4      4  success             340.51       no      103     160      181      192         192  success             348.92       no      100     150      170      181         181
+5      5  success             346.72       no       89     138       no      177         177  failure              58.09      159       85      no       no       no          no
+6      6  success             372.10       84      110     116      139      147         147  success             397.33       75       79      91      114      123         123
+7      7  success             390.55       no       77      98      125      135         135  success             385.41       70       79     101      133      144         144
+8      8  failure              21.72       67       no      no       no       no          no  success             413.31       no       58      74       96      111         111
+9      9  success             388.00       75      102     102      117      129         129  success             404.06       no       73      84      107      116         116
+10    10  success             409.59       no       66      79      103      111         111  success             411.38       61       63      74      101      110         110
+11    11  success             358.54       no      104     136      160      166         166  success             365.63       no       99     125      152      159         159
+12    12  success             407.14       no       68      81      105      115         115  success             406.51       no       71      80      106      115         115
+13    15  failure              21.93       62      194     232       no       no          no  success             414.45       no       63      75       93      106         106
+14    18  failure              39.47       85      280      no       no       no          no  success             386.51       no       82     101      129      138         138
+15    19  failure              26.54      228       78      96       no       no          no  failure              16.18      166       no      no       no       no          no
+16    20  failure               5.09       no       no      no       no       no          no  success             420.23       no       60      71       89       98          98
+17    24  failure              73.54      101      173      no       no       no          no  failure              30.70       99      115      no       no       no          no
+18    26  failure              71.69       98      164      no       no       no          no  failure              97.95       no       98     372       no       no          no
+19    31  failure              41.59      116      366     417       no       no          no  success             416.09       59       59      72       95      106         106
+max |obs0 diff| per field:
+milk_to_eef_pos [0.0209 0.0212 0.0105]
+milk_to_eef_quat [0. 0. 0. 0.]
+milk_pos [0.0211 0.0203 0.0077]
+milk_quat [0. 0. 0. 0.]
+joint_pos [0. 0. 0. 0. 0. 0. 0.]
+joint_pos_cos [0. 0. 0. 0. 0. 0. 0.]
+joint_pos_sin [0. 0. 0. 0. 0. 0. 0.]
+joint_vel [0. 0. 0. 0. 0. 0. 0.]
+joint_acc [0. 0. 0. 0. 0. 0. 0.]
+eef_pos [0. 0. 0.]
+eef_quat [0. 0. 0. 0.]
+eef_quat_site [0. 0. 0. 0.]
+gripper_qpos [0. 0.]
+gripper_qvel [0. 0.]
+
+```

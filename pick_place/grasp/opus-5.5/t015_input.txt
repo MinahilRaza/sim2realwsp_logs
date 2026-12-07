@@ -1,0 +1,24 @@
+OUTPUT of code run 14 of at most 150:
+```
+{'obs_mean': (64,), 'obs_var': (64,), 'epsilon': (), 'clip_obs': ()}
+clip 10.0 eps 1e-08
+grip qpos mean [ 0.02448 -0.02545] sd [0.01084 0.0109 ]
+grip qvel mean [ 0.00008 -0.00011] sd [0.01772 0.01739]
+milk_to_eef_pos W0 col norm [5.31 4.89 3.33]
+milk_to_eef_quat W0 col norm [2.06 2.45 2.25 2.4 ]
+milk_pos W0 col norm [2.92 2.55 3.22]
+milk_quat W0 col norm [2.4  2.32 2.19 2.47]
+joint_pos W0 col norm [2.35 2.07 2.17 1.92 2.1  2.36 2.16]
+joint_pos_cos W0 col norm [2.28 2.16 2.16 2.05 2.48 2.24 2.24]
+joint_pos_sin W0 col norm [2.36 2.02 2.27 2.11 2.14 2.31 2.27]
+joint_vel W0 col norm [3.31 3.42 2.95 2.61 3.15 3.43 3.1 ]
+joint_acc W0 col norm [3.3  3.28 3.42 3.3  3.29 3.5  3.1 ]
+eef_pos W0 col norm [1.9  2.06 2.79]
+eef_quat W0 col norm [2.02 2.09 2.15 2.14]
+eef_quat_site W0 col norm [2.16 2.35 2.17 2.09]
+gripper_qpos W0 col norm [3.13 2.95]
+gripper_qvel W0 col norm [2.87 3.44]
+normalized qvel range train p1,p99 [-3.01  3.29] target [-1.79  1.59]
+normalized qpos range train [-1.9   1.43] target [-2.13  1.44]
+
+```

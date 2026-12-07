@@ -1,0 +1,10 @@
+OUTPUT of code run 25 of at most 150:
+```
+train n lifted eps 85
+   pot rise (cm) after first double grasp at +0,10,20,40,80,150 steps (median): [ 0.4  2.5  5.7 10.9 13.8 15.3]
+   hold: cmd up robot0/robot1 mm (median) [27.  14.4]  |a1| |a9| shoulder [0.2  0.21]  final rise cm pct [13.1 15.  17.6]
+target n lifted eps 10
+   pot rise (cm) after first double grasp at +0,10,20,40,80,150 steps (median): [ 0.2  1.9  3.7  7.2 10.  11.3]
+   hold: cmd up robot0/robot1 mm (median) [27.4 14.5]  |a1| |a9| shoulder [0.29 0.35]  final rise cm pct [10.3 11.9 14. ]
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of code run 105 of at most 150:
+```
+Jacobian fit R2 per axis [0.991 0.992 0.956]
+mean handle_to_eef in window [ 0.021 -0.044  0.005]  extra eef motion per step from finger cf (m): [ 0.002 -0.001  0.001]  along handle direction: 0.00158
+baseline eef motion per step (from mean action): [-0.001 -0.003 -0.001]  along handle direction: 0.00223
+actual mean Δeef per step in window: [-0.002 -0.003 -0.001]  |Δd| per step 0.00204
+
+```

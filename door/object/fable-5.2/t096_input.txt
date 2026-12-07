@@ -1,0 +1,25 @@
+OUTPUT of code run 95 of at most 150:
+```
+height shift at crossing (mm), all 100 episodes:
+      V4_dz  V10_dz  V4_dx  V10_dx  V4_dy  V10_dy  V4_rot  V10_rot
+mean   5.36    5.10 -44.36  -44.07   5.78    5.27    0.27     0.19
+std    1.59    1.42   0.79    0.53   2.13    2.02    0.10     0.09
+min    1.97    2.13 -46.59  -45.61  -0.05    0.30    0.12     0.05
+25%    4.38    4.24 -44.93  -44.40   4.58    3.89    0.19     0.12
+50%    5.17    4.87 -44.39  -44.07   5.68    5.33    0.23     0.17
+75%    5.88    5.63 -43.72  -43.64   6.82    6.38    0.31     0.25
+max   10.52    9.88 -42.96  -43.16  12.38   11.09    0.68     0.44
+correlation of V4 height shift with door yaw: 0.12 | with f1z: 0.51
+f1z     : episodes with fingertip below -17 mm at crossing: 5 of 100 | among training successes: 0 | among training failures: 5 | min -19.7, 5% -16.5, median -9.9
+V4_f1z  : episodes with fingertip below -17 mm at crossing: 0 of 100 | among training successes: 0 | among training failures: 0 | min -16.7, 5% -11.1, median -4.8
+V10_f1z : episodes with fingertip below -17 mm at crossing: 0 of 100 | among training successes: 0 | among training failures: 0 | min -16.8, 5% -11.0, median -5.0
+predicted crossing clearance to short tip (-20 mm), successes: V4 min/5%/median 1.0/2.2/6.6 | V10 1.5/2.5/7.0
+    ep    t   f1z  V4_dz  V4_f1z  V10_f1z  V4_dx  V10_dx
+9    9  116 -19.4    3.5   -15.8    -16.1  -44.7   -44.4
+11  11   39  -1.7    5.4     3.8      3.5  -44.4   -44.0
+34  34   40 -19.7    4.0   -15.7    -15.9  -44.6   -44.3
+49  49   41 -19.3    2.6   -16.7    -16.8  -44.1   -44.0
+56  56   63 -17.3    3.7   -13.6    -13.6  -43.7   -43.8
+78  78   44 -17.2    3.1   -14.1    -13.9  -43.2   -43.4
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 14 of at most 150:
+```
+split-half test of the operating point (q0, lambda): derive on one half of the training episodes, evaluate on the other half
+   fit 0-49, eval 50-99: q0 [ 0.905 -0.334  0.262 -0.033] | held-out rms joint-action error near 0.0077, grasped 0.0027, grip flips near 0.0015
+   fit 50-99, eval 0-49: q0 [ 0.92  -0.292  0.258 -0.028] | held-out rms joint-action error near 0.0069, grasped 0.0022, grip flips near 0.0007
+
+TRAIN states, per episode (near-carton + grasped steps): rms joint-action error with fix: median 0.0025, 90th pct 0.0067, worst 0.0135 (episode 82) | without fix: median 0.177, best 0.103
+   worst residual offset per episode (mm): median 1.82, 90th pct 2.36, max 4.53
+TARGET states, per episode: seed / success / rms error with fix / without fix
+   0:S:0.001/0.163  1:F:0.003/0.140  2:F:0.010/0.201  3:S:0.002/0.134  4:S:0.002/0.129  5:S:0.002/0.176  6:S:0.001/0.193  7:S:0.001/0.154  8:F:0.011/0.163  9:S:0.002/0.199  10:S:0.003/0.186  11:S:0.002/0.175  12:S:0.001/0.157  15:F:0.006/0.184  18:F:0.002/0.164  19:F:0.004/0.215  20:F:0.006/0.169  24:F:0.003/0.112  26:F:0.005/0.112  31:F:0.005/0.197
+notes written
+
+```

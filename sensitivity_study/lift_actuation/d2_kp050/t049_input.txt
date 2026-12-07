@@ -1,0 +1,8 @@
+OUTPUT of code run 48 of at most 150:
+```
+acc[t] = 12.716 v[t] + -13.766 v[t-1]  R2 0.996
+q[t]-q[t-1] = 0.0295 v[t] + 0.0210 v[t-1]  R2 0.9999
+pre  R2: {'eef_pos[0]': 0.879, 'eef_pos[1]': 0.955, 'eef_pos[2]': 0.97, 'eef_quat[0]': 0.959, 'eef_quat[1]': 0.971, 'eef_quat[2]': 0.998, 'eef_quat[3]': 0.92, 'eef_quat_site[0]': 0.969, 'eef_quat_site[1]': 0.974, 'eef_quat_site[2]': 0.987, 'eef_quat_site[3]': 0.993, 'gripper_to_cube_pos[0]': 0.699, 'gripper_to_cube_pos[1]': 0.508, 'gripper_to_cube_pos[2]': 0.867, 'cube_pos[0]': 0.045, 'cube_pos[1]': 0.099, 'cube_pos[2]': 0.052, 'cube_quat[0]': 0.007, 'cube_quat[1]': 0.07, 'cube_quat[2]': 0.013, 'cube_quat[3]': 0.033}
+hold  R2: {'eef_pos[0]': 0.982, 'eef_pos[1]': 0.977, 'eef_pos[2]': 0.986, 'eef_quat[0]': 0.968, 'eef_quat[1]': 0.987, 'eef_quat[2]': 0.982, 'eef_quat[3]': 0.968, 'eef_quat_site[0]': 0.987, 'eef_quat_site[1]': 0.988, 'eef_quat_site[2]': 0.985, 'eef_quat_site[3]': 0.974, 'gripper_to_cube_pos[0]': 0.059, 'gripper_to_cube_pos[1]': 0.139, 'gripper_to_cube_pos[2]': 0.236, 'cube_pos[0]': 0.68, 'cube_pos[1]': 0.782, 'cube_pos[2]': 0.355, 'cube_quat[0]': 0.006, 'cube_quat[1]': 0.004, 'cube_quat[2]': 0.016, 'cube_quat[3]': 0.041}
+
+```

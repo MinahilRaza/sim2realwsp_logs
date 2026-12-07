@@ -1,0 +1,10 @@
+OUTPUT of code run 95 of at most 150:
+```
+TR r0: th1.5: appr 0.50 stalled 0.95 grasped 0.67 held 0.60 all 0.64 | th2.0: appr 0.44 stalled 0.61 grasped 0.54 held 0.52 all 0.54 | th2.5: appr 0.36 stalled 0.46 grasped 0.51 held 0.49 all 0.48 |
+TR r1: th1.5: appr 0.57 stalled 0.99 grasped 0.94 held 0.95 all 0.92 | th2.0: appr 0.53 stalled 0.95 grasped 0.87 held 0.90 all 0.86 | th2.5: appr 0.49 stalled 0.94 grasped 0.78 held 0.85 all 0.77 |
+TG r0: th1.5: appr 0.91 stalled 0.91 grasped 0.84 held 0.77 all 0.86 | th2.0: appr 0.81 stalled 0.85 grasped 0.78 held 0.72 all 0.77 | th2.5: appr 0.70 stalled 0.79 grasped 0.61 held 0.66 all 0.67 |
+TG r1: th1.5: appr 0.89 stalled 1.00 grasped 1.00 held 1.00 all 0.98 | th2.0: appr 0.84 stalled 0.94 grasped 0.98 held 0.98 all 0.95 | th2.5: appr 0.76 stalled 0.75 grasped 0.90 held 0.89 all 0.86 |
+least important h0: [(7, np.float64(0.0062)), (20, np.float64(0.0071)), (17, np.float64(0.0078)), (144, np.float64(0.0083)), (88, np.float64(0.0085)), (230, np.float64(0.0085)), (18, np.float64(0.0086)), (221, np.float64(0.0087)), (223, np.float64(0.0087)), (134, np.float64(0.0088)), (101, np.float64(0.0091)), (203, np.float64(0.0092)), (118, np.float64(0.0092)), (35, np.float64(0.0093)), (47, np.float64(0.0094)), (124, np.float64(0.0095)), (116, np.float64(0.0096)), (177, np.float64(0.0099)), (198, np.float64(0.01)), (187, np.float64(0.01))]
+least important h1: [(150, np.float64(0.0059)), (70, np.float64(0.0073)), (155, np.float64(0.0075)), (71, np.float64(0.0076)), (107, np.float64(0.0077)), (166, np.float64(0.0078)), (76, np.float64(0.0079)), (224, np.float64(0.0082))] median imp0 0.0142 imp0[7] 0.0062 imp1[150] 0.0059
+
+```

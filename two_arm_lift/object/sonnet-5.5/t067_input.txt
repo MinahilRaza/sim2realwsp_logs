@@ -1,0 +1,13 @@
+OUTPUT of code run 66 of at most 150:
+```
+TRAIN orig              r0: zover +0.032 clean 0.65 hover 0.15 z40 -0.001 z60 +0.061 | r1: zover +0.010 clean 0.40 hover 0.00 z40 -0.019 z60 -0.000
+TARGET q0.000 bias0.00 r0: zover +0.005 clean 0.10 hover 0.00 z40 -0.001 z60 +0.059 | r1: zover -0.016 clean 0.05 hover 0.00 z40 -0.036 z60 -0.003
+TARGET q0.000 bias0.30 r0: zover +0.014 clean 0.20 hover 0.10 z40 +0.002 z60 +0.058 | r1: zover -0.008 clean 0.25 hover 0.00 z40 -0.018 z60 -0.003
+TARGET q0.000 bias0.45 r0: zover +0.020 clean 0.40 hover 0.15 z40 +0.009 z60 +0.046 | r1: zover +0.007 clean 0.25 hover 0.05 z40 -0.001 z60 -0.004
+TARGET q0.000 bias0.60 r0: zover +0.030 clean 0.40 hover 0.40 z40 +0.020 z60 +0.028 | r1: zover +0.026 clean 0.30 hover 0.15 z40 +0.019 z60 +0.000
+TARGET q0.028 bias0.00 r0: zover +0.011 clean 0.05 hover 0.00 z40 +0.021 z60 +0.056 | r1: zover -0.007 clean 0.10 hover 0.00 z40 -0.011 z60 +0.017
+TARGET q0.028 bias0.15 r0: zover +0.015 clean 0.15 hover 0.20 z40 +0.022 z60 +0.065 | r1: zover -0.002 clean 0.20 hover 0.00 z40 -0.010 z60 +0.021
+TARGET q0.028 bias0.30 r0: zover +0.015 clean 0.20 hover 0.15 z40 +0.020 z60 +0.071 | r1: zover +0.004 clean 0.25 hover 0.00 z40 -0.004 z60 +0.026
+TARGET q0.028 bias0.45 r0: zover +0.022 clean 0.35 hover 0.35 z40 +0.021 z60 +0.066 | r1: zover +0.010 clean 0.25 hover 0.05 z40 +0.003 z60 +0.023
+
+```

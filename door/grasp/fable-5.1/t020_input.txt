@@ -1,0 +1,10 @@
+OUTPUT of code run 19 of at most 150:
+```
+ep 4: pre-slip tracking tr [ 0.15  0.11 -0.01 -0.02 -0.01  0.2   0.08] | tg [ 0.15  0.12 -0.   -0.   -0.02  0.22  0.15] || post-slip dtheta/m tg 2.24 (hinge 0.26->0.31) vs tr same interval 2.36
+ep 6: pre-slip tracking tr [ 0.15  0.1  -0.03  0.01 -0.05  0.3   0.07] | tg [ 0.15  0.11 -0.03  0.   -0.07  0.24  0.07] || post-slip dtheta/m tg 2.25 (hinge 0.24->0.30) vs tr same interval 2.37
+ep 8: pre-slip tracking tr [ 0.15  0.11 -0.04  0.03 -0.09  0.27  0.06] | tg [ 0.15  0.1  -0.02  0.01 -0.09  0.28  0.06] || post-slip dtheta/m tg 2.29 (hinge 0.22->0.30) vs tr same interval 2.35
+ep 12: pre-slip tracking tr [ 0.15  0.12  0.01 -0.   -0.01  0.23  0.1 ] | tg [ 0.15  0.11  0.   -0.01 -0.02  0.22  0.11] || post-slip dtheta/m tg 2.23 (hinge 0.25->0.30) vs tr same interval 2.37
+ep 15: pre-slip tracking tr [ 0.15  0.12 -0.04  0.   -0.04  0.22  0.1 ] | tg [ 0.15  0.12 -0.03  0.01 -0.05  0.22  0.12] || post-slip dtheta/m tg 2.28 (hinge 0.22->0.31) vs tr same interval 2.10
+ep 19: pre-slip tracking tr [ 0.14  0.1  -0.03 -0.01 -0.05  0.34  0.02] | tg [ 0.14  0.12 -0.05  0.03 -0.07  0.23  0.08] || post-slip dtheta/m tg 2.30 (hinge 0.17->0.30) vs tr same interval 1.99
+
+```

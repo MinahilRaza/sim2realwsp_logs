@@ -1,0 +1,23 @@
+OUTPUT of code run 9 of at most 150:
+```
+   g_lat  g_inp  tau_in    phase  rho50  rho90
+0   0.25    1.0    0.00    reach  1.000  1.000
+1   0.25    1.0    0.00     near  1.000  1.000
+2   0.25    1.0    0.00  grasped  0.983  1.002
+3   0.25    1.0    0.15    reach  1.000  1.016
+4   0.25    1.0    0.15     near  1.000  1.060
+5   0.25    1.0    0.15  grasped  1.019  1.107
+6   0.25    0.7    0.15    reach  1.000  1.000
+7   0.25    0.7    0.15     near  0.985  1.000
+8   0.25    0.7    0.15  grasped  0.980  1.016
+design rule g=0.5*0.365/eig for lateral eig 0.64/0.84/0.54: [0.29, 0.22, 0.34]
+check g2c = cube - eef, max abs err 7.450580596923828e-08
+target raw      first close: t 84 dz -0.0468 offset 0.0433 eefz 0.8670 (n 20)
+target smoothed first close: t 98 dz -0.0194 offset 0.0328 eefz 0.8402 (n 20)
+   frac of t20-80 with a7>0: raw 0.048 smoothed 0.018; a7 sign flips per step in t20-80: raw 0.040 smoothed 0.010
+train matched raw      first close: t 88 dz -0.0083 offset 0.0127 eefz 0.8294 (n 20)
+train matched smoothed first close: t 88 dz -0.0095 offset 0.0124 eefz 0.8298 (n 20)
+   frac of t20-80 with a7>0: raw 0.003 smoothed 0.002; a7 sign flips per step in t20-80: raw 0.003 smoothed 0.001
+797
+
+```

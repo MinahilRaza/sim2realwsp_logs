@@ -1,0 +1,36 @@
+OUTPUT of code run 3 of at most 150:
+```
+first step with |g2c|<6cm: train [67 73 69 66 63 70 72 67 69 67 64 72 72 69 71 63 70 73 67 69] 
+                         target [69 73 69 69 65 72 72 69 69 68 65 74 73 71 73 63 71 75 67 71]
+
+pre-contact reading error (target reading - true rest position), n=1273 samples
+  mean [m] [ 0.01   -0.0001  0.0002]  std [m] [0.003  0.0029 0.003 ]
+  per-episode mean x error: [0.0094 0.0103 0.01   0.0102 0.0104 0.0096 0.0098 0.0091 0.0102 0.0097 0.0095 0.0103 0.0104 0.0104 0.0099 0.0107 0.0103 0.0098 0.0097 0.0098]
+  per-episode mean y error: [ 0.0001 -0.0003 -0.0002  0.0005  0.0003  0.0001  0.0002 -0.0003  0.0003  0.0002 -0.0009 -0.0005 -0.0002 -0.0002  0.0001 -0.0002  0.0003 -0.0004  0.
+  0.0003]
+  per-episode mean z error: [ 0.0007 -0.0005  0.0004  0.0003  0.0002 -0.0001  0.0007  0.0001  0.0003  0.0006 -0.0008  0.0006 -0.      0.0007  0.0002  0.0002 -0.      0.0005 -0.0002
+  0.0002]
+  per-episode std  x error: [0.0032 0.0029 0.0029 0.0031 0.0028 0.003  0.003  0.0025 0.0029 0.003  0.0032 0.0027 0.0031 0.0032 0.0029 0.0031 0.0033 0.003  0.0031 0.0029]
+  autocorr lag1 [0.0017 0.002  0.0146]  lag2 [-0.0582 -0.0193 -0.0049]
+  corr(bias_x, true_x) -0.14  corr(bias_x, true_y) 0.16  corr(bias_y, true_y) 0.04
+  excess kurtosis of noise per axis [ 0.088  -0.0786 -0.2004]  min/max [-0.0096 -0.0092 -0.0081] [0.0097 0.0091 0.0087]
+
+cube_quat step-to-step change, steps 0-19: train 3.178018e-18  target 3.2509391e-18
+
+regression slope dq/(0.05a) per joint: train[0:20] [0.0181 0.106  0.0131 0.0862 0.0338 0.0537 0.0254]
+                                      target      [0.0249 0.1208 0.0157 0.0959 0.034  0.0581 0.0289]
+  mean |step change| cube_pos               train 0.00033 target 0.00336 ratio 10.26
+  mean |step change| cube_quat              train 0.00062 target 0.00115 ratio 1.84
+  mean |step change| gripper_to_cube_pos    train 0.00032 target 0.00347 ratio 10.72
+  mean |step change| joint_pos              train 0.00114 target 0.00138 ratio 1.21
+  mean |step change| joint_pos_cos          train 0.00050 target 0.00063 ratio 1.26
+  mean |step change| joint_pos_sin          train 0.00093 target 0.00111 ratio 1.19
+  mean |step change| joint_vel              train 0.03857 target 0.03792 ratio 0.98
+  mean |step change| joint_acc              train 0.95717 target 0.91420 ratio 0.96
+  mean |step change| eef_pos                train 0.00060 target 0.00076 ratio 1.27
+  mean |step change| eef_quat               train 0.00038 target 0.00046 ratio 1.21
+  mean |step change| eef_quat_site          train 0.00045 target 0.00054 ratio 1.21
+  mean |step change| gripper_qpos           train 0.00014 target 0.00021 ratio 1.55
+  mean |step change| gripper_qvel           train 0.00161 target 0.00246 ratio 1.53
+
+```

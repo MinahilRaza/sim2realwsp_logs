@@ -1,0 +1,36 @@
+OUTPUT of code run 61 of at most 150:
+```
+    seed   tc   tk   tl           type  w_stop  grasp  success
+0      0   74  107   78     lift_first   0.007  False    False
+1      1   97  103  106  contact_first   0.067   True     True
+2      2   36   44   51  contact_first   0.065   True     True
+3      3  101  116  148  contact_first   0.059  False    False
+4      4   96  111  114  contact_first   0.048   True    False
+5      5   78   92   91  contact_first   0.053   True     True
+6      6   63   67   77  contact_first   0.070  False     True
+7      7   69   84   76     lift_first   0.047   True     True
+8      8   52   67   60     lift_first   0.052  False     True
+9      9   62   96   70     lift_first   0.006  False    False
+10    10   42   45   62  contact_first   0.075  False    False
+11    11   82  102   97     lift_first   0.039   True     True
+12    12   54   85   67     lift_first   0.042   True     True
+13    13   91  108  100     lift_first   0.042   True     True
+14    14   71   83   88  contact_first   0.056  False    False
+15    15   46   58   63  contact_first   0.060   True     True
+16    17   94  114   97     lift_first   0.041   True    False
+17    18   80  118   83     lift_first   0.002  False    False
+18    21   37   42   60  contact_first   0.074  False    False
+19    22   66  101   80     lift_first   0.004  False    False
+              grasp      success     
+               mean size    mean size
+type                                 
+contact_first   0.5   10     0.5   10
+lift_first      0.5   10     0.5   10
+TRAIN
+                  grasp        success     
+                   mean size      mean size
+type                                       
+contact_first  0.926471   68  0.823529   68
+lift_first     0.833333   12  0.833333   12
+
+```

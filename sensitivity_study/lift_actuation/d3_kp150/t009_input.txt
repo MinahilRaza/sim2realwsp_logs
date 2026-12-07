@@ -1,0 +1,24 @@
+OUTPUT of code run 8 of at most 150:
+```
+scalar target (kp75,d3); columns k = [2, 5, 8, 10, 12, 15, 20, 25, 30, 40, 60, 100]
+ tau 0 [np.float64(0.979), np.float64(0.936), np.float64(0.838), np.float64(0.832), np.float64(0.852), np.float64(0.877), np.float64(0.911), np.float64(0.94), np.float64(0.965), np.float64(1.006), np.float64(1.071), np.float64(1.163)]
+ tau 0.05 [np.float64(0.979), np.float64(0.941), np.float64(0.888), np.float64(0.825), np.float64(0.77), np.float64(0.803), np.float64(0.849), np.float64(0.887), np.float64(0.92), np.float64(0.974), np.float64(1.058), np.float64(1.177)]
+ tau 0.1 [np.float64(0.98), np.float64(0.946), np.float64(0.906), np.float64(0.876), np.float64(0.844), np.float64(0.793), np.float64(0.803), np.float64(0.864), np.float64(0.913), np.float64(0.987), np.float64(1.094), np.float64(1.238)]
+ tau 0.15 [np.float64(0.98), np.float64(0.949), np.float64(0.917), np.float64(0.897), np.float64(0.878), np.float64(0.852), np.float64(0.863), np.float64(0.919), np.float64(0.967), np.float64(1.044), np.float64(1.157), np.float64(1.312)]
+ tau 0.2 [np.float64(0.98), np.float64(0.952), np.float64(0.926), np.float64(0.91), np.float64(0.896), np.float64(0.879), np.float64(0.919), np.float64(0.975), np.float64(1.023), np.float64(1.101), np.float64(1.218), np.float64(1.381)]
+ tau 0.25 [np.float64(0.981), np.float64(0.955), np.float64(0.932), np.float64(0.92), np.float64(0.909), np.float64(0.897), np.float64(0.966), np.float64(1.023), np.float64(1.071), np.float64(1.152), np.float64(1.273), np.float64(1.442)]
+ tau 0.3 [np.float64(0.981), np.float64(0.957), np.float64(0.937), np.float64(0.927), np.float64(0.918), np.float64(0.936), np.float64(1.007), np.float64(1.065), np.float64(1.114), np.float64(1.197), np.float64(1.322), np.float64(1.496)]
+ tau 0.4 [np.float64(0.982), np.float64(0.961), np.float64(0.945), np.float64(0.938), np.float64(0.947), np.float64(1.001), np.float64(1.075), np.float64(1.135), np.float64(1.187), np.float64(1.274), np.float64(1.405), np.float64(1.59)]
+scalar with nominal training plant (kp50,d0)
+ tau 0 [np.float64(0.983), np.float64(0.957), np.float64(0.928), np.float64(0.907), np.float64(0.884), np.float64(0.844), np.float64(0.702), np.float64(0.709), np.float64(0.716), np.float64(0.73), np.float64(0.756), np.float64(0.806)]
+ tau 0.1 [np.float64(0.984), np.float64(0.961), np.float64(0.938), np.float64(0.924), np.float64(0.91), np.float64(0.89), np.float64(0.859), np.float64(0.832), np.float64(0.808), np.float64(0.768), np.float64(0.716), np.float64(0.669)]
+ tau 0.2 [np.float64(0.984), np.float64(0.964), np.float64(0.946), np.float64(0.935), np.float64(0.925), np.float64(0.912), np.float64(0.895), np.float64(0.88), np.float64(0.869), np.float64(0.852), np.float64(0.832), np.float64(1.362)]
+oref q [ 0.0253  0.8511 -0.04   -2.1079 -0.0996  3.0927  0.8222]
+train 10 60 rms pred err (mrad, mm) for tau 0,.075,.15,.2: [[13.09, 8.02], [6.64, 4.72], [1.13, 3.78], [4.44, 5.3]]
+train 60 100 rms pred err (mrad, mm) for tau 0,.075,.15,.2: [[11.63, 8.61], [6.15, 5.13], [3.43, 4.66], [5.83, 6.53]]
+train 100 300 rms pred err (mrad, mm) for tau 0,.075,.15,.2: [[3.47, 3.05], [3.18, 3.32], [4.91, 5.72], [6.51, 7.63]]
+target 10 60 rms pred err (mrad, mm) for tau 0,.075,.15,.2: [[19.6, 15.96], [11.77, 10.1], [9.76, 11.85], [13.36, 16.5]]
+target 60 100 rms pred err (mrad, mm) for tau 0,.075,.15,.2: [[16.75, 17.42], [11.01, 11.72], [11.25, 12.5], [14.88, 16.47]]
+target 100 300 rms pred err (mrad, mm) for tau 0,.075,.15,.2: [[15.02, 17.48], [10.4, 12.11], [11.15, 13.23], [14.47, 17.26]]
+
+```

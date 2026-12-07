@@ -1,0 +1,155 @@
+OUTPUT of code run 84 of at most 150:
+```
+===== first_move
+def first_move(d,e):
+    p = d['obs'][e][:,7:10]; ref = p[5]
+    m = np.where(np.linalg.norm(p[6:]-ref,axis=1)>0.002)[0]
+    return int(m[0])+6 if len(m) else 499
+
+===== fk_site
+def fk_site(q):
+    R7, p7 = fk_flange(q)
+    return R7, base_off + p7 + R7 @ tool_off
+
+===== fk_flange
+def fk_flange(q):
+    """q: (N,7) -> rotation (N,3,3) and position (N,3) of link-7 frame in base frame (modified DH)."""
+    q = np.atleast_2d(q); N = q.shape[0]
+    T = np.tile(np.eye(4), (N, 1, 1))
+    for i, (a, d, al) in enumerate(DH):
+        th = q[:, i]; ct, st = np.cos(th), np.sin(th); ca, sa = np.cos(al), np.sin(al)
+        A = np.zeros((N, 4, 4))
+        A[:, 0, 0] = ct; A[:, 0, 1] = -st; A[:, 0, 3] = a
+        A[:, 1, 0] = st * ca; A[:, 1, 1] = ct * ca; A[:, 1, 2] = -sa; A[:, 1, 3] = -d * sa
+        A[:, 2, 0] = st * sa; A[:, 2, 1] = ct * sa; A[:, 2, 2] = ca; A[:, 2, 3] = d * ca
+        A[:, 3, 3] = 1
+        T = T @ A
+    return T[:, :3, :3], T[:, :3, 3]
+
+===== jac
+def jac(q, eps=1e-5):
+    """numeric Jacobian (N,6,7): position (world) and rotation-vector (world) of the site."""
+    q = np.atleast_2d(q); N = q.shape[0]
+    R0, p0 = fk_site(q)
+    J = np.zeros((N, 6, 7))
+    for j in range(7):
+        dq = q.copy(); dq[:, j] += eps
+        R1, p1 = fk_site(dq)
+        J[:, :3, j] = (p1 - p0) / eps
+        dR = np.einsum('nij,nkj->nik', R1, R0)  # R1 R0^T
+        J[:, 3:, j] = np.stack([dR[:, 2, 1] - dR[:, 1, 2], dR[:, 0, 2] - dR[:, 2, 0], dR[:, 1, 0] - dR[:, 0, 1]], 1) / (2 * eps)
+    return J
+
+===== displace
+def displace(obs, d, iters=6):
+    """Return observations with the hand displaced by world vector d (N,3) or (3,), orientation fixed. Updates joint_pos/cos/sin, eef_pos, milk_to_eef_pos."""
+    o = np.array(obs, dtype=np.float64, copy=True)
+    q = o[:, 14:21].copy()
+    R0, p0 = fk_site(q)
+    tgt = p0 + d
+    for _ in range(iters):
+        R, p = fk_site(q)
+        dR = np.einsum('nij,nkj->nik', R0, R)
+        w = np.stack([dR[:, 2, 1] - dR[:, 1, 2], dR[:, 0, 2] - dR[:, 2, 0], dR[:, 1, 0] - dR[:, 0, 1]], 1) / 2
+        e = np.concatenate([tgt - p, w], 1)
+        J = jac(q)
+        dq = np.einsum('nij,nj->ni', np.linalg.pinv(J), e)
+        q = q + dq
+    R, p = fk_site(q)
+    dq_tot = q - o[:, 14:21]
+    o[:, 14:21] = q; o[:, 21:28] = np.cos(q); o[:, 28:35] = np.sin(q)
+    o[:, 49:52] = o[:, 49:52] + (p - p0)
+    # relative position: R_eef^T (milk - eef); orientation unchanged so rel changes by -R^T d_actual
+    Re = Rot.from_quat(o[:, 52:56])
+    o[:, 0:3] = o[:, 0:3] - Re.inv().apply(p - p0)
+    return o, dq_tot, np.abs(p - tgt).max()
+
+===== set_q
+def set_q(qv, zero_vel=True):
+    def f(D):
+        D[:, 60] = qv; D[:, 61] = -qv
+        if zero_vel: D[:, 62:64] = 0.0
+        return D
+    return f
+
+===== set_qv
+def set_qv(qv, v):
+    def f(D):
+        D[:, 60] = qv; D[:, 61] = -qv; D[:, 62] = v; D[:, 63] = -v
+        return D
+    return f
+
+===== zero_vel
+def zero_vel(D): D[:, 62:64] = 0.0; return D
+
+===== set_fingers
+def set_fingers(X, gap, closing):
+    X = X.copy(); X[:,60] = gap/2; X[:,61] = -gap/2
+    v = 0.12 if closing else 0.0
+    X[:,62] = -v; X[:,63] = v; return X
+
+===== set_fingers2
+def set_fingers2(X, gap, v):
+    X = X.copy(); X[:,60] = gap/2; X[:,61] = -gap/2; X[:,62] = v; X[:,63] = -v; return X
+
+===== field_at
+def field_at(X, W, h_t, fwd_t, vscale=1.0):
+    sf, _, _, f = horiz_geom(X); h0 = X[:,51]-X[:,9]
+    dw = f*(sf - fwd_t)[:,None]; dw[:,2] = h_t - h0
+    Xd,_,err_ = displace(X, dw); Xd = open_fingers(Xd)
+    Xd[:,35:42] *= vscale; Xd[:,42:49] *= vscale
+    o = raw_out(W, Xd); c = cart_cmd(Xd, o)*1000; _,_,_,f2 = horiz_geom(Xd)
+    return (c*f2).sum(1).mean(), c[:,2].mean(), o[:,7].mean(), (o[:,7]>0).mean(), err_
+
+===== horiz_geom
+def horiz_geom(o):
+    """forward (along horizontal projection of gripper approach axis) and sideways (gripper y, horizontal part) offsets of the carton centre from the grip site, plus hand tilt"""
+    R = Rot.from_quat(o[:, 52:56]).as_matrix(); zax = R[:,:,2]; yax = R[:,:,1]
+    f = zax.copy(); f[:,2]=0; f /= np.linalg.norm(f,axis=1,keepdims=True)
+    l = yax.copy(); l[:,2]=0; l /= np.linalg.norm(l,axis=1,keepdims=True)
+    dvec = o[:,7:10]-o[:,49:52]
+    tilt_ = np.degrees(np.arccos(np.clip(-zax[:,2],-1,1)))
+    return (dvec*f).sum(1), (dvec*l).sum(1), tilt_, f
+
+===== quat_to_R
+def quat_to_R(q):
+    x,y,z,w = q[...,0],q[...,1],q[...,2],q[...,3]
+    R = np.empty(q.shape[:-1]+(3,3))
+    R[...,0,0]=1-2*(y*y+z*z); R[...,0,1]=2*(x*y-z*w); R[...,0,2]=2*(x*z+y*w)
+    R[...,1,0]=2*(x*y+z*w); R[...,1,1]=1-2*(x*x+z*z); R[...,1,2]=2*(y*z-x*w)
+    R[...,2,0]=2*(x*z-y*w); R[...,2,1]=2*(y*z+x*w); R[...,2,2]=1-2*(x*x+y*y)
+    return R
+
+===== quat_tilt
+def quat_tilt(q):  # angle between carton z-axis and world z, q = x,y,z,w
+    x,y,z,w = q[...,0],q[...,1],q[...,2],q[...,3]
+    zz = 1-2*(x*x+y*y)
+    return np.degrees(np.arccos(np.clip(zz,-1,1)))
+
+===== open_fingers
+def open_fingers(X):
+    X = X.copy(); X[:, 60] = 0.04; X[:, 61] = -0.04; X[:, 62:64] = 0.0; return X
+
+===== raw_out
+def raw_out(W, obs):
+    return policy_forward(W, obs)[5]
+
+===== cmd_at
+def cmd_at(Xbase, W, h_t, fwd_t, gap, v, vs=0.85):
+    sf, _, _, f = horiz_geom(Xbase); h0 = Xbase[:,51]-Xbase[:,9]
+    dw = f*(sf - fwd_t)[:,None]; dw[:,2] = h_t - h0
+    Xd,_,_ = displace(Xbase, dw); Xd = set_fingers2(Xd, gap, v); Xd[:,35:42] *= vs; Xd[:,42:49] *= vs
+    o = raw_out(W, Xd); c = cart_cmd(Xd, o)*1000; _,_,_,f2 = horiz_geom(Xd)
+    R = Rot.from_quat(Xd[:,52:56]).as_matrix(); l = R[:,:,1].copy(); l[:,2]=0; l/=np.linalg.norm(l,axis=1,keepdims=True)
+    return (c*f2).sum(1).mean(), c[:,2].mean(), (c*l).sum(1).mean(), o[:,7].mean()
+
+===== pad_heights
+def pad_heights(o):
+    R = Rot.from_quat(o[:,52:56]).as_matrix(); yz = R[:,2,1]; gap = o[:,60]-o[:,61]
+    h = o[:,51]-o[:,9]
+    return h, yz, h + 0.5*gap*np.abs(yz), h - 0.5*gap*np.abs(yz), R[:,2,0], R[:,2,2]
+
+DH [(0.0, 0.333, 0.0), (0.0, 0.0, -1.5707963267948966), (0.0, 0.316, 1.5707963267948966), (0.0825, 0.0, 1.5707963267948966), (-0.0825, 0.384, -1.5707963267948966), (0.0, 0.0, 1.5707963267948966), (0.088, 0.0, 1.5707963267948966)]
+base_off [-0.5    -0.1     0.9119] tool_off [ 0.     -0.      0.2034]
+
+```

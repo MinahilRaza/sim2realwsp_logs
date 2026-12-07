@@ -1,0 +1,17 @@
+OUTPUT of code run 17 of at most 150:
+```
+dtypes float64 float64 (8, 256) (8,)
+row scales [0.25 0.8  0.25 0.8  0.25 0.8  0.25 1.  ]
+edited: ['W2', 'b2']
+W0 unchanged: True
+b0 unchanged: True
+W1 unchanged: True
+b1 unchanged: True
+W2 rows changed (max abs row diff): [0.073 0.026 0.082 0.024 0.086 0.026 0.09  0.   ]  b2 diff [ 0.017 -0.019  0.009 -0.009 -0.007 -0.012  0.024  0.   ]
+ratio W2new/W2orig per row (median): [0.25, 0.8, 0.25, 0.8, 0.25, 0.8, 0.25, 1.0]
+train all saved-forward equals predicted: max diff 0.0e+00 ; a7 diff 0.0e+00
+target saved-forward equals predicted: max diff 0.0e+00 ; a7 diff 0.0e+00
+['b2.npy', 'W2.npy']
+820
+
+```

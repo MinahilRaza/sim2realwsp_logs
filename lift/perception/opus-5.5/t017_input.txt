@@ -1,0 +1,12 @@
+OUTPUT of code run 16 of at most 150:
+```
+train: cos err 1.19e-07 sin err 1.79e-07 | jointvel vs fd median 0.0026 p99 0.0103 | grip vel vs fd median 0.0001 | quat norm err 6.0e-08
+target: cos err 1.19e-07 sin err 1.27e-07 | jointvel vs fd median 0.0026 p99 0.0104 | grip vel vs fd median 0.0002 | quat norm err 6.0e-08
+cube_quat rest diff max 2.571992e-17
+t 0 max |joint_pos diff| 0.0  eef diff 0.0  gq diff 0.0
+t 1 max |joint_pos diff| 0.00048  eef diff 0.00029  gq diff 1e-05
+t 5 max |joint_pos diff| 0.00202  eef diff 0.0013  gq diff 1e-05
+t 10 max |joint_pos diff| 0.00461  eef diff 0.00251  gq diff 2e-05
+t 20 max |joint_pos diff| 0.00811  eef diff 0.00441  gq diff 2e-05
+
+```

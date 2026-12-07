@@ -1,0 +1,39 @@
+OUTPUT of code run 9 of at most 150:
+```
+{'obs_mean': (119,), 'obs_var': (119,), 'epsilon': array(0.00000001), 'clip_obs': array(10.)}
+clip_obs 10.0 epsilon 1e-08
+match target actions 2.9801499601411763e-08
+train robot0 |pre| percentiles 50/75/90/99 per joint:
+ [[0.63 0.27 1.   0.87 0.22 0.54 0.29]
+ [1.38 0.65 1.32 1.22 0.53 1.07 0.7 ]
+ [1.93 1.37 1.81 1.43 0.89 1.51 1.31]
+ [2.59 3.54 2.72 1.95 1.73 2.21 2.61]]
+target robot0 |pre| percentiles 50/75/90/99 per joint:
+ [[0.79 0.52 0.97 0.47 0.38 0.56 0.6 ]
+ [1.43 0.91 1.52 0.9  0.73 1.05 1.  ]
+ [1.98 1.55 2.03 1.27 1.07 1.56 1.5 ]
+ [2.76 3.11 3.01 1.73 1.74 2.38 2.73]]
+train mean|v| robot0 steps 0-20,20-60,60-200,200-500: [0.092, 0.072, 0.041, 0.021]  robot1: [0.084, 0.061, 0.042, 0.021]
+target mean|v| robot0 steps 0-20,20-60,60-200,200-500: [0.136, 0.09, 0.059, 0.041]  robot1: [0.085, 0.065, 0.049, 0.036]
+seed  0 F  potXY shift tr 0.038 tg 0.021 | yaw chg tr 7.28 tg 11.08 deg
+seed  1 S  potXY shift tr 0.020 tg 0.023 | yaw chg tr 2.15 tg 26.47 deg
+seed  2 S  potXY shift tr 0.045 tg 0.042 | yaw chg tr 16.30 tg 334.12 deg
+seed  3 S  potXY shift tr 0.017 tg 0.033 | yaw chg tr 37.33 tg 29.73 deg
+seed  4 S  potXY shift tr 0.025 tg 0.013 | yaw chg tr 11.72 tg 7.61 deg
+seed  5 F  potXY shift tr 0.027 tg 0.041 | yaw chg tr 18.74 tg 34.81 deg
+seed  6 S  potXY shift tr 0.028 tg 0.052 | yaw chg tr 7.59 tg 21.60 deg
+seed  7 F  potXY shift tr 0.039 tg 0.065 | yaw chg tr 33.88 tg 32.31 deg
+seed  8 F  potXY shift tr 0.053 tg 0.075 | yaw chg tr 24.49 tg 33.91 deg
+seed  9 F  potXY shift tr 0.020 tg 0.082 | yaw chg tr 38.69 tg 44.30 deg
+seed 10 F  potXY shift tr 0.040 tg 0.081 | yaw chg tr 38.75 tg 46.47 deg
+seed 11 S  potXY shift tr 0.043 tg 0.037 | yaw chg tr 15.19 tg 32.73 deg
+seed 12 S  potXY shift tr 0.046 tg 0.055 | yaw chg tr 14.05 tg 21.79 deg
+seed 13 S  potXY shift tr 0.026 tg 0.040 | yaw chg tr 27.69 tg 32.86 deg
+seed 14 F  potXY shift tr 0.000 tg 0.005 | yaw chg tr 0.02 tg 2.65 deg
+seed 15 F  potXY shift tr 0.040 tg 0.058 | yaw chg tr 9.12 tg 24.90 deg
+seed 16 S  potXY shift tr 0.045 tg 0.027 | yaw chg tr 5.26 tg 21.78 deg
+seed 17 S  potXY shift tr 0.043 tg 0.057 | yaw chg tr 16.33 tg 21.23 deg
+seed 18 F  potXY shift tr 0.026 tg 0.044 | yaw chg tr 31.09 tg 46.46 deg
+seed 19 F  potXY shift tr 0.014 tg 0.037 | yaw chg tr 34.08 tg 29.41 deg
+
+```

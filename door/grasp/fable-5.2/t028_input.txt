@@ -1,0 +1,29 @@
+OUTPUT of code run 27 of at most 150:
+```
+target base pull +64.1   train base pull +79.4   gap +15.3
+   swap door_pos                mean change in target pull cmd   -0.2 (sd 0.2)
+   swap handle_pos              mean change in target pull cmd   -0.1 (sd 0.2)
+   swap hinge                   mean change in target pull cmd   -0.1 (sd 0.1)
+   swap door_to_eef             mean change in target pull cmd   +0.3 (sd 0.4)
+   swap handle_to_eef           mean change in target pull cmd   -4.0 (sd 1.3)
+   swap handle_q                mean change in target pull cmd   +0.0 (sd 0.1)
+   swap joint_pos               mean change in target pull cmd   +3.5 (sd 1.1)
+   swap jcos                    mean change in target pull cmd   +3.3 (sd 1.9)
+   swap jsin                    mean change in target pull cmd   +0.6 (sd 0.8)
+   swap jvel                    mean change in target pull cmd   +0.3 (sd 0.8)
+   swap jacc                    mean change in target pull cmd   +0.0 (sd 0.0)
+   swap eef_pos                 mean change in target pull cmd   -0.5 (sd 0.3)
+   swap eef_quat                mean change in target pull cmd   +1.0 (sd 0.4)
+   swap eef_quat_site           mean change in target pull cmd   -0.3 (sd 0.4)
+   swap grip_qpos               mean change in target pull cmd  +13.2 (sd 3.4)
+   swap grip_qvel               mean change in target pull cmd   +0.2 (sd 0.3)
+   swap grip qpos+qvel          mean change in target pull cmd  +13.4 (sd 3.4)
+   swap finger0 only            mean change in target pull cmd   -4.5 (sd 1.2)
+   swap finger1 only            mean change in target pull cmd  +17.4 (sd 3.6)
+   swap door+handle to eef      mean change in target pull cmd   -3.6 (sd 1.4)
+   swap arm pose (joints,eef)   mean change in target pull cmd   +7.4 (sd 3.4)
+   swap door state              mean change in target pull cmd   -0.3 (sd 0.5)
+train hold: handle in gripper frame mean [0.0265 0.0096 0.0033]  f0 0.024  f1 -0.0067  handle_q 1.56
+target hold: handle in gripper frame mean [0.0262 0.0237 0.0036]  f0 0.0399  f1 -0.0004  handle_q 1.541
+
+```

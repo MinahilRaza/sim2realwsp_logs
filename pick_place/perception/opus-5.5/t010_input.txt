@@ -1,0 +1,11 @@
+OUTPUT of code run 9 of at most 150:
+```
+noise lag-1 autocorr [0.033 0.06  0.027] std [0.0037 0.0038 0.0029]
+3 5 mean|dobs-dtrue| 0.1641 mean|dcorr-dtrue| 0.1666
+6 7 mean|dobs-dtrue| 0.1379 mean|dcorr-dtrue| 0.144
+7 11 mean|dobs-dtrue| 0.0997 mean|dcorr-dtrue| 0.0995
+10 8 mean|dobs-dtrue| 0.1621 mean|dcorr-dtrue| 0.1578
+11 9 mean|dobs-dtrue| 0.122 mean|dcorr-dtrue| 0.1302
+12 9 mean|dobs-dtrue| 0.0994 mean|dcorr-dtrue| 0.1016
+
+```

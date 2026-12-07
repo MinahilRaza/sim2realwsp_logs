@@ -1,0 +1,14 @@
+OUTPUT of code run 86 of at most 150:
+```
+c=0.0 TRAIN  n=75 shift vs rec med -1 [-6,+0] land x med -0.029 [-0.098,+0.026] y med +0.206 [+0.115,+0.273] in 72 in2cm 66 open<carry 0
+c=0.0 TARGET n=8 shift vs rec med +0 [-3,+0] land x med -0.093 [-0.221,-0.060] y med +0.233 [+0.219,+0.274] in 4 in2cm 1 open<carry 0
+c=0.5 TRAIN  n=75 shift vs rec med -3 [-11,+0] land x med -0.013 [-0.100,+0.051] y med +0.182 [+0.090,+0.254] in 74 in2cm 69 open<carry 3
+c=0.5 TARGET n=8 shift vs rec med -5 [-9,+0] land x med -0.095 [-0.193,-0.060] y med +0.238 [+0.212,+0.254] in 4 in2cm 1 open<carry 0
+c=1.0 TRAIN  n=75 shift vs rec med -4 [-19,+0] land x med -0.006 [-0.092,+0.056] y med +0.173 [+0.043,+0.248] in 75 in2cm 70 open<carry 5
+c=1.0 TARGET n=8 shift vs rec med -6 [-18,-1] land x med -0.094 [-0.126,-0.059] y med +0.234 [+0.212,+0.255] in 4 in2cm 3 open<carry 0
+c=1.5 TRAIN  n=75 shift vs rec med -5 [-23,+0] land x med -0.003 [-0.092,+0.056] y med +0.165 [+0.007,+0.239] in 74 in2cm 71 open<carry 6
+c=1.5 TARGET n=8 shift vs rec med -6 [-27,-1] land x med -0.076 [-0.097,-0.059] y med +0.231 [+0.198,+0.253] in 6 in2cm 3 open<carry 0
+c=2.0 TRAIN  n=75 shift vs rec med -5 [-15,+0] land x med -0.001 [-0.092,+0.056] y med +0.167 [+0.049,+0.239] in 75 in2cm 71 open<carry 7
+c=2.0 TARGET n=8 shift vs rec med -9 [-39,-2] land x med -0.063 [-0.097,+0.070] y med +0.230 [+0.024,+0.253] in 6 in2cm 4 open<carry 1
+
+```

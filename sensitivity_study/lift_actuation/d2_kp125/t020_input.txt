@@ -1,0 +1,28 @@
+OUTPUT of code run 18 of at most 150:
+```
+== original
+ step from trigger -4 (n=100, z eef-cube 0.025):  s1.0 a7 med -0.26 p10 -0.56 frac>0 0.00 vz -2.51 vx 1.24 | s0.7 a7 med -0.19 p10 -0.56 frac>0 0.00 vz -2.10 vx 1.88 | s0.4 a7 med -0.21 p10 -0.59 frac>0 0.02 vz -1.62 vx 2.57 | s0.0 a7 med -0.34 p10 -0.67 frac>0 0.03 vz -1.14 vx 3.21
+ step from trigger +0 (n=100, z eef-cube 0.016):  s1.0 a7 med 0.01 p10 -0.41 frac>0 0.59 vz -2.37 vx 1.28 | s0.7 a7 med 0.05 p10 -0.37 frac>0 0.61 vz -1.86 vx 2.00 | s0.4 a7 med 0.00 p10 -0.39 frac>0 0.51 vz -1.26 vx 2.78 | s0.0 a7 med -0.17 p10 -0.52 frac>0 0.16 vz -0.54 vx 3.57
+ step from trigger +3 (n=100, z eef-cube 0.009):  s1.0 a7 med 0.16 p10 -0.32 frac>0 0.63 vz -2.07 vx 0.79 | s0.7 a7 med 0.19 p10 -0.28 frac>0 0.63 vz -1.46 vx 1.66 | s0.4 a7 med 0.12 p10 -0.29 frac>0 0.63 vz -0.63 vx 2.78 | s0.0 a7 med -0.10 p10 -0.40 frac>0 0.23 vz 0.64 vx 4.25
+ step from trigger +6 (n=100, z eef-cube 0.003):  s1.0 a7 med 0.88 p10 -0.07 frac>0 0.81 vz 0.12 vx 2.54 | s0.7 a7 med 0.69 p10 -0.02 frac>0 0.85 vz 0.81 vx 3.31 | s0.4 a7 med 0.53 p10 -0.06 frac>0 0.82 vz 1.56 vx 4.06 | s0.0 a7 med 0.13 p10 -0.23 frac>0 0.65 vz 2.55 vx 5.09
+ step from trigger +10 (n=45, z eef-cube 0.001):  s1.0 a7 med 0.56 p10 -0.02 frac>0 0.89 vz 0.49 vx 2.90 | s0.7 a7 med 0.53 p10 0.04 frac>0 0.91 vz 1.14 vx 3.59 | s0.4 a7 med 0.40 p10 0.06 frac>0 0.93 vz 1.78 vx 4.21 | s0.0 a7 med 0.16 p10 -0.08 frac>0 0.78 vz 2.53 vx 4.87
+== lead+cut wob .45 j1 .6 j3 .85
+ step from trigger -4 (n=100, z eef-cube 0.025):  s1.0 a7 med -0.26 p10 -0.55 frac>0 0.00 vz -1.87 vx 1.60 | s0.7 a7 med -0.20 p10 -0.55 frac>0 0.00 vz -1.58 vx 1.99 | s0.4 a7 med -0.21 p10 -0.58 frac>0 0.02 vz -1.24 vx 2.43 | s0.0 a7 med -0.34 p10 -0.67 frac>0 0.03 vz -0.71 vx 2.98
+ step from trigger +0 (n=100, z eef-cube 0.016):  s1.0 a7 med -0.01 p10 -0.43 frac>0 0.42 vz -1.30 vx 1.94 | s0.7 a7 med 0.03 p10 -0.38 frac>0 0.57 vz -0.96 vx 2.38 | s0.4 a7 med -0.01 p10 -0.39 frac>0 0.46 vz -0.53 vx 2.87 | s0.0 a7 med -0.17 p10 -0.52 frac>0 0.16 vz 0.08 vx 3.47
+ step from trigger +3 (n=100, z eef-cube 0.009):  s1.0 a7 med 0.16 p10 -0.34 frac>0 0.63 vz -0.50 vx 2.22 | s0.7 a7 med 0.16 p10 -0.30 frac>0 0.64 vz -0.10 vx 2.74 | s0.4 a7 med 0.10 p10 -0.29 frac>0 0.60 vz 0.34 vx 3.26 | s0.0 a7 med -0.10 p10 -0.40 frac>0 0.23 vz 0.95 vx 3.90
+ step from trigger +6 (n=100, z eef-cube 0.003):  s1.0 a7 med 0.57 p10 -0.15 frac>0 0.78 vz 0.84 vx 2.73 | s0.7 a7 med 0.47 p10 -0.10 frac>0 0.83 vz 1.22 vx 3.23 | s0.4 a7 med 0.34 p10 -0.10 frac>0 0.78 vz 1.61 vx 3.71 | s0.0 a7 med 0.13 p10 -0.23 frac>0 0.65 vz 2.10 vx 4.29
+ step from trigger +10 (n=45, z eef-cube 0.001):  s1.0 a7 med 0.46 p10 0.07 frac>0 0.93 vz 0.78 vx 2.46 | s0.7 a7 med 0.44 p10 0.07 frac>0 0.96 vz 1.18 vx 3.01 | s0.4 a7 med 0.34 p10 0.06 frac>0 0.93 vz 1.59 vx 3.53 | s0.0 a7 med 0.16 p10 -0.08 frac>0 0.78 vz 2.06 vx 4.08
+== gains only wob .4 j1 .6 j3 .85
+ step from trigger -4 (n=100, z eef-cube 0.025):  s1.0 a7 med -0.26 p10 -0.56 frac>0 0.00 vz -2.05 vx 1.37 | s0.7 a7 med -0.19 p10 -0.56 frac>0 0.00 vz -1.73 vx 1.80 | s0.4 a7 med -0.21 p10 -0.59 frac>0 0.02 vz -1.35 vx 2.28 | s0.0 a7 med -0.34 p10 -0.67 frac>0 0.03 vz -0.76 vx 2.89
+ step from trigger +0 (n=100, z eef-cube 0.016):  s1.0 a7 med 0.01 p10 -0.41 frac>0 0.59 vz -1.55 vx 1.66 | s0.7 a7 med 0.05 p10 -0.37 frac>0 0.61 vz -1.16 vx 2.13 | s0.4 a7 med 0.00 p10 -0.39 frac>0 0.51 vz -0.67 vx 2.69 | s0.0 a7 med -0.17 p10 -0.52 frac>0 0.16 vz 0.02 vx 3.38
+ step from trigger +3 (n=100, z eef-cube 0.009):  s1.0 a7 med 0.16 p10 -0.32 frac>0 0.63 vz -1.19 vx 1.11 | s0.7 a7 med 0.19 p10 -0.28 frac>0 0.63 vz -0.70 vx 1.81 | s0.4 a7 med 0.12 p10 -0.29 frac>0 0.63 vz -0.07 vx 2.67 | s0.0 a7 med -0.10 p10 -0.40 frac>0 0.23 vz 0.90 vx 3.82
+ step from trigger +6 (n=100, z eef-cube 0.003):  s1.0 a7 med 0.88 p10 -0.07 frac>0 0.81 vz 0.43 vx 2.43 | s0.7 a7 med 0.69 p10 -0.02 frac>0 0.85 vz 0.91 vx 2.99 | s0.4 a7 med 0.53 p10 -0.06 frac>0 0.82 vz 1.41 vx 3.54 | s0.0 a7 med 0.13 p10 -0.23 frac>0 0.65 vz 2.07 vx 4.24
+ step from trigger +10 (n=45, z eef-cube 0.001):  s1.0 a7 med 0.56 p10 -0.02 frac>0 0.89 vz 0.77 vx 2.79 | s0.7 a7 med 0.53 p10 0.04 frac>0 0.91 vz 1.21 vx 3.30 | s0.4 a7 med 0.40 p10 0.06 frac>0 0.93 vz 1.61 vx 3.68 | s0.0 a7 med 0.16 p10 -0.08 frac>0 0.78 vz 2.04 vx 4.04
+train t 5 |raw| mean per joint [0.1448 1.9637 0.2774 0.4143 0.4428 0.4787 0.5117] |a|>0.8 frac [0.   1.   0.04 0.1  0.05 0.2  0.15]
+train t 10 |raw| mean per joint [0.1612 2.4235 0.1239 0.2733 0.4075 1.2771 0.1871] |a|>0.8 frac [0.   1.   0.   0.   0.   0.93 0.  ]
+train t 20 |raw| mean per joint [0.0796 2.4643 0.1084 1.037  0.2199 0.4765 0.174 ] |a|>0.8 frac [0.   1.   0.   0.99 0.   0.07 0.  ]
+train t 30 |raw| mean per joint [0.0912 2.4467 0.0496 1.2033 0.1512 0.1266 0.0971] |a|>0.8 frac [0. 1. 0. 1. 0. 0. 0.]
+train t 50 |raw| mean per joint [0.0892 2.3647 0.0541 1.3965 0.103  0.0423 0.0481] |a|>0.8 frac [0. 1. 0. 1. 0. 0. 0.]
+train t 70 |raw| mean per joint [0.0605 1.9409 0.0417 1.3713 0.0743 0.0506 0.0614] |a|>0.8 frac [0. 1. 0. 1. 0. 0. 0.]
+
+```

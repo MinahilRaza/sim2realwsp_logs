@@ -1,0 +1,9 @@
+OUTPUT of code run 85 of at most 150:
+```
+Wc==orig True
+orig  TG r0 t@x 12.6 rad@x -0.058 Pst 0.29 hov 0.00 | rad20 -0.039 z20 +0.009 rad40 -0.027 z40 -0.001 || r1 t@x 13.8 rad@x -0.061 Pst 0.36 hov 0.00 | rad20 -0.046 z20 +0.009 rad40 -0.000 z40 -0.036 (1s)
+A     TG r0 t@x 11.7 rad@x -0.058 Pst 0.29 hov 0.00 | rad20 -0.032 z20 +0.005 rad40 -0.029 z40 +0.014 || r1 t@x 13.5 rad@x -0.058 Pst 0.29 hov 0.00 | rad20 -0.039 z20 +0.006 rad40 +0.001 z40 -0.026 (1s)
+B     TG r0 t@x 12.5 rad@x -0.059 Pst 0.30 hov 0.00 | rad20 -0.042 z20 +0.009 rad40 -0.035 z40 +0.007 || r1 t@x 15.8 rad@x -0.055 Pst 0.28 hov 0.00 | rad20 -0.046 z20 +0.014 rad40 -0.007 z40 -0.021 (2s)
+C     TG r0 t@x 11.6 rad@x -0.058 Pst 0.27 hov 0.00 | rad20 -0.034 z20 +0.005 rad40 -0.032 z40 +0.019 || r1 t@x 14.9 rad@x -0.053 Pst 0.26 hov 0.00 | rad20 -0.039 z20 +0.011 rad40 -0.003 z40 -0.014 (3s)
+
+```

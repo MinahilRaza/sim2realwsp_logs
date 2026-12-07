@@ -1,0 +1,10 @@
+OUTPUT of code run 68 of at most 150:
+```
+ep26 succ0 grasp@98 carry@-1 orig open@431 new open@160 | milk at new open [ 0.204 -0.292  0.881] at orig open [-0.084  0.037  0.961] | h76 at new -1.00 | p0 +0.09 p1 -1.11 | grasped@new 0
+ep49 succ1 grasp@56 carry@-1 orig open@119 new open@85 | milk at new open [ 0.077 -0.079  0.976] at orig open [-0.016  0.125  0.838] | h76 at new +1.00 | p0 +1.92 p1 -0.00 | grasped@new 1
+ep57 succ1 grasp@51 carry@79 orig open@133 new open@71 | milk at new open [ 0.089 -0.035  0.96 ] at orig open [0.037 0.126 0.838] | h76 at new +1.00 | p0 +1.57 p1 -0.30 | grasped@new 0
+ep70 succ1 grasp@56 carry@97 orig open@116 new open@84 | milk at new open [ 0.106 -0.084  0.983] at orig open [-0.016  0.126  0.838] | h76 at new +1.00 | p0 +1.89 p1 -0.04 | grasped@new 1
+ep83 succ1 grasp@60 carry@88 orig open@116 new open@85 | milk at new open [0.114 0.008 0.985] at orig open [-0.012  0.216  0.878] | h76 at new +1.00 | p0 +1.56 p1 -0.26 | grasped@new 1
+ep93 succ1 grasp@56 carry@98 orig open@120 new open@86 | milk at new open [ 0.071 -0.071  0.984] at orig open [-0.061  0.084  0.882] | h76 at new +1.00 | p0 +1.80 p1 -0.07 | grasped@new 1
+
+```

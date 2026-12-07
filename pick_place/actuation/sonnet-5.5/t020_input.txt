@@ -1,0 +1,40 @@
+OUTPUT of code run 18 of at most 150:
+```
+TARGET win13: baseline oscillation power arm 0.344  a7 0.375
+   smooth gripper_qvel     arm 0.275  a7 0.348
+   smooth joint_vel        arm 0.301  a7 0.318
+   smooth joint_acc        arm 0.315  a7 0.361
+   smooth milk_to_eef_pos  arm 0.340  a7 0.377
+   smooth milk_pos         arm 0.343  a7 0.375
+   smooth eef_quat_site    arm 0.343  a7 0.376
+   smooth joint_pos_cos    arm 0.344  a7 0.375
+   smooth eef_quat         arm 0.344  a7 0.374
+   smooth milk_to_eef_quat arm 0.344  a7 0.373
+   smooth joint_pos_sin    arm 0.344  a7 0.375
+   smooth eef_pos          arm 0.344  a7 0.375
+   smooth joint_pos        arm 0.344  a7 0.375
+   smooth milk_quat        arm 0.344  a7 0.376
+   smooth gripper_qpos     arm 0.344  a7 0.321
+   smooth joint_vel+acc                  arm 0.275  a7 0.298
+   smooth vel+acc+gripper vel/pos        arm 0.146  a7 0.127
+   smooth all positional joint           arm 0.339  a7 0.374
+TRAIN win3 (chatter): baseline oscillation power arm 0.558  a7 0.624
+   smooth joint_acc        arm 0.291  a7 0.173
+   smooth joint_vel        arm 0.455  a7 0.594
+   smooth gripper_qvel     arm 0.516  a7 0.616
+   smooth gripper_qpos     arm 0.557  a7 0.622
+   smooth milk_to_eef_pos  arm 0.558  a7 0.624
+   smooth joint_pos_sin    arm 0.558  a7 0.624
+   smooth joint_pos        arm 0.558  a7 0.624
+   smooth eef_quat         arm 0.558  a7 0.624
+   smooth milk_quat        arm 0.558  a7 0.624
+   smooth eef_pos          arm 0.558  a7 0.624
+   smooth joint_pos_cos    arm 0.558  a7 0.624
+   smooth milk_pos         arm 0.558  a7 0.624
+   smooth milk_to_eef_quat arm 0.558  a7 0.624
+   smooth eef_quat_site    arm 0.559  a7 0.625
+   smooth joint_vel+acc                  arm 0.260  a7 0.201
+   smooth vel+acc+gripper vel/pos        arm 0.329  a7 0.223
+   smooth all positional joint           arm 0.559  a7 0.625
+
+```

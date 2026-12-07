@@ -1,0 +1,7 @@
+OUTPUT of code run 13 of at most 150:
+```
+clipped input columns: [(np.str_('joint_acc[2]'), 1), (np.str_('gripper_qvel[0]'), 2)] of 10000 samples
+clip frac in handle cols (3-5,10-12): [0. 0. 0. 0. 0. 0.]
+['b0'] ['b0.npy']
+
+```

@@ -1,0 +1,61 @@
+OUTPUT of code run 103 of at most 150:
+```
+===== rebuild_robot_fields (564 chars) =====
+def rebuild_robot_fields(o, r, qn, ref_quat):
+    p, R7w = fk_eef(qn, r); Re = R7w @ Rtool
+    qe = mat_to_quat(Re); sgn = np.sign((qe * ref_quat).sum(-1, keepdims=True)); sgn[sgn == 0] = 1; qe = qe * sgn
+    qs = mat_to_quat(Re @ Rsite); qs = qs * np.where(qs[..., 3:4] < 0, -1.0, 1.0)
+    o[..., F[f'robot{r}_joint_pos']] = qn; o[..., F[f'robot{r}_joint_pos_cos']] = np.cos(qn); o[..., F[f'robot{r}_joint_pos_sin']] = np.sin(qn)
+    o[..., F[f'robot{r}_eef_pos']] = p; o[..., F[f'robot{r}_eef_quat']] = qe; o[..., F[f'robot{r}_eef_quat_site']] = qs
+    return p
+
+===== move_robot (551 chars) =====
+def move_robot(obs, r, dp):
+    """obs variant with robot r's gripper displaced by dp (world), all dependent fields updated"""
+    o = obs.copy(); q = o[..., F[f'robot{r}_joint_pos']]
+    qn = ik_shift(q, r, np.broadcast_to(dp, q.shape[:-1] + (3,)))
+    o[..., F[f'robot{r}_joint_pos']] = qn; o[..., F[f'robot{r}_joint_pos_cos']] = np.cos(qn); o[..., F[f'robot{r}_joint_pos_sin']] = np.sin(qn)
+    pn, _ = fk_eef(qn, r)
+    o[..., F[f'robot{r}_eef_pos']] = pn
+    o[..., F[f'gripper{r}_to_handle{r}']] = o[..., F[f'handle{r}_xpos']] - pn
+    return o
+
+===== build_obs (1077 chars) =====
+def build_obs(pot19, st):
+    """pot19: [N,19] pot/handle fields (g2h recomputed); st: dict per robot r -> (q, v, acc, grip4, qsign)"""
+    N = pot19.shape[0]; o = np.zeros((N, 119)); o[:, :13] = pot19[:, :13]
+    for r in (0, 1):
+        q, v, ac, g4, prevq = st[r]
+        p, R7w = fk_eef(q, r); Re = R7w @ Rtool
+        qe = mat_to_quat(Re); sgn = np.sign((qe * prevq).sum(-1, keepdims=True)); sgn[sgn == 0] = 1; qe = qe * sgn
+        qs = mat_to_quat(Re @ Rsite); qs = qs * np.where(qs[:, 3:4] < 0, -1.0, 1.0)
+        o[:, F[f'robot{r}_joint_pos']] = q; o[:, F[f'robot{r}_joint_pos_cos']] = np.cos(q); o[:, F[f'robot{r}_joint_pos_sin']] = np.sin(q)
+        o[:, F[f'robot{r}_joint_vel']] = v; o[:, F[f'robot{r}_joint_acc']] = ac; o[:, F[f'robot{r}_eef_pos']] = p
+        o[:, F[f'robot{r}_eef_quat']] = qe; o[:, F[f'robot{r}_eef_quat_site']] = qs
+        o[:, F[f'robot{r}_gripper_qpos']] = g4[:, :2]; o[:, F[f'robot{r}_gripper_qvel']] = g4[:, 2:]
+        o[:, F[f'gripper{r}_to_handle{r}']] = o[:, F[f'handle{r}_xpos']] - p
+        st[r] = (q, v, ac, g4, qe)
+    return o
+
+===== yaw_of (124 chars) =====
+def yaw_of(obs):
+    R = quat_to_mat(obs[..., F['pot_quat']])
+    return np.degrees(np.arctan2(R[..., 1, 0], R[..., 0, 0]))
+
+===== yaw_rel (86 chars) =====
+def yaw_rel(obs0):
+    y = yaw_of(obs0); return ((y - 180.0 + 180.0) % 360.0) - 180.0
+
+pot_pos mean [-0.004  -0.0015  0.87  ] min [-0.0297 -0.0299  0.87  ] max [0.0295 0.0298 0.87  ]
+pot_quat examples (x,y,z,w): [[ 0.      0.      0.9551 -0.2961]
+ [ 0.      0.      0.9551 -0.2961]
+ [ 0.      0.      0.9777 -0.2099]] | yaw_rel examples [34.5 34.5 24.2]
+robot0 home joints mean [-0.0031  0.2001 -0.0008 -2.6154 -0.0001  2.9446  0.786 ] sd [0.0173 0.0171 0.0207 0.0161 0.0197 0.0201 0.0186]
+   joint vel max |.| 0.0000 acc max |.| 4.6059 gripper qpos [ 0.0208 -0.0208] qvel [0. 0.] | qpos sd [0. 0.]
+   eef_quat ex [ 0.7044  0.7059  0.0526 -0.0516] eef_quat_site ex [-0.001   0.9973  0.0737  0.0007]
+robot1 home joints mean [ 0.0022  0.1956  0.0029 -2.6153  0.0009  2.9393  0.787 ] sd [0.0209 0.0204 0.0205 0.0193 0.0188 0.0197 0.0216]
+   joint vel max |.| 0.0000 acc max |.| 4.6122 gripper qpos [ 0.0208 -0.0208] qvel [0. 0.] | qpos sd [0. 0.]
+   eef_quat ex [ 0.71   -0.701   0.0503  0.0449] eef_quat_site ex [0.9977 0.0063 0.0038 0.0673]
+handle0 - pot (pot frame) ex: [0.    0.155 0.06 ] | handle1: [-0.    -0.155  0.06 ]
+
+```

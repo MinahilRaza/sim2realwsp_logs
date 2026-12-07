@@ -1,0 +1,12 @@
+OUTPUT of code run 38 of at most 150:
+```
+TARGET ramp delta 0.0: gap at onset-12 med 0.0790 p10 0.0714 | gap at onset med 0.0787 p10 0.0750 | frac gap(onset)<0.06: 0.02
+TARGET ramp delta 0.3: gap at onset-12 med 0.0768 p10 0.0642 | gap at onset med 0.0710 p10 0.0582 | frac gap(onset)<0.06: 0.13
+TARGET ramp delta 0.5: gap at onset-12 med 0.0753 p10 0.0450 | gap at onset med 0.0635 p10 0.0085 | frac gap(onset)<0.06: 0.46
+TARGET ramp delta 0.7: gap at onset-12 med 0.0714 p10 0.0056 | gap at onset med 0.0517 p10 0.0002 | frac gap(onset)<0.06: 0.79
+TRAIN ramp delta 0.0: gap at onset-12 med 0.0797 p10 0.0766 | gap at onset med 0.0773 p10 0.0695 | frac gap(onset)<0.06: 0.02
+TRAIN ramp delta 0.3: gap at onset-12 med 0.0790 p10 0.0547 | gap at onset med 0.0604 p10 0.0252 | frac gap(onset)<0.06: 0.37
+TRAIN ramp delta 0.5: gap at onset-12 med 0.0786 p10 0.0078 | gap at onset med 0.0378 p10 0.0002 | frac gap(onset)<0.06: 0.84
+TRAIN ramp delta 0.7: gap at onset-12 med 0.0773 p10 0.0003 | gap at onset med 0.0216 p10 0.0000 | frac gap(onset)<0.06: 0.94
+
+```

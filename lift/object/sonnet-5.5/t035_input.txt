@@ -1,0 +1,19 @@
+OUTPUT of code run 34 of at most 150:
+```
+a_grip at stall states (t_stall .. +5) orig, and with each input group replaced by its value 6 steps earlier (pre-stall motion)
+mean a_grip at stall states: 0.449
+cube_pos+quat (0:7)          mean d a_grip when replaced: -0.020
+g2c (7:10)                   mean d a_grip when replaced: +0.006
+joint_pos+cos+sin (10:31)    mean d a_grip when replaced: -0.104
+joint_vel (31:38)            mean d a_grip when replaced: -0.470
+joint_acc (38:45)            mean d a_grip when replaced: -0.023
+eef_pos (45:48)              mean d a_grip when replaced: +0.021
+eef_quat (48:56)             mean d a_grip when replaced: -0.208
+gripper (56:60)              mean d a_grip when replaced: -0.217
+2 |qd| pre 0.048 -> stall 0.048 ; |qacc| pre 0.06 -> stall(t..t+3) 0.29
+6 |qd| pre 0.048 -> stall 0.045 ; |qacc| pre 0.05 -> stall(t..t+3) 0.35
+16 |qd| pre 0.049 -> stall 0.034 ; |qacc| pre 0.10 -> stall(t..t+3) 0.47
+18 |qd| pre 0.049 -> stall 0.040 ; |qacc| pre 0.06 -> stall(t..t+3) 0.32
+vel+acc together replaced: -0.518
+
+```

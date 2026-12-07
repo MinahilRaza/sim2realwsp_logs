@@ -1,0 +1,27 @@
+OUTPUT of code run 17 of at most 150:
+```
+TARGET seed 0
+66 eefz 0.9556 dzc 0.0932 dxy 0.014 vz_cmd  -2.59 grip -0.80 q 0.0798 tilt 0 ph [0 0 0]
+69 eefz 0.9531 dzc 0.0906 dxy 0.012 vz_cmd -10.45 grip -0.34 q 0.0798 tilt 0 ph [0 0 0]
+72 eefz 0.9488 dzc 0.0864 dxy 0.012 vz_cmd -16.11 grip +0.78 q 0.0778 tilt 0 ph [0 0 0]
+75 eefz 0.9372 dzc 0.0747 dxy 0.016 vz_cmd -33.12 grip +0.07 q 0.0606 tilt 0 ph [0 0 0]
+78 eefz 0.9206 dzc 0.0581 dxy 0.018 vz_cmd -22.57 grip -0.29 q 0.0432 tilt 0 ph [0 0 0]
+81 eefz 0.9111 dzc 0.0486 dxy 0.012 vz_cmd  -9.46 grip -1.00 q 0.0538 tilt 0 ph [1 0 0]
+84 eefz 0.9049 dzc 0.0424 dxy 0.010 vz_cmd -13.35 grip +0.39 q 0.0719 tilt 0 ph [1 0 0]
+87 eefz 0.8981 dzc 0.0356 dxy 0.010 vz_cmd -50.26 grip +0.66 q 0.0657 tilt 0 ph [1 0 0]
+90 eefz 0.8976 dzc 0.0354 dxy 0.007 vz_cmd  +5.37 grip +1.00 q 0.0514 tilt 2 ph [1 0 0]
+93 eefz 0.9041 dzc 0.0366 dxy 0.006 vz_cmd  +3.77 grip +1.00 q 0.0459 tilt 4 ph [1 0 0]
+96 eefz 0.9067 dzc 0.0367 dxy 0.006 vz_cmd  +4.10 grip +1.00 q 0.0454 tilt 4 ph [1 0 0]
+99 eefz 0.9091 dzc 0.0369 dxy 0.006 vz_cmd  +4.66 grip +1.00 q 0.0450 tilt 5 ph [1 0 0]
+102 eefz 0.9117 dzc 0.0370 dxy 0.007 vz_cmd  +5.65 grip +1.00 q 0.0446 tilt 5 ph [1 0 0]
+105 eefz 0.9150 dzc 0.0371 dxy 0.007 vz_cmd +16.01 grip +1.00 q 0.0443 tilt 6 ph [1 0 0]
+108 eefz 0.9227 dzc 0.0372 dxy 0.008 vz_cmd +33.29 grip +1.00 q 0.0438 tilt 7 ph [1 0 0]
+111 eefz 0.9371 dzc 0.0374 dxy 0.008 vz_cmd +38.49 grip +1.00 q 0.0435 tilt 7 ph [1 0 0]
+114 eefz 0.9535 dzc 0.0375 dxy 0.008 vz_cmd  +5.49 grip +1.00 q 0.0433 tilt 7 ph [1 0 0]
+117 eefz 0.9606 dzc 0.0377 dxy 0.008 vz_cmd +10.04 grip +1.00 q 0.0431 tilt 8 ph [1 0 0]
+120 eefz 0.9673 dzc 0.0378 dxy 0.009 vz_cmd +45.67 grip +1.00 q 0.0429 tilt 8 ph [1 0 0]
+123 eefz 0.9849 dzc 0.0380 dxy 0.009 vz_cmd +46.71 grip +1.00 q 0.0427 tilt 8 ph [1 0 0]
+126 eefz 1.0052 dzc 0.0383 dxy 0.009 vz_cmd +24.49 grip +1.00 q 0.0425 tilt 8 ph [1 1 1]
+129 eefz 1.0174 dzc 0.0384 dxy 0.009 vz_cmd  +6.46 grip +1.00 q 0.0423 tilt 8 ph [1 1 1]
+
+```

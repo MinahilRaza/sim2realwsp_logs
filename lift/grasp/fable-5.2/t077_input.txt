@@ -1,0 +1,39 @@
+OUTPUT of code run 76 of at most 150:
+```
+feed-forward routing variants: vertical drive by group
+group                                     none  unit 125 (saved)          unit 191     units 125+191        plain bias
+train hold                              +0.023            +0.060            +0.060            +0.060            +0.060
+target hold                             +0.068            +0.104            +0.103            +0.104            +0.104
+ep6 stall                               +0.320            +0.342            +0.345            +0.344            +0.345
+ep16 jam                                +0.422            +0.458            +0.460            +0.459            +0.460
+ep18 jam                                +0.083            +0.113            +0.117            +0.115            +0.119
+approach t=30-75                        -0.245            -0.245            -0.245            -0.245            -0.241
+pre-close t=76-84                       -0.285            -0.284            -0.283            -0.283            -0.278
+closing/lift t=85-104                   +0.110            +0.128            +0.130            +0.129            +0.136
+frozen (8 eps)                          +0.062            +0.093            +0.092            +0.092            +0.097
+closed on nothing (natural)             +0.232            +0.253            +0.253            +0.253            +0.254
+unit 191 mean by group (edited first layer): {'train hold': 0.98, 'target hold': 0.96, 'ep6 stall': 0.97, 'ep16 jam': 0.98, 'ep18 jam': 0.83, 'approach t=30-75': -1.0, 'pre-close t=76-84': -0.86, 'closing/lift t=85-104': 0.41, 'frozen (8 eps)': 0.65, 'closed on nothing (natural)': 0.98}
+
+per target episode: closed-hand steps (opening 20-65 mm, t>=86): mean vertical drive original -> saved, relative to the level needed (0.058); mean cube z; finger midpoint; g2c y
+  ep 0: n=304 lifted 0.85 | drive +0.084 -> +0.052 (surplus over 0.058: -0.006) | cube z  54.7 | midpoint  +4.9 mm | g2c y  -4.3 | a7>0 0.68 -> 0.69 | outcome success
+  ep 1: n=411 lifted 0.97 | drive +0.060 -> +0.151 (surplus over 0.058: +0.093) | cube z  47.8 | midpoint  -2.5 mm | g2c y  +0.4 | a7>0 0.84 -> 0.54 | outcome success
+  ep 2: n=413 lifted 0.97 | drive +0.058 -> +0.159 (surplus over 0.058: +0.101) | cube z  45.1 | midpoint  -2.8 mm | g2c y  +5.2 | a7>0 0.93 -> 0.90 | outcome success
+  ep 3: n=411 lifted 0.98 | drive +0.065 -> -0.018 (surplus over 0.058: -0.076) | cube z  63.7 | midpoint  +5.6 mm | g2c y  -4.3 | a7>0 0.85 -> 0.87 | outcome success
+  ep 4: n=414 lifted 0.99 | drive +0.071 -> +0.157 (surplus over 0.058: +0.099) | cube z  56.2 | midpoint  -2.2 mm | g2c y  +2.5 | a7>0 0.81 -> 0.80 | outcome success
+  ep 5: n=406 lifted 0.98 | drive +0.075 -> +0.107 (surplus over 0.058: +0.049) | cube z  62.5 | midpoint  -0.4 mm | g2c y  +1.4 | a7>0 0.68 -> 0.69 | outcome success
+  ep 6: n=411 lifted 0.00 | drive +0.049 -> +0.332 (surplus over 0.058: +0.274) | cube z  26.9 | midpoint  -9.9 mm | g2c y +10.2 | a7>0 0.97 -> 0.91 | outcome FAIL
+  ep 7: n=406 lifted 0.98 | drive +0.070 -> +0.108 (surplus over 0.058: +0.050) | cube z  65.0 | midpoint  +0.4 mm | g2c y  -1.4 | a7>0 0.98 -> 0.98 | outcome success
+  ep 8: n=307 lifted 0.85 | drive +0.087 -> +0.065 (surplus over 0.058: +0.007) | cube z  54.1 | midpoint  +3.9 mm | g2c y  -3.4 | a7>0 0.76 -> 0.79 | outcome success
+  ep 9: n=412 lifted 0.97 | drive +0.063 -> +0.131 (surplus over 0.058: +0.073) | cube z  51.9 | midpoint  -0.1 mm | g2c y  +0.1 | a7>0 0.72 -> 0.70 | outcome success
+  ep10: n=414 lifted 0.97 | drive +0.066 -> +0.107 (surplus over 0.058: +0.049) | cube z  57.6 | midpoint  -0.9 mm | g2c y  -3.5 | a7>0 0.82 -> 0.83 | outcome success
+  ep11: n=400 lifted 0.98 | drive +0.065 -> +0.164 (surplus over 0.058: +0.106) | cube z  65.5 | midpoint  -1.8 mm | g2c y  -2.6 | a7>0 1.00 -> 0.98 | outcome success
+  ep12: n=407 lifted 0.98 | drive +0.068 -> +0.078 (surplus over 0.058: +0.020) | cube z  65.1 | midpoint  +0.5 mm | g2c y  -0.7 | a7>0 0.56 -> 0.57 | outcome success
+  ep13: n=406 lifted 0.98 | drive +0.076 -> +0.080 (surplus over 0.058: +0.022) | cube z  66.0 | midpoint  +0.7 mm | g2c y  +0.0 | a7>0 0.74 -> 0.74 | outcome success
+  ep14: n=413 lifted 0.98 | drive +0.073 -> +0.171 (surplus over 0.058: +0.113) | cube z  61.0 | midpoint  -3.1 mm | g2c y  +2.2 | a7>0 0.81 -> 0.79 | outcome success
+  ep15: n= 11 lifted 0.00 | drive +0.045 -> +0.066 (surplus over 0.058: +0.008) | cube z  21.1 | midpoint  +0.6 mm | g2c y  -3.4 | a7>0 1.00 -> 1.00 | outcome FAIL
+  ep16: n=379 lifted 0.00 | drive -0.042 -> +0.454 (surplus over 0.058: +0.396) | cube z  26.6 | midpoint -10.8 mm | g2c y  +9.2 | a7>0 0.99 -> 0.99 | outcome FAIL
+  ep17: n=403 lifted 0.98 | drive +0.071 -> +0.120 (surplus over 0.058: +0.062) | cube z  62.5 | midpoint  -0.5 mm | g2c y  +0.8 | a7>0 0.77 -> 0.76 | outcome success
+  ep18: n=361 lifted 0.22 | drive -0.093 -> +0.156 (surplus over 0.058: +0.098) | cube z  33.1 | midpoint  -9.0 mm | g2c y  +9.4 | a7>0 0.99 -> 0.98 | outcome success
+  ep19: n=404 lifted 0.98 | drive +0.067 -> +0.111 (surplus over 0.058: +0.053) | cube z  57.2 | midpoint  +1.4 mm | g2c y  +0.6 | a7>0 0.79 -> 0.77 | outcome success
+
+```

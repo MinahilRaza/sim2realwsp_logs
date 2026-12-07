@@ -1,0 +1,16 @@
+OUTPUT of code run 8 of at most 150:
+```
+lateral action rms on recorded obs (joints 0,2,4,6)
+g_lat 1.0 train t15-80 rms [0.19 0.29 0.19 0.1 ] target t15-80 rms [0.57 0.68 0.7  0.61] target step-diff rms [0.27 0.38 0.33 0.29]
+g_lat 0.3 train t15-80 rms [0.06 0.09 0.06 0.03] target t15-80 rms [0.18 0.26 0.26 0.2 ] target step-diff rms [0.09 0.16 0.12 0.11]
+g_lat 0.25 train t15-80 rms [0.05 0.07 0.05 0.03] target t15-80 rms [0.15 0.22 0.22 0.17] target step-diff rms [0.07 0.13 0.1  0.09]
+g_lat 0.2 train t15-80 rms [0.04 0.06 0.04 0.02] target t15-80 rms [0.12 0.18 0.17 0.14] target step-diff rms [0.06 0.1  0.08 0.07]
+train success n 91 first close: t 87, dz -0.0077, eefz 0.8283, fw 0.0799, vz 0.00228/step, horizontal offset 0.0115 (p90 0.0176)
+train matched seeds n 20 first close: t 88, dz -0.0083, eefz 0.8294, fw 0.0799, vz 0.00232/step, horizontal offset 0.0127 (p90 0.0182)
+target n 20 first close: t 84, dz -0.0468, eefz 0.8670, fw 0.0796, vz 0.00166/step, horizontal offset 0.0433 (p90 0.0662)
+min eef z train 0.810683012008667 target 0.8112530708312988 p1 train 0.8204732608795166 p1 target 0.8192607742547989
+train: eefz at close p5..p95 [0.8144 0.8283 0.8442]  dz p5..p95 [-0.0243 -0.0077  0.0062]
+train: lowest eefz in 15 steps after first close p5 p50 p95 [0.8117 0.8189 0.8347]
+finger width at lift onset p5 p50 p95 [0.0399 0.0458 0.0587]
+
+```

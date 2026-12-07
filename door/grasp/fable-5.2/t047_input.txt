@@ -1,0 +1,27 @@
+OUTPUT of code run 46 of at most 150:
+```
+commanded depth change of handle in gripper frame, mm/step (+ = retreat, - = advance) / gripper cmd a7 ; bins of handle depth hl_x (m): 15-30,30-40,40-50,50-65,65-85,85-120,120-200 mm
+TRAIN
+orig, recorded fingers               -4.7/+0.07(n1705)   -2.9/-0.25(n1245)  -12.2/-0.51(n 936)   -5.3/-0.31(n  55)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+EDIT, recorded fingers               -4.2/+0.05(n1705)   +0.2/-0.34(n1245)  -11.2/-0.51(n 936)   -4.8/-0.31(n  55)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+orig, stuck (0,-.038)               -25.3/+0.48(n1705)  -26.5/+0.03(n1245)  -28.3/-0.31(n 936)  -30.2/-0.11(n  55)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+EDIT, stuck (0,-.038)               +27.2/-0.63(n1705)  +26.3/-1.06(n1245)  +22.6/-1.47(n 936)  +20.5/-1.16(n  55)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+EDIT, half-lag (.02,-.038)          +19.0/-0.47(n1705)  +14.5/-0.91(n1245)   +9.2/-1.34(n 936)   +9.1/-1.04(n  55)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+EDIT, lag 7mm (.032,-.039)          +11.5/-0.34(n1705)   +5.2/-0.80(n1245)   -0.2/-1.25(n 936)   +1.7/-0.99(n  55)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+orig, both closed (0,0)             +22.7/-0.58(n1705)  +22.7/-1.10(n1245)  +19.3/-1.58(n 936)  +14.2/-1.24(n  55)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+orig, sym 15mm                       +2.8/-0.17(n1705)   -1.5/-0.69(n1245)   -6.4/-1.17(n 936)   -7.1/-0.88(n  55)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+orig, fully open                    -33.1/+0.73(n1705)  -34.2/+0.14(n1245)  -35.1/-0.28(n 936)  -34.6/-0.24(n  55)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+EDIT, fully open                    -33.1/+0.73(n1705)  -34.2/+0.13(n1245)  -35.0/-0.28(n 936)  -34.4/-0.24(n  55)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+TARGET
+orig, recorded fingers               -4.0/+0.05(n 374)  -10.0/-0.21(n 420)   -7.6/-0.36(n 110)   -5.0/-0.39(n   8)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+EDIT, recorded fingers               -1.2/+0.00(n 374)  +11.2/-0.68(n 420)   -2.2/-0.45(n 110)   -4.5/-0.39(n   8)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+orig, stuck (0,-.038)               -26.0/+0.53(n 374)  -27.2/-0.05(n 420)  -29.1/-0.08(n 110)  -29.4/-0.11(n   8)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+EDIT, stuck (0,-.038)               +25.2/-0.58(n 374)  +27.7/-1.21(n 420)  +20.2/-1.33(n 110)  +20.3/-1.32(n   8)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+EDIT, half-lag (.02,-.038)          +17.3/-0.43(n 374)  +14.7/-1.06(n 420)   +6.3/-1.16(n 110)   +7.3/-1.16(n   8)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+EDIT, lag 7mm (.032,-.039)          +10.3/-0.30(n 374)   +4.3/-0.94(n 420)   -3.6/-1.04(n 110)   -1.0/-1.07(n   8)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+orig, both closed (0,0)             +20.5/-0.53(n 374)  +25.1/-1.29(n 420)  +16.7/-1.42(n 110)  +14.9/-1.40(n   8)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+orig, sym 15mm                       +1.3/-0.12(n 374)   -0.9/-0.86(n 420)  -10.0/-0.94(n 110)   -8.4/-0.95(n   8)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+orig, fully open                    -33.3/+0.77(n 374)  -35.0/+0.03(n 420)  -36.4/-0.01(n 110)  -34.1/-0.22(n   8)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+EDIT, fully open                    -33.3/+0.77(n 374)  -35.0/+0.03(n 420)  -36.3/-0.01(n 110)  -33.9/-0.21(n   8)   +nan/ +nan(n   0)   +nan/ +nan(n   0)   +nan/ +nan(n   0)
+
+```

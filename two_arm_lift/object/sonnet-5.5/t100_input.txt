@@ -1,0 +1,14 @@
+OUTPUT of code run 99 of at most 150:
+```
+clip_obs 10.0 SD g2h z 0.024826859870605514 0.02268950282006722 MU -0.004268260209713764 0.0045494900502434715
+TR r0 gate mean: all 0.000 stalled 0.002 held 0.000 t<8 0.000
+TR r1 gate mean: all 0.000 stalled 0.003 held 0.000 t<8 0.000
+TG r0 gate mean: all 0.405 stalled 0.959 held 0.003 t<8 0.158
+TG r1 gate mean: all 0.287 stalled 0.894 held 0.002 t<8 0.152
+B              TR: mean|da| 0.011 hold dh r0 -0.1cm r1 -0.1cm || TG: mean|da| 0.129 hold dh r0 +2.1cm r1 +2.1cm
+E=B+band1.5    TR: mean|da| 0.025 hold dh r0 -0.1cm r1 -0.1cm || TG: mean|da| 0.206 hold dh r0 +2.1cm r1 +2.1cm
+E stalls: r0 orig: z -22.0 out +14.9; r0 B: z -19.4 out +15.3; r0 E: z -4.4 out +17.8; r1 orig: z -18.0 out +6.6; r1 B: z -13.8 out +8.1; r1 E: z +4.5 out +10.5;
+E TG r0 t@x 15.4 rad@x -0.051 Pst 0.26 hov 0.00 | rad20 -0.036 z20 +0.008 rad40 -0.022 z40 +0.013 || r1 t@x 15.9 rad@x -0.052 Pst 0.25 hov 0.00 | rad20 -0.040 z20 +0.017 rad40 +0.000 z40 +0.003
+E TR r0 t@x 24.2 rad@x -0.016 Pst 0.09 hov 0.00 | rad20 -0.032 z20 +0.040 rad40 +0.016 z40 -0.003 || r1 t@x 25.1 rad@x -0.026 Pst 0.13 hov 0.00 | rad20 -0.038 z20 +0.043 rad40 +0.011 z40 -0.018
+
+```

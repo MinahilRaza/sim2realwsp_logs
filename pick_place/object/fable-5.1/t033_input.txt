@@ -1,0 +1,28 @@
+OUTPUT of code run 32 of at most 150:
+```
+TARGET plunges, fingers forced open: tc, edited close step, rel z there, eefz-top (world), lowest rel z reached on recorded traj within tc..tc+25
+  ep 0 seed 0 (orig S): tc=72 close@85 relz=0.037 eefz-top=-0.022; min relz on traj 0.029
+  ep 1 seed 1 (orig F): tc=95 close@107 relz=0.050 eefz-top=-0.004; min relz on traj 0.047
+  ep 3 seed 3 (orig S): tc=100 close@104 relz=0.037 eefz-top=-0.019; min relz on traj 0.032
+  ep 4 seed 4 (orig F): tc=93 close@113 relz=0.037 eefz-top=-0.016; min relz on traj 0.034
+  ep 5 seed 5 (orig F): tc=75 close@99 relz=0.044 eefz-top=-0.016; min relz on traj 0.041
+  ep 6 seed 6 (orig S): tc=73 close@84 relz=0.037 eefz-top=-0.023; min relz on traj 0.025
+  ep11 seed11 (orig S): tc=88 close@102 relz=0.036 eefz-top=-0.016; min relz on traj 0.022
+  ep12 seed12 (orig S): tc=67 close@74 relz=0.035 eefz-top=-0.024; min relz on traj 0.028
+  ep13 seed15 (orig F): tc=203 close@206 relz=0.035 eefz-top=-0.029; min relz on traj 0.027
+  ep14 seed24 (orig F): tc=89 close@109 relz=0.036 eefz-top=-0.018; min relz on traj 0.036
+  ep15 seed25 (orig F): tc=87 close@93 relz=0.037 eefz-top=-0.016; min relz on traj 0.037
+  ep16 seed35 (orig F): tc=93 close@117 relz=0.057 eefz-top=+0.002; min relz on traj 0.051
+  ep17 seed37 (orig F): tc=85 close@108 relz=0.041 eefz-top=-0.011; min relz on traj 0.039
+  ep18 seed39 (orig F): tc=112 close@134 relz=0.037 eefz-top=-0.039; min relz on traj 0.034
+  ep19 seed40 (orig F): tc=99 no close within 25 steps; min relz on traj 0.045
+
+TRAIN plunges, fingers forced open: delay distribution of edited close (steps after tc), and fraction reaching close within 25 steps on recorded traj
+  close within 25 steps: 44 of 47; delays pct 10/50/90: [ 1.6  7.  12.7]; rel z at close pct 10/50/90: [0.035 0.044 0.053]
+  training episodes where recorded trajectory never goes below rel z 0.04 before lift: 3
+
+HOLD (train, fingers closed): frac a7<0 orig 0.093 edited 0.092; max |delta a7| 0.075
+HOLD (target): frac a7<0 orig 0.093 edited 0.092
+after release (40 steps): frac a7<0 orig 0.622 edited 0.992
+
+```

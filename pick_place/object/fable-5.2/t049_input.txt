@@ -1,0 +1,66 @@
+OUTPUT of code run 48 of at most 150:
+```
+saved == cand_C(d0=0.0114,c=6): {'W0': True, 'b0': True, 'W1': True, 'b1': True, 'W2': True, 'b2': True}
+raw_out is pre-clip? [5.1618 5.1124 5.093 ] [1. 1. 1.] [1. 1. 1.]
+=== target seed 1
+   88 h +0.091 gap 0.0798 | grip raw: rec -0.63  orig/openfing -0.62  edit/rec -6.54  edit/openfing -6.53 | cmd dz mm: rec  -4.3 orig/open  -4.3 edit/open  -4.2 | tilt 0.1
+   89 h +0.090 gap 0.0798 | grip raw: rec -0.56  orig/openfing -0.56  edit/rec -6.47  edit/openfing -6.47 | cmd dz mm: rec  -6.2 orig/open  -6.3 edit/open  -6.1 | tilt 0.0
+   90 h +0.089 gap 0.0798 | grip raw: rec -0.40  orig/openfing -0.40  edit/rec -6.32  edit/openfing -6.31 | cmd dz mm: rec  -8.0 orig/open  -8.0 edit/open  -7.8 | tilt 0.0
+   91 h +0.088 gap 0.0798 | grip raw: rec -0.29  orig/openfing -0.28  edit/rec -6.21  edit/openfing -6.20 | cmd dz mm: rec  -9.5 orig/open  -9.6 edit/open  -9.5 | tilt 0.0
+   92 h +0.087 gap 0.0798 | grip raw: rec -0.23  orig/openfing -0.23  edit/rec -6.15  edit/openfing -6.14 | cmd dz mm: rec -11.9 orig/open -11.9 edit/open -11.8 | tilt 0.1
+   93 h +0.085 gap 0.0798 | grip raw: rec -0.08  orig/openfing -0.07  edit/rec -5.97  edit/openfing -5.96 | cmd dz mm: rec -14.0 orig/open -14.1 edit/open -13.7 | tilt 0.0
+   94 h +0.083 gap 0.0798 | grip raw: rec +0.24  orig/openfing +0.25  edit/rec -5.64  edit/openfing -5.64 | cmd dz mm: rec -14.3 orig/open -14.4 edit/open -13.8 | tilt 0.0
+   95 h +0.081 gap 0.0778 | grip raw: rec +1.62  orig/openfing +0.31  edit/rec -4.25  edit/openfing -5.62 | cmd dz mm: rec -17.3 orig/open -16.2 edit/open -15.7 | tilt 0.1
+   96 h +0.079 gap 0.0734 | grip raw: rec +0.71  orig/openfing -0.07  edit/rec -5.27  edit/openfing -6.01 | cmd dz mm: rec -51.2 orig/open -23.3 edit/open -23.3 | tilt 0.1
+   97 h +0.075 gap 0.0674 | grip raw: rec +0.67  orig/openfing +0.84  edit/rec -5.28  edit/openfing -5.10 | cmd dz mm: rec -27.6 orig/open -27.5 edit/open -27.6 | tilt 0.0
+   98 h +0.070 gap 0.0606 | grip raw: rec +1.54  orig/openfing +1.09  edit/rec -4.31  edit/openfing -4.88 | cmd dz mm: rec -25.9 orig/open -16.2 edit/open -16.2 | tilt 0.0
+   99 h +0.065 gap 0.0532 | grip raw: rec +1.02  orig/openfing +1.18  edit/rec -4.87  edit/openfing -4.80 | cmd dz mm: rec -24.1 orig/open -19.8 edit/open -19.7 | tilt 0.0
+  100 h +0.061 gap 0.0455 | grip raw: rec -0.67  orig/openfing -0.16  edit/rec -6.59  edit/openfing -6.09 | cmd dz mm: rec -47.8 orig/open -13.0 edit/open -13.2 | tilt 0.0
+  101 h +0.057 gap 0.0439 | grip raw: rec +1.02  orig/openfing +2.28  edit/rec -4.90  edit/openfing -3.65 | cmd dz mm: rec -22.5 orig/open -22.8 edit/open -22.9 | tilt 0.3
+  102 h +0.055 gap 0.0424 | grip raw: rec -0.26  orig/openfing +1.52  edit/rec -6.01  edit/openfing -4.43 | cmd dz mm: rec -24.3 orig/open +13.6 edit/open +13.3 | tilt 0.3
+  103 h +0.054 gap 0.0426 | grip raw: rec +3.50  orig/openfing +4.68  edit/rec -2.47  edit/openfing -1.32 | cmd dz mm: rec -22.7 orig/open  +7.4 edit/open  +9.1 | tilt 0.8
+  104 h +0.054 gap 0.0417 | grip raw: rec +0.50  orig/openfing +3.61  edit/rec -5.40  edit/openfing -2.34 | cmd dz mm: rec  -2.8 orig/open +20.3 edit/open +20.3 | tilt 1.0
+  105 h +0.055 gap 0.0384 | grip raw: rec +4.48  orig/openfing +5.83  edit/rec -1.47  edit/openfing -0.19 | cmd dz mm: rec  +3.1 orig/open  +4.1 edit/open  +4.1 | tilt 2.4
+  106 h +0.056 gap 0.0326 | grip raw: rec +2.84  orig/openfing +5.83  edit/rec -3.13  edit/openfing -0.11 | cmd dz mm: rec  +9.1 orig/open  +4.5 edit/open  +4.4 | tilt 3.3
+  107 h +0.059 gap 0.0241 | grip raw: rec +2.54  orig/openfing +6.08  edit/rec -3.44  edit/openfing +0.13 | cmd dz mm: rec  +6.2 orig/open  +3.4 edit/open  +3.3 | tilt 3.0
+=== target seed 4
+   88 h +0.097 gap 0.0798 | grip raw: rec -0.72  orig/openfing -0.71  edit/rec -6.64  edit/openfing -6.64 | cmd dz mm: rec  -5.9 orig/open  -5.9 edit/open  -6.2 | tilt 0.1
+   89 h +0.096 gap 0.0798 | grip raw: rec -0.55  orig/openfing -0.55  edit/rec -6.48  edit/openfing -6.48 | cmd dz mm: rec  -7.4 orig/open  -7.5 edit/open  -7.8 | tilt 0.1
+   90 h +0.095 gap 0.0798 | grip raw: rec -0.42  orig/openfing -0.42  edit/rec -6.34  edit/openfing -6.34 | cmd dz mm: rec -10.5 orig/open -10.6 edit/open -10.9 | tilt 0.1
+   91 h +0.094 gap 0.0798 | grip raw: rec -0.25  orig/openfing -0.25  edit/rec -6.17  edit/openfing -6.16 | cmd dz mm: rec -13.9 orig/open -14.0 edit/open -14.2 | tilt 0.1
+   92 h +0.092 gap 0.0798 | grip raw: rec +0.01  orig/openfing +0.01  edit/rec -5.91  edit/openfing -5.91 | cmd dz mm: rec -14.4 orig/open -14.4 edit/open -14.6 | tilt 0.1
+   93 h +0.090 gap 0.0778 | grip raw: rec +1.17  orig/openfing +0.17  edit/rec -4.71  edit/openfing -5.75 | cmd dz mm: rec -17.2 orig/open -14.0 edit/open -14.2 | tilt 0.1
+   94 h +0.088 gap 0.0734 | grip raw: rec +0.98  orig/openfing -0.27  edit/rec -4.96  edit/openfing -6.21 | cmd dz mm: rec -47.1 orig/open -26.5 edit/open -26.5 | tilt 0.1
+   95 h +0.084 gap 0.0674 | grip raw: rec +0.84  orig/openfing +1.07  edit/rec -5.05  edit/openfing -4.88 | cmd dz mm: rec -27.6 orig/open -28.1 edit/open -28.1 | tilt 0.1
+   96 h +0.079 gap 0.0606 | grip raw: rec +1.27  orig/openfing +0.77  edit/rec -4.56  edit/openfing -5.15 | cmd dz mm: rec -19.5 orig/open -11.7 edit/open -11.5 | tilt 0.1
+   97 h +0.074 gap 0.0532 | grip raw: rec +0.98  orig/openfing +0.92  edit/rec -4.93  edit/openfing -5.05 | cmd dz mm: rec -34.2 orig/open -21.2 edit/open -21.3 | tilt 0.1
+   98 h +0.070 gap 0.0455 | grip raw: rec -0.70  orig/openfing +0.01  edit/rec -6.66  edit/openfing -5.93 | cmd dz mm: rec -37.1 orig/open -18.4 edit/open -18.5 | tilt 0.1
+   99 h +0.065 gap 0.0432 | grip raw: rec -0.22  orig/openfing +0.38  edit/rec -6.18  edit/openfing -5.56 | cmd dz mm: rec -21.8 orig/open -19.4 edit/open -19.6 | tilt 0.1
+  100 h +0.060 gap 0.0441 | grip raw: rec -1.89  orig/openfing -0.29  edit/rec -7.81  edit/openfing -6.23 | cmd dz mm: rec  -9.3 orig/open  -5.9 edit/open  -6.1 | tilt 0.1
+  101 h +0.057 gap 0.0477 | grip raw: rec -0.69  orig/openfing +0.92  edit/rec -6.60  edit/openfing -5.13 | cmd dz mm: rec  -9.8 orig/open -14.2 edit/open -14.6 | tilt 0.1
+  102 h +0.054 gap 0.0531 | grip raw: rec -0.72  orig/openfing +1.11  edit/rec -6.63  edit/openfing -4.87 | cmd dz mm: rec  -5.8 orig/open -12.0 edit/open -12.3 | tilt 0.7
+  103 h +0.053 gap 0.0593 | grip raw: rec -0.86  orig/openfing +0.79  edit/rec -6.79  edit/openfing -5.13 | cmd dz mm: rec -13.1 orig/open -19.2 edit/open -20.0 | tilt 2.5
+  104 h +0.051 gap 0.0666 | grip raw: rec -0.58  orig/openfing +1.02  edit/rec -6.48  edit/openfing -4.92 | cmd dz mm: rec -14.1 orig/open -16.4 edit/open -16.8 | tilt 4.3
+  105 h +0.049 gap 0.0715 | grip raw: rec +0.26  orig/openfing +1.19  edit/rec -5.41  edit/openfing -4.52 | cmd dz mm: rec -15.3 orig/open -14.9 edit/open -15.1 | tilt 5.6
+  106 h +0.047 gap 0.0721 | grip raw: rec +0.58  orig/openfing +0.82  edit/rec -4.05  edit/openfing -3.83 | cmd dz mm: rec -14.1 orig/open -14.4 edit/open -15.0 | tilt 6.9
+  107 h +0.046 gap 0.0708 | grip raw: rec +0.99  orig/openfing +1.05  edit/rec -2.99  edit/openfing -2.92 | cmd dz mm: rec -20.7 orig/open -21.9 edit/open -22.2 | tilt 7.8
+  108 h +0.046 gap 0.0679 | grip raw: rec +1.52  orig/openfing +1.27  edit/rec -1.92  edit/openfing -2.30 | cmd dz mm: rec -23.6 orig/open -16.9 edit/open -17.6 | tilt 9.3
+  109 h +0.046 gap 0.0642 | grip raw: rec +1.23  orig/openfing +1.01  edit/rec -1.81  edit/openfing -2.12 | cmd dz mm: rec -39.5 orig/open -24.9 edit/open -25.0 | tilt 11.3
+  110 h +0.046 gap 0.0579 | grip raw: rec +1.56  orig/openfing +2.33  edit/rec -2.30  edit/openfing -1.48 | cmd dz mm: rec -15.9 orig/open -13.2 edit/open -13.3 | tilt 12.4
+  111 h +0.047 gap 0.0526 | grip raw: rec +1.46  orig/openfing +2.38  edit/rec -2.34  edit/openfing -1.48 | cmd dz mm: rec -43.0 orig/open -21.8 edit/open -22.0 | tilt 14.4
+=== target seed 24
+   80 h +0.118 gap 0.0799 | grip raw: rec -0.76  orig/openfing -0.76  edit/rec -6.70  edit/openfing -6.70 | cmd dz mm: rec  -8.7 orig/open  -8.7 edit/open  -8.9 | tilt 0.0
+   81 h +0.117 gap 0.0798 | grip raw: rec -1.50  orig/openfing -1.50  edit/rec -7.45  edit/openfing -7.45 | cmd dz mm: rec  -6.7 orig/open  -6.7 edit/open  -6.8 | tilt 0.0
+   82 h +0.116 gap 0.0798 | grip raw: rec -0.26  orig/openfing -0.25  edit/rec -6.19  edit/openfing -6.18 | cmd dz mm: rec -12.4 orig/open -12.5 edit/open -12.6 | tilt 0.0
+   83 h +0.114 gap 0.0798 | grip raw: rec -1.16  orig/openfing -1.15  edit/rec -7.11  edit/openfing -7.10 | cmd dz mm: rec -13.1 orig/open -13.1 edit/open -13.2 | tilt 0.0
+   84 h +0.112 gap 0.0798 | grip raw: rec -0.16  orig/openfing -0.15  edit/rec -6.09  edit/openfing -6.08 | cmd dz mm: rec -14.7 orig/open -14.8 edit/open -14.7 | tilt 0.0
+   85 h +0.110 gap 0.0798 | grip raw: rec -0.43  orig/openfing -0.43  edit/rec -6.36  edit/openfing -6.35 | cmd dz mm: rec -14.0 orig/open -14.1 edit/open -14.1 | tilt 0.0
+   86 h +0.108 gap 0.0798 | grip raw: rec -0.11  orig/openfing -0.10  edit/rec -6.03  edit/openfing -6.02 | cmd dz mm: rec -17.0 orig/open -17.1 edit/open -17.1 | tilt 0.0
+   87 h +0.106 gap 0.0798 | grip raw: rec -0.26  orig/openfing -0.25  edit/rec -6.18  edit/openfing -6.17 | cmd dz mm: rec -16.9 orig/open -17.0 edit/open -17.0 | tilt 0.0
+   88 h +0.103 gap 0.0798 | grip raw: rec +0.12  orig/openfing +0.13  edit/rec -5.80  edit/openfing -5.79 | cmd dz mm: rec -16.4 orig/open -16.5 edit/open -16.5 | tilt 0.0
+   89 h +0.101 gap 0.0778 | grip raw: rec +1.04  orig/openfing +0.15  edit/rec -4.91  edit/openfing -5.77 | cmd dz mm: rec -20.9 orig/open -16.7 edit/open -16.8 | tilt 0.0
+   90 h +0.098 gap 0.0734 | grip raw: rec +1.13  orig/openfing -0.33  edit/rec -4.89  edit/openfing -6.28 | cmd dz mm: rec -47.4 orig/open -25.2 edit/open -25.2 | tilt 0.0
+   91 h +0.093 gap 0.0674 | grip raw: rec +1.00  orig/openfing +1.00  edit/rec -4.92  edit/openfing -4.95 | cmd dz mm: rec -26.3 orig/open -24.4 edit/open -24.4 | tilt 0.0
+   92 h +0.088 gap 0.0606 | grip raw: rec +0.96  orig/openfing +0.04  edit/rec -4.95  edit/openfing -5.91 | cmd dz mm: rec -29.7 orig/open 
+[output cut at 10,000 characters]
+```

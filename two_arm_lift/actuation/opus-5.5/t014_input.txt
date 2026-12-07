@@ -1,0 +1,14 @@
+OUTPUT of code run 13 of at most 150:
+```
+theory: s=0.862 K=-1.997 per rad/s, residual [-0.0402  0.0125  0.0215 -0.0067]  uncompensated residual [0.1125 0.1227 0.3068 0.1992]
+ data j0: s=0.872 K=-2.024
+ data j1: s=0.862 K=-1.988
+ data j2: s=0.870 K=-1.890
+ data j3: s=0.872 K=-2.126
+ data j5: s=0.873 K=-2.151
+torque-equivalent K = 2.8280000000000003
+L0 [7, 20, 230, 221, 17, 223, 101] L1 [150, 107, 155, 76, 71, 166, 203]
+train mean|dA| arm0 0.0389 grip0 0.0259 arm1 0.0361 grip1 0.0303  by step window: [0.0464, 0.0505, 0.0364, 0.0342]  max|dA| grip0/grip1: 0.243 0.230
+target mean|dA| arm0 0.0513 grip0 0.0351 arm1 0.0465 grip1 0.0384  by step window: [0.0468, 0.0503, 0.0439, 0.048]  max|dA| grip0/grip1: 0.228 0.223
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of code run 22 of at most 150:
+```
+episodes with references: 84
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-22>", line 61, in <module>
+    r_tr0 = eval_train_replay(W, GM_R); r_tg0 = eval_train_replay(W, GM_T)
+  File "<cell-22>", line 48, in eval_train_replay
+    deficit_lift=(w[tl] - r0['wg']) * 1000, rel_delay=r['release'] if r['release'] is not None else np.nan,
+                  ~^^^^
+IndexError: index 126 is out of bounds for axis 0 with size 111
+
+```

@@ -1,0 +1,12 @@
+OUTPUT of code run 15 of at most 150:
+```
+b0 shift stats: mean abs 0.0574 max abs 0.2014, b0 mean abs 0.0487
+(a) original on recorded vs clean: mean [-0.056  0.    -0.073  0.011  0.014  0.002  0.022 -0.026  0.059  0.001  0.099  0.003  0.057  0.023  0.001 -0.001] 
+    rms [0.08  0.    0.092 0.035 0.03  0.015 0.047 0.047 0.076 0.006 0.147 0.071 0.075 0.057 0.013 0.018]
+    fixA on recorded vs clean:     mean [-0.002  0.    -0.    -0.002 -0.     0.     0.001  0.001 -0.     0.    -0.001 -0.004  0.     0.002  0.001 -0.   ] 
+    rms [0.026 0.    0.031 0.024 0.018 0.006 0.024 0.025 0.024 0.005 0.043 0.066 0.026 0.024 0.01  0.013]
+(b) max |fixA(clean+bias) - orig(clean)| over 2576 states: 9.41e-08
+(c) target approach states n=659: original mean cmd disp (mm) [-5.44 -4.67 -9.48] ; fixA [ -8.13  -6.75 -10.8 ] ; change [-2.69 -2.08 -1.32]
+    gripper0 cmd: original mean -0.117, fixA mean -0.064
+
+```

@@ -1,0 +1,36 @@
+OUTPUT of code run 9 of at most 150:
+```
+hold-phase intended eef offset (mm) [r0, r1]: train successes [array([-40.8667,  10.49  ,  25.4888]), array([ 35.7817, -16.3323,  21.7202])]
+                                              target successes [array([-33.8799,  10.7042,  24.1952]), array([ 10.6099, -12.9666,   9.5224])]
+hold-phase joint action medians r0: train [ 0.2397 -0.0787  0.9153  0.8652 -0.1628  0.3991  0.1812  0.6482] 
+                                 target [ 0.2377 -0.1738  0.921   0.7792 -0.1634  0.4079 -0.0161  1.    ]
+hold-phase joint action medians r1: train [ 0.2503 -0.0465  1.      1.      0.0616  0.5723 -0.3172  0.4228] 
+                                 target [ 0.2527 -0.2818  0.6313  0.2699 -0.1791  1.     -0.7203  0.4846]
+hold pot z: train 1.0203736  target 1.0041187 | eef0 z 1.0857211 1.0751228 | eef1 z 1.077491 1.0805529
+hold handle z: train h0 1.0809126 h1 1.0923613  target h0 1.0782814 h1 1.0972216
+
+ t=25: effect of lowering the perceived gripper by 2.8 cm (robot r only), median change in [own grip cmd, own z-offset mm, own radial... ]
+   robot0 full        : d grip +0.66 (mean +0.65)   d z-offset -2.8 mm
+   robot0 joints_only : d grip +0.39 (mean +0.37)   d z-offset -2.9 mm
+   robot0 eef_only    : d grip +0.05 (mean +0.05)   d z-offset -0.2 mm
+   robot0 g2h_only    : d grip +0.25 (mean +0.24)   d z-offset +0.1 mm
+   robot0 eef+g2h     : d grip +0.30 (mean +0.29)   d z-offset -0.1 mm
+   robot1 full        : d grip +0.45 (mean +0.48)   d z-offset -2.1 mm
+   robot1 joints_only : d grip +0.24 (mean +0.26)   d z-offset -2.8 mm
+   robot1 eef_only    : d grip +0.04 (mean +0.04)   d z-offset -0.1 mm
+   robot1 g2h_only    : d grip +0.16 (mean +0.16)   d z-offset +0.6 mm
+   robot1 eef+g2h     : d grip +0.20 (mean +0.21)   d z-offset +0.5 mm
+
+ t=30: effect of lowering the perceived gripper by 2.8 cm (robot r only), median change in [own grip cmd, own z-offset mm, own radial... ]
+   robot0 full        : d grip +0.59 (mean +0.54)   d z-offset +2.3 mm
+   robot0 joints_only : d grip +0.34 (mean +0.32)   d z-offset -1.4 mm
+   robot0 eef_only    : d grip +0.05 (mean +0.04)   d z-offset -0.1 mm
+   robot0 g2h_only    : d grip +0.27 (mean +0.23)   d z-offset +0.4 mm
+   robot0 eef+g2h     : d grip +0.31 (mean +0.27)   d z-offset +0.4 mm
+   robot1 full        : d grip +0.40 (mean +0.42)   d z-offset +4.5 mm
+   robot1 joints_only : d grip +0.18 (mean +0.21)   d z-offset -0.6 mm
+   robot1 eef_only    : d grip +0.05 (mean +0.05)   d z-offset +0.1 mm
+   robot1 g2h_only    : d grip +0.18 (mean +0.18)   d z-offset +0.9 mm
+   robot1 eef+g2h     : d grip +0.24 (mean +0.23)   d z-offset +1.1 mm
+
+```

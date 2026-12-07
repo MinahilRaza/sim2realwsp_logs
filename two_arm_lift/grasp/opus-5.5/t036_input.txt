@@ -1,0 +1,17 @@
+OUTPUT of code run 35 of at most 150:
+```
+total rise mean 0.932
+robot0_joint_vel         fwd 0.311 rev 0.302
+gripper0_to_handle0      fwd 0.264 rev 0.279
+robot0_eef_pos           fwd 0.057 rev 0.052
+robot0_joint_pos_cos     fwd 0.047 rev 0.056
+robot0_joint_pos_sin     fwd 0.038 rev 0.064
+robot0_joint_pos         fwd 0.043 rev 0.051
+robot1_joint_vel         fwd 0.057 rev 0.032
+gripper1_to_handle1      fwd -0.076 rev -0.013
+robot0_eef_quat          fwd 0.039 rev 0.036
+robot1_joint_acc         fwd 0.020 rev 0.047
+robot1_eef_quat_site     fwd 0.040 rev 0.022
+robot1_gripper_qvel      fwd 0.010 rev 0.041
+
+```

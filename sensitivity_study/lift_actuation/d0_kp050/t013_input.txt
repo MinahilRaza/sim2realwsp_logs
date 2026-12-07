@@ -1,0 +1,17 @@
+OUTPUT of code run 12 of at most 150:
+```
+g1.8 descent median 1.069 90% 1.346 | hold median 1.201 90% 1.564
+g1.8 vscale descent median 1.142 90% 1.406 | hold median 1.273 90% 2.152
+g1.41 vscale descent median 0.988 90% 1.115 | hold median 1.043 90% 1.607
+g1.0 vscale descent median 0.983 90% 0.994 | hold median 0.968 90% 1.045
+orig                 crossing relz: converted train 0.0119  real target 0.0235
+g1.8                 crossing relz: converted train 0.0119  real target 0.0235
+g1.8 + vscale        crossing relz: converted train 0.0094  real target 0.0211
+g1.8 + b7 -.1        crossing relz: converted train 0.0077  real target 0.0191
+g1.8+vscale+b7 -.1   crossing relz: converted train 0.0051  real target 0.0156
+g1.8 + b7 -.15       crossing relz: converted train 0.0060  real target 0.0171
+hold a7<0 frac train now 0.197, with -.1: 0.225 | target now 0.000, with -.1: 0.007
+vscale only: train {'arm': {'approach': 0.197, 'lifted': 0.146, 'near': 0.182}, 'grip': {'approach': 0.066, 'lifted': 0.068, 'near': 0.046}}
+vscale only: target {'arm': {'approach': 0.166, 'lifted': 0.017, 'near': 0.093}, 'grip': {'approach': 0.063, 'lifted': 0.01, 'near': 0.035}}
+
+```

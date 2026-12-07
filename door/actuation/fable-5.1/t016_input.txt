@@ -1,0 +1,16 @@
+OUTPUT of code run 15 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-15>", line 10, in <module>
+    ref_t = np.nanmean([at_levels(np.arange(500)[None, :, None].repeat(100, 0).astype(float), e, 0) for e in range(100)], 0)
+                        ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell-15>", line 3, in at_levels
+    h = O[e, :, 13]; vals = []
+        ~^^^^^^^^^^
+IndexError: index 13 is out of bounds for axis 2 with size 1
+
+```

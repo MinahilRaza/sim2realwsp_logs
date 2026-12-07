@@ -1,0 +1,15 @@
+OUTPUT of code run 28 of at most 150:
+```
+approach unstable/oscillatory mode |eig| 1.026 joint participation (vel): [0.09 0.01 0.07 0.02 0.28 0.14 0.39]
+hold unstable/oscillatory mode |eig| 0.986 joint participation (vel): [0.16 0.09 0.39 0.07 0.06 0.12 0.11]
+
+per-joint-gain variants: osc |eig| for kp=25/35/40, approach | hold
+all 1.0                            [(1.026, 0.986), (1.08, 1.076), (1.103, 1.111)]
+all 0.6                            [(0.903, 0.937), (0.93, 0.938), (0.949, 0.939)]
+wrist/redundant 0.6, j1,j3 1.0     [(0.883, 0.964), (0.93, 0.967), (0.95, 0.969)]
+wrist/redundant 0.6, j1,j3 0.8     [(0.886, 0.952), (0.93, 0.955), (0.949, 0.956)]
+wrist/red 0.5, j1,j3 0.8           [(0.875, 0.958), (0.877, 0.96), (0.896, 0.961)]
+all but j1,j3 0.4, j1,j3 1         [(0.873, 0.971), (0.858, 0.974), (0.853, 0.976)]
+only j4,j6 0.5                     [(0.96, 0.977), (1.041, 1.067), (1.075, 1.103)]
+
+```

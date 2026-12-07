@@ -1,0 +1,13 @@
+OUTPUT of code run 39 of at most 150:
+```
+train pre-grasp shared A,B = 0.5044 0.0719 (R2 0.963) ss=0.1452
+target pre-grasp shared A,B = 0.6101 0.0407 (R2 0.982) ss=0.1044
+  train joint 0 A 0.468 B 0.0811 ss 0.152
+  train joint 1 A 0.855 B 0.0214 ss 0.147
+  train joint 2 A 0.449 B 0.0748 ss 0.136
+  train joint 3 A 0.562 B 0.0666 ss 0.152
+  train joint 4 A 0.451 B 0.0817 ss 0.149
+  train joint 5 A 0.518 B 0.0687 ss 0.142
+  train joint 6 A 0.491 B 0.0694 ss 0.136
+
+```

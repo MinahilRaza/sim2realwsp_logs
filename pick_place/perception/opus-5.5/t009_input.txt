@@ -1,0 +1,14 @@
+OUTPUT of code run 8 of at most 150:
+```
+train 0 {'lag_all_obs(t-1)': array([0.0013, 0.0017, 0.0008]), 'R(t-1), milk_obs(t), eef(t-1)': array([0.0019, 0.0026, 0.0012]), 'R(t), milk_obs(t), eef(t)': array([0.0007, 0.001 , 0.0005]), 'R(t-1), milk(t), eef(t)': array([0.0009, 0.0011, 0.0006])}
+train 1 {'lag_all_obs(t-1)': array([0.0018, 0.0016, 0.0009]), 'R(t-1), milk_obs(t), eef(t-1)': array([0.0028, 0.0025, 0.0014]), 'R(t), milk_obs(t), eef(t)': array([0.001 , 0.0009, 0.0005]), 'R(t-1), milk(t), eef(t)': array([0.0013, 0.0011, 0.0006])}
+train 2 {'lag_all_obs(t-1)': array([0.0009, 0.0012, 0.0006]), 'R(t-1), milk_obs(t), eef(t-1)': array([0.0012, 0.0019, 0.001 ]), 'R(t), milk_obs(t), eef(t)': array([0.0004, 0.0007, 0.0004]), 'R(t-1), milk(t), eef(t)': array([0.0006, 0.0008, 0.0004])}
+target 0 {'lag_all_obs(t-1)': array([0.0036, 0.004 , 0.0034]), 'R(t-1), milk_obs(t), eef(t-1)': array([0.0018, 0.0024, 0.0011]), 'R(t), milk_obs(t), eef(t)': array([0.0007, 0.001 , 0.0005]), 'R(t-1), milk(t), eef(t)': array([0.0009, 0.0011, 0.0006])}
+target 1 {'lag_all_obs(t-1)': array([0.0036, 0.0037, 0.0035]), 'R(t-1), milk_obs(t), eef(t-1)': array([0.0012, 0.001 , 0.0008]), 'R(t), milk_obs(t), eef(t)': array([0.0003, 0.0003, 0.0003]), 'R(t-1), milk(t), eef(t)': array([0.0005, 0.0004, 0.0004])}
+target 2 {'lag_all_obs(t-1)': array([0.004 , 0.004 , 0.0036]), 'R(t-1), milk_obs(t), eef(t-1)': array([0.0023, 0.0022, 0.002 ]), 'R(t), milk_obs(t), eef(t)': array([0.0008, 0.0005, 0.0008]), 'R(t-1), milk(t), eef(t)': array([0.001 , 0.0007, 0.0008])}
+residual (m2e err - R_t^T err_t) mean [-0.0027 -0.0018 -0.0011] std [0.0018 0.0034 0.0012]
+train eef yaw (deg): overall range -125.8 56.1 per-episode std mean 13.0
+yaw percentiles [-102.2  -46.7   -5.2    5.5   32. ]
+roll/pitch pct [-179.6 -166.1  179.7] [-46.4 -17.4  -4.2]
+
+```

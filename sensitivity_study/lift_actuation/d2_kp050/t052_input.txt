@@ -1,0 +1,14 @@
+OUTPUT of code run 51 of at most 150:
+```
+orig     | pre-tr: 0.979 osc(np.float64(0.92), np.float64(4.16)) slow0.979 | pre-tg: 0.985 osc(np.float64(0.945), np.float64(1.54)) slow0.985 | hold-tr: 0.938 osc(np.float64(0.926), np.float64(8.75)) slow0.938 | hold-tg: 0.958 osc(np.float64(0.946), np.float64(2.52)) slow0.958
+g0.5     | pre-tr: 0.990 osc- slow0.99 | pre-tg: 0.993 osc(np.float64(0.895), np.float64(0.52)) slow0.993 | hold-tr: 0.977 osc- slow0.977 | hold-tg: 0.984 osc- slow0.984
+g0.6     | pre-tr: 0.988 osc- slow0.988 | pre-tg: 0.991 osc(np.float64(0.901), np.float64(0.63)) slow0.991 | hold-tr: 0.971 osc- slow0.971 | hold-tg: 0.980 osc- slow0.98
+g0.7     | pre-tr: 0.986 osc- slow0.986 | pre-tg: 0.990 osc(np.float64(0.909), np.float64(0.73)) slow0.99 | hold-tr: 0.964 osc- slow0.964 | hold-tg: 0.975 osc- slow0.975
+g0.8     | pre-tr: 0.983 osc- slow0.983 | pre-tg: 0.988 osc(np.float64(0.918), np.float64(0.8)) slow0.988 | hold-tr: 0.957 osc- slow0.957 | hold-tg: 0.970 osc(np.float64(0.892), np.float64(1.34)) slow0.97
+Kv*0.5   | pre-tr: 0.979 osc(np.float64(0.883), np.float64(3.54)) slow0.979 | pre-tg: 0.985 osc(np.float64(0.963), np.float64(0.97)) slow0.985 | hold-tr: 0.950 osc- slow0.95 | hold-tg: 0.965 osc(np.float64(0.949), np.float64(1.31)) slow0.965
+Kv*0     | pre-tr: 0.979 osc(np.float64(0.901), np.float64(2.95)) slow0.979 | pre-tg: 1.000 osc(np.float64(1.0), np.float64(0.98)) slow0.985 | hold-tr: 0.959 osc(np.float64(0.882), np.float64(2.96)) slow0.959 | hold-tg: 0.984 osc(np.float64(0.984), np.float64(0.95)) slow0.969
+Ka*0     | pre-tr: 0.980 osc- slow0.98 | pre-tg: 0.986 osc(np.float64(0.952), np.float64(2.14)) slow0.986 | hold-tr: 0.933 osc- slow0.933 | hold-tg: 0.970 osc(np.float64(0.97), np.float64(2.15)) slow0.957
+Kq*0.7   | pre-tr: 0.985 osc(np.float64(0.888), np.float64(4.18)) slow0.985 | pre-tg: 0.990 osc(np.float64(0.92), np.float64(1.62)) slow0.99 | hold-tr: 0.960 osc(np.float64(0.921), np.float64(8.76)) slow0.96 | hold-tg: 0.973 osc(np.float64(0.942), np.float64(2.62)) slow0.973
+Kq*0.5   | pre-tr: 0.990 osc- slow0.99 | pre-tg: 0.993 osc(np.float64(0.909), np.float64(2.52)) slow0.993 | hold-tr: 0.972 osc(np.float64(0.918), np.float64(8.77)) slow0.972 | hold-tg: 0.982 osc(np.float64(0.94), np.float64(2.68)) slow0.982
+
+```

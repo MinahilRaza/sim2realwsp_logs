@@ -1,0 +1,18 @@
+OUTPUT of code run 66 of at most 150:
+```
+unit76 around open cmd (t-30..t+10, step 2) TRAIN median: [-0.99 -0.95 -0.9  -0.61  0.27  0.87  0.97  0.99  1.    1.    1.    1.
+  1.    1.    1.    1.    0.97  0.15 -0.99 -1.   -0.85]
+   p10: [-1.   -1.   -1.   -1.   -1.   -0.99 -0.97 -0.94 -0.88 -0.32 -0.31 -0.31
+  0.35 -0.05  0.37  0.37 -0.72 -0.99 -1.   -1.   -1.  ]
+TARGET median (n=10): [-0.99 -0.98 -0.98 -0.9   0.28  0.93  0.99  0.98  1.    1.    1.    1.
+  1.    1.    1.    1.    1.    0.99  0.97  0.99  0.99]
+TR outside release window: frac steps h76>0 0.057, episodes with any 100/100
+TG outside release window: frac steps h76>0 0.167, episodes with any 20/20
+milk x corr (grasped steps) -0.41
+milk y corr (grasped steps) 0.67
+milk z corr (grasped steps) 0.80
+eef x corr (grasped steps) -0.38
+eef y corr (grasped steps) 0.67
+eef z corr (grasped steps) 0.73
+
+```

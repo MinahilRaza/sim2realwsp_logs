@@ -1,0 +1,15 @@
+OUTPUT of code run 85 of at most 150:
+```
+landing offset train median [-0.048  0.063] iqr x [-0.069 -0.029]
+c=0.0 TRAIN  n=75 lead med -47 [-98,-2] land x med +0.042 [-0.060,+0.176] y med -0.161 [-0.356,+0.209] inside 1 inside(2cm) 1 spur_before_lift 74
+c=0.0 TARGET n=8 lead med -62 [-134,+0] land x med +0.084 [-0.096,+0.137] y med -0.189 [-0.339,+0.274] inside 1 inside(2cm) 0 spur_before_lift 6
+c=0.5 TRAIN  n=75 lead med -47 [-98,-31] land x med +0.043 [-0.060,+0.176] y med -0.161 [-0.356,-0.016] inside 0 inside(2cm) 0 spur_before_lift 75
+c=0.5 TARGET n=8 lead med -62 [-134,-1] land x med +0.084 [-0.096,+0.137] y med -0.189 [-0.339,+0.254] inside 1 inside(2cm) 0 spur_before_lift 6
+c=1.0 TRAIN  n=75 lead med -47 [-98,-31] land x med +0.043 [-0.060,+0.176] y med -0.161 [-0.356,-0.016] inside 0 inside(2cm) 0 spur_before_lift 75
+c=1.0 TARGET n=8 lead med -62 [-134,-3] land x med +0.084 [-0.093,+0.137] y med -0.189 [-0.339,+0.255] inside 2 inside(2cm) 1 spur_before_lift 6
+c=1.5 TRAIN  n=75 lead med -47 [-98,-31] land x med +0.043 [-0.060,+0.176] y med -0.161 [-0.356,-0.016] inside 0 inside(2cm) 0 spur_before_lift 75
+c=1.5 TARGET n=8 lead med -62 [-134,-4] land x med +0.084 [-0.084,+0.137] y med -0.189 [-0.339,+0.253] inside 2 inside(2cm) 1 spur_before_lift 6
+c=2.0 TRAIN  n=75 lead med -47 [-98,-31] land x med +0.043 [-0.060,+0.176] y med -0.161 [-0.356,-0.016] inside 0 inside(2cm) 0 spur_before_lift 75
+c=2.0 TARGET n=8 lead med -62 [-134,-4] land x med +0.084 [-0.084,+0.137] y med -0.189 [-0.339,+0.253] inside 2 inside(2cm) 1 spur_before_lift 6
+
+```

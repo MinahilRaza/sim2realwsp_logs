@@ -1,0 +1,8 @@
+OUTPUT of code run 70 of at most 150:
+```
+TRAIN successes: carton-bottom height above floor at release pct10/50/90 [0.075 0.1   0.125] | grip-centre offset 0.054 | min bottom while crossing (above floor) pct0/10/50 [0.066 0.081 0.088]
+TARGET successes: bottom at release pct10/50/90 [0.117 0.127 0.144] | offset 0.032 | crossing pct0/10/50 [0.078 0.082 0.11 ]
+train max depth with open fingers over carton: pct99/max 0.098 0.11
+target max depth with open fingers over carton: pct99/max 0.081 0.081
+
+```

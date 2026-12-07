@@ -1,0 +1,41 @@
+OUTPUT of code run 47 of at most 150:
+```
+seed 1
+  t88 ez 0.954 rz +0.091 fq 0.040 grip_out -0.63 | milk-1.85 -0.69 | milk-3.5 -0.72 | milk+1.85 -0.54
+  t90 ez 0.952 rz +0.089 fq 0.040 grip_out -0.40 | milk-1.85 -0.46 | milk-3.5 -0.50 | milk+1.85 -0.33
+  t92 ez 0.949 rz +0.087 fq 0.040 grip_out -0.23 | milk-1.85 -0.26 | milk-3.5 -0.24 | milk+1.85 -0.16
+  t94 ez 0.946 rz +0.083 fq 0.040 grip_out +0.24 | milk-1.85 +0.15 | milk-3.5 +0.12 | milk+1.85 +0.36
+  t96 ez 0.941 rz +0.079 fq 0.037 grip_out +0.71 | milk-1.85 +0.59 | milk-3.5 +0.50 | milk+1.85 +0.82
+  t98 ez 0.932 rz +0.070 fq 0.031 grip_out +1.54 | milk-1.85 +1.52 | milk-3.5 +1.49 | milk+1.85 +1.54
+  t100 ez 0.923 rz +0.061 fq 0.023 grip_out -0.67 | milk-1.85 -0.75 | milk-3.5 -0.84 | milk+1.85 -0.59
+  t102 ez 0.916 rz +0.055 fq 0.020 grip_out -0.26 | milk-1.85 -0.33 | milk-3.5 -0.41 | milk+1.85 -0.23
+  t104 ez 0.915 rz +0.054 fq 0.019 grip_out +0.50 | milk-1.85 +0.50 | milk-3.5 +0.50 | milk+1.85 +0.50
+  t106 ez 0.919 rz +0.056 fq 0.014 grip_out +2.84 | milk-1.85 +2.84 | milk-3.5 +2.83 | milk+1.85 +2.83
+  t108 ez 0.925 rz +0.061 fq 0.008 grip_out +3.36 | milk-1.85 +3.32 | milk-3.5 +3.29 | milk+1.85 +3.39
+  t110 ez 0.928 rz +0.062 fq 0.007 grip_out +3.19 | milk-1.85 +3.18 | milk-3.5 +3.17 | milk+1.85 +3.21
+seed 4
+  t92 ez 0.954 rz +0.092 fq 0.040 grip_out +0.01 | milk-1.85 -0.02 | milk-3.5 -0.03 | milk+1.85 +0.06
+  t94 ez 0.950 rz +0.088 fq 0.037 grip_out +0.98 | milk-1.85 +0.88 | milk-3.5 +0.80 | milk+1.85 +1.09
+  t96 ez 0.941 rz +0.079 fq 0.031 grip_out +1.27 | milk-1.85 +1.14 | milk-3.5 +1.03 | milk+1.85 +1.41
+  t98 ez 0.932 rz +0.070 fq 0.023 grip_out -0.70 | milk-1.85 -0.77 | milk-3.5 -0.84 | milk+1.85 -0.63
+  t100 ez 0.923 rz +0.060 fq 0.022 grip_out -1.89 | milk-1.85 -1.89 | milk-3.5 -1.87 | milk+1.85 -1.85
+  t102 ez 0.917 rz +0.054 fq 0.027 grip_out -0.72 | milk-1.85 -0.84 | milk-3.5 -0.92 | milk+1.85 -0.57
+  t104 ez 0.914 rz +0.051 fq 0.034 grip_out -0.58 | milk-1.85 -0.68 | milk-3.5 -0.77 | milk+1.85 -0.48
+  t106 ez 0.911 rz +0.047 fq 0.037 grip_out +0.58 | milk-1.85 +0.46 | milk-3.5 +0.36 | milk+1.85 +0.73
+  t108 ez 0.910 rz +0.046 fq 0.033 grip_out +1.52 | milk-1.85 +1.40 | milk-3.5 +1.32 | milk+1.85 +1.65
+  t110 ez 0.911 rz +0.046 fq 0.027 grip_out +1.56 | milk-1.85 +1.53 | milk-3.5 +1.49 | milk+1.85 +1.59
+seed 35
+  t90 ez 0.942 rz +0.080 fq 0.040 grip_out -0.39 | milk-1.85 -0.46 | milk-3.5 -0.49 | milk+1.85 -0.30
+  t92 ez 0.938 rz +0.075 fq 0.040 grip_out +0.06 | milk-1.85 +0.05 | milk-3.5 +0.06 | milk+1.85 +0.10
+  t94 ez 0.932 rz +0.070 fq 0.037 grip_out +1.77 | milk-1.85 +1.59 | milk-3.5 +1.41 | milk+1.85 +1.91
+  t96 ez 0.925 rz +0.063 fq 0.031 grip_out +1.16 | milk-1.85 +1.08 | milk-3.5 +1.01 | milk+1.85 +1.23
+  t98 ez 0.917 rz +0.055 fq 0.023 grip_out +0.74 | milk-1.85 +0.70 | milk-3.5 +0.68 | milk+1.85 +0.83
+  t100 ez 0.914 rz +0.053 fq 0.015 grip_out +0.40 | milk-1.85 +0.36 | milk-3.5 +0.32 | milk+1.85 +0.43
+  t102 ez 0.917 rz +0.054 fq 0.007 grip_out +0.08 | milk-1.85 +0.09 | milk-3.5 +0.10 | milk+1.85 +0.08
+  t104 ez 0.919 rz +0.055 fq 0.003 grip_out -0.03 | milk-1.85 -0.03 | milk-3.5 -0.03 | milk+1.85 -0.04
+  t106 ez 0.921 rz +0.056 fq 0.003 grip_out -0.99 | milk-1.85 -0.92 | milk-3.5 -0.87 | milk+1.85 -1.05
+  t108 ez 0.923 rz +0.058 fq 0.002 grip_out -0.50 | milk-1.85 -0.48 | milk-3.5 -0.48 | milk+1.85 -0.51
+  t110 ez 0.924 rz +0.059 fq 0.002 grip_out -1.10 | milk-1.85 -1.14 | milk-3.5 -1.18 | milk+1.85 -1.06
+['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+
+```

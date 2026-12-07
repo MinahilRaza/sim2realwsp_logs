@@ -1,0 +1,52 @@
+OUTPUT of code run 85 of at most 150:
+```
+def build_A(w_xy_, w_z_):
+    A_ = np.c_[(Jp_s[:, :, :2] * w_xy_[:, None, None]).sum(0) / w_xy_.sum(), (Jp_s[:, :, 2] * w_z_[:, None]).sum(0) / w_z_.sum()]
+    Qxy_ = (q_mid_s * w_xy_[:, None]).sum(0) / w_xy_.sum(); Qz_ = (q_mid_s * w_z_[:, None]).sum(0) / w_z_.sum()
+    return A_, G_from_A(A_, Qxy_, Qz_)
+
+-----
+def G_from_A(Aq, Qxy, Qz):
+    G = np.zeros((64, 3)); G[10:13] = np.eye(3); G[7:10] = np.eye(3); G[49:52] = -np.eye(3)
+    G[14:21] = -Aq
+    G[21:28, :2] = np.sin(Qxy)[:, None] * Aq[:, :2]; G[21:28, 2] = np.sin(Qz) * Aq[:, 2]
+    G[28:35, :2] = -np.cos(Qxy)[:, None] * Aq[:, :2]; G[28:35, 2] = -np.cos(Qz) * Aq[:, 2]
+    return G
+
+-----
+def build_general(G, L, c, Kv=None):
+    Mraw = G @ L; craw = G @ c
+    if Kv is not None: Mraw = Mraw.copy(); Mraw[35:42, 35:42] += Kv
+    Wd = {k: load_original(k).astype(np.float64) for k in NAMES}
+    Wn = Wd['W0'] / sig[None, :]                               # weights acting on raw (obs - mu)
+    Wd['W0'] = Wd['W0'] + (Wn @ Mraw) * sig[None, :]
+    Wd['b0'] = Wd['b0'] + Wn @ (Mraw @ mu + craw)
+    return Wd
+
+-----
+def realised(Aq, O, delta):
+    # Aq: 7x3 (joint change per metre of desired hand displacement), delta: desired displacement [N,3]
+    q2 = O[:, 14:21] + delta @ Aq.T
+    p0_, R0_ = fk_full(O[:, 14:21]); p1_, R1_ = fk_full(q2)
+    dR = np.einsum('nij,nkj->nik', R1_, R0_)
+    ang = np.arccos(np.clip((np.trace(dR, axis1=1, axis2=2) - 1) / 2, -1, 1))
+    return p1_ - p0_, ang
+
+-----
+def phase_masks(O, t):
+    d = np.linalg.norm(O[:, 10:13], axis=1); q = O[:, 13]; h = O[:, 6]
+    return {'approach (|q|<0.02,h<0.02)': (np.abs(q) < 0.02) & (h < 0.02), 'turn 0.02<q<1.13,h<0.05': (q > 0.02) & (q < 1.13) & (h < 0.05), 'release q>1.13,h<0.05': (q >= 1.13) & (h < 0.05),
+            'pull 0.05<h<0.3': (h >= 0.05) & (h < 0.3), 'hold h>0.3': h >= 0.3, 'q<-0.02': q < -0.02, 'partly open & handle released (h>0.05,q<1.0)': (h > 0.05) & (q < 1.0)}
+
+-----
+def best_right_inverse(weights, cols):
+    JtJ = np.einsum('n,nki,kl,nlj->ij', weights, J6b, Sw @ Sw, J6b)
+    E = np.zeros((6, 3)); E[:3] = np.eye(3)
+    JtE = np.einsum('n,nki,kl,lc->ic', weights, J6b, Sw @ Sw, E)
+    return np.linalg.solve(JtJ, JtE)[:, cols]
+
+-----
+O_s (11750, 64) | h_s (11750,) | d_s (11750,) | l_s (11750, 3) | Jm_s (11750, 6, 7) | Jp_s (11750, 7, 3) | O_big (47000, 64) | d_big (47000,) | l_big (47000, 3) | 
+O_s phase counts: approach(q<0.1,h<0.05) 1535 | turn(q>=0.1,h<0.05) 1724 | pull(0.05<=h<0.3) 1169 | hold(h>=0.3) 7280
+
+```

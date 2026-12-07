@@ -1,0 +1,15 @@
+OUTPUT of code run 17 of at most 150:
+```
+{'W0': ((256, 60), 'float64', True), 'b0': ((256,), 'float64', False), 'W1': ((256, 256), 'float64', True), 'b1': ((256,), 'float64', True), 'W2': ((8, 256), 'float64', True), 'b2': ((8,), 'float64', True)}
+edit changes only b0; |db0|max 0.147  units with |db0|>0.05: 96
+reach t<90           target obs: mean(edited-orig) [ 0.     0.     0.025 -0.041 -0.021 -0.017 -0.041  0.064]
+grasp/lift 90-200    target obs: mean(edited-orig) [ 0.004 -0.004  0.025 -0.09  -0.02  -0.05  -0.065  0.06 ]
+hold 200-500         target obs: mean(edited-orig) [ 0.007 -0.006  0.024 -0.08  -0.017 -0.058 -0.07   0.053]
+predicted (negative of bias counterfactual shift, hold): [ 0.008 -0.004  0.028 -0.075 -0.017 -0.064 -0.072  0.053]
+per-episode cosine of mean shift to overall (hold): [0.93 0.99 0.99 0.99 0.98 0.98 0.98 0.97 0.97 0.98 0.85 0.91 0.99 0.98 0.98 0.98 0.99 0.99 0.92 0.99]
+episodes with j3 shift>0 sign consistent: 20 /20; j6: 20 /20
+train env reach t<90           mean shift [ 0.001  0.     0.028 -0.052 -0.022 -0.008 -0.048  0.077]  rms [0.033 0.005 0.038 0.08  0.032 0.027 0.059 0.091]
+train env grasp/lift 90-200    mean shift [ 0.003 -0.005  0.033 -0.087 -0.017 -0.06  -0.07   0.054]  rms [0.032 0.026 0.048 0.099 0.032 0.072 0.079 0.074]
+train env hold 200-500         mean shift [ 0.007 -0.004  0.028 -0.076 -0.016 -0.065 -0.073  0.045]  rms [0.034 0.026 0.043 0.086 0.029 0.075 0.082 0.065]
+
+```

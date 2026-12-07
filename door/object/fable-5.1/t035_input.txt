@@ -1,0 +1,10 @@
+OUTPUT of code run 34 of at most 150:
+```
+a[3] base 0.448 -> with f2=-0.03: 0.912 ; a[5] 0.201 -> 0.357 ; a[7] 0.092 -> 0.389
+h0 units most changed by f2 swap: [(187, np.float64(0.208), np.float64(0.285)), (243, np.float64(0.201), np.float64(-0.296)), (16, np.float64(0.194), np.float64(-0.297)), (91, np.float64(0.194), np.float64(-0.273)), (149, np.float64(0.194), np.float64(0.308)), (227, np.float64(0.183), np.float64(0.256)), (39, np.float64(0.175), np.float64(0.25)), (160, np.float64(0.172), np.float64(-0.276)), (166, np.float64(0.157), np.float64(-0.242)), (238, np.float64(0.154), np.float64(-0.226)), (200, np.float64(0.153), np.float64(-0.2)), (180, np.float64(0.153), np.float64(-0.274))]
+a[3] total change +0.464; sum of single-unit effects -14.220; top units: [(90, np.float64(-0.062)), (13, np.float64(-0.062)), (69, np.float64(-0.061)), (83, np.float64(-0.06)), (131, np.float64(-0.06)), (178, np.float64(-0.06)), (217, np.float64(-0.06)), (144, np.float64(-0.06))]
+a[5] total change +0.156; sum of single-unit effects +0.125; top units: [(187, np.float64(0.013)), (160, np.float64(0.013)), (243, np.float64(0.008)), (252, np.float64(0.007)), (164, np.float64(0.007)), (8, np.float64(-0.006)), (207, np.float64(-0.006)), (224, np.float64(0.006))]
+a[1] total change -0.097; sum of single-unit effects -2.183; top units: [(16, np.float64(-0.023)), (118, np.float64(-0.017)), (58, np.float64(-0.017)), (201, np.float64(-0.016)), (149, np.float64(-0.016)), (166, np.float64(-0.016)), (252, np.float64(-0.015)), (190, np.float64(-0.014))]
+a[7] total change +0.297; sum of single-unit effects -6.379; top units: [(151, np.float64(-0.032)), (152, np.float64(-0.031)), (111, np.float64(-0.03)), (21, np.float64(-0.03)), (224, np.float64(-0.029)), (69, np.float64(-0.029)), (219, np.float64(-0.029)), (203, np.float64(-0.029))]
+
+```

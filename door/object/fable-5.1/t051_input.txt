@@ -1,0 +1,39 @@
+OUTPUT of code run 50 of at most 150:
+```
+total push deficit (pre-clip proj) -1.31 ; sum of unit contribs -1.31
+top 15 h1 units reducing push: unit, dh1, w_push, contrib, mean h1 tr/tg
+ 95 dh1 -0.81 w +0.09 contrib -0.070  h1 tr +0.82 tg +0.01  W2[7,u] +0.01
+219 dh1 +0.61 w -0.11 contrib -0.064  h1 tr -0.92 tg -0.31  W2[7,u] +0.03
+ 44 dh1 +1.06 w -0.06 contrib -0.062  h1 tr -0.93 tg +0.14  W2[7,u] -0.06
+103 dh1 -0.59 w +0.09 contrib -0.056  h1 tr +0.71 tg +0.13  W2[7,u] +0.04
+229 dh1 +0.77 w -0.07 contrib -0.054  h1 tr -0.80 tg -0.03  W2[7,u] -0.02
+158 dh1 +0.64 w -0.08 contrib -0.052  h1 tr -0.68 tg -0.03  W2[7,u] -0.02
+242 dh1 +0.86 w -0.05 contrib -0.047  h1 tr -0.67 tg +0.19  W2[7,u] -0.00
+ 12 dh1 -0.55 w +0.08 contrib -0.044  h1 tr +0.60 tg +0.05  W2[7,u] -0.00
+ 68 dh1 -0.95 w +0.04 contrib -0.037  h1 tr +0.70 tg -0.25  W2[7,u] +0.03
+194 dh1 +0.70 w -0.05 contrib -0.036  h1 tr -0.28 tg +0.42  W2[7,u] +0.09
+101 dh1 -0.73 w +0.05 contrib -0.036  h1 tr +0.64 tg -0.09  W2[7,u] -0.00
+ 58 dh1 -1.01 w +0.03 contrib -0.035  h1 tr +0.75 tg -0.26  W2[7,u] +0.05
+  7 dh1 +0.47 w -0.07 contrib -0.032  h1 tr -0.51 tg -0.04  W2[7,u] -0.05
+139 dh1 -0.49 w +0.06 contrib -0.031  h1 tr +0.75 tg +0.26  W2[7,u] -0.00
+209 dh1 +0.46 w -0.07 contrib -0.030  h1 tr -0.68 tg -0.22  W2[7,u] -0.01
+cumulative contrib of top 10/20/40: -0.52 -0.83 -1.29
+top 15 h0 units reducing push:
+ 28 dh0 -0.73 w +0.20 contrib -0.144 | top input drivers of dh0: [(35, 0.23), (38, -0.23), (60, -0.2), (36, -0.17)]
+ 10 dh0 +0.64 w -0.19 contrib -0.123 | top input drivers of dh0: [(60, 0.22), (35, 0.16), (40, 0.14), (37, 0.13)]
+245 dh0 +0.74 w -0.17 contrib -0.123 | top input drivers of dh0: [(36, 0.39), (35, -0.13), (14, -0.08), (12, 0.08)]
+248 dh0 +0.63 w -0.18 contrib -0.115 | top input drivers of dh0: [(35, 0.34), (60, 0.17), (23, 0.14), (53, 0.1)]
+212 dh0 -0.39 w +0.27 contrib -0.104 | top input drivers of dh0: [(60, -0.25), (38, -0.2), (36, -0.18), (35, -0.17)]
+160 dh0 -0.42 w +0.23 contrib -0.098 | top input drivers of dh0: [(36, 0.36), (61, -0.25), (37, -0.15), (19, -0.14)]
+210 dh0 -0.46 w +0.20 contrib -0.094 | top input drivers of dh0: [(36, 0.24), (61, -0.15), (12, -0.15), (37, -0.12)]
+196 dh0 -0.48 w +0.18 contrib -0.088 | top input drivers of dh0: [(40, -0.19), (9, -0.1), (35, -0.09), (19, 0.08)]
+166 dh0 +0.71 w -0.12 contrib -0.085 | top input drivers of dh0: [(61, -0.22), (35, 0.18), (40, 0.16), (14, 0.13)]
+ 46 dh0 -0.43 w +0.18 contrib -0.079 | top input drivers of dh0: [(35, -0.2), (60, 0.17), (40, -0.16), (23, 0.16)]
+218 dh0 +0.40 w -0.18 contrib -0.073 | top input drivers of dh0: [(60, 0.47), (38, 0.24), (36, -0.18), (19, -0.15)]
+  0 dh0 +0.56 w -0.13 contrib -0.071 | top input drivers of dh0: [(40, 0.27), (61, 0.15), (28, 0.14), (38, -0.11)]
+222 dh0 +0.50 w -0.14 contrib -0.070 | top input drivers of dh0: [(40, 0.26), (38, 0.11), (60, 0.1), (37, 0.1)]
+ 79 dh0 -0.51 w +0.12 contrib -0.063 | top input drivers of dh0: [(60, -0.26), (36, 0.25), (61, -0.16), (14, 0.13)]
+235 dh0 +0.65 w -0.09 contrib -0.061 | top input drivers of dh0: [(36, 0.23), (35, -0.23), (14, 0.16), (61, 0.15)]
+cumulative top 10/20/40 h0: -1.05 -1.66 -2.47 total -2.12
+
+```

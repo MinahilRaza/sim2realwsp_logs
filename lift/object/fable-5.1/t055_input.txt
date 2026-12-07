@@ -1,0 +1,10 @@
+OUTPUT of code run 54 of at most 150:
+```
+held, a7>0                     n= 5420  d(half-opening)/step mean -0.00001  p10 -0.00002 p90 -0.00000
+held, a7<0                     n= 1643  d(half-opening)/step mean -0.00001  p10 -0.00001 p90 +0.00000
+free fingers a7<0 (opening)    n=  292  d(half-opening)/step mean +0.00281  p10 +0.00075 p90 +0.00394
+target ep  2: base longest neg run 28 ending at t=457 | recorded run 26 ending t=363 | qd at that time 0.0012 -> 0.0392 | cube z 0.825
+target ep 16: base longest neg run 24 ending at t=239 | recorded run 24 ending t=239 | qd at that time 0.0079 -> 0.0392 | cube z 0.824
+target ep 18: base longest neg run 34 ending at t=203 | recorded run 36 ending t=274 | qd at that time 0.0033 -> 0.0395 | cube z 0.824
+
+```

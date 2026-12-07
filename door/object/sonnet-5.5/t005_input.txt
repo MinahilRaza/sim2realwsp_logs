@@ -1,0 +1,66 @@
+OUTPUT of code run 3 of at most 150:
+```
+0 first joint div >1e-3 at 19  act diff first>1e-3: 19  handle_qpos div: 19
+1 first joint div >1e-3 at 64  act diff first>1e-3: 61  handle_qpos div: 61
+2 first joint div >1e-3 at 44  act diff first>1e-3: 43  handle_qpos div: 43
+3 first joint div >1e-3 at 25  act diff first>1e-3: 24  handle_qpos div: 24
+4 first joint div >1e-3 at 52  act diff first>1e-3: 51  handle_qpos div: 51
+5 first joint div >1e-3 at 19  act diff first>1e-3: 18  handle_qpos div: 19
+ep 0 succ tg False tr True
+40 TR h=-0.04 hg=0.003 d=0.056 grip=0.004 a7=0.37 | TG h=-0.00 hg=0.000 d=0.031 grip=0.016 a7=-0.55
+60 TR h=0.00 hg=-0.000 d=0.020 grip=0.035 a7=0.87 | TG h=0.13 hg=-0.000 d=0.022 grip=0.032 a7=-0.25
+80 TR h=0.18 hg=0.009 d=0.024 grip=0.036 a7=0.31 | TG h=0.44 hg=0.014 d=0.024 grip=0.022 a7=-0.37
+100 TR h=0.52 hg=0.014 d=0.012 grip=0.032 a7=-0.40 | TG h=0.71 hg=0.017 d=0.022 grip=0.019 a7=0.74
+120 TR h=0.79 hg=0.019 d=0.007 grip=0.027 a7=0.19 | TG h=0.92 hg=0.025 d=0.023 grip=0.010 a7=0.23
+140 TR h=1.03 hg=0.035 d=0.009 grip=0.022 a7=0.20 | TG h=1.27 hg=0.025 d=0.039 grip=0.012 a7=0.06
+160 TR h=1.37 hg=0.126 d=0.019 grip=0.018 a7=0.34 | TG h=1.55 hg=0.115 d=0.048 grip=0.017 a7=0.20
+180 TR h=1.57 hg=0.241 d=0.024 grip=0.015 a7=0.16 | TG h=1.36 hg=0.169 d=0.056 grip=0.000 a7=0.25
+200 TR h=1.57 hg=0.317 d=0.023 grip=0.022 a7=0.20 | TG h=1.15 hg=0.160 d=0.053 grip=0.000 a7=0.40
+220 TR h=1.57 hg=0.358 d=0.023 grip=0.023 a7=0.41 | TG h=1.15 hg=0.160 d=0.047 grip=0.000 a7=0.15
+240 TR h=1.57 hg=0.377 d=0.024 grip=0.025 a7=0.50 | TG h=1.15 hg=0.161 d=0.046 grip=0.000 a7=0.08
+260 TR h=1.57 hg=0.386 d=0.024 grip=0.026 a7=0.56 | TG h=1.15 hg=0.161 d=0.044 grip=0.000 a7=0.01
+280 TR h=1.57 hg=0.391 d=0.024 grip=0.026 a7=0.58 | TG h=1.15 hg=0.161 d=0.039 grip=0.002 a7=-0.32
+ep 1 succ tg True tr True
+40 TR h=-0.00 hg=0.000 d=0.048 grip=0.010 a7=0.17 | TG h=-0.00 hg=0.000 d=0.048 grip=0.010 a7=0.17
+60 TR h=-0.00 hg=0.000 d=0.013 grip=0.038 a7=0.13 | TG h=-0.00 hg=0.000 d=0.013 grip=0.038 a7=0.13
+80 TR h=0.31 hg=0.011 d=0.022 grip=0.035 a7=0.81 | TG h=0.25 hg=0.014 d=0.035 grip=0.028 a7=-0.66
+100 TR h=0.69 hg=0.015 d=0.017 grip=0.033 a7=-1.00 | TG h=0.53 hg=0.016 d=0.034 grip=0.035 a7=0.21
+120 TR h=1.02 hg=0.034 d=0.016 grip=0.027 a7=-0.73 | TG h=0.67 hg=0.016 d=0.025 grip=0.037 a7=-0.91
+140 TR h=1.39 hg=0.085 d=0.023 grip=0.022 a7=0.25 | TG h=0.93 hg=0.025 d=0.016 grip=0.029 a7=-0.55
+160 TR h=1.57 hg=0.116 d=0.032 grip=0.023 a7=-0.53 | TG h=1.33 hg=0.097 d=0.012 grip=0.023 a7=0.26
+180 TR h=1.57 hg=0.156 d=0.039 grip=0.032 a7=0.07 | TG h=1.49 hg=0.142 d=0.014 grip=0.018 a7=0.13
+200 TR h=1.57 hg=0.233 d=0.037 grip=0.029 a7=-0.51 | TG h=1.54 hg=0.188 d=0.014 grip=0.019 a7=0.24
+220 TR h=1.57 hg=0.290 d=0.031 grip=0.019 a7=-0.32 | TG h=1.56 hg=0.243 d=0.015 grip=0.021 a7=0.59
+240 TR h=1.57 hg=0.322 d=0.031 grip=0.017 a7=0.51 | TG h=1.57 hg=0.287 d=0.015 grip=0.021 a7=0.81
+260 TR h=1.57 hg=0.340 d=0.030 grip=0.016 a7=0.65 | TG h=1.57 hg=0.317 d=0.016 grip=0.022 a7=0.99
+280 TR h=1.57 hg=0.350 d=0.030 grip=0.015 a7=0.73 | TG h=1.57 hg=0.339 d=0.016 grip=0.022 a7=1.00
+ep 2 succ tg False tr True
+40 TR h=-0.00 hg=0.000 d=0.044 grip=0.011 a7=-1.00 | TG h=-0.00 hg=0.000 d=0.044 grip=0.011 a7=-1.00
+60 TR h=0.13 hg=-0.000 d=0.022 grip=0.038 a7=-0.67 | TG h=0.08 hg=-0.000 d=0.027 grip=0.032 a7=-0.34
+80 TR h=0.40 hg=0.015 d=0.023 grip=0.040 a7=-0.01 | TG h=0.36 hg=0.015 d=0.032 grip=0.024 a7=-0.61
+100 TR h=0.62 hg=0.015 d=0.023 grip=0.038 a7=-0.18 | TG h=0.59 hg=0.015 d=0.036 grip=0.022 a7=0.08
+120 TR h=0.83 hg=0.020 d=0.026 grip=0.039 a7=-0.34 | TG h=0.77 hg=0.018 d=0.037 grip=0.018 a7=0.71
+140 TR h=1.04 hg=0.036 d=0.029 grip=0.039 a7=-0.01 | TG h=0.91 hg=0.024 d=0.047 grip=0.011 a7=-0.26
+160 TR h=1.41 hg=0.178 d=0.036 grip=0.039 a7=0.05 | TG h=0.91 hg=0.025 d=0.057 grip=0.010 a7=0.39
+180 TR h=1.57 hg=0.356 d=0.040 grip=0.035 a7=0.18 | TG h=0.79 hg=0.008 d=0.063 grip=0.006 a7=0.09
+200 TR h=1.54 hg=0.401 d=0.038 grip=0.031 a7=0.32 | TG h=0.53 hg=-0.000 d=0.059 grip=0.003 a7=-0.59
+220 TR h=1.53 hg=0.401 d=0.038 grip=0.030 a7=0.26 | TG h=-0.01 hg=-0.000 d=0.076 grip=0.019 a7=-0.81
+240 TR h=1.53 hg=0.401 d=0.038 grip=0.030 a7=0.22 | TG h=0.03 hg=-0.001 d=0.056 grip=0.030 a7=-0.35
+260 TR h=1.53 hg=0.401 d=0.038 grip=0.029 a7=0.20 | TG h=0.08 hg=-0.000 d=0.046 grip=0.034 a7=0.75
+280 TR h=1.53 hg=0.401 d=0.038 grip=0.029 a7=0.18 | TG h=0.28 hg=0.003 d=0.043 grip=0.026 a7=1.00
+ep 19 succ tg True tr True
+40 TR h=-0.01 hg=0.000 d=0.043 grip=0.011 a7=-0.21 | TG h=-0.00 hg=0.000 d=0.033 grip=0.016 a7=-0.51
+60 TR h=0.08 hg=-0.000 d=0.016 grip=0.036 a7=-0.46 | TG h=0.07 hg=-0.000 d=0.025 grip=0.034 a7=0.76
+80 TR h=0.33 hg=0.001 d=0.019 grip=0.036 a7=0.96 | TG h=0.40 hg=0.015 d=0.025 grip=0.022 a7=-0.35
+100 TR h=0.66 hg=0.015 d=0.010 grip=0.031 a7=1.00 | TG h=0.68 hg=0.016 d=0.025 grip=0.022 a7=-0.03
+120 TR h=0.96 hg=0.028 d=0.009 grip=0.025 a7=0.87 | TG h=0.86 hg=0.020 d=0.023 grip=0.014 a7=-0.32
+140 TR h=1.30 hg=0.094 d=0.017 grip=0.021 a7=0.16 | TG h=1.13 hg=0.050 d=0.024 grip=0.014 a7=-0.03
+160 TR h=1.57 hg=0.195 d=0.024 grip=0.015 a7=0.08 | TG h=1.57 hg=0.184 d=0.028 grip=0.014 a7=0.13
+180 TR h=1.57 hg=0.281 d=0.025 grip=0.030 a7=-0.02 | TG h=1.57 hg=0.274 d=0.033 grip=0.024 a7=-0.28
+200 TR h=1.57 hg=0.343 d=0.025 grip=0.030 a7=0.15 | TG h=1.57 hg=0.365 d=0.033 grip=0.024 a7=0.21
+220 TR h=1.57 hg=0.372 d=0.025 grip=0.029 a7=0.30 | TG h=1.57 hg=0.400 d=0.030 grip=0.019 a7=0.41
+240 TR h=1.57 hg=0.388 d=0.025 grip=0.029 a7=0.41 | TG h=1.57 hg=0.400 d=0.029 grip=0.012 a7=0.41
+260 TR h=1.57 hg=0.397 d=0.025 grip=0.029 a7=0.48 | TG h=1.57 hg=0.400 d=0.028 grip=0.011 a7=0.39
+280 TR h=1.57 hg=0.400 d=0.025 grip=0.028 a7=0.55 | TG h=1.56 hg=0.400 d=0.028 grip=0.011 a7=0.39
+
+```

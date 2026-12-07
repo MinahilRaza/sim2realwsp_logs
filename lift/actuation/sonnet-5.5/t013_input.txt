@@ -1,0 +1,46 @@
+OUTPUT of code run 12 of at most 150:
+```
+mean obs_std for groups (normalisation scale):
+cube_pos               std    0.0226
+cube_quat              std    0.3021
+gripper_to_cube_pos    std    0.0331
+joint_pos              std    0.0765
+joint_pos_cos          std    0.0413
+joint_pos_sin          std    0.0597
+joint_vel              std    0.0492
+joint_acc              std    0.6648
+eef_pos                std    0.0360
+eef_quat               std    0.0111
+eef_quat_site          std    0.0443
+gripper_qpos           std    0.0083
+gripper_qvel           std    0.0155
+
+mean |delta action| when group set to its mean (train obs | target obs); cols = 7 joints + gripper
+cube_pos             tr [0.22 0.07 0.12 0.14 0.12 0.11 0.23 0.26] 
+                     tg [0.16 0.07 0.16 0.14 0.09 0.09 0.21 0.2 ]
+cube_quat            tr [0.11 0.15 0.1  0.09 0.22 0.09 0.12 0.1 ] 
+                     tg [0.09 0.15 0.08 0.09 0.25 0.09 0.11 0.13]
+gripper_to_cube_pos  tr [0.08 0.06 0.25 0.06 0.07 0.05 0.09 0.11] 
+                     tg [0.1  0.07 0.32 0.08 0.07 0.05 0.09 0.1 ]
+joint_pos            tr [0.16 0.09 0.11 0.09 0.08 0.12 0.23 0.12] 
+                     tg [0.15 0.11 0.16 0.11 0.1  0.11 0.22 0.12]
+joint_pos_cos        tr [0.14 0.06 0.13 0.15 0.05 0.05 0.2  0.08] 
+                     tg [0.2  0.07 0.14 0.17 0.07 0.07 0.18 0.09]
+joint_pos_sin        tr [0.19 0.08 0.14 0.11 0.08 0.11 0.21 0.1 ] 
+                     tg [0.18 0.09 0.17 0.14 0.09 0.11 0.2  0.09]
+joint_vel            tr [0.28 0.14 0.42 0.14 0.22 0.29 0.27 0.29] 
+                     tg [0.31 0.15 0.43 0.14 0.29 0.32 0.3  0.39]
+joint_acc            tr [0.23 0.27 0.2  0.25 0.17 0.27 0.17 0.4 ] 
+                     tg [0.07 0.08 0.11 0.09 0.17 0.08 0.15 0.1 ]
+eef_pos              tr [0.14 0.06 0.2  0.04 0.1  0.04 0.09 0.04] 
+                     tg [0.17 0.07 0.22 0.05 0.1  0.05 0.11 0.04]
+eef_quat             tr [0.13 0.07 0.06 0.11 0.13 0.19 0.18 0.11] 
+                     tg [0.16 0.1  0.1  0.12 0.21 0.23 0.25 0.13]
+eef_quat_site        tr [0.08 0.03 0.04 0.2  0.06 0.16 0.03 0.07] 
+                     tg [0.09 0.04 0.05 0.22 0.07 0.18 0.04 0.08]
+gripper_qpos         tr [0.12 0.09 0.24 0.19 0.06 0.18 0.2  0.09] 
+                     tg [0.17 0.1  0.3  0.24 0.08 0.24 0.27 0.1 ]
+gripper_qvel         tr [0.01 0.03 0.03 0.01 0.01 0.03 0.01 0.02] 
+                     tg [0.02 0.05 0.05 0.02 0.02 0.04 0.01 0.04]
+
+```

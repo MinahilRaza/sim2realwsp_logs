@@ -1,0 +1,21 @@
+OUTPUT of code run 111 of at most 150:
+```
+saved tensors: ['W2', 'b2'] | W2 equal to built: True | b2 equal: True | shapes (8, 256) (8,)
+unchanged tensors identical to original: True
+release timing vs training point with the saved edit (slow gripper, n=80): min -4, p05 -1, median +4, p95 +9, max +10 ; share earlier than training point by >=2 steps: 0.050
+predicted landing beyond a compartment edge (centre outside): original far side 0.075 / entry side 0.000 ; saved edit far side 0.000 / entry side 0.000
+  target seed  1: open cmd step 173 -> 167 (advance 6); close cmds in the following 20 steps: 0; a7 around new open cmd: [0.4, 1.39, 0.05, -0.14, -0.34, -0.68, -1.0, -1.32]
+  target seed  4: open cmd step 226 -> 208 (advance 18); close cmds in the following 20 steps: 0; a7 around new open cmd: [-0.03, -0.44, 0.11, -0.7, -0.25, -0.31, -0.29, -0.48]
+  target seed  5: open cmd step 150 -> 141 (advance 9); close cmds in the following 20 steps: 0; a7 around new open cmd: [1.23, 0.49, 0.12, -0.23, -0.48, -0.64, -0.66, -0.7]
+  target seed  7: open cmd step 125 -> 117 (advance 8); close cmds in the following 20 steps: 0; a7 around new open cmd: [0.23, 0.14, 0.04, -0.05, -0.15, -0.34, -0.59, -0.91]
+  target seed 11: open cmd step 147 -> 138 (advance 9); close cmds in the following 20 steps: 0; a7 around new open cmd: [2.5, 0.26, 1.1, -0.02, -0.42, -0.49, -0.68, -0.81]
+  target seed 12: open cmd step 110 -> 98 (advance 12); close cmds in the following 20 steps: 0; a7 around new open cmd: [0.52, 0.31, 0.13, -0.03, -0.18, -0.33, -0.48, -0.65]
+  target seed 15: open cmd step 99 -> 94 (advance 5); close cmds in the following 20 steps: 0; a7 around new open cmd: [2.1, -0.26, 0.47, -0.04, -0.29, -0.74, -1.26, -1.8]
+  target seed 17: open cmd step 203 -> 185 (advance 18); close cmds in the following 20 steps: 1; a7 around new open cmd: [0.58, -0.63, 0.06, -0.49, -0.38, -0.59, 0.05, -0.94]
+       policy          gripper  gap_at_reversal_mm  within5mm  arrival_window   late  blocked_or_top_edge  arm_sign_flips
+0    original    slow (target)              13.809      0.131           0.262  0.726                0.012           0.040
+1    original  fast (training)              -5.981      0.833           0.940  0.024                0.036           0.023
+2  saved edit    slow (target)              -1.462      0.821           0.893  0.060                0.048           0.040
+3  saved edit  fast (training)             -20.522      0.988           0.512  0.000                0.488           0.044
+
+```

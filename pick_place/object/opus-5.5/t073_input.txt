@@ -1,0 +1,16 @@
+OUTPUT of code run 72 of at most 150:
+```
+TRAIN
+BASE (identity)            n 87 release shift median +0 p10 +0 p90 +0 | >5 early 0.00 | over compartment orig 0.95 new 0.95
+F2 .037                    n 87 release shift median -1 p10 -2 p90 +0 | >5 early 0.02 | over compartment orig 0.95 new 0.90
+A  F2+F1 -0.3              n 87 release shift median -2 p10 -5 p90 -1 | >5 early 0.05 | over compartment orig 0.95 new 0.82
+A' F2+F1 -0.5              n 87 release shift median -3 p10 -7 p90 -2 | >5 early 0.18 | over compartment orig 0.95 new 0.69
+C  F1 -1.0                 n 87 release shift median -3 p10 -8 p90 -2 | >5 early 0.26 | over compartment orig 0.95 new 0.62
+TARGET
+BASE (identity)            n 12 release shift median +0 p10 +0 p90 +0 | >5 early 0.00 | over compartment orig 0.83 new 0.83
+F2 .037                    n 12 release shift median -1 p10 -4 p90 +0 | >5 early 0.00 | over compartment orig 0.83 new 0.83
+A  F2+F1 -0.3              n 12 release shift median -2 p10 -4 p90 -1 | >5 early 0.08 | over compartment orig 0.83 new 0.83
+A' F2+F1 -0.5              n 12 release shift median -3 p10 -5 p90 -2 | >5 early 0.08 | over compartment orig 0.83 new 0.83
+C  F1 -1.0                 n 12 release shift median -4 p10 -6 p90 -2 | >5 early 0.25 | over compartment orig 0.83 new 0.83
+
+```

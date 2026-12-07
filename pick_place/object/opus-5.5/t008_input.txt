@@ -1,0 +1,26 @@
+OUTPUT of code run 7 of at most 150:
+```
+train lying [(10, np.float32(0.8379394)), (19, np.float32(0.8379414)), (22, np.float32(0.83762443)), (24, np.float32(0.83790934)), (42, np.float32(0.8379042)), (46, np.float32(0.8377404)), (47, np.float32(0.837551)), (48, np.float32(0.84370124)), (49, np.float32(0.83793366)), (51, np.float32(0.8378748))]
+target lying [(4, np.float32(0.8381991)), (13, np.float32(0.83791816)), (14, np.float32(0.8385464)), (16, np.float32(0.8379452)), (17, np.float32(0.8408358))]
+0 True close@ 76 dz 0.069 q+10 0.0703 | train close@ 77 dz 0.057 q+10 0.0370 maxtilt tg 18 tr 19
+1 False close@ 99 dz 0.065 q+10 0.0157 | train close@ 100 dz 0.046 q+10 0.0498 maxtilt tg 25 tr 59
+2 True close@ 57 dz 0.043 q+10 0.0478 | train close@ 51 dz 0.054 q+10 0.0446 maxtilt tg 24 tr 27
+3 True close@ 104 dz 0.043 q+10 0.0381 | train close@ 103 dz 0.047 q+10 0.0434 maxtilt tg 26 tr 51
+4 False close@ 97 dz 0.074 q+10 0.0708 | train close@ 99 dz 0.066 q+10 0.0486 maxtilt tg 90 tr 55
+5 False close@ 79 dz 0.089 q+10 0.0761 | train close@ 81 dz 0.069 q+10 0.0402 maxtilt tg 30 tr 54
+6 True close@ 76 dz 0.068 q+10 0.0703 | train close@ 73 dz 0.058 q+10 0.0468 maxtilt tg 32 tr 14
+7 True close@ 73 dz 0.062 q+10 0.0460 | train close@ 73 dz 0.044 q+10 0.0431 maxtilt tg 19 tr 41
+8 True close@ 73 dz 0.028 q+10 0.0552 | train close@ 59 dz 0.051 q+10 0.0554 maxtilt tg 14 tr 14
+9 True close@ 66 dz 0.077 q+10 0.0731 | train close@ 62 dz 0.072 q+10 0.0547 maxtilt tg 36 tr 15
+10 True close@ 66 dz 0.051 q+10 0.0586 | train close@ 63 dz 0.048 q+10 0.0562 maxtilt tg 74 tr 91
+11 True close@ 92 dz 0.082 q+10 0.0703 | train close@ 91 dz 0.069 q+10 0.0373 maxtilt tg 19 tr 37
+12 True close@ 59 dz 0.092 q+10 0.0717 | train close@ 59 dz 0.074 q+10 0.0428 maxtilt tg 40 tr 46
+15 False close@ 50 dz 0.108 q+10 0.0567 | train close@ 50 dz 0.091 q+10 0.0568 maxtilt tg 92 tr 14
+24 False close@ 93 dz 0.084 q+10 0.0761 | train close@ 94 dz 0.066 q+10 0.0718 maxtilt tg 101 tr 92
+25 False close@ 75 dz 0.097 q+10 0.0768 | train close@ 86 dz 0.053 q+10 0.0456 maxtilt tg 20 tr 42
+35 False close@ 97 dz 0.059 q+10 0.0143 | train close@ 99 dz 0.039 q+10 0.0469 maxtilt tg 91 tr 47
+37 False close@ 89 dz 0.084 q+10 0.0665 | train close@ 90 dz 0.064 q+10 0.0516 maxtilt tg 91 tr 59
+39 False close@ 115 dz 0.056 q+10 0.0417 | train close@ 115 dz 0.038 q+10 0.0364 maxtilt tg 61 tr 47
+40 False close@ 103 dz 0.087 q+10 0.0703 | train close@ 105 dz 0.070 q+10 0.0716 maxtilt tg 65 tr 19
+
+```

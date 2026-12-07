@@ -1,0 +1,20 @@
+OUTPUT of code run 18 of at most 150:
+```
+robot0 approach (t5-30): mean contribution per joint [mm/step]: rows inward/along/up
+[[ -8.3 -10.7  -1.3  -1.3  -1.2   6.1   0. ]
+ [  3.8  -1.6   7.3   0.2   0.9   1.8   0. ]
+ [  0.  -22.8   0.1   0.    0.    5.1   0. ]]
+   mean |contrib| up: [ 0.  22.8  0.3  4.1  0.   5.3  0. ]  frac saturated per joint [0.3  0.99 0.18 0.   0.17 0.71 0.6 ]
+   total mean intended (in,along,up): [-16.7  12.4 -17.5]
+robot1 approach (t5-30): mean contribution per joint [mm/step]: rows inward/along/up
+[[  0.  -11.1  -5.5   3.8  -0.   -0.2   0. ]
+ [ -0.3   0.6   4.    0.1   0.3  -0.7   0. ]
+ [  0.  -22.5   0.2   3.5   0.   -0.2   0. ]]
+   mean |contrib| up: [ 0.  22.5  0.4  7.4  0.   2.   0. ]  frac saturated per joint [0.01 0.97 0.24 0.21 0.11 0.17 0.45]
+   total mean intended (in,along,up): [-12.9   3.9 -18.9]
+robot0 home: dEef/dq (m/rad) rows in/along/up
+ [[ 0.266 -0.194  0.285  0.433 -0.031  0.152  0.   ]
+ [ 0.375  0.132  0.408 -0.301 -0.042 -0.11   0.   ]
+ [ 0.    -0.46  -0.001  0.317 -0.     0.117  0.   ]]
+
+```

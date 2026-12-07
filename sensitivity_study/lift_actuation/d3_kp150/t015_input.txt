@@ -1,0 +1,35 @@
+OUTPUT of code run 14 of at most 150:
+```
+lead 0 kp 50 d 0 period 5.3 steps speed amp 0.121 rad/s pos amp 4.6 mrad critical k 279
+lead 0 kp 50 d 3 period 18.8 steps speed amp 0.189 rad/s pos amp 28.3 mrad critical k 45
+lead 0 kp 75 d 0 period 4.8 steps speed amp 0.159 rad/s pos amp 5.3 mrad critical k 239
+lead 0 kp 75 d 3 period 17.9 steps speed amp 0.232 rad/s pos amp 33.2 mrad critical k 38
+lead 0.07 kp 50 d 0 no crossover below Nyquist
+lead 0.07 kp 50 d 3 period 13.7 steps speed amp 0.178 rad/s pos amp 19.3 mrad critical k 55
+lead 0.07 kp 75 d 0 no crossover below Nyquist
+lead 0.07 kp 75 d 3 period 12.9 steps speed amp 0.222 rad/s pos amp 22.8 mrad critical k 45
+train peak period per joint (steps) [2. 2. 2. 2. 4. 2. 2.] velocity amp (rms*sqrt2) [0.039 0.046 0.065 0.049 0.045 0.041 0.044]
+target peak period per joint (steps) [ 15.8  75.    9.4 100.   15.8  15.8  15.8] velocity amp (rms*sqrt2) [0.159 0.137 0.183 0.12  0.177 0.113 0.16 ]
+train a7 zeroing recorded mean 0.74 sd 0.72 frac<0 0.188
+train a7 zeroing vel mean 0.79 sd 0.73 frac<0 0.150
+train a7 zeroing acc mean 0.87 sd 0.48 frac<0 0.020
+train a7 zeroing gripvel mean 0.74 sd 0.72 frac<0 0.190
+train a7 zeroing vel+acc mean 0.95 sd 0.23 frac<0 0.000
+train a7 zeroing all3 mean 0.95 sd 0.23 frac<0 0.000
+target a7 zeroing recorded mean 0.46 sd 0.73 frac<0 0.269
+target a7 zeroing vel mean 0.74 sd 0.63 frac<0 0.130
+target a7 zeroing acc mean 0.47 sd 0.76 frac<0 0.290
+target a7 zeroing gripvel mean 0.45 sd 0.73 frac<0 0.271
+target a7 zeroing vel+acc mean 0.79 sd 0.53 frac<0 0.090
+target a7 zeroing all3 mean 0.79 sd 0.53 frac<0 0.087
+train drops 15 frac open cmd in 12 effective steps before drop 0.094 longest open run 0.47 | base rate held 0.194 run 0.77
+   width change over the 6 steps before drop (mm): [ -4.2  -0.9  -1.2 -17.2 -13.4  -0.3  -1.2  -1.5  -1.5 -10.7  -2.6  -0.1  -4.8  -2.6  -0.6]
+target drops 29 frac open cmd in 12 effective steps before drop 0.46 longest open run 4.97 | base rate held 0.258 run 2.69
+   width change over the 6 steps before drop (mm): [ 3.2  2.3  2.3 -5.9  3.3  0.4  2.5 -1.4  2.9  5.1  1.1  1.1  2.   4.   4.2  3.5  0.3  0.8  2.1 -1.5]
+train slip over 1 s mm: median |x,y,z| [0.03 0.07 0.06] mean [-0.03 -0.02 -0.11] n 3245 mean |v| 0.027 corr(|slip|,|v|) -0.2
+   held residual/B per joint (unsaturated) [ 0.003 -0.986 -0.011 -0.02  -0.031  0.001  0.031]
+target slip over 1 s mm: median |x,y,z| [0.25 0.3  0.19] mean [ 0.24  0.01 -0.34] n 244 mean |v| 0.081 corr(|slip|,|v|) 0.04
+   held residual/B per joint (unsaturated) [ 0.001  0.02   0.002 -0.019  0.008 -0.025 -0.011]
+osc rms failures 0.105 +- 0.008  successes 0.110 +- 0.005
+
+```

@@ -1,0 +1,28 @@
+OUTPUT of code run 5 of at most 150:
+```
+corr acc[t+1] vs dv: 0.9960635822622159  acc[t] vs dv -0.7795511527263183
+scale ratio 0.66463053
+1 eef z tr/tg [0.869 0.873 0.871] [0.868 0.867 0.866] cube z [0.853 0.857 0.853] [0.851 0.849 0.847]
+2 eef z tr/tg [0.863 0.865 0.867] [0.855 0.855 0.857] cube z [0.851 0.852 0.854] [0.845 0.844 0.845]
+4 eef z tr/tg [0.875 0.876 0.875] [0.867 0.868 0.869] cube z [0.864 0.864 0.864] [0.856 0.856 0.857]
+10 eef z tr/tg [0.861 0.862 0.865] [0.867 0.867 0.866] cube z [0.852 0.852 0.854] [0.86  0.859 0.858]
+13 eef z tr/tg [0.864 0.861 0.862] [0.86  0.861 0.861] cube z [0.871 0.868 0.868] [0.867 0.867 0.867]
+n steps 5403
+mean act tr [-0.001 -0.032 -0.    -0.     0.001  0.015 -0.003  0.552]
+mean act tg [-0.001 -0.084 -0.002  0.022  0.001  0.036 -0.001  0.53 ]
+mean |obs diff| held per field
+cube_pos 0.00562 mean tr 0.2789 tg 0.2792
+cube_quat 0.03315 mean tr 0.1225 tg 0.1249
+gripper_to_cube_pos 0.00204 mean tr -0.0031 tg -0.0033
+joint_pos 0.00855 mean tr 0.3419 tg 0.3444
+joint_pos_cos 0.00461 mean tr 0.406 tg 0.4066
+joint_pos_sin 0.00639 mean tr 0.0712 tg 0.0718
+joint_vel 0.03368 mean tr -0.0003 tg -0.0005
+joint_acc 0.77873 mean tr 0.0014 tg 0.002
+eef_pos 0.00416 mean tr 0.282 tg 0.2825
+eef_quat 0.0018 mean tr 0.2832 tg 0.2834
+eef_quat_site 0.00199 mean tr 0.3807 tg 0.3807
+gripper_qpos 0.00278 mean tr -0.0005 tg -1e-04
+gripper_qvel 0.00059 mean tr -0.0 tg -1e-04
+
+```

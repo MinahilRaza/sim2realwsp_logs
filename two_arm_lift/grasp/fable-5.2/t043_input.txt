@@ -1,0 +1,104 @@
+OUTPUT of code run 42 of at most 150:
+```
+def frozen_test(O_all, c0_all, full0_all, cs_all, variants, speed_list=(0.2,0.1)):
+    out={}
+    for e in range(O_all.shape[0]):
+        f0=full0_all[e]
+        if f0<=0 or f0>150: continue
+        lo=max(f0-12,0); tb=lo+int(np.argmin(O_all[e,lo:f0+3,56]))
+        for speed in speed_list:
+            O,c,p,v = synth_seq(O_all[e,tb], speed, nsteps=28, c_start=-1.0, p_start=0.039)
+            sl = slice(4,8) if speed==0.2 else slice(6,14)
+            for vn,Wd in variants.items():
+                l=lift_from_out(raw_out(Wd,O))[0]
+                out.setdefault((speed,vn,'closing'),[]).append(l[sl].mean())
+                out.setdefault((speed,vn,'stopped'),[]).append(l[-1])
+    return {k:np.array(v) for k,v in out.items()}
+
+-----
+def frozen_cart(O_all, full0_all, variants_rates):
+    acc={k:[] for k in variants_rates}
+    for e in range(O_all.shape[0]):
+        f0=full0_all[e]
+        if f0<=0 or f0>150: continue
+        lo=max(f0-12,0); tb=lo+int(np.argmin(O_all[e,lo:f0+3,56]))
+        for k,(Wd,speed) in variants_rates.items():
+            O,c,p,v = synth_seq(O_all[e,tb], speed, nsteps=28, c_start=-1.0, p_start=0.039)
+            sl = slice(4,8) if speed==0.2 else slice(6,14)
+            out=raw_out(Wd,O[sl]); c0_,c1_=cart_cmd(out)
+            acc[k].append(np.concatenate([c0_.mean(0),c1_.mean(0),[out[:,7].mean(),out[:,15].mean()]]))
+    return {k:np.array(v) for k,v in acc.items()}
+
+-----
+def synth_seq(base_obs, speed, nsteps=26, stop=0.012, c_start=None, p_start=None):
+    p0 = base_obs[65] if p_start is None else p_start
+    p,v,c = sim_close(p0, c_start, speed, nsteps, stop)
+    O=np.repeat(base_obs[None],nsteps,0).copy()
+    O[:,65]=p; O[:,66]=-p; O[:,67]=v; O[:,68]=-v
+    return O,c,p,v
+
+-----
+def make_A(s, cols=(67,68), base=None):
+    Wd={k:(v.copy()) for k,v in (base or W).items()}
+    for c in cols:
+        Wd['b0'] = Wd['b0'] + W['W0'][:,c]*(s-1)*mu[c]/sd[c]
+        Wd['W0'][:,c] = s*W['W0'][:,c]
+    return Wd
+
+-----
+def with_scale(O,s):
+    O2=O.copy(); O2[:,67:69]*=s; return O2
+
+-----
+def side_effects(name,O,raw,P,c0,full0,variants):
+    lab=phase_labels(O,P,c0,full0)
+    for vn,Wd in variants.items():
+        r2=raw_all(Wd,O); a1=np.clip(raw,-1,1); a2=np.clip(r2,-1,1); d=np.abs(a2-a1)
+        print(f"== {name} {vn}: overall mean|da| arm0 {d[...,0:7].mean():.4f} grip0 {d[...,7].mean():.4f} arm1 {d[...,8:15].mean():.4f} grip1 {d[...,15].mean():.4f}; sign flips grip0 {(np.sign(raw[...,7])!=np.sign(r2[...,7])).mean():.4f} grip1 {(np.sign(raw[...,15])!=np.sign(r2[...,15])).mean():.4f}")
+        for ph in sorted(set(lab.ravel())):
+            m=(lab==ph)
+            print(f"   {ph:28s} n={m.sum():6d} mean|da| arm0 {d[m][:,0:7].mean():.3f} grip0 {d[m][:,7].mean():.3f} arm1 {d[m][:,8:15].mean():.3f} grip1 {d[m][:,15].mean():.3f} | grip0 sign flips {(np.sign(raw[m][:,7])!=np.sign(r2[m][:,7])).mean():.3f} (to close {((raw[m][:,7]<0)&(r2[m][:,7]>0)).mean():.3f}, to open {((raw[m][:,7]>0)&(r2[m][:,7]<0)).mean():.3f})")
+
+-----
+def cart_cmd(out):
+    a=np.clip(out,-1,1); return 50*(a[...,0:7]@J0.T), 50*(a[...,8:15]@J1.T)   # mm per step commanded
+
+-----
+def lift_from_out(out):
+    return 0.05*(np.clip(out[...,0:7],-1,1)@Jz0)*1000, 0.05*(np.clip(out[...,8:15],-1,1)@Jz1)*1000
+
+-----
+def state_masks(O, P, c0):
+    v1=O[...,67]; v2=O[...,68]; gap=(O[...,65]-O[...,66])
+    closing = (v1<-0.02)&(v2>0.02)
+    # hovering: eef z change over next step small
+    dz=np.zeros(O.shape[:2]); dz[:,:-1]=O[:,1:,56]-O[:,:-1,56]
+    dzp=np.zeros(O.shape[:2]); dzp[:,1:]=O[:,1:,56]-O[:,:-1,56]
+    hover=(np.abs(dzp)<0.0015)
+    stopped_closed=(np.abs(v1)<0.004)&(np.abs(v2)<0.004)&(gap<0.035)&(gap>0.015)&(c0>=0.55)
+    near=(np.linalg.norm(O[...,13:16],axis=-1)<0.08)
+    return closing, hover, stopped_closed, near
+
+-----
+def sim_finger(acts, p0, speed=0.2, kp=1000., damp=100., fl=1.0, arm=1.0, fmax=20., nsub=25, dt=0.002, c0=0.0, lo=0.0, hi=0.04):
+    # finger1: ctrl = 0.02 - 0.02*c ; c>0 close (-> 0)
+    c=c0; p=p0; v=0.0; out_p=[p]; out_v=[v]; cs=[]
+    for a in acts:
+        c = np.clip(c + speed*np.sign(a), -1, 1); cs.append(c)
+        u = 0.02 - 0.02*c
+        for _ in range(nsub):
+            f = np.clip(kp*(u-p), -fmax, fmax)
+            # implicit damping, friction loss approx
+            fr = -fl*np.tanh(v/1e-3)
+            acc = (f + fr - damp*v)/arm
+            # semi-implicit: treat damping implicitly
+            v = (v + dt*(f+fr)/arm)/(1+dt*damp/arm)
+            p = p + dt*v
+            if p<lo: p=lo; v=max(v,0)
+            if p>hi: p=hi; v=min(v,0)
+        out_p.append(p); out_v.append(v)
+    return np.array(out_p), np.array(out_v), np.array(cs)
+
+-----
+
+```

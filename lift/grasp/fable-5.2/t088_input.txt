@@ -1,0 +1,30 @@
+OUTPUT of code run 87 of at most 150:
+```
+per target episode (lifted holds only). columns: early = first 40 lifted steps after t>=130, late = last 40 steps
+ ep | TARGET hand z early->late | cube z early->late | g2c_z early->late | tilt early->late | opening | drive orig early/late -> edit early/late || TRAIN twin hand z, cube z, g2c_z, tilt (late)
+  0 | not a continuous hold (cube z at 150: 44, at end 58 mm)
+  1 | hand  66.5-> 64.1 | cube  49.9-> 43.7 | g2c_z -16.5->-20.4 | tilt  4.9->15.8 | open 42.2 | drive +0.071/+0.047 -> +0.154/+0.157 || train: hand  71.5 cube  53.5 g2c_z -18.0 tilt  5.0
+  2 | hand  56.9-> 57.5 | cube  46.9-> 44.1 | g2c_z -10.0->-13.4 | tilt  1.2->11.2 | open 45.0 | drive +0.066/+0.051 -> +0.162/+0.170 || train: hand  69.0 cube  55.7 g2c_z -13.3 tilt  9.2
+  3 | hand  73.4-> 73.7 | cube  69.3-> 66.6 | g2c_z  -4.1-> -7.1 | tilt  2.4->10.1 | open 41.5 | drive +0.036/+0.067 -> -0.093/+0.006 || train: hand  68.1 cube  63.7 g2c_z  -4.4 tilt 10.6
+  4 | hand  65.9-> 70.4 | cube  55.2-> 58.0 | g2c_z -10.7->-12.4 | tilt  2.0-> 2.6 | open 44.2 | drive +0.075/+0.058 -> +0.136/+0.174 || train: hand  75.0 cube  63.6 g2c_z -11.4 tilt  2.9
+  5 | hand  60.3-> 61.1 | cube  64.8-> 62.8 | g2c_z  +4.5-> +1.7 | tilt  4.5-> 6.6 | open 43.1 | drive +0.072/+0.062 -> +0.103/+0.095 || train: hand  63.0 cube  66.8 g2c_z  +3.8 tilt  3.5
+  6 | not a continuous hold (cube z at 150: 24, at end 27 mm)
+  7 | hand  68.0-> 63.7 | cube  70.6-> 63.0 | g2c_z  +2.5-> -0.6 | tilt  3.1-> 9.7 | open 43.5 | drive +0.060/+0.050 -> +0.080/+0.111 || train: hand  62.1 cube  63.7 g2c_z  +1.5 tilt  6.0
+  8 | not a continuous hold (cube z at 150: 20, at end 53 mm)
+  9 | hand  58.4-> 58.3 | cube  53.6-> 50.7 | g2c_z  -4.8-> -7.6 | tilt  2.3-> 9.5 | open 40.8 | drive +0.059/+0.060 -> +0.091/+0.164 || train: hand  62.5 cube  56.3 g2c_z  -6.2 tilt  5.1
+ 10 | hand  64.5-> 65.3 | cube  58.3-> 56.4 | g2c_z  -6.2-> -8.9 | tilt  4.8-> 8.2 | open 49.7 | drive +0.045/+0.052 -> +0.058/+0.138 || train: hand  69.2 cube  57.9 g2c_z -11.2 tilt 13.0
+ 11 | hand  62.7-> 59.8 | cube  70.6-> 63.3 | g2c_z  +7.8-> +3.6 | tilt  3.9->13.7 | open 44.4 | drive +0.048/+0.052 -> +0.127/+0.173 || train: hand  62.8 cube  69.3 g2c_z  +6.5 tilt  3.5
+ 12 | hand  69.9-> 68.1 | cube  67.6-> 64.6 | g2c_z  -2.2-> -3.4 | tilt  2.3-> 2.6 | open 40.6 | drive +0.059/+0.053 -> +0.056/+0.080 || train: hand  70.4 cube  67.5 g2c_z  -2.9 tilt  2.8
+ 13 | hand  60.2-> 60.8 | cube  67.2-> 66.2 | g2c_z  +7.0-> +5.4 | tilt  4.6-> 4.3 | open 43.2 | drive +0.074/+0.059 -> +0.086/+0.070 || train: hand  61.5 cube  67.9 g2c_z  +6.4 tilt  3.1
+ 14 | hand  71.2-> 71.6 | cube  62.7-> 60.5 | g2c_z  -8.6->-11.1 | tilt  2.5-> 7.0 | open 41.7 | drive +0.060/+0.057 -> +0.146/+0.176 || train: hand  76.3 cube  66.4 g2c_z  -9.9 tilt  4.0
+ 15 | not a continuous hold (cube z at 150: 21, at end 21 mm)
+ 16 | not a continuous hold (cube z at 150: 27, at end 20 mm)
+ 17 | hand  59.5-> 58.1 | cube  64.9-> 62.1 | g2c_z  +5.4-> +4.0 | tilt  2.6-> 4.5 | open 43.0 | drive +0.063/+0.055 -> +0.096/+0.124 || train: hand  61.0 cube  66.3 g2c_z  +5.2 tilt  3.7
+ 18 | not a continuous hold (cube z at 150: 27, at end 58 mm)
+ 19 | hand  55.8-> 53.6 | cube  60.4-> 55.2 | g2c_z  +4.7-> +1.6 | tilt  4.5->12.5 | open 44.2 | drive +0.048/+0.051 -> +0.057/+0.137 || train: hand  56.9 cube  61.8 g2c_z  +4.9 tilt  8.2
+
+means over continuous holds: target hand early->late 63.8->63.3, cube 61.6->58.4, g2c_z -2.2->-4.9, tilt 3.3->8.5 | train twin late: hand 66.4 cube 62.9 g2c_z -3.5 tilt 5.8
+correlation across target holds: late cube z vs late hand z 0.35 | late cube z vs late g2c_z 0.70 | late hand z vs late g2c_z -0.43 | late hand z vs late tilt -0.33
+TRAIN (n=88 holds): hand early->late 62.5->64.5 | cube 62.6->63.0 | g2c_z +0.1->-1.5 | tilt 4.6->5.6 | min late cube z 32.4 mm | corr(late hand z, late g2c_z) -0.52
+
+```

@@ -1,0 +1,20 @@
+OUTPUT of code run 9 of at most 150:
+```
+train pull-phase joint_pos mean [ 0.393  0.721 -0.563 -2.473  0.147  3.498  0.785] sd [0.071 0.044 0.034 0.058 0.008 0.056 0.004]
+train pull-phase actions mean [ 0.71  0.35  0.84  0.89 -0.33  0.33  0.07  0.06]
+target stall posture mean    [ 0.547  1.009 -0.789 -2.436  0.163  3.634  0.771]
+train turn posture mean      [ 0.215  0.614 -0.542 -2.453  0.135  3.346  0.777]
+base target stall actions mean [ 0.54  0.11  0.99  1.   -0.47  0.64 -0.17 -0.09]
+joint_pos+cos+sin          -> actions mean [ 0.96  0.3   0.91  0.99 -0.09  0.91  0.27  0.38]
+joint_pos only             -> actions mean [ 0.63 -0.03  0.99  0.99 -0.42  0.86 -0.11  0.07]
+cos+sin only               -> actions mean [ 0.83  0.4   0.98  0.99 -0.29  0.79  0.2   0.15]
+eef_quat+site              -> actions mean [ 0.66  0.71  0.99  0.99 -0.9   0.66 -0.33  0.1 ]
+joint_vel                  -> actions mean [ 0.32  0.3   0.99  0.99 -0.24  0.44 -0.17 -0.28]
+joint_acc                  -> actions mean [ 0.53  0.11  0.99  0.99 -0.44  0.65 -0.19 -0.1 ]
+gripper                    -> actions mean [ 0.48  0.16  1.    1.   -0.38  0.39 -0.3  -0.4 ]
+eef_pos                    -> actions mean [ 0.53  0.12  0.99  0.99 -0.46  0.63 -0.19 -0.09]
+door/handle rel            -> actions mean [ 0.53  0.2   0.99  1.   -0.46  0.63 -0.16  0.03]
+door/handle abs            -> actions mean [ 0.47  0.11  0.99  1.   -0.43  0.62 -0.09 -0.01]
+all except handle/hinge    -> actions mean [ 0.83  0.99  0.69  0.83 -0.13  0.44  0.1   0.03]
+
+```

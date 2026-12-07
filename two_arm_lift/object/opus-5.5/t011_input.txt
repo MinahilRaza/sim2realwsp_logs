@@ -1,0 +1,27 @@
+OUTPUT of code run 10 of at most 150:
+```
+TRAIN (all 100): final pot z percentiles [0.896 1.002 1.013 1.039 1.046]
+pot bottom final above table train (cm) [ 2.6 13.2 14.3 16.9 17.6]
+target final pot bottom (cm) [-0.  -0.  15.4 -0.   0.6  2.7 12.  -0.   0.6 -0.  -0.   9.7 12.  11.1 13.8 13.1 11.4 13.3 11.7 10.4]
+0 False TG None  TR (np.int64(47), np.float64(0.8), np.float32(1.013), array([1.007, 1.01 , 1.012]))
+1 False TG None  TR (np.int64(70), np.float64(0.69), np.float32(1.01), array([1.005, 1.008, 1.01 ]))
+2 True TG (np.int64(80), np.float64(0.22), np.float32(1.038), array([1.009, 1.031, 1.037]))  TR (np.int64(42), np.float64(0.85), np.float32(0.999), array([0.996, 1.   , 1.002]))
+3 False TG None  TR (np.int64(43), np.float64(0.1), np.float32(1.033), array([1.029, 1.032, 1.032]))
+4 False TG None  TR (np.int64(69), np.float64(0.84), np.float32(1.012), array([1.009, 1.011, 1.013]))
+5 False TG None  TR (np.int64(110), np.float64(0.09), np.float32(1.046), array([1.046, 1.047, 1.05 ]))
+6 True TG (np.int64(49), np.float64(0.59), np.float32(1.004), array([1.002, 1.004, 1.007]))  TR (np.int64(51), np.float64(0.81), np.float32(1.01), array([1.004, 1.006, 1.009]))
+7 False TG None  TR (np.int64(50), np.float64(0.11), np.float32(1.052), array([1.051, 1.052, 1.053]))
+8 False TG None  TR (np.int64(50), np.float64(0.37), np.float32(1.01), array([1.009, 1.011, 1.013]))
+9 False TG None  TR (np.int64(41), np.float64(0.11), np.float32(1.05), array([1.05, 1.05, 1.05]))
+10 False TG None  TR (np.int64(41), np.float64(0.1), np.float32(1.046), array([1.044, 1.044, 1.046]))
+11 False TG (np.int64(45), np.float64(0.91), np.float32(0.981), array([0.979, 0.981, 0.986]))  TR (np.int64(41), np.float64(0.13), np.float32(0.87), array([0.87 , 0.902, 1.02 ]))
+13 True TG (np.int64(47), np.float64(0.22), np.float32(1.004), array([1.004, 1.005, 1.006]))  TR (np.int64(52), np.float64(0.09), np.float32(1.046), array([1.045, 1.045, 1.046]))
+17 True TG (np.int64(28), np.float64(0.2), np.float32(0.995), array([0.999, 1.003, 1.006]))  TR (np.int64(47), np.float64(0.85), np.float32(1.001), array([1.002, 1.005, 1.009]))
+19 True TG (np.int64(51), np.float64(0.19), np.float32(1.022), array([1.022, 1.023, 1.023]))  TR (np.int64(47), np.float64(0.12), np.float32(1.044), array([1.043, 1.044, 1.044]))
+21 True TG (np.int64(80), np.float64(0.69), np.float32(1.015), array([0.911, 0.973, 1.01 ]))  TR (np.int64(40), np.float64(0.79), np.float32(1.0), array([1.001, 1.004, 1.007]))
+22 True TG (np.int64(374), np.float64(0.22), np.float32(0.998), array([0.994, 0.996, 1.   ]))  TR (np.int64(55), np.float64(0.82), np.float32(0.992), array([0.989, 0.99 , 0.992]))
+26 True TG None  TR (np.int64(58), np.float64(0.66), np.float32(1.016), array([1.007, 1.01 , 1.017]))
+30 True TG (np.int64(151), np.float64(0.01), np.float32(1.001), array([0.992, 1.001, 1.003]))  TR (np.int64(52), np.float64(0.11), np.float32(0.924), array([0.917, 0.963, 1.013]))
+36 True TG (np.int64(32), np.float64(0.72), np.float32(0.988), array([0.989, 0.991, 0.994]))  TR (np.int64(40), np.float64(0.4), np.float32(0.896), array([0.893, 0.896, 0.906]))
+
+```

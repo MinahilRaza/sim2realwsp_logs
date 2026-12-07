@@ -1,0 +1,26 @@
+OUTPUT of code run 55 of at most 150:
+```
+== vel1.39
+train n 75 release delay (new-rec) steps: median 1.0  max 4  | over compartment at new release: 0.83  at recorded: 0.65
+target n 10 release delay (new-rec) steps: median 1.0  max 13  | over compartment at new release: 0.6  at recorded: 0.5
+== vel1.39_acc0.5
+train n 75 release delay (new-rec) steps: median 1.0  max 4  | over compartment at new release: 0.85  at recorded: 0.65
+target n 10 release delay (new-rec) steps: median 1.0  max 14  | over compartment at new release: 0.6  at recorded: 0.5
+== vel1.6
+train n 75 release delay (new-rec) steps: median 1.0  max 5  | over compartment at new release: 0.87  at recorded: 0.65
+target n 10 release delay (new-rec) steps: median 1.5  max 14  | over compartment at new release: 0.6  at recorded: 0.5
+target episodes detail (vel1.39): e, carry, rec release, new release, delay, over@rec, over@new, milk xy@new
+target n 10 release delay (new-rec) steps: median 1.0  max 13  | over compartment at new release: 0.6  at recorded: 0.5
+[0 np.int64(183) np.int64(183) np.int64(183) np.int64(0) np.False_ np.False_ array([0.104, 0.09 ], dtype=float32)]
+[3 np.int64(257) np.int64(261) np.int64(264) np.int64(3) np.True_ np.True_ array([0.066, 0.078], dtype=float32)]
+[4 np.int64(260) np.int64(266) np.int64(267) np.int64(1) np.True_ np.True_ array([0.055, 0.08 ], dtype=float32)]
+[6 np.int64(171) np.int64(171) np.int64(171) np.int64(0) np.False_ np.False_ array([0.104, 0.081], dtype=float32)]
+[7 np.int64(176) np.int64(178) np.int64(179) np.int64(1) np.True_ np.True_ array([0.083, 0.051], dtype=float32)]
+[8 np.int64(147) np.int64(147) np.int64(147) np.int64(0) np.False_ np.False_ array([0.1  , 0.083], dtype=float32)]
+[12 np.int64(158) np.int64(158) np.int64(158) np.int64(0) np.False_ np.False_ array([0.102, 0.072], dtype=float32)]
+[15 np.int64(314) np.int64(332) np.int64(345) np.int64(13) np.True_ np.True_ array([-0.047,  0.1  ], dtype=float32)]
+[17 np.int64(249) np.int64(250) np.int64(252) np.int64(2) np.True_ np.True_ array([0.09, 0.12], dtype=float32)]
+[19 np.int64(199) np.int64(199) np.int64(200) np.int64(1) np.False_ np.True_ array([0.099, 0.07 ], dtype=float32)]
+train: carton xy travel in 15 steps after carry onset: median 0.138
+
+```

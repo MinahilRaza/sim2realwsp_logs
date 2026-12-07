@@ -1,0 +1,11 @@
+OUTPUT of code run 22 of at most 150:
+```
+<cell-22>:11: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  U['leak']=U[['ae95_t','an95_t','ae95_g','an95_g']].max(1); U['rel']=U[['car10_t','car10_g']].min(1)
+<cell-22>:11: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  U['leak']=U[['ae95_t','an95_t','ae95_g','an95_g']].max(1); U['rel']=U[['car10_t','car10_g']].min(1)
+     unit  sign  ae95_t  an95_t  tab_t  car_t  car10_t  emp_t  ae95_g  an95_g  tab_g  car_g  car10_g  emp_g   leak    rel
+250   125     1   0.000   0.010  0.747  0.996    0.991  0.992   0.000   0.018  0.621  0.968    0.915  0.998  0.018  0.915
+291   145    -1   0.002   0.049  0.092  0.762    0.182  0.976   0.003   0.053  0.283  0.704    0.131  0.473  0.053  0.131
+
+```

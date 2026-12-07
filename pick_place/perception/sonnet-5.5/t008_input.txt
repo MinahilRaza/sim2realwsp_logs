@@ -1,0 +1,17 @@
+OUTPUT of code run 7 of at most 150:
+```
+clip_obs 10.0
+milk_to_eef_pos mean [-0.013   0.0189  0.0834] sd [0.063  0.0452 0.0839]
+milk_pos mean [ 0.0935 -0.1647  0.8852] sd [0.1124 0.2103 0.0812]
+eef_pos mean [ 0.0808 -0.1571  0.972 ] sd [0.1101 0.2007 0.0976]
+eef_quat mean [ 0.9147 -0.2645  0.1393 -0.0522] sd [0.0857 0.2177 0.087  0.0947]
+milk_quat mean [ 0.0193 -0.0242  0.5875 -0.0533] sd [0.2268 0.2247 0.3246 0.6661]
+milk_to_eef_pos col norms W0 [5.31 4.89 3.33] per-metre [ 84.2 108.2  39.6]
+milk_pos col norms W0 [2.92 2.55 3.22] per-metre [26.  12.1 39.6]
+eef_pos col norms W0 [1.9  2.06 2.79] per-metre [17.2 10.2 28.6]
+home yaw [-2.3  0.8  2.3 -1.4 -2. ] z axis [ 0.077 -0.008 -0.997]
+yaw at grasp onset (deg) percentiles [-100.   -62.7  -40.   -21.2   -9.6]
+yaw over steps 0..fg spread per episode (deg) median 40.2
+z axis at grasp [ 0.431 -0.13  -0.867]
+
+```

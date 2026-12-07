@@ -1,0 +1,25 @@
+OUTPUT of code run 8 of at most 150:
+```
+tracking fraction (achieved dq along commanded) robot0, target vs train, seed 0
+t= 0 tg 0.05 tr 0.05 | eef rel handle (inward, along, up) tg [0.053 0.043 0.052] tr [0.039 0.043 0.08 ] | fingers tg [ 0.021 -0.021] grip a +0.51
+t= 4 tg 0.13 tr 0.15 | eef rel handle (inward, along, up) tg [0.054 0.04  0.047] tr [0.04  0.039 0.075] | fingers tg [ 0.021 -0.021] grip a -0.24
+t= 8 tg 0.11 tr 0.13 | eef rel handle (inward, along, up) tg [0.053 0.033 0.039] tr [0.033 0.023 0.068] | fingers tg [ 0.03 -0.03] grip a -1.00
+t=12 tg 0.11 tr 0.13 | eef rel handle (inward, along, up) tg [0.041 0.015 0.029] tr [0.03  0.019 0.058] | fingers tg [ 0.038 -0.038] grip a -0.04
+t=16 tg 0.13 tr 0.13 | eef rel handle (inward, along, up) tg [0.038 0.008 0.021] tr [0.031 0.023 0.047] | fingers tg [ 0.039 -0.039] grip a +0.18
+t=20 tg 0.11 tr 0.09 | eef rel handle (inward, along, up) tg [0.038 0.003 0.021] tr [0.027 0.015 0.038] | fingers tg [ 0.037 -0.039] grip a -0.03
+t=24 tg 0.12 tr 0.10 | eef rel handle (inward, along, up) tg [0.039 0.    0.022] tr [0.02  0.014 0.026] | fingers tg [ 0.035 -0.039] grip a -0.04
+t=28 tg 0.09 tr 0.05 | eef rel handle (inward, along, up) tg [ 0.039 -0.004  0.023] tr [0.015 0.011 0.02 ] | fingers tg [ 0.033 -0.039] grip a -0.37
+t=32 tg 0.06 tr 0.10 | eef rel handle (inward, along, up) tg [ 0.039 -0.006  0.023] tr [0.014 0.006 0.021] | fingers tg [ 0.032 -0.039] grip a -0.70
+t=36 tg 0.03 tr 0.10 | eef rel handle (inward, along, up) tg [ 0.039 -0.008  0.024] tr [-0.007 -0.016  0.014] | fingers tg [ 0.031 -0.039] grip a -0.44
+t=40 tg 0.04 tr 0.09 | eef rel handle (inward, along, up) tg [ 0.038 -0.01   0.024] tr [-0.019 -0.025  0.009] | fingers tg [ 0.03  -0.039] grip a -0.76
+t=44 tg 0.03 tr 0.10 | eef rel handle (inward, along, up) tg [ 0.038 -0.012  0.024] tr [-0.013 -0.019  0.008] | fingers tg [ 0.029 -0.039] grip a +0.05
+t=48 tg 0.02 tr 0.03 | eef rel handle (inward, along, up) tg [ 0.037 -0.013  0.024] tr [-0.002 -0.004  0.004] | fingers tg [ 0.029 -0.038] grip a -0.61
+t=52 tg 0.03 tr 0.03 | eef rel handle (inward, along, up) tg [ 0.039 -0.014  0.025] tr [-0.004 -0.005  0.004] | fingers tg [ 0.03  -0.038] grip a -0.95
+t=56 tg 0.03 tr 0.06 | eef rel handle (inward, along, up) tg [ 0.039 -0.014  0.025] tr [-0.003 -0.005  0.004] | fingers tg [ 0.03  -0.038] grip a +0.18
+t=60 tg 0.02 tr 0.07 | eef rel handle (inward, along, up) tg [ 0.041 -0.014  0.026] tr [-0.004 -0.005  0.004] | fingers tg [ 0.032 -0.038] grip a -0.77
+t=64 tg 0.02 tr 0.04 | eef rel handle (inward, along, up) tg [ 0.039 -0.016  0.026] tr [-0.003 -0.005  0.004] | fingers tg [ 0.03  -0.038] grip a -0.97
+t=68 tg 0.02 tr 0.06 | eef rel handle (inward, along, up) tg [ 0.04  -0.017  0.026] tr [-0.003 -0.005  0.004] | fingers tg [ 0.03  -0.038] grip a +0.18
+t=72 tg 0.01 tr 0.07 | eef rel handle (inward, along, up) tg [ 0.04  -0.017  0.026] tr [-0.003 -0.005  0.004] | fingers tg [ 0.031 -0.038] grip a -0.76
+t=76 tg 0.02 tr 0.03 | eef rel handle (inward, along, up) tg [ 0.039 -0.019  0.026] tr [-0.003 -0.005  0.004] | fingers tg [ 0.029 -0.038] grip a -0.95
+
+```

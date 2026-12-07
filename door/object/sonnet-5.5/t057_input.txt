@@ -1,0 +1,47 @@
+OUTPUT of code run 37 of at most 150:
+```
+--- TG ep 0 succ=0
+t=150 hq=1.39 hinge=0.053 dist=0.045 proj= 13.2 | S_turn orig  1.22 new  1.55 | S_pull orig  0.91 new  1.18 | |a| orig 0.52 new 0.65 | grip 0.14
+t=193 hq=1.15 hinge=0.160 dist=0.055 proj=  6.8 | S_turn orig -0.60 new -0.23 | S_pull orig -0.23 new  0.04 | |a| orig 0.29 new 0.18 | grip 0.44
+t=236 hq=1.15 hinge=0.161 dist=0.046 proj=  8.4 | S_turn orig -0.08 new  0.38 | S_pull orig  0.00 new  0.33 | |a| orig 0.06 new 0.16 | grip 0.09
+t=279 hq=1.15 hinge=0.161 dist=0.039 proj=  8.4 | S_turn orig  0.14 new  0.60 | S_pull orig -0.05 new  0.28 | |a| orig 0.19 new 0.30 | grip 0.43
+t=322 hq=1.15 hinge=0.162 dist=0.036 proj=  9.1 | S_turn orig -0.14 new  0.37 | S_pull orig  0.01 new  0.37 | |a| orig 0.18 new 0.27 | grip -0.38
+t=365 hq=1.14 hinge=0.162 dist=0.037 proj=  8.1 | S_turn orig  0.10 new  0.55 | S_pull orig -0.06 new  0.25 | |a| orig 0.19 new 0.28 | grip 0.42
+t=408 hq=1.14 hinge=0.162 dist=0.037 proj=  9.1 | S_turn orig -0.17 new  0.33 | S_pull orig  0.01 new  0.36 | |a| orig 0.20 new 0.19 | grip -0.25
+t=451 hq=1.14 hinge=0.163 dist=0.037 proj=  8.5 | S_turn orig  0.16 new  0.63 | S_pull orig -0.03 new  0.30 | |a| orig 0.20 new 0.32 | grip 0.38
+t=494 hq=1.13 hinge=0.163 dist=0.037 proj=  9.1 | S_turn orig  0.01 new  0.51 | S_pull orig  0.20 new  0.55 | |a| orig 0.23 new 0.31 | grip -0.25
+--- TG ep 7 succ=0
+t=150 hq=1.16 hinge=0.060 dist=0.038 proj= 12.3 | S_turn orig  0.94 new  1.53 | S_pull orig  0.71 new  1.18 | |a| orig 0.44 new 0.67 | grip 0.23
+t=171 hq=1.41 hinge=0.188 dist=0.040 proj= 10.9 | S_turn orig  0.57 new  1.11 | S_pull orig  0.87 new  1.21 | |a| orig 0.38 new 0.56 | grip -0.02
+t=192 hq=1.35 hinge=0.279 dist=0.040 proj=  8.0 | S_turn orig  0.07 new  0.51 | S_pull orig  0.34 new  0.66 | |a| orig 0.24 new 0.31 | grip 0.32
+t=213 hq=1.16 hinge=0.281 dist=0.038 proj=  8.4 | S_turn orig  0.08 new  0.55 | S_pull orig  0.36 new  0.69 | |a| orig 0.19 new 0.28 | grip 0.28
+t=234 hq=1.02 hinge=0.266 dist=0.038 proj=  8.1 | S_turn orig -0.10 new  0.35 | S_pull orig  0.14 new  0.46 | |a| orig 0.13 new 0.18 | grip 0.41
+t=255 hq=0.85 hinge=0.222 dist=0.042 proj=  6.8 | S_turn orig -0.51 new -0.14 | S_pull orig -0.26 new  0.01 | |a| orig 0.23 new 0.12 | grip 0.50
+t=276 hq=0.62 hinge=0.182 dist=0.034 proj=  6.0 | S_turn orig -0.65 new -0.32 | S_pull orig -0.75 new -0.51 | |a| orig 0.40 new 0.28 | grip 0.86
+t=297 hq=0.40 hinge=0.183 dist=0.041 proj= 10.5 | S_turn orig -0.18 new  0.40 | S_pull orig -0.00 new  0.41 | |a| orig 0.24 new 0.28 | grip -0.09
+t=318 hq=0.10 hinge=0.181 dist=0.062 proj=  9.5 | S_turn orig -0.46 new  0.01 | S_pull orig  0.09 new  0.46 | |a| orig 0.38 new 0.34 | grip -0.34
+--- TG ep 1 succ=1
+t=150 hq=1.07 hinge=0.040 dist=0.012 proj= 15.8 | S_turn orig  0.70 new  1.14 | S_pull orig  0.59 new  1.05 | |a| orig 0.55 new 0.63 | grip 0.45
+t=168 hq=1.43 hinge=0.119 dist=0.013 proj= 14.6 | S_turn orig  1.25 new  1.41 | S_pull orig  1.26 new  1.38 | |a| orig 0.58 new 0.67 | grip 0.01
+t=186 hq=1.51 hinge=0.154 dist=0.014 proj= 14.2 | S_turn orig  1.07 new  1.37 | S_pull orig  1.29 new  1.41 | |a| orig 0.64 new 0.73 | grip 0.15
+t=204 hq=1.55 hinge=0.199 dist=0.015 proj= 13.3 | S_turn orig  0.84 new  1.31 | S_pull orig  1.27 new  1.42 | |a| orig 0.55 new 0.72 | grip 0.34
+t=222 hq=1.56 hinge=0.248 dist=0.015 proj= 12.3 | S_turn orig  0.66 new  1.09 | S_pull orig  1.22 new  1.37 | |a| orig 0.47 new 0.62 | grip 0.61
+t=240 hq=1.57 hinge=0.287 dist=0.015 proj= 11.8 | S_turn orig  0.56 new  0.97 | S_pull orig  1.18 new  1.31 | |a| orig 0.42 new 0.55 | grip 0.81
+t=258 hq=1.57 hinge=0.315 dist=0.016 proj= 11.4 | S_turn orig  0.53 new  0.92 | S_pull orig  1.14 new  1.28 | |a| orig 0.40 new 0.52 | grip 0.97
+t=276 hq=1.57 hinge=0.335 dist=0.016 proj= 11.2 | S_turn orig  0.52 new  0.91 | S_pull orig  1.13 new  1.26 | |a| orig 0.40 new 0.52 | grip 1.08
+t=294 hq=1.57 hinge=0.351 dist=0.016 proj= 11.1 | S_turn orig  0.52 new  0.90 | S_pull orig  1.11 new  1.24 | |a| orig 0.39 new 0.52 | grip 1.15
+--- TG ep 19 succ=1
+t=150 hq=1.35 hinge=0.119 dist=0.023 proj= 13.6 | S_turn orig  1.28 new  1.56 | S_pull orig  0.98 new  1.23 | |a| orig 0.55 new 0.68 | grip -0.05
+t=168 hq=1.57 hinge=0.211 dist=0.032 proj= 11.5 | S_turn orig  0.99 new  1.44 | S_pull orig  1.02 new  1.32 | |a| orig 0.51 new 0.67 | grip 0.22
+t=186 hq=1.57 hinge=0.307 dist=0.033 proj= 10.7 | S_turn orig  0.63 new  1.12 | S_pull orig  1.04 new  1.33 | |a| orig 0.46 new 0.58 | grip 0.04
+t=204 hq=1.57 hinge=0.377 dist=0.033 proj= 10.2 | S_turn orig  0.40 new  0.92 | S_pull orig  0.76 new  1.12 | |a| orig 0.33 new 0.47 | grip 0.27
+t=222 hq=1.57 hinge=0.400 dist=0.030 proj= 10.0 | S_turn orig  0.50 new  0.96 | S_pull orig  0.86 new  1.13 | |a| orig 0.33 new 0.47 | grip 0.38
+t=240 hq=1.57 hinge=0.400 dist=0.029 proj= 10.0 | S_turn orig  0.39 new  0.92 | S_pull orig  0.74 new  1.11 | |a| orig 0.29 new 0.45 | grip 0.41
+t=258 hq=1.57 hinge=0.400 dist=0.028 proj= 10.1 | S_turn orig  0.38 new  0.92 | S_pull orig  0.73 new  1.10 | |a| orig 0.28 new 0.45 | grip 0.39
+t=276 hq=1.56 hinge=0.400 dist=0.028 proj= 10.1 | S_turn orig  0.38 new  0.92 | S_pull orig  0.73 new  1.10 | |a| orig 0.28 new 0.45 | grip 0.39
+t=294 hq=1.56 hinge=0.400 dist=0.028 proj= 10.1 | S_turn orig  0.38 new  0.92 | S_pull orig  0.73 new  1.10 | |a| orig 0.28 new 0.45 | grip 0.39
+TR pull-phase (hinge .02-.3) S_pull mean 1.11  frac<0.4 0.0  n 6742
+TG pull-phase (hinge .02-.3) S_pull mean 0.35  frac<0.4 0.57  n 1580
+cos(turn_ref, pull_ref) 0.687
+
+```

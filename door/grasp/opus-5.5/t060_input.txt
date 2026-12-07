@@ -1,0 +1,14 @@
+OUTPUT of code run 59 of at most 150:
+```
+model dq1 at z=-12: lat+0:0.04 lat+15:0.25 lat+25:0.44 lat+35:0.16 lat+40:-0.19
+model dq1 at z=-6: lat+0:0.10 lat+15:0.23 lat+25:0.34 lat+35:0.25 lat+40:0.21
+model dq1 at z=-2: lat+0:0.28 lat+15:0.64 lat+25:1.28 lat+35:0.61 lat+40:0.45
+model dq1 at z=+4: lat+0:1.19 lat+15:1.46 lat+25:1.54 lat+35:1.67 lat+40:1.54
+ep5 t100 start q1 19.1, q2 -38.0 -> orig: q1 19.1mm (lat +38, z -12) | A1: q1 33.9mm (lat +37, z -9) | A1+C0.7: q1 40.0mm (lat +30, z -4) | a0.5: q1 29.0mm (lat +36, z -9) | C0.7: q1 40.0mm (lat +30, z -3)
+ep5 t200 start q1 19.6, q2 -38.6 -> orig: q1 22.6mm (lat +40, z -15) | A1: q1 29.4mm (lat +35, z -10) | A1+C0.7: q1 40.0mm (lat +32, z -7) | a0.5: q1 21.0mm (lat +35, z -10) | C0.7: q1 40.0mm (lat +32, z -6)
+ep7 t60 start q1 -0.3, q2 -37.8 -> orig: q1  0.3mm (lat +41, z -18) | A1: q1 28.3mm (lat +36, z -12) | A1+C0.7: q1 34.1mm (lat +35, z -10) | a0.5: q1 23.1mm (lat +38, z -14) | C0.7: q1  4.7mm (lat +36, z -13)
+ep16 t44 start q1 8.9, q2 -27.6 -> orig: q1 17.5mm (lat +34, z -8) | A1: q1 25.9mm (lat +34, z -8) | A1+C0.7: q1 40.0mm (lat +28, z -4) | a0.5: q1 19.2mm (lat +33, z -7) | C0.7: q1 40.0mm (lat +29, z -3)
+ep6 t50 start q1 21.7, q2 -36.6 -> orig: q1 40.0mm (lat +28, z -3) | A1: q1 40.0mm (lat +29, z -4) | A1+C0.7: q1 40.0mm (lat +24, z +1) | a0.5: q1 22.7mm (lat +27, z -0) | C0.7: q1 40.0mm (lat +25, z +1)
+ep9 t120 start q1 -0.3, q2 -21.8 -> orig: q1 40.0mm (lat +27, z -9) | A1: q1 20.4mm (lat +16, z -4) | A1+C0.7: q1 39.9mm (lat +38, z -14) | a0.5: q1 19.4mm (lat +16, z -4) | C0.7: q1 40.0mm (lat +18, z -4)
+
+```

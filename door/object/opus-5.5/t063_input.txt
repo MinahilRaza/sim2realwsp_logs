@@ -1,0 +1,13 @@
+OUTPUT of code run 62 of at most 150:
+```
+target as is                     strength 0.403
+train width, target asym         strength 0.915
+target width, train asym         strength 0.359
+train width+asym (qpos only)     strength 0.905
+shift rel x to train  strength 0.565  mean shift +0.007
+shift rel y to train  strength 0.511  mean shift +0.012
+shift rel z to train  strength 0.486  mean shift -0.015
+shift rel xyz              strength 0.743
+shift rel xyz + train grip  strength 1.125
+
+```

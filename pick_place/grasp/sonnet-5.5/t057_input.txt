@@ -1,0 +1,9 @@
+OUTPUT of code run 56 of at most 150:
+```
+n 67  train success among them 0.9552238805970149
+D=6: predicted release inside compartment 0.99; among train successes 1.00; x pct10/50/90 [-0.028  0.026  0.066] y pct10/50/90 [0.1   0.148 0.196]
+D=15: predicted release inside compartment 0.97; among train successes 0.98; x pct10/50/90 [-0.031  0.011  0.052] y pct10/50/90 [0.129 0.174 0.228]
+D=20: predicted release inside compartment 0.96; among train successes 0.98; x pct10/50/90 [-0.027  0.004  0.044] y pct10/50/90 [0.13  0.192 0.241]
+open-command x pct [-0.005  0.063  0.102] y pct [0.053 0.105 0.151]
+
+```

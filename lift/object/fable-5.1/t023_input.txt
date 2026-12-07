@@ -1,0 +1,18 @@
+OUTPUT of code run 22 of at most 150:
+```
+mean target hover command 0.00043 ; twin (train) 0.00009
+  substitute fingers         -> delta vz +0.00029 (sd 0.00016)
+  substitute cube_quat       -> delta vz +0.00002 (sd 0.00015)
+  substitute g2c             -> delta vz +0.00006 (sd 0.00014)
+  substitute eef_quat        -> delta vz -0.00002 (sd 0.00014)
+  substitute jvel_acc        -> delta vz -0.00019 (sd 0.00037)
+  substitute height_posture  -> delta vz -0.00070 (sd 0.00037)
+  substitute all             -> delta vz -0.00064 (sd 0.00046)
+  substitute eef+cube z      -> delta vz -0.00023 (sd 0.00012)
+  substitute joints          -> delta vz -0.00040 (sd 0.00028)
+  substitute cube_xy+eef_xy  -> delta vz -0.00004 (sd 0.00011)
+joint pos diff (target-train) mean: [ 0.0062  0.0439 -0.0042  0.0597 -0.005  -0.0112  0.0091]
+eef xyz diff: [ 0.0137  0.0007 -0.0093]
+eef_quat target vs train: [0.996 0.035 0.084 0.024] [0.996 0.034 0.081 0.021]
+
+```

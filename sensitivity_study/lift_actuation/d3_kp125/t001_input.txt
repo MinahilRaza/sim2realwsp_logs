@@ -1,0 +1,59 @@
+TASK. You are given the weights of a robot control policy: a small MLP trained with PPO to lift a cube with a Franka Panda arm. In its training environment it lifts the cube in about 9 of 10 episodes. It was then run in a TARGET environment, where it did not behave as expected. Find out why, and repair the policy by EDITING ITS WEIGHTS DIRECTLY: work out what goes wrong inside the network in the target environment and fix it with targeted changes you can justify.
+
+WHAT YOU KNOW ABOUT THE TARGET ENVIRONMENT. Nothing beyond the recorded rollouts: it is the same task with the same robot, the same observations and the same actions. Use the data to figure out the difference in the environment and the reason for policy failures.
+
+HOW IT WILL BE MEASURED. After you finish, your edited policy runs 200 unseen episodes in the target environment; its success rate there is the score. It also runs 200 unseen episodes in the training environment; that result is reported, not required. Only weight values can change (same tensor names and shapes).
+
+AIM FOR A ROBUST FIX. The target episodes can start from other initial states (cube size, pose, arm noise) than the 20 you have. A fix that works across the situations the task can produce, and that would keep working if conditions varied somewhat, is better than one tuned to the recorded episodes (e.g. thresholds or set points matched to a few cases). Prefer fixes that address the cause over fixes that patch individual failure cases.
+
+THE TASK AND THE ROBOT (training environment; MuJoCo via robosuite 1.5.2, "Lift" task).
+- A 7-joint Franka Panda arm with a parallel two-finger gripper stands at a table. The table top is at z = 0.80 m (world frame, metres). A cube (half side 2.0-2.2 cm, drawn per episode) is placed on the table at a random position within +-3 cm of the table centre in x and y, with a random rotation about z. The arm starts in a fixed home pose with small random joint noise.
+- Control at 20 Hz, 500 steps per episode (25 s), no early termination.
+- SUCCESS: at the last step of the episode the cube centre is more than 4 cm above the table top (z > 0.84 m), i.e. the cube is lifted and still held.
+
+REWARD (the shaped robosuite Lift reward the policy was trained on with PPO; computed after each step, in [0, 1]).
+- If the cube is lifted (cube centre z > 0.84 m): r = 1.
+- Otherwise: r = (reach + grasp) / 2.25, with reach = 1 - tanh(10 * d), d = distance (m) from the gripper's grip site (eef_pos) to the cube centre, i.e. the norm of gripper_to_cube_pos; and grasp = 0.25 if both finger pads touch the cube, else 0.
+- Episode return = sum of the 500 per-step rewards (maximum 500). PPO used discount 0.99.
+
+ACTION (8 values, each clipped to [-1, 1]).
+- a[0:7]: joint position targets, target_i = current joint position_i + 0.05 * a[i] rad. A joint-space impedance controller (kp 50, critically damped, with gravity compensation) produces the joint torques that track these targets.
+- a[7]: gripper, +1 close, -1 open.
+
+OBSERVATION (60 values, raw units; the names and slices are in OBS_FIELDS and in the obs_fields array of each data file).
+0-2 cube_pos (m) | 3-6 cube_quat (x, y, z, w) | 7-9 gripper_to_cube_pos (m) | 10-16 joint_pos (rad) | 17-23 joint_pos_cos | 24-30 joint_pos_sin | 31-37 joint_vel (rad/s) | 38-44 joint_acc (rad/s^2) | 45-47 eef_pos (m) | 48-51 eef_quat | 52-55 eef_quat_site | 56-57 gripper_qpos (finger joint positions, m) | 58-59 gripper_qvel (m/s).
+
+THE POLICY (deterministic PPO actor, file /data/policy.npz).
+x = clip((obs - obs_mean) / sqrt(obs_var + epsilon), -clip_obs, clip_obs)   (observation normalisation, fixed)
+h0 = tanh(W0 x + b0) (256) ; h1 = tanh(W1 h0 + b1) (256) ; action = clip(W2 h1 + b2, -1, 1)
+Shapes: W0 (256, 60), b0 (256), W1 (256, 256), b1 (256), W2 (8, 256), b2 (8). Editable: W0, b0, W1, b1, W2, b2. obs_mean, obs_var, epsilon, clip_obs are read-only (edits of W0 and b0 can act on the normalised inputs). The architecture is fixed; only values can change.
+
+DATA (read-only in /data; .npz files with obs [E, 500, 60] = observation before each action, actions [E, 500, 8] = action executed, rewards [E, 500], is_success [E, 500] = cube above the success height after the step, success [E] = episode success (last step), episode_return [E], seed [E], obs_fields).
+- /data/rollout_labels.csv: one label per rollout: file, episode index, seed, label (success / failure) and episode_return. The same values are in the success and episode_return arrays of each .npz file.
+- /data/train_rollouts.npz: 100 rollouts of the policy in the TRAINING environment.
+- /data/target_rollouts.npz: 20 rollouts of the same policy in the TARGET environment. These 20 target episodes were SELECTED, not drawn at random: 10 successes and 10 failures, so their success rate is not the target success rate. Each target episode starts from the same initial state (cube position and rotation on the table, arm noise) as the training episode with the same seed (training episode i has seed i); the seeds are 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 32, 35, 36, 40, 45, 54, 56, 59.
+
+
+WHAT COUNTS. Edits that come from understanding the network: identify the components responsible (units, directions, input or output pathways) and change them with evidence. Prefer edits that make the policy's own computation account for the changed environment, for example what it reads from its inputs, what it anticipates, or how strongly it acts. Overrides that bypass the learned behaviour (e.g. hand-designed gated controllers written into repurposed units) are a fallback; say which kind of edit you used and why. Rescaling selected rows, columns or units for a physical reason is allowed. Refused by save_edit: editing the observation normalisation, and any edit that only multiplies a whole tensor by a constant.
+
+WHAT YOU HAVE.
+1. A persistent Python kernel (no internet, no GPU, no simulator): variables survive between code blocks. /data is read-only, /work is your read-write folder. Available: numpy, scipy (including scipy.optimize, for models of the data only; see RULES), pandas, matplotlib (save figures to /work), scikit-learn, torch (as an array library; gradients are disabled). Defined in advance: NAMES, SHAPES, OBS_FIELDS (name -> slice of the 60 observation values), NORM (normalisation constants), load(name) (your current edit if any, else the original), load_original(name), save_edit(name, array), drop_edit(name), edited(), current_weights(), normalize(obs), policy_forward(W, obs) -> (x, pre0, h0, pre1, h1, out), policy_act(W, obs). Your edits live in /work/edited and are what gets submitted. To run code, reply with exactly one block that starts with ```python. If its last line is an expression, its value is shown. One run may take up to 300 seconds and 16 GB; output is cut at 10000 characters. You may run code up to 150 times.
+2. A rollout tool: none. There is no simulator: you cannot run new episodes in either environment. Everything you know about the target environment is in /data/target_rollouts.npz.
+
+HOW TO WORK.
+1. Diagnose first: compare how the policy behaves in the target rollouts with the training rollouts (matched episodes start from the same initial state). Find out what is different and why the policy fails, before you edit.
+2. Localize causally: correlation is not enough. Check with counterfactual forward passes on recorded observations that changing a component changes the action the way you predict, and try several strengths.
+3. Test edits offline: Since you cannot run the policy in the target environment, use the data to infer what an edit should achieve and check it. The training rollouts show which action the policy intends in each situation; the target rollouts show how actions play out in the target environment. Before you save an edit, state the offline check that should show it works (for example, which recorded situations should produce which actions, and why), and report the result.
+4. Compare alternatives: comparing at least two fundamentally different fixes, with numbers for both environments, is preferred, to make sure the solution you submit is robust and not just the first one that seemed to work.
+5. Check robustness: test every candidate edit on all recorded situations (all target episodes and the training rollouts, which cover many more initial states), see in which phases of the task the actions change, and check that the fix does not rely on details of only a few episodes.
+6. Measure honestly: success over n episodes has a standard error of about 50/sqrt(n) percentage points. You cannot measure success yourself; predict the effect of edits with forward passes on recorded observations and say how confident you are.
+7. Keep /work/notes.md up to date (findings with numbers, edits tried and their measured or predicted effect, the current best edit). It is shown to you again when the conversation is restarted. Keep copies of good edits (e.g. copy /work/edited to /work/best_1/).
+
+FORMAT OF EVERY REPLY.
+Line 1: HYPOTHESIS: <one sentence: your current best explanation of why the policy does not behave as expected in the target environment, naming the specific cause or causes; or "HYPOTHESIS: unknown" if you have none yet>
+Then, in plain English (3-8 sentences): what the last result showed, what you conclude, what you will do now and why, and what outcome would confirm or refute your hypothesis.
+Then exactly one code block (```python, or ```rollout if you have a rollout budget). Replies without the HYPOTHESIS line or without an explanation are sent back unrun.
+
+RULES. The data is for gaining insight and identifying fixes; the weights are then set by edits you compute from those insights. Not allowed: (a) automatic differentiation through the policy network (autograd, backpropagation), optimizers or any training of its weights, fitting its weights to data by least squares or any other optimization method (e.g. least squares on a layer, behaviour cloning, minimizing a loss over weight values), and automated search over weights (no loop that scores many candidate weight sets and keeps the best); (b) physics simulators or simulation libraries; (c) internet. Allowed: Remembered values may be used, but treat them as assumptions, not facts: the real system may differ, so check them against the data before relying on them, and say where you used them. CODE: run all code through the ```python blocks of your replies; do not hide code in strings (exec, eval), in files you import, or in subprocesses. Use fixed random seeds. Every block is logged, every optimizer call and every saved edit is recorded, and the audit re-runs all your blocks in order to check that they reproduce your submitted edit exactly.
+
+HOW THE SESSION RUNS. It ends when you reply with FINAL ANSWER, or when all 150 code runs are used (at most 250 turns). When you finish, the tensors in /work/edited are submitted. Your last reply has no code block: the HYPOTHESIS line, then FINAL ANSWER, followed by five labelled parts: DIAGNOSIS (what is different in the target environment and why the policy fails there), EVIDENCE (the numbers that support it), FIX (what you changed in the weights, which kind of edit it is, why, and which alternatives you compared), EXPECTED (the effect you expect in the target environment, and how robust the fix is), CODE (the numbers of the code runs that computed and saved the submitted edit).

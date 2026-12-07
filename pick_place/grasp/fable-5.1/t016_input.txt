@@ -1,0 +1,15 @@
+OUTPUT of code run 15 of at most 150:
+```
+n 93
+grasp registered after close cmd (steps): median 4.0, 10-90 pct [0. 8.]
+hand moved >1.5cm horiz after close cmd (steps): median 9.0, 10-90 pct [ 6. 15.]
+gq at close cmd: median 0.0307, 10-90 [0.0241 0.0391]
+steps slow fingers need to reach 0.0245 from gq at close: median 6.0, 10-90 [-0.4 14.2]
+dz (eef z - milk z) at close cmd: median 0.055, 10-90 [0.05  0.068]
+fraction episodes where slow-finger need < time to 1.5cm move: 0.7956989247311828
+
+release: steps open-cmd -> place: median 9.0, 10-90 [-0.5 12. ]
+hand drift during that: median 0.093 m, 90pct 0.119
+gq at open cmd median 0.0237 -> slow fingers need 0.8 steps to reach 0.0245
+
+```

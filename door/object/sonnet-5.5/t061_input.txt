@@ -1,0 +1,19 @@
+OUTPUT of code run 41 of at most 150:
+```
+                  n  grip_mean  grip_std  chatter_mean_abs_diff  frac_grip_gt0p5  frac_grip_lt_m0p5  finger0_mean  dist_mean  corr_finger0_dist
+env                                                                                                                                            
+TR turn        7867     -0.087     0.559                  0.641            0.183              0.227         0.035      0.025              0.021
+TG turn        6224      0.079     0.652                  1.107            0.332              0.243         0.022      0.045             -0.428
+TR pull(<0.3)  6742      0.050     0.382                  0.477            0.092              0.082         0.027      0.022             -0.082
+TG pull(<0.3)  1580      0.076     0.440                  0.591            0.135              0.101         0.011      0.039             -0.310
+
+grip cmd (policy output) by distance bin in turn phase
+0.00-0.02  TR n=3694 grip mean  0.03 std 0.61 | TG n=  26 grip mean  0.09 std 0.49
+0.02-0.03  TR n=1765 grip mean  0.07 std 0.56 | TG n= 706 grip mean  0.09 std 0.56
+0.03-0.04  TR n=1080 grip mean -0.28 std 0.27 | TG n=1145 grip mean  0.13 std 0.65
+0.04-0.05  TR n=1213 grip mean -0.48 std 0.25 | TG n=2365 grip mean  0.07 std 0.69
+0.05-0.07  TR n=  84 grip mean -0.34 std 0.39 | TG n=1921 grip mean  0.05 std 0.64
+0.07-0.10  TR n=  31 grip mean -0.03 std 0.27 | TG n=  61 grip mean  0.07 std 0.54
+TG corr(grip cmd, proj) in turn phase -0.161  TR 0.3
+
+```

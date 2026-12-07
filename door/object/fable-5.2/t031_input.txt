@@ -1,0 +1,40 @@
+OUTPUT of code run 30 of at most 150:
+```
+=== near approach (0.02<d<0.10,|q|<0.05) by door-yaw tercile
+  yaw dev [-0.130,-0.045) n=800  original field slope -0.45 /step
+      A T1     s*  -34.6 mm | res  22.0 | d_normal  -15.0 d_up   -9.9 | a7 diff +0.42 (abs 0.42)
+      C T2     s*  -39.3 mm | res  25.4 | d_normal  -18.8 d_up   -8.9 | a7 diff +0.21 (abs 0.22)
+      G T6c    s*  -37.2 mm | res   8.4 | d_normal   -1.0 d_up    1.0 | a7 diff -0.19 (abs 0.19)
+  yaw dev [-0.045,+0.045) n=743  original field slope -0.37 /step
+      A T1     s*  -43.2 mm | res  18.9 | d_normal  -13.1 d_up   -8.9 | a7 diff +0.52 (abs 0.52)
+      C T2     s*  -47.7 mm | res  22.8 | d_normal  -16.9 d_up   -8.1 | a7 diff +0.29 (abs 0.29)
+      G T6c    s*  -44.2 mm | res   6.1 | d_normal   -0.8 d_up   -0.2 | a7 diff -0.08 (abs 0.09)
+  yaw dev [+0.045,+0.130) n=719  original field slope -0.26 /step
+      A T1     s*  -56.7 mm | res  16.5 | d_normal   -9.2 d_up   -5.4 | a7 diff +0.62 (abs 0.62)
+      C T2     s*  -60.3 mm | res  20.6 | d_normal  -13.7 d_up   -5.3 | a7 diff +0.37 (abs 0.37)
+      G T6c    s*  -55.9 mm | res   6.5 | d_normal    0.5 d_up    0.3 | a7 diff -0.00 (abs 0.05)
+=== turn (0.1<q<1.4,h<0.05) by door-yaw tercile
+  yaw dev [-0.130,-0.045) n=800  original field slope -0.43 /step
+      A T1     s*  -31.3 mm | res  15.2 | d_normal   -6.6 d_up   -2.2 | a7 diff +0.37 (abs 0.43)
+      C T2     s*  -37.1 mm | res  16.6 | d_normal  -11.8 d_up   -3.6 | a7 diff +0.21 (abs 0.33)
+      G T6c    s*  -41.0 mm | res   7.2 | d_normal   -2.5 d_up   -0.6 | a7 diff +0.14 (abs 0.18)
+  yaw dev [-0.045,+0.045) n=800  original field slope -0.63 /step
+      A T1     s*  -33.1 mm | res  15.2 | d_normal   -6.8 d_up   -2.5 | a7 diff +0.46 (abs 0.50)
+      C T2     s*  -38.7 mm | res  17.4 | d_normal  -13.0 d_up   -4.7 | a7 diff +0.30 (abs 0.39)
+      G T6c    s*  -40.2 mm | res   7.7 | d_normal   -2.6 d_up   -0.9 | a7 diff +0.25 (abs 0.26)
+  yaw dev [+0.045,+0.130) n=800  original field slope -0.66 /step
+      A T1     s*  -35.3 mm | res  14.6 | d_normal   -7.1 d_up   -2.6 | a7 diff +0.50 (abs 0.54)
+      C T2     s*  -41.2 mm | res  17.3 | d_normal  -13.4 d_up   -5.3 | a7 diff +0.33 (abs 0.40)
+      G T6c    s*  -42.1 mm | res   8.3 | d_normal   -3.1 d_up   -0.9 | a7 diff +0.28 (abs 0.28)
+
+clamped finger separation at the end of successful episodes (finger commanded closed, a7>0):
+  train ep 0: f1  26.2 f2   -8.5 separation  34.7 mm, mean a7 +0.64, handle q 1.57, hinge 0.40
+  train ep 2: f1  28.0 f2   -4.0 separation  32.0 mm, mean a7 +0.10, handle q 1.54, hinge 0.40
+  train ep 3: f1  23.9 f2   -6.9 separation  30.8 mm, mean a7 +0.79, handle q 1.57, hinge 0.40
+  train ep 4: f1  32.6 f2   -4.3 separation  36.9 mm, mean a7 +0.14, handle q 1.57, hinge 0.40
+  train ep 5: f1  35.3 f2   -3.2 separation  38.6 mm, mean a7 +0.05, handle q 1.50, hinge 0.40
+  train ep 6: f1  20.7 f2   -8.1 separation  28.8 mm, mean a7 +0.59, handle q 1.57, hinge 0.40
+  target ep 1: f1  26.9 f2   -7.8 separation  34.7 mm, mean a7 +1.00, handle q 1.57, hinge 0.40
+  target ep 19: f1  10.3 f2   -0.4 separation  10.7 mm, mean a7 +0.39, handle q 1.55, hinge 0.40
+
+```

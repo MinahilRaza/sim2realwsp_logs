@@ -1,0 +1,15 @@
+OUTPUT of code run 7 of at most 150:
+```
+n pre-contact samples 828
+ORIGINAL policy: rms(action(target obs) - action(clean obs)) per dim [0.062 0.042 0.018 0.168 0.032 0.029 0.075 0.172]
+   mean err [ 0.044  0.019  0.005  0.148 -0.015  0.002 -0.067 -0.156]
+bias on these samples [ 0.01    0.0001 -0.0008] std [0.003  0.003  0.0032]
+target-train action diff first 3 steps, rms per dim [0.006 0.    0.    0.086 0.044 0.108 0.055 0.147]
+ep 5 succ_train 1 | t50: h2e_true=[ 0.012 -0.047  0.02 ] hq=0.14 grip=0.005 | t100: h2e_true=[ 0.011 -0.05   0.012] hq=0.09 grip=0.008 | t200: h2e_true=[ 0.011 -0.051  0.001] hq=0.03 grip=0.009 | t300: h2e_true=[ 0.011 -0.05  -0.005] hq=-0.01 grip=0.008 | t450: h2e_true=[ 0.011 -0.048 -0.009] hq=-0.03 grip=0.007
+ep 7 succ_train 1 | t50: h2e_true=[ 0.011 -0.042  0.017] hq=0.14 grip=0.003 | t100: h2e_true=[ 0.009 -0.048  0.011] hq=0.10 grip=0.010 | t200: h2e_true=[ 0.01  -0.047  0.006] hq=0.07 grip=0.009 | t300: h2e_true=[ 0.011 -0.046 -0.001] hq=0.03 grip=0.007 | t450: h2e_true=[ 0.008 -0.049 -0.01 ] hq=-0.02 grip=0.011
+ep 9 succ_train 0 | t50: h2e_true=[ 0.005 -0.045  0.022] hq=0.09 grip=0.002 | t100: h2e_true=[ 0.003 -0.048  0.014] hq=0.03 grip=0.006 | t200: h2e_true=[ 0.004 -0.046  0.004] hq=-0.04 grip=0.004 | t300: h2e_true=[ 0.006 -0.047  0.002] hq=-0.05 grip=0.003 | t450: h2e_true=[ 0.003 -0.051 -0.017] hq=-0.16 grip=0.007
+ep 11 succ_train 0 | t50: h2e_true=[ 0.012 -0.044  0.014] hq=0.18 grip=0.006 | t100: h2e_true=[ 0.009 -0.048  0.021] hq=0.23 grip=0.011 | t200: h2e_true=[ 0.01  -0.047  0.023] hq=0.24 grip=0.009 | t300: h2e_true=[ 0.011 -0.046  0.014] hq=0.18 grip=0.008 | t450: h2e_true=[ 0.009 -0.049  0.   ] hq=0.10 grip=0.011
+ep 12 succ_train 1 | t50: h2e_true=[ 0.016 -0.026  0.016] hq=0.09 grip=0.033 | t100: h2e_true=[ 0.011 -0.027  0.053] hq=0.31 grip=0.038 | t200: h2e_true=[ 0.007 -0.029  0.081] hq=0.47 grip=0.040 | t300: h2e_true=[ 0.006 -0.029  0.089] hq=0.51 grip=0.040 | t450: h2e_true=[ 0.007 -0.035  0.083] hq=0.46 grip=0.040
+ep 19 succ_train 1 | t50: h2e_true=[ 0.013 -0.042  0.012] hq=0.09 grip=0.003 | t100: h2e_true=[ 0.01  -0.048  0.008] hq=0.07 grip=0.010 | t200: h2e_true=[ 0.011 -0.047  0.001] hq=0.02 grip=0.008 | t300: h2e_true=[ 0.011 -0.046 -0.006] hq=-0.02 grip=0.008 | t450: h2e_true=[ 0.011 -0.046 -0.013] hq=-0.05 grip=0.008
+
+```

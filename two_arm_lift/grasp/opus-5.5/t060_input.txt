@@ -1,0 +1,22 @@
+OUTPUT of code run 58 of at most 150:
+```
+step index of moving states: train med 39.0 target med 47.0
+target moving states orig: r0z +0.87 r1z +0.78
+pot_pos                mean|Δnorm|  0.11 -> swap to train mean: r0z +0.86 r1z +0.77
+pot_quat               mean|Δnorm|  0.09 -> swap to train mean: r0z +0.86 r1z +0.77
+handle0_xpos           mean|Δnorm|  0.11 -> swap to train mean: r0z +0.85 r1z +0.76
+handle1_xpos           mean|Δnorm|  0.06 -> swap to train mean: r0z +0.87 r1z +0.77
+gripper0_to_handle0    mean|Δnorm|  0.31 -> swap to train mean: r0z +1.02 r1z +0.77
+gripper1_to_handle1    mean|Δnorm|  0.13 -> swap to train mean: r0z +0.94 r1z +0.86
+robot0_joint_pos       mean|Δnorm|  0.16 -> swap to train mean: r0z +0.72 r1z +0.73
+robot0_joint_vel       mean|Δnorm|  0.72 -> swap to train mean: r0z +0.21 r1z +0.54
+robot0_eef_pos         mean|Δnorm|  0.20 -> swap to train mean: r0z +0.87 r1z +0.77
+robot0_gripper_qpos    mean|Δnorm|  0.26 -> swap to train mean: r0z +0.82 r1z +0.77
+robot0_gripper_qvel    mean|Δnorm|  1.46 -> swap to train mean: r0z +0.13 r1z +0.58
+robot1_joint_pos       mean|Δnorm|  0.11 -> swap to train mean: r0z +0.77 r1z +0.74
+robot1_joint_vel       mean|Δnorm|  0.58 -> swap to train mean: r0z +0.60 r1z +0.55
+robot1_eef_pos         mean|Δnorm|  0.05 -> swap to train mean: r0z +0.89 r1z +0.81
+robot1_gripper_qpos    mean|Δnorm|  0.63 -> swap to train mean: r0z +0.80 r1z +0.69
+robot1_gripper_qvel    mean|Δnorm|  1.36 -> swap to train mean: r0z +0.98 r1z +0.33
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 37 of at most 150:
+```
+edited: ['W2', 'b2']
+osc |eig| (target env, delay 2) by kp for final edit vs original: approach | grasp | hold
+ kp20: orig [0.991, 0.946, 0.957]   edited [0.895, 0.947, 0.954]
+ kp25: orig [1.026, 0.954, 0.99]   edited [0.899, 0.945, 0.956]
+ kp30: orig [1.055, 0.974, 1.039]   edited [0.924, 0.945, 0.958]
+ kp35: orig [1.081, 0.993, 1.08]   edited [0.945, 0.945, 0.961]
+ kp40: orig [1.103, 1.011, 1.116]   edited [0.965, 0.945, 0.993]
+max |delta| on joints 1,3 and gripper over all 70000 recorded obs: 0.0
+mean |delta| edited joints: [0.115 0.174 0.13  0.063 0.135]  fraction of steps where sign of edited-joint action flips: [0. 0. 0. 0. 0.]
+corr(edited, original) per edited joint: [0.999, 0.984, 0.987, 0.997, 0.992]
+
+```

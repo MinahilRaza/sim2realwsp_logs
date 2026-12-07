@@ -1,0 +1,17 @@
+OUTPUT of code run 76 of at most 150:
+```
+carry state (t0+8..12): [-0.017 -0.154 -0.056]  early state (t0+3): [ 0.044  0.011 -0.051]
+ swap jvel+acc                 from early into carry state -> [ 0.017  0.14  -0.021]
+ swap milk_to_eef              from early into carry state -> [-0.054 -0.161 -0.05 ]
+ swap abs pos (milk,eef)       from early into carry state -> [-0.02  -0.147 -0.055]
+ swap joints (pos,cos,sin)     from early into carry state -> [-0.016 -0.148 -0.056]
+ swap quats (milk,eef,site)    from early into carry state -> [-0.02  -0.149 -0.06 ]
+ swap gripper                  from early into carry state -> [ 0.027 -0.218 -0.067]
+ swap jvel+acc                 from carry into early state -> [-0.022 -0.185 -0.066]
+ swap milk_to_eef              from carry into early state -> [ 0.077  0.061 -0.042]
+ swap abs pos (milk,eef)       from carry into early state -> [ 0.046  0.011 -0.053]
+ swap joints (pos,cos,sin)     from carry into early state -> [ 0.045  0.015 -0.053]
+ swap quats (milk,eef,site)    from carry into early state -> [ 0.058  0.002 -0.057]
+ swap gripper                  from carry into early state -> [-0.026  0.08  -0.018]
+
+```

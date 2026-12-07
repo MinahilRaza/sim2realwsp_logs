@@ -1,0 +1,25 @@
+OUTPUT of code run 1 of at most 150:
+```
+['env', 'seed', 'success', 'episode_return', 'obs', 'actions', 'rewards', 'is_success', 'obs_fields']
+env () ()
+seed (100,) (20,)
+success (100,) (20,)
+episode_return (100,) (20,)
+obs (100, 500, 60) (20, 500, 60)
+actions (100, 500, 8) (20, 500, 8)
+rewards (100, 500) (20, 500)
+is_success (100, 500) (20, 500)
+obs_fields (13,) (13,)
+{'cube_pos': slice(0, 3, None), 'cube_quat': slice(3, 7, None), 'gripper_to_cube_pos': slice(7, 10, None), 'joint_pos': slice(10, 17, None), 'joint_pos_cos': slice(17, 24, None), 'joint_pos_sin': slice(24, 31, None), 'joint_vel': slice(31, 38, None), 'joint_acc': slice(38, 45, None), 'eef_pos': slice(45, 48, None), 'eef_quat': slice(48, 52, None), 'eef_quat_site': slice(52, 56, None), 'gripper_qpos': slice(56, 58, None), 'gripper_qvel': slice(58, 60, None)}
+{'obs_mean': (60,), 'obs_var': (60,), 'epsilon': (), 'clip_obs': ()}
+train success 0.91 return 395.20237248673914
+target success 0.8 return 361.5731954735542
+target success per ep [0 1 1 1 1 1 1 1 0 1 0 0 1 1 1 1 1 1 1 1]
+train success first 20 [1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1]
+seeds [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19] [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19]
+max init obs diff per field [0.0161 0.0092 0.0077 0.     0.     0.     0.     0.0161 0.0092 0.0077 0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.
+ 0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.
+ 0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.     0.    ]
+['edited']
+
+```

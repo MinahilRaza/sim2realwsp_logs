@@ -1,0 +1,28 @@
+OUTPUT of code run 73 of at most 150:
+```
+k2=0 k4=0 TGT                     | r0 clean 0.11 (cross-ok 0.11, zone 0.68 @t23) | r1 clean 0.23 (cross-ok 0.23, zone 0.62 @t22) | BOTH clean 0.03
+k2=0 k4=0 TRAIN                   | r0 clean 0.59 (cross-ok 0.69, zone 0.68 @t29) | r1 clean 0.50 (cross-ok 0.53, zone 0.61 @t30) | BOTH clean 0.40
+k2=0 k4=0+transl TGT              | r0 clean 0.14 (cross-ok 0.14, zone 0.81 @t21) | r1 clean 0.24 (cross-ok 0.24, zone 0.80 @t22) | BOTH clean 0.04
+k2=0 k4=0+transl TRAIN            | r0 clean 0.51 (cross-ok 0.74, zone 0.63 @t25) | r1 clean 0.44 (cross-ok 0.53, zone 0.61 @t26) | BOTH clean 0.27
+     TRAIN hold: median dpre j2 r0/r1 0.00/0.00  j4 0.00/0.00  (p10..p90 j2 r0 0.00..0.00)
+     TARGET hold: median dpre j2 r0/r1 0.00/0.00  j4 0.00/0.00  (p10..p90 j2 r0 0.00..0.00)
+k2=1.25 k4=0 TGT                  | r0 clean 0.16 (cross-ok 0.16, zone 0.25 @t26) | r1 clean 0.28 (cross-ok 0.30, zone 0.51 @t40) | BOTH clean 0.13
+k2=1.25 k4=0 TRAIN                | r0 clean 0.04 (cross-ok 0.13, zone 0.04 @t39) | r1 clean 0.21 (cross-ok 0.25, zone 0.37 @t46) | BOTH clean 0.04
+k2=1.25 k4=0+transl TGT           | r0 clean 0.04 (cross-ok 0.10, zone 0.06 @t25) | r1 clean 0.17 (cross-ok 0.18, zone 0.46 @t43) | BOTH clean 0.01
+k2=1.25 k4=0+transl TRAIN         | r0 clean 0.00 (cross-ok 0.02, zone 0.00 @t-1) | r1 clean 0.20 (cross-ok 0.25, zone 0.31 @t52) | BOTH clean 0.00
+     TRAIN hold: median dpre j2 r0/r1 -0.20/-0.05  j4 0.00/0.00  (p10..p90 j2 r0 -0.62..0.33)
+     TARGET hold: median dpre j2 r0/r1 0.07/0.01  j4 0.00/0.00  (p10..p90 j2 r0 -0.36..0.62)
+k2=1.25 k4=0.3 TGT                | r0 clean 0.26 (cross-ok 0.29, zone 0.33 @t23) | r1 clean 0.44 (cross-ok 0.47, zone 0.69 @t36) | BOTH clean 0.23
+k2=1.25 k4=0.3 TRAIN              | r0 clean 0.04 (cross-ok 0.15, zone 0.04 @t51) | r1 clean 0.31 (cross-ok 0.57, zone 0.32 @t42) | BOTH clean 0.02
+k2=1.25 k4=0.3+transl TGT         | r0 clean 0.12 (cross-ok 0.19, zone 0.14 @t27) | r1 clean 0.29 (cross-ok 0.38, zone 0.55 @t33) | BOTH clean 0.03
+k2=1.25 k4=0.3+transl TRAIN       | r0 clean 0.00 (cross-ok 0.04, zone 0.00 @t-1) | r1 clean 0.23 (cross-ok 0.69, zone 0.23 @t41) | BOTH clean 0.00
+     TRAIN hold: median dpre j2 r0/r1 -0.20/-0.05  j4 -0.05/-0.01  (p10..p90 j2 r0 -0.62..0.33)
+     TARGET hold: median dpre j2 r0/r1 0.07/0.01  j4 0.02/0.00  (p10..p90 j2 r0 -0.36..0.62)
+k2=1.25 k4=0.5 TGT                | r0 clean 0.28 (cross-ok 0.30, zone 0.35 @t22) | r1 clean 0.50 (cross-ok 0.56, zone 0.69 @t34) | BOTH clean 0.24
+k2=1.25 k4=0.5 TRAIN              | r0 clean 0.02 (cross-ok 0.15, zone 0.02 @t46) | r1 clean 0.10 (cross-ok 0.79, zone 0.10 @t53) | BOTH clean 0.01
+k2=1.25 k4=0.5+transl TGT         | r0 clean 0.11 (cross-ok 0.24, zone 0.16 @t25) | r1 clean 0.36 (cross-ok 0.49, zone 0.43 @t29) | BOTH clean 0.04
+k2=1.25 k4=0.5+transl TRAIN       | r0 clean 0.01 (cross-ok 0.09, zone 0.01 @t57) | r1 clean 0.04 (cross-ok 0.76, zone 0.04 @t33) | BOTH clean 0.00
+     TRAIN hold: median dpre j2 r0/r1 -0.20/-0.05  j4 -0.08/-0.02  (p10..p90 j2 r0 -0.62..0.33)
+     TARGET hold: median dpre j2 r0/r1 0.07/0.01  j4 0.03/0.00  (p10..p90 j2 r0 -0.36..0.62)
+
+```

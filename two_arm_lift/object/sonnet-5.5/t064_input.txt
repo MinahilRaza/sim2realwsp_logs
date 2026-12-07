@@ -1,0 +1,7 @@
+OUTPUT of code run 63 of at most 150:
+```
+start dz +0.000: r0 start 1.010 min 0.924 z40 0.929 | r1 start 1.012 min 0.900 z40 0.911
+start dz +0.028: r0 start 1.033 min 0.925 z40 0.942 | r1 start 1.043 min 0.905 z40 0.938
+start dz -0.028: r0 start 0.986 min 0.916 z40 0.933 | r1 start 0.982 min 0.896 z40 0.904
+
+```

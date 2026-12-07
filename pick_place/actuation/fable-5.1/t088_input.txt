@@ -1,0 +1,12 @@
+OUTPUT of code run 86 of at most 150:
+```
+train band states 2462 target clean band states 206
+    s | trainDuty targDuty | commit shift med/p90 | commit dz med | hold open% | postrel flips% | rel delay med/max | mean|da| tr tg
+ 1.00 | 0.44      0.52     | +0/+0  (n never=0) | 0.057 | 13.0 | 0.0 | +0/+0 | 0.000 0.000
+ 1.20 | 0.31      0.33     | +1/+5  (n never=0) | 0.056 | 11.3 | 0.3 | +0/+3 | 0.096 0.120
+ 1.39 | 0.24      0.23     | +1/+7  (n never=0) | 0.055 | 9.7 | 0.4 | +1/+4 | 0.176 0.220
+ 1.60 | 0.18      0.16     | +2/+9  (n never=0) | 0.053 | 8.5 | 0.6 | +1/+5 | 0.256 0.319
+ 2.00 | 0.14      0.11     | +3/+9  (n never=0) | 0.053 | 6.3 | 1.0 | +2/+11 | 0.383 0.477
+ 2.50 | 0.12      0.08     | +3/+10  (n never=0) | 0.053 | 4.8 | 1.6 | +3/+12 | 0.508 0.635
+
+```

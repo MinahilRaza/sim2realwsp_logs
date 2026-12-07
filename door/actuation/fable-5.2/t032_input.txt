@@ -1,0 +1,28 @@
+OUTPUT of code run 31 of at most 150:
+```
+Turn phase (handle 0.3-1.0): mean external load per joint in acceleration units (command needed just to hold), mean command delivered, mean velocity
+train (same 18 eps)  load [ 0.45  0.45  2.08  1.45 -0.14 -0.2   0.35]
+                     cmd  [ 1.92  2.47  1.19  2.   -0.06  1.43  0.33]
+                     vel  [ 0.094  0.13  -0.058  0.035  0.005  0.104 -0.002]   capacity at |a|=1: 2.50
+target success       load [ 0.29  0.41  1.39  0.99 -0.18 -0.21  0.22]
+                     cmd  [ 1.04  1.47  0.97  1.22 -0.13  0.74  0.22]
+                     vel  [ 0.064  0.09  -0.035  0.019  0.004  0.081 -0.   ]   capacity at |a|=1: 1.50
+target failure       load [ 0.31  0.34  1.54  1.15 -0.3  -0.12  0.08]
+                     cmd  [ 1.11  1.46  1.04  1.37 -0.23  0.84  0.07]
+                     vel  [ 0.069  0.095 -0.043  0.019  0.006  0.082 -0.001]   capacity at |a|=1: 1.50
+
+By handle-angle bin, joint 0 / joint 2 / joint 3 / joint 5 load (accel units)
+train           [0.2-0.5] load j0 0.35 j1 0.41 j2 1.38 j3 1.26 j5 0.05 | cmd j0 1.94
+                [0.5-0.8] load j0 0.48 j1 0.48 j2 2.18 j3 1.51 j5 -0.25 | cmd j0 1.86
+                [0.8-1.0] load j0 0.48 j1 0.41 j2 2.35 j3 1.46 j5 -0.30 | cmd j0 1.99
+                [1.0-1.1] load j0 0.47 j1 0.40 j2 2.34 j3 1.54 j5 -0.26 | cmd j0 2.09
+target success  [0.2-0.5] load j0 0.22 j1 0.40 j2 0.89 j3 0.71 j5 -0.07 | cmd j0 0.97
+                [0.5-0.8] load j0 0.30 j1 0.44 j2 1.41 j3 1.05 j5 -0.24 | cmd j0 1.02
+                [0.8-1.0] load j0 0.32 j1 0.39 j2 1.68 j3 1.10 j5 -0.26 | cmd j0 1.12
+                [1.0-1.1] load j0 0.32 j1 0.36 j2 1.77 j3 1.19 j5 -0.25 | cmd j0 1.14
+target failure  [0.2-0.5] load j0 0.19 j1 0.34 j2 0.78 j3 0.84 j5 0.04 | cmd j0 1.06
+                [0.5-0.8] load j0 0.31 j1 0.40 j2 1.54 j3 1.18 j5 -0.19 | cmd j0 1.11
+                [0.8-1.0] load j0 0.36 j1 0.27 j2 1.91 j3 1.24 j5 -0.12 | cmd j0 1.15
+                [1.0-1.1] load j0 0.43 j1 -0.04 j2 1.87 j3 1.45 j5 0.33 | cmd j0 0.97
+
+```

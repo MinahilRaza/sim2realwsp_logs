@@ -1,0 +1,33 @@
+OUTPUT of code run 36 of at most 150:
+```
+train: opening start shifts by 6.0 steps (median 6, max 13); episodes with finger-0 contact 33/100; contact before/at opening start+2 (base) 4; finger0 at contact: base mean 13.6 mm, A (kinematic bound) 36.7 mm; contacts with f0>=35mm: base 0, A 25
+target: opening start shifts by 6.3 steps (median 6, max 15); episodes with finger-0 contact 12/20; contact before/at opening start+2 (base) 1; finger0 at contact: base mean 14.0 mm, A (kinematic bound) 34.8 mm; contacts with f0>=35mm: base 0, A 8
+   env  ep  t_open_base  t_open_A  t_contact  f0_contact_base  f0_contact_A
+target   0           42        32        169           0.0160        0.0400
+target   1           35        29         -1              NaN           NaN
+target   2           33        28         -1              NaN           NaN
+target   3           32        27         48           0.0252        0.0400
+target   4           29        19         -1              NaN           NaN
+target   5           21        19         34           0.0050        0.0397
+target   6           30        25         36           0.0076        0.0244
+target   7           28        20         32           0.0013        0.0324
+target   8           32        24         -1              NaN           NaN
+target   9           29        25         31          -0.0006        0.0118
+target  10           29        24         -1              NaN           NaN
+target  11           31        16         35           0.0018        0.0400
+target  12           31        23         51           0.0310        0.0400
+target  13           33        28         -1              NaN           NaN
+target  14           32        25         51           0.0296        0.0400
+target  15           29        24         -1              NaN           NaN
+target  16           30        24         38           0.0105        0.0319
+target  17           24        24         -1              NaN           NaN
+target  18           30        25         41           0.0184        0.0369
+target  19           33        26         49           0.0228        0.0400
+train: mean a7 base->A by phase: reach +0.35->+0.31; approach -0.14->-0.51; entry -0.09->-0.48; turn +0.04->-0.13; pull +0.06->+0.06; hold +0.55->+0.55; stuck -0.34->-0.64; 
+target: mean a7 base->A by phase: reach +0.31->+0.26; approach -0.15->-0.53; entry -0.12->-0.50; turn -0.09->-0.25; pull +0.17->+0.17; hold +0.36->+0.36; stuck -0.19->-0.45; 
+base                           stuck-entry push (target)  +31.6 mm/step | hold pull target   87.7 | mean|d action| on training rollouts 0.0000
+A: earlier opening             stuck-entry push (target)  +31.6 mm/step | hold pull target   87.7 | mean|d action| on training rollouts 0.0088
+B: re-read 0.29                stuck-entry push (target)  +26.8 mm/step | hold pull target  111.8 | mean|d action| on training rollouts 0.0344
+B+C: re-read + lag detector    stuck-entry push (target)   -8.8 mm/step | hold pull target  111.9 | mean|d action| on training rollouts 0.0373
+
+```

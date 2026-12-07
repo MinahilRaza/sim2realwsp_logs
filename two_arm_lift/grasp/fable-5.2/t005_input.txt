@@ -1,0 +1,28 @@
+OUTPUT of code run 4 of at most 150:
+```
+train r1 speed 0.2 kp 1000 fmax 20 rmse(mm) 0.085 maxerr 0.165
+train r1 speed 0.1 kp 1000 fmax 20 rmse(mm) 3.557 maxerr 7.636
+train r1 speed 0.2 kp 500 fmax 20 rmse(mm) 2.827 maxerr 5.063
+train r1 speed 0.2 kp 1000 fmax 5 rmse(mm) 1.797 maxerr 4.466
+train r1 speed 0.2 kp 1000 fmax 4 rmse(mm) 3.292 maxerr 6.852
+
+train r0 speed 0.2 kp 1000 fmax 20 rmse(mm) 0.079 maxerr 0.147
+train r0 speed 0.1 kp 1000 fmax 20 rmse(mm) 3.543 maxerr 7.583
+train r0 speed 0.2 kp 500 fmax 20 rmse(mm) 2.856 maxerr 5.109
+train r0 speed 0.2 kp 1000 fmax 5 rmse(mm) 2.198 maxerr 5.202
+train r0 speed 0.2 kp 1000 fmax 4 rmse(mm) 3.786 maxerr 7.58
+
+target r0 speed 0.2 kp 1000 fmax 20 rmse(mm) 3.609 maxerr 7.717
+target r0 speed 0.1 kp 1000 fmax 20 rmse(mm) 0.054 maxerr 0.107
+target r0 speed 0.2 kp 500 fmax 20 rmse(mm) 1.37 maxerr 2.514
+target r0 speed 0.2 kp 1000 fmax 5 rmse(mm) 1.44 maxerr 2.558
+target r0 speed 0.2 kp 1000 fmax 4 rmse(mm) 0.782 maxerr 1.764
+
+target r1 speed 0.2 kp 1000 fmax 20 rmse(mm) 0.084 maxerr 0.126
+target r1 speed 0.1 kp 1000 fmax 20 rmse(mm) 3.552 maxerr 7.627
+target r1 speed 0.2 kp 500 fmax 20 rmse(mm) 2.835 maxerr 5.053
+target r1 speed 0.2 kp 1000 fmax 5 rmse(mm) 1.794 maxerr 4.456
+target r1 speed 0.2 kp 1000 fmax 4 rmse(mm) 3.289 maxerr 6.843
+
+
+```

@@ -1,0 +1,18 @@
+OUTPUT of code run 21 of at most 150:
+```
+train: robot0 arm raw vs 0.856*raw - 2.86*v : rms 0.00035 max 0.0056 | gripper0 and robot1 rows vs freed-units network: max diff 0.0e+00 | vs original network (executed): rms 0.0549
+target: robot0 arm raw vs 0.856*raw - 2.86*v : rms 0.00169 max 0.0279 | gripper0 and robot1 rows vs freed-units network: max diff 0.0e+00 | vs original network (executed): rms 0.0673
+no edit                                  train: unsat rms 0.0109 sat rms 0.0203 sat overspeed +0.0153 | target: unsat rms 0.0161 sat rms 0.0267 sat overspeed +0.0176
+final candidate (network)                train: unsat rms 0.0072 sat rms 0.0162 sat overspeed +0.0107 | target: unsat rms 0.0094 sat rms 0.0188 sat overspeed +0.0094
+its law on original raw                  train: unsat rms 0.0038 sat rms 0.0162 sat overspeed +0.0110 | target: unsat rms 0.0063 sat rms 0.0188 sat overspeed +0.0101
+resting states n=3752: rms of (edited raw - 0.856*freed raw) = 0.0043 ; rms of (edited raw - 0.856*original raw) = 0.0441
+pace vs training with the edited network: reach 0-25 1.22 | approach 25-40 1.14 | lift 40-80 1.17 | hold 150+ 0.98
+joint-1 speed at gaps -2,-1,-0.5,0,+0.5 cm: training [0.142 0.155 0.155 0.155 0.155] | target unedited [0.265 0.27  0.274 0.276 0.277] | target edited [0.177 0.173 0.168 0.175 0.178]
+train 0-25: robot0 arm 0.203, gripper0 0.038, robot1 arm 0.059, gripper1 0.028 | 25-80: robot0 arm 0.147, gripper0 0.037, robot1 arm 0.042, gripper1 0.061 | 150+: robot0 arm 0.073, gripper0 0.019, robot1 arm 0.031, gripper1 0.038
+target 0-25: robot0 arm 0.285, gripper0 0.057, robot1 arm 0.062, gripper1 0.037 | 25-80: robot0 arm 0.185, gripper0 0.045, robot1 arm 0.047, gripper1 0.055 | 150+: robot0 arm 0.115, gripper0 0.039, robot1 arm 0.042, gripper1 0.045
+edited tensors: ['W0', 'W1', 'W2', 'b0', 'b1', 'b2']
+saved weights reproduce candidate: max abs diff of raw outputs on train states 1.78e-15
+copied to /work/best_1: ['W0.npy', 'W1.npy', 'W2.npy', 'b0.npy', 'b1.npy', 'b2.npy']
+layer0 units used: [ 20   7 124 230 198 177  73]  layer1 units used: [150 155 107  71 203 224  76]
+
+```

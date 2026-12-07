@@ -1,0 +1,8 @@
+OUTPUT of code run 49 of at most 150:
+```
+min-norm dq per +1cm z: mean [-0.0018 -0.028   0.0019 -0.0144 -0.001  -0.0135 -0.0007] std [0.0038 0.0016 0.004  0.0036 0.002  0.0044 0.0011]
+n 91 policy descent dq per +1cm z (sign: up): mean [-0.0004 -0.0311  0.0015 -0.0228 -0.0177 -0.0036 -0.0283] std [0.0124 0.0104 0.0107 0.0163 0.0194 0.0113 0.0093] median |dxy| during 0.0119
+const dq (3.6cm): eef disp mean [-0.0017  0.0003  0.0355] std [0.0037 0.002  0.0034] rot deg mean/max 0.64 3.24
+joint_pos std (normalisation): [0.237 0.397 0.266 0.407 0.363 0.276 0.337]
+
+```

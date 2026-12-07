@@ -1,0 +1,50 @@
+OUTPUT of code run 2 of at most 150:
+```
+                 file  episode  seed    label  episode_return
+0  train_rollouts.npz        0     0  success          413.68
+1  train_rollouts.npz        1     1  success          414.25
+2  train_rollouts.npz        2     2  success          417.92
+file                 label  
+target_rollouts.npz  success    17
+                     failure     3
+train_rollouts.npz   success    91
+                     failure     9
+Name: count, dtype: int64
+seeds match True
+    tr_succ  tg_succ  tr_ret  tg_ret  tr_fl  tg_fl  tr_frac  tg_frac
+0      True     True   413.7   417.5    105    100     0.79     0.80
+1      True     True   414.2   289.5    100     98     0.80     0.34
+2      True    False   417.9   109.0     97     -1     0.81     0.00
+3      True     True   418.2   355.7     99    127     0.80     0.54
+4      True     True   424.2   424.7     90     90     0.82     0.82
+5      True     True   413.2   363.2    103    182     0.79     0.64
+6      True     True   410.5   379.8    107    148     0.79     0.70
+7      True     True   415.6   418.6    102     98     0.80     0.80
+8     False     True   378.4   416.0    108    102     0.70     0.80
+9      True     True   417.8   419.1     98     97     0.80     0.81
+10     True    False   420.1   260.3     97    115     0.81     0.16
+11     True     True   409.7   410.3    108    108     0.78     0.78
+12     True     True   414.3   416.0    101     99     0.80     0.80
+13     True     True   415.8   416.8    100     99     0.80     0.80
+14     True     True   418.1   419.7     95     93     0.81     0.81
+15     True    False   315.1   378.0    101     98     0.51     0.64
+16     True     True   352.7   324.2    194    162     0.61     0.55
+17     True     True   411.3   410.5    104    105     0.79     0.79
+18     True     True   349.0   275.5    196    290     0.61     0.42
+19     True     True   413.9   415.2    104    103     0.79     0.79
+step0 obs diff 0.0039590597
+cube_pos [0.0012 0.0012 0.0012 0.0018 0.0136]
+cube_quat [0.     0.     0.     0.0038 0.0402]
+gripper_to_cube_pos [0.0012 0.0012 0.0012 0.0018 0.0065]
+joint_pos [0.     0.     0.0002 0.0022 0.022 ]
+joint_pos_cos [0.     0.     0.0001 0.0012 0.0134]
+joint_pos_sin [0.     0.     0.0001 0.0016 0.0155]
+joint_vel [0.     0.0005 0.0004 0.0088 0.0389]
+joint_acc [0.     0.0047 0.0032 0.1069 0.7884]
+eef_pos [0.     0.     0.0001 0.0011 0.0097]
+eef_quat [0.     0.     0.0001 0.0006 0.003 ]
+eef_quat_site [0.     0.     0.0001 0.0007 0.0032]
+gripper_qpos [0.     0.     0.     0.0011 0.0084]
+gripper_qvel [0.     0.     0.     0.0039 0.0038]
+
+```

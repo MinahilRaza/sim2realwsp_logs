@@ -1,0 +1,17 @@
+OUTPUT of code run 18 of at most 150:
+```
+                       orig  A const  B linear  noise floor (orig, noise only)
+bias pre             0.0952   0.0234    0.0039                             NaN
+bias near            0.1294   0.0283    0.0024                             NaN
+bias post            0.0630   0.0367    0.0050                             NaN
+bias grip pre        0.0698   0.0347    0.0044                             NaN
+bias+noise pre       0.0962   0.0294    0.0171                          0.0164
+bias+noise near      0.1312   0.0389    0.0266                          0.0263
+bias+noise post      0.0636   0.0381    0.0127                          0.0116
+bias+noise grip pre  0.0715   0.0406    0.0206                          0.0196
+clean pre            0.0000   0.0836    0.0952                             NaN
+clean near           0.0000   0.1228    0.1319                             NaN
+clean post           0.0000   0.0448    0.0607                             NaN
+clean grip pre       0.0000   0.0762    0.0735                             NaN
+
+```

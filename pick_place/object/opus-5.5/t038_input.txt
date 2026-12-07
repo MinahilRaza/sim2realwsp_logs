@@ -1,0 +1,8 @@
+OUTPUT of code run 37 of at most 150:
+```
+train    m2e_x:-0.0238 m2e_y:+0.0076 m2e_z:+0.0510 h_above_top:-0.0247 h_above_ctr:+0.0563 jv1:+0.1529 open:+0.0638 dxy:+0.0086 step:+68.0000
+tg succ  m2e_x:-0.0138 m2e_y:+0.0002 m2e_z:+0.0313 h_above_top:-0.0282 h_above_ctr:+0.0342 jv1:+0.1555 open:+0.0641 dxy:+0.0076 step:+80.5000
+tg fail  m2e_x:-0.0519 m2e_y:+0.0106 m2e_z:+0.0726 h_above_top:+0.0232 h_above_ctr:+0.0856 jv1:+0.1587 open:+0.0778 dxy:+0.0179 step:+93.0000
+train sd  m2e_x:0.0128 m2e_y:0.0066 m2e_z:0.0128 h_above_top:0.0156 h_above_ctr:0.0156 jv1:0.0311 open:0.0105 dxy:0.0073 step:25.0501
+
+```

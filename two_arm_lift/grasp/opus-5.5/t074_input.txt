@@ -1,0 +1,11 @@
+OUTPUT of code run 72 of at most 150:
+```
+check sim obs gap vs model gap (train ep0, t=30..40): [0.034 0.03  0.026 0.021 0.017 0.012 0.009 0.007 0.005 0.004] [0.034 0.03  0.026 0.021 0.017 0.012 0.009 0.007 0.005 0.004]
+TRAIN hover windows (recorded fingers) n=555: toward-handle +0.826 mm/step, vertical -1.013 mm/step
+TRAIN hover windows (F1g-sim fingers ) n=555: toward-handle +0.590 mm/step, vertical -0.634 mm/step
+TARGET seeds 1,5,6 hover (recorded fingers) n=75: toward-handle +1.047, vertical -1.119
+TARGET seeds 1,5,6 hover (F1g-sim fingers ) n=75: toward-handle +0.603, vertical -0.656
+TRAIN normal windows (recorded fingers) n=636: toward-handle +0.848, vertical -1.898
+TRAIN normal windows (F1g-sim fingers ) n=636: toward-handle +0.356, vertical -1.993
+
+```

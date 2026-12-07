@@ -1,0 +1,12 @@
+OUTPUT of code run 58 of at most 150:
+```
+k 0.002: fq coef [0.0417 0.0523] rmse 0.642 mm | fqv coef [0.646 1.153] R2 0.586
+k 0.003: fq coef [0.0346 0.0998] rmse 0.570 mm | fqv coef [0.495 2.151] R2 0.673
+k 0.004: fq coef [0.028  0.1203] rmse 0.502 mm | fqv coef [0.359 2.55 ] R2 0.740
+k 0.005: fq coef [0.0264 0.1071] rmse 0.487 mm | fqv coef [0.329 2.25 ] R2 0.751
+k 0.006: fq coef [0.0273 0.0884] rmse 0.497 mm | fqv coef [0.348 1.849] R2 0.740
+k 0.008: fq coef [0.0293 0.0644] rmse 0.513 mm | fqv coef [0.392 1.344] R2 0.723
+chosen k 0.005
+eef_quat vs eef_quat_site max diff 1.8442495
+
+```

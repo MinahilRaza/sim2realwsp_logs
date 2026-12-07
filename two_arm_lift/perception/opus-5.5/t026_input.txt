@@ -1,0 +1,10 @@
+OUTPUT of code run 25 of at most 150:
+```
+approach      noise-only: gripper sign flips 0.81% | arm rms jitter 0.0380 | grip rms jitter 0.0328
+both grasped  noise-only: gripper sign flips 0.59% | arm rms jitter 0.0355 | grip rms jitter 0.0291
+all           noise-only: gripper sign flips 0.59% | arm rms jitter 0.0346 | grip rms jitter 0.0314
+finger position jitter from white cmd noise (mm): 0.133
+edited tensors: ['b0']  b0 equals fix A: True  other tensors untouched: True
+2645
+
+```

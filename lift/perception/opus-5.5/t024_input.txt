@@ -1,0 +1,18 @@
+OUTPUT of code run 23 of at most 150:
+```
+edited tensors: ['b0']
+W0 max change vs original 0.0
+b0 max change vs original 0.1471917701349892
+W1 max change vs original 0.0
+b1 max change vs original 0.0
+W2 max change vs original 0.0
+b2 max change vs original 0.0
+b0 matches Fix A formula: 0.0
+b0 change stats: mean |db0| 0.0456 max 0.1472
+arised -0.32/-0.23/-1.20, 0.018-0.033. A best.
+- Noise not a failure cause: a7>0 before arrival 2.4-3.9% (target/FixA) vs 8% clean train; fingers open at arrival; offset spread not wider. Noise enters with same coefficients as signal -> no free denoising per frame; no noise edit.
+- Train-env effect of A: mirrored shift; predicted fraction of |offset|>2cm grasps 7% -> ~1% (linear-shift assumption), so train score should stay ~85-92%.
+## CURRENT BEST = Fix A (only b0), saved in /work/edited and /work/best_A. Computed run 14, saved run 15. Expected target success ~85-91% (vs 80% recorded 16/20).
+
+
+```

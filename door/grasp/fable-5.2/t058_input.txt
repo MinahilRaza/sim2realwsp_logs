@@ -1,0 +1,22 @@
+OUTPUT of code run 57 of at most 150:
+```
+TRAIN
+  phase            n      | mean|dA| vs orig: reread, saved, new | det>0.5 frac | pull_rate x1e3 (orig, reread, saved, new) | turn_rate x1e3 (orig, new) | a7 (orig,new)
+  approach(t<30)    3000 | 0.002 0.032 0.032 | 0.000 | -44.01 -44.10 -44.28 -44.40 | -364.86 -366.06 | +0.32 +0.32
+  entry(hq<.15)     6166 | 0.017 0.081 0.095 | 0.027 |  -2.09  -2.01  -5.51  -6.54 | -79.03 -75.16 | -0.28 -0.31
+  turn(.15-1.3)     4835 | 0.132 0.142 0.144 | 0.003 |  52.79  59.68  59.18  59.03 | 136.57 126.00 | +0.02 +0.08
+  pull(hinge<.3)    6742 | 0.132 0.133 0.133 | 0.000 |  88.67  94.99  95.01  95.01 | 152.26 143.87 | +0.05 +0.14
+  hold(hinge>.3)   29257 | 0.162 0.162 0.162 | 0.000 |  98.56 108.19 108.20 108.20 | -12.31 -23.06 | +0.55 +0.66
+  new vs reread-only where detector<0.02: n=48883 mean 0.0107 q99 0.0635 max 0.1184 ; where det>0.5: n=183 mean 1.318
+  lag states (det>0.5): depth cmd mean orig +0.7 saved +26.6 new +31.7 ; frac retreat-or-zero (x>-3): orig 0.66 saved 0.85 new 0.92 ; a7 new mean -0.91
+TARGET
+  phase            n      | mean|dA| vs orig: reread, saved, new | det>0.5 frac | pull_rate x1e3 (orig, reread, saved, new) | turn_rate x1e3 (orig, new) | a7 (orig,new)
+  approach(t<30)     600 | 0.002 0.029 0.030 | 0.000 | -41.83 -41.94 -42.09 -42.22 | -365.19 -366.01 | +0.27 +0.26
+  entry(hq<.15)     1477 | 0.216 0.893 1.073 | 0.523 |  -8.74 -21.45 -75.06 -90.29 | -80.13  21.78 | -0.16 -0.56
+  turn(.15-1.3)     1096 | 0.169 0.392 0.466 | 0.156 |  44.80  49.28  31.70  25.31 |  90.00 107.99 | -0.05 -0.09
+  pull(hinge<.3)    1786 | 0.212 0.224 0.224 | 0.000 |  97.23 109.16 108.59 108.59 | 104.18  88.94 | +0.04 +0.17
+  hold(hinge>.3)    5041 | 0.347 0.347 0.347 | 0.000 |  87.71 111.83 111.92 111.92 | -18.85 -42.33 | +0.36 +0.56
+  new vs reread-only where detector<0.02: n=8978 mean 0.0132 q99 0.0751 max 0.1128 ; where det>0.5: n=944 mean 1.765
+  lag states (det>0.5): depth cmd mean orig -21.5 saved +18.7 new +29.9 ; frac retreat-or-zero (x>-3): orig 0.20 saved 0.94 new 0.98 ; a7 new mean -0.95
+
+```

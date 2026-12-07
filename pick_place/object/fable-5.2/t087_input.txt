@@ -1,0 +1,24 @@
+OUTPUT of code run 86 of at most 150:
+```
+pre-contact milk_to_eef_pos lag err max 0.01004311516974038
+  rel quat sign rule w>=0 pre-contact max err 1.9647269887399483
+  rel quat sign rule x>=0 pre-contact max err 1.969893194280234
+  rel quat sign rule none pre-contact max err 1.969893194280234
+eef_quat x>0 always: True True | site quat w>=0 always: True True
+milk z at step 5: target 0.8624 0.8625  train 0.8808 0.8809
+TARGET, original weights, from step 20 n 20
+         ep      fm  steps  ez_err_end_mm  ez_err_max_mm  exy_end_mm  f_err_end_mm  touch_step_err  touch_z_err_mm
+mean   9.50   92.95  71.95          -5.36           8.45        6.40          0.23           -3.45            6.03
+std    5.92   16.63  16.63           8.16           6.66        5.34          6.03           11.27           38.41
+min    0.00   65.00  44.00         -23.44           1.37        1.09        -15.27          -25.00          -62.49
+50%    9.50   94.00  73.00          -2.01           6.38        5.01          0.32           -4.00            4.50
+max   19.00  119.00  98.00           9.20          23.44       21.36         11.81           15.00           83.49
+TRAIN, original weights, from step 20 n 100
+         ep      fm  steps  ez_err_end_mm  ez_err_max_mm  exy_end_mm  f_err_end_mm  touch_step_err  touch_z_err_mm
+mean  49.50   71.63  50.63          -1.06           5.08        5.61         -0.15           -3.82            4.37
+std   29.01   19.36  19.36           4.51           3.74        3.88          4.45           17.07           26.48
+min    0.00   38.00  17.00         -26.91           0.43        0.36        -11.73          -98.00         -110.37
+50%   49.50   69.00  48.00          -0.78           4.39        4.81         -0.08            0.00           -0.17
+max   99.00  119.00  98.00          10.73          26.91       19.45         12.51           33.00           78.34
+
+```

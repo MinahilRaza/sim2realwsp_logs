@@ -1,0 +1,24 @@
+OUTPUT of code run 19 of at most 150:
+```
+S [0.208 0.65  0.122 0.55  0.252 0.362 0.165]
+tgt 10-60            d3 med 0.751 p95 0.896 unst 0.000 | 1.3x unst 0.000
+tgt 60-110 (grasp)   d3 med 0.853 p95 0.916 unst 0.000 | 1.3x unst 0.000
+tgt 150-490          d3 med 0.854 p95 0.938 unst 0.000 | 1.3x unst 0.000
+tgt held             d3 med 0.797 p95 0.926 unst 0.000 | 1.3x unst 0.000
+train grasp/lift     d3 med 0.864 p95 0.943 unst 0.000 | 1.3x unst 0.002
+train calm reach     d3 med 0.900 p95 0.953 unst 0.000 | 1.3x unst 0.000
+train calm hold      d3 med 0.950 p95 0.977 unst 0.000 | 1.3x unst 0.292
+reach45 slow ratio 0.61 near70 slow ratio 0.61 desc82 slow ratio 0.62 saved W2: 1792 entries differ from the original
+saved b2: 7 entries differ from the original
+['W2', 'b2']
+
+gripper row max diff 0.0
+tgt reach 10-60 std orig [0.6  0.02 0.7  0.28 0.69 0.59 0.62] new [0.13 0.06 0.11 0.23 0.22 0.25 0.12]
+      mean orig [ 0.05  1.   -0.04  0.85 -0.05  0.32  0.06] new [ 0.01  0.99 -0.01  0.56 -0.02  0.14  0.01]
+tgt 60-110 std orig [0.68 0.66 0.8  0.49 0.83 0.49 0.75] new [0.17 0.55 0.15 0.36 0.31 0.18 0.16]
+      mean orig [ 0.08  0.5   0.    0.64 -0.08  0.06 -0.07] new [ 0.01  0.45 -0.01  0.45 -0.04  0.02 -0.01]
+tgt 150-450 std orig [0.65 0.58 0.77 0.49 0.78 0.48 0.72] new [0.16 0.44 0.14 0.29 0.28 0.18 0.16]
+      mean orig [-0.    0.03  0.    0.03 -0.   -0.   -0.01] new [-0.    0.03  0.    0.02  0.   -0.   -0.01]
+['b2.npy', 'W2.npy']
+
+```

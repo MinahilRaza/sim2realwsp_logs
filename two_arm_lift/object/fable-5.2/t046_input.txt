@@ -1,0 +1,55 @@
+OUTPUT of code run 45 of at most 150:
+```
+OB reproduces aligned_twin(OA,EPI,1): 0.0
+|raw0| 5.742 |raw1| 4.314; cos(raw0, raw1) +0.02; additivity cos(raw0, OB-OBB) +0.93, norm ratio 1.06
+cos with phase direction d_n: raw0 +0.23, raw1 +0.39; cos with early-close +0.30 +0.22
+r0: |d_al| 0.213; fraction of raw difference kept after orthogonalisation: 0.82
+r1: |d_al| 0.312; fraction of raw difference kept after orthogonalisation: 0.74
+--- robot0: phi_al percentiles 5/25/50/75/95
+   misaligned_moving      [0.67 0.84 0.99 1.14 1.37]
+   misaligned_hover       [0.58 0.82 0.97 1.26 1.36]
+   raised4cm              [0.56 0.81 1.03 1.2  1.36]
+   lowered3cm             [0.69 0.89 0.97 1.1  1.37]
+   other_robot_aligned    [0.64 0.82 1.01 1.17 1.38]
+   self_aligned           [-0.64 -0.49 -0.04  0.43  0.8 ]
+   both_aligned           [-0.64 -0.47 -0.05  0.47  0.82]
+   both_aligned_hover     [-0.67 -0.55 -0.24  0.57  0.95]
+   frac 0.25 aligned       [0.45 0.58 0.72 0.9  1.19]
+   frac 0.50 aligned       [0.02 0.24 0.48 0.68 1.05]
+   frac 0.75 aligned       [-0.44 -0.2   0.24  0.54  0.85]
+   frac 1.00 aligned       [-0.64 -0.49 -0.04  0.43  0.8 ]
+   frac 1.25 aligned       [-0.75 -0.62 -0.29  0.35  0.77]
+   train recorded t0-5      [0.66 0.88 1.05 1.21 1.43]
+   train recorded t6-12     [0.64 0.79 0.94 1.1  1.31]
+   train recorded t13-20    [0.25 0.44 0.57 0.69 0.93]
+   train recorded t21-30    [-0.16  0.11  0.24  0.39  0.65]
+   train recorded t31-40    [-0.39 -0.15  0.02  0.18  0.42]
+   train recorded t41-50    [-0.53 -0.22  0.03  0.2   0.48]
+   train recorded t51-90    [-0.47 -0.15  0.01  0.19  0.36]
+   train recorded t91-150   [-0.38 -0.17 -0.07  0.21  0.4 ]
+   train recorded t151-499  [-0.32 -0.19 -0.12  0.2   0.49]
+--- robot1: phi_al percentiles 5/25/50/75/95
+   misaligned_moving      [0.36 0.75 1.06 1.29 1.49]
+   misaligned_hover       [0.35 0.73 1.08 1.26 1.51]
+   raised4cm              [0.4  0.77 1.04 1.25 1.47]
+   lowered3cm             [0.43 0.75 1.05 1.28 1.47]
+   other_robot_aligned    [0.4  0.83 1.07 1.22 1.39]
+   self_aligned           [-0.35 -0.17 -0.01  0.15  0.41]
+   both_aligned           [-0.22  0.    0.21  0.44  0.66]
+   both_aligned_hover     [-0.09  0.06  0.18  0.34  0.47]
+   frac 0.25 aligned       [0.27 0.59 0.84 1.08 1.28]
+   frac 0.50 aligned       [0.13 0.39 0.6  0.82 1.07]
+   frac 0.75 aligned       [-0.09  0.12  0.29  0.48  0.75]
+   frac 1.00 aligned       [-0.35 -0.17 -0.01  0.15  0.41]
+   frac 1.25 aligned       [-0.58 -0.4  -0.24 -0.09  0.12]
+   train recorded t0-5      [0.6  0.93 1.15 1.36 1.55]
+   train recorded t6-12     [0.34 0.64 0.95 1.2  1.39]
+   train recorded t13-20    [0.01 0.35 0.61 0.91 1.23]
+   train recorded t21-30    [-0.46 -0.06  0.19  0.46  0.79]
+   train recorded t31-40    [-0.72 -0.25  0.07  0.31  0.57]
+   train recorded t41-50    [-0.82 -0.33  0.05  0.36  0.72]
+   train recorded t51-90    [-0.84 -0.38  0.09  0.33  0.69]
+   train recorded t91-150   [-0.88 -0.23  0.16  0.3   0.52]
+   train recorded t151-499  [-0.98 -0.32  0.2   0.33  0.51]
+
+```

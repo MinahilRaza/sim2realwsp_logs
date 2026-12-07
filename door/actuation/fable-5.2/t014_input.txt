@@ -1,0 +1,16 @@
+OUTPUT of code run 13 of at most 150:
+```
+train (100 eps)    n= 5515  d(handle)/d(q_j) = [ 2.04  3.92  2.14 -3.74 -2.57 -1.44 -1.77]  R2=0.675  mean dq per 5 steps [ 0.023  0.032 -0.014  0.008  0.001  0.026 -0.   ]  mean d(handle) 0.0705
+target success     n= 1048  d(handle)/d(q_j) = [-0.14  3.96  0.84 -2.75 -0.93 -1.09 -0.96]  R2=0.584  mean dq per 5 steps [ 0.016  0.023 -0.009  0.005  0.001  0.02  -0.   ]  mean d(handle) 0.0448
+target failure     n= 1385  d(handle)/d(q_j) = [ 2.32 -1.16  0.59  3.2  -1.06  0.7  -3.47]  R2=0.826  mean dq per 5 steps [ 0.012  0.017 -0.008  0.003  0.001  0.013 -0.   ]  mean d(handle) 0.0219
+pooled weights [ 1.42  2.66  1.32 -1.23 -1.77 -0.78 -3.3 ]  R2 0.758
+train (100 eps)    handle progress per step: actual 0.0141, predicted by pooled kinematic weights 0.0135; contribution per joint [ 0.007  0.017 -0.004 -0.002 -0.001 -0.004  0.   ]
+target success     handle progress per step: actual 0.0090, predicted by pooled kinematic weights 0.0098; contribution per joint [ 0.005  0.012 -0.002 -0.001 -0.    -0.003  0.   ]
+target failure     handle progress per step: actual 0.0044, predicted by pooled kinematic weights 0.0073; contribution per joint [ 0.004  0.009 -0.002 -0.001 -0.    -0.002  0.   ]
+
+d(handle)/d(q1) and d(handle)/d(q3) and d(handle)/d(q0) over 10-step windows, by handle bin
+train (100 eps)    dq1 2.45 dq3 11.3 dq0 3.33 rate 0.0157 | dq1 2.08 dq3 7.8 dq0 3.03 rate 0.0130 | dq1 2.09 dq3 6.4 dq0 2.85 rate 0.0137 | dq1 2.89 dq3 9.3 dq0 3.36 rate 0.0184
+target success     dq1 2.30 dq3 12.0 dq0 3.30 rate 0.0105 | dq1 1.92 dq3 9.0 dq0 2.75 rate 0.0085 | dq1 1.60 dq3 6.7 dq0 2.13 rate 0.0074 | dq1 1.83 dq3 8.6 dq0 2.35 rate 0.0085
+target failure     dq1 2.06 dq3 9.8 dq0 2.73 rate 0.0099 | dq1 1.45 dq3 7.8 dq0 1.95 rate 0.0067 | dq1 1.06 dq3 5.4 dq0 1.58 rate 0.0053 | dq1 0.21 dq3 9.3 dq0 0.31 rate 0.0003
+
+```

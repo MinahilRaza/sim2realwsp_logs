@@ -1,0 +1,16 @@
+OUTPUT of code run 18 of at most 150:
+```
+robot0: eef - handle (out, lat, up) cm, median over 20 eps
+ s10 TRAIN rec [-5.6 -1.5  6.2]  TG rec [-6.8 -1.4  3.3] | orig [-6.6 -1.4  3.5] | ideal z+out [-6.3 -1.6  3.3] | ideal z only [-6.5 -1.2  3.5] | ideal out only [-6.3 -1.7  3.4]
+ s15 TRAIN rec [-4.3 -2.5  4.9]  TG rec [-5.1 -1.9  2. ] | orig [-5.6 -0.8  2.4] | ideal z+out [-5.2 -1.2  2.1] | ideal z only [-5.7 -1.2  2.4] | ideal out only [-5.2 -1.   2.1]
+ s20 TRAIN rec [-2.8 -2.5  3.5]  TG rec [-4.4 -1.7  1.9] | orig [-3.9 -1.1  1.2] | ideal z+out [-2.9 -1.7  0.5] | ideal z only [-3.3 -1.5  0.8] | ideal out only [-3.4 -1.1  0.8]
+ s25 TRAIN rec [-1.5 -2.9  2. ]  TG rec [-4.2 -1.5  1.9] | orig [-1.7 -1.3 -0.5] | ideal z+out [-0.3 -2.4 -1.4] | ideal z only [-0.8 -2.1 -1. ] | ideal out only [-1.2 -1.8 -1. ]
+ s30 TRAIN rec [-1.  -3.1  1.4]  TG rec [-4.2 -1.   1.9] | orig [-0.2 -1.5 -2.1] | ideal z+out [ 0.9 -3.1 -2.5] | ideal z only [ 0.7 -2.9 -2.5] | ideal out only [-0.1 -1.7 -2.2]
+robot1: eef - handle (out, lat, up) cm, median over 20 eps
+ s10 TRAIN rec [-5.1 -3.1  5.9]  TG rec [-6.1 -2.7  3.2] | orig [-5.6 -3.2  3.1] | ideal z+out [-5.4 -2.7  3.6] | ideal z only [-5.6 -2.9  3.7] | ideal out only [-5.6 -2.6  3.1]
+ s15 TRAIN rec [-4.7 -4.2  5. ]  TG rec [-5.3 -3.4  2.1] | orig [-5.  -3.6  2.1] | ideal z+out [-4.7 -2.7  2.4] | ideal z only [-4.9 -3.1  2.5] | ideal out only [-4.7 -3.2  2.1]
+ s20 TRAIN rec [-3.2 -4.9  3.5]  TG rec [-4.7 -4.3  1.9] | orig [-4.4 -3.7  0.7] | ideal z+out [-4.  -3.   0.8] | ideal z only [-4.6 -3.3  1. ] | ideal out only [-4.  -3.3  0.5]
+ s25 TRAIN rec [-1.5 -5.   1.6]  TG rec [-3.8 -4.5  1.7] | orig [-2.7 -4.  -1.3] | ideal z+out [-2.3 -3.3 -1.1] | ideal z only [-2.9 -3.8 -0.9] | ideal out only [-2.  -3.6 -1.3]
+ s30 TRAIN rec [-0.6 -5.   0.2]  TG rec [-3.7 -4.2  1.4] | orig [-0.5 -4.1 -3. ] | ideal z+out [-0.1 -3.4 -2.4] | ideal z only [-0.8 -3.9 -2.3] | ideal out only [ 0.2 -4.  -3. ]
+
+```

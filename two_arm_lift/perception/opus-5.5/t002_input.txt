@@ -1,0 +1,38 @@
+OUTPUT of code run 1 of at most 150:
+```
+['env', 'seed', 'success', 'episode_return', 'obs', 'actions', 'rewards', 'is_success', 'obs_fields', 'phases', 'phase_names', 'phase_first_step']
+{'env': (), 'seed': (100,), 'success': (100,), 'episode_return': (100,), 'obs': (100, 500, 119), 'actions': (100, 500, 16), 'rewards': (100, 500), 'is_success': (100, 500), 'obs_fields': (26,), 'phases': (100, 500, 6), 'phase_names': (6,), 'phase_first_step': (100, 6)}
+{'env': (), 'seed': (20,), 'success': (20,), 'episode_return': (20,), 'obs': (20, 500, 119), 'actions': (20, 500, 16), 'rewards': (20, 500), 'is_success': (20, 500), 'obs_fields': (26,), 'phases': (20, 500, 6), 'phase_names': (6,), 'phase_first_step': (20, 6)}
+['reach0' 'reach1' 'grasp0' 'grasp1' 'lift' 'success']
+                 file  episode  seed    label  ... grasp0 grasp1 lift success
+0  train_rollouts.npz        0     0  success  ...     47     36   60     117
+1  train_rollouts.npz        1     1  success  ...     70     37   81     136
+2  train_rollouts.npz        2     2  success  ...     34     42   50      91
+
+[3 rows x 11 columns]
+                    file  episode  seed    label  episode_return reach0 reach1 grasp0 grasp1 lift success
+100  target_rollouts.npz        0     0  success          424.16     19     no     48     30   61     127
+101  target_rollouts.npz        1     1  success          417.86     31     no     52     36   76     134
+102  target_rollouts.npz        2     2  success          442.32     no     38     34     38   45      83
+103  target_rollouts.npz        3     3  success          449.19     19     24     43     43   51      72
+104  target_rollouts.npz        4     4  success          417.73     44     no     63     47   77     125
+105  target_rollouts.npz        5     5  failure           76.61     24     21     no     40   no      no
+106  target_rollouts.npz        6     6  success          425.34     20     no     52     41   66     127
+107  target_rollouts.npz        7     7  failure           60.01     15     22     no     46  280      no
+108  target_rollouts.npz        8     8  success          438.35     13     23     33     46   47      83
+109  target_rollouts.npz        9     9  success          449.90     19     22     43     36   46      66
+110  target_rollouts.npz       10    10  success          441.43     21     25     40     43   49      71
+111  target_rollouts.npz       11    11  failure           93.06     19     72     no     34   48      83
+112  target_rollouts.npz       12    12  failure          113.51     26     no     57     45   69      no
+113  target_rollouts.npz       13    13  success          438.18     22     28     45     77   52      75
+114  target_rollouts.npz       14    28  failure          113.89     25    355     80    382  407      no
+115  target_rollouts.npz       15    30  failure          294.28     27    449     55     42   67     122
+116  target_rollouts.npz       16    33  failure           90.11     14     19    146     no  225      no
+117  target_rollouts.npz       17    36  failure          173.65     36     38     32     39   47      89
+118  target_rollouts.npz       18    37  failure          132.15     19     17     no     42   no      no
+119  target_rollouts.npz       19    43  failure          124.33     24     27     no     41   no      no
+max |pred-rec| target 2.9802099676956573e-08
+max |pred-rec| train 2.9795927281028867e-08
+dict_keys(['obs_mean', 'obs_var', 'epsilon', 'clip_obs'])
+
+```

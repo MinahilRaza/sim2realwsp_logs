@@ -1,0 +1,9 @@
+OUTPUT of code run 17 of at most 150:
+```
+train on table n 9087 sigma_z pct 1,10,50,90,99 (mm) [-70.01 -10.56 -10.   -10.   -10.  ]  sigma_sep (mm) [-0. -0.  0.  0.  0.]
+train lifted n 40913 sigma_z pct 1,10,50,90,99 (mm) [-19.85 -12.17 -10.58 -10.06 -10.  ]  sigma_sep (mm) [-0. -0.  0.  0.  0.]
+target on table n 5504 sigma_z pct 1,10,50,90,99 (mm) [1.59 3.34 4.   4.   4.  ]  sigma_sep (mm) [14. 14. 14. 14. 14.]
+target lifted n 4496 sigma_z pct 1,10,50,90,99 (mm) [1.18 2.05 3.44 3.86 3.98]  sigma_sep (mm) [14. 14. 14. 14. 14.]
+train tilt when lifted pct [ 7.9 15.5 33.3]  target [ 7.  13.2 15.9]
+
+```

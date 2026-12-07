@@ -1,0 +1,19 @@
+OUTPUT of code run 39 of at most 150:
+```
+max |(out2-out)[:,1] + 2*g| 3.1086244689504383e-15
+gate alpha=1.5               TARGET: cross t med 17.0, inward med  43.1 (90%  75.5), frac inward>30 0.57, |along| med 31.6, no-cross 0.10, align t med 50.0, frac aligned<45 0.28
+                             TRAIN : cross t med 24.0, inward med  14.6 (90%  56.9), frac inward>30 0.24, |along| med 50.9, no-cross 0.14, align t med 50.0, frac aligned<45 0.16
+gate alpha=2.0               TARGET: cross t med 19.5, inward med  43.8 (90%  81.2), frac inward>30 0.57, |along| med 39.3, no-cross 0.28, align t med 50.0, frac aligned<45 0.23
+                             TRAIN : cross t med 50.0, inward med  22.5 (90%  65.0), frac inward>30 0.18, |along| med 53.3, no-cross 0.60, align t med 50.0, frac aligned<45 0.16
+gate alpha=2.5               TARGET: cross t med 50.0, inward med  49.6 (90%  77.7), frac inward>30 0.28, |along| med 50.3, no-cross 0.60, align t med 50.0, frac aligned<45 0.20
+                             TRAIN : cross t med 50.0, inward med  26.0 (90%  55.4), frac inward>30 0.02, |along| med 58.2, no-cross 0.92, align t med 50.0, frac aligned<45 0.08
+<cell-30>:30: RuntimeWarning: All-NaN slice encountered
+  return f'cross t med {np.nanmedian(res[:,0]):4.1f}, inward med {np.nanmedian(res[:,1]):5.1f} (90% {np.nanpercentile(res[:,1],90):5.1f}), frac inward>30 {np.nanmean(res[:,1]>30):.2f}, |along| med {np.nanmedian(res[:,2]):4.1f}, no-cross {nc:.2f}, align t med {np.median(res[:,3]):4.1f}, frac aligned<45 {np.mean(res[:,3]<45):.2f}'
+/opt/python/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+gate alpha=3.0               TARGET: cross t med 50.0, inward med  44.6 (90%  44.6), frac inward>30 0.03, |along| med 49.7, no-cross 0.97, align t med 50.0, frac aligned<45 0.07
+                             TRAIN : cross t med 50.0, inward med   nan (90%   nan), frac inward>30 0.00, |along| med  nan, no-cross 1.00, align t med 50.0, frac aligned<45 0.00
+alpha 2.0: mean |Δ shoulder action| in hold: train 0.102, target successes 0.109
+alpha 3.0: mean |Δ shoulder action| in hold: train 0.147, target successes 0.159
+
+```

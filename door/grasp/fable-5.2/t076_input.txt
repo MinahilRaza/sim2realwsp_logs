@@ -1,0 +1,18 @@
+OUTPUT of code run 75 of at most 150:
+```
+edited: ['W0', 'W1', 'W2', 'b0', 'b1', 'b2']
+W0 saved vs built max diff 0.00e+00 | changed entries vs original: 636
+b0 saved vs built max diff 0.00e+00 | changed entries vs original: 256
+W1 saved vs built max diff 0.00e+00 | changed entries vs original: 766
+b1 saved vs built max diff 0.00e+00 | changed entries vs original: 256
+W2 saved vs built max diff 0.00e+00 | changed entries vs original: 8
+b2 saved vs built max diff 0.00e+00 | changed entries vs original: 8
+  saved weights, tg5 (persist)   cmd [ 32. -12.   2.] a7 -1.97
+  saved weights, tg14 (persist)  cmd [11.  2. 13.] a7 -1.93
+  saved weights, tg6 (brief)     cmd [30. -5.  2.] a7 -1.95
+  saved weights, tg9 (pinned)    cmd [  2. -28.  -1.] a7 -0.23
+  saved weights, target hold pull x1e3: 112.7 (orig 87.7) ; train hold: 107.9 (orig 98.6)
+['W0.npy', 'W1.npy', 'W2.npy', 'b0.npy', 'b1.npy', 'b2.npy']
+notes updated
+
+```

@@ -1,0 +1,26 @@
+OUTPUT of code run 46 of at most 150:
+```
+
+######## window handle in (0.3, 0.85)  -- failing target episodes (mean over the 7)
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-46>", line 10, in <module>
+    d_ = show_dec(e, lo, hi)
+  File "<cell-46>", line 2, in show_dec
+    c_rec, c_new_o, loads, cmd_rec, cmd_o, rr, that = decompose(D, e, Wd=W_orig, PL=PL, delay=delay, lo=lo, hi=hi)
+                                                      ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell-33>", line 12, in decompose
+    r = that @ geo_jac(o[t, 14:21])
+               ~~~~~~~^^^^^^^^^^^^^
+  File "<cell-29>", line 7, in geo_jac
+    J[:, j] = (p(q + d) - p(q - d)) / (2 * eps)
+               ~^^^^^^^
+  File "<cell-29>", line 4, in p
+    T = fk_flange(qq); return base + T[:3, 3] + T[:3, :3] @ tool
+                              ~~~~~^~~~~~~~~~
+ValueError: operands could not be broadcast together with shapes (140,8) (3,) 
+
+```

@@ -1,0 +1,49 @@
+OUTPUT of code run 6 of at most 150:
+```
+train success n 86
+   cols: t_close, eef_z, milk_z, eef_z-milk_z, rel_z | +8 steps: eef_z, eef-milk z, rel_z, q0, q1 | min eef z next 40
+   mean [61.453  0.956  0.881  0.076  0.066  0.942  0.059  0.054  0.025 -0.026  0.93 ]
+   std  [17.324  0.021  0.     0.021  0.018  0.015  0.015  0.014  0.005  0.005  0.012]
+   min  [20.     0.906  0.879  0.024  0.028  0.884 -0.002  0.006  0.014 -0.038  0.879]
+   max  [99.     1.003  0.882  0.122  0.111  0.978  0.097  0.093  0.038 -0.014  0.967]
+train failure n 14
+   cols: t_close, eef_z, milk_z, eef_z-milk_z, rel_z | +8 steps: eef_z, eef-milk z, rel_z, q0, q1 | min eef z next 40
+   mean [87.429  0.953  0.881  0.073  0.065  0.932  0.052  0.05   0.021 -0.023  0.908]
+   std  [19.434  0.018  0.     0.018  0.013  0.011  0.011  0.008  0.003  0.004  0.031]
+   min  [51.     0.916  0.879  0.034  0.033  0.91   0.029  0.029  0.015 -0.032  0.851]
+   max  [114.      0.981   0.882   0.1     0.08    0.949   0.068   0.06    0.03   -0.015   0.942]
+target success n 10
+   cols: t_close, eef_z, milk_z, eef_z-milk_z, rel_z | +8 steps: eef_z, eef-milk z, rel_z, q0, q1 | min eef z next 40
+   mean [67.5    0.946  0.862  0.083  0.071  0.926  0.061  0.054  0.027 -0.028  0.891]
+   std  [12.42   0.034  0.     0.034  0.027  0.024  0.026  0.021  0.005  0.004  0.003]
+   min  [53.     0.894  0.862  0.032  0.03   0.899  0.028  0.028  0.018 -0.038  0.887]
+   max  [99.     0.992  0.863  0.13   0.113  0.965  0.103  0.091  0.038 -0.023  0.897]
+target failure n 10
+   cols: t_close, eef_z, milk_z, eef_z-milk_z, rel_z | +8 steps: eef_z, eef-milk z, rel_z, q0, q1 | min eef z next 40
+   mean [84.9    0.96   0.862  0.097  0.084  0.93   0.068  0.064  0.023 -0.024  0.904]
+   std  [16.652  0.017  0.     0.017  0.013  0.013  0.013  0.012  0.005  0.003  0.016]
+   min  [47.     0.929  0.862  0.066  0.065  0.912  0.05   0.047  0.015 -0.032  0.858]
+   max  [110.      0.982   0.862   0.119   0.108   0.955   0.093   0.087   0.032  -0.022   0.916]
+target per-episode:
+seed  0 succ 1 | target t  71 eefz 0.951 relz 0.074 +8: eefz 0.916 relz 0.051 q 0.022 -0.023 tilt   0.1 | train t  72 eefz 0.949 relz 0.057 +8: eefz 0.941 relz 0.051 q 0.015 -0.023 tilt   2.7 succ 1
+seed  1 succ 0 | target t  94 eefz 0.946 relz 0.065 +8: eefz 0.916 relz 0.047 q 0.020 -0.022 tilt   0.3 | train t  95 eefz 0.946 relz 0.051 +8: eefz 0.924 relz 0.037 q 0.024 -0.026 tilt  10.6 succ 1
+seed  2 succ 1 | target t  61 eefz 0.895 relz 0.030 +8: eefz 0.911 relz 0.033 q 0.023 -0.025 tilt   0.6 | train t  49 eefz 0.934 relz 0.048 +8: eefz 0.945 relz 0.053 q 0.024 -0.020 tilt   3.7 succ 1
+seed  3 succ 1 | target t  99 eefz 0.925 relz 0.050 +8: eefz 0.899 relz 0.032 q 0.018 -0.024 tilt   0.0 | train t  98 eefz 0.929 relz 0.040 +8: eefz 0.927 relz 0.037 q 0.016 -0.028 tilt   6.3 succ 1
+seed  4 succ 0 | target t  92 eefz 0.954 relz 0.074 +8: eefz 0.923 relz 0.055 q 0.022 -0.022 tilt   0.1 | train t  94 eefz 0.953 relz 0.058 +8: eefz 0.944 relz 0.049 q 0.019 -0.029 tilt   1.2 succ 1
+seed  5 succ 0 | target t  74 eefz 0.972 relz 0.093 +8: eefz 0.934 relz 0.071 q 0.022 -0.022 tilt   0.0 | train t  76 eefz 0.970 relz 0.074 +8: eefz 0.933 relz 0.052 q 0.021 -0.021 tilt   4.3 succ 0
+seed  6 succ 1 | target t  57 eefz 0.992 relz 0.113 +8: eefz 0.965 relz 0.091 q 0.032 -0.031 tilt   0.1 | train t  57 eefz 0.992 relz 0.097 +8: eefz 0.968 relz 0.076 q 0.032 -0.031 tilt   0.0 succ 1
+seed  7 succ 1 | target t  65 eefz 0.952 relz 0.075 +8: eefz 0.924 relz 0.054 q 0.029 -0.029 tilt   0.0 | train t  65 eefz 0.952 relz 0.060 +8: eefz 0.925 relz 0.038 q 0.029 -0.029 tilt   1.1 succ 1
+seed  8 succ 1 | target t  69 eefz 0.894 relz 0.030 +8: eefz 0.900 relz 0.028 q 0.025 -0.030 tilt   1.8 | train t  54 eefz 0.939 relz 0.053 +8: eefz 0.932 relz 0.048 q 0.030 -0.026 tilt   2.0 succ 1
+seed  9 succ 1 | target t  60 eefz 0.961 relz 0.086 +8: eefz 0.930 relz 0.063 q 0.030 -0.029 tilt   0.0 | train t  56 eefz 0.974 relz 0.081 +8: eefz 0.945 relz 0.058 q 0.030 -0.029 tilt   0.0 succ 1
+seed 10 succ 1 | target t  63 eefz 0.922 relz 0.057 +8: eefz 0.900 relz 0.037 q 0.028 -0.029 tilt   3.0 | train t  61 eefz 0.930 relz 0.046 +8: eefz 0.949 relz 0.051 q 0.030 -0.026 tilt   1.6 succ 1
+seed 11 succ 1 | target t  77 eefz 0.987 relz 0.099 +8: eefz 0.964 relz 0.079 q 0.038 -0.038 tilt   0.0 | train t  78 eefz 0.987 relz 0.083 +8: eefz 0.965 relz 0.063 q 0.038 -0.038 tilt   0.0 succ 1
+seed 12 succ 1 | target t  53 eefz 0.977 relz 0.095 +8: eefz 0.946 relz 0.073 q 0.025 -0.025 tilt   0.0 | train t  53 eefz 0.978 relz 0.079 +8: eefz 0.946 relz 0.056 q 0.025 -0.025 tilt   0.1 succ 1
+seed 15 succ 0 | target t  47 eefz 0.982 relz 0.108 +8: eefz 0.955 relz 0.087 q 0.032 -0.032 tilt   0.0 | train t  47 eefz 0.981 relz 0.091 +8: eefz 0.954 relz 0.069 q 0.026 -0.025 tilt   0.0 succ 1
+seed 24 succ 0 | target t  88 eefz 0.966 relz 0.087 +8: eefz 0.933 relz 0.065 q 0.022 -0.022 tilt   0.0 | train t  89 eefz 0.965 relz 0.071 +8: eefz 0.934 relz 0.051 q 0.020 -0.022 tilt   3.5 succ 0
+seed 25 succ 0 | target t  70 eefz 0.981 relz 0.097 +8: eefz 0.944 relz 0.075 q 0.028 -0.028 tilt   0.1 | train t  70 eefz 0.982 relz 0.082 +8: eefz 0.951 relz 0.060 q 0.032 -0.032 tilt   0.0 succ 1
+seed 35 succ 0 | target t  92 eefz 0.938 relz 0.070 +8: eefz 0.914 relz 0.051 q 0.015 -0.022 tilt   2.8 | train t  94 eefz 0.937 relz 0.053 +8: eefz 0.914 relz 0.035 q 0.022 -0.025 tilt   5.4 succ 1
+seed 37 succ 0 | target t  84 eefz 0.963 relz 0.080 +8: eefz 0.933 relz 0.060 q 0.028 -0.027 tilt   0.0 | train t  85 eefz 0.964 relz 0.065 +8: eefz 0.941 relz 0.047 q 0.024 -0.028 tilt   5.0 succ 1
+seed 39 succ 0 | target t 110 eefz 0.929 relz 0.073 +8: eefz 0.912 relz 0.056 q 0.020 -0.022 tilt   1.5 | train t 110 eefz 0.929 relz 0.062 +8: eefz 0.911 relz 0.047 q 0.020 -0.020 tilt   2.8 succ 0
+seed 40 succ 0 | target t  98 eefz 0.966 relz 0.095 +8: eefz 0.937 relz 0.073 q 0.022 -0.022 tilt   0.0 | train t 100 eefz 0.966 relz 0.079 +8: eefz 0.938 relz 0.059 q 0.018 -0.018 tilt   3.4 succ 0
+
+```

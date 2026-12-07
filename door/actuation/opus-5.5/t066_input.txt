@@ -1,0 +1,35 @@
+OUTPUT of code run 60 of at most 150:
+```
+joint-input lead |norm-space| 3.05  q part (raw rad): [ 0.17  0.18 -0.12  0.    0.01  0.17 -0.01]
+train reach: projJ mean -3.39 sd 1.25
+train turn : projJ mean -0.74 sd 1.83
+train pull : projJ mean +4.32 sd 1.41
+projJ just before contact: sd across eps 0.28
+reach resid mean -0.29 sd 1.46
+turn  resid mean +0.41 sd 1.22
+pull  resid mean -0.04 sd 1.28
+coef [-2.95  2.92  7.58]
+tg succ: turn residual (joint lead) mean +1.23  per ep [1.63 0.47 1.12 1.61 1.95 1.15 1.03 0.69 1.49 0.99 1.38]
+tg fail: turn residual (joint lead) mean +2.50  per ep [2.67 2.61 2.4  2.2  2.67 2.   2.92 2.55]
+== R1.0: a1 onset 0.92; stall a [ 0.53  0.55  1.    1.   -1.    0.76 -0.58  0.01]
+   train reach  mean|da| [0.   0.01 0.01 0.01 0.03 0.   0.01 0.01]
+   train turn   mean|da| [0.01 0.   0.02 0.01 0.03 0.   0.01 0.01]
+   train pull   mean|da| [0.02 0.05 0.02 0.01 0.04 0.02 0.03 0.03]
+   tg succ all  mean|da| [0.01 0.03 0.01 0.01 0.04 0.01 0.02 0.02]
+== RJ1.0: a1 onset 0.82; stall a [ 1.    0.04  0.97  1.   -0.11  1.    0.13  0.62]
+   train reach  mean|da| [0.04 0.01 0.02 0.03 0.04 0.08 0.06 0.05]
+   train turn   mean|da| [0.02 0.   0.09 0.02 0.04 0.03 0.03 0.04]
+   train pull   mean|da| [0.05 0.03 0.1  0.05 0.06 0.01 0.03 0.1 ]
+   tg succ all  mean|da| [0.04 0.02 0.1  0.02 0.07 0.04 0.05 0.09]
+== RQ1+RJ.5: a1 onset 0.97; stall a [ 0.88  0.68  1.    1.   -1.    0.99 -0.39  0.42]
+   train reach  mean|da| [0.02 0.02 0.01 0.03 0.02 0.04 0.03 0.03]
+   train turn   mean|da| [0.01 0.   0.06 0.02 0.02 0.02 0.01 0.02]
+   train pull   mean|da| [0.04 0.07 0.07 0.01 0.02 0.02 0.02 0.08]
+   tg succ all  mean|da| [0.03 0.04 0.06 0.01 0.02 0.03 0.01 0.06]
+== RQ1+RJ1: a1 onset 0.99; stall a [ 1.    0.78  0.56  1.   -0.83  1.   -0.26  0.78]
+   train reach  mean|da| [0.03 0.02 0.03 0.04 0.03 0.08 0.05 0.06]
+   train turn   mean|da| [0.02 0.   0.11 0.03 0.03 0.03 0.02 0.04]
+   train pull   mean|da| [0.07 0.08 0.13 0.04 0.03 0.03 0.01 0.13]
+   tg succ all  mean|da| [0.05 0.05 0.12 0.03 0.04 0.05 0.03 0.1 ]
+
+```

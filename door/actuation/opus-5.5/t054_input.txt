@@ -1,0 +1,14 @@
+OUTPUT of code run 48 of at most 150:
+```
+NORM keys ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+raw vs policy_act check 0.0
+reach kinematic fit R2 [0.95 0.99 1.   0.86 1.   1.   0.89 0.99 1.   0.98 0.99]
+turn kinematic fit R2 [0.99 0.95 0.82 0.55 0.8  0.89 0.89 0.6  0.93 0.98 0.86]
+<cell-48>:56: RuntimeWarning: divide by zero encountered in divide
+  per = np.where(np.abs(np.angle(lam))>1e-6, 2*np.pi/np.abs(np.angle(lam)), np.inf)
+turn  tr: n=296 fast|lam| med 0.774 p90 0.969  period med 2.7  max|lam| med 1.000
+turn  tg: n=152 fast|lam| med 0.902 p90 0.977  period med 9.3  max|lam| med 1.000
+reach tr: n=294 fast|lam| med 0.748 p90 0.895  period med 2.0  max|lam| med 1.000
+reach tg: n=152 fast|lam| med 0.874 p90 0.929  period med 8.7  max|lam| med 1.000
+
+```

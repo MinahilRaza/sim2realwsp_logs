@@ -1,0 +1,7 @@
+OUTPUT of code run 21 of at most 150:
+```
+x columns [0, 7, 10, 13, 16] ['pot_pos', 'handle0_xpos', 'handle1_xpos', 'gripper0_to_handle0', 'gripper1_to_handle1']
+max |x_norm| in these columns train [5.52 2.12 2.02 6.37 8.7 ]  target [6.75 3.36 1.8  6.09 6.63]
+shift in normalised units for 9.8 mm: [0.243 0.091 0.083 0.353 0.355]
+
+```

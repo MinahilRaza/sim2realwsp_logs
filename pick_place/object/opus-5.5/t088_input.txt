@@ -1,0 +1,91 @@
+OUTPUT of code run 87 of at most 150:
+```
+==== surrogate_hd
+def surrogate_hd(Wc, tf, geom):
+    if geom=='target': res=surrogate2(Wc,Oo,Oa,5,190,TOP_TG,dz_milk=-0.0185,tf=tf)
+    else: res=surrogate2(Wc,Oo,Oa,5,190,TOP_TR,tf=tf)
+    d=np.where(np.isnan(res[:,1]),-1,res[:,1])
+    return f"good {(d>=0.015).mean():.2f} above {(d<0).mean():.2f} | hd med {np.nanmedian(res[:,2])*1000:.1f}mm p90 {np.nanpercentile(res[:,2],90)*1000:.1f}mm | depth med {np.nanmedian(res[:,1])*100:.1f}cm | step {np.nanmedian(res[:,0]):.0f}"
+
+==== tf
+def remap_zonly(obs):
+    o=remap_norel(obs).reshape(-1,64); o[:,2]+=(DZM-DZH)*EZG[2]; return o.reshape(obs.shape)
+
+==== remap_meandir
+def remap_meandir(obs, dzh=DZH, dzm=DZM):
+    o=remap_h(obs,dzh,dzm=dzm,parts=('j',))  # joints only
+    o=o.reshape(-1,64).copy(); o[:,51]+=dzh; o[:,9]+=dzm; o[:,0:3]+=(dzm-dzh)*EZG
+    return o.reshape(obs.shape)
+
+==== remap_zonly
+def remap_zonly(obs):
+    o=remap_norel(obs).reshape(-1,64); o[:,2]+=(DZM-DZH)*EZG[2]; return o.reshape(obs.shape)
+
+==== build_F2
+def build_F2(W, dq=DQ, dzh=DZH, dzm=DZM):
+    Wn={k:v.copy() for k,v in W.items()}
+    W0=W['W0']; b0=W['b0'].copy(); W0n=W0.copy()
+    for j in range(7):
+        k=14+j; c=21+j; s=28+j; d=dq[j]
+        b0+=W0[:,k]*d/sd[k]
+        cd,sn=np.cos(d),np.sin(d)
+        W0n[:,c]=W0[:,c]*cd + W0[:,s]*sn*sd[c]/sd[s]
+        W0n[:,s]=-W0[:,c]*sn*sd[s]/sd[c] + W0[:,s]*cd
+        b0+=W0[:,c]*(cd*mu[c]-sn*mu[s]-mu[c])/sd[c] + W0[:,s]*(cd*mu[s]+sn*mu[c]-mu[s])/sd[s]
+    b0+=W0[:,51]*dzh/sd[51]+W0[:,9]*dzm/sd[9]
+    drel=(dzm-dzh)*EZG
+    for k in range(3): b0+=W0[:,k]*drel[k]/sd[k]
+    Wn['W0']=W0n; Wn['b0']=b0; return Wn
+
+==== tfF2
+tfF2=lambda o:remap_h(o,DZH,dzm=DZM)
+
+==== surr_grid
+def surr_grid(Wc, tf=None, halves=(0.05,0.056,0.062,0.07,0.081)):
+    out=[]
+    for hh in halves:
+        res=surrogate2(Wc,Oo,Oa,5,190,0.80+2*hh,dz_milk=(0.80+hh)-0.8809,tf=tf)
+        d=np.where(np.isnan(res[:,1]),-1,res[:,1])
+        out.append(f"{(d>=0.015).mean():.2f}/{(d<0).mean():.2f}/{np.mean(np.isnan(res[:,1])):.2f}/{np.nanmedian(res[:,0]):.0f}")
+    return out
+
+==== release_analysis2
+def release_analysis2(D, tf=None, shift=0.0, label=''):
+    O=D['obs']; out=[]
+    for i in range(O.shape[0]):
+        lift=D['phase_first_step'][i,2]
+        if lift<0: continue
+        o=O[i,lift:]; oi=tf(o) if tf is not None else o
+        pre=policy_forward(Worig,oi)[5][:,7]+shift; pre0=policy_forward(Worig,o)[5][:,7]
+        def rel(sg):
+            y=0.0
+            for k,v in enumerate(np.sign(sg)):
+                y=np.clip(y-FK_K*v,0,0.04)
+                if y>0.0245: return k
+            return len(sg)-1
+        r0=rel(pre0); r1=rel(pre)
+        def over(k):
+            m=o[k,7:10]; return (m[0]>-0.095)&(m[0]<0.10)&(m[1]>0.035)&(m[1]<0.28)
+        out.append([r1-r0, over(r0), over(r1)])
+    out=np.array(out,float)
+    print(f'{label:26s} n {len(out)} release shift median {np.median(out[:,0]):+.0f} p10 {np.percentile(out[:,0],10):+.0f} p90 {np.percentile(out[:,0],90):+.0f} | >5 early {(out[:,0]<-5).mean():.2f} | over compartment orig {out[:,1].mean():.2f} new {out[:,2].mean():.2f}')
+
+==== release_clearance
+def release_clearance(D, half):
+    O=D['obs']; P=D['phases']; rows=[]
+    for i in range(O.shape[0]):
+        if not D['success'][i]: continue
+        g=P[i,:,1]; pl=D['phase_first_step'][i,4]
+        if pl<0: continue
+        # last grasped step at or before place onset
+        gs=np.where(g[:pl+1])[0]
+        if len(gs)==0: continue
+        tr_=gs[-1]; o=O[i,min(tr_+1,499)]
+        # crossing clearance: min bottom while grasped and carton y in [-0.03,0.05]
+        oo=O[i,1:]; gg=g[:-1]; m=gg&(oo[:,8]>-0.03)&(oo[:,8]<0.05)
+        cross=(oo[m,9]-half-0.80).min() if m.any() else np.nan
+        rows.append([o[9]-half-0.80, o[51]-o[9], cross])
+    return np.array(rows)
+
+
+```

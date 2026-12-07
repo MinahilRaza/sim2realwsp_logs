@@ -1,0 +1,7 @@
+HYPOTHESIS: the target's handle-position observation carries a fixed world-frame +1.0 cm x bias plus ~3 mm i.i.d. noise; the bias shifts the finger-opening point from 2.9 cm to 1.9 cm beyond the lever tip (and earlier along the diagonal approach), so in episodes where the clearance drops below ≈1.7 cm the door-side finger hits the lever tip and the arm jams.
+
+The clearance statistic confirms the mechanism quantitatively: in training the eef opens its fingers at dx = −0.0294 ± 0.0034 m from the true tip (dy = 0.027 in front), and the two training failures with grasp problems had the smallest clearances (−0.0206, −0.0178); in the target dx = −0.0188 ± 0.0061 (shifted by the 1 cm bias, widened by the noise) and every failed or badly delayed episode (0, 5, 7, 8, 9, 11, 16, 19) has dx ≥ −0.016 while all prompt successes have dx ≤ −0.0175. Correcting the bias should move the target mean back to −0.029; with the noise-widened std of 0.006 the residual probability of clearance < 1.7 cm is ≈2–3 %. I will now look at the training distribution of dx vs outcome in detail (sorted) to see whether larger clearances are ever harmful, which decides whether a slightly larger margin than the measured bias is justified; and I will quantify, via forward passes on target observations, how the edited policy's actions differ from the recorded ones around the opening decision.
+
+```python
+print(st_tr.sort_values('dx')[['ep','t_fingers_open','dx','dy','dz','succ']].to_string())
+```

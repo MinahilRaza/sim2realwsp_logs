@@ -1,0 +1,11 @@
+OUTPUT of code run 113 of at most 150:
+```
+FINAL target: landed 8/8, early-open runs 0, close shift mean +1.8 (#delayed 3) | closing z7<0 steps 9 (orig 4)
+FINAL train : landed 72/75, early-open runs 1, close shift mean +1.1 (#delayed 43)
+ly rescale (S8/S12) removes toggling but loses most arm effect; per-unit attribution diffuse -> rejected.
+  ALTERNATIVE close lead (uniform +delta on z7): delta 0.5 -> 8/20 onsets >25 steps early (up to 27 cm from carton) -> rejected; no clean single-unit close gate (run 102).
+  Velocity-loop pre-closing hypothesis refuted (run 100). Gap-based switch rejected (contact gap 3.1-6.3 cm depends on grip orientation).
+- FINAL: E1 k=2.3 (measured closing-rate ratio 0.55/0.24) + R235 c=1.25. Target landed 8/8; train landed 72/75. Post-release change moves hand away from carton (target -1.64 cm/step).
+
+
+```

@@ -1,0 +1,32 @@
+OUTPUT of code run 4 of at most 150:
+```
+tr std of step diffs of handle-door offset (first 30 steps): [0.     0.     0.0001]
+tr handle_to_eef consistency max 0.0 door_to_eef 0.0
+tg std of step diffs of handle-door offset (first 30 steps): [0.0033 0.0033 0.0033]
+tg handle_to_eef consistency max 0.0 door_to_eef 0.0
+target ep0 offset first 10 steps:
+ [[ 0.0688  0.0949 -0.0231]
+ [ 0.0688  0.0937 -0.0239]
+ [ 0.0724  0.0981 -0.0271]
+ [ 0.0647  0.0934 -0.0249]
+ [ 0.0615  0.0946 -0.0287]
+ [ 0.0663  0.0937 -0.0259]
+ [ 0.0697  0.0984 -0.0253]
+ [ 0.0726  0.0933 -0.0239]
+ [ 0.0712  0.0956 -0.0272]
+ [ 0.0657  0.0939 -0.0243]]
+train ep0 offset first 10 steps:
+ [[ 0.0585  0.0953 -0.025 ]
+ [ 0.0585  0.0953 -0.025 ]
+ [ 0.0585  0.0953 -0.025 ]
+ [ 0.0585  0.0953 -0.025 ]
+ [ 0.0585  0.0953 -0.025 ]
+ [ 0.0585  0.0953 -0.025 ]
+ [ 0.0585  0.0953 -0.025 ]
+ [ 0.0585  0.0953 -0.025 ]
+ [ 0.0585  0.0953 -0.0249]
+ [ 0.0585  0.0953 -0.0249]]
+tr door_pos step diff mean 7e-06 handle_qpos first steps [ 0.     -0.     -0.0001 -0.0001 -0.0002] hinge [0. 0. 0. 0. 0.]
+tg door_pos step diff mean 3e-06 handle_qpos first steps [ 0.     -0.     -0.0001 -0.0001 -0.0002] hinge [0. 0. 0. 0. 0.]
+
+```

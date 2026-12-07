@@ -1,0 +1,18 @@
+OUTPUT of code run 3 of at most 150:
+```
+milk_to_eef_pos 0.0
+milk_to_eef_quat 0.0
+milk_pos 0.0255
+milk_quat 0.0
+joint_pos 0.0
+joint_pos_cos 0.0
+joint_pos_sin 0.0
+joint_vel 0.0
+joint_acc 0.0
+eef_pos 0.0
+eef_quat 0.0
+eef_quat_site 0.0
+gripper_qpos 0.0
+gripper_qvel 0.0
+
+```

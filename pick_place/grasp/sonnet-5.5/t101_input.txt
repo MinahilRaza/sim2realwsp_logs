@@ -1,0 +1,9 @@
+OUTPUT of code run 99 of at most 150:
+```
+TRAIN finger-closing onset: dist hand-carton p10/50/90 [ 6.6 10.2 12.7] cm | carton-z minus hand-z [-12.6 -10.   -6.5] cm | lead before sustained close [ 0. 15. 30.]
+delta=0.00 TARGET n=20 lead vs orig close p10/50/90 [0.  0.  0.4] | onset dist p10/50/90 [ 6.3  9.2 11.5] cm | dz [-11.4  -9.1  -6.3] | onsets >25 steps early 0 | post-release 6-step closes 0
+delta=0.25 TARGET n=20 lead vs orig close p10/50/90 [ 0.   2.  62.4] | onset dist p10/50/90 [ 7.1 10.  21.3] cm | dz [-12.5  -9.8  -7.1] | onsets >25 steps early 3 | post-release 6-step closes 0
+delta=0.50 TARGET n=20 lead vs orig close p10/50/90 [ 1.8  9.  78.2] | onset dist p10/50/90 [ 9.7 12.9 27.1] cm | dz [-12.9 -11.5  -9.6] | onsets >25 steps early 8 | post-release 6-step closes 0
+delta=0.75 TARGET n=20 lead vs orig close p10/50/90 [ 4.8 42.5 89. ] | onset dist p10/50/90 [10.2 20.8 32.1] cm | dz [-13.1 -12.6 -10. ] | onsets >25 steps early 12 | post-release 6-step closes 0
+
+```

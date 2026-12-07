@@ -1,0 +1,8 @@
+OUTPUT of code run 19 of at most 150:
+```
+dq [-0.0077 -0.1029  0.0076 -0.0505 -0.004  -0.0525 -0.0025]
+identity max |da| 0.0007755182268643912 mean 2.7891616769675075e-07
+approach(train win) edit vs exact |da| mean 0.027  orig vs exact 0.114
+target all edit vs exact |da| mean 0.033  orig vs exact 0.088
+
+```

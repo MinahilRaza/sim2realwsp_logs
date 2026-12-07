@@ -1,0 +1,26 @@
+OUTPUT of code run 15 of at most 150:
+```
+step 0, 20 matched episodes: per-unit mean pre-activation gap (target - train)
+  original: rms 0.0587, correlation with predicted bias direction 0.964, slope 0.997
+  edited  : rms 0.0155   (expected from sensor noise alone, 20 samples: 0.0138)
+  action gap to train at step 0, rms over episodes and actions: original 0.0507 -> edited 0.0426
+  mean action gap: original [-0.03   0.     0.001  0.033  0.018 -0.002  0.034 -0.038]
+                   edited   [-0.011  0.     0.021  0.     0.008 -0.005  0.003 -0.006]
+
+TARGET recorded observations (20 episodes): edited minus original
+  reach   n=  1256 | cmd eef d(x,y,z) [-1.39  0.9  -0.74] mm/step | a7 +0.046 | rms action change 0.041 | a7 sign changed 0.006 | newly saturated arm actions 0.0011
+  near    n=  2229 | cmd eef d(x,y,z) [-2.54  0.34 -1.29] mm/step | a7 +0.081 | rms action change 0.061 | a7 sign changed 0.047 | newly saturated arm actions 0.0043
+  lifted  n=  6515 | cmd eef d(x,y,z) [-2.67  0.77 -1.29] mm/step | a7 +0.050 | rms action change 0.061 | a7 sign changed 0.028 | newly saturated arm actions 0.0059
+  first-layer units: mean |tanh| original 0.462 edited 0.465 ; fraction saturated (|h0|>0.99) original 0.0065 edited 0.0065
+  per-episode rms action change: min 0.054 median 0.059 max 0.064
+
+TRAINING recorded observations (100 episodes): edited minus original
+  reach   n=  6062 | cmd eef d(x,y,z) [-1.44  1.06 -0.76] mm/step | a7 +0.054 | rms action change 0.043 | a7 sign changed 0.000 | newly saturated arm actions 0.0012
+  near    n=  6731 | cmd eef d(x,y,z) [-2.43  0.49 -1.26] mm/step | a7 +0.089 | rms action change 0.065 | a7 sign changed 0.051 | newly saturated arm actions 0.0025
+  lifted  n= 37207 | cmd eef d(x,y,z) [-2.69  0.82 -1.34] mm/step | a7 +0.046 | rms action change 0.060 | a7 sign changed 0.029 | newly saturated arm actions 0.0050
+  first-layer units: mean |tanh| original 0.449 edited 0.453 ; fraction saturated (|h0|>0.99) original 0.0062 edited 0.0062
+  per-episode rms action change: min 0.046 median 0.059 max 0.067
+
+perceived cube x (reading minus 10 mm): training env range -38.3..19.8 mm ; target env range -24.8..29.5 mm ; trained range -28.3..29.8 mm
+
+```

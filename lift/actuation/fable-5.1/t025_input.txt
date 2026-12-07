@@ -1,0 +1,25 @@
+OUTPUT of code run 24 of at most 150:
+```
+base a7 0.279 matched same-episode train a7 -0.230
+  cube_pos             mean a7 0.303 frac neg 0.01
+  cube_quat            mean a7 0.289 frac neg 0.01
+  gripper_to_cube_pos  mean a7 0.246 frac neg 0.09
+  joint_pos            mean a7 0.200 frac neg 0.21
+  joint_pos_cos        mean a7 0.248 frac neg 0.10
+  joint_pos_sin        mean a7 0.219 frac neg 0.16
+  joint_vel            mean a7 0.174 frac neg 0.30
+  joint_acc            mean a7 0.330 frac neg 0.18
+  eef_pos              mean a7 0.273 frac neg 0.04
+  eef_quat             mean a7 0.153 frac neg 0.30
+  eef_quat_site        mean a7 0.173 frac neg 0.23
+  gripper_qpos         mean a7 0.284 frac neg 0.01
+  gripper_qvel         mean a7 0.168 frac neg 0.26
+mean |eef_quat diff| target-vs-train same ep [0.0007 0.0034 0.0085 0.0027]
+mean |cube_quat diff| [0.0108 0.0082 0.0297 0.037 ]
+mean |g2c diff| [0.0037 0.0029 0.0023]
+mean joint_vel target votes [0.    0.067 0.    0.078 0.    0.    0.   ] train [0.    0.15  0.    0.142 0.    0.    0.   ]
+mean gripper_qvel target [-0.0108  0.0074] train [-0.0026  0.0011]
+eef_quat target-train at same height: mean [-0.0002  0.0005  0.0029  0.0005] rms [0.0003 0.0026 0.0042 0.0022]
+eef_quat std over train descent states [0.0006 0.0088 0.0082 0.0057]
+
+```

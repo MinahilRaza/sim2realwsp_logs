@@ -1,0 +1,12 @@
+OUTPUT of code run 87 of at most 150:
+```
+carton centre height at start: median 0.8803 (min 0.8803 max 0.8804) -> top at about 0.960
+original / FAST (reference)    k_top med 17.0 (p10 12.0 p90 39.7) | opening at crossing: med 74.2 p10 64.4 min 53.2 | margin over grasp opening: med 27.3 p10 16.6 min -0.3; share <8mm 0.01, <4mm 0.01 | depth of site below top at reversal med 28 mm | xy offset at crossing med 15 mm
+original / slow                k_top med 17.0 (p10 12.0 p90 39.7) | opening at crossing: med 78.0 p10 71.8 min 35.2 | margin over grasp opening: med 30.8 p10 22.2 min -20.6; share <8mm 0.01, <4mm 0.01 | depth of site below top at reversal med 28 mm | xy offset at crossing med 15 mm
+approach +0.5 / slow           k_top med 17.0 (p10 12.0 p90 39.7) | opening at crossing: med 73.1 p10 64.6 min 30.7 | margin over grasp opening: med 26.9 p10 16.0 min -25.1; share <8mm 0.01, <4mm 0.01 | depth of site below top at reversal med 28 mm | xy offset at crossing med 15 mm
+approach +0.7 / slow           k_top med 17.0 (p10 12.0 p90 39.7) | opening at crossing: med 70.0 p10 61.0 min 30.6 | margin over grasp opening: med 24.7 p10 13.7 min -25.1; share <8mm 0.04, <4mm 0.01 | depth of site below top at reversal med 28 mm | xy offset at crossing med 15 mm
+approach +0.9 / slow           k_top med 17.0 (p10 12.0 p90 39.7) | opening at crossing: med 67.0 p10 57.8 min 30.6 | margin over grasp opening: med 20.7 p10 10.6 min -25.1; share <8mm 0.06, <4mm 0.04 | depth of site below top at reversal med 28 mm | xy offset at crossing med 15 mm
+app +0.7 & prog k2.0 / slow    k_top med 17.0 (p10 12.0 p90 39.7) | opening at crossing: med 73.6 p10 63.6 min 30.6 | margin over grasp opening: med 26.3 p10 15.8 min -25.1; share <8mm 0.02, <4mm 0.01 | depth of site below top at reversal med 28 mm | xy offset at crossing med 15 mm
+approach +0.7 / FAST           k_top med 17.0 (p10 12.0 p90 39.7) | opening at crossing: med 66.9 p10 50.3 min 43.0 | margin over grasp opening: med 20.8 p10 4.9 min -12.1; share <8mm 0.19, <4mm 0.10 | depth of site below top at reversal med 28 mm | xy offset at crossing med 15 mm
+
+```

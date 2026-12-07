@@ -1,0 +1,21 @@
+OUTPUT of code run 20 of at most 150:
+```
+a7: swap one field from grasp onset into onset-6 (mean over train grasps); second column: with gripper state held at onset-6 values
+  pre                +0.39   +0.39
+  post               +0.95   +1.00
+  milk_to_eef_pos    +0.41   +0.41
+  milk_to_eef_quat   +0.39   +0.39
+  milk_pos           +0.38   +0.38
+  milk_quat          +0.39   +0.39
+  joint_pos          +0.39   +0.39
+  joint_pos_cos      +0.38   +0.38
+  joint_pos_sin      +0.39   +0.39
+  joint_vel          +0.88   +0.88
+  joint_acc          +0.79   +0.79
+  eef_pos            +0.41   +0.41
+  eef_quat           +0.40   +0.40
+  eef_quat_site      +0.39   +0.39
+  gripper_qpos       -0.15   +0.39
+  gripper_qvel       +0.38   +0.39
+
+```

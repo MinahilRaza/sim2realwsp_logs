@@ -1,0 +1,16 @@
+OUTPUT of code run 111 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-109>", line 14, in <module>
+    A_=np.array([hand_axis_change(o,r,d) for s,rr,o in stall_states if rr==r])
+                 ~~~~~~~~~~~~~~~~^^^^^^^
+  File "<cell-109>", line 5, in hand_axis_change
+    p0,R0_=fk(q,Bp,yw); res=[]
+           ~~^^^^^^^^^
+TypeError: fk() missing 1 required positional argument: 'tool_z'
+
+```

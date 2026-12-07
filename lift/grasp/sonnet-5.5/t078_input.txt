@@ -1,0 +1,16 @@
+OUTPUT of code run 77 of at most 150:
+```
+typical lift arm action (mean over train clean eps): [-0.2  -0.82 -0.24 -0.13 -0.06 -0.07 -0.11]  |.|=0.90  std across eps [0.11 0.09 0.17 0.15 0.06 0.16 0.08]
+target ep6 steps 110-200: mean arm action [ 0.01 -0.06 -0.    0.05 -0.01  0.02  0.02] |.|=0.09; mean cos to typical lift 0.02; frac cos>0.5 0.21; std over time [0.53 0.65 0.76 0.43 0.26 0.35 0.37]
+target ep16 steps 110-200: mean arm action [-0.02  0.26 -0.16  0.14 -0.   -0.1   0.01] |.|=0.35; mean cos to typical lift -0.57; frac cos>0.5 0.00; std over time [0.03 0.02 0.15 0.02 0.01 0.01 0.01]
+target ep15 steps 100-140: mean arm action [ 0.04 -0.47  0.03 -0.45 -0.05 -0.05  0.08] |.|=0.66; mean cos to typical lift 0.52; frac cos>0.5 0.68; std over time [0.14 0.31 0.27 0.32 0.18 0.16 0.24]
+ ep6 eef z 0.836->0.835 ; cube z 0.825->0.824; joint_vel mean|.| 0.027
+ ep16 eef z 0.841->0.840 ; cube z 0.827->0.827; joint_vel mean|.| 0.001
+ ep6 t=150 with gz=-1.1cm: a7 +0.85 arm [-0.47  0.73  0.39 -0.24  0.22 -0.48  0.06] cos to lift -0.55
+ ep6 t=150 with gz=-0.5cm: a7 +0.87 arm [-0.48  0.71  0.38 -0.24  0.22 -0.48  0.06] cos to lift -0.54
+ ep6 t=150 with gz=+0.0cm: a7 +0.89 arm [-0.48  0.7   0.38 -0.23  0.21 -0.47  0.05] cos to lift -0.53
+ ep6 t=150 with gz=+0.5cm: a7 +0.91 arm [-0.48  0.68  0.37 -0.23  0.21 -0.47  0.05] cos to lift -0.53
+ ep6 t=150 actual: a7 +0.85 cos to lift -0.55
+ep6 hold inputs vs typical hold (norm units): [('cube_pos[1]', 2.38), ('eef_pos[1]', 1.87), ('gripper_qpos[1]', -1.47), ('cube_pos[2]', -1.3), ('joint_pos_cos[6]', -1.29), ('joint_pos[6]', 1.28), ('joint_pos_sin[6]', 1.27), ('gripper_to_cube_pos[1]', 1.27)]
+
+```

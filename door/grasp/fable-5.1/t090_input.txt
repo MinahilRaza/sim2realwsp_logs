@@ -1,0 +1,32 @@
+OUTPUT of code run 88 of at most 150:
+```
+max |gqvel| train [0.157 0.08 ]  target [0.053 0.05 ]
+frac steps |gqvel|>0.0505 train 0.0108  target 0.0018
+train quantiles [0.    0.011 0.053 0.074]
+target quantiles [0.    0.013 0.05  0.051]
+target: frac in [0.049,0.051]: 0.0179  train: 0.0004
+train dq vs qvel*0.05 corr 0.943 ratio 0.04836349
+target dq vs qvel*0.05 corr 0.953 ratio 0.046650514
+ep  t_contact  grip_tr@c  grip_tg@c  grip_tr@c+10 grip_tg@c+10  stuck_tg
+ 0 tr tc  49 grip@tc 0.0189 @tc+10 0.0328 @tc+20 0.0370  maxhandle 1.57 |  0 tg tc  54 grip@tc 0.0199 @tc+10 0.0360 @tc+20 0.0378  maxhandle 1.57
+ 1 tr tc  46 grip@tc 0.0203 @tc+10 0.0368 @tc+20 0.0361  maxhandle 1.57 |  1 tg tc  45 grip@tc 0.0196 @tc+10 0.0358 @tc+20 0.0385  maxhandle 1.57
+ 2 tr tc  46 grip@tc 0.0242 @tc+10 0.0372 @tc+20 0.0400  maxhandle 1.57 |  2 tg tc  47 grip@tc 0.0264 @tc+10 0.0353 @tc+20 0.0360  maxhandle 1.57
+ 3 tr tc  44 grip@tc 0.0203 @tc+10 0.0328 @tc+20 0.0370  maxhandle 1.57 |  3 tg tc  44 grip@tc 0.0205 @tc+10 0.0329 @tc+20 0.0380  maxhandle 1.57
+ 4 tr tc  44 grip@tc 0.0246 @tc+10 0.0372 @tc+20 0.0368  maxhandle 1.58 |  4 tg tc  45 grip@tc 0.0311 @tc+10 0.0370 @tc+20 0.0364  maxhandle 1.57
+ 5 tr tc  45 grip@tc 0.0235 @tc+10 0.0344 @tc+20 0.0379  maxhandle 1.57 |  5 tg tc  75 grip@tc 0.0192 @tc+10 0.0190 @tc+20 0.0191  maxhandle 0.20
+ 6 tr tc  40 grip@tc 0.0200 @tc+10 0.0339 @tc+20 0.0372  maxhandle 1.57 |  6 tg tc  40 grip@tc 0.0175 @tc+10 0.0217 @tc+20 0.0361  maxhandle 1.57
+ 7 tr tc  40 grip@tc 0.0199 @tc+10 0.0372 @tc+20 0.0365  maxhandle 1.57 |  7 tg tc  95 grip@tc 0.0242 @tc+10 0.0389 @tc+20 0.0370  maxhandle 1.57
+ 8 tr tc  44 grip@tc 0.0203 @tc+10 0.0379 @tc+20 0.0381  maxhandle 1.57 |  8 tg tc  44 grip@tc 0.0199 @tc+10 0.0369 @tc+20 0.0401  maxhandle 1.57
+ 9 tr tc   0 grip@tc 0.0208 @tc+10 0.0012 @tc+20 0.0007  maxhandle 0.09 |  9 tg tc 356 grip@tc 0.0372 @tc+10 0.0388 @tc+20 0.0388  maxhandle 1.57
+10 tr tc  40 grip@tc 0.0189 @tc+10 0.0353 @tc+20 0.0391  maxhandle 1.57 | 10 tg tc  40 grip@tc 0.0180 @tc+10 0.0357 @tc+20 0.0381  maxhandle 1.57
+11 tr tc  47 grip@tc 0.0284 @tc+10 0.0337 @tc+20 0.0342  maxhandle 0.78 | 11 tg tc  46 grip@tc 0.0268 @tc+10 0.0403 @tc+20 0.0376  maxhandle 1.57
+12 tr tc  46 grip@tc 0.0269 @tc+10 0.0360 @tc+20 0.0382  maxhandle 1.57 | 12 tg tc  46 grip@tc 0.0260 @tc+10 0.0376 @tc+20 0.0386  maxhandle 1.57
+13 tr tc  51 grip@tc 0.0349 @tc+10 0.0395 @tc+20 0.0380  maxhandle 1.57 | 13 tg tc  50 grip@tc 0.0330 @tc+10 0.0393 @tc+20 0.0367  maxhandle 1.57
+14 tr tc  52 grip@tc 0.0329 @tc+10 0.0376 @tc+20 0.0397  maxhandle 1.58 | 14 tg tc  47 grip@tc 0.0265 @tc+10 0.0311 @tc+20 0.0314  maxhandle 0.91
+15 tr tc  42 grip@tc 0.0229 @tc+10 0.0343 @tc+20 0.0385  maxhandle 1.57 | 15 tg tc  42 grip@tc 0.0223 @tc+10 0.0358 @tc+20 0.0373  maxhandle 1.57
+16 tr tc  44 grip@tc 0.0279 @tc+10 0.0379 @tc+20 0.0366  maxhandle 1.57 | 16 tg tc  51 grip@tc 0.0158 @tc+10 0.0371 @tc+20 0.0377  maxhandle 1.57
+17 tr tc  62 grip@tc 0.0363 @tc+10 0.0401 @tc+20 0.0371  maxhandle 1.57 | 17 tg tc  64 grip@tc 0.0343 @tc+10 0.0395 @tc+20 0.0374  maxhandle 1.57
+18 tr tc  40 grip@tc 0.0188 @tc+10 0.0328 @tc+20 0.0365  maxhandle 1.57 | 18 tg tc  40 grip@tc 0.0177 @tc+10 0.0358 @tc+20 0.0365  maxhandle 1.57
+19 tr tc  44 grip@tc 0.0188 @tc+10 0.0328 @tc+20 0.0367  maxhandle 1.57 | 19 tg tc  44 grip@tc 0.0161 @tc+10 0.0311 @tc+20 0.0383  maxhandle 1.57
+
+```

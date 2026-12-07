@@ -1,0 +1,37 @@
+OUTPUT of code run 39 of at most 150:
+```
+edited: ['W0', 'W2', 'b0', 'b2']
+W0 max abs diff 0.2949243307113647
+b0 max abs diff 0.11360761418957394
+W1 max abs diff 0.0
+b1 max abs diff 0.0
+W2 max abs diff 0.12267027050256729
+b2 max abs diff 0.18339574337005615
+--- W0 column scale by obs field
+milk_to_eef_pos      [1. 1. 1.]
+milk_to_eef_quat     [1. 1. 1. 1.]
+milk_pos             [1. 1. 1.]
+milk_quat            [1. 1. 1. 1.]
+joint_pos            [1. 1. 1. 1. 1. 1. 1.]
+joint_pos_cos        [1. 1. 1. 1. 1. 1. 1.]
+joint_pos_sin        [1. 1. 1. 1. 1. 1. 1.]
+joint_vel            [1.4 1.4 1.4 1.4 1.4 1.4 1.4]
+joint_acc            [1.4 1.4 1.4 1.4 1.4 1.4 1.4]
+eef_pos              [1. 1. 1.]
+eef_quat             [1. 1. 1. 1.]
+eef_quat_site        [1. 1. 1. 1.]
+gripper_qpos         [1. 1.]
+gripper_qvel         [1. 1.]
+--- W2 row scale
+0 0.5 b2: -0.244 -> -0.122
+1 0.5 b2: 0.367 -> 0.183
+2 0.5 b2: 0.062 -> 0.031
+3 0.5 b2: 0.123 -> 0.062
+4 0.5 b2: 0.131 -> 0.065
+5 0.5 b2: -0.007 -> -0.003
+6 0.5 b2: 0.162 -> 0.081
+7 1.0 b2: 0.039 -> 0.039
+b0 changed units: 256
+W1,b1 untouched: True True
+
+```

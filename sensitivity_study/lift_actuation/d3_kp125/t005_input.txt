@@ -1,0 +1,54 @@
+OUTPUT of code run 4 of at most 150:
+```
+plant [dq/da, dv/da, dq/dv, dv/dv] train k=0
+[[0.0026 0.0872 0.034  0.4374]
+ [0.0025 0.0867 0.0342 0.4451]
+ [0.0025 0.0853 0.0334 0.4208]
+ [0.0025 0.0861 0.0342 0.4474]
+ [0.0025 0.0837 0.033  0.4116]
+ [0.0025 0.0835 0.0337 0.4365]
+ [0.0024 0.08   0.0317 0.3782]]
+target k=3
+[[0.0031 0.1041 0.0329 0.4035]
+ [0.003  0.0992 0.0333 0.4174]
+ [0.0031 0.1041 0.0323 0.3822]
+ [0.0028 0.0956 0.0337 0.4298]
+ [0.0031 0.1041 0.0307 0.337 ]
+ [0.0031 0.1027 0.0319 0.3748]
+ [0.0029 0.0944 0.0304 0.3346]]
+R2 train [[0.9995 0.9995]
+ [0.9988 0.997 ]
+ [0.9911 0.9964]
+ [0.9989 0.9976]
+ [0.9991 0.9984]
+ [0.998  0.9962]
+ [0.9955 0.995 ]]
+R2 target [[0.9998 0.9996]
+ [0.996  0.9885]
+ [0.9964 0.9906]
+ [0.9956 0.9884]
+ [0.9994 0.9983]
+ [0.9982 0.995 ]
+ [0.9946 0.9859]]
+seed 0 tg_succ True n lifted steps tg 197 tr 395 first lift tg 201 tr 105 cube z max tg 0.862 joint vel std ratio tg/tr 1.52 final gripper 0.041
+seed 1 tg_succ False n lifted steps tg 22 tr 400 first lift tg 109 tr 100 cube z max tg 0.862 joint vel std ratio tg/tr 1.56 final gripper 0.02
+seed 2 tg_succ False n lifted steps tg 0 tr 403 first lift tg 0 tr 97 cube z max tg 0.833 joint vel std ratio tg/tr 1.53 final gripper 0.007
+seed 3 tg_succ False n lifted steps tg 24 tr 401 first lift tg 192 tr 99 cube z max tg 0.87 joint vel std ratio tg/tr 1.52 final gripper 0.078
+seed 4 tg_succ True n lifted steps tg 150 tr 410 first lift tg 173 tr 90 cube z max tg 0.878 joint vel std ratio tg/tr 1.56 final gripper 0.043
+seed 5 tg_succ False n lifted steps tg 23 tr 397 first lift tg 152 tr 103 cube z max tg 0.85 joint vel std ratio tg/tr 1.53 final gripper 0.06
+seed 6 tg_succ False n lifted steps tg 53 tr 393 first lift tg 107 tr 107 cube z max tg 0.869 joint vel std ratio tg/tr 1.54 final gripper 0.079
+seed 7 tg_succ False n lifted steps tg 0 tr 398 first lift tg 0 tr 102 cube z max tg 0.833 joint vel std ratio tg/tr 1.56 final gripper 0.028
+seed 8 tg_succ False n lifted steps tg 0 tr 352 first lift tg 0 tr 108 cube z max tg 0.831 joint vel std ratio tg/tr 1.56 final gripper 0.067
+seed 9 tg_succ False n lifted steps tg 84 tr 402 first lift tg 101 tr 98 cube z max tg 0.872 joint vel std ratio tg/tr 1.51 final gripper 0.079
+seed 10 tg_succ False n lifted steps tg 0 tr 403 first lift tg 0 tr 97 cube z max tg 0.833 joint vel std ratio tg/tr 1.51 final gripper 0.039
+seed 11 tg_succ False n lifted steps tg 8 tr 392 first lift tg 155 tr 108 cube z max tg 0.85 joint vel std ratio tg/tr 1.5 final gripper 0.078
+seed 32 tg_succ True n lifted steps tg 393 tr 400 first lift tg 107 tr 100 cube z max tg 0.88 joint vel std ratio tg/tr 1.49 final gripper 0.041
+seed 35 tg_succ True n lifted steps tg 108 tr 401 first lift tg 111 tr 99 cube z max tg 0.865 joint vel std ratio tg/tr 1.54 final gripper 0.043
+seed 36 tg_succ True n lifted steps tg 121 tr 393 first lift tg 261 tr 107 cube z max tg 0.853 joint vel std ratio tg/tr 1.45 final gripper 0.043
+seed 40 tg_succ True n lifted steps tg 284 tr 402 first lift tg 106 tr 98 cube z max tg 0.875 joint vel std ratio tg/tr 1.46 final gripper 0.043
+seed 45 tg_succ True n lifted steps tg 148 tr 402 first lift tg 103 tr 98 cube z max tg 0.875 joint vel std ratio tg/tr 1.5 final gripper 0.042
+seed 54 tg_succ True n lifted steps tg 303 tr 356 first lift tg 100 tr 96 cube z max tg 0.868 joint vel std ratio tg/tr 1.38 final gripper 0.041
+seed 56 tg_succ True n lifted steps tg 250 tr 400 first lift tg 198 tr 100 cube z max tg 0.891 joint vel std ratio tg/tr 1.43 final gripper 0.043
+seed 59 tg_succ True n lifted steps tg 307 tr 389 first lift tg 101 tr 111 cube z max tg 0.887 joint vel std ratio tg/tr 1.54 final gripper 0.042
+
+```

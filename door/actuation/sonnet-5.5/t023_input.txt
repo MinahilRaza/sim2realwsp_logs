@@ -1,0 +1,15 @@
+OUTPUT of code run 22 of at most 150:
+```
+kp 50 dq per step (a=1): [-0.00248 -0.00556 -0.00696 -0.00759 -0.00788 -0.00801 -0.00807 -0.0081 ]
+kp 32 dq per step (a=1): [-0.00166 -0.00393 -0.00516 -0.00582 -0.00618 -0.00638 -0.00648 -0.00654]
+kp 25 dq per step (a=1): [-0.00132 -0.00322 -0.00433 -0.00497 -0.00535 -0.00557 -0.0057  -0.00578]
+kp 22: step1 ratio vs kp50 0.475, step3 0.566, steady 0.680  (steady dq 0.00552 vs 0.00812); static torque ratio 0.44
+kp 25: step1 ratio vs kp50 0.535, step3 0.622, steady 0.723  (steady dq 0.00587 vs 0.00812); static torque ratio 0.50
+kp 28: step1 ratio vs kp50 0.593, step3 0.675, steady 0.763  (steady dq 0.00620 vs 0.00812); static torque ratio 0.56
+kp 32: step1 ratio vs kp50 0.670, step3 0.742, steady 0.813  (steady dq 0.00660 vs 0.00812); static torque ratio 0.64
+(0, 60) frac |preclip|>1 (j0..6): [0.35 0.61 0.88 0.13 0.01 0.02 0.07]  mean|clipped a| [0.64 0.8  0.95 0.45 0.44 0.37 0.35]
+(60, 150) frac |preclip|>1 (j0..6): [0.21 0.68 0.06 0.52 0.   0.18 0.  ]  mean|clipped a| [0.65 0.91 0.43 0.8  0.33 0.58 0.22]
+(150, 300) frac |preclip|>1 (j0..6): [0.09 0.38 0.64 0.84 0.   0.05 0.  ]  mean|clipped a| [0.62 0.6  0.87 0.96 0.38 0.5  0.16]
+(300, 500) frac |preclip|>1 (j0..6): [0.   0.   0.44 0.96 0.   0.   0.  ]  mean|clipped a| [0.23 0.1  0.83 1.   0.39 0.32 0.16]
+
+```

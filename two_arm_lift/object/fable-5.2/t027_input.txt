@@ -1,0 +1,26 @@
+OUTPUT of code run 26 of at most 150:
+```
+robot0 shoulder pre-clip (approach mean 3.36): most influential inputs (change per +1 sigma, sigma in raw units):
+   robot0_joint_vel[6] -0.10 (s=0.051); robot0_gripper_qvel[1] +0.10 (s=0.014); robot0_joint_pos_sin[4] -0.09 (s=0.081); gripper0_to_handle0[0] -0.09 (s=0.028); robot1_joint_pos_cos[4] +0.07 (s=0.001); robot0_joint_acc[1] -0.07 (s=0.508); robot0_joint_pos[4] -0.07 (s=0.082); robot0_joint_pos_sin[0] -0.06 (s=0.236); robot0_joint_vel[4] -0.06 (s=0.045); robot1_joint_pos_cos[2] -0.06 (s=0.028); robot0_eef_pos[2] +0.06 (s=0.078); robot0_joint_vel[2] -0.05 (s=0.046); gripper1_to_handle1[0] -0.05 (s=0.028); robot0_joint_pos_cos[5] -0.05 (s=0.009)
+robot1 shoulder pre-clip (approach mean 2.46): most influential inputs (change per +1 sigma, sigma in raw units):
+   robot1_gripper_qvel[0] -0.14 (s=0.015); handle0_xpos[2] -0.14 (s=0.077); robot1_joint_acc[6] +0.11 (s=0.759); gripper1_to_handle1[0] -0.10 (s=0.028); robot1_eef_pos[2] +0.09 (s=0.053); robot0_joint_pos_sin[2] +0.09 (s=0.034); robot1_eef_quat[3] +0.08 (s=0.026); robot1_joint_pos_sin[0] -0.08 (s=0.026); robot0_joint_acc[3] +0.08 (s=0.577); robot0_joint_pos[2] +0.08 (s=0.034); robot1_joint_vel[0] -0.08 (s=0.045); robot0_joint_vel[0] -0.07 (s=0.054); robot1_joint_pos_cos[5] +0.07 (s=0.019); robot1_joint_pos[0] -0.07 (s=0.026)
+
+train medians: t, eef0 z, shoulder0 act, pre-clip, finger0 opening, grip0 cmd | eef1 z, shoulder1 act, pre-clip, finger1, grip1 cmd
+  20  0.966 +1.00 +2.72 0.0392 -0.57 | 0.965 +1.00 +2.38 0.0393 -0.41
+  24  0.952 +1.00 +2.17 0.0394 -0.27 | 0.950 +1.00 +2.19 0.0394 -0.25
+  26  0.948 +1.00 +1.84 0.0394 -0.11 | 0.944 +1.00 +2.00 0.0394 -0.17
+  28  0.943 +1.00 +1.69 0.0387 -0.02 | 0.938 +1.00 +1.70 0.0394 -0.06
+  30  0.938 +1.00 +1.49 0.0368 +0.13 | 0.932 +1.00 +1.65 0.0380 +0.03
+  32  0.935 +1.00 +1.18 0.0351 +0.10 | 0.927 +1.00 +1.53 0.0366 +0.26
+  34  0.933 +0.61 +0.61 0.0334 +0.31 | 0.924 +1.00 +1.15 0.0334 +0.43
+  36  0.932 +0.17 +0.17 0.0314 +0.52 | 0.923 +0.86 +0.86 0.0298 +0.60
+  38  0.933 +0.16 +0.16 0.0278 +0.54 | 0.924 +0.49 +0.49 0.0261 +0.58
+  40  0.935 -0.07 -0.07 0.0255 +0.73 | 0.924 -0.05 -0.05 0.0224 +0.71
+  44  0.941 -0.63 -0.63 0.0195 +0.74 | 0.927 -0.72 -0.72 0.0171 +0.65
+  48  0.943 -0.88 -0.88 0.0174 +0.83 | 0.933 -1.00 -1.16 0.0158 +0.57
+  52  0.950 -1.00 -1.06 0.0162 +0.76 | 0.941 -1.00 -1.22 0.0155 +0.51
+  60  0.972 -1.00 -1.09 0.0154 +0.77 | 0.957 -1.00 -1.48 0.0147 +0.62
+robot0: joint travel home->first grasp (train) mean [-0.004  0.265  0.079  0.035 -0.018  0.214 -0.067] std [0.188 0.04  0.027 0.057 0.101 0.032 0.125]; extra joint shift for target grasp posture mean [-0.017 -0.108  0.021 -0.06   0.006 -0.049  0.001] std [0.021 0.007 0.008 0.01  0.006 0.004 0.016]
+robot1: joint travel home->first grasp (train) mean [-0.005  0.253  0.068  0.089 -0.057  0.006 -0.154] std [0.033 0.051 0.104 0.084 0.024 0.038 0.063]; extra joint shift for target grasp posture mean [-0.014 -0.105  0.019 -0.059  0.013 -0.046 -0.006] std [0.009 0.009 0.018 0.009 0.014 0.004 0.014]
+
+```

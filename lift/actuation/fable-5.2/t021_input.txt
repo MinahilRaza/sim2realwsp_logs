@@ -1,0 +1,28 @@
+OUTPUT of code run 20 of at most 150:
+```
+train: step at which |g2c_y| last exceeds 5 mm: median 81 (90th pct 92); trigger step median 87; |g2c_y| at trigger median 0.0063; lateral joint travel to trigger (rad) median [0.025 0.039 0.1   0.039], max [0.066 0.102 0.153 0.099]
+target: step at which |g2c_y| last exceeds 5 mm: median 118 (90th pct 129); trigger step median 119; |g2c_y| at trigger median 0.0068; lateral joint travel to trigger (rad) median [0.027 0.035 0.089 0.034], max [0.054 0.08  0.141 0.083]
+speed per unit action in target 0.104 rad/s -> at half command 0.5 the travel per step is 0.0026 rad
+
+edited tensors: ['W2', 'b2']
+  W0  changed: False  max abs change 0.0000
+  b0  changed: False  max abs change 0.0000
+  W1  changed: False  max abs change 0.0000
+  b1  changed: False  max abs change 0.0000
+  W2  changed: True  max abs change 0.0599
+  b2  changed: True  max abs change 0.0159
+unchanged action dims (1,3,5,gripper): max abs diff 0.00e+00
+edited dims equal clip(0.5 * original pre-clip output): max abs diff 0.00e+00
+
+Saved policy, target response (delay 2): fraction of states with a growing oscillatory mode / 90th pct radius
+  descent/train   0.00 / 0.938
+  descent/target  0.00 / 0.941
+  hold/train      0.00 / 0.945
+  hold/target     0.01 / 0.971
+  reach/target    0.00 / 0.911
+  lift/target     0.00 / 0.954
+
+copied to /work/best_1: ['b2.npy', 'W2.npy']
+notes updated
+
+```

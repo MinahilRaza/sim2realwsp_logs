@@ -1,0 +1,12 @@
+OUTPUT of code run 17 of at most 150:
+```
+n samples 438 bias mean [ 9.91e-03 -1.30e-04 -7.00e-05] se [0.00014 0.00014 0.00014] sd [0.00288 0.00285 0.00284]
+normality test (x after removing mean):  0.858  kurtosis [ 0.07 -0.17 -0.11]
+window 0 best bx 0.01 err 0.00349 n 1836
+window 100 best bx 0.008 err 0.00256 n 935
+window 200 best bx 0.01 err 0.00196 n 883
+window 300 best bx 0.01 err 0.00191 n 936
+window 400 best bx 0.01 err 0.00203 n 990
+max |x| on pot cols 10.0  fraction of any clipped input overall 5e-05
+
+```

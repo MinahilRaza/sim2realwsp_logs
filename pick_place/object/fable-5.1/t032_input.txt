@@ -1,0 +1,28 @@
+OUTPUT of code run 31 of at most 150:
+```
+finger norm: mean 0.024476373800621627 -0.02545062434379996 std 0.010841100620656331 0.01089579157447053
+comparator (fingers open 0.040): relz 0.030/0.038/0.040/0.042/0.050 -> [-1.0, -0.831, 0.0, 0.831, 1.0]
+comparator (fingers 0.037): relz 0.045/0.052/0.06 -> [-1.0, -0.0, 1.0]  (fingers 0.024, relz 0.10): -0.983
+max |delta| per output: [0.16  0.128 0.161 0.219 0.205 0.22  0.168 2.   ]  mean: [0.0166 0.0111 0.0085 0.0239 0.0086 0.0362 0.0049 0.577 ]
+grip flips: 5505; all with fingers open (qavg>0.036)? False; min rel z at flips 0.042; orig closing at all flips? True
+flips by phase: {np.str_('carry'): 0, np.str_('done'): 4736, np.str_('grasp'): 0, np.str_('lift'): 0, np.str_('plunge'): 425, np.str_('pre'): 344}
+hold-phase (fingers closed) grip delta max: 0.1884
+target plunges: close step, rel z, eefz-top(world):
+  ep 0 seed 0: tc=72 close@75 relz=0.063 eefz-top=+0.012 fingers=0.030
+  ep 1 seed 1: tc=95 close@97 relz=0.058 eefz-top=+0.012 fingers=0.034
+  ep 3 seed 3: tc=100 close@101 relz=0.045 eefz-top=-0.006 fingers=0.037
+  ep 4 seed 4: tc=93 close@96 relz=0.065 eefz-top=+0.016 fingers=0.031
+  ep 5 seed 5: tc=75 close@79 relz=0.080 eefz-top=+0.027 fingers=0.027
+  ep 6 seed 6: tc=73 close@75 relz=0.064 eefz-top=+0.011 fingers=0.030
+  ep11 seed11: tc=88 close@91 relz=0.064 eefz-top=+0.024 fingers=0.030
+  ep12 seed12: tc=67 close@69 relz=0.051 eefz-top=-0.004 fingers=0.036
+  ep13 seed15: tc=203 close@203 relz=0.044 eefz-top=-0.020 fingers=0.037
+  ep14 seed24: tc=89 close@93 relz=0.074 eefz-top=+0.021 fingers=0.027
+  ep15 seed25: tc=87 close@88 relz=0.050 eefz-top=-0.002 fingers=0.036
+  ep16 seed35: tc=93 close@95 relz=0.062 eefz-top=+0.004 fingers=0.034
+  ep17 seed37: tc=85 close@88 relz=0.070 eefz-top=+0.027 fingers=0.031
+  ep18 seed39: tc=112 close@114 relz=0.065 eefz-top=-0.003 fingers=0.031
+  ep19 seed40: tc=99 close@103 relz=0.082 eefz-top=+0.025 fingers=0.027
+start of episode a7 (train ep0) orig: [-1.   -0.68 -1.   -0.84 -0.55 -0.27  0.04 -0.05  0.01 -0.11 -0.03 -0.13]  edited: [-1. -1. -1. -1. -1. -1. -1. -1. -1. -1. -1. -1.]
+
+```

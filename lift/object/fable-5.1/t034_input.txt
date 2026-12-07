@@ -1,0 +1,20 @@
+OUTPUT of code run 33 of at most 150:
+```
+lift-path direction (rad/m): [-0.29 -2.56 -0.31 -1.56 -0.04 -0.23 -0.34] 
+J+ vertical:             [ 0.08 -2.84 -0.06 -1.7   0.04 -0.3  -0.03]
+  train approach   |da| cand 0.0344 alt 0.0541 | vz orig -0.00162 cand -0.00163 alt -0.00161 | a7 orig -0.657 cand -0.704 alt -0.758
+  target approach  |da| cand 0.0341 alt 0.0540 | vz orig -0.00162 cand -0.00162 alt -0.00161 | a7 orig -0.623 cand -0.669 alt -0.724
+  onset            |da| cand 0.0830 alt 0.0961 | vz orig -0.00159 cand -0.00140 alt -0.00138 | a7 orig +0.442 cand +0.483 alt +0.383
+  train hover      |da| cand 0.1548 alt 0.1671 | vz orig 0.00009 cand 0.00081 alt 0.00089 | a7 orig +0.550 cand +0.480 alt +0.431
+  target hover     |da| cand 0.1337 alt 0.1491 | vz orig 0.00043 cand 0.00125 alt 0.00128 | a7 orig +0.481 cand +0.425 alt +0.367
+  early (t<20)     |da| cand 0.0420 alt 0.0542 | vz orig -0.00231 cand -0.00232 alt -0.00229 | a7 orig -0.811 cand -0.842 alt -0.874
+output gain x1.5: predicted target hover cube z mean 0.8517 min 0.8405 ; eps 1,10,15: [0.8405 0.8411 0.8405]
+    train approach  |da|=0.034 sat frac 0.26->0.29
+    onset           |da|=0.111 sat frac 0.21->0.34
+    target hover    |da|=0.125 sat frac 0.06->0.19
+output gain x2.0: predicted target hover cube z mean 0.8523 min 0.8416 ; eps 1,10,15: [0.842  0.8421 0.8416]
+    train approach  |da|=0.064 sat frac 0.26->0.30
+    onset           |da|=0.188 sat frac 0.21->0.45
+    target hover    |da|=0.209 sat frac 0.06->0.33
+
+```

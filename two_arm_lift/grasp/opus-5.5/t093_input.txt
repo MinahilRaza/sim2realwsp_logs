@@ -1,0 +1,22 @@
+OUTPUT of code run 91 of at most 150:
+```
+yaw<0          n= 52 | orig high 0.02 mid 0.04 | best3 high 0.08 mid 0.13 | F1g.35 high 0.04 mid 0.06
+yaw>=0 nonhov  n= 24 | orig high 0.00 mid 0.12 | best3 high 0.12 mid 0.12 | F1g.35 high 0.08 mid 0.08
+hover          n= 24 | orig high 0.08 mid 0.12 | best3 high 0.21 mid 0.21 | F1g.35 high 0.21 mid 0.21
+best3 high episodes (non-hover first):
+ep   1 hover 1 yaw   +34 | sim close t 30 (train real close 69, lead 39) | hz@sim -0.020 hz@real -0.005 | hz t-10..t: [-0.03200000151991844, -0.027000000700354576, -0.020999999716877937, -0.019999999552965164, -0.019999999552965164, -0.019999999552965164] | offset@tc-8 +0.33 | orig hz -0.005 train succ 1
+ep   5 hover 0 yaw   -50 | sim close t 38 (train real close 45, lead 7) | hz@sim -0.019 hz@real -0.024 | hz t-10..t: [-0.032999999821186066, -0.02800000086426735, -0.023000000044703484, -0.017999999225139618, -0.017999999225139618, -0.01899999938905239] | offset@tc-8 +0.56 | orig hz -0.025 train succ 1
+ep   6 hover 1 yaw   +36 | sim close t 37 (train real close 52, lead 15) | hz@sim -0.021 hz@real -0.001 | hz t-10..t: [-0.020999999716877937, -0.01899999938905239, -0.019999999552965164, -0.019999999552965164, -0.019999999552965164, -0.020999999716877937] | offset@tc-8 +0.36 | orig hz -0.001 train succ 1
+ep  19 hover 0 yaw   -43 | sim close t 32 (train real close 42, lead 10) | hz@sim -0.019 hz@real +0.003 | hz t-10..t: [-0.04399999976158142, -0.039000000804662704, -0.03400000184774399, -0.028999999165534973, -0.024000000208616257, -0.01899999938905239] | offset@tc-8 +0.52 | orig hz +0.003 train succ 1
+ep  22 hover 0 yaw   +24 | sim close t 26 (train real close 230, lead 204) | hz@sim -0.020 hz@real -0.005 | hz t-10..t: [-0.023000000044703484, -0.01899999938905239, -0.01899999938905239, -0.019999999552965164, -0.019999999552965164, -0.019999999552965164] | offset@tc-8 +0.37 | orig hz -0.001 train succ 1
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-91>", line 8, in <module>
+    o=obs_tr[e]; t_tr = np.where(((o[:,65]-o[:,66])<0.042)&(np.arange(500)>op[0]))[0][0]
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: index 0 is out of bounds for axis 0 with size 0
+
+```

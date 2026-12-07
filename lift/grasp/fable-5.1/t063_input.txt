@@ -1,0 +1,7 @@
+OUTPUT of code run 62 of at most 150:
+```
+W0 saved == A+B W0: 0.0  b0 saved - b0AB == W0[:,47]*(-0.02/std): 1.3877787807814457e-17
+check: edited(raw) vs A+B(shifted obs) max|diff| = 1.2017817208054282e-07
+['W0', 'b0']
+
+```

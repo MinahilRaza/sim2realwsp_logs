@@ -1,0 +1,17 @@
+OUTPUT of code run 59 of at most 150:
+```
+def recompute(o_, r, q, v, acc):
+    R_ = ROB[r]; o2 = o_.copy()
+    o2[R_['q']] = q; o2[R_['c']] = np.cos(q); o2[R_['s']] = np.sin(q); o2[R_['v']] = v; o2[R_['a']] = acc
+    Tm = fk_flange(q); Rw = rotz(R_['yaw']) @ Tm[:3,:3]; p = R_['base'] + rotz(R_['yaw']) @ (Tm[:3,3] + Tm[:3,2]*0.0965)
+    o2[R_['e']] = p
+    qa = quat_from_R(Rw @ R_['RA']); qa = qa if np.dot(qa, o_[R_['qa']]) >= 0 else -qa
+    qb = quat_from_R(Rw @ R_['RB']); qb = qb if np.dot(qb, o_[R_['qb']]) >= 0 else -qb
+    o2[R_['qa']] = qa; o2[R_['qb']] = qb; o2[R_['g2h']] = o_[R_['h']] - p
+    return o2
+
+train  kd0 14.14: model vs recorded robot0 |dq| mean 0.0096 rad, eef err median 0.0112 m | other-plant eef gap median 0.0305 m
+target kd0 7.07: model vs recorded robot0 |dq| mean 0.0243 rad, eef err median 0.0295 m | other-plant eef gap median 0.0308 m
+target kd0 8.00: model vs recorded robot0 |dq| mean 0.0220 rad, eef err median 0.0250 m | other-plant eef gap median 0.0246 m
+
+```

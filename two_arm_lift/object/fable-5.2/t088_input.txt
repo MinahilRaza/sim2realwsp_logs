@@ -1,0 +1,63 @@
+OUTPUT of code run 87 of at most 150:
+```
+def tips_local(obs, r, tip=0.0):
+    """finger pad points (2 fingers) in pot frame, optional offset along approach axis; also eef local"""
+    Rp = quat_to_mat(obs[..., F['pot_quat']]); Re = eef_R(obs, r)
+    e = obs[..., F[f'robot{r}_eef_pos']] - obs[..., F['pot_pos']]
+    g = obs[..., F[f'robot{r}_gripper_qpos']]
+    ya = Re[..., :, 1]; za = Re[..., :, 2]
+    pts = np.stack([e + g[..., 0:1] * ya + tip * za, e + g[..., 1:2] * ya + tip * za], -2)     # [...,2,3]
+    loc = np.einsum('...ji,...kj->...ki', Rp, pts)
+    if r == 1: loc = loc * np.array([-1, -1, 1])     # mirror so that own handle is at +y for both robots (180 deg turn about z)
+    eloc = np.einsum('...ji,...j->...i', Rp, e)
+    if r == 1: eloc = eloc * np.array([-1, -1, 1])
+    return loc, eloc
+
+def solid_sd(x, y, b):
+    """signed horizontal distance to union of body, side bars, main bar of own handle (handle at +y)"""
+    d = rect_sd(x, y, -b, b, -b, b)
+    d = np.minimum(d, rect_sd(x, y, 0.035, 0.055, b, b + 0.09)); d = np.minimum(d, rect_sd(x, y, -0.055, -0.035, b, b + 0.09))
+    d = np.minimum(d, rect_sd(x, y, -0.055, 0.055, b + 0.08, b + 0.10))
+    return d
+
+def g2h_local(obs, which):
+    R = quat_to_mat(obs[..., F['pot_quat']])
+    g = obs[..., F[f'gripper{which}_to_handle{which}']]
+    return np.einsum('...ji,...j->...i', R, g)   # in pot frame
+
+--- orig TRAIN r1, yaw>=40 (n=16), clean share 0.75, b=0.07
+  ep   4 yaw +49.8 t_touch  31 clean 1 | tipA (x,y) ( +25.6,+129.2) sd  +9.4 | tipB ( +85.9, +80.4) sd +19.0 | eef-rel-handle xy at t=0,8,16,24,touch: (-96,+58) (-81,+51) (-59,+49) (-51,+55) (-56,+50)
+  ep  12 yaw +48.7 t_touch  23 clean 1 | tipA (x,y) ( +23.1,+115.3) sd +11.9 | tipB ( +83.3, +66.3) sd +13.3 | eef-rel-handle xy at t=0,8,16,24,touch: (-68,+83) (-69,+71) (-50,+69) (-54,+64) (-54,+64)
+  ep  14 yaw +41.4 t_touch  20 clean 0 | tipA (x,y) (  +3.0,+114.5) sd +32.0 | tipB ( +65.9, +69.0) sd  -1.0 | eef-rel-handle xy at t=0,8,16,24,touch: (-41,+95) (-40,+73) (-30,+68) (-35,+63) (-35,+63)
+  ep  15 yaw +42.5 t_touch  27 clean 1 | tipA (x,y) ( +24.0,+115.8) sd +11.0 | tipB ( +88.4, +72.3) sd +18.5 | eef-rel-handle xy at t=0,8,16,24,touch: (-66,+55) (-71,+56) (-62,+62) (-59,+62) (-57,+61)
+  ep  28 yaw +55.5 t_touch  26 clean 0 | tipA (x,y) ( +42.4,+114.9) sd  -7.4 | tipB ( +92.3, +55.6) sd +22.3 | eef-rel-handle xy at t=0,8,16,24,touch: (-81,+116) (-87,+96) (-73,+80) (-69,+71) (-68,+70)
+  ep  30 yaw +47.5 t_touch  23 clean 1 | tipA (x,y) ( +17.4,+121.0) sd +17.6 | tipB ( +77.9, +72.7) sd  +8.4 | eef-rel-handle xy at t=0,8,16,24,touch: (-40,+84) (-57,+70) (-47,+67) (-48,+58) (-48,+58)
+  ep  34 yaw +50.4 t_touch  27 clean 1 | tipA (x,y) ( +19.9,+116.9) sd +15.1 | tipB ( +78.3, +65.8) sd  +8.3 | eef-rel-handle xy at t=0,8,16,24,touch: (-60,+61) (-60,+56) (-43,+63) (-48,+65) (-49,+64)
+  ep  47 yaw +53.5 t_touch  30 clean 0 | tipA (x,y) ( +31.2,+117.1) sd  +3.8 | tipB ( +85.3, +61.5) sd +15.3 | eef-rel-handle xy at t=0,8,16,24,touch: (-108,+90) (-87,+76) (-65,+66) (-60,+66) (-59,+66)
+  ep  58 yaw +55.5 t_touch  32 clean 1 | tipA (x,y) ( +23.2,+117.4) sd +11.8 | tipB ( +80.1, +64.6) sd +10.1 | eef-rel-handle xy at t=0,8,16,24,touch: (-88,+103) (-58,+77) (-39,+72) (-45,+70) (-52,+64)
+  ep  74 yaw +47.9 t_touch  21 clean 1 | tipA (x,y) ( +20.9,+116.5) sd +14.1 | tipB ( +77.5, +63.4) sd  +7.5 | eef-rel-handle xy at t=0,8,16,24,touch: (-85,+64) (-73,+60) (-52,+66) (-50,+65) (-50,+65)
+  ep  76 yaw +43.0 t_touch  18 clean 1 | tipA (x,y) ( +16.2,+112.6) sd +18.8 | tipB ( +78.8, +66.7) sd  +8.8 | eef-rel-handle xy at t=0,8,16,24,touch: (-68,+95) (-60,+74) (-45,+68) (-48,+65) (-48,+65)
+  ep  77 yaw +46.4 t_touch  27 clean 1 | tipA (x,y) ( +28.5,+119.5) sd  +6.5 | tipB ( +89.6, +71.9) sd +19.7 | eef-rel-handle xy at t=0,8,16,24,touch: (-84,+89) (-74,+70) (-61,+61) (-60,+61) (-60,+59)
+  ep  85 yaw +58.0 t_touch  26 clean 1 | tipA (x,y) ( +25.8,+115.4) sd  +9.2 | tipB ( +77.2, +57.2) sd  +7.2 | eef-rel-handle xy at t=0,8,16,24,touch: (-81,+113) (-69,+84) (-48,+72) (-51,+69) (-52,+69)
+  ep  89 yaw +52.1 t_touch  23 clean 1 | tipA (x,y) ( +23.8,+117.8) sd +11.2 | tipB ( +78.8, +63.0) sd  +8.8 | eef-rel-handle xy at t=0,8,16,24,touch: (-58,+114) (-49,+81) (-42,+70) (-51,+65) (-51,+65)
+  ep  94 yaw +41.3 t_touch  23 clean 1 | tipA (x,y) ( +22.4,+115.7) sd +12.6 | tipB ( +87.0, +72.7) sd +17.3 | eef-rel-handle xy at t=0,8,16,24,touch: (-47,+119) (-54,+87) (-46,+76) (-55,+61) (-55,+61)
+  ep  97 yaw +48.6 t_touch  33 clean 0 | tipA (x,y) ( +31.9,+124.8) sd  +3.1 | tipB ( +90.8, +74.3) sd +21.3 | eef-rel-handle xy at t=0,8,16,24,touch: (-116,+70) (-93,+61) (-73,+60) (-63,+63) (-62,+55)
+--- best_2 TARGET r1, yaw>=40 (n=16), clean share 0.06, b=0.084
+  ep   4 yaw +49.8 t_touch  22 clean 0 | tipA (x,y) ( +20.9,+131.0) sd +14.1 | tipB ( +77.4, +77.9) sd  -6.1 | eef-rel-handle xy at t=0,8,16,24,touch: (-96,+72) (-75,+58) (-60,+61) (-50,+64) (-50,+64)
+  ep  12 yaw +48.7 t_touch  13 clean 0 | tipA (x,y) ( +26.7,+122.1) sd  +8.3 | tipB ( +82.8, +68.4) sd  -1.2 | eef-rel-handle xy at t=0,8,16,24,touch: (-68,+97) (-65,+81) (-55,+73) (-55,+73) (-55,+73)
+  ep  14 yaw +41.4 t_touch  12 clean 0 | tipA (x,y) (  -0.4,+123.0) sd +34.6 | tipB ( +58.9, +72.8) sd -11.2 | eef-rel-handle xy at t=0,8,16,24,touch: (-41,+109) (-33,+78) (-30,+71) (-30,+71) (-30,+71)
+  ep  15 yaw +42.5 t_touch  16 clean 0 | tipA (x,y) ( +27.2,+122.7) sd  +7.8 | tipB ( +87.7, +74.0) sd  +3.7 | eef-rel-handle xy at t=0,8,16,24,touch: (-66,+69) (-70,+67) (-58,+70) (-58,+70) (-58,+70)
+  ep  28 yaw +55.5 t_touch  14 clean 1 | tipA (x,y) ( +63.9,+115.4) sd  +8.9 | tipB (+108.9, +52.2) sd +24.9 | eef-rel-handle xy at t=0,8,16,24,touch: (-81,+130) (-86,+108) (-87,+85) (-87,+85) (-87,+85)
+  ep  30 yaw +47.5 t_touch  16 clean 0 | tipA (x,y) ( +26.0,+118.6) sd  +9.0 | tipB ( +83.9, +66.9) sd  -0.1 | eef-rel-handle xy at t=0,8,16,24,touch: (-40,+98) (-53,+80) (-55,+76) (-55,+76) (-55,+76)
+  ep  34 yaw +50.4 t_touch  16 clean 0 | tipA (x,y) ( +20.5,+133.1) sd +14.5 | tipB ( +73.2, +76.1) sd  -7.9 | eef-rel-handle xy at t=0,8,16,24,touch: (-60,+74) (-58,+67) (-47,+64) (-47,+64) (-47,+64)
+  ep  47 yaw +53.5 t_touch  19 clean 0 | tipA (x,y) ( +30.8,+131.5) sd  +4.2 | tipB ( +78.3, +70.2) sd  -5.7 | eef-rel-handle xy at t=0,8,16,24,touch: (-108,+104) (-82,+82) (-62,+69) (-55,+68) (-55,+68)
+  ep  58 yaw +55.5 t_touch  22 clean 0 | tipA (x,y) ( +18.9,+126.4) sd +16.1 | tipB ( +70.9, +68.9) sd -13.1 | eef-rel-handle xy at t=0,8,16,24,touch: (-88,+117) (-56,+82) (-47,+72) (-46,+71) (-46,+71)
+  ep  74 yaw +47.9 t_touch   9 clean 0 | tipA (x,y) ( +36.9,+128.2) sd  -1.9 | tipB ( +87.3, +69.6) sd  +3.3 | eef-rel-handle xy at t=0,8,16,24,touch: (-85,+78) (-66,+72) (-62,+70) (-62,+70) (-62,+70)
+  ep  76 yaw +43.0 t_touch   8 clean 0 | tipA (x,y) ( +22.9,+114.0) sd +12.1 | tipB ( +80.9, +64.1) sd  -3.1 | eef-rel-handle xy at t=0,8,16,24,touch: (-68,+109) (-52,+80) (-52,+80) (-52,+80) (-52,+80)
+  ep  77 yaw +46.4 t_touch  15 clean 0 | tipA (x,y) ( +47.0,+134.7) sd  -8.0 | tipB ( +89.0, +92.8) sd +10.1 | eef-rel-handle xy at t=0,8,16,24,touch: (-84,+103) (-69,+81) (-69,+55) (-69,+55) (-69,+55)
+  ep  85 yaw +58.0 t_touch  16 clean 0 | tipA (x,y) ( +34.2,+124.5) sd  +0.8 | tipB ( +79.9, +61.8) sd  -4.1 | eef-rel-handle xy at t=0,8,16,24,touch: (-81,+126) (-70,+94) (-58,+76) (-58,+76) (-58,+76)
+  ep  89 yaw +52.1 t_touch  13 clean 0 | tipA (x,y) ( +19.3,+128.6) sd +15.7 | tipB ( +69.1, +69.1) sd -14.9 | eef-rel-handle xy at t=0,8,16,24,touch: (-58,+128) (-45,+81) (-45,+70) (-45,+70) (-45,+70)
+  ep  94 yaw +41.3 t_touch  13 clean 0 | tipA (x,y) ( +23.1,+115.5) sd +11.9 | tipB ( +82.6, +68.6) sd  -1.4 | eef-rel-handle xy at t=0,8,16,24,touch: (-47,+133) (-50,+91) (-53,+77) (-53,+77) (-53,+77)
+  ep  97 yaw +48.6 t_touch  24 clean 0 | tipA (x,y) ( +26.9,+124.6) sd  +8.1 | tipB ( +82.5, +70.4) sd  -1.5 | eef-rel-handle xy at t=0,8,16,24,touch: (-116,+84) (-90,+69) (-71,+67) (-55,+71) (-55,+71)
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 9 of at most 150:
+```
+train fall-back>0.01: 2 /100; handle sprung back>0.05: 12
+target fall-back>0.01: 2 /20; handle sprung back>0.05: 7
+train final hinge among opened-ever: mean 0.38916406  target 0.3816015
+fraction of eps ever >0.3: tr 0.94 tg 0.9
+train final hinge quantiles (opened) [0.343 0.38  0.4   0.401]
+target final hinge quantiles (opened) [0.308 0.383 0.399 0.4  ]
+train late q1,q2,handle_to_eef_y mean/std: [ 0.0235 -0.0064 -0.0075] [0.0066 0.0018 0.0016]
+target late: [ 0.0399 -0.0014 -0.0203] [0.0008 0.0042 0.0052]
+train q1 quantiles [0.0132 0.0157 0.0228 0.0325 0.0386]
+corr(q1, last hinge) train: 0.6420590401922124
+
+```

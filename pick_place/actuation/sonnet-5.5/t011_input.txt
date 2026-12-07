@@ -1,0 +1,13 @@
+OUTPUT of code run 9 of at most 150:
+```
+dist bins [0, 0.06, 0.08, 0.1, 0.13, 0.17, 0.25]
+TRAIN orig   frac a7>0 : [0.61 0.61 0.4  0.17 0.1  0.18]
+TARGET orig  frac a7>0 : [0.56 0.61 0.41 0.28 0.14 0.28]
+TARGET vel x1.4 acc x1.0: [0.51 0.55 0.37 0.16 0.06 0.09]  mean a7 diff from orig 0.169
+TARGET vel x1.0 acc x2.0: [0.57 0.64 0.41 0.34 0.18 0.29]  mean a7 diff from orig 0.134
+TARGET vel x1.4 acc x2.0: [0.54 0.57 0.36 0.17 0.08 0.1 ]  mean a7 diff from orig 0.222
+TARGET vel x1.4 acc x1.5: [0.52 0.56 0.36 0.16 0.07 0.09]  mean a7 diff from orig 0.197
+TARGET vel x1.7 acc x2.0: [0.5  0.53 0.35 0.14 0.07 0.08]  mean a7 diff from orig 0.279
+TARGET vel x2.0 acc x2.0: [0.46 0.51 0.36 0.13 0.08 0.08]  mean a7 diff from orig 0.317
+
+```

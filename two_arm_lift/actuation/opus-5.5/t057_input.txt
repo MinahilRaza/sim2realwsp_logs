@@ -1,0 +1,13 @@
+OUTPUT of code run 56 of at most 150:
+```
+target kd 5.66 | orig rho med 1.036 p95 1.327 frac>1 0.700 | A rho med 1.018 p95 1.246 frac>1 0.645
+target kd 7.07 | orig rho med 1.020 p95 1.292 frac>1 0.618 | A rho med 1.010 p95 1.211 frac>1 0.615
+target kd 8.50 | orig rho med 1.008 p95 1.268 frac>1 0.583 | A rho med 1.006 p95 1.180 frac>1 0.598
+target kd 14.14 | orig rho med 1.001 p95 1.203 frac>1 0.517 | A rho med 1.002 p95 1.134 frac>1 0.540
+train  kd 5.66 | orig rho med 1.035 p95 1.378 frac>1 0.697 | A rho med 1.017 p95 1.417 frac>1 0.628
+train  kd 7.07 | orig rho med 1.023 p95 1.336 frac>1 0.622 | A rho med 1.013 p95 1.367 frac>1 0.603
+train  kd 8.50 | orig rho med 1.013 p95 1.289 frac>1 0.593 | A rho med 1.010 p95 1.322 frac>1 0.588
+train  kd 14.14 | orig rho med 1.000 p95 1.162 frac>1 0.488 | A rho med 1.003 p95 1.171 frac>1 0.548
+notes updated
+
+```

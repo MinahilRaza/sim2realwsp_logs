@@ -1,0 +1,21 @@
+OUTPUT of code run 12 of at most 150:
+```
+robot0: |fk quat - eef_quat| up to sign: max 0.0005790609482462794  share needing sign flip 0.0
+   eef_quat mean [ 0.7691  0.5547  0.08   -0.1926]  min [ 0.4237  0.053  -0.0274 -0.2984]  max [ 0.9891  0.9013  0.1642 -0.0001]
+   eef_quat_site mean [-0.1511 -0.9113 -0.1909  0.0797]  min [-0.6602 -0.9998 -0.3192  0.    ]  max [0.3377 0.9998 0.1195 0.1475]
+   site vs same: max diff 1.8382401
+   site vs neg: max diff 1.7663429
+   site = +-eef_quat? max diff up to sign 0.76142395  share with sign -1: 0.98754
+   sign of components (share >0): eef_quat [1.     1.     0.9887 0.    ]  site [0.273  0.0125 0.0162 1.    ]
+   normalised std of eef_quat fields [0.1452 0.1992 0.0493 0.0819]  site [0.2396 0.2328 0.0925 0.0336]
+robot1: |fk quat - eef_quat| up to sign: max 0.0004611620454213483  share needing sign flip 0.0038
+   eef_quat mean [ 0.8266 -0.5534  0.0265  0.0284]  min [ 0.6753 -0.7349 -0.0737 -0.0758]  max [ 0.9293 -0.3692  0.1331  0.0857]
+   eef_quat_site mean [0.4548 0.0895 0.0066 0.0474]  min [-0.9996 -0.396  -0.0626  0.    ]  max [0.9999 0.3667 0.065  0.1532]
+   site vs same: max diff 1.847642
+   site vs neg: max diff 1.8471494
+   site = +-eef_quat? max diff up to sign 0.7653184  share with sign -1: 0.26666
+   sign of components (share >0): eef_quat [1.     0.     0.5068 0.8285]  site [0.7333 0.7296 0.658  1.    ]
+   normalised std of eef_quat fields [0.0455 0.0694 0.0522 0.0259]  site [0.8801 0.2113 0.0392 0.0364]
+pot_quat ranges: min [-0.1926 -0.4363  0.4259 -0.5642]  max [0.5165 0.5522 1.     0.7952]  target min [-0.0926 -0.1418  0.3564 -0.4216]  max [0.153  0.0678 1.     0.9247]
+
+```

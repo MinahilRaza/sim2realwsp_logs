@@ -1,0 +1,19 @@
+OUTPUT of code run 95 of at most 150:
+```
+k=0.00 train: far: open-frac 0.18->0.18 preopen: open-frac 0.20->0.20 open: open-frac 0.87->0.87 turn: open-frac 0.55->0.55 pull: open-frac 0.36->0.36 done: open-frac 0.00->0.00
+k=0.00 target: far: open-frac 0.18->0.18 preopen: open-frac 0.18->0.18 open: open-frac 0.43->0.43 turn: open-frac 0.60->0.60 pull: open-frac 0.29->0.29 done: open-frac 0.00->0.00
+k=0.05 train: far: open-frac 0.18->0.03 preopen: open-frac 0.20->0.07 open: open-frac 0.87->0.81 turn: open-frac 0.55->0.66 pull: open-frac 0.36->0.96 done: open-frac 0.00->0.38
+k=0.05 target: far: open-frac 0.18->0.03 preopen: open-frac 0.18->0.05 open: open-frac 0.43->0.61 turn: open-frac 0.60->0.72 pull: open-frac 0.29->0.70 done: open-frac 0.00->0.69
+k=0.10 train: far: open-frac 0.18->0.01 preopen: open-frac 0.20->0.01 open: open-frac 0.87->0.75 turn: open-frac 0.55->0.74 pull: open-frac 0.36->1.00 done: open-frac 0.00->0.98
+k=0.10 target: far: open-frac 0.18->0.02 preopen: open-frac 0.18->0.02 open: open-frac 0.43->0.76 turn: open-frac 0.60->0.75 pull: open-frac 0.29->1.00 done: open-frac 0.00->1.00
+k=0.15 train: far: open-frac 0.18->0.00 preopen: open-frac 0.20->0.00 open: open-frac 0.87->0.66 turn: open-frac 0.55->0.78 pull: open-frac 0.36->1.00 done: open-frac 0.00->1.00
+k=0.15 target: far: open-frac 0.18->0.01 preopen: open-frac 0.18->0.00 open: open-frac 0.43->0.73 turn: open-frac 0.60->0.73 pull: open-frac 0.29->1.00 done: open-frac 0.00->1.00
+k=0.20 train: far: open-frac 0.18->0.00 preopen: open-frac 0.20->0.00 open: open-frac 0.87->0.59 turn: open-frac 0.55->0.82 pull: open-frac 0.36->1.00 done: open-frac 0.00->1.00
+k=0.20 target: far: open-frac 0.18->0.00 preopen: open-frac 0.18->0.00 open: open-frac 0.43->0.72 turn: open-frac 0.60->0.75 pull: open-frac 0.29->1.00 done: open-frac 0.00->1.00
+approach n 3288 frac saturated arm actions 0.33  of those, frac still saturated same sign after cf 0.871
+non-saturated: mean|da| per joint 0.491  mean|a| per joint 0.363  sign flips frac 0.438
+d in (0.2,0.3]: mean |da| arm 0.226, mean da per joint [ 0.04 -0.    0.    0.75 -0.14  0.54  0.04]
+d in (0.12,0.2]: mean |da| arm 0.335, mean da per joint [ 0.08 -0.    0.    1.06 -0.37  0.62  0.2 ]
+d in (0.065,0.12]: mean |da| arm 0.425, mean da per joint [ 0.05 -0.2   0.    1.26 -0.5   0.72  0.21]
+
+```

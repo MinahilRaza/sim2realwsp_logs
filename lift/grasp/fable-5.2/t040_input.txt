@@ -1,0 +1,27 @@
+OUTPUT of code run 39 of at most 150:
+```
+final state of failed episodes:
+ env ep | last lifted step | tilt at end | cube z | dist | opening | u (grip cmd) | mean a7 last 30 | mean |arm action| last 30 | steps since last lifted
+ train    8 |  460 |  90.0 | 0.8204 | 0.0705 | 0.0195 | -0.0 | +0.15 | 0.159 | 39
+ train   22 |  319 |  42.8 | 0.8324 | 0.0425 | 0.0010 | +1.0 | +0.52 | 0.020 | 180
+ train   37 |  163 |  89.9 | 0.8210 | 0.0448 | 0.0140 | +0.2 | +0.07 | 0.268 | 336
+ train   38 |  491 |  36.4 | 0.8336 | 0.0389 | 0.0051 | +1.0 | +0.62 | 0.223 | 8
+ train   57 |  191 |  90.0 | 0.8207 | 0.0533 | 0.0010 | +1.0 | +1.00 | 0.008 | 308
+ train   65 |  185 |  90.0 | 0.8208 | 0.0524 | 0.0010 | +1.0 | +1.00 | 0.012 | 314
+ train   84 |  138 |  90.0 | 0.8216 | 0.0507 | 0.0800 | -1.0 | -0.32 | 0.005 | 361
+ train   86 |  233 |  90.0 | 0.8210 | 0.0594 | 0.0785 | -1.0 | -0.27 | 0.239 | 266
+ train   89 |  312 |  90.0 | 0.8213 | 0.0528 | 0.0010 | +1.0 | +1.00 | 0.028 | 187
+ target   6 |   -1 |   2.2 | 0.8274 | 0.0155 | 0.0414 | +1.0 | +0.41 | 0.340 | 500
+ target  15 |   -1 |  90.0 | 0.8212 | 0.0524 | 0.0010 | +1.0 | +0.55 | 0.005 | 500
+ target  16 |   -1 |   0.0 | 0.8200 | 0.0390 | 0.0773 | -1.0 | -0.54 | 0.472 | 500
+ train ep 8 : t460: tilt 43.7 open 10.8 d  41.1 | t465: tilt 95.8 open  3.1 d  66.3 | t470: tilt 90.1 open  2.0 d  68.7 | t475: tilt 90.0 open  1.6 d  72.6 | t480: tilt 90.0 open  1.3 d  72.8 | t485: tilt 90.0 open  1.0 d  71.9 | t490: tilt 90.0 open  1.0 d  70.4 | t495: tilt 90.0 open  1.0 d  68.7
+ train ep 22 : t319: tilt 37.6 open 10.9 d  34.7 | t341: tilt 38.5 open  1.6 d  41.8 | t363: tilt 41.9 open  1.0 d  42.6 | t385: tilt 42.4 open  1.0 d  42.6 | t407: tilt 42.6 open  1.0 d  42.5 | t429: tilt 42.6 open  1.0 d  42.5 | t451: tilt 42.7 open  1.0 d  42.5 | t473: tilt 42.7 open  1.0 d  42.5 | t495: tilt 42.8 open  1.0 d  42.5
+ train ep 37 : t163: tilt 40.0 open 52.9 d  20.9 | t205: tilt 97.3 open 11.5 d  36.8 | t247: tilt 98.5 open  8.3 d  38.8 | t289: tilt 96.8 open  8.0 d  40.8 | t331: tilt 89.2 open 15.1 d  44.4 | t373: tilt 89.8 open 20.5 d  48.1 | t415: tilt 90.0 open 20.7 d  45.6 | t457: tilt 90.1 open 20.4 d  45.4 | t499: tilt 89.9 open 14.0 d  44.8
+ train ep 38 : t491: tilt 38.1 open 10.6 d  36.4 | t492: tilt 41.2 open  7.1 d  41.0 | t493: tilt 38.0 open  5.1 d  38.5 | t494: tilt 38.0 open  5.4 d  38.5 | t495: tilt 37.9 open  5.4 d  38.5 | t496: tilt 37.3 open  5.3 d  38.6 | t497: tilt 36.9 open  5.2 d  38.6 | t498: tilt 36.6 open  5.2 d  38.8 | t499: tilt 36.4 open  5.1 d  38.9
+ train ep 57 : t191: tilt 24.5 open 31.0 d  33.7 | t229: tilt 90.0 open  1.0 d  56.2 | t267: tilt 90.0 open  1.0 d  53.5 | t305: tilt 90.0 open  1.0 d  53.2 | t343: tilt 90.0 open  1.0 d  53.2 | t381: tilt 90.0 open  1.0 d  53.3 | t419: tilt 90.0 open  1.0 d  53.3 | t457: tilt 90.0 open  1.0 d  53.3 | t495: tilt 90.0 open  1.0 d  53.3
+
+normalised orientation readings: obs 3,4 (quat x,y) sd 0.092 0.089 ; max |normalised value| in data: 8.0 8.6
+fraction of all recorded states with tilt > 20 deg: 0.0648 ; > 60 deg: 0.0356
+in training data only: tilt > 20: 0.0582, > 60: 0.0351
+
+```

@@ -1,0 +1,29 @@
+OUTPUT of code run 23 of at most 150:
+```
+n votes under A 90 episodes [1, 2, 3, 4, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 18]
+base a7 0.279 matched train a7 -0.416
+  cube_pos             mean a7 0.324 frac neg 0.07
+  cube_quat            mean a7 0.092 frac neg 0.37
+  gripper_to_cube_pos  mean a7 0.277 frac neg 0.06
+  joint_pos            mean a7 0.209 frac neg 0.14
+  joint_pos_cos        mean a7 0.211 frac neg 0.24
+  joint_pos_sin        mean a7 0.242 frac neg 0.11
+  joint_vel            mean a7 0.161 frac neg 0.32
+  joint_acc            mean a7 0.323 frac neg 0.10
+  eef_pos              mean a7 0.276 frac neg 0.06
+  eef_quat             mean a7 0.117 frac neg 0.44
+  eef_quat_site        mean a7 0.180 frac neg 0.29
+  gripper_qpos         mean a7 0.284 frac neg 0.01
+  gripper_qvel         mean a7 0.156 frac neg 0.26
+  swap acc joint 0: mean a7 0.274 frac neg 0.01
+  swap acc joint 1: mean a7 0.287 frac neg 0.02
+  swap acc joint 2: mean a7 0.264 frac neg 0.21
+  swap acc joint 3: mean a7 0.332 frac neg 0.04
+  swap acc joint 4: mean a7 0.287 frac neg 0.04
+  swap acc joint 5: mean a7 0.295 frac neg 0.07
+  swap acc joint 6: mean a7 0.238 frac neg 0.08
+mean acc at votes (target) [ 0.053 -0.028  0.139 -0.05   0.136 -0.028  0.2  ]  matched train [ 0.053 -0.168  0.115 -0.166 -0.017  0.071  0.009]
+std acc descent: train [0.329 0.116 0.54  0.127 0.271 0.318 0.137] target [0.111 0.094 0.289 0.064 0.157 0.108 0.146]
+std acc hold: train [0.715 0.664 1.227 0.768 0.632 0.62  0.686] target [0.306 0.129 0.464 0.113 0.436 0.22  0.388]
+
+```

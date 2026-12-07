@@ -1,0 +1,46 @@
+OUTPUT of code run 10 of at most 150:
+```
+TARGET
+seed  0 succ 1: t_close 71 eefz@close 0.951 min eefz(+25) 0.895 qmin(+25) 0.021 | first moved t 94 | tipped>45 at -1 | max milk z 1.004 at 147 | close onsets 158 | grasp steps 21 | final milk [-0.007  0.194  0.862] tilt 0
+seed  1 succ 0: t_close 94 eefz@close 0.946 min eefz(+25) 0.915 qmin(+25) 0.005 | first moved t 110 | tipped>45 at -1 | max milk z 0.929 at 355 | close onsets 67 | grasp steps 0 | final milk [ 0.087 -0.04   0.862] tilt 0
+seed  2 succ 1: t_close 61 eefz@close 0.895 min eefz(+25) 0.893 qmin(+25) 0.022 | first moved t 67 | tipped>45 at -1 | max milk z 0.989 at 102 | close onsets 204 | grasp steps 48 | final milk [-0.034  0.112  0.862] tilt 0
+seed  3 succ 1: t_close 99 eefz@close 0.925 min eefz(+25) 0.897 qmin(+25) 0.011 | first moved t 116 | tipped>45 at -1 | max milk z 0.992 at 206 | close onsets 134 | grasp steps 95 | final milk [-0.067  0.154  0.862] tilt 0
+seed  4 succ 0: t_close 92 eefz@close 0.954 min eefz(+25) 0.910 qmin(+25) 0.015 | first moved t 111 | tipped>45 at 126 | max milk z 0.869 at 124 | close onsets 142 | grasp steps 0 | final milk [ 0.222 -0.426  0.838] tilt 90
+seed  5 succ 0: t_close 74 eefz@close 0.972 min eefz(+25) 0.906 qmin(+25) 0.015 | first moved t 103 | tipped>45 at -1 | max milk z 0.902 at 151 | close onsets 59 | grasp steps 5 | final milk [ 0.017 -0.045  0.867] tilt 15
+seed  6 succ 1: t_close 57 eefz@close 0.992 min eefz(+25) 0.909 qmin(+25) 0.022 | first moved t 95 | tipped>45 at -1 | max milk z 0.990 at 147 | close onsets 164 | grasp steps 58 | final milk [-0.049  0.145  0.87 ] tilt 32
+seed  7 succ 1: t_close 65 eefz@close 0.952 min eefz(+25) 0.887 qmin(+25) 0.020 | first moved t 91 | tipped>45 at -1 | max milk z 1.011 at 139 | close onsets 178 | grasp steps 66 | final milk [-0.027  0.178  0.862] tilt 0
+seed  8 succ 1: t_close 69 eefz@close 0.894 min eefz(+25) 0.888 qmin(+25) 0.025 | first moved t 77 | tipped>45 at -1 | max milk z 1.002 at 119 | close onsets 190 | grasp steps 53 | final milk [-0.023  0.164  0.862] tilt 0
+seed  9 succ 1: t_close 60 eefz@close 0.961 min eefz(+25) 0.888 qmin(+25) 0.020 | first moved t 87 | tipped>45 at -1 | max milk z 0.998 at 131 | close onsets 169 | grasp steps 52 | final milk [-0.043  0.178  0.869] tilt 36
+seed 10 succ 1: t_close 63 eefz@close 0.922 min eefz(+25) 0.889 qmin(+25) 0.027 | first moved t 83 | tipped>45 at 139 | max milk z 1.006 at 119 | close onsets 182 | grasp steps 54 | final milk [-0.041  0.199  0.851] tilt 74
+seed 11 succ 1: t_close 77 eefz@close 0.987 min eefz(+25) 0.912 qmin(+25) 0.022 | first moved t 117 | tipped>45 at -1 | max milk z 1.010 at 177 | close onsets 159 | grasp steps 68 | final milk [0.024 0.172 0.862] tilt 0
+seed 12 succ 1: t_close 53 eefz@close 0.977 min eefz(+25) 0.893 qmin(+25) 0.023 | first moved t 82 | tipped>45 at -1 | max milk z 1.009 at 136 | close onsets 171 | grasp steps 58 | final milk [-0.042  0.158  0.865] tilt 40
+seed 15 succ 0: t_close 47 eefz@close 0.982 min eefz(+25) 0.916 qmin(+25) 0.025 | first moved t 77 | tipped>45 at 108 | max milk z 0.940 at 99 | close onsets 108 | grasp steps 21 | final milk [ 0.082 -0.105  0.838] tilt 90
+seed 24 succ 0: t_close 88 eefz@close 0.966 min eefz(+25) 0.903 qmin(+25) 0.021 | first moved t 117 | tipped>45 at 144 | max milk z 0.882 at 140 | close onsets 84 | grasp steps 17 | final milk [ 0.152 -0.063  0.838] tilt 90
+seed 25 succ 0: t_close 70 eefz@close 0.981 min eefz(+25) 0.906 qmin(+25) 0.020 | first moved t 99 | tipped>45 at -1 | max milk z 0.940 at 306 | close onsets 88 | grasp steps 22 | final milk [ 0.029 -0.049  0.862] tilt 0
+seed 35 succ 0: t_close 92 eefz@close 0.938 min eefz(+25) 0.914 qmin(+25) 0.002 | first moved t 190 | tipped>45 at 214 | max milk z 0.867 at 198 | close onsets 157 | grasp steps 0 | final milk [ 0.184 -0.346  0.838] tilt 90
+seed 37 succ 0: t_close 84 eefz@close 0.963 min eefz(+25) 0.911 qmin(+25) 0.019 | first moved t 112 | tipped>45 at 223 | max milk z 0.870 at 113 | close onsets 89 | grasp steps 128 | final milk [ 0.069 -0.068  0.853] tilt 75
+seed 39 succ 0: t_close 110 eefz@close 0.929 min eefz(+25) 0.890 qmin(+25) 0.020 | first moved t 125 | tipped>45 at 140 | max milk z 0.867 at 135 | close onsets 166 | grasp steps 0 | final milk [ 0.255 -0.391  0.859] tilt 60
+seed 40 succ 0: t_close 98 eefz@close 0.966 min eefz(+25) 0.913 qmin(+25) 0.005 | first moved t 130 | tipped>45 at 149 | max milk z 0.885 at 499 | close onsets 28 | grasp steps 272 | final milk [ 0.229 -0.464  0.885] tilt 58
+TRAIN matched
+seed  0 succ 1: t_close 72 eefz@close 0.949 min eefz(+25) 0.934 qmin(+25) 0.015 | first moved t 83 | tipped>45 at -1 | max milk z 0.999 at 125 | close onsets 176 | grasp steps 47 | final milk [0.018 0.174 0.881] tilt 0
+seed  1 succ 1: t_close 95 eefz@close 0.946 min eefz(+25) 0.924 qmin(+25) 0.024 | first moved t 101 | tipped>45 at 177 | max milk z 0.987 at 161 | close onsets 163 | grasp steps 61 | final milk [-0.019  0.228  0.875] tilt 58
+seed  2 succ 1: t_close 49 eefz@close 0.934 min eefz(+25) 0.933 qmin(+25) 0.024 | first moved t 56 | tipped>45 at -1 | max milk z 0.968 at 83 | close onsets 201 | grasp steps 37 | final milk [-0.01   0.105  0.881] tilt 0
+seed  3 succ 1: t_close 98 eefz@close 0.929 min eefz(+25) 0.925 qmin(+25) 0.016 | first moved t 114 | tipped>45 at 193 | max milk z 0.987 at 181 | close onsets 163 | grasp steps 78 | final milk [0.028 0.177 0.876] tilt 51
+seed  4 succ 1: t_close 94 eefz@close 0.953 min eefz(+25) 0.944 qmin(+25) 0.019 | first moved t 111 | tipped>45 at 184 | max milk z 0.973 at 168 | close onsets 157 | grasp steps 79 | final milk [0.037 0.185 0.877] tilt 55
+seed  5 succ 0: t_close 76 eefz@close 0.970 min eefz(+25) 0.930 qmin(+25) 0.018 | first moved t 92 | tipped>45 at 115 | max milk z 0.900 at 499 | close onsets 84 | grasp steps 182 | final milk [ 0.219 -0.463  0.9  ] tilt 32
+seed  6 succ 1: t_close 57 eefz@close 0.992 min eefz(+25) 0.929 qmin(+25) 0.021 | first moved t 82 | tipped>45 at -1 | max milk z 0.984 at 112 | close onsets 192 | grasp steps 40 | final milk [0.01  0.175 0.881] tilt 0
+seed  7 succ 1: t_close 65 eefz@close 0.952 min eefz(+25) 0.901 qmin(+25) 0.020 | first moved t 87 | tipped>45 at -1 | max milk z 1.030 at 131 | close onsets 179 | grasp steps 62 | final milk [0.019 0.231 0.884] tilt 41
+seed  8 succ 1: t_close 54 eefz@close 0.939 min eefz(+25) 0.929 qmin(+25) 0.030 | first moved t 65 | tipped>45 at -1 | max milk z 0.967 at 101 | close onsets 193 | grasp steps 50 | final milk [-0.035  0.161  0.881] tilt 0
+seed  9 succ 1: t_close 56 eefz@close 0.974 min eefz(+25) 0.933 qmin(+25) 0.027 | first moved t 78 | tipped>45 at -1 | max milk z 0.988 at 105 | close onsets 187 | grasp steps 36 | final milk [0.02  0.158 0.881] tilt 0
+seed 10 succ 1: t_close 61 eefz@close 0.930 min eefz(+25) 0.926 qmin(+25) 0.030 | first moved t 67 | tipped>45 at 119 | max milk z 0.990 at 95 | close onsets 200 | grasp steps 44 | final milk [-0.029  0.179  0.838] tilt 90
+seed 11 succ 1: t_close 78 eefz@close 0.987 min eefz(+25) 0.934 qmin(+25) 0.016 | first moved t 104 | tipped>45 at -1 | max milk z 1.000 at 151 | close onsets 169 | grasp steps 56 | final milk [0.031 0.226 0.881] tilt 37
+seed 12 succ 1: t_close 53 eefz@close 0.978 min eefz(+25) 0.934 qmin(+25) 0.024 | first moved t 70 | tipped>45 at 121 | max milk z 1.007 at 108 | close onsets 179 | grasp steps 38 | final milk [-0.012  0.224  0.88 ] tilt 46
+seed 15 succ 1: t_close 47 eefz@close 0.981 min eefz(+25) 0.932 qmin(+25) 0.022 | first moved t 70 | tipped>45 at -1 | max milk z 0.972 at 88 | close onsets 201 | grasp steps 42 | final milk [-0.002  0.155  0.881] tilt 0
+seed 24 succ 0: t_close 89 eefz@close 0.965 min eefz(+25) 0.907 qmin(+25) 0.020 | first moved t 100 | tipped>45 at 171 | max milk z 0.919 at 167 | close onsets 65 | grasp steps 52 | final milk [ 0.145 -0.037  0.838] tilt 90
+seed 25 succ 1: t_close 70 eefz@close 0.982 min eefz(+25) 0.931 qmin(+25) 0.025 | first moved t 90 | tipped>45 at -1 | max milk z 0.989 at 143 | close onsets 153 | grasp steps 50 | final milk [-0.005  0.224  0.883] tilt 42
+seed 35 succ 1: t_close 94 eefz@close 0.937 min eefz(+25) 0.914 qmin(+25) 0.022 | first moved t 110 | tipped>45 at 191 | max milk z 1.009 at 187 | close onsets 156 | grasp steps 87 | final milk [0.055 0.176 0.884] tilt 31
+seed 37 succ 1: t_close 85 eefz@close 0.964 min eefz(+25) 0.941 qmin(+25) 0.024 | first moved t 100 | tipped>45 at 158 | max milk z 1.003 at 140 | close onsets 179 | grasp steps 53 | final milk [-0.02   0.185  0.874] tilt 58
+seed 39 succ 0: t_close 110 eefz@close 0.929 min eefz(+25) 0.866 qmin(+25) 0.018 | first moved t 129 | tipped>45 at 360 | max milk z 0.885 at 0 | close onsets 193 | grasp steps 0 | final milk [ 0.247 -0.443  0.881] tilt 46
+seed 40 succ 0: t_close 100 eefz@close 0.966 min eefz(+25) 0.902 qmin(+25) 0.018 | first moved t 112 | tipped>45 at -1 | max milk z 0.886 at 275 | close onsets 82 | grasp steps 302 | final milk [ 0.253 -0.469  0.885] tilt 15
+
+```

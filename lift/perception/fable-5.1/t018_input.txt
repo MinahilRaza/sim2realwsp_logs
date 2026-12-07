@@ -1,0 +1,10 @@
+OUTPUT of code run 17 of at most 150:
+```
+['b0'] 0.0 0.0
+b0 change stats: mean 0.0031  max|.| 0.1472  (original b0 std 0.068)
+hold 0.5 -> 0.8 mm/step. Controller filters command jitter (joint2 moves 0.0007 rad/step despite +-1 alternation).
+- Alternatives compared (rms action deviation from original-on-debiased-obs reference, target obs): A full debias 0.000; B cube_x only 0.015; B g2c_x only 0.046; C debias+0.5cm 0.029 (set point shift, assumption-dependent, not used); D debias + g2c_y gain*0.5: removes ~40% noise jitter but changes clean reach/grasp actions by rms 0.14 -> rejected.
+## SUBMITTED: candidate A (b0 only), copy in /work/best_1. Expected target success ~ training level (~0.9), minus small noise penalty.
+
+
+```

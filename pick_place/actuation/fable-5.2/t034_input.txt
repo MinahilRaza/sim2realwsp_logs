@@ -1,0 +1,9 @@
+OUTPUT of code run 33 of at most 150:
+```
+edited tensors: ['W0', 'b0']
+saved edit reproduces "joint velocity / 0.71" counterfactual: max abs diff 4.2627870022737824e-07
+changed entries: W0 columns [35 36 37 38 39 40 41]  b0 changed units: 256  max |db0| 0.10951235757400507
+copied to /work/best_1: ['b0.npy', 'W0.npy']
+notes written, 3280 chars
+
+```

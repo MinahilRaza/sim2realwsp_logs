@@ -1,0 +1,22 @@
+OUTPUT of code run 59 of at most 150:
+```
+reach resid mean -0.09 sd 0.25 (raw sd 0.32)
+turn  resid mean +0.18 sd 0.87 (raw sd 1.33)
+pull  resid mean -0.03 sd 0.95 (raw sd 0.95)
+coef c0,c_hq,c_hinge [-1.64  2.3   2.3 ]
+d a / d Dq-coord, reach median [ 0.01  0.    0.    0.02  0.11 -0.01  0.05 -0.03]
+d a / d Dq-coord, turn  median [ 0.02  0.    0.09  0.04  0.13 -0.    0.06  0.02]
+d a / d Dq-coord, pull  median [-0.03 -0.08  0.04 -0.02  0.06 -0.03  0.04 -0.05]
+== R0.5: a1 onset 0.76 (orig 0.57); stall a [ 0.49  0.12  1.    1.   -0.94  0.71 -0.39 -0.07]
+   train reach  mean|da| [0.   0.01 0.   0.01 0.01 0.   0.01 0.01]
+   train turn   mean|da| [0.   0.   0.01 0.01 0.01 0.   0.01 0.  ]
+   train pull   mean|da| [0.01 0.03 0.01 0.01 0.02 0.01 0.02 0.01]
+   tg succ all  mean|da| [0.01 0.02 0.01 0.   0.02 0.   0.01 0.01]
+== R1.0: a1 onset 0.92 (orig 0.57); stall a [ 0.53  0.55  1.    1.   -1.    0.76 -0.58  0.01]
+   train reach  mean|da| [0.   0.01 0.01 0.01 0.03 0.   0.01 0.01]
+   train turn   mean|da| [0.01 0.   0.02 0.01 0.03 0.   0.01 0.01]
+   train pull   mean|da| [0.02 0.05 0.02 0.01 0.04 0.02 0.03 0.03]
+   tg succ all  mean|da| [0.01 0.03 0.01 0.01 0.04 0.01 0.02 0.02]
+orig stall a [ 0.44 -0.2   1.    1.   -0.52  0.67 -0.23 -0.13]
+
+```

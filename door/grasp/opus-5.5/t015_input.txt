@@ -1,0 +1,7 @@
+OUTPUT of code run 14 of at most 150:
+```
+policy_act vs actions train max err 2.980223123838499e-08  clipped fwd err 2.980223123838499e-08
+target 2.9801622725145194e-08 2.9801622725145194e-08
+per-dim max err train [0. 0. 0. 0. 0. 0. 0. 0.]
+
+```

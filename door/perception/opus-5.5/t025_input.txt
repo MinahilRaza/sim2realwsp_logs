@@ -1,0 +1,14 @@
+OUTPUT of code run 24 of at most 150:
+```
+logistic: P=0.5 at x_cross=0.0098, slope per cm 3.18
+m=0mm: predicted success (clearance model) 0.951; shifted clearance 5/50/95%: [0.015 0.023 0.034]; frac above observed max 0.037: 0.01
+m=2mm: predicted success (clearance model) 0.970; shifted clearance 5/50/95%: [0.017 0.025 0.036]; frac above observed max 0.037: 0.04
+m=3mm: predicted success (clearance model) 0.977; shifted clearance 5/50/95%: [0.018 0.026 0.037]; frac above observed max 0.037: 0.06
+m=4mm: predicted success (clearance model) 0.982; shifted clearance 5/50/95%: [0.019 0.027 0.038]; frac above observed max 0.037: 0.08
+m=5mm: predicted success (clearance model) 0.986; shifted clearance 5/50/95%: [0.02  0.028 0.039]; frac above observed max 0.037: 0.08
+train eps x_cross<0.012: n=2, success 0.00
+train eps x_cross<0.015: n=7, success 0.71
+train eps x_cross<0.017: n=12, success 0.58
+train eps x_cross<0.019: n=26, success 0.77
+
+```

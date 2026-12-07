@@ -1,0 +1,10 @@
+OUTPUT of code run 24 of at most 150:
+```
+train approach: |preclip| quantiles 50/75/90/95%: [0.75 1.42 2.4  2.97]; frac |pre|>1.6: 0.21
+   fast states (|v_j|>0.12 rad/s): n=8505, realized/nominal damping = 0.36; frac where realized <50% of nominal: 0.66
+   fast states: frac pre-clip in direction of velocity 0.95; of those, frac |pre|>1.6: 0.45
+target approach: |preclip| quantiles 50/75/90/95%: [0.6  1.02 1.65 2.19]; frac |pre|>1.6: 0.11
+   fast states (|v_j|>0.12 rad/s): n=3307, realized/nominal damping = 0.60; frac where realized <50% of nominal: 0.40
+   fast states: frac pre-clip in direction of velocity 0.86; of those, frac |pre|>1.6: 0.27
+
+```

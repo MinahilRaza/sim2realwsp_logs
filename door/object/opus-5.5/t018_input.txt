@@ -1,0 +1,18 @@
+OUTPUT of code run 17 of at most 150:
+```
+t at t=30 [0.045 0.015 0.999] r 0.1272
+tr hq bin 0.0 n_ep 20 radial/tang/axial (cm) [12.37 -1.14  2.52] sd [1.02 0.17 0.59] d 0.035 finger 0.0308
+tr hq bin 0.3 n_ep 19 radial/tang/axial (cm) [11.82 -0.76  1.17] sd [0.94 0.15 0.38] d 0.018 finger 0.0351
+tr hq bin 0.6 n_ep 19 radial/tang/axial (cm) [12.4  -0.16  1.05] sd [1.02 0.24 0.29] d 0.015 finger 0.0329
+tr hq bin 0.9 n_ep 18 radial/tang/axial (cm) [12.73  0.51  1.08] sd [0.75 0.22 0.32] d 0.014 finger 0.0302
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-17>", line 33, in <module>
+    v=np.array(v); print(name,'hq bin',lo,'n_ep',len(v),'radial/tang/axial (cm)',(v[:,:3].mean(0)*100).round(2),'sd',(v[:,:3].std(0)*100).round(2),'d',v[:,3].mean().round(3),'finger',v[:,4].mean().round(4))
+                                                                                  ~^^^^^^
+IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed
+
+```

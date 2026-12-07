@@ -1,0 +1,15 @@
+OUTPUT of code run 55 of at most 150:
+```
+training turn-phase grip qpos mean [ 0.034 -0.027]  90th pct 0.0388 -0.0349
+normalised open values [ 1.18 -2.29]
+E1 push target turn 1.06 (orig 0.47) | matched train 1.75 (orig 1.57)
+train reach: mean|dA| arm 0.347  a7 0.644  push orig -1.10 new -0.44
+train turn: mean|dA| arm 0.115  a7 0.384  push orig 1.58 new 1.80
+train open: mean|dA| arm 0.186  a7 0.386  push orig 0.77 new 1.06
+train p(a7>0) orig: [0.76, 0.92, 0.5, 0.33, 0.51, 0.79, 0.94]
+train p(a7>0) E1  : [0.97, 1.0, 0.94, 0.57, 0.74, 0.93, 0.94]
+target p(a7>0) orig: [0.73, 0.89, 0.44, 0.36, 0.53, 0.57, 0.55]
+target p(a7>0) E1  : [0.97, 1.0, 0.91, 0.6, 0.93, 0.91, 0.77]
+target push early(h<.5): orig 0.55 E1 0.99 | late: orig 0.41 E1 1.12
+
+```

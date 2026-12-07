@@ -1,0 +1,23 @@
+OUTPUT of code run 31 of at most 150:
+```
+mean d(lateral toward-cube cmd, mm)/d(normalised input):
+  cube_pos0              +3.427   std-of-input in approach 0.0215
+  joint_acc6             +2.613   std-of-input in approach 0.1166
+  joint_pos_cos6         +2.359   std-of-input in approach 0.0098
+  eef_quat_site2         -2.320   std-of-input in approach 0.0099
+  eef_quat_site3         -2.207   std-of-input in approach 0.0087
+  joint_pos_cos2         +2.107   std-of-input in approach 0.0005
+  gripper_to_cube_pos0   +2.101   std-of-input in approach 0.0165
+  eef_quat_site1         +2.055   std-of-input in approach 0.0042
+  joint_pos_cos5         -1.927   std-of-input in approach 0.0007
+  joint_vel5             -1.732   std-of-input in approach 0.0173
+  joint_pos6             -1.709   std-of-input in approach 0.0137
+  gripper_qpos0          +1.611   std-of-input in approach 0.0004
+  eef_quat0              +1.530   std-of-input in approach 0.0009
+  joint_pos5             +1.479   std-of-input in approach 0.0208
+  joint_acc5             -1.444   std-of-input in approach 0.3053
+  joint_vel3             -1.344   std-of-input in approach 0.0534
+cube_pos0 +3.427  eef_pos0 -0.412  gtc gripper_to_cube_pos0 +2.101
+cube_pos1 +0.474  eef_pos1 +0.732  gtc gripper_to_cube_pos1 -0.487
+
+```

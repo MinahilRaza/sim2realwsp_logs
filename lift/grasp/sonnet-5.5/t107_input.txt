@@ -1,0 +1,13 @@
+OUTPUT of code run 105 of at most 150:
+```
+TRAIN: episodes with frozen-cond steps: 0  total steps 0
+TARGET: episodes with frozen-cond steps: 2  total steps 563
+   ep  16 success=0 n=335 first t=111 last t=447
+   ep  18 success=1 n=228 first t=111 last t=340
+norm(ja) quantiles pre-lift (1,5,50%): [0.443 0.673 1.303]  hold (1,5,50%): [0.124 0.893 1.967]
+min norm(ja) over all pre-lift windows: 0.26404628  over hold: 0.0036466687
+frozen ep16 norm(ja) quantiles: [0.001 0.002 0.37 ]
+hold |ja_i| median per joint: [0.41  0.503 1.109 0.527 0.439 0.434 0.492]  5% quantile: [0.027 0.045 0.067 0.044 0.031 0.027 0.016]
+frozen ep16 |ja_i| median per joint: [0.    0.001 0.    0.    0.    0.    0.   ]
+
+```

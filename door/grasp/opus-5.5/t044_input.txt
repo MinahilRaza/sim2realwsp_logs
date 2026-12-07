@@ -1,0 +1,115 @@
+OUTPUT of code run 43 of at most 150:
+```
+===== to_local =====
+def to_local(Ob,i,t,quat_slice=qs):
+    R = Rot.from_quat(Ob[i,t,quat_slice]).as_matrix()  # xyzw assumed
+    return R.T @ Ob[i,t,h2e], R
+
+===== cmd_local =====
+def cmd_local(Ob,Ac,i,t):
+    R = Rot.from_quat(Ob[i,t,qs]).as_matrix()
+    ew = (0.05*Ac[i,t,:7])@Jt
+    return R.T@ew
+
+===== cmd_local_batch =====
+def cmd_local_batch(Ob_states, acts):
+    out=[]
+    for o,a in zip(Ob_states,acts):
+        R=Rot.from_quat(o[qs]).as_matrix(); out.append(R.T@((0.05*a[:7])@Jt))
+    return np.array(out)*1000
+
+===== effort =====
+def effort(S, Wd=Wor, J=J_pull, u=u_pull):
+    a=act(S,Wd); return ((0.05*a[:,:7])@J@u).mean()*1000, a[:,7].mean()
+
+===== jam_report =====
+def jam_report(Wd, label):
+    r=[]
+    for e,sl in [(7,slice(40,86)),(5,slice(50,250)),(16,slice(39,49)),(9,slice(40,280))]:
+        S=Ot[e,sl]; c=cmd_local_batch(S,act(S,Wd)); r.append(f'ep{e}[{c[:,0].mean():+.0f},{c[:,1].mean():+.0f},{c[:,2].mean():+.0f}]')
+    print(label,'jam push:', ' '.join(r))
+
+===== side_report =====
+def side_report(Wd,label):
+    for nm,Ob,ph in [('train',O,ph_tr),('target',Ot,ph_tg)]:
+        X=Ob.reshape(-1,64); p=ph.reshape(-1); a0=act(X,Wor); a1=act(X,Wd)
+        print(f'  {label} {nm}: |da_arm| by phase', [round(np.abs(a1[p==k,:7]-a0[p==k,:7]).mean(),4) for k in range(4)], ' a7 sign agree', [round((np.sign(a1[p==k,7])==np.sign(a0[p==k,7])).mean(),3) for k in range(4)])
+
+===== phase_labels =====
+def phase_labels(Ob):
+    E,T,_=Ob.shape; ph=np.zeros((E,T),int)
+    hq=Ob[:,:,13]; hg=Ob[:,:,6]
+    for e in range(E):
+        tturn = np.argmax(hq[e]>0.2) if (hq[e]>0.2).any() else T
+        for t in range(T):
+            if t<tturn: ph[e,t]=0            # approach/grasp
+            elif hg[e,t]<0.05: ph[e,t]=1     # turning
+            elif hg[e,t]<0.3: ph[e,t]=2      # pulling
+            else: ph[e,t]=3                  # open/hold
+    return ph
+
+===== phase_metrics =====
+def phase_metrics(Ob, ph, Wd, alpha=0.0):
+    X=Ob.reshape(-1,64); p=ph.reshape(-1)
+    Xa = obs_alpha(X,alpha) if alpha>0 else X
+    a=act(Xa,Wd)
+    out={}
+    for k,n,J,u in [(1,'turn',J_turn,u_turn),(2,'pull',J_pull,u_pull),(3,'hold',J_pull,u_pull)]:
+        m=p==k; e=(0.05*a[m,:7])@J
+        out[n]=(round((e@u).mean()*1000,2), round(a[m,7].mean(),3), round((a[m,7]>0).mean(),3))
+    return out
+
+===== obs_alpha =====
+def obs_alpha(Ob, alpha):
+    s=Ob.copy(); s[...,61] = (1-alpha)*Ob[...,61] - alpha*Ob[...,60]; return s
+
+===== trace_push =====
+def trace_push(Ob,Ac,e,ts):
+    c=cmd_local_batch(Ob[e,ts],Ac[e,ts])
+    for k,t in enumerate(ts):
+        l,_=to_local(Ob,e,t)
+        print(f'  t{t:3d} push[{c[k,0]:+4.0f},{c[k,1]:+4.0f},{c[k,2]:+4.0f}] loc[{l[0]:+.3f},{l[1]:+.3f},{l[2]:+.3f}] q1 {Ob[e,t,60]:.3f} q2 {Ob[e,t,61]:+.3f} a7 {Ac[e,t,7]:+.2f} hq {Ob[e,t,13]:+.2f}')
+
+===== task_dir =====
+def task_dir(Ob, ph, k):
+    v=[]
+    for e in range(Ob.shape[0]):
+        for t in range(Ob.shape[1]-1):
+            if ph[e,t]==k: v.append(Ob[e,t+1,hp]-Ob[e,t,hp])
+    v=np.array(v).sum(0); return v/np.linalg.norm(v)
+
+===== approach_stats =====
+def approach_stats(Ob,Ac,ids):
+    rows=[]
+    for i in ids:
+        d = np.linalg.norm(Ob[i,:,h2e],axis=-1)
+        q1 = Ob[i,:,60]; q2=-Ob[i,:,61]
+        # opening start: first t>15 with mean sign(a7) over next 5 steps < 0 and q1<0.01
+        s = np.sign(Ac[i,:,7])
+        to = -1
+        for t in range(15,200):
+            if s[t:t+6].mean()<=-0.3 and q1[t]<0.01: to=t;break
+        r=[i,to, round(d[to],3) if to>=0 else np.nan]
+        for thr in [0.06,0.045,0.035]:
+            tt = np.argmax(d<thr) if (d<thr).any() else -1
+            r += [tt, round(q1[tt],3) if tt>=0 else np.nan, round(q2[tt],3) if tt>=0 else np.nan]
+        rows.append(r)
+    return pd.DataFrame(rows,columns=['ep','t_open','d_open','t60','q1@60','q2@60','t45','q1@45','q2@45','t35','q1@35','q2@35'])
+
+===== turn_stats =====
+def turn_stats(Ob,Ac,ids):
+    rows=[]
+    for i in ids:
+        h=Ob[i,:,13]
+        t02 = np.argmax(h>0.2) if (h>0.2).any() else -1
+        t14 = np.argmax(h>1.4) if (h>1.4).any() else -1
+        seg = slice(max(t02,0), t14 if t14>0 else 300)
+        d = np.linalg.norm(Ob[i,seg,h2e],axis=-1).mean()
+        g1 = Ob[i,seg,60].mean(); g2=Ob[i,seg,61].mean()
+        aa = np.abs(Ac[i,seg,:7]).mean()
+        a7 = Ac[i,seg,7].mean()
+        rows.append((i,t02,t14,t14-t02 if t14>0 else -1, round(d,3), round(g1,3), round(g2,3), round(aa,2), round(a7,2)))
+    return pd.DataFrame(rows, columns=['ep','t02','t14','dur','d','g1','g2','|a|','a7'])
+
+
+```

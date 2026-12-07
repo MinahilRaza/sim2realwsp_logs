@@ -1,0 +1,14 @@
+OUTPUT of code run 11 of at most 150:
+```
+target final-descent samples 337
+TRAIN final-descent samples:
+  perceive hand +1cm: delta cmd dz pct 10/50/90 = [-6.2671 -0.1316  6.2779] mm/step, delta a7 pct = [-0.0497  0.      0.0374]
+  perceive hand +2cm: delta cmd dz pct 10/50/90 = [-5.4611  0.2899  5.3256] mm/step, delta a7 pct = [-0.0946  0.      0.073 ]
+  perceive hand +3cm: delta cmd dz pct 10/50/90 = [-4.5887  0.1997  5.5774] mm/step, delta a7 pct = [-0.1343  0.      0.111 ]
+TARGET final-descent samples:
+  perceive hand +1cm: delta cmd dz pct 10/50/90 = [-5.8139  0.1099  6.2813] mm/step, delta a7 pct = [-0.0584 -0.0013  0.0284]
+  perceive hand +2cm: delta cmd dz pct 10/50/90 = [-4.5848  0.7094  6.7529] mm/step, delta a7 pct = [-0.1135 -0.0002  0.0612]
+  perceive hand +3cm: delta cmd dz pct 10/50/90 = [-4.6975  0.9006  8.0066] mm/step, delta a7 pct = [-0.1579 -0.0023  0.0975]
+train perceive -2cm: delta dz pct [-7.191  -0.5315  5.5632] a7 [-0.0608  0.      0.1053]
+
+```

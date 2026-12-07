@@ -1,0 +1,23 @@
+OUTPUT of code run 23 of at most 150:
+```
+approach states (n=250): mean predicted lateral speed 0.031 mm/step; mean g2c y 9.7 mm
+
+change in mean lateral drive (mm/step) and in a0, a2, a4, a6 for separate perturbations of 5 mm:
+ g2c y +5 mm only (obs 8)                      : d(lateral speed) +2.010 | d a0 +0.0913 d a2 +0.3427 d a4 -0.1012 d a6 +0.0504
+ cube y +5 mm only (obs 1)                     : d(lateral speed) +0.229 | d a0 +0.0025 d a2 +0.0473 d a4 +0.0026 d a6 +0.0508
+ cube moved +5 mm (obs 1 and 8)                : d(lateral speed) +2.211 | d a0 +0.0913 d a2 +0.3862 d a4 -0.0999 d a6 +0.1003
+ eef y -5 mm only (obs 46)                     : d(lateral speed) +0.726 | d a0 +0.0631 d a2 +0.0979 d a4 -0.0440 d a6 -0.0170
+ gripper moved -5 mm, cube fixed (joints, eef, g2c): d(lateral speed) +3.735 | d a0 +0.2008 d a2 +0.6103 d a4 -0.2033 d a6 +0.0251
+ gripper and cube both moved -5 mm (g2c same)  : d(lateral speed) +1.564 | d a0 +0.1130 d a2 +0.2298 d a4 -0.1049 d a6 -0.0777
+
+lateral drive vs gripper displacement (cube fixed), approach states; equilibrium where it crosses zero:
+  gripper moved -12.0 mm (g2c y becomes +21.7 mm): lateral drive +6.815 mm/step
+  gripper moved  -8.0 mm (g2c y becomes +17.7 mm): lateral drive +5.777 mm/step
+  gripper moved  -4.0 mm (g2c y becomes +13.7 mm): lateral drive +3.039 mm/step
+  gripper moved  +0.0 mm (g2c y becomes  +9.7 mm): lateral drive +0.031 mm/step
+  gripper moved  +4.0 mm (g2c y becomes  +5.7 mm): lateral drive -3.019 mm/step
+  gripper moved  +8.0 mm (g2c y becomes  +1.7 mm): lateral drive -5.724 mm/step
+  gripper moved +12.0 mm (g2c y becomes  -2.3 mm): lateral drive -6.699 mm/step
+  gripper moved +16.0 mm (g2c y becomes  -6.3 mm): lateral drive -7.329 mm/step
+
+```

@@ -1,0 +1,12 @@
+OUTPUT of code run 72 of at most 150:
+```
+TRAIN orig             r0 t@x 25.2 rad@x -0.016 Pst 0.11 hov 0.00 | rad20 -0.033 z20 +0.042 rad40 +0.010 z40 -0.001 || r1 t@x 24.2 rad@x -0.033 Pst 0.14 hov 0.00 | rad20 -0.043 z20 +0.040 rad40 +0.003 z40 -0.019
+TARGET z0.00 out0.2    r0 t@x 13.2 rad@x -0.054 Pst 0.26 hov 0.00 | rad20 -0.036 z20 +0.012 rad40 -0.017 z40 +0.001 || r1 t@x 14.7 rad@x -0.056 Pst 0.26 hov 0.00 | rad20 -0.043 z20 +0.013 rad40 +0.007 z40 -0.030
+TARGET z0.00 out0.4    r0 t@x 13.8 rad@x -0.050 Pst 0.25 hov 0.00 | rad20 -0.034 z20 +0.015 rad40 -0.007 z40 +0.001 || r1 t@x 15.8 rad@x -0.050 Pst 0.23 hov 0.00 | rad20 -0.039 z20 +0.017 rad40 +0.013 z40 -0.023
+TARGET z1.00 out0.2    r0 t@x 25.5 rad@x -0.042 Pst 0.24 hov 0.10 | rad20 -0.052 z20 +0.036 rad40 -0.016 z40 +0.016 || r1 t@x 34.4 rad@x -0.043 Pst 0.25 hov 0.10 | rad20 -0.063 z20 +0.049 rad40 -0.028 z40 +0.028
+TARGET z1.00 out0.4    r0 t@x 29.9 rad@x -0.038 Pst 0.18 hov 0.15 | rad20 -0.050 z20 +0.040 rad40 -0.020 z40 +0.027 || r1 t@x 33.8 rad@x -0.049 Pst 0.24 hov 0.45 | rad20 -0.060 z20 +0.053 rad40 -0.027 z40 +0.040
+TARGET z1.00 out0.6    r0 t@x 30.3 rad@x -0.043 Pst 0.22 hov 0.45 | rad20 -0.047 z20 +0.044 rad40 -0.023 z40 +0.039 || r1 t@x 39.8 rad@x -0.042 Pst 0.21 hov 0.70 | rad20 -0.055 z20 +0.055 rad40 -0.023 z40 +0.051
+TARGET z0.75 out0.4    r0 t@x 24.9 rad@x -0.040 Pst 0.21 hov 0.10 | rad20 -0.046 z20 +0.034 rad40 -0.012 z40 +0.017 || r1 t@x 29.4 rad@x -0.039 Pst 0.22 hov 0.10 | rad20 -0.055 z20 +0.044 rad40 -0.014 z40 +0.020
+TARGET z0.75 out0.6    r0 t@x 28.4 rad@x -0.034 Pst 0.17 hov 0.15 | rad20 -0.043 z20 +0.038 rad40 -0.015 z40 +0.027 || r1 t@x 29.9 rad@x -0.038 Pst 0.20 hov 0.30 | rad20 -0.051 z20 +0.047 rad40 -0.014 z40 +0.032
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of code run 70 of at most 150:
+```
+         chatter_mean   n  succ  t_grasp_med
+bin                                         
+q1 low           0.15  25  0.84         84.0
+q2               0.23  25  0.84         74.0
+q3               0.32  25  0.88         61.0
+q4 high          0.69  25  0.88         65.0
+steady-open recorded states 4137  rms intended dp diff (mm) 0.69  vs chattering states 26.0
+
+```

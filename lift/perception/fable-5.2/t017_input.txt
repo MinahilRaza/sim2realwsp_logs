@@ -1,0 +1,28 @@
+OUTPUT of code run 16 of at most 150:
+```
+training-only failure rate per true-offset bin:
+                  n  fail  p_fail
+bin                              
+(-0.06, -0.025]   1     1   0.750
+(-0.025, -0.02]   6     2   0.357
+(-0.02, -0.015]  16     2   0.147
+(-0.015, -0.01]  18     0   0.026
+(-0.01, 0.0]     32     3   0.106
+(0.0, 0.01]      24     1   0.060
+(0.01, 0.04]      3     0   0.125
+prediction with training-only rates: target as recorded 0.739 (actual 0.80) | target after fix (= train offsets) 0.891 | train as recorded 0.891 (actual 0.91)
+  train  offset < -15 mm: 23 episodes, 5 failed | offset >= -15 mm: 77 episodes, 4 failed
+  target offset < -15 mm: 9 episodes, 4 failed | offset >= -15 mm: 11 episodes, 0 failed
+
+arm one-step model (reach phase, steps 1-59), residual rms:
+  joint displacement [mrad]: fit [0.007 0.002 0.015 0.012 0.02  0.045 0.051]
+                    held-out train [0.008 0.002 0.017 0.014 0.022 0.048 0.055]
+                            target [0.011 0.004 0.027 0.019 0.039 0.054 0.09 ]
+  next joint velocity [rad/s]: held-out train [0.0003 0.0001 0.0006 0.0005 0.0008 0.0016 0.0019]
+                                      target [0.0004 0.0001 0.0009 0.0006 0.0015 0.0019 0.0031]
+  ratio target / held-out train (displacement): [1.4  1.59 1.61 1.38 1.77 1.12 1.63]
+  mean residual (bias) target, displacement [mrad]: [ 0.004 -0.    -0.016 -0.002 -0.015  0.011  0.033]
+
+finger gap change per step with fingers free [mm] (close cmd, open cmd): train [-4.011  4.97 ] | target [-4.124  4.983]
+
+```

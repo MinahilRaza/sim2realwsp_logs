@@ -1,0 +1,15 @@
+OUTPUT of code run 39 of at most 150:
+```
+train rec robot 0 out at bar-height crossing: median -1.78  pct25/75 [-3.45 -0.14]  step median 25.0
+train rec robot 1 out at bar-height crossing: median -2.21  pct25/75 [-4.49  0.2 ]  step median 24.0
+tg rec succ robot 0 out at bar-height crossing: median -4.74  pct25/75 [-5.7  -3.41]  step median 14.0
+tg rec succ robot 1 out at bar-height crossing: median -5.48  pct25/75 [-6.32 -4.56]  step median 13.5
+tg rec fail robot 0 out at bar-height crossing: median -5.05  pct25/75 [-6.52 -4.41]  step median 15.5
+tg rec fail robot 1 out at bar-height crossing: median -5.12  pct25/75 [-5.76 -3.84]  step median 16.0
+model target, extra up 0mm/step out 0: crossing out r0 -4.75 r1 -4.840000152587891  rel(out,up) r0 s20 [-3.9 -1.1  1.2] s30 [-0.2 -1.5 -2.1]
+model target, extra up 1.5mm/step out 0: crossing out r0 -4.519999980926514 r1 -4.389999866485596  rel(out,up) r0 s20 [-3.2 -2.   1. ] s30 [ 0.3 -1.4 -2.3]
+model target, extra up 2.0mm/step out 0.7: crossing out r0 -3.859999895095825 r1 -3.490000009536743  rel(out,up) r0 s20 [-2.5 -1.9  0.9] s30 [ 1.  -0.8 -1.9]
+model target, extra up 2.5mm/step out 1.0: crossing out r0 -2.740000009536743 r1 -3.1500000953674316  rel(out,up) r0 s20 [-2.4 -1.4  1.3] s30 [ 1.1 -0.1 -1.4]
+model train orig crossing out -1.01 -2.84
+
+```

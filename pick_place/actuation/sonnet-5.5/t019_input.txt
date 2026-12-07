@@ -1,0 +1,25 @@
+OUTPUT of code run 17 of at most 150:
+```
+train(d=0)           spectral radius 0.607  angle 0.12 rad (period 53.3 steps)
+target(d=2)          spectral radius 0.721  angle 0.05 rad (period 118.6 steps)
+target but d=0       spectral radius 0.677  angle 0.05 rad (period 130.8 steps)
+train plant, d=2     spectral radius 0.847  angle 1.04 rad (period 6.0 steps)
+--- scaling the whole v+acc feedback by s (target plant, d=2) ---
+s=1.0: rho=0.721, period 118.6
+s=0.8: rho=0.707, period 122.9
+s=0.6: rho=0.691, period 134.1
+s=0.5: rho=0.682, period 144.5
+s=0.4: rho=0.673, period 161.0
+s=0.3: rho=0.662, period 189.7
+s=0.2: rho=0.651, period 248.7
+s=0.0: rho=0.625, period inf
+--- scaling only v part / only acc part (target d=2)
+sv=0 sa=1: rho=0.727 period inf
+sv=1 sa=0: rho=0.740 period inf
+sv=0.5 sa=1: rho=0.702 period 112.7
+sv=1 sa=0.5: rho=0.725 period inf
+sv=0.5 sa=0.5: rho=0.682 period 144.5
+sv=1.4 sa=1.4: rho=0.748 period 6.5
+sv=0.7 sa=0.7: rho=0.700 period 127.3
+
+```

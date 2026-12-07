@@ -1,0 +1,29 @@
+OUTPUT of code run 41 of at most 150:
+```
+edited(): ['W0', 'W2', 'b0', 'b2']
+   W0.npy identical to best_1: True
+   W2.npy identical to best_1: True
+   b0.npy identical to best_1: True
+   b2.npy identical to best_1: True
+  W0         max abs change 0.1232
+  b0         max abs change 0.01526
+  W1         max abs change 0
+  b1         max abs change 0
+  W2         max abs change 0.06008
+  b2         max abs change 0.05037
+W2 row norm ratio per action channel: [1.539 1.539 1.539 1.539 1.    1.    1.    1.   ]
+b2 ratio: [1.539 1.539 1.539 1.539 1.    1.    1.    1.   ]
+W0 joint_vel column norm ratio (joints 0..6): [1.   1.   1.   1.   0.65 1.   0.65]
+target-specific failures: [2, 4, 5, 12, 13, 14, 15]
+
+stalled phase (steps 300-499) of each target-specific failure: mean action on joints 0-3
+ ep | handle  hinge | orig a0..a3                 | edited a0..a3               | sat frac orig/edit (|a|>=1, j0-3)
+  2 | 1.092  0.044 | [ 0.46 -0.14  1.    1.  ] | [ 0.71 -0.21  1.    1.  ] | [0. 0. 1. 1.] / [0.02 0.   1.   1.  ]
+  4 | 1.091  0.044 | [ 0.48 -0.15  1.    1.  ] | [ 0.73 -0.24  1.    1.  ] | [0. 0. 1. 1.] / [0.02 0.   1.   1.  ]
+  5 | 1.029  0.035 | [ 0.47 -0.16  1.    1.  ] | [ 0.72 -0.25  1.    1.  ] | [0. 0. 1. 1.] / [0.02 0.   1.   1.  ]
+ 12 | 1.096  0.045 | [ 0.47 -0.14  1.    1.  ] | [ 0.72 -0.22  1.    1.  ] | [0. 0. 1. 1.] / [0.02 0.   1.   1.  ]
+ 13 | 1.132  0.052 | [ 0.45 -0.13  1.    1.  ] | [ 0.69 -0.2   1.    1.  ] | [0. 0. 1. 1.] / [0.08 0.   1.   1.  ]
+ 14 | 1.036  0.036 | [ 0.48 -0.17  1.    1.  ] | [ 0.74 -0.26  1.    1.  ] | [0. 0. 1. 1.] / [0.01 0.   1.   1.  ]
+ 15 | 1.158  0.060 | [ 0.46 -0.13  1.    1.  ] | [ 0.7 -0.2  1.   1. ] | [0. 0. 1. 1.] / [0.04 0.   1.   1.  ]
+
+```

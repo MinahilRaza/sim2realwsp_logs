@@ -1,0 +1,26 @@
+OUTPUT of code run 7 of at most 150:
+```
+n approach samples 1091
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-7>", line 21, in <module>
+    O = np.stack([tr['obs'][e,t] for e,t in rows]); A = np.stack([tr['actions'][e,t] for e,t in rows])
+                  ~~^^^^^^^
+  File "/opt/python/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 257, in __getitem__
+    return format.read_array(
+           ~~~~~~~~~~~~~~~~~^
+        bytes,
+        ^^^^^^
+    ...<2 lines>...
+        max_header_size=self.max_header_size
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/python/lib/python3.13/site-packages/numpy/lib/_format_impl.py", line 860, in read_array
+    array = numpy.ndarray(count, dtype=dtype)
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 12.2 MiB for an array with shape (3200000,) and data type float32
+
+```

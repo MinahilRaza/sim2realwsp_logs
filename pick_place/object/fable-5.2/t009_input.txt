@@ -1,0 +1,74 @@
+OUTPUT of code run 8 of at most 150:
+```
+obs_mean/std of key inputs:
+  rel_x   mean -0.0130 std 0.0630
+  rel_y   mean 0.0189 std 0.0452
+  rel_z   mean 0.0834 std 0.0839
+  milk_x  mean 0.0935 std 0.1124
+  milk_y  mean -0.1647 std 0.2103
+  milk_z  mean 0.8852 std 0.0812
+  eef_x   mean 0.0808 std 0.1101
+  eef_y   mean -0.1571 std 0.2007
+  eef_z   mean 0.9720 std 0.0976
+  q0      mean 0.0245 std 0.0108
+  q1      mean -0.0255 std 0.0109
+clip_obs 10.0
+max abs diff policy_act vs recorded (train) 2.9795257372455808e-08
+max abs diff policy_act vs recorded (target) 2.9797875722437084e-08
+recorded action range -1.0 1.0
+train offsets (-6, -5, -4) base raw gripper out mean -0.199 frac>0 0.25
+     rel_z   +0.020: d(grip) -0.168  frac>0 0.21 | d(arm raw) [-0.01  0.04  0.06  0.12 -0.09  0.26 -0.05]
+     rel_z   -0.020: d(grip) +0.180  frac>0 0.34 | d(arm raw) [ 0.01 -0.04 -0.06 -0.12  0.09 -0.26  0.04]
+     milk_z  +0.020: d(grip) +0.103  frac>0 0.28 | d(arm raw) [-0.01 -0.04  0.03 -0.05 -0.06 -0.09  0.03]
+     milk_z  -0.020: d(grip) -0.099  frac>0 0.22 | d(arm raw) [ 0.02  0.04 -0.03  0.05  0.06  0.08 -0.03]
+     eef_z   +0.020: d(grip) -0.047  frac>0 0.24 | d(arm raw) [-0.01  0.    0.05 -0.02 -0.06  0.03  0.03]
+     eef_z   -0.020: d(grip) +0.050  frac>0 0.27 | d(arm raw) [ 0.01 -0.01 -0.05  0.02  0.06 -0.03 -0.03]
+     q0      -0.010: d(grip) -0.469  frac>0 0.15 | d(arm raw) [-0.09  0.06 -0.11 -0.17 -0.04 -0.15 -0.5 ]
+     q1      +0.010: d(grip) -0.497  frac>0 0.15 | d(arm raw) [-0.14  0.14 -0.08 -0.03 -0.12  0.05 -0.36]
+train offsets (-2, -1, 0) base raw gripper out mean 0.13 frac>0 0.43
+     rel_z   +0.020: d(grip) -0.191  frac>0 0.30 | d(arm raw) [-0.    0.06  0.07  0.13 -0.1   0.27 -0.02]
+     rel_z   -0.020: d(grip) +0.198  frac>0 0.61 | d(arm raw) [ 0.   -0.06 -0.07 -0.14  0.09 -0.27  0.01]
+     milk_z  +0.020: d(grip) +0.116  frac>0 0.53 | d(arm raw) [-0.02 -0.04  0.03 -0.05 -0.07 -0.09  0.02]
+     milk_z  -0.020: d(grip) -0.112  frac>0 0.37 | d(arm raw) [ 0.02  0.04 -0.03  0.06  0.06  0.09 -0.02]
+     eef_z   +0.020: d(grip) -0.051  frac>0 0.39 | d(arm raw) [-0.01  0.01  0.06 -0.02 -0.07  0.03  0.05]
+     eef_z   -0.020: d(grip) +0.053  frac>0 0.49 | d(arm raw) [ 0.01 -0.01 -0.06  0.02  0.07 -0.03 -0.05]
+     q0      -0.010: d(grip) -0.491  frac>0 0.24 | d(arm raw) [-0.12  0.08 -0.11 -0.18 -0.03 -0.15 -0.54]
+     q1      +0.010: d(grip) -0.544  frac>0 0.22 | d(arm raw) [-0.16  0.17 -0.08 -0.01 -0.12  0.05 -0.35]
+train offsets (1, 2, 3) base raw gripper out mean 1.314 frac>0 0.87
+     rel_z   +0.020: d(grip) -0.186  frac>0 0.82 | d(arm raw) [ 0.    0.08  0.06  0.15 -0.09  0.21  0.04]
+     rel_z   -0.020: d(grip) +0.183  frac>0 0.88 | d(arm raw) [ 0.   -0.08 -0.06 -0.15  0.08 -0.2  -0.04]
+     milk_z  +0.020: d(grip) +0.093  frac>0 0.88 | d(arm raw) [-0.01 -0.05  0.03 -0.05 -0.09 -0.08 -0.02]
+     milk_z  -0.020: d(grip) -0.093  frac>0 0.83 | d(arm raw) [ 0.01  0.05 -0.03  0.05  0.09  0.09  0.02]
+     eef_z   +0.020: d(grip) -0.061  frac>0 0.85 | d(arm raw) [ 0.    0.01  0.06 -0.01 -0.08  0.02  0.05]
+     eef_z   -0.020: d(grip) +0.061  frac>0 0.87 | d(arm raw) [-0.   -0.01 -0.06  0.01  0.08 -0.02 -0.05]
+     q0      -0.010: d(grip) -0.520  frac>0 0.67 | d(arm raw) [-0.16  0.14 -0.04 -0.18 -0.06 -0.16 -0.66]
+     q1      +0.010: d(grip) -0.550  frac>0 0.66 | d(arm raw) [-0.2   0.23  0.    0.01 -0.14  0.03 -0.42]
+target offsets (-6, -5, -4) base raw gripper out mean -0.464 frac>0 0.13
+     rel_z   +0.020: d(grip) -0.176  frac>0 0.10 | d(arm raw) [-0.01  0.03  0.06  0.09 -0.11  0.27 -0.08]
+     rel_z   -0.020: d(grip) +0.193  frac>0 0.22 | d(arm raw) [ 0.02 -0.03 -0.06 -0.1   0.11 -0.28  0.07]
+     milk_z  +0.020: d(grip) +0.098  frac>0 0.17 | d(arm raw) [-0.02 -0.03  0.03 -0.05 -0.03 -0.1   0.06]
+     milk_z  -0.020: d(grip) -0.094  frac>0 0.10 | d(arm raw) [ 0.02  0.03 -0.03  0.05  0.03  0.1  -0.06]
+     eef_z   +0.020: d(grip) -0.047  frac>0 0.12 | d(arm raw) [-0.01  0.01  0.05 -0.02 -0.06  0.03  0.04]
+     eef_z   -0.020: d(grip) +0.050  frac>0 0.13 | d(arm raw) [ 0.01 -0.01 -0.05  0.02  0.06 -0.03 -0.05]
+     q0      -0.010: d(grip) -0.413  frac>0 0.05 | d(arm raw) [-0.06  0.01 -0.13 -0.2  -0.04 -0.08 -0.47]
+     q1      +0.010: d(grip) -0.445  frac>0 0.05 | d(arm raw) [-0.09  0.07 -0.12 -0.11 -0.1   0.12 -0.34]
+target offsets (-2, -1, 0) base raw gripper out mean -0.094 frac>0 0.38
+     rel_z   +0.020: d(grip) -0.221  frac>0 0.23 | d(arm raw) [-0.    0.07  0.07  0.12 -0.12  0.29 -0.03]
+     rel_z   -0.020: d(grip) +0.231  frac>0 0.55 | d(arm raw) [ 0.01 -0.07 -0.06 -0.14  0.11 -0.28  0.01]
+     milk_z  +0.020: d(grip) +0.117  frac>0 0.48 | d(arm raw) [-0.02 -0.05  0.03 -0.07 -0.04 -0.1   0.04]
+     milk_z  -0.020: d(grip) -0.111  frac>0 0.30 | d(arm raw) [ 0.02  0.05 -0.03  0.07  0.04  0.1  -0.04]
+     eef_z   +0.020: d(grip) -0.060  frac>0 0.32 | d(arm raw) [-0.    0.01  0.05 -0.03 -0.08  0.03  0.07]
+     eef_z   -0.020: d(grip) +0.063  frac>0 0.43 | d(arm raw) [ 0.   -0.01 -0.05  0.03  0.08 -0.03 -0.07]
+     q0      -0.010: d(grip) -0.390  frac>0 0.17 | d(arm raw) [-0.1   0.07 -0.11 -0.15 -0.01 -0.1  -0.51]
+     q1      +0.010: d(grip) -0.478  frac>0 0.12 | d(arm raw) [-0.12  0.17 -0.09 -0.05 -0.08  0.12 -0.33]
+target offsets (1, 2, 3) base raw gripper out mean 1.015 frac>0 0.88
+     rel_z   +0.020: d(grip) -0.191  frac>0 0.87 | d(arm raw) [ 0.01  0.07  0.06  0.14 -0.1   0.21  0.03]
+     rel_z   -0.020: d(grip) +0.179  frac>0 0.88 | d(arm raw) [-0.01 -0.07 -0.06 -0.13  0.1  -0.2  -0.03]
+     milk_z  +0.020: d(grip) +0.089  frac>0 0.88 | d(arm raw) [-0.02 -0.06  0.04 -0.06 -0.11 -0.09 -0.01]
+     milk_z  -0.020: d(grip) -0.088  frac>0 0.88 | d(arm raw) [ 0.02  0.06 -0.04  0.06  0.1   0.09  0.01]
+     eef_z   +0.020: d(grip) -0.066  frac>0 0.88 | d(arm raw) [ 0.01  0.01  0.06 -0.02 -0.1   0.02  0.05]
+     eef_z   -0.020: d(grip) +0.065  frac>0 0.88 | d(arm raw) [-0.01 -0.01 -0.07  0.02  0.1  -0.01 -0.06]
+     q0      -0.010: d(grip) -0.474  frac>0 0.78 | d(arm raw) [-0.13  0.17 -0.03 -0.18 -0.07 -0.16 -0.65]
+     q1      +0.010: d(grip) -0.508  frac>0 0.78 | d(arm raw) [-0.2   0.24  0.01  0.   -0.18  0.03 -0.45]
+
+```

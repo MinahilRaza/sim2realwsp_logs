@@ -1,0 +1,14 @@
+OUTPUT of code run 62 of at most 150:
+```
+a1 by phase [hq.9-1.13, hq1.13-1.4, hq>1.4&hg<.1, hg .1-.2, hg>.2]
+orig       train [ 0.99  0.95  0.99  0.61 -0.04]  tg succ [ 0.98  0.72   nan  0.42 -0.04]
+R1.0       train [ 0.99  0.97  0.98  0.61 -0.05]  tg succ [ 1.    0.83   nan  0.52 -0.01]
+RQ1+RJ.5   train [ 1.    0.97  0.98  0.61 -0.06]  tg succ [ 1.    0.86   nan  0.56 -0.01]
+lead tolerance (target pre-onset, a1 vs added lead 0..1.2) for gain family:
+vel.5                [0.93 0.81 0.63 0.42 0.25 0.11 0.02]
+k=2(j0-3,5)+vel.5    [0.99 0.97 0.88 0.69 0.45 0.23 0.04]
+k=sqrt2+vel.5        [0.98 0.92 0.78 0.57 0.35 0.16 0.03]
+R1.0       stability: tg turn 0.896/0.984  tg reach 0.877/0.923  tr turn 0.785/0.961
+RQ1+RJ.5   stability: tg turn 0.904/0.979  tg reach 0.879/0.925  tr turn 0.780/0.967
+
+```

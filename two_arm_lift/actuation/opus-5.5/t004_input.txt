@@ -1,0 +1,35 @@
+OUTPUT of code run 3 of at most 150:
+```
+step0 max abs diff per field:
+  pot_pos                0.00e+00
+  pot_quat               0.00e+00
+  handle0_xpos           0.00e+00
+  handle1_xpos           0.00e+00
+  gripper0_to_handle0    0.00e+00
+  gripper1_to_handle1    0.00e+00
+  robot0_joint_pos       0.00e+00
+  robot0_joint_pos_cos   0.00e+00
+  robot0_joint_pos_sin   0.00e+00
+  robot0_joint_vel       0.00e+00
+  robot0_joint_acc       0.00e+00
+  robot0_eef_pos         0.00e+00
+  robot0_eef_quat        0.00e+00
+  robot0_eef_quat_site   0.00e+00
+  robot0_gripper_qpos    0.00e+00
+  robot0_gripper_qvel    0.00e+00
+  robot1_joint_pos       0.00e+00
+  robot1_joint_pos_cos   0.00e+00
+  robot1_joint_pos_sin   0.00e+00
+  robot1_joint_vel       0.00e+00
+  robot1_joint_acc       0.00e+00
+  robot1_eef_pos         0.00e+00
+  robot1_eef_quat        0.00e+00
+  robot1_eef_quat_site   0.00e+00
+  robot1_gripper_qpos    0.00e+00
+  robot1_gripper_qvel    0.00e+00
+step1 diff max by field {'pot_pos': 0.0, 'pot_quat': 0.0, 'handle0_xpos': 0.0, 'handle1_xpos': 0.0, 'gripper0_to_handle0': 0.00012, 'gripper1_to_handle1': 0.0, 'robot0_joint_pos': 0.00028, 'robot0_joint_pos_cos': 0.00019, 'robot0_joint_pos_sin': 0.00028, 'robot0_joint_vel': 0.01497, 'robot0_joint_acc': 0.49568, 'robot0_eef_pos': 0.00012, 'robot0_eef_quat': 0.00023, 'robot0_eef_quat_site': 0.00033, 'robot0_gripper_qpos': 1e-05, 'robot0_gripper_qvel': 0.0002, 'robot1_joint_pos': 0.0, 'robot1_joint_pos_cos': 0.0, 'robot1_joint_pos_sin': 0.0, 'robot1_joint_vel': 0.0, 'robot1_joint_acc': 0.0, 'robot1_eef_pos': 0.0, 'robot1_eef_quat': 0.0, 'robot1_eef_quat_site': 0.0, 'robot1_gripper_qpos': 0.0, 'robot1_gripper_qvel': 0.0}
+actions step0 diff 0.0
+train corr fd vs vel per joint [0.989 0.999 0.982 0.996 0.994 0.991 0.998] rms fd [0.044 0.054 0.035 0.028 0.035 0.043 0.058] rms vel [0.058 0.056 0.048 0.03  0.041 0.052 0.059]
+target corr fd vs vel per joint [0.998 0.999 0.997 0.997 0.998 0.998 0.999] rms fd [0.076 0.108 0.067 0.045 0.055 0.071 0.081] rms vel [0.087 0.108 0.076 0.047 0.062 0.078 0.083]
+
+```

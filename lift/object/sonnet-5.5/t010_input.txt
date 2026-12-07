@@ -1,0 +1,14 @@
+OUTPUT of code run 9 of at most 150:
+```
+x actual/pred slope 0.137  corr 0.406
+y actual/pred slope 0.006  corr 0.813
+z actual/pred slope 0.161  corr 0.419
+width shift -0.002: d grip 0.006, commanded eef shift mm/step (x,y,z) [ 0.0862 -1.8407 -0.3098]
+width shift -0.004: d grip 0.012, commanded eef shift mm/step (x,y,z) [ 0.1648 -3.6687 -0.6304]
+width shift -0.006: d grip 0.017, commanded eef shift mm/step (x,y,z) [ 0.2357 -5.4827 -0.9611]
+width shift -0.008: d grip 0.022, commanded eef shift mm/step (x,y,z) [ 0.299  -7.2812 -1.3009]
+width shift -0.010: d grip 0.026, commanded eef shift mm/step (x,y,z) [ 0.3555 -9.0582 -1.6494]
+TRAIN hold obs, width +0.004: d grip 0.015, d eef mm/step [ 0.2256 -3.0038 -0.5273]
+TRAIN hold obs, width +0.008: d grip 0.028, d eef mm/step [ 0.4464 -6.0309 -1.0699]
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of code run 52 of at most 150:
+```
+robot 0 grasp-config q [ 0.157  0.319  0.034 -2.411  0.157  3.164  1.204] 
+   dq for +2.8cm [ 0.0254 -0.0741 -0.0281 -0.0099 -0.007  -0.0651  0.0112]
+   real shift over train configs: mean [ 0.0006 -0.0005  0.0275] sd [0.0018 0.0024 0.0029] rot deg mean 0.39 max 1.62
+robot 1 grasp-config q [-2.000e-03 -1.700e-02  1.920e-01 -2.706e+00 -3.000e-02  2.762e+00
+  5.930e-01] 
+   dq for +2.8cm [ 0.0067 -0.0868  0.0029  0.0024  0.0496 -0.0876 -0.0371]
+   real shift over train configs: mean [ 0.0012 -0.0002  0.0287] sd [0.0015 0.0046 0.0074] rot deg mean 0.56 max 1.72
+
+```

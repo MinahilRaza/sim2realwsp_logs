@@ -1,0 +1,18 @@
+OUTPUT of code run 75 of at most 150:
+```
+phase      | train mean  p5  p95 | target mean p5 p95
+fist       | -8.26 -10.11 -5.90 | -8.14 -9.79 -5.91
+open       | -5.23 -9.89 -0.55 | -4.79 -9.62 -0.24
+turn       | +7.32 +3.54 +10.16 | +7.80 +4.08 +10.24
+pull       | +9.27 +7.01 +10.79 | +8.55 +5.57 +10.73
+hold       | +6.51 +5.10 +7.50 | +6.71 +6.13 +7.32
+stuck train: -3.23  early-turn train (hq 0.05-0.3): 0.9
+target ep14 slide t55-110      proj mean +0.37 min -1.55 max +3.22
+target ep5 t50-130             proj mean -2.54 min -4.13 max -1.23
+train ep11 slide t50-110       proj mean -0.38 min -2.68 max +2.01
+train ep14 t50-80 (clamped)    proj mean +2.16 min -0.20 max +4.82
+target ep14 t45-55             proj mean -1.29 min -2.72 max +0.07
+train ep14 t45-55              proj mean -0.31 min -1.48 max +1.06
+W2[7]·v = -0.001274621532172216
+
+```

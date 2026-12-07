@@ -1,0 +1,10 @@
+OUTPUT of code run 57 of at most 150:
+```
+states: target 1080 train 2668
+typical closing finger vel (finger0) -0.041 m/s
+target: a7 mean -0.16 | -10mm open: d=-0.35 | closing vel: d=-0.39 | still fingers: d=0.05 | joint_vel x1.4: d=-0.48
+    frac a7>0: orig 0.39  -10mm 0.16  closingvel 0.18  still 0.38
+train: a7 mean -0.19 | -10mm open: d=-0.31 | closing vel: d=-0.29 | still fingers: d=0.01 | joint_vel x1.4: d=-0.57
+    frac a7>0: orig 0.32  -10mm 0.15  closingvel 0.21  still 0.32
+
+```

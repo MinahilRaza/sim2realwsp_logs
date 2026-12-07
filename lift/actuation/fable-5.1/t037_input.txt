@@ -1,0 +1,10 @@
+OUTPUT of code run 36 of at most 150:
+```
+W0 columns changed: [31 32 33 34 35 36 37 38 40 42 43 44] | fraction of W0 entries changed 0.200 | b0 max change 0.094
+cent commands remain saturated (a1>0.95: 0.92->0.93 target), lift a1/a3 keep sign, a7>0 in lift 0.88->0.90.
+- Residual early votes on recorded target states (56) are self-reinforcing consequences of finger motion already started by the original dither blips (gripper_q swap -> negative); edited net votes negative at the earlier blip times (ep2 t=104-108).
+- Hold signed means under edit: train a1 .003 a3 .010 ; target a1 -.018 a3 -.079 -> implied drift upward <= ~2 cm (harmless), restoring z-gains 9-11/m (a1).
+- Final submitted edit = /work/edited (W0,b0) = /work/best_1, created in code run 30.
+
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of code run 56 of at most 150:
+```
+dvec (256,) m_rest (256,) m_reach (256,) |dvec| 12.95
+dvec==m_reach-m_rest: True
+reach0-25   phi mean 1.00 std 0.10 5-95pct [0.81 1.13]
+grasp25-60  phi mean 0.45 std 0.24 5-95pct [0.08 0.88]
+lift60-120  phi mean 0.08 std 0.19 5-95pct [-0.15  0.5 ]
+hold150+    phi mean -0.02 std 0.19 5-95pct [-0.18  0.49]
+phi by step (mean over eps): [0.78 1.   1.07 1.05 0.98 0.84 0.7  0.54 0.44 0.3  0.19 0.08]
+corr(phi, z1) all 0.73 ; corr in reach 0.80
+target reach  phi mean 0.91 std 0.16 95pct 1.11
+target grasp  phi mean 0.31 std 0.21 95pct 0.66
+target lift   phi mean 0.24 std 0.25 95pct 0.63
+target hold   phi mean 0.18 std 0.24 95pct 0.53
+
+```

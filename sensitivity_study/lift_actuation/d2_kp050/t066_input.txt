@@ -1,0 +1,10 @@
+OUTPUT of code run 65 of at most 150:
+```
+pre_tr   V2 diag mean [0.703 0.846 0.48  0.87  0.609 0.722 0.648] sd [0.029 0.022 0.022 0.041 0.038 0.085 0.044]
+hold_tr  V2 diag mean [0.593 0.948 0.496 0.886 0.61  0.825 0.638] sd [0.031 0.022 0.026 0.047 0.032 0.049 0.04 ]
+pre_tg   V2 diag mean [0.679 0.848 0.447 0.901 0.57  0.749 0.67 ] sd [0.02  0.025 0.012 0.043 0.035 0.057 0.033]
+hold_tg  V2 diag mean [0.587 0.913 0.441 0.839 0.557 0.79  0.654] sd [0.058 0.029 0.024 0.05  0.033 0.044 0.042]
+<prelude>:33: ComplexWarning: Casting complex values to real discards the imaginary part
+a7lf V2diag: [(np.float64(2.0631), np.float64(2.3166)), (np.float64(3.2954), np.float64(2.7028))]  V1: [(np.float64(2.6995), np.float64(2.3846)), (np.float64(4.965), np.float64(2.793))]  V2: [(np.float64(2.0721), np.float64(2.3301)), (np.float64(3.3317), np.float64(2.71))]  train-orig: [(np.float64(1.7939), np.float64(42.0759)), (np.float64(4.9107), np.float64(77.265))]
+
+```

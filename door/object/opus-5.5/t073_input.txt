@@ -1,0 +1,11 @@
+OUTPUT of code run 72 of at most 150:
+```
+d=0.4: sign flips {'tr_appr': 0.003, 'tg_appr': 0.161, 'tr_eng': 0.091, 'tg_eng': 0.21, 'tr_open': 0.811}
+   per-episode target turn drive [1.58 1.22 0.88 0.78 0.8  0.94 0.68 1.52 0.56 0.84 0.74 0.93 0.68 0.86 0.93 0.79 0.8  0.71 0.62 1.46]
+d=0.6: sign flips {'tr_appr': 0.003, 'tg_appr': 0.17, 'tr_eng': 0.107, 'tg_eng': 0.246, 'tr_open': 0.996}
+   per-episode target turn drive [1.67 1.38 0.96 0.95 0.92 1.   0.82 1.62 0.78 0.9  0.87 1.   0.82 0.93 0.98 0.92 0.97 0.88 0.84 1.59]
+d=0.8: sign flips {'tr_appr': 0.003, 'tg_appr': 0.17, 'tr_eng': 0.118, 'tg_eng': 0.258, 'tr_open': 0.996}
+   per-episode target turn drive [1.7  1.49 0.99 1.01 0.98 1.02 0.94 1.66 0.92 0.93 0.95 1.03 0.94 0.97 0.99 1.01 1.02 0.98 0.97 1.66]
+orig per-episode target turn drive [1.06 0.77 0.37 0.31 0.28 0.31 0.25 0.94 0.19 0.31 0.3  0.37 0.21 0.38 0.25 0.25 0.31 0.23 0.21 0.84]
+
+```

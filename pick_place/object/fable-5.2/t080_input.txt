@@ -1,0 +1,35 @@
+OUTPUT of code run 79 of at most 150:
+```
+TRAIN successes by roll: depth below top (cm) at start of final closing / first touch / grasp; steps between
+               n  close_start  cs_q25  cs_q75  gap_start  steps  touch  grasp
+rb                                                                           
+(-0.6, -0.3]  12         0.44   -0.70    1.03       0.08    5.0   1.22   1.79
+(-0.3, -0.2]  14         1.23    0.59    2.00       0.08    4.0   2.04   2.41
+(-0.2, -0.1]  26         1.45    0.70    1.98       0.07    4.0   2.03   2.17
+(-0.1, 0.1]   33         0.42   -0.91    1.80       0.07    3.0   1.79   2.30
+TRAIN failures: close start below top median 0.20, first touch 1.23, n 14
+TARGET:
+        env  seed   succ   tilt  roll  close_start_below_top  gap_at_start  steps_to_touch  first_touch_below_top  gap_at_touch  grasp_below_top
+116  target    37  False  39.73 -0.39                  -0.03          0.07               8                   0.65          0.05              NaN
+110  target    11   True  38.41 -0.37                   0.78          0.07              10                   2.44          0.04             2.47
+102  target     3   True  39.95 -0.36                  -0.50          0.08               8                   1.74          0.04             2.05
+117  target    39  False  53.00 -0.31                  -0.86          0.08               9                   0.75          0.04              NaN
+100  target     1  False  43.63 -0.29                  -2.57          0.08               8                   0.07          0.04              NaN
+103  target     4  False  43.93 -0.28                   0.53          0.06               1                   0.53          0.06              NaN
+105  target     6   True  24.29 -0.26                   2.13          0.07               3                   2.76          0.07             2.88
+113  target    24  False  39.40 -0.25                   0.24          0.08               6                   1.35          0.06             1.38
+118  target    40  False  44.77 -0.24                  -0.47          0.07               6                   0.47          0.05              NaN
+115  target    35  False  40.58 -0.24                  -1.74          0.08               8                   0.43          0.04              NaN
+112  target    15  False  21.94 -0.22                   0.24          0.06               3                   0.08          0.05            -0.08
+108  target     9   True  22.91 -0.20                   1.26          0.07               6                   2.85          0.06             2.93
+99   target     0   True  30.39 -0.19                   1.77          0.07               3                   2.22          0.07              NaN
+111  target    12   True  23.34 -0.17                   2.17          0.05               2                   2.55          0.05             2.55
+104  target     5  False  36.15 -0.17                   0.14          0.08               6                   1.07          0.05              NaN
+114  target    25  False  32.99 -0.17                  -0.63          0.08               7                   1.07          0.05              NaN
+107  target     8   True  23.26 -0.16                   2.89          0.07               2                   2.98          0.06             3.00
+106  target     7   True  27.78 -0.15                   0.51          0.06               5                   1.76          0.05             3.01
+109  target    10   True  20.55 -0.11                   1.45          0.06               3                   1.86          0.06             3.05
+101  target     2   True  16.03 -0.11                   2.58          0.05               3                   2.59          0.05             2.60
+R2 release depth (cm) at roll -0.05/-0.15/-0.25/-0.35/-0.45: [0.9, 1.25, 1.61, 1.95, 2.31] | C3: 1.65-1.75 for all
+
+```

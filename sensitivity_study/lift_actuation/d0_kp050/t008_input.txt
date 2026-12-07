@@ -1,0 +1,44 @@
+OUTPUT of code run 7 of at most 150:
+```
+train
+  j0 c_a 2.825 c_v -18.663 fric -0.019 R2 0.999 acc sd 0.163
+  j1 c_a 2.752 c_v -18.255 fric -0.032 R2 0.996 acc sd 0.105
+  j2 c_a 2.828 c_v -18.885 fric -0.044 R2 0.997 acc sd 0.229
+  j3 c_a 2.781 c_v -18.391 fric -0.057 R2 0.988 acc sd 0.169
+  j4 c_a 2.792 c_v -18.674 fric -0.089 R2 0.977 acc sd 0.152
+  j5 c_a 2.545 c_v -17.105 fric -0.072 R2 0.934 acc sd 0.214
+  j6 c_a 2.240 c_v -15.769 fric -0.088 R2 0.842 acc sd 0.110
+target
+  j0 c_a 1.339 c_v -11.984 fric -0.019 R2 0.995 acc sd 0.066
+  j1 c_a 1.323 c_v -12.027 fric -0.021 R2 0.996 acc sd 0.095
+  j2 c_a 1.300 c_v -11.781 fric -0.043 R2 0.985 acc sd 0.071
+  j3 c_a 1.297 c_v -11.671 fric -0.049 R2 0.988 acc sd 0.102
+  j4 c_a 1.293 c_v -11.809 fric -0.085 R2 0.939 acc sd 0.067
+  j5 c_a 1.194 c_v -11.035 fric -0.068 R2 0.874 acc sd 0.099
+  j6 c_a 0.906 c_v -8.982 fric -0.075 R2 0.723 acc sd 0.059
+kp 50 acc at step end per a from rest 1.1348184396173624
+kp 25 acc at step end per a from rest 0.730125734129442
+train steady descent n 2605 vel [ 0.0098  0.1586 -0.0034  0.1569 -0.0093 -0.0009 -0.0013] acc [-0.0109 -0.1728  0.0025 -0.1712  0.0088 -0.0015 -0.0039]
+target steady descent n 783 vel [ 0.0066  0.1134 -0.002   0.1118 -0.0054  0.0002  0.0001] acc [-0.0061 -0.062  -0.0012 -0.0595  0.0083  0.003  -0.0004]
+cube_pos               da7 +0.051  da1 -0.001 da3 -0.066 (mean change for -0.5 sd)
+cube_quat              da7 +0.170  da1 -0.003 da3 +0.026 (mean change for -0.5 sd)
+gripper_to_cube_pos    da7 -0.114  da1 +0.003 da3 -0.047 (mean change for -0.5 sd)
+joint_pos              da7 +0.053  da1 +0.006 da3 -0.006 (mean change for -0.5 sd)
+joint_pos_cos          da7 +0.032  da1 -0.009 da3 -0.024 (mean change for -0.5 sd)
+joint_pos_sin          da7 +0.195  da1 +0.002 da3 +0.006 (mean change for -0.5 sd)
+joint_vel              da7 +0.130  da1 -0.016 da3 +0.029 (mean change for -0.5 sd)
+joint_acc              da7 +0.212  da1 +0.005 da3 -0.045 (mean change for -0.5 sd)
+eef_pos                da7 +0.085  da1 -0.011 da3 +0.022 (mean change for -0.5 sd)
+eef_quat               da7 +0.078  da1 -0.021 da3 -0.061 (mean change for -0.5 sd)
+eef_quat_site          da7 +0.001  da1 -0.007 da3 +0.024 (mean change for -0.5 sd)
+gripper_qpos           da7 +0.014  da1 +0.005 da3 -0.007 (mean change for -0.5 sd)
+gripper_qvel           da7 +0.080  da1 +0.004 da3 +0.025 (mean change for -0.5 sd)
+j0 vel                 da7 +0.039  da1 -0.000 da3 +0.028 (mean change for -0.5 sd)
+j1 vel                 da7 +0.071  da1 +0.001 da3 -0.018 (mean change for -0.5 sd)
+j2 vel                 da7 +0.130  da1 -0.004 da3 +0.020 (mean change for -0.5 sd)
+j3 vel                 da7 -0.018  da1 -0.007 da3 +0.019 (mean change for -0.5 sd)
+j4 vel                 da7 -0.021  da1 +0.003 da3 -0.012 (mean change for -0.5 sd)
+j5 vel                 da7 -0.083  da1 -0.005 da3 +0.015 (mean change for -0.5 sd)
+j6 vel                 da7 +0.054  da1 -0.007 da3 -0.007 (mean change for -0.5 sd)
+
+```

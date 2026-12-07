@@ -1,0 +1,37 @@
+OUTPUT of code run 7 of at most 150:
+```
+eef_quat train: mean [ 0.9531 -0.0839  0.1769 -0.0747] std [0.0707 0.1782 0.0849 0.0618] min [ 0.4852 -0.753  -0.0564 -0.2815] max [0.9996 0.4367 0.5506 0.13  ]
+eef_quat target: mean [ 0.9272 -0.1722  0.1959 -0.073 ] std [0.0994 0.2018 0.112  0.062 ] min [ 0.5083 -0.6721 -0.0244 -0.2549] max [0.9996 0.1906 0.5773 0.0694]
+norm of eef_quat:  0.9999999520519268 1.000000042804579
+all             tilt deg: mean   23.5 p1    6.9 p99   62.9 | yaw deg: mean   -13.2 std  25.5 p1  -102.2 p99    32.0
+pre-grasp       tilt deg: mean   24.3 p1    5.0 p99   62.7 | yaw deg: mean   -29.7 std  29.9 p1  -123.8 p99     5.4
+near pre-grasp  tilt deg: mean   30.2 p1    3.4 p99   64.0 | yaw deg: mean   -47.2 std  30.5 p1  -124.8 p99     0.4
+grasped         tilt deg: mean   30.8 p1   10.2 p99   64.2 | yaw deg: mean   -39.5 std  26.8 p1  -102.2 p99     1.6
+
+first close step: train median 6.0  target [ 6  6 33  5  6  6  6  6 47 60 43 10 51 34  5  6 12  6  6 40]
+TRAIN  true m2e at first close: mean [0.0598 0.0963 0.1324] std [0.1001 0.0993 0.0311]
+TARGET observed m2e at first close: mean [0.0905 0.091  0.1366] std [0.1045 0.0897 0.0362]
+TARGET true m2e at first close    : mean [0.0785 0.1076 0.1332] std [0.1016 0.0887 0.0372]
+per target episode (seed, success, first close, first grasp, true m2e xyz at close, R^T b at close):
+   0 True  close   6 grasp 100  true [0.1606 0.177  0.1365]  R^Tb [ 0.0136 -0.0162  0.0014]
+   1 False close   6 grasp 156  true [0.1847 0.1893 0.1608]  R^Tb [ 0.0144 -0.0154  0.0022]
+   2 False close  33 grasp 179  true [-0.0582  0.0005  0.0856]  R^Tb [ 0.0088 -0.0189  0.0036]
+   3 True  close   5 grasp 108  true [0.2128 0.0885 0.168 ]  R^Tb [ 0.0147 -0.0152  0.0021]
+   4 True  close   6 grasp 103  true [0.1737 0.2295 0.169 ]  R^Tb [ 0.0136 -0.0161  0.0023]
+   5 True  close   6 grasp  89  true [0.1212 0.2897 0.1559]  R^Tb [ 0.0148 -0.0149  0.0028]
+   6 True  close   6 grasp 110  true [0.1044 0.0809 0.1742]  R^Tb [ 0.014  -0.0156  0.0031]
+   7 True  close   6 grasp  77  true [0.1095 0.2248 0.1325]  R^Tb [ 0.0144 -0.0155  0.0019]
+   8 False close  47 grasp  -1  true [-0.0235  0.0239  0.0699]  R^Tb [ 0.0063 -0.0198  0.0045]
+   9 True  close  60 grasp 102  true [-0.0505  0.0307  0.0659]  R^Tb [ 0.0046 -0.0197  0.0064]
+  10 True  close  43 grasp  66  true [-0.0606  0.0255  0.0936]  R^Tb [ 0.0086 -0.0188  0.0048]
+  11 True  close  10 grasp 104  true [0.1364 0.1364 0.1876]  R^Tb [ 0.0145 -0.0151  0.0033]
+  12 True  close  51 grasp  68  true [-0.0555  0.0234  0.0842]  R^Tb [ 0.0041 -0.0202  0.0051]
+  15 False close  34 grasp 194  true [-0.031   0.0208  0.123 ]  R^Tb [ 0.0126 -0.0158  0.0066]
+  18 False close   5 grasp 280  true [0.1895 0.1035 0.1395]  R^Tb [ 0.0142 -0.0157  0.0014]
+  19 False close   6 grasp  78  true [0.1299 0.0493 0.1478]  R^Tb [ 0.0158 -0.0139  0.0025]
+  20 False close  12 grasp  -1  true [0.0264 0.0394 0.1392]  R^Tb [ 0.0146 -0.015   0.0037]
+  24 False close   6 grasp 173  true [0.1701 0.2456 0.1721]  R^Tb [ 0.014  -0.0157  0.0026]
+  26 False close   6 grasp 164  true [0.1934 0.1521 0.1658]  R^Tb [ 0.0138 -0.016   0.0024]
+  31 False close  40 grasp 366  true [-0.064   0.0217  0.0933]  R^Tb [ 0.0094 -0.0183  0.0051]
+
+```

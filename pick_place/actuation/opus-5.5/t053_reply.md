@@ -1,0 +1,9 @@
+HYPOTHESIS: The target environment adds a ~2-step action delay and a joint servo that responds about half as strongly per step. The policy's joint_vel readings (its arm feedback and its "still travelling → keep the gripper open" cue) are therefore miscalibrated. It closes the gripper too early on the slow, delayed approach and pushes or topples the carton, and its in-motion release fires before the slower carry has corrected x.
+
+The open-loop phase check shows the joint_vel recalibration acts where intended. In the far/near approach segments it mostly converts closing commands into open ones (target ×1.9: 18% / 15% → open, only 1% / 6% → close). It barely touches the grasp-before-lift segment (≈1% flips), and during held lift/carry it only turns some original release steps into "keep closed" (4.5–6.6%, never the reverse). That delays the throw, which is the right direction for ep 13, where release came before x had converged. Arm actions change moderately (mean |Δa| 0.08–0.2). The weak point is that the arrival-probe evidence covers only the 20 recorded initial states. I will check whether my kinematic-map machinery (kin_map_global, KM) can drive the closed-loop probe from the other 80 train initial states in the target plant. That would test robustness on 5× more carton positions and rotations. The check succeeds if a global kinematic map exists and is accurate enough to run those probes.
+
+```python
+print('KM keys:', list(KM.keys()), type(KM[0]), [np.shape(x_) for x_ in KM[0]] if isinstance(KM[0], (tuple, list)) else '')
+print(inspect.getsource(kin_map_global)[:1800])
+print(inspect.getsource(kin_map)[:1200])
+```

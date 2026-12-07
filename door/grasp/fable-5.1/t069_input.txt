@@ -1,0 +1,21 @@
+OUTPUT of code run 68 of at most 150:
+```
+                 slip  f1max_pull  f1_hold  t_open
+a7_pull         -0.25       -0.37     0.13    0.01
+frac_close_pull -0.36       -0.57     0.18   -0.16
+a7_turn          0.25        0.26    -0.26    0.28
+          ep  a7_pull  frac_close_pull  ...  f1max_pull  f1_hold   t_open
+mean  50.138    0.056            0.640  ...       0.031    0.024  188.755
+std   29.158    0.057            0.104  ...       0.004    0.006   20.203
+min    0.000   -0.046            0.510  ...       0.021    0.014  163.000
+max   99.000    0.223            0.958  ...       0.040    0.038  260.000
+
+[4 rows x 8 columns]
+target:                  slip  f1max_pull  t_open
+a7_pull         -0.21       -0.63   -0.06
+frac_close_pull -0.29       -0.78   -0.15
+         ep  a7_pull  frac_close_pull   slip  f1max_pull   t_open
+mean  9.500    0.047            0.618  0.457       0.038  207.833
+std   6.061    0.055            0.055  0.047       0.004   75.468
+
+```

@@ -1,0 +1,37 @@
+OUTPUT of code run 19 of at most 150:
+```
+n states 5442 1893 27747 4725
+TRAIN descent
+  orig                       pos-frac by g2cz bin [np.float64(0.02), np.float64(0.02), np.float64(0.03), np.float64(0.15), np.float64(0.32), np.float64(0.53), np.float64(0.74)] | mean|da1|,|da3| 0.00 0.00
+  zero dither v0,2,4,5,6     pos-frac by g2cz bin [np.float64(0.02), np.float64(0.02), np.float64(0.01), np.float64(0.08), np.float64(0.21), np.float64(0.46), np.float64(0.75)] | mean|da1|,|da3| 0.01 0.02
+  zero v2                    pos-frac by g2cz bin [np.float64(0.03), np.float64(0.02), np.float64(0.01), np.float64(0.11), np.float64(0.25), np.float64(0.47), np.float64(0.79)] | mean|da1|,|da3| 0.00 0.01
+  zero v2,6                  pos-frac by g2cz bin [np.float64(0.03), np.float64(0.02), np.float64(0.02), np.float64(0.1), np.float64(0.23), np.float64(0.48), np.float64(0.81)] | mean|da1|,|da3| 0.01 0.01
+  zero all v                 pos-frac by g2cz bin [np.float64(0.05), np.float64(0.05), np.float64(0.1), np.float64(0.19), np.float64(0.28), np.float64(0.5), np.float64(0.76)] | mean|da1|,|da3| 0.03 0.03
+  scale all v 0.50           pos-frac by g2cz bin [np.float64(0.03), np.float64(0.02), np.float64(0.06), np.float64(0.19), np.float64(0.4), np.float64(0.64), np.float64(0.82)] | mean|da1|,|da3| 0.01 0.02
+  scale all v 0.25           pos-frac by g2cz bin [np.float64(0.04), np.float64(0.04), np.float64(0.09), np.float64(0.2), np.float64(0.34), np.float64(0.59), np.float64(0.82)] | mean|da1|,|da3| 0.02 0.03
+TARGET descent
+  orig                       pos-frac by g2cz bin [np.float64(0.03), np.float64(0.07), np.float64(0.16), np.float64(0.3), np.float64(0.41), np.float64(0.58), np.float64(1.0)] | mean|da1|,|da3| 0.00 0.00
+  zero dither v0,2,4,5,6     pos-frac by g2cz bin [np.float64(0.02), np.float64(0.07), np.float64(0.13), np.float64(0.21), np.float64(0.29), np.float64(0.46), np.float64(1.0)] | mean|da1|,|da3| 0.01 0.02
+  zero v2                    pos-frac by g2cz bin [np.float64(0.01), np.float64(0.04), np.float64(0.1), np.float64(0.19), np.float64(0.3), np.float64(0.46), np.float64(0.86)] | mean|da1|,|da3| 0.00 0.01
+  zero v2,6                  pos-frac by g2cz bin [np.float64(0.01), np.float64(0.04), np.float64(0.11), np.float64(0.21), np.float64(0.31), np.float64(0.44), np.float64(1.0)] | mean|da1|,|da3| 0.01 0.02
+  zero all v                 pos-frac by g2cz bin [np.float64(0.02), np.float64(0.14), np.float64(0.19), np.float64(0.22), np.float64(0.25), np.float64(0.42), np.float64(0.57)] | mean|da1|,|da3| 0.02 0.03
+  scale all v 0.50           pos-frac by g2cz bin [np.float64(0.02), np.float64(0.07), np.float64(0.15), np.float64(0.24), np.float64(0.4), np.float64(0.54), np.float64(1.0)] | mean|da1|,|da3| 0.01 0.02
+  scale all v 0.25           pos-frac by g2cz bin [np.float64(0.01), np.float64(0.11), np.float64(0.19), np.float64(0.23), np.float64(0.31), np.float64(0.48), np.float64(1.0)] | mean|da1|,|da3| 0.02 0.03
+TRAIN hold
+  orig                       a7 mean 0.56 frac>0 0.803 | mean|da1| 0.00
+  zero dither v0,2,4,5,6     a7 mean 0.62 frac>0 0.854 | mean|da1| 0.11
+  zero v2                    a7 mean 0.62 frac>0 0.862 | mean|da1| 0.08
+  zero v2,6                  a7 mean 0.60 frac>0 0.848 | mean|da1| 0.11
+  zero all v                 a7 mean 0.61 frac>0 0.847 | mean|da1| 0.12
+  scale all v 0.50           a7 mean 0.59 frac>0 0.840 | mean|da1| 0.07
+  scale all v 0.25           a7 mean 0.60 frac>0 0.847 | mean|da1| 0.10
+TARGET hold
+  orig                       a7 mean 0.50 frac>0 0.780 | mean|da1| 0.00
+  zero dither v0,2,4,5,6     a7 mean 0.68 frac>0 0.988 | mean|da1| 0.13
+  zero v2                    a7 mean 0.57 frac>0 0.908 | mean|da1| 0.06
+  zero v2,6                  a7 mean 0.63 frac>0 0.985 | mean|da1| 0.19
+  zero all v                 a7 mean 0.68 frac>0 0.988 | mean|da1| 0.13
+  scale all v 0.50           a7 mean 0.60 frac>0 0.914 | mean|da1| 0.06
+  scale all v 0.25           a7 mean 0.65 frac>0 0.975 | mean|da1| 0.10
+
+```

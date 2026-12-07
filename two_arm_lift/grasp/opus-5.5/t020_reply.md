@@ -1,0 +1,8 @@
+HYPOTHESIS: robot0's gripper is about 2x slower in the target. Its constant-rate finger motion (0.4-0.55x) and halved step response suggest a slower command ramp or a lower force limit. The policy, timed for the fast gripper, loads robot0's grasp too early, so robot0 often ends up with a poor, off-centre or slipping grip. The poor holding states then lead to slips out of robot0's fingers (seeds 72, 79, 11) or push robot1's marginal close command negative (seeds 56, 68).
+
+The late drops come in two types. In seeds 72, 79 and 11 (target) robot0's gap keeps closing while a[7] stays positive: the handle slides out of robot0's fingers, which also happens in training seed 11. In seeds 56 and 68 robot1's command drifts negative and robot1 opens. While holding, robot0's command is negative on 8.2% of hold steps in the target against 1.1% in training, so the target holding states are clearly off-distribution for robot0. Next I will look at how seed 72's grasp formed (lift only at 105, robot0's hold gap 0.044, far wider than 0.022-0.025), to see whether it also starts with the slow close plus early arm motion. Seed 14 has never been examined and fails in both environments, so I will leave it aside. If seed 72 shows a reopen/retry triggered while robot0 was still closing, the "half-closed gripper read as a failed grasp" mechanism is confirmed as a second effect of the slow gripper.
+
+```python
+e72=list(seeds_tg).index(72)
+print(pd.concat([window(tg,e72,18,110,4), window(tr,72,18,110,4).drop(columns='t')],axis=1).to_string())
+```

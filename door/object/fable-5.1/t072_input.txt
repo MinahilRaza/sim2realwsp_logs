@@ -1,0 +1,8 @@
+OUTPUT of code run 71 of at most 150:
+```
+W2 equal: True  b2 equal: True  edited tensors: ['W2', 'b2']
+changed entries W2: [[7, 65], [7, 79]]  delta: [0.8 0.3]  b2 delta: [ 0.   0.   0.   0.   0.   0.   0.  -1.1]
+unchanged tensors: ['W0', 'b0', 'W1', 'b1']
+notes updated
+
+```

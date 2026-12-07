@@ -1,0 +1,17 @@
+OUTPUT of code run 74 of at most 150:
+```
+cand_B defaults: (k=6.0, r0=0.04) | cand_E defaults: (c=1.0)
+                                   original  A re-reference  B rel_z gain  E gripper bias  C1 gate c6  C3 gate c10 (saved)
+tg close above top zone (h .055)       1.00            0.99          0.97            0.68        0.01                 0.00
+tg close at grasp height (h .033)      1.00            0.99          1.00            0.73        1.00                 1.00
+tg cmd dz above                      -16.10          -17.67        -13.23          -16.10      -16.22               -16.22
+tr close above (h .072)                0.96            0.94          0.52            0.56        0.00                 0.00
+tr close at grasp height (h .050)      0.96            0.95          0.95            0.58        0.96                 0.96
+tr cmd dz above                      -14.64          -15.97         -6.09          -14.64      -14.65               -14.65
+tg hold-lifted close                   0.88            0.86          0.91            0.79        0.89                 0.89
+tg arm change after place              0.00            0.07          0.65            0.00        0.01                 0.01
+tr hold-lifted close                   0.88            0.86          0.86            0.77        0.88                 0.88
+tr arm change after place              0.00            0.07          0.71            0.00        0.01                 0.01
+float32 vs float64 raw outputs: max abs diff 0.0000, gripper sign disagreements 0 of 8572
+
+```

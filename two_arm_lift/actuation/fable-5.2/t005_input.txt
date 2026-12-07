@@ -1,0 +1,35 @@
+OUTPUT of code run 4 of at most 150:
+```
+train robot0: mean coeffs j0-3 [0.44  0.087 0.034 0.003]  -> kp 50.7 kd 14.82 zeta 1.04  model [0.438 0.088 0.035 0.002]
+train robot1: mean coeffs j0-3 [0.442 0.087 0.034 0.003]  -> kp 50.8 kd 14.72 zeta 1.03  model [0.44  0.088 0.035 0.002]
+target robot0: mean coeffs j0-3 [0.635 0.102 0.04  0.003]  -> kp 50.4 kd 7.65 zeta 0.54  model [0.634 0.103 0.041 0.003]
+target robot1: mean coeffs j0-3 [0.442 0.087 0.034 0.003]  -> kp 50.8 kd 14.74 zeta 1.03  model [0.439 0.088 0.035 0.002]
+train robot0 steady-state vel per unit action 0.155 rad/s ; coast distance per unit vel 0.061 s
+target robot0 steady-state vel per unit action 0.279 rad/s ; coast distance per unit vel 0.111 s
+late-window fit train robot0 alpha,beta: [0.292 0.042]  target: [0.644 0.058]
+late-window fit train robot1 alpha,beta: [0.334 0.042]  target: [0.444 0.058]
+pot z at t=0 (train): [0.87 0.87 0.87]
+mean |qd| robot0 steps 0-40: train 0.083 target 0.113 | steps 150-500: train 0.0216 target 0.0420
+mean |qd| robot1 steps 0-40: train 0.073 target 0.073 | steps 150-500: train 0.0223 target 0.0362
+seed  0 F | max potz-z0 0.029 final 0.027 | max tilt  37.2 final tilt  35.5 | pot xy final (0.02,0.21) | grasp0 frac 0.00 grasp1 frac 0.94 | last is_success step -1
+seed  1 S | max potz-z0 0.148 final 0.112 | max tilt  16.1 final tilt  12.3 | pot xy final (-0.03,0.07) | grasp0 frac 0.52 grasp1 frac 0.91 | last is_success step 499
+seed  2 S | max potz-z0 0.175 final 0.150 | max tilt  32.0 final tilt  22.3 | pot xy final (-0.05,0.12) | grasp0 frac 0.53 grasp1 frac 0.50 | last is_success step 499
+seed  3 S | max potz-z0 0.199 final 0.170 | max tilt  18.3 final tilt   3.9 | pot xy final (-0.05,0.00) | grasp0 frac 0.51 grasp1 frac 0.78 | last is_success step 499
+seed  4 S | max potz-z0 0.123 final 0.123 | max tilt   8.2 final tilt   7.8 | pot xy final (0.01,0.09) | grasp0 frac 0.53 grasp1 frac 0.26 | last is_success step 499
+seed  5 F | max potz-z0 0.020 final 0.019 | max tilt  19.0 final tilt  19.0 | pot xy final (-0.03,-0.05) | grasp0 frac 0.00 grasp1 frac 0.09 | last is_success step -1
+seed  6 S | max potz-z0 0.148 final 0.130 | max tilt  15.7 final tilt  12.2 | pot xy final (-0.03,0.09) | grasp0 frac 0.52 grasp1 frac 0.91 | last is_success step 499
+seed  7 F | max potz-z0 0.119 final -0.021 | max tilt  50.8 final tilt  49.8 | pot xy final (-0.45,0.04) | grasp0 frac 0.40 grasp1 frac 0.00 | last is_success step 71
+seed  8 F | max potz-z0 0.147 final 0.032 | max tilt  27.0 final tilt  20.2 | pot xy final (-0.13,0.01) | grasp0 frac 0.19 grasp1 frac 0.00 | last is_success step 417
+seed  9 F | max potz-z0 0.033 final 0.005 | max tilt  32.4 final tilt   4.6 | pot xy final (-0.26,0.01) | grasp0 frac 0.82 grasp1 frac 0.00 | last is_success step -1
+seed 10 F | max potz-z0 0.037 final 0.005 | max tilt  34.6 final tilt   4.1 | pot xy final (-0.25,0.00) | grasp0 frac 0.79 grasp1 frac 0.00 | last is_success step -1
+seed 11 S | max potz-z0 0.161 final 0.119 | max tilt  19.7 final tilt  19.7 | pot xy final (0.02,0.08) | grasp0 frac 0.95 grasp1 frac 0.50 | last is_success step 499
+seed 12 S | max potz-z0 0.148 final 0.146 | max tilt  17.5 final tilt   9.1 | pot xy final (-0.03,0.16) | grasp0 frac 0.19 grasp1 frac 0.92 | last is_success step 499
+seed 13 S | max potz-z0 0.191 final 0.163 | max tilt  15.4 final tilt   9.5 | pot xy final (-0.01,0.03) | grasp0 frac 0.08 grasp1 frac 0.04 | last is_success step 499
+seed 14 F | max potz-z0 0.022 final 0.001 | max tilt  21.4 final tilt   1.4 | pot xy final (0.06,-0.05) | grasp0 frac 0.38 grasp1 frac 0.00 | last is_success step -1
+seed 15 F | max potz-z0 0.138 final 0.036 | max tilt  10.8 final tilt  10.6 | pot xy final (0.01,-0.00) | grasp0 frac 0.00 grasp1 frac 0.92 | last is_success step 338
+seed 16 S | max potz-z0 0.144 final 0.143 | max tilt  15.9 final tilt  14.7 | pot xy final (-0.04,0.05) | grasp0 frac 0.68 grasp1 frac 0.71 | last is_success step 499
+seed 17 S | max potz-z0 0.163 final 0.127 | max tilt  25.6 final tilt  24.8 | pot xy final (-0.03,0.09) | grasp0 frac 0.64 grasp1 frac 0.68 | last is_success step 499
+seed 18 F | max potz-z0 0.169 final 0.006 | max tilt  44.5 final tilt   5.4 | pot xy final (-0.29,-0.02) | grasp0 frac 0.78 grasp1 frac 0.29 | last is_success step 327
+seed 19 F | max potz-z0 0.013 final 0.008 | max tilt  12.6 final tilt   7.1 | pot xy final (-0.02,-0.04) | grasp0 frac 0.00 grasp1 frac 0.10 | last is_success step -1
+
+```

@@ -1,0 +1,17 @@
+OUTPUT of code run 25 of at most 150:
+```
+W2[:,125] orig [-0.027 -0.132 -0.036 -0.041  0.034  0.018 -0.004  0.042]
+b2 orig [-0.022  0.095 -0.012  0.043  0.01   0.058 -0.032 -0.035]
+  edit     env       phase      n  mean_abs_arm  max_abs_arm   dlift  grip_change
+0   E1   train  appr_early   3000        0.0000       0.0000  0.0000          0.0
+1   E1   train   appr_near   4700        0.0005       0.0926  0.0011          0.0
+2   E1   train       table    655        0.0175       0.0930  0.0449          0.0
+3   E1   train       carry  37008        0.0269       0.0930  0.0672          0.0
+4   E1   train       empty   1287        0.0268       0.0930  0.0658          0.0
+5   E1  target  appr_early    600        0.0000       0.0000  0.0000          0.0
+6   E1  target   appr_near   1044        0.0002       0.0835  0.0005          0.0
+7   E1  target       table    144        0.0152       0.0930  0.0377          0.0
+8   E1  target       carry   7095        0.0262       0.0930  0.0656          0.0
+9   E1  target       empty    100        0.0188       0.0930  0.0344          0.0
+
+```

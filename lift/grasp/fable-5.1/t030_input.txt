@@ -1,0 +1,30 @@
+OUTPUT of code run 29 of at most 150:
+```
+TRAIN lateral offset (m) during descent: mean / median / 90%
+          off@0.95  off@0.9  off@0.87  off@0.85  off@0.83
+mean        0.0938   0.0418    0.0233    0.0158    0.0121
+median      0.0936   0.0419    0.0221    0.0139    0.0119
+<lambda>    0.1111   0.0582    0.0381    0.0279    0.0202
+TARGET
+        off@0.95  off@0.9  off@0.87  off@0.85  off@0.83
+mean      0.0936   0.0418    0.0235    0.0155    0.0108
+median    0.0952   0.0420    0.0218    0.0153    0.0092
+                  wedge        lifted40      
+                   mean count      mean count
+off85                                        
+(0.0, 0.01]    0.000000    26  0.961538    26
+(0.01, 0.015]  0.074074    27  1.000000    27
+(0.015, 0.02]  0.277778    18  0.833333    18
+(0.02, 0.05]   0.068966    29  1.000000    29
+ ep  off85   offc  relyaw  tilt_pre  lifted40  succ
+ 16 0.0171 0.0102    60.0      34.0     False  True
+ 18 0.0154 0.0100    57.0      24.0     False  True
+ 37 0.0131 0.0086    53.0      27.0      True False
+ 52 0.0299 0.0044    26.0      13.0      True  True
+ 66 0.0222 0.0120    57.0      14.0      True  True
+ 67 0.0152 0.0112    65.0      19.0     False  True
+ 82 0.0150 0.0157    18.0      12.0      True  True
+ 84 0.0188 0.0120    59.0      23.0      True False
+ 88 0.0194 0.0126    35.0      18.0      True  True
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 29 of at most 150:
+```
+s_t R2 0.412 coef [-0.00115] icpt 0.00032
+s_t,s_t-1 R2 0.627 coef [-0.00089 -0.00087] icpt -5e-05
+s_t..t-2 R2 0.648 coef [-0.00055 -0.00082 -0.00044] icpt -9e-05
+s_t,s_t-1,dg_prev R2 0.954 coef [-2.800e-04 -2.000e-05  8.565e-01] icpt -3e-05
+s_t..t-2,dg_prev R2 0.966 coef [-5.0000e-04  2.0000e-05  3.5000e-04  9.3161e-01] icpt -0.0
+s_t=-1 s_t-1=-1: n=961 mean dgap +0.00169 std 0.00097
+s_t=-1 s_t-1=+1: n=149 mean dgap +0.00006 std 0.00033
+s_t=+1 s_t-1=-1: n=148 mean dgap +0.00002 std 0.00031
+s_t=+1 s_t-1=+1: n=112 mean dgap -0.00193 std 0.00079
+
+```

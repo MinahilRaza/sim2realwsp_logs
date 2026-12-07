@@ -1,0 +1,103 @@
+OUTPUT of code run 1 of at most 150:
+```
+False
+env () <U6
+seed (20,) int64
+success (20,) bool
+episode_return (20,) float64
+obs (20, 500, 119) float32
+actions (20, 500, 16) float32
+rewards (20, 500) float32
+is_success (20, 500) bool
+obs_fields (26,) <U28
+phases (20, 500, 6) bool
+phase_names (6,) <U7
+phase_first_step (20, 6) int64
+{'W0': (256, 119), 'b0': (256,), 'W1': (256, 256), 'b1': (256,), 'W2': (16, 256), 'b2': (16,)}
+{'pot_pos': (0, 3), 'pot_quat': (3, 7), 'handle0_xpos': (7, 10), 'handle1_xpos': (10, 13), 'gripper0_to_handle0': (13, 16), 'gripper1_to_handle1': (16, 19), 'robot0_joint_pos': (19, 26), 'robot0_joint_pos_cos': (26, 33), 'robot0_joint_pos_sin': (33, 40), 'robot0_joint_vel': (40, 47), 'robot0_joint_acc': (47, 54), 'robot0_eef_pos': (54, 57), 'robot0_eef_quat': (57, 61), 'robot0_eef_quat_site': (61, 65), 'robot0_gripper_qpos': (65, 67), 'robot0_gripper_qvel': (67, 69), 'robot1_joint_pos': (69, 76), 'robot1_joint_pos_cos': (76, 83), 'robot1_joint_pos_sin': (83, 90), 'robot1_joint_vel': (90, 97), 'robot1_joint_acc': (97, 104), 'robot1_eef_pos': (104, 107), 'robot1_eef_quat': (107, 111), 'robot1_eef_quat_site': (111, 115), 'robot1_gripper_qpos': (115, 117), 'robot1_gripper_qvel': (117, 119)}
+                    file  episode  seed    label  episode_return reach0 reach1 grasp0 grasp1 lift success
+0     train_rollouts.npz        0     0  success          432.32     19     no     47     36   60     117
+1     train_rollouts.npz        1     1  success          411.58     31     no     70     37   81     136
+2     train_rollouts.npz        2     2  success          430.19     no     40     34     42   50      91
+3     train_rollouts.npz        3     3  success          452.19     19     24     41     43   48      71
+4     train_rollouts.npz        4     4  success          414.32     42     no     69     46   83     135
+5     train_rollouts.npz        5     5  success          404.00     24     21    110     40  118     141
+6     train_rollouts.npz        6     6  success          424.35     21     no     51     40   71     128
+7     train_rollouts.npz        7     7  success          446.26     15     21     49     50   46      70
+8     train_rollouts.npz        8     8  success          447.56     37     21     33     50   46      77
+9     train_rollouts.npz        9     9  success          444.27     18     21     40     41   47      71
+10    train_rollouts.npz       10    10  success          444.35     21     25     41     41   49      70
+11    train_rollouts.npz       11    11  failure          322.64     20     35     34     41   45      82
+12    train_rollouts.npz       12    12  success          415.36     26     no     53     41   65     121
+13    train_rollouts.npz       13    13  success          446.69     21     27     45     52   51      73
+14    train_rollouts.npz       14    14  failure          119.37     32     no     49     no   no      no
+15    train_rollouts.npz       15    15  success          422.68     39     no     57     42   69     122
+16    train_rollouts.npz       16    16  success          427.69     28     no     52     39   65     120
+17    train_rollouts.npz       17    17  success          446.95     22     25     32     47   45      82
+18    train_rollouts.npz       18    18  success          449.27     22     17     43     44   51      73
+19    train_rollouts.npz       19    19  success          447.89     20     23     43     47   53      74
+20    train_rollouts.npz       20    20  failure          125.75    216     17     38     no   80     113
+21    train_rollouts.npz       21    21  success          442.80     no     36     33     40   48      88
+22    train_rollouts.npz       22    22  success          424.70      8     37     55     34   66     132
+23    train_rollouts.npz       23    23  success          417.63     37     no     68     41   79     132
+24    train_rollouts.npz       24    24  success          448.89     22     26     44     46   51      72
+25    train_rollouts.npz       25    25  success          447.01     19     25     46     47   54      74
+26    train_rollouts.npz       26    26  success          410.02     20     34     58     33   70     154
+27    train_rollouts.npz       27    27  success          453.03     18     23     41     42   49      68
+28    train_rollouts.npz       28    28  success          163.42     26     no     59    362  379     456
+29    train_rollouts.npz       29    29  success          448.96     19     29     37     44   51      77
+30    train_rollouts.npz       30    30  failure          336.89     28     no     52     40   63     124
+31    train_rollouts.npz       31    31  success          450.86     18     20     40     43   48      70
+32    train_rollouts.npz       32    32  success          440.19     14     22     33     42   48      70
+33    train_rollouts.npz       33    33  failure          122.39     13     19     no     95   no      no
+34    train_rollouts.npz       34    34  success          410.05     36     no     59     43   71     128
+35    train_rollouts.npz       35    35  success          455.36     19     14     36     38   45      64
+36    train_rollouts.npz       36    36  failure          248.01    273     30     36     40   47      84
+37    train_rollouts.npz       37    37  success          448.23     20     16     38     37   47      69
+38    train_rollouts.npz       38    38  success          451.07     16     24     40     41   49      68
+39    train_rollouts.npz       39    39  success          448.52     20     24     40     46   48      71
+40    train_rollouts.npz       40    40  success          451.17     17     21     45     41   42      70
+41    train_rollouts.npz       41    41  success          447.57     13     16     34     52   44      74
+42    train_rollouts.npz       42    42  failure          185.30     33    433     70     37   87     136
+43    train_rollouts.npz       43    43  success          446.33     25     25     56     33   49      71
+44    train_rollouts.npz       44    44  success          452.17     10     20     29     39   41      76
+45    train_rollouts.npz       45    45  success          440.93     21     27     47     57   54      77
+46    train_rollouts.npz       46    46  success          454.25     17     20     36     36   46      68
+47    train_rollouts.npz       47    47  success          394.62     28     no     83     71   95     148
+48    train_rollouts.npz       48    48  success          448.74     34     23     35     49   45      70
+49    train_rollouts.npz       49    49  success          450.84     18     22     37     37   48      69
+50    train_rollouts.npz       50    50  success          443.37     no     36     34     36   46      86
+51    train_rollouts.npz       51    51  success          437.86     24     30     48     no   54      75
+52    train_rollouts.npz       52    52  success          445.29     14     22     31     44   46      84
+53    train_rollouts.npz       53    53  success          447.58     no     44     31     31   45      87
+54    train_rollouts.npz       54    54  success          451.49     17     24     38     37   49      69
+55    train_rollouts.npz       55    55  success          414.67     26     28     59     32   78     149
+56    train_rollouts.npz       56    56  success          440.92     42     30     35     56   46      86
+57    train_rollouts.npz       57    57  failure          408.17     33     34     33     31   42      77
+58    train_rollouts.npz       58    58  success          410.58     31     no     62     45   75     124
+59    train_rollouts.npz       59    59  success          451.08     16     21     35     36   46      69
+60    train_rollouts.npz       60    60  success          445.14     25     27     47     50   54      77
+61    train_rollouts.npz       61    61  success          455.42     17     20     37     34   46      66
+62    train_rollouts.npz       62    62  success          452.55     15     21     39     41   42      69
+63    train_rollouts.npz       63    63  success          445.47     no     35     29     36   43      86
+64    train_rollouts.npz       64    64  success          411.56     21     30     77     32   85     142
+65    train_rollouts.npz       65    65  success          444.74     29     19     50     48   57      80
+66    train_rollouts.npz       66    66  success          444.10     15     22     43     45   46      83
+67    train_rollouts.npz       67    67  success          443.55     22     19     41     41   48      70
+68    train_rollouts.npz       68    68  failure          208.81     20     27     31     36   44      86
+69    train_rollouts.npz       69    69  success          443.87     11     16     33     49   48      69
+70    train_rollouts.npz       70    70  success          448.01     20     24     44     48   52      73
+71    train_rollouts.npz       71    71  success          448.77     20     31     31     35   44      81
+72    train_rollouts.npz       72    72  success          450.14     22     28     33     35   42      77
+73    train_rollouts.npz       73    73  success          450.54     21     20     45     33   52      72
+74    train_rollouts.npz       74    74  success          415.43     28     no     53     35   66     123
+75    train_rollouts.npz       75    75  success          444.09     no     no     32     37   46      89
+76    train_rollouts.npz       76    76  success          420.44     24     no     57     38   67     122
+77    train_rollouts.npz       77    77  success          428.35     23     no     52     39   66     119
+78    train_rollouts.npz       78    78  failure          230.56    254     24     34     43   46      81
+79    train_rollouts.npz       79    79  success          444.67     26     25     50     48   57      79
+80    train_rollouts.npz       80    80  success          448.53     no     25     33     38   44      80
+81    train_rollouts.npz       81    81  success          448.10     25     25     46     44   54      74
+82    train_rollout
+[output cut at 10,000 characters]
+```

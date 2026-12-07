@@ -1,0 +1,18 @@
+OUTPUT of code run 32 of at most 150:
+```
+TRAIN failures
+8 closed ON cube?  lifted_ever=True fin cz 0.820 d 0.071 w 0.0195 last-100 mean a7 +0.58 ez 0.886
+22 closed EMPTY     lifted_ever=True fin cz 0.832 d 0.043 w 0.0010 last-100 mean a7 +0.52 ez 0.869
+37 closed ON cube?  lifted_ever=True fin cz 0.821 d 0.045 w 0.0140 last-100 mean a7 -0.09 ez 0.861
+38 closed EMPTY     lifted_ever=True fin cz 0.834 d 0.039 w 0.0051 last-100 mean a7 +0.64 ez 0.866
+57 closed EMPTY     lifted_ever=True fin cz 0.821 d 0.053 w 0.0010 last-100 mean a7 +1.00 ez 0.872
+65 closed EMPTY     lifted_ever=True fin cz 0.821 d 0.052 w 0.0010 last-100 mean a7 +1.00 ez 0.870
+84 open             lifted_ever=True fin cz 0.822 d 0.051 w 0.0800 last-100 mean a7 -0.32 ez 0.866
+86 open             lifted_ever=True fin cz 0.821 d 0.059 w 0.0785 last-100 mean a7 +0.11 ez 0.871
+89 closed EMPTY     lifted_ever=True fin cz 0.821 d 0.053 w 0.0010 last-100 mean a7 +1.00 ez 0.859
+TARGET failures
+6 closed ON cube?  lifted_ever=False fin cz 0.827 d 0.016 w 0.0414 last-100 mean a7 +0.44 ez 0.840
+15 closed EMPTY     lifted_ever=False fin cz 0.821 d 0.052 w 0.0010 last-100 mean a7 +0.55 ez 0.872
+16 open             lifted_ever=False fin cz 0.820 d 0.039 w 0.0773 last-100 mean a7 +0.27 ez 0.853
+
+```

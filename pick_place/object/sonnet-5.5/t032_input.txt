@@ -1,0 +1,16 @@
+OUTPUT of code run 31 of at most 150:
+```
+train s at onset pct 5/25/50/75/95: [-0.023 -0.002  0.012  0.025  0.044]
+target s at onset: [0.026 0.021 0.056 0.    0.029 0.047 0.08  0.037 0.029 0.049 0.069 0.062
+ 0.052 0.075 0.041 0.056 0.013 0.039 0.004 0.041]
+train s at clamp pct: [-0.038 -0.029 -0.026 -0.02  -0.007]
+train grasp s pct 50/95/99/max: [-0.089 -0.028 -0.02  -0.007]
+train lift s pct 50/95/99/max: [-0.12  -0.081 -0.073 -0.062]
+train carry s pct 50/95/99/max: [-0.134 -0.102 -0.092 -0.085]
+target grasp s pct 50/95/99/max: [-0.084 -0.031 -0.019 -0.005]
+target lift s pct 50/95/99/max: [-0.143 -0.078 -0.058 -0.048]
+target carry s pct 50/95/99/max: [-0.162 -0.127 -0.12  -0.119]
+train g_pre steps 0-30: frac>0 0.112 median -0.61 p95 0.2
+train s steps 0-30 min -0.008
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of code run 22 of at most 150:
+```
+train clean                    arrival step med 87  finger gq at arrival med 0.0382 min 0.0004  frac a7>0 before arrival 0.080
+target recorded                arrival step med 87  finger gq at arrival med 0.0383 min 0.0196  frac a7>0 before arrival 0.024
+FixA on target states          arrival step med 87  finger gq at arrival med 0.0383 min 0.0196  frac a7>0 before arrival 0.035
+FixA on synth corrupted train  arrival step med 86  finger gq at arrival med 0.0383 min 0.0004  frac a7>0 before arrival 0.039
+
+```

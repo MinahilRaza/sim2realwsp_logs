@@ -1,0 +1,8 @@
+OUTPUT of code run 32 of at most 150:
+```
+tr turning: forces rad/tang/ax orig [-15.6 -16.8  24.3]  with wide fingers [-20.6 -16.6  24.9]
+tr approach (pre-contact): mean|a|  [0.76 0.86 0.96 0.3  0.45 0.25 0.32]  mean|da| when fingers wide [0.06 0.08 0.01 0.77 0.34 0.5  0.14]
+tg turning: forces rad/tang/ax orig [-5.6 -0.4  2.8]  with wide fingers [-28.6  -1.6  11.9]
+tg approach (pre-contact): mean|a|  [0.76 0.86 0.96 0.3  0.45 0.25 0.32]  mean|da| when fingers wide [0.06 0.08 0.01 0.77 0.34 0.5  0.14]
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of code run 37 of at most 150:
+```
+train  robot0 with train  per-joint plant: t=10 0.0012 t=20 0.0030 t=40 0.0135 per joint t=20 [0.001 0.001 0.002 0.001 0.003 0.    0.014]
+train  robot0 with target per-joint plant: t=10 0.0219 t=20 0.0555 t=40 0.1037 per joint t=20 [0.052 0.11  0.049 0.027 0.021 0.108 0.021]
+target robot0 with train  per-joint plant: t=10 0.0229 t=20 0.0500 t=40 0.0579 per joint t=20 [0.052 0.096 0.037 0.021 0.011 0.105 0.029]
+target robot0 with target per-joint plant: t=10 0.0034 t=20 0.0116 t=40 0.0480 per joint t=20 [0.004 0.015 0.012 0.007 0.008 0.003 0.032]
+closed-loop train                eef err median at t=5 0.0044 t=10 0.0160 t=15 0.0211
+closed-loop target               eef err median at t=5 0.0052 t=10 0.0247 t=15 0.0353
+closed-loop target/train-plant   eef err median at t=5 0.0085 t=10 0.0178 t=15 0.0353
+
+```

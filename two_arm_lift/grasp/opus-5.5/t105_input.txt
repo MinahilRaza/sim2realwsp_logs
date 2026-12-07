@@ -1,0 +1,10 @@
+OUTPUT of code run 103 of at most 150:
+```
+required lead (steps): 4 | a7 pre-activation rise over that window before onset: median 0.617 IQR [0.439 0.821] n 97
+contact lag bins [np.float64(0.38), np.float64(0.23), np.float64(0.38), np.float64(0.01), np.float64(0.0)] median -3.0 | hover <-5 0.68 nonhover <-5 0.29 | y<0/y>0 median -4.0 -2.0
+late 0.02 early 0.23 | high/mid 0.23/0.14 hover high 0.62 | tg-traj high 0.30 ok 0.55
+F1g.phys   far-reach min gap<0.06: 1.00 (<0.065 1.00) | retry->close 0.023 | hold flips 0.0001 lift flips 0.0049 | hold a7 p1 +0.24
+           TRAIN env (train gripper): lag median -7.0, lag<-6 0.54, high close 0.45 (orig 0.04)
+changes: W2 [(7, 31, -0.1648), (7, 202, -0.1648)]  b2 [(7, 0.3218)]
+
+```

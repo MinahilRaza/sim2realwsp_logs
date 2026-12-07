@@ -1,0 +1,22 @@
+OUTPUT of code run 25 of at most 150:
+```
+fraction of windows that are "hold" (|mean orig action|<0.1) per joint: [0.65 0.4  0.65 0.43 0.61 0.51 0.6 ]
+joint 0: in hold windows, |mean scaled action|: median 0.074, 90pct 0.107  -> implied |v| 90pct 0.0171 rad/s
+joint 1: in hold windows, |mean scaled action|: median 0.014, 90pct 0.022  -> implied |v| 90pct 0.0036 rad/s
+joint 2: in hold windows, |mean scaled action|: median 0.081, 90pct 0.162  -> implied |v| 90pct 0.0260 rad/s
+joint 3: in hold windows, |mean scaled action|: median 0.014, 90pct 0.023  -> implied |v| 90pct 0.0036 rad/s
+joint 4: in hold windows, |mean scaled action|: median 0.145, 90pct 0.241  -> implied |v| 90pct 0.0386 rad/s
+joint 5: in hold windows, |mean scaled action|: median 0.009, 90pct 0.023  -> implied |v| 90pct 0.0037 rad/s
+joint 6: in hold windows, |mean scaled action|: median 0.317, 90pct 0.376  -> implied |v| 90pct 0.0602 rad/s
+<cell-25>:13: RuntimeWarning: divide by zero encountered in divide
+  ratio = (ms/mo)[move]
+moving windows (|mean orig|>=0.3): sign kept 1.000 ; ratio median 0.43 10-90 [0.25 1.  ]
+joint 0 hold windows: example pre-clip sequences:
+ [[ 2.72  1.09 -1.53  0.02 -0.04 -1.9 ]
+ [-0.9   1.84 -1.63  1.39 -1.8   0.91]
+ [-0.29 -0.24  1.24  0.13  1.08 -1.6 ]
+ [-2.09  1.38 -1.79  1.13 -1.73  1.12]
+ [-1.67  1.07 -1.7   1.01 -1.73  1.  ]]
+mean of positive pre vs negative pre in hold windows (joint0): 1.02 -1.53
+
+```

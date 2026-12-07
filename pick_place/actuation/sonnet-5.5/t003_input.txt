@@ -1,0 +1,31 @@
+OUTPUT of code run 1 of at most 150:
+```
+['env', 'seed', 'success', 'episode_return', 'obs', 'actions', 'rewards', 'is_success', 'obs_fields', 'phases', 'phase_names', 'phase_first_step']
+(100, 500, 64) (20, 500, 64)
+train success 0.86 target success 0.55
+train return 343.9567358871508 target return 182.54156631778758
+train first 20 success 0.9 351.5849707250046
+[np.str_('reach'), np.str_('grasp'), np.str_('lift'), np.str_('carry'), np.str_('place'), np.str_('back_off')]
+0 train [ -1  80 100 124 133 133] True 390.2 | target [ -1 113 148 183 190 190] True 341.2
+1 train [ 99 103 139  -1 171 171] True 354.9 | target [141 242  -1  -1  -1  -1] False 48.9
+2 train [ -1  53  65  88 106 106] True 420.1 | target [124  -1  -1  -1  -1  -1] False 12.9
+3 train [ 97 107 152 174 189 189] True 344.1 | target [ -1 142 228 257 270 270] True 274.5
+4 train [ -1 100 150 170 181 181] True 348.9 | target [ -1 141 231 260 275 275] True 273.0
+5 train [159  85  -1  -1  -1  -1] False 58.1 | target [ -1 120 198  -1  -1  -1] False 17.8
+6 train [ 75  79  91 114 123 123] True 397.3 | target [109 114 135 171 196 196] True 343.7
+7 train [ 70  79 101 133 144 144] True 385.4 | target [102 106 134 176 187 187] True 346.9
+8 train [ -1  58  74  96 111 111] True 413.3 | target [ -1  84 107 147 155 155] True 375.6
+9 train [ -1  73  84 107 116 116] True 404.1 | target [ 98 121  -1  -1  -1  -1] False 71.6
+10 train [ 61  63  74 101 110 110] True 411.4 | target [154 173  -1  -1  -1  -1] False 37.4
+11 train [ -1  99 125 152 159 159] True 365.6 | target [ -1  -1  -1  -1 261 261] True 263.0
+12 train [ -1  71  80 106 115 115] True 406.5 | target [ 93  98 119 158 164 164] True 363.9
+13 train [ -1  96 129 160 166 166] True 361.6 | target [139 140 171  -1  -1  -1] False 36.0
+14 train [ -1  94 110 139 145 145] True 377.2 | target [ -1 175  -1  -1 228 228] True 289.0
+15 train [ -1  63  75  93 106 106] True 414.4 | target [178 209 304 314 341 341] True 212.6
+16 train [-1 57 73 93 99 99] True 418.8 | target [140  -1  -1  -1  -1  -1] False 15.1
+17 train [ -1  99 139 159 172 172] True 357.0 | target [140 148 215 249 260 260] True 282.9
+18 train [ -1  82 101 129 138 138] True 386.5 | target [309  -1  -1  -1  -1  -1] False 18.8
+19 train [166  -1  -1  -1  -1  -1] False 16.2 | target [139 147 172 199  -1  -1] False 26.1
+{'milk_to_eef_pos': slice(0, 3, None), 'milk_to_eef_quat': slice(3, 7, None), 'milk_pos': slice(7, 10, None), 'milk_quat': slice(10, 14, None), 'joint_pos': slice(14, 21, None), 'joint_pos_cos': slice(21, 28, None), 'joint_pos_sin': slice(28, 35, None), 'joint_vel': slice(35, 42, None), 'joint_acc': slice(42, 49, None), 'eef_pos': slice(49, 52, None), 'eef_quat': slice(52, 56, None), 'eef_quat_site': slice(56, 60, None), 'gripper_qpos': slice(60, 62, None), 'gripper_qvel': slice(62, 64, None)}
+
+```

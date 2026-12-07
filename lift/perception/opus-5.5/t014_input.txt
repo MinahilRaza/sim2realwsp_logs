@@ -1,0 +1,49 @@
+OUTPUT of code run 13 of at most 150:
+```
+per-episode bias means x [0.0096 0.0104 0.01   0.01   0.0105 0.0096 0.0098 0.0092 0.0099 0.0097 0.0097 0.0103 0.0105 0.0103 0.0099 0.0107 0.0104 0.0099 0.0093 0.0097]
+overall bias [ 0.01   -0.0001 -0.    ] SE [0.0001 0.0001 0.0001]
+between-episode std of means [0.0004 0.0003 0.0004] expected from noise 0.0003721042037676254
+== train
+80 g2c_true [ 0.009  0.001 -0.036] a7 -0.16 gq 0.0399 eefz 0.857 cz_obs 0.821 iss 0
+86 g2c_true [ 0.002  0.001 -0.022] a7 0.06 gq 0.0399 eefz 0.843 cz_obs 0.821 iss 0
+92 g2c_true [-0.005  0.001 -0.008] a7 0.43 gq 0.0381 eefz 0.829 cz_obs 0.821 iss 0
+98 g2c_true [-0.012  0.002  0.004] a7 0.88 gq 0.0360 eefz 0.817 cz_obs 0.821 iss 0
+104 g2c_true [-0.018 -0.004  0.009] a7 1.00 gq 0.0215 eefz 0.814 cz_obs 0.823 iss 0
+110 g2c_true [-0.019 -0.004  0.008] a7 0.70 gq 0.0210 eefz 0.837 cz_obs 0.845 iss 1
+116 g2c_true [-0.019 -0.004  0.008] a7 0.75 gq 0.0210 eefz 0.852 cz_obs 0.860 iss 1
+122 g2c_true [-0.019 -0.004  0.008] a7 0.50 gq 0.0210 eefz 0.860 cz_obs 0.868 iss 1
+128 g2c_true [-0.019 -0.004  0.008] a7 0.48 gq 0.0210 eefz 0.864 cz_obs 0.873 iss 1
+134 g2c_true [-0.019 -0.004  0.008] a7 0.57 gq 0.0209 eefz 0.866 cz_obs 0.875 iss 1
+140 g2c_true [-0.019 -0.004  0.008] a7 1.00 gq 0.0209 eefz 0.867 cz_obs 0.876 iss 1
+146 g2c_true [-0.019 -0.004  0.008] a7 -0.11 gq 0.0209 eefz 0.868 cz_obs 0.876 iss 1
+152 g2c_true [-0.019 -0.004  0.008] a7 0.51 gq 0.0210 eefz 0.866 cz_obs 0.875 iss 1
+158 g2c_true [-0.019 -0.004  0.008] a7 0.38 gq 0.0209 eefz 0.868 cz_obs 0.876 iss 1
+164 g2c_true [-0.019 -0.004  0.008] a7 0.89 gq 0.0209 eefz 0.866 cz_obs 0.875 iss 1
+170 g2c_true [-0.019 -0.004  0.008] a7 1.00 gq 0.0209 eefz 0.865 cz_obs 0.874 iss 1
+176 g2c_true [-0.019 -0.004  0.008] a7 1.00 gq 0.0209 eefz 0.865 cz_obs 0.874 iss 1
+182 g2c_true [-0.019 -0.004  0.008] a7 1.00 gq 0.0209 eefz 0.865 cz_obs 0.874 iss 1
+188 g2c_true [-0.019 -0.004  0.008] a7 0.99 gq 0.0209 eefz 0.865 cz_obs 0.873 iss 1
+194 g2c_true [-0.019 -0.004  0.008] a7 0.93 gq 0.0208 eefz 0.865 cz_obs 0.873 iss 1
+== target
+80 g2c_true [ 0.011  0.001 -0.041] a7 -0.37 gq 0.0399 eefz 0.857 cz_obs 0.817 iss 0
+86 g2c_true [ 0.004  0.005 -0.021] a7 -0.07 gq 0.0399 eefz 0.843 cz_obs 0.822 iss 0
+92 g2c_true [-0.004  0.001 -0.007] a7 0.12 gq 0.0388 eefz 0.829 cz_obs 0.822 iss 0
+98 g2c_true [-0.018  0.005  0.002] a7 0.78 gq 0.0381 eefz 0.818 cz_obs 0.819 iss 0
+104 g2c_true [-0.017 -0.001  0.008] a7 0.91 gq 0.0361 eefz 0.815 cz_obs 0.823 iss 0
+110 g2c_true [-0.035 -0.001  0.002] a7 1.00 gq 0.0155 eefz 0.822 cz_obs 0.824 iss 0
+116 g2c_true [-0.034 -0.003 -0.003] a7 0.85 gq 0.0034 eefz 0.831 cz_obs 0.827 iss 0
+122 g2c_true [-0.038  0.001 -0.02 ] a7 0.76 gq 0.0011 eefz 0.845 cz_obs 0.825 iss 0
+128 g2c_true [-0.029  0.002 -0.028] a7 0.67 gq 0.0009 eefz 0.859 cz_obs 0.831 iss 0
+134 g2c_true [-0.022 -0.    -0.039] a7 0.52 gq 0.0007 eefz 0.868 cz_obs 0.830 iss 0
+140 g2c_true [-0.018 -0.004 -0.04 ] a7 0.29 gq 0.0014 eefz 0.874 cz_obs 0.834 iss 0
+146 g2c_true [ 0.005 -0.004 -0.064] a7 -0.94 gq 0.0036 eefz 0.880 cz_obs 0.815 iss 0
+152 g2c_true [ 0.007  0.006 -0.073] a7 -1.00 gq 0.0250 eefz 0.888 cz_obs 0.815 iss 0
+158 g2c_true [ 0.007  0.007 -0.059] a7 -0.93 gq 0.0384 eefz 0.882 cz_obs 0.823 iss 0
+164 g2c_true [ 0.005  0.006 -0.044] a7 -0.92 gq 0.0390 eefz 0.865 cz_obs 0.822 iss 0
+170 g2c_true [ 0.002  0.001 -0.031] a7 -0.24 gq 0.0392 eefz 0.852 cz_obs 0.821 iss 0
+176 g2c_true [-0.01   0.004 -0.015] a7 0.18 gq 0.0385 eefz 0.837 cz_obs 0.822 iss 0
+182 g2c_true [-0.009  0.005 -0.002] a7 0.00 gq 0.0361 eefz 0.823 cz_obs 0.821 iss 0
+188 g2c_true [-0.021 -0.01  -0.001] a7 1.00 gq 0.0231 eefz 0.822 cz_obs 0.821 iss 0
+194 g2c_true [-0.024 -0.003  0.007] a7 0.98 gq 0.0227 eefz 0.843 cz_obs 0.850 iss 1
+
+```

@@ -1,0 +1,31 @@
+OUTPUT of code run 79 of at most 150:
+```
+F = f0.5 k1.3 ref=ld + gate 4.4mm | train: valid 300/300 settle g2c_y mean +0.0001 sd 0.0047 max|.| 0.0119 slope 0.183 | target: valid 60/60 settle g2c_y mean +0.0002 sd 0.0059 max|.| 0.0120 slope 0.177
+diff-in-prediction estimate F settle (cm): train mean +0.06 sd 0.30 p95|.| 0.59 max|.| 0.71 | target mean +0.06 sd 0.34 max|.| 0.66 ; target max offset+extent 4.03
+train |offset|>0.7cm: recorded 0.43 F est 0.02 ; >1.0cm: 0.27 -> 0.00
+hover profile train [ 0.0229  0.0106 -0.0022 -0.0138 -0.0242] | target [ 0.0324  0.0191  0.0037 -0.0105 -0.0229]
+tr hover vz base 0.00081 F 0.00104 | a7 mean 0.48 -> 0.42 | release frac 0.24 -> 0.27
+tg hover vz base 0.00125 F 0.00126 | a7 mean 0.42 -> 0.40 | release frac 0.27 -> 0.30
+== F vs original, train ==
+  early     n= 2000 mean|da|=0.0972 max|da|=1.012  vz -0.00231->-0.00226  a7 -0.811->-0.812  release 0.99->0.99
+  approach  n= 6182 mean|da|=0.1599 max|da|=1.544  vz -0.00163->-0.00160  a7 -0.632->-0.543  release 1.00->0.97
+  closing   n= 1500 mean|da|=0.1843 max|da|=1.454  vz -0.00056->-0.00043  a7 +0.351->+0.430  release 0.31->0.21
+  lift      n= 3000 mean|da|=0.1825 max|da|=1.302  vz 0.00078->0.00144  a7 +0.576->+0.415  release 0.09->0.15
+  hover     n=37318 mean|da|=0.1728 max|da|=1.154  vz 0.00009->0.00099  a7 +0.541->+0.405  release 0.20->0.27
+== F vs original, target ==
+  early     n=  400 mean|da|=0.0958 max|da|=0.909  vz -0.00231->-0.00225  a7 -0.812->-0.826  release 0.99->0.99
+  approach  n= 1181 mean|da|=0.1499 max|da|=1.057  vz -0.00163->-0.00160  a7 -0.607->-0.529  release 1.00->0.98
+  closing   n=  300 mean|da|=0.1759 max|da|=1.390  vz -0.00085->-0.00070  a7 +0.272->+0.353  release 0.35->0.23
+  lift      n=  600 mean|da|=0.1497 max|da|=1.167  vz 0.00075->0.00127  a7 +0.366->+0.273  release 0.24->0.29
+  hover     n= 7519 mean|da|=0.1378 max|da|=1.419  vz 0.00035->0.00109  a7 +0.428->+0.355  release 0.27->0.31
+early     sat base [0.01  1.    0.067 0.188 0.06  0.474 0.042] | F [0.01  1.    0.072 0.192 0.07  0.484 0.042]
+approach  sat base [0.    0.989 0.015 0.873 0.    0.    0.   ] | F [0.    0.993 0.079 0.798 0.    0.    0.   ]
+closing   sat base [0.013 0.419 0.111 0.297 0.008 0.163 0.015] | F [0.015 0.499 0.169 0.306 0.007 0.134 0.021]
+lift      sat base [0.005 0.274 0.066 0.111 0.01  0.021 0.032] | F [0.002 0.32  0.078 0.074 0.015 0.021 0.034]
+hover     sat base [0.064 0.037 0.273 0.079 0.019 0.011 0.064] | F [0.01  0.059 0.31  0.078 0.027 0.02  0.06 ]
+ep2 re-open t=112: base [-0.4  -0.6  -0.75 -0.78 -0.83 -0.86 -0.9  -0.93] | F [-0.24 -0.43 -0.58 -0.64 -0.7  -0.73 -0.75 -0.75]
+ep2 re-open t=204: base [-0.4  -0.57 -0.73 -0.77 -0.81 -0.86 -0.92 -0.94] | F [-0.25 -0.42 -0.58 -0.63 -0.67 -0.73 -0.76 -0.76]
+approach corr(vy,g2c_y) F 0.68 ; vx/vz +0.0114/-0.0117 (base +0.0099/-0.0126)
+F frac |h0|>0.99: 0.019 (base 0.018)
+
+```

@@ -1,0 +1,20 @@
+OUTPUT of code run 35 of at most 150:
+```
+edited: ['W2', 'b2']
+rescale factor 1+c = 1.528
+added vector at h=+1 (rescale): [-0.028 -0.14  -0.038 -0.043  0.035  0.019 -0.004]  lift 0.06894609160792371  vs E1 dA [ 0.    -0.093 -0.006  0.048  0.     0.046 -0.002]
+   env      phase  mean_abs_arm  dlift
+ train appr_early        0.0000 0.0000
+ train  appr_near        0.0007 0.0011
+ train      table        0.0294 0.0428
+ train      carry        0.0415 0.0683
+ train      empty        0.0425 0.0652
+target appr_early        0.0000 0.0000
+target  appr_near        0.0003 0.0004
+target      table        0.0245 0.0357
+target      carry        0.0406 0.0665
+target      empty        0.0297 0.0152
+pred rise rescale target 0.45 cm
+notes written
+
+```

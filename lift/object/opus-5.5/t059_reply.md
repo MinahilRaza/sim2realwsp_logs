@@ -1,0 +1,10 @@
+HYPOTHESIS: The target cube is larger and much heavier. In carry, the extra payload torque (lift-equivalent 0.069) makes the arm sag about 3.5 mm. The network's reaction to the larger cube's wider finger reading lowers it further: about 2 mm when the reading is size-recalibrated, more for wide edge grasps. Weak target episodes end at the 0.84 m threshold; ep2 fails separately from an approach collision.
+
+The grasp gate (unit 125) is less saturated in target carry: pre-activation median 2.22 vs 3.33 in training. This is driven by joint velocity/acceleration, the finger reading and cube orientation. But from t ≥ 250 the average gate factor (1+h)/2 is still 0.90–1.00 in every lifted target episode, and 0.92 in ep10 and 0.95 in ep15. So E2 delivers 90–95% of its feedforward where it matters, which trims the predicted rise there by about 0.3–0.6 mm. The predicted final heights stay above threshold: about 0.843–0.844 for ep10/15, about 0.848 for ep1. Changing the gate itself would also alter the network's grasp-mode representation, so I will not do that. E2 stays the final edit. This run only appends the gate finding to the notes and checks that the submitted files equal /work/best_final and /work/best_2.
+
+```python
+with open('/work/notes.md','a') as f_:
+    f_.write('- run 58: gate unit 125 less saturated in target lifted states (pre-act median 2.22 vs 3.33 train; driven by joint vel/acc, finger qpos, cube quat). '
+             'Mean gate factor t>=250 is 0.90-1.00 per target ep (ep10 0.92, ep15 0.95) -> E2 delivers 90-95% of feedforward; predicted ep10/15 final ~0.843-0.844. Accepted; gate not modified.\n')
+print({nm_: (np.array_equal(np.load(f'/work/edited/{nm_}.npy'), np.load(f'/work/best_final/{nm_}.npy')), np.array_equal(np.load(f'/work/edited/{nm_}.npy'), np.load(f'/work/best_2/{nm_}.npy'))) for nm_ in ['W2','b2']}, edited())
+```

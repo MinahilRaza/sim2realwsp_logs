@@ -1,0 +1,12 @@
+OUTPUT of code run 116 of at most 150:
+```
+r0 target stalls n=621 gate-on 0.59 | gate-on states: orig cmd [ 23.4  -0.4 -22.3] -> submitted [17.4  3.5  7.4], up>0 0.99, lateral |out,side| 23.6 mm
+r1 target stalls n=1378 gate-on 0.67 | gate-on states: orig cmd [  8.2 -29.8 -11.8] -> submitted [  2.4 -27.8  21.1], up>0 1.00, lateral |out,side| 28.5 mm
+TARGET hold: up mm/step orig [22.47  8.43] E1 [26.42 15.89] submitted [26.12 15.98]
+TRAIN hold: up mm/step orig [19.17  8.96] E1 [23.79 17.38] submitted [23.7  17.85]
+TARGET t<80: action rms change vs orig 0.482 (E1 alone 0.229) | gripper-action rms change 0.144 | gate-on r0/r1 0.440/0.352
+TARGET t>=100: action rms change vs orig 0.368 (E1 alone 0.272) | gripper-action rms change 0.125 | gate-on r0/r1 0.100/0.157
+TRAIN t<80: action rms change vs orig 0.280 (E1 alone 0.220) | gripper-action rms change 0.150 | gate-on r0/r1 0.068/0.058
+TRAIN t>=100: action rms change vs orig 0.323 (E1 alone 0.297) | gripper-action rms change 0.142 | gate-on r0/r1 0.020/0.016
+
+```

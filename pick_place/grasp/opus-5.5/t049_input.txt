@@ -1,0 +1,72 @@
+OUTPUT of code run 47 of at most 150:
+```
+def dz_from_out(o): return np.einsum('nij,nj->ni',J,0.05*np.clip(o[:,:7],-1,1))[:,2]*1000
+
+-----
+def jac_batch(q, eps=1e-5):
+    p0,_=fk_batch(q,TOOL,BASE); J=np.zeros((q.shape[0],3,7))
+    for i in range(7):
+        qq=q.copy(); qq[:,i]+=eps; p,_=fk_batch(qq,TOOL,BASE); J[:,:,i]=(p-p0)/eps
+    return J
+
+-----
+def intended(O,A):
+    E,T,_=O.shape; q=O[:,:,14:21].reshape(-1,7); J=jac_batch(q)
+    dx=np.einsum('nij,nj->ni',J,0.05*A[:,:,:7].reshape(-1,7))
+    return dx.reshape(E,T,3)
+
+-----
+def fk_batch(q, tool=np.array([0,0,0.107+0.1034]), base=np.zeros(3)):
+    # q: (N,7) -> pos (N,3), R (N,3,3)
+    N=q.shape[0]
+    T=np.tile(np.eye(4),(N,1,1))
+    for i in range(7):
+        a,d,al=DH[i]
+        ca,sa=np.cos(al),np.sin(al)
+        ct,st=np.cos(q[:,i]),np.sin(q[:,i])
+        A=np.zeros((N,4,4))
+        A[:,0,0]=ct; A[:,0,1]=-st; A[:,0,2]=0; A[:,0,3]=a
+        A[:,1,0]=st*ca; A[:,1,1]=ct*ca; A[:,1,2]=-sa; A[:,1,3]=-sa*d
+        A[:,2,0]=st*sa; A[:,2,1]=ct*sa; A[:,2,2]=ca; A[:,2,3]=ca*d
+        A[:,3,3]=1
+        T=T@A
+    pos = T[:,:3,3] + np.einsum('nij,j->ni',T[:,:3,:3],tool) + base
+    return pos, T[:,:3,:3]
+
+-----
+def make_qvel_scaled(k, cols=(62,63)):
+    W0n=load_original('W0').copy(); b0n=load_original('b0').copy()
+    for c in cols:
+        col=W0n[:,c].copy()
+        W0n[:,c]=k*col
+        b0n += col*mean[c]*(k-1)/sd[c]
+    return W0n,b0n
+
+-----
+def onset_stats(O,A,P,IX,onsets,eps_idx):
+    rows=[]
+    for e,on in zip(eps_idx,onsets):
+        dz=IX[e,:,2]*1000; dy=IX[e,:,1]*1000
+        lift=None
+        for t in range(on, min(on+60,497)):
+            if (dz[t:t+3]>3).all() and (dy[t:t+3]>15).all(): lift=t;break
+        g=P[e,on:,1]; gs = on+np.argmax(g) if g.any() else -1
+        rows.append((e,on,lift,gs,(lift-on) if lift else None,(gs-on) if gs>=0 else None))
+    return pd.DataFrame(rows,columns=['e','close_on','lift_on','grasp_on','lift-close','grasp-close'])
+
+-----
+def change_stats(Wnew, O, P, name):
+    ob=O.reshape(-1,64); a0=policy_act(W_orig,ob); a1=policy_act(Wnew,ob)
+    lab=phase_label(P).ravel(); w=(ob[:,60]-ob[:,61]); v=ob[:,62]
+    moving=np.abs(v)>0.005
+    out=[]
+    for L,nm in enumerate(['pre','grasped','carry','placed']):
+        for mv in [False,True]:
+            m=(lab==L)&(moving==mv)
+            if m.sum()==0: continue
+            out.append((name,nm,'fingers moving' if mv else 'static',m.sum(),np.abs(a1[m,:7]-a0[m,:7]).mean().round(3),(np.sign(a1[m,7])!=np.sign(a0[m,7])).mean().round(3)))
+    return pd.DataFrame(out,columns=['env','phase','fingers','n','mean|da_arm|','a7 sign flips'])
+
+-----
+
+```

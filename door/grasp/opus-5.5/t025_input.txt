@@ -1,0 +1,9 @@
+OUTPUT of code run 24 of at most 150:
+```
+jam base cmd local mean [-16.8  37.3 -13. ]  a7 mean -0.23
+both=finger1 (closed-ish)    cmd local mean [-23.1  12.1   2.8]  a7 mean -0.91
+both=finger2 (open)          cmd local mean [-13.5  38.8 -12.7]  a7 mean -0.27
+zero gripper vel             cmd local mean [-16.9  36.7 -12.7]  a7 mean -0.32
+swap fingers                 cmd local mean [-19.5  17.9   1.5]  a7 mean -0.92
+
+```

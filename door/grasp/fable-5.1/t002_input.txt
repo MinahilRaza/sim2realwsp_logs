@@ -1,0 +1,30 @@
+OUTPUT of code run 1 of at most 150:
+```
+['env', 'seed', 'success', 'episode_return', 'obs', 'actions', 'rewards', 'is_success', 'obs_fields']
+(100, 500, 64) (20, 500, 64)
+train success 0.94 target success 0.85
+train returns [358.1 341.1 369.  364.9 376.6 378.2 377.9 377.4 372.2  79.1 363.4 120.7
+ 374.  372.4 371.1 376.  363.4 350.5 373.5 367.1]
+target returns [347.  192.  373.5 363.1 372.6  85.7 367.8 321.8 366.1  99.3 362.  375.6
+ 371.  375.4 127.  375.  353.7 348.1 370.1 360.3]
+[1 0 1 1 1 0 1 1 1 1 1 1 1 1 0 1 1 1 1 1]
+{'door_pos': slice(0, 3, None), 'handle_pos': slice(3, 6, None), 'hinge_qpos': slice(6, 7, None), 'door_to_eef_pos': slice(7, 10, None), 'handle_to_eef_pos': slice(10, 13, None), 'handle_qpos': slice(13, 14, None), 'joint_pos': slice(14, 21, None), 'joint_pos_cos': slice(21, 28, None), 'joint_pos_sin': slice(28, 35, None), 'joint_vel': slice(35, 42, None), 'joint_acc': slice(42, 49, None), 'eef_pos': slice(49, 52, None), 'eef_quat': slice(52, 56, None), 'eef_quat_site': slice(56, 60, None), 'gripper_qpos': slice(60, 62, None), 'gripper_qvel': slice(62, 64, None)}
+max abs diff first obs per field:
+door_pos 0.0
+handle_pos 0.0
+hinge_qpos 0.0
+door_to_eef_pos 0.0
+handle_to_eef_pos 0.0
+handle_qpos 0.0
+joint_pos 0.0
+joint_pos_cos 0.0
+joint_pos_sin 0.0
+joint_vel 0.0
+joint_acc 0.0
+eef_pos 0.0
+eef_quat 0.0
+eef_quat_site 0.0
+gripper_qpos 0.0
+gripper_qvel 0.0
+
+```

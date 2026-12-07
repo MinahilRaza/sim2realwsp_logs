@@ -1,0 +1,17 @@
+OUTPUT of code run 93 of at most 150:
+```
+(obs, W)
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-93>", line 12, in <module>
+    m_ = stalled_mask(D, r); Ost = D['obs'][m_]
+  File "<cell-93>", line 4, in stalled_mask
+    dxy = np.linalg.norm(g2[..., :2], -1); zab = -g2[..., 2]
+  File "/opt/python/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 2854, in norm
+    raise ValueError("Improper number of dimensions to norm.")
+ValueError: Improper number of dimensions to norm.
+
+```

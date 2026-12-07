@@ -1,0 +1,6 @@
+OUTPUT of code run 45 of at most 150:
+```
+robot0 best (mean err m, yaw, tool z): (np.float64(0.001510401312086964), 1.5707963267948966, np.float64(0.09500000000000001))
+robot1 best: (np.float64(0.0015119531489023212), -1.5707963267948966, np.float64(0.09500000000000001))
+
+```

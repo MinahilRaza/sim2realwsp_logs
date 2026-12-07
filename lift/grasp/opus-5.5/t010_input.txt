@@ -1,0 +1,47 @@
+OUTPUT of code run 9 of at most 150:
+```
+mean action during static hold (cube up, |qvel|<0.02), t>=200
+ 0 tr none
+   tg none
+ 1 tr none
+   tg none
+ 2 tr none
+   tg none
+ 3 tr none
+   tg none
+ 4 tr none
+   tg none
+ 5 tr none
+   tg none
+ 6 tr none
+   tg none
+ 7 tr none
+   tg none
+ 8 tr none
+   tg none
+ 9 tr none
+   tg none
+10 tr none
+   tg none
+11 tr none
+   tg none
+12 tr none
+   tg none
+13 tr none
+   tg none
+14 tr none
+   tg none
+15 tr none
+   tg none
+16 tr none
+   tg none
+17 tr none
+   tg none
+18 tr none
+   tg none
+19 tr none
+   tg none
+ep6 target actions t=120..200 mean [ 0.01 -0.04  0.    0.06 -0.01  0.04  0.02  0.53] sat frac [0.   0.   0.36 0.   0.   0.   0.   0.02]
+ep6 train  actions t=120..200 mean [-0.   -0.05  0.   -0.05  0.01  0.03  0.    0.61]
+
+```

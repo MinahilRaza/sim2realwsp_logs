@@ -1,0 +1,39 @@
+OUTPUT of code run 63 of at most 150:
+```
+TRAIN approach: n=8356 >0.1 0.4% >0.3 0.0% a7flip 0.1% mean|da_arm| 0.017 | closing: n=1000 >0.1 26.7% >0.3 1.2% a7flip 4.8% mean|da_arm| 0.032 | lift: n=2656 >0.1 61.7% >0.3 7.0% a7flip 1.4% mean|da_arm| 0.063 | hold: n=35616 >0.1 81.9% >0.3 2.5% a7flip 3.0% mean|da_arm| 0.059 | stuck/recovery: n=2372 >0.1 89.4% >0.3 87.1% a7flip 6.3% mean|da_arm| 0.454
+TARGET approach: n=1650 >0.1 0.2% >0.3 0.0% a7flip 0.0% mean|da_arm| 0.017 | closing: n=200 >0.1 27.5% >0.3 1.0% a7flip 4.5% mean|da_arm| 0.033 | lift: n=727 >0.1 74.3% >0.3 36.7% a7flip 0.7% mean|da_arm| 0.139 | hold: n=5931 >0.1 82.2% >0.3 2.4% a7flip 3.7% mean|da_arm| 0.070 | stuck/recovery: n=1492 >0.1 83.7% >0.3 75.5% a7flip 26.1% mean|da_arm| 0.314
+
+TRAIN failure episodes (orig policy): steps changed >0.3 and predicted dz / a7 in those steps
+ep 8 final cz 0.820 fingers [ 0.01 -0.01] tilt_end  90.0 asym_end 0.000 | changed  49 steps (t115-499) dz 0.64->0.47 a7 0.31->0.47
+ep22 final cz 0.832 fingers [ 0.    -0.001] tilt_end  42.8 asym_end 0.000 | changed 191 steps (t303-499) dz -0.09->0.36 a7 0.55->0.32
+ep37 final cz 0.821 fingers [ 0.007 -0.007] tilt_end  89.9 asym_end 0.001 | changed 409 steps (t90-499) dz -0.03->0.09 a7 -0.03->-0.23
+ep38 final cz 0.834 fingers [ 0.002 -0.003] tilt_end  36.4 asym_end 0.000 | changed  18 steps (t476-499) dz -0.35->0.02 a7 0.67->0.64
+ep57 final cz 0.821 fingers [ 0.    -0.001] tilt_end  90.0 asym_end 0.000 | changed 308 steps (t192-499) dz -0.06->0.39 a7 1.00->0.29
+ep65 final cz 0.821 fingers [ 0.    -0.001] tilt_end  90.0 asym_end 0.000 | changed 313 steps (t187-499) dz -0.05->0.41 a7 1.00->0.30
+ep84 final cz 0.822 fingers [ 0.04 -0.04] tilt_end  90.0 asym_end 0.000 | changed 399 steps (t87-499) dz -0.06->0.24 a7 -0.29->-0.34
+ep86 final cz 0.821 fingers [ 0.039 -0.039] tilt_end  90.0 asym_end 0.000 | changed 271 steps (t106-499) dz 0.04->-0.41 a7 0.10->0.32
+ep89 final cz 0.821 fingers [ 0.    -0.001] tilt_end  90.0 asym_end 0.000 | changed 194 steps (t306-499) dz -0.15->0.91 a7 0.90->0.42
+
+TARGET per episode: changed>0.3 steps, dz orig->new, a7 orig->new
+ep 0 succ 1:   1 steps (t462-462) dz 0.41->0.11 a7 -0.23->-0.29
+ep 1 succ 1:  79 steps (t359-499) dz 0.53->1.09 a7 0.38->0.06
+ep 2 succ 1:  20 steps (t377-499) dz -0.62->0.13 a7 0.96->0.93
+ep 3 succ 1:   0 steps
+ep 4 succ 1:   0 steps
+ep 5 succ 1:   0 steps
+ep 6 succ 0: 346 steps (t96-499) dz -0.06->0.95 a7 0.51->0.49
+ep 7 succ 1:   0 steps
+ep 8 succ 1:   3 steps (t297-483) dz -0.66->-0.65 a7 0.10->-0.02
+ep 9 succ 1:   0 steps
+ep10 succ 1:   0 steps
+ep11 succ 1:   2 steps (t494-496) dz -0.00->0.46 a7 0.49->0.50
+ep12 succ 1:   0 steps
+ep13 succ 1:   0 steps
+ep14 succ 1:   0 steps
+ep15 succ 0: 398 steps (t102-499) dz 0.02->1.89 a7 0.56->-0.59
+ep16 succ 0: 384 steps (t90-474) dz -0.27->1.31 a7 0.73->0.52
+ep17 succ 1:   0 steps
+ep18 succ 1: 272 steps (t86-441) dz -0.44->0.57 a7 0.38->0.41
+ep19 succ 1:  32 steps (t297-496) dz -0.04->0.42 a7 0.65->0.54
+
+```

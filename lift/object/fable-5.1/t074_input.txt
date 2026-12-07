@@ -1,0 +1,17 @@
+OUTPUT of code run 73 of at most 150:
+```
+base  approach a7>0 states: n=12 (0.2%) | steps before onset: p10 1.0 median 3.0 max 8 | a7 values median 0.02 p90 0.08
+M0    approach a7>0 states: n=168 (2.7%) | steps before onset: p10 1.0 median 4.0 max 36 | a7 values median 0.08 p90 0.23
+M1    approach a7>0 states: n=253 (4.1%) | steps before onset: p10 1.0 median 4.0 max 42 | a7 values median 0.10 p90 0.26
+  free fingers, a7 in [-1.0,-0.6): n= 2247  d(half-opening)/step mean +0.00101
+  free fingers, a7 in [-0.6,-0.2): n= 1112  d(half-opening)/step mean +0.00022
+  free fingers, a7 in [-0.2,+0.0): n=  106  d(half-opening)/step mean +0.00030
+  free fingers, a7 in [+0.0,+0.2): n=   77  d(half-opening)/step mean -0.00148
+  free fingers, a7 in [+0.2,+0.6): n=  102  d(half-opening)/step mean -0.00240
+  free fingers, a7 in [+0.6,+1.0): n=   51  d(half-opening)/step mean -0.00276
+  free fingers fully open, a7>0: n=14 d/step -0.00092
+base  Oap saturation per joint: [0.    0.989 0.015 0.873 0.    0.    0.   ]
+M0    Oap saturation per joint: [0.    0.991 0.023 0.807 0.    0.    0.   ]
+M1    Oap saturation per joint: [0.001 0.993 0.096 0.794 0.    0.    0.   ]
+
+```

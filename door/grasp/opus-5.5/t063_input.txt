@@ -1,0 +1,10 @@
+OUTPUT of code run 62 of at most 150:
+```
+train: 292 grasp-stage states (f1 >=5mm more open) in 64 eps; lever loc_y mean -0.009
+   mean push orig [+10.8,+1.0,+10.9] -> A1 [+12.6,+13.0,+6.1];  dlat 10/50/90%: [ 2.7 12.6 20.1]
+   a7 close fraction orig 0.47 -> A1 0.67; frac states dlat<-10: 0.000
+target: 64 grasp-stage states (f1 >=5mm more open) in 13 eps; lever loc_y mean -0.006
+   mean push orig [+8.5,-0.1,+11.8] -> A1 [+10.3,+13.0,+6.2];  dlat 10/50/90%: [ 2.2 13.3 22.2]
+   a7 close fraction orig 0.45 -> A1 0.61; frac states dlat<-10: 0.000
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 16 of at most 150:
+```
+theory kp50 A,B [ 0.04 -0.05]  kp25 [ 0.04 -0.03]  kp30 [ 0.04 -0.03] kp35 [ 0.04 -0.04]
+joint 0 train A,B [0.04 0.05]  target A,B [0.04 0.03]
+joint 1 train A,B [0.03 0.05]  target A,B [0.04 0.03]
+joint 2 train A,B [0.04 0.03]  target A,B [0.05 0.01]
+joint 5 train A,B [0.03 0.05]  target A,B [0.04 0.03]
+joint 0 kp from A = 26.1  scale from B = -1.015
+joint 1 kp from A = 32.3  scale from B = -0.929
+joint 2 kp from A = 2.5  scale from B = -3.309
+joint 5 kp from A = 47.6  scale from B = -0.643
+
+```

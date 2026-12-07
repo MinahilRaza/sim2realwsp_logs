@@ -1,0 +1,12 @@
+OUTPUT of code run 49 of at most 150:
+```
+train cmd[-1,-0.6) dw/step median +0.00036 n 1711
+train cmd[-0.6,-0.2) dw/step median +0.00022 n 2603
+train cmd[-0.2,-0.02) dw/step median +0.00020 n 1901
+train cmd[0.02,0.2) dw/step median -0.00000 n 5498
+train cmd[0.2,0.6) dw/step median -0.00001 n 14830
+train cmd[0.6,1) dw/step median -0.00002 n 15290
+train turning: corr(width, cumsign window20) -0.603  mean grip sign -0.034  asym>2mm 0.859
+target turning: corr(width, cumsign window20) -0.444  mean grip sign 0.019  asym>2mm 0.007
+
+```

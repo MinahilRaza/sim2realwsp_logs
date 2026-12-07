@@ -1,0 +1,26 @@
+OUTPUT of code run 12 of at most 150:
+```
+train approach r 0 g2hz shift: cmd_z(mm)/grip -> -0.060:-17.8/-0.91 -0.030:-17.7/-0.83 -0.015:-17.6/-0.77 +0.000:-17.4/-0.71 +0.015:-17.3/-0.63 +0.030:-17.2/-0.55 +0.060:-16.8/-0.35
+train approach r 1 g2hz shift: cmd_z(mm)/grip -> -0.060:-17.9/-0.72 -0.030:-17.8/-0.64 -0.015:-17.8/-0.59 +0.000:-17.8/-0.54 +0.015:-17.8/-0.48 +0.030:-17.7/-0.42 +0.060:-17.7/-0.28
+target stall r 0 g2hz shift: cmd_z(mm)/grip -> -0.060:-17.0/-0.74 -0.030:-15.6/-0.60 -0.015:-14.8/-0.50 +0.000:-13.8/-0.38 +0.015:-12.8/-0.26 +0.030:-11.8/-0.12 +0.060:-9.6/+0.15
+target stall r 1 g2hz shift: cmd_z(mm)/grip -> -0.060:-13.4/-0.41 -0.030:-11.7/-0.29 -0.015:-10.7/-0.22 +0.000:-9.5/-0.15 +0.015:-8.2/-0.07 +0.030:-6.7/+0.00 +0.060:-3.4/+0.17
+0 eefz 1.008 g2hz -0.078 g2hy -0.03 cmdz -8.7 cmdy 12.3 grip -0.2
+4 eefz 1.004 g2hz -0.074 g2hy -0.034 cmdz -10.7 cmdy 8.4 grip -1.0
+8 eefz 0.997 g2hz -0.067 g2hy -0.039 cmdz -13.0 cmdy 2.1 grip -1.0
+12 eefz 0.988 g2hz -0.058 g2hy -0.041 cmdz -15.6 cmdy -4.6 grip -1.0
+16 eefz 0.978 g2hz -0.048 g2hy -0.037 cmdz -19.3 cmdy -13.9 grip -1.0
+20 eefz 0.965 g2hz -0.035 g2hy -0.029 cmdz -21.6 cmdy -23.0 grip -0.91
+24 eefz 0.951 g2hz -0.021 g2hy -0.016 cmdz -18.7 cmdy -19.4 grip -0.4
+28 eefz 0.938 g2hz -0.008 g2hy -0.004 cmdz -18.7 cmdy -10.0 grip -0.09
+32 eefz 0.926 g2hz 0.004 g2hy 0.002 cmdz -16.6 cmdy -18.6 grip 0.6
+36 eefz 0.92 g2hz 0.01 g2hy -0.003 cmdz -20.4 cmdy -18.0 grip 1.0
+40 eefz 0.918 g2hz 0.012 g2hy -0.009 cmdz 30.6 cmdy 18.0 grip 1.0
+44 eefz 0.926 g2hz 0.012 g2hy -0.013 cmdz 35.4 cmdy 45.6 grip 0.47
+48 eefz 0.939 g2hz 0.012 g2hy -0.017 cmdz 45.7 cmdy 40.9 grip 0.68
+52 eefz 0.954 g2hz 0.012 g2hy -0.02 cmdz 35.8 cmdy 38.1 grip 0.82
+56 eefz 0.967 g2hz 0.012 g2hy -0.022 cmdz 43.4 cmdy 43.4 grip 0.68
+60 eefz 0.981 g2hz 0.012 g2hy -0.023 cmdz 47.4 cmdy 27.5 grip 0.48
+64 eefz 0.996 g2hz 0.012 g2hy -0.024 cmdz 37.2 cmdy 32.5 grip 1.0
+68 eefz 1.01 g2hz 0.012 g2hy -0.024 cmdz 49.9 cmdy 39.8 grip 0.92
+
+```

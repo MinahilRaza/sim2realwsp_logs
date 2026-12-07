@@ -1,0 +1,8 @@
+OUTPUT of code run 78 of at most 150:
+```
+base              self-consistent a7: mean -0.700 (recorded orig -0.634) | frac a7>0 (>8 steps before onset) 0.000 | early pos integral max 0.00 eps>0.5 0 | g2c_y at corrected states mean +0.0084
+Wld (uncentred)   self-consistent a7: mean -0.704 (recorded orig -0.634) | frac a7>0 (>8 steps before onset) 0.000 | early pos integral max 0.00 eps>0.5 0 | g2c_y at corrected states mean +0.0076
+Wld+gate4.4       self-consistent a7: mean -0.697 (recorded orig -0.634) | frac a7>0 (>8 steps before onset) 0.000 | early pos integral max 0.00 eps>0.5 0 | g2c_y at corrected states mean +0.0040
+M1 (hover ref)    self-consistent a7: mean -0.701 (recorded orig -0.634) | frac a7>0 (>8 steps before onset) 0.000 | early pos integral max 0.00 eps>0.5 0 | g2c_y at corrected states mean +0.0038
+
+```

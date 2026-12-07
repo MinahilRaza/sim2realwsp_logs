@@ -1,0 +1,12 @@
+OUTPUT of code run 112 of at most 150:
+```
+arm0 cur    : approach-axis rotation per step (deg): policy-own med 2.46 max 3.18 | with float med 6.22 max 8.64
+arm0 j1only : approach-axis rotation per step (deg): policy-own med 2.46 max 3.18 | with float med 4.96 max 8.49
+arm0 j1j3   : approach-axis rotation per step (deg): policy-own med 2.46 max 3.18 | with float med 3.16 max 5.67
+arm0 j1j3j5 : approach-axis rotation per step (deg): policy-own med 2.46 max 3.18 | with float med 3.21 max 5.81
+arm1 cur    : approach-axis rotation per step (deg): policy-own med 1.62 max 7.74 | with float med 5.10 max 8.63
+arm1 j1only : approach-axis rotation per step (deg): policy-own med 1.62 max 7.74 | with float med 4.92 max 6.92
+arm1 j1j3   : approach-axis rotation per step (deg): policy-own med 1.62 max 7.74 | with float med 2.88 max 4.06
+arm1 j1j3j5 : approach-axis rotation per step (deg): policy-own med 1.62 max 7.74 | with float med 2.89 max 5.75
+
+```

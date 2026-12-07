@@ -1,0 +1,39 @@
+OUTPUT of code run 13 of at most 150:
+```
+target drop events 11 in 7 episodes
+  ep 13 t 146 a7 mean orig -0.08 edited -0.34 | frac open 0.57 longest open streak 5 | gap -20 0.0694 at drop 0.0739 | hand mm/step 4.0 | |qvel| 0.20
+  ep 14 t 106 a7 mean orig 0.39 edited 0.63 | frac open 0.19 longest open streak 1 | gap -20 0.0697 at drop 0.0360 | hand mm/step 5.1 | |qvel| 0.25
+  ep 15 t 274 a7 mean orig 0.38 edited 0.54 | frac open 0.14 longest open streak 2 | gap -20 0.0227 at drop 0.0167 | hand mm/step 4.8 | |qvel| 0.27
+  ep 15 t 472 a7 mean orig 0.38 edited 0.83 | frac open 0.29 longest open streak 4 | gap -20 0.0449 at drop 0.0298 | hand mm/step 4.2 | |qvel| 0.23
+  ep 16 t 242 a7 mean orig 0.55 edited 0.73 | frac open 0.14 longest open streak 3 | gap -20 0.0175 at drop 0.0097 | hand mm/step 4.5 | |qvel| 0.22
+  ep 17 t 364 a7 mean orig 0.13 edited 0.15 | frac open 0.38 longest open streak 5 | gap -20 0.0404 at drop 0.0410 | hand mm/step 4.8 | |qvel| 0.21
+  ep 17 t 382 a7 mean orig 0.19 edited 0.14 | frac open 0.33 longest open streak 4 | gap -20 0.0404 at drop 0.0402 | hand mm/step 4.4 | |qvel| 0.23
+  ep 17 t 444 a7 mean orig 0.24 edited 0.29 | frac open 0.24 longest open streak 4 | gap -20 0.0403 at drop 0.0403 | hand mm/step 4.7 | |qvel| 0.25
+  ep 17 t 495 a7 mean orig 0.19 edited 0.16 | frac open 0.29 longest open streak 5 | gap -20 0.0410 at drop 0.0410 | hand mm/step 4.3 | |qvel| 0.23
+  ep 18 t 206 a7 mean orig 0.26 edited 0.27 | frac open 0.24 longest open streak 2 | gap -20 0.0304 at drop 0.0220 | hand mm/step 5.0 | |qvel| 0.23
+  ep 19 t 356 a7 mean orig 0.22 edited 0.35 | frac open 0.38 longest open streak 4 | gap -20 0.0417 at drop 0.0440 | hand mm/step 4.5 | |qvel| 0.22
+  mean: a7 orig 0.26 edited 0.34 frac open 0.29 streak 3.5 gap change -0.0058
+target held phase (>40 steps after lift, n=14): frac open orig 0.18 edited 0.03 | longest open streak orig 3.8 (max 5) edited 1.7 (max 5) | orig sign-change rate 0.18
+train drop events 16 in 13 episodes
+  ep  8 t 460 a7 mean orig 0.82 edited 0.94 | frac open 0.00 longest open streak 0 | gap -20 0.0160 at drop 0.0108 | hand mm/step 0.2 | |qvel| 0.05
+  ep 15 t 301 a7 mean orig 0.71 edited 0.80 | frac open 0.00 longest open streak 0 | gap -20 0.0151 at drop 0.0132 | hand mm/step 0.4 | |qvel| 0.07
+  ep 15 t 373 a7 mean orig 0.73 edited 0.61 | frac open 0.00 longest open streak 0 | gap -20 0.0668 at drop 0.0084 | hand mm/step 2.5 | |qvel| 0.17
+  ep 22 t 319 a7 mean orig 0.74 edited 0.81 | frac open 0.00 longest open streak 0 | gap -20 0.0134 at drop 0.0109 | hand mm/step 0.2 | |qvel| 0.05
+  ep 23 t 128 a7 mean orig 0.64 edited 0.97 | frac open 0.05 longest open streak 1 | gap -20 0.0468 at drop 0.0282 | hand mm/step 1.9 | |qvel| 0.12
+  ep 23 t 351 a7 mean orig 0.86 edited 1.00 | frac open 0.00 longest open streak 0 | gap -20 0.0439 at drop 0.0302 | hand mm/step 0.2 | |qvel| 0.08
+  ep 37 t 129 a7 mean orig 0.48 edited 0.78 | frac open 0.24 longest open streak 1 | gap -20 0.0606 at drop 0.0595 | hand mm/step 1.4 | |qvel| 0.09
+  ep 37 t 163 a7 mean orig 0.29 edited 0.40 | frac open 0.38 longest open streak 1 | gap -20 0.0556 at drop 0.0529 | hand mm/step 1.5 | |qvel| 0.10
+  ep 38 t 491 a7 mean orig 0.66 edited 0.76 | frac open 0.00 longest open streak 0 | gap -20 0.0130 at drop 0.0106 | hand mm/step 0.2 | |qvel| 0.05
+  ep 54 t 431 a7 mean orig 0.61 edited 0.88 | frac open 0.00 longest open streak 0 | gap -20 0.0130 at drop 0.0105 | hand mm/step 0.2 | |qvel| 0.06
+  ep 57 t 191 a7 mean orig 0.64 edited 1.00 | frac open 0.14 longest open streak 1 | gap -20 0.0431 at drop 0.0310 | hand mm/step 0.9 | |qvel| 0.09
+  ep 65 t 185 a7 mean orig 0.69 edited 1.00 | frac open 0.10 longest open streak 1 | gap -20 0.0413 at drop 0.0373 | hand mm/step 0.7 | |qvel| 0.07
+  ep 69 t 129 a7 mean orig 0.39 edited 0.93 | frac open 0.29 longest open streak 1 | gap -20 0.0572 at drop 0.0570 | hand mm/step 1.2 | |qvel| 0.10
+  ep 84 t 138 a7 mean orig 0.21 edited 0.43 | frac open 0.38 longest open streak 2 | gap -20 0.0494 at drop 0.0397 | hand mm/step 1.4 | |qvel| 0.09
+  ep 86 t 233 a7 mean orig 0.83 edited 0.93 | frac open 0.00 longest open streak 0 | gap -20 0.0154 at drop 0.0118 | hand mm/step 0.2 | |qvel| 0.05
+  ep 89 t 312 a7 mean orig 0.78 edited 0.92 | frac open 0.00 longest open streak 0 | gap -20 0.0153 at drop 0.0136 | hand mm/step 0.1 | |qvel| 0.05
+  mean: a7 orig 0.63 edited 0.82 frac open 0.10 streak 0.5 gap change -0.0088
+train held phase (>40 steps after lift, n=96): frac open orig 0.19 edited 0.00 | longest open streak orig 0.9 (max 2) edited 0.0 (max 0) | orig sign-change rate 0.38
+train held n=60 row 7 sensitivity x std per group: {'cube_pos': 0.45, 'cube_quat': 0.42, 'gripper_to_cube_pos': 0.35, 'joint_pos': 0.46, 'joint_pos_cos': 0.38, 'joint_pos_sin': 0.41, 'joint_vel': 0.85, 'joint_acc': 0.93, 'eef_pos': 0.12, 'eef_quat': 0.32, 'eef_quat_site': 0.32, 'gripper_qpos': 0.13, 'gripper_qvel': 0.26}
+target held n=61 row 7 sensitivity x std per group: {'cube_pos': 0.4, 'cube_quat': 0.3, 'gripper_to_cube_pos': 0.28, 'joint_pos': 0.37, 'joint_pos_cos': 0.35, 'joint_pos_sin': 0.35, 'joint_vel': 0.62, 'joint_acc': 0.64, 'eef_pos': 0.1, 'eef_quat': 0.27, 'eef_quat_site': 0.3, 'gripper_qpos': 0.07, 'gripper_qvel': 0.16}
+
+```

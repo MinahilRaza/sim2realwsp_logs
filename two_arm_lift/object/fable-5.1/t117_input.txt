@@ -1,0 +1,12 @@
+OUTPUT of code run 116 of at most 150:
+```
+      env  arm  on_frac_pregrasp(grasping eps)  on_frac_grasped  on_frac_lifted  on_steps
+0   train    0                          0.0612              0.0          0.0008      1743
+1   train    1                          0.0721              0.0          0.0000       928
+2  target    0                          0.1787              0.0          0.0000      3207
+3  target    1                          0.2389              0.0          0.0000      2310
+cand1 hop (best_1): stall onsets gate-on 15/21; motion when on med [in,al,up] [-22.8   6.6 -16. ]; qs force med [-2.5  0.3 -1.9] (up min -12.3); train gate-off mean|da| 0.0269; target arms gate-on at t=0: 1; train on-steps 2994
+cand2 float sh+wr (best_2): stall onsets gate-on 21/21; motion when on med [in,al,up] [ 7.7  0.6 18.5]; qs force med [-2.   0.9  4.1] (up min -8.7); train gate-off mean|da| 0.0307; target arms gate-on at t=0: 5; train on-steps 2959
+cand5 float sh+elbow+gripper (edited): stall onsets gate-on 21/21; motion when on med [in,al,up] [-6.4 10.9 14.1]; qs force med [-6.9  1.2  9.8] (up min -0.0); train gate-off mean|da| 0.0339; target arms gate-on at t=0: 0; train on-steps 2671
+
+```

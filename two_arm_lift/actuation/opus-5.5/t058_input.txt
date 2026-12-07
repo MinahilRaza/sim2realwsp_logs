@@ -1,0 +1,19 @@
+OUTPUT of code run 57 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-57>", line 4, in <module>
+    eval_cand(Wx, nm)
+    ~~~~~~~~~^^^^^^^^
+  File "<cell-31>", line 10, in eval_cand
+    line += ' %s v-mis %.4f' % (lab_, plant_mismatch(Wx, d)[1])
+                                      ~~~~~~~~~~~~~~^^^^^^^
+  File "<cell-14>", line 21, in plant_mismatch
+    return np.sqrt(((dq_new-dq_star)/T)**2).mean(), np.sqrt(((v_new-v_star)**2).mean())
+                    ~~~~~~~~~~~~~~~~^~
+ValueError: operands could not be broadcast together with shapes (50000,7) (1,500) 
+
+```

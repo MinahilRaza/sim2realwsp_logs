@@ -1,0 +1,11 @@
+OUTPUT of code run 30 of at most 150:
+```
+TRAIN plant, orig            turn slow time-consts (steps) [64.6 45.9 17.4  9.7  5.8]  reach [95.9 64.  34.5 10.7  4.5]
+TARGET orig                  turn slow time-consts (steps) [78.6 56.1 20.4 11.5  8.6]  reach [117.8  76.3  39.9  12.3   5.1]
+TARGET F1 vel.5              turn slow time-consts (steps) [65.4 47.4 16.9 10.6  7.6]  reach [98.1 62.2 29.7  9.9  6.1]
+TARGET F3 c2j0-3 vel.5       turn slow time-consts (steps) [46.4 39.4 15.9 11.3  7.4]  reach [79.4 42.4 24.9 10.1  6.8]
+TARGET F3b c2j0-2 vel.5      turn slow time-consts (steps) [47.1 40.5 19.7 13.9  8.7]  reach [87.2 52.6 26.6 10.   6. ]
+TARGET c2 all vel.5          turn slow time-consts (steps) [38.2 27.2  9.5  6.1  4.5]  reach [58.2 37.7 19.8  7.5  2.8]
+n eig >0.9999 per state (median): 1.0
+
+```

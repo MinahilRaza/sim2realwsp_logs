@@ -1,0 +1,25 @@
+OUTPUT of code run 88 of at most 150:
+```
+height offsets (mm): [-16 -14 -12 -10  -8  -6  -4  -2   0   2   4   6   8  10  12  14  16  18  20  22  24  26  28  30]
+ep 1 target: load level +0.698 | local slope -0.0165/mm | edit shifts equilibrium by  +5.5 mm -> cube z  43.7 ->  49.3 mm || train twin: level +0.450, edit shift  +2.1 mm, cube  53.5 ->  55.5 | IK err 0.000 mm
+     orig curve: [0.795 0.795 0.796 0.795 0.791 0.781 0.76  0.73  0.698 0.664 0.628 0.591 0.552 0.512 0.471 0.428 0.385 0.341 0.297 0.253 0.209 0.166 0.123 0.079]
+     edit curve: [0.749 0.749 0.749 0.748 0.746 0.744 0.742 0.739 0.735 0.732 0.722 0.691 0.649 0.605 0.56  0.513 0.465 0.418 0.37  0.322 0.275 0.229 0.183 0.138]
+ep 2 target: load level -0.536 | local slope -0.0172/mm | edit shifts equilibrium by  +8.6 mm -> cube z  44.1 ->  52.8 mm || train twin: level -0.429, edit shift  +2.7 mm, cube  55.7 ->  58.5 | IK err 0.000 mm
+     orig curve: [-0.265 -0.297 -0.33  -0.364 -0.398 -0.432 -0.467 -0.501 -0.536 -0.57  -0.604 -0.638 -0.671 -0.695 -0.712 -0.728 -0.743 -0.754 -0.763 -0.768 -0.773 -0.779 -0.785 -0.792]
+     edit curve: [-0.079 -0.114 -0.15  -0.187 -0.225 -0.262 -0.3   -0.339 -0.376 -0.414 -0.452 -0.488 -0.525 -0.561 -0.596 -0.63  -0.664 -0.698 -0.724 -0.745 -0.763 -0.781 -0.797 -0.809]
+ep 3 target: load level -0.371 | local slope -0.0170/mm | edit shifts equilibrium by  -3.4 mm -> cube z  66.6 ->  63.2 mm || train twin: level +0.094, edit shift  -0.1 mm, cube  63.7 ->  63.6 | IK err 0.000 mm
+ep 4 target: load level +0.136 | local slope -0.0205/mm | edit shifts equilibrium by  +5.5 mm -> cube z  58.0 ->  63.5 mm || train twin: level +0.017, edit shift  +1.9 mm, cube  63.6 ->  65.4 | IK err 0.000 mm
+ep 5 target: load level +0.035 | local slope -0.0225/mm | edit shifts equilibrium by  +1.5 mm -> cube z  62.8 ->  64.2 mm || train twin: level -0.028, edit shift  +1.1 mm, cube  66.8 ->  67.9 | IK err 0.000 mm
+ep 7 target: load level -0.145 | local slope -0.0221/mm | edit shifts equilibrium by  +2.8 mm -> cube z  63.0 ->  65.8 mm || train twin: level -0.333, edit shift  +4.1 mm, cube  63.7 ->  67.7 | IK err 0.000 mm
+ep 9 target: load level -0.013 | local slope -0.0181/mm | edit shifts equilibrium by  +6.5 mm -> cube z  50.7 ->  57.2 mm || train twin: level -0.032, edit shift  +2.6 mm, cube  56.3 ->  58.9 | IK err 0.000 mm
+ep10 target: load level +0.096 | local slope -0.0236/mm | edit shifts equilibrium by  +4.1 mm -> cube z  56.4 ->  60.5 mm || train twin: level +0.078, edit shift  +0.3 mm, cube  57.9 ->  58.2 | IK err 0.000 mm
+ep11 target: load level -0.241 | local slope -0.0221/mm | edit shifts equilibrium by  +5.0 mm -> cube z  63.3 ->  68.3 mm || train twin: level +0.260, edit shift  +3.8 mm, cube  69.3 ->  73.1 | IK err 0.000 mm
+ep12 target: load level +0.598 | local slope -0.0171/mm | edit shifts equilibrium by  +1.5 mm -> cube z  64.6 ->  66.1 mm || train twin: level +0.509, edit shift  +1.1 mm, cube  67.5 ->  68.6 | IK err 0.000 mm
+ep13 target: load level +0.164 | local slope -0.0214/mm | edit shifts equilibrium by  +0.7 mm -> cube z  66.2 ->  67.0 mm || train twin: level -0.061, edit shift  +1.6 mm, cube  67.9 ->  69.5 | IK err 0.000 mm
+ep14 target: load level +0.172 | local slope -0.0175/mm | edit shifts equilibrium by  +6.0 mm -> cube z  60.5 ->  66.5 mm || train twin: level +0.108, edit shift  +1.6 mm, cube  66.4 ->  68.0 | IK err 0.000 mm
+ep17 target: load level +0.028 | local slope -0.0192/mm | edit shifts equilibrium by  +3.6 mm -> cube z  62.1 ->  65.7 mm || train twin: level -0.002, edit shift  +2.1 mm, cube  66.3 ->  68.3 | IK err 0.000 mm
+ep19 target: load level +0.113 | local slope -0.0169/mm | edit shifts equilibrium by  +2.9 mm -> cube z  55.2 ->  58.1 mm || train twin: level -0.153, edit shift  +4.5 mm, cube  61.8 ->  66.3 | IK err 0.000 mm
+
+summary target: mean edit shift +3.6 mm (min -3.4, max +8.6); predicted min end cube z 49.3 mm | train twins: mean shift +2.1 (min -0.1, max +4.5)
+
+```

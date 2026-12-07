@@ -1,0 +1,20 @@
+OUTPUT of code run 58 of at most 150:
+```
+hand y-axis |out| comp mean 0.63, |side| comp 0.66 ; hand z-axis world z -0.99 ; hand x-axis |out| 0.66
+arm0 (gripper open states): rel_out bin -> mean intended out-motion mm/step; rel_side bin -> side-motion
+   [-3,-2) cm: out-motion   +4.5 (n=198)   side-motion  -14.9 (n=218)
+   [-2,-1) cm: out-motion  +10.4 (n=321)   side-motion  -11.1 (n=372)
+   [-1,+0) cm: out-motion  +11.4 (n=303)   side-motion   -7.3 (n=456)
+   [+0,+1) cm: out-motion  +10.1 (n=323)   side-motion   -5.4 (n=407)
+   [+1,+2) cm: out-motion  +18.1 (n=340)   side-motion   -2.2 (n=497)
+   [+2,+3) cm: out-motion  +18.5 (n=389)   side-motion   -1.7 (n=621)
+arm1 (gripper open states): rel_out bin -> mean intended out-motion mm/step; rel_side bin -> side-motion
+   [-3,-2) cm: out-motion  +17.4 (n=84)   side-motion  -23.7 (n=94)
+   [-2,-1) cm: out-motion   +3.9 (n=215)   side-motion  -22.0 (n=119)
+   [-1,+0) cm: out-motion   +9.7 (n=309)   side-motion  -10.3 (n=190)
+   [+0,+1) cm: out-motion  +18.3 (n=222)   side-motion   -6.9 (n=210)
+   [+1,+2) cm: out-motion  +17.9 (n=239)   side-motion   -4.5 (n=300)
+   [+2,+3) cm: out-motion  +17.4 (n=361)   side-motion   -2.3 (n=353)
+gripper finger qpos: approach(train,t>=8) pct 1/5/50: [0.0149 0.021  0.0388]  hold&grasped pct 50/95/99/max: [0.0197 0.0294 0.0346 0.0401]  target pre-grasp t>=20 pct 1/5/50: [0.0148 0.0216 0.0396]
+
+```

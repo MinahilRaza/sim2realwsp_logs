@@ -1,0 +1,11 @@
+OUTPUT of code run 37 of at most 150:
+```
+early     n=  3600 max-joint |da| mean 0.0473 p99 0.264 max 0.294 | frac >0.1: 0.0831
+approach  n= 14906 max-joint |da| mean 0.0802 p99 0.315 max 0.497 | frac >0.1: 0.2771
+grasp     n=  3269 max-joint |da| mean 0.0709 p99 0.268 max 0.395 | frac >0.1: 0.2423
+lift      n=  2303 max-joint |da| mean 0.0406 p99 0.106 max 0.186 | frac >0.1: 0.0165
+carry     n=   571 max-joint |da| mean 0.0471 p99 0.093 max 0.097 | frac >0.1: 0.0000
+placed    n= 35351 max-joint |da| mean 0.0414 p99 0.081 max 0.275 | frac >0.1: 0.0031
+natural step-to-step max-joint |da| median 2.0
+
+```

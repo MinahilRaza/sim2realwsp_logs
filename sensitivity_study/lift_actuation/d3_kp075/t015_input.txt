@@ -1,0 +1,32 @@
+OUTPUT of code run 14 of at most 150:
+```
+sanity: unscaled W reproduces a7: 0.0
+recorded-state a7 (target): fraction<0 on lifted steps, long opening runs >=5, reach fraction a7>0 (t 20-80)
+ orig               0.219  44   reach>0 0.048
+ acc x0.5           0.231  52   reach>0 0.037
+ acc x0             0.237  52   reach>0 0.034
+ vel x0.5           0.093  20   reach>0 0.032
+ acc x0 vel x0.5    0.111  24   reach>0 0.016
+    g_lat  g_inp   cv   ca    phase  tgt50  tgt90  train50  train90
+0    1.00    1.0  1.0  1.0    reach  1.119  1.163    1.000    1.294
+1    1.00    1.0  1.0  1.0     near  1.160  1.215    1.126    1.423
+2    1.00    1.0  1.0  1.0  grasped  1.145  1.192    1.184    1.546
+3    0.25    1.0  1.0  1.0    reach  1.000  1.000    1.000    1.000
+4    0.25    1.0  1.0  1.0     near  1.000  1.000    1.000    1.009
+5    0.25    1.0  1.0  1.0  grasped  0.983  1.002    0.974    1.000
+6    0.25    1.0  1.0  0.5    reach  1.000  1.000    1.000    1.000
+7    0.25    1.0  1.0  0.5     near  1.000  1.000    1.000    1.000
+8    0.25    1.0  1.0  0.5  grasped  0.983  1.000    0.971    1.000
+9    0.25    1.0  1.0  0.0    reach  1.000  1.000    1.000    1.000
+10   0.25    1.0  1.0  0.0     near  1.000  1.004    1.000    1.000
+11   0.25    1.0  1.0  0.0  grasped  0.985  1.001    0.971    1.000
+12   0.25    1.0  0.5  0.0    reach  1.000  1.000    1.000    1.000
+13   0.25    1.0  0.5  0.0     near  1.000  1.000    1.000    1.000
+14   0.25    1.0  0.5  0.0  grasped  0.977  1.000    0.968    1.000
+15   0.25    0.7  1.0  0.0    reach  1.000  1.000    1.000    1.000
+16   0.25    0.7  1.0  0.0     near  0.982  1.000    0.974    1.000
+17   0.25    0.7  1.0  0.0  grasped  0.977  0.988    0.972    0.984
+acc x0 train a7 sign agreement 0.876  lateral action |diff| mean 0.192
+acc x0.5 train a7 sign agreement 0.9194  lateral action |diff| mean 0.091
+
+```

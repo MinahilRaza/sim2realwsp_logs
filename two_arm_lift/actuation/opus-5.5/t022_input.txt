@@ -1,0 +1,8 @@
+OUTPUT of code run 21 of at most 150:
+```
+recompute max abs err over samples: 4.49e-04
+typical |acc| std 0.686, norm std of acc inputs [0.91  0.508 0.85  0.577 0.731 0.693 0.602]
+mean |dA robot0 arm| when perturbing acc by 1 std: 0.1229
+mean |dA robot0 arm| when perturbing vel by 1 std: 0.1820
+
+```

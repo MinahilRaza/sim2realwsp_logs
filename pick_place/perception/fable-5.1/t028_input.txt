@@ -1,0 +1,20 @@
+OUTPUT of code run 27 of at most 150:
+```
+6] -= W0[:,0:3]/std_rel @ S diag(std_q)
+- Offline check (target obs, edited vs original-on-debiased): mean|dA| 0.0022 (orig 0.0696, A 0.0054); grip sign disagree 0.13%.
+  Synthetic bias+noise on all 100 training eps: 0.0012 (orig 0.0704); grip sign disagree 0.04%.
+- Copy in /work/best_2. best_1 = Fix A (Taylor).
+- Selection pattern of target seeds (first 10 S = seeds<=12, first 10 F up to seed 31) suggests original target success ~65-70%.
+
+## Final comparison (target obs; residual mean|dA| vs original policy on exactly de-biased obs)
+- no fix 0.0696 | Fix C gain x0.5 on carton inputs 0.118 (and nominal change 0.095 on train obs) -> rejected
+- Fix B constant gripper-frame correction 0.0217 | Fix A point-Taylor 0.0054 | Fix A2 analytic constrained linearisation 0.0022 (SUBMITTED)
+- Hidden layer: mean|dh0| edited-vs-ideal 0.0014 (orig 0.041); mean|dh1| 0.0013 (orig 0.034)
+## Checks of constancy: bias identical across 20 eps (+-0.5 mm), no drift steps 5-45 or over 250 untouched late steps (seeds 15,19,20: <0.4 mm/100 steps), noise Gaussian (kurtosis ~0), uncorrelated, 3 mm/axis.
+## Assumptions: bias is a fixed property of the target env (world frame); eef_quat sign convention x>0 (true for all recorded steps, min x 0.49).
+## Predictions: target success ~80% (training-like behaviour + 3 mm noise; noise flips gripper cmd in 0.3% of steps, arm jitter 0.013).
+   Training env: edited policy acts as if carton were at -b -> expect a drop to roughly the original's target rate (~65-70%).
+
+['W0', 'b0'] ['b0.npy', 'W0.npy']
+
+```

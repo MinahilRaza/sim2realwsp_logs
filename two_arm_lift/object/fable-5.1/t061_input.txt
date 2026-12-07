@@ -1,0 +1,16 @@
+OUTPUT of code run 60 of at most 150:
+```
+J+ z-direction arm0 mean [ 3.000e-03 -3.117e+00  6.500e-02 -1.458e+00 -6.000e-03 -2.030e-01
+  0.000e+00]  std [0.018 0.118 0.037 0.107 0.035 0.121 0.   ]
+J+ z-direction arm1 mean [ 0.006 -3.243  0.066 -1.389 -0.012 -0.571  0.   ]  std [0.018 0.174 0.104 0.132 0.007 0.066 0.   ]
+arm0: J@D0 -> z comp mean 0.999 (min 0.927), horizontal |.| mean 0.035 max 0.126
+arm1: J@D1 -> z comp mean 0.999 (min 0.860), horizontal |.| mean 0.063 max 0.151
+train t60-120 configs: arm0 z 1.085 horiz 0.116 ; arm1 z 0.954 horiz 0.143
+n stall states (gate would be on): 471
+v= 0: net intended out  +20.0 (min  -35.3), up  -19.3 (10/50/90 pct [-31.  -18.1 -10.4]); frac out>|down| 0.56
+v= 8: net intended out  +22.0 (min  -31.8), up  -16.8 (10/50/90 pct [-27.5 -17.5  -3.9]); frac out>|down| 0.65
+v=12: net intended out  +22.2 (min  -31.9), up  -14.0 (10/50/90 pct [-26.  -15.3   0.6]); frac out>|down| 0.72
+v=16: net intended out  +21.9 (min  -32.3), up  -10.4 (10/50/90 pct [-25.1 -11.1   4.3]); frac out>|down| 0.82
+v=20: net intended out  +21.4 (min  -32.6), up   -6.5 (10/50/90 pct [-22.6  -6.6   8.9]); frac out>|down| 0.85
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of code run 34 of at most 150:
+```
+# Notes (TwoArmLift target repair)
+## Diagnosis (runs 3-11)
+- Step-0 obs identical for matched seeds; after identical first action only robot0 differs at step 1 (1.11x larger dq, 1.17x larger v on all joints); robot1 diverges only at step 2.
+- Fitted per-joint 2nd-order impedance model (free motion,
+
+```

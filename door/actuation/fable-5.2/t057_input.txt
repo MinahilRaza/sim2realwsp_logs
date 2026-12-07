@@ -1,0 +1,20 @@
+OUTPUT of code run 56 of at most 150:
+```
+q(target) - q(train) at equal handle angle, same initial state (rad); joints 0..6
+  handle 0.3: target successes (n=11) [ 0.055  0.005 -0.058 -0.015 -0.005  0.021 -0.005]
+              target failures  (n=7) [ 0.059  0.008 -0.059 -0.005 -0.005  0.015 -0.004]
+  handle 0.6: target successes (n=11) [ 0.062  0.023 -0.058 -0.014 -0.011  0.043 -0.003]
+              target failures  (n=7) [ 0.066  0.022 -0.059 -0.007 -0.009  0.039 -0.004]
+  handle 0.9: target successes (n=11) [ 0.079  0.049 -0.062 -0.016 -0.003  0.075 -0.002]
+              target failures  (n=7) [ 0.113  0.077 -0.09  -0.016  0.001  0.109 -0.003]
+  handle 1.0: target successes (n=11) [ 0.095  0.069 -0.073 -0.015  0.002  0.095 -0.002]
+              target failures  (n=7) [ 0.132  0.111 -0.102 -0.017  0.003  0.137 -0.004]
+
+joint travel between handle 0.1 and 0.9 (rad), mean over the 7 failing initial states:
+  target: [ 0.372  0.485 -0.247  0.106  0.028  0.392 -0.007]  steps 102
+  train : [ 0.321  0.426 -0.214  0.138  0.019  0.298 -0.001]  steps 63
+  ratio target/train: [1.16 1.14 1.16 0.77 1.48 1.31 5.48]
+  mean joint speed target (rad/s): [ 0.073  0.095 -0.048  0.021  0.006  0.077 -0.001]  train: [ 0.101  0.135 -0.068  0.044  0.006  0.094 -0.   ]
+  speed ratio target/train: [0.72 0.7  0.71 0.48 0.92 0.81 3.39]   handle speed ratio: 0.62
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of code run 19 of at most 150:
+```
+orig target states: |da| vs exact-debiased ref: pre 0.0883 post 0.059 max joint 1.419 grip 0.0374
+A const target states: |da| vs exact-debiased ref: pre 0.0213 post 0.0323 max joint 0.636 grip 0.0182
+B linear target states: |da| vs exact-debiased ref: pre 0.0028 post 0.0037 max joint 0.093 grip 0.0026
+linearization error on target states median/90/99/max (m) [0.0019 0.0036 0.0066 0.0083]
+train all states 99%/max [0.008  0.0122]
+
+```

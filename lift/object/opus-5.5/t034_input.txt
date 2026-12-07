@@ -1,0 +1,12 @@
+OUTPUT of code run 33 of at most 150:
+```
+train
+ open&near: n=1924, frac g>0.5 0.0026, mean g 0.0069, p99 g 0.122
+ open any: frac g>0.5 0.0081
+ gate around lift-off (t-3..t+2) mean: [0.529 0.502 0.245]
+target
+ open&near: n=503, frac g>0.5 0.0139, mean g 0.0213, p99 g 0.694
+ open any: frac g>0.5 0.0037
+ gate around lift-off (t-3..t+2) mean: [0.538 0.521 0.249]
+
+```

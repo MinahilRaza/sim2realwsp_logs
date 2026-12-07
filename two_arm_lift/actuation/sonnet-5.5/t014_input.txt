@@ -1,0 +1,16 @@
+OUTPUT of code run 13 of at most 150:
+```
+train arm 0 zeta 1.0 |dq err| 0.00016 |dv err| 0.0057 (|v| 0.097) |acc err| 0.162 (|acc| 0.270)
+train arm 0 zeta 0.5 |dq err| 0.00090 |dv err| 0.0343 (|v| 0.097) |acc err| 0.844 (|acc| 0.270)
+train arm 1 zeta 1.0 |dq err| 0.00015 |dv err| 0.0053 (|v| 0.089) |acc err| 0.150 (|acc| 0.284)
+train arm 1 zeta 0.5 |dq err| 0.00084 |dv err| 0.0318 (|v| 0.089) |acc err| 0.781 (|acc| 0.284)
+target arm 0 zeta 1.0 |dq err| 0.00094 |dv err| 0.0334 (|v| 0.145) |acc err| 0.989 (|acc| 0.511)
+target arm 0 zeta 0.5 |dq err| 0.00033 |dv err| 0.0126 (|v| 0.145) |acc err| 0.312 (|acc| 0.511)
+target arm 1 zeta 1.0 |dq err| 0.00016 |dv err| 0.0054 (|v| 0.090) |acc err| 0.154 (|acc| 0.307)
+target arm 1 zeta 0.5 |dq err| 0.00085 |dv err| 0.0320 (|v| 0.090) |acc err| 0.788 (|acc| 0.307)
+train gripper 0 resid [0.    0.    0.005 0.005]  mean|S| [0.034 0.034 0.022 0.022]
+train gripper 1 resid [0.    0.    0.004 0.004]  mean|S| [0.034 0.034 0.021 0.021]
+target gripper 0 resid [0.    0.    0.006 0.005]  mean|S| [0.034 0.034 0.022 0.021]
+target gripper 1 resid [0.    0.    0.004 0.004]  mean|S| [0.034 0.034 0.021 0.021]
+
+```

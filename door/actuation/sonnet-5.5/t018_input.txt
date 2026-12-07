@@ -1,0 +1,13 @@
+OUTPUT of code run 17 of at most 150:
+```
+joint 0 TRAIN AB [ 0.035  -0.0485] -> kp,scale [50.891  0.964]
+joint 0 TARGET AB [ 0.0387 -0.028 ] -> kp,scale [26.077  1.015]
+   bootstrap target kp mean/std 26.46 3.33  scale 1.013 0.053
+joint 1 TRAIN AB [ 0.0344 -0.0498] -> kp,scale [55.837  0.911]
+joint 1 TARGET AB [ 0.0376 -0.0311] -> kp,scale [32.255  0.929]
+   bootstrap target kp mean/std 32.28 1.64  scale 0.929 0.019
+delay 1 rms mrad joint0+1: 0.5305
+delay 2 rms mrad joint0+1: 0.2717
+delay 3 rms mrad joint0+1: 0.6813
+
+```

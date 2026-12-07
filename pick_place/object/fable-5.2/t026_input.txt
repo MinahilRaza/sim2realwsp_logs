@@ -1,0 +1,25 @@
+OUTPUT of code run 25 of at most 150:
+```
+h1 units with smallest mean-ablation effect (unit, rms effect on raw out, max abs effect, |W2 col|, std h1):
+   u190 rms 0.0606 max 0.097 |W2col| 0.084 std 0.721
+   u 82 rms 0.0608 max 0.074 |W2col| 0.079 std 0.767
+   u 72 rms 0.0613 max 0.112 |W2col| 0.118 std 0.522
+   u188 rms 0.0617 max 0.114 |W2col| 0.094 std 0.654
+   u163 rms 0.0669 max 0.106 |W2col| 0.107 std 0.624
+   u220 rms 0.0684 max 0.125 |W2col| 0.114 std 0.600
+   u243 rms 0.0685 max 0.095 |W2col| 0.100 std 0.688
+   u157 rms 0.0714 max 0.131 |W2col| 0.101 std 0.707
+   median rms over units 0.15
+h0 units with smallest mean-ablation effect (unit, rms effect on raw out, max abs, |W1 col|, std h0):
+   u229 rms 0.0265 max 0.336 |W1col| 2.379 std 0.565
+   u184 rms 0.0271 max 0.263 |W1col| 2.391 std 0.659
+   u 29 rms 0.0276 max 0.351 |W1col| 2.387 std 0.584
+   u222 rms 0.0276 max 0.322 |W1col| 2.373 std 0.594
+   u201 rms 0.0280 max 0.395 |W1col| 2.409 std 0.565
+   u139 rms 0.0282 max 0.344 |W1col| 2.411 std 0.604
+   u109 rms 0.0284 max 0.317 |W1col| 2.442 std 0.628
+   u251 rms 0.0293 max 0.333 |W1col| 2.549 std 0.630
+   median rms over units 0.041
+raw output rms overall 2.11
+
+```

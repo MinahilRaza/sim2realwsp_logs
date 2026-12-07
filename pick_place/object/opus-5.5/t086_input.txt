@@ -1,0 +1,76 @@
+OUTPUT of code run 85 of at most 150:
+```
+==== trace
+def trace(d, e, t0, t1, step=2):
+    o=d['obs'][e]; a=d['actions'][e]; cd=cmd_disp(o[t0:t1],a[t0:t1])
+    for k,t in enumerate(range(t0,t1)):
+        if (t-t0)%step: continue
+        print(t, 'eefz %.4f'%o[t,51], 'dzc %.4f'%(o[t,51]-o[t,9]), 'dxy %.3f'%np.linalg.norm(o[t,49:51]-o[t,7:9]), 'vz_cmd %+6.2f'%(1000*cd[k,2]), 'grip %+.2f'%a[t,7], 'q %.4f'%(o[t,60]-o[t,61]), 'tilt %.0f'%tilt(o[t,10:14]), 'ph', d['phases'][e,t].astype(int)[:3])
+
+==== g_fit
+def g_fit(shift):
+    xs=[];ys=[]
+    for e in range(0,100,3):
+        o=tr['obs'][e]; a=tr['actions'][e]; g=o[:,60]-o[:,61]; tc=np.argmax((g<0.06)&(np.arange(500)>30))
+        if tc<40: continue
+        c=grip_integrator(a[:,7],0.0); ts=np.arange(5,tc)
+        xs.append(0.04*(1-c[ts+shift])-g[ts]); ys.append(g[ts+1]-g[ts])
+    x=np.concatenate(xs); y=np.concatenate(ys); k=np.dot(x,y)/np.dot(x,x); r=y-k*x; return k, 1-r.var()/y.var()
+
+==== model_commit
+def model_commit(d, i, W, t0=30, N=150):
+    o=d['obs'][i]; a=d['actions'][i]
+    Zr,GOr,Ar=rollout(W,o,a,t0,N); k=commit_idx(np.r_[a[:t0,7],Ar[:,7]])
+    first=np.argmax((Ar[:,7]>0.3)&(np.arange(N)>0))+t0
+    return k, (Zr[k-t0] if k>=t0 else np.nan), n_signflips(Ar[max(first-t0,0):max(k-t0,1),7]) if k>t0 else -1
+
+==== commit_states
+def commit_states(d, eps, top):
+    R=[]
+    for e in eps:
+        o=d['obs'][e]; a=d['actions'][e]; k=commit_idx(a[:,7])
+        R.append(np.r_[o[k,0:3], o[k,51]-o[5,9]-top, o[k,51]-o[5,9], o[k,36], o[k,60]-o[k,61], np.linalg.norm(o[k,49:51]-o[k,7:9]), k])
+    return np.array(R)
+
+==== windows
+def windows(d, lo=-15, hi=5):
+    rows=[]
+    for e in range(d['obs'].shape[0]):
+        o=d['obs'][e]; q=o[:,60]-o[:,61]
+        tc=np.argmax((q<0.06)&(np.arange(500)>30))
+        if tc==0: continue
+        for t in range(max(tc+lo,1), min(tc+hi,499)): rows.append((e,t,t-tc))
+    return np.array(rows)
+
+==== cmd_disp
+def cmd_disp(obs, act):
+    q=obs[...,14:21]; return fk_batch(q+0.05*np.clip(act[...,:7],-1,1)) - fk_batch(q)
+
+==== act
+def act(obs, W=W): return policy_act(W, obs)
+
+CA [[-8.2122 22.5733]
+ [-5.8786 14.6729]
+ [-8.2215 21.0253]
+ [-7.6648 20.5336]
+ [-7.7935 20.039 ]
+ [-7.4567 18.7439]
+ [-6.6949 15.0363]]
+ca [-7.4567 18.7439]
+CV [[0.4475 1.7515]
+ [0.5809 1.3048]
+ [0.4364 1.6775]
+ [0.4641 1.6725]
+ [0.4597 1.6125]
+ [0.472  1.5573]
+ [0.5546 1.2067]]
+CQ [[0.0343 0.0515]
+ [0.0378 0.0396]
+ [0.0339 0.0496]
+ [0.0346 0.0496]
+ [0.0345 0.0478]
+ [0.0348 0.0464]
+ [0.0373 0.0359]]
+kg 0.2834824833800739 kv 0.8965249166153245 GMAX 0.0797
+
+```

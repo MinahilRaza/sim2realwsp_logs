@@ -1,0 +1,8 @@
+OUTPUT of code run 17 of at most 150:
+```
+train: p[t+1]-p[t] = 0.270*(p*-p) + 0.192*(p[t]-p[t-1]);  residual RMS 0.176 mm;  qvel = 18.04 * dp (1/s), RMS 0.0027 m/s
+target: p[t+1]-p[t] = 0.120*(p*-p) + 0.559*(p[t]-p[t-1]);  residual RMS 0.090 mm;  qvel = 17.35 * dp (1/s), RMS 0.0005 m/s
+train: closed-loop finger replay up to firm close: max abs error median 2.2 mm, 90th pct 11.6 mm; error at firm close: mean -0.6, std 4.1 mm
+target: closed-loop finger replay up to firm close: max abs error median 2.5 mm, 90th pct 3.2 mm; error at firm close: mean -0.2, std 0.9 mm
+
+```

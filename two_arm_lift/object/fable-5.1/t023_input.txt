@@ -1,0 +1,7 @@
+OUTPUT of code run 22 of at most 150:
+```
+per-joint RMS one-step q error (rad): [0.0001 0.0002 0.0002 0.0001 0.0003 0.0002 0.0006]  RMS actual per-step motion: [0.0042 0.0078 0.0051 0.0045 0.0036 0.0057 0.0053]
+per-joint RMS one-step v error (rad/s): [0.002 0.009 0.006 0.006 0.011 0.006 0.023]  RMS v: [0.1   0.15  0.087 0.051 0.079 0.143 0.089]
+mean signed q err [ 0.      0.0001  0.0001  0.     -0.0002 -0.     -0.0005]
+
+```

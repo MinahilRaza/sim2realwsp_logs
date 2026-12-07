@@ -1,0 +1,66 @@
+OUTPUT of code run 82 of at most 150:
+```
+['x', 'pre0', 'pre1', 'out', 'lname', 'H', 'ci', 'cn', 'top', 'H0a', 'H1a', 'R0', 'perceive_combo', 'clean_metric', 'summarize3', 'pk', 'pot_yaw', 'yaw_tg', 'yaw_tr', 'R0g', 'R1g', 'R0t', 'dw0', 'pa_tr_all', 'pa_tg_all', 'gi', 'PA', 'PFS', 'pre_grasp', 'lift', 'wedge', 'desc', 'CREF', 'W_couple', 'k2', 'k4', 'Wc_', 'pnm', 'traj_features', 'dw', 'df', 'roc_auc_score', 'feat', 'auc', 'thr', 'wedge_prob', 'summarize4', 's_', 'make_gate_tf_pre', 'surrogate_pre', 'pv', 'gs', 'DQ', 'qh', 'qa', 'qn', 'Q', 'p0', 'p1', 'R1', 'ang', 'planar_dq', 'DQ2', 'shift_report', 'qh1', 'qa1', 'qall1', 'DQV', 'm_', 'affine_raw', 'perceive_affine', 'fold_into_W0', 'Av', 'cv', 'WV', 'Ochk', 'xn', 'user_vars', 'mods', 'inspect']
+===== surrogate_t 385
+def surrogate_t(W, O0, T=45, act_tf=None, perceive=None):
+    global policy_act
+    pa = policy_act
+    def new_pa(W_, O_):
+        Oin = perceive(O_) if perceive is not None else O_
+        a = np.clip(np.asarray(pa(W_, Oin)), -1, 1)
+        return act_tf(O_, a) if act_tf is not None else a
+    policy_act = new_pa
+    try: return _surr_core(W, O0, T=T)
+    finally: policy_act = pa
+
+===== summarize 413
+def summarize(name, TR, AC):
+    s = f"{name:28s}"
+    for r in (0,1):
+        oc, first, R = approach_metrics(TR, r)
+        s += f"| r{r} cross {np.nanmedian(oc)*100:5.1f} q25 {np.nanpercentile(oc,25)*100:5.1f} st {int(np.median(first[first>=0])) if (first>=0).any() else -1:2d} ok(>-2.5) {np.mean(oc > -0.025):.2f} t40 {np.round(np.median(R[:,40],0)*100,1)} g40 {np.median(AC[:,40,8*r+7]):5.2f} "
+    print(s)
+
+===== summarize2 630
+def summarize2(name, TR, AC):
+    s = f"{name:26s}"
+    for r in (0,1):
+        oc_, first, R = approach_metrics(TR, r, thr=0.02)
+        aligned = np.array([np.argmax((R[e, :, 0] > -0.02) & (np.abs(R[e, :, 1]) < 0.04) & (R[e, :, 2] < 0.01)) if ((R[e, :, 0] > -0.02) & (np.abs(R[e, :, 1]) < 0.04) & (R[e, :, 2] < 0.01)).any() else -1 for e in range(len(R))])
+        s += f"| r{r} cross {np.nanmedian(oc_)*100:5.1f} ok(>-2.5) {np.mean(oc_ > -0.025):.2f} grasp-pose reached {np.mean(aligned>=0):.2f} at t~{int(np.median(aligned[aligned>=0])) if (aligned>=0).any() else -1} t60 {np.round(np.median(R[:,60],0)*100,1)} "
+    print(s)
+
+===== make_act_transform 948
+def make_act_transform(ch=1.0, cz=1.0, cout=None, far_only=False):
+    def f(O, a):
+        a = a.copy()
+        for r in (0,1):
+            q = O[:, cs[r][0]]; J = jac6(q, r); Jp = J[:, :3]
+            u = a[:, 8*r:8*r+7]; v = np.einsum('nij,nj->ni', Jp, u)
+            ax = potaxes(O, r)
+            vloc = np.einsum('naj,nj->na', ax, v)
+            s = np.ones_like(vloc); s[:, 0] = ch if cout is None else cout; s[:, 1] = ch; s[:, 2] = cz
+            if far_only:
+                R = potframe(O, r); far = (np.linalg.norm(R[:, :2], axis=1) > 0.035)
+                s[~far] = 1.0
+            vnew = np.einsum('naj,na->nj', ax, vloc*s)
+            # minimal joint change achieving new Cartesian velocity, orientation part unchanged
+            dv6 = np.concatenate([vnew - v, np.zeros_like(v)], 1)
+            u2 = u + np.einsum('nij,nj->ni', np.linalg.pinv(J), dv6)
+            a[:, 8*r:8*r+7] = np.clip(u2, -1, 1)
+        return a
+    return f
+
+===== perc_full 348
+def perceive_ideal(O, kout=0.014, kz=0.028, kp=0.014):
+    O = O.copy()
+    for r in (0,1):
+        D = delta_r(O, r, kout, kz)
+        q = ik_shift(O[:, cs[r][0]], r, -D)
+        O[:, cs[r][0]] = q; O[:, cs[r][1]] = np.cos(q); O[:, cs[r][2]] = np.sin(q)
+        O[:, cs[r][3]] -= D; O[:, sl('handle%d_xpos'%r)] -= D
+    O[:, 2] -= kp
+    return O
+
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of code run 116 of at most 150:
+```
+edited files: ['W2.npy']
+disk W2 differs from original at: [[7, 136], [7, 250]]  values: -0.7 0.5  orig: -0.037 -0.013
+best_1 copy matches: True
+notes written
+
+```

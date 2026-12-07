@@ -1,0 +1,9 @@
+OUTPUT of code run 112 of at most 150:
+```
+edited: ['W0', 'W2', 'b0', 'b2'] | max |diff| vs intended: 0.0
+TRAIN pre-close: |darm| 0.065 a7flip 0.044 | closing: |darm| 0.155 a7flip 0.096 | carry: |darm| 0.028 a7flip 0.005 | release: |darm| 0.057 a7flip 0.242 | post: |darm| 0.085 a7flip 0.431
+TARGET pre-close: |darm| 0.031 a7flip 0.004 | closing: |darm| 0.155 a7flip 0.036 | carry: |darm| 0.033 a7flip 0.082 | release: |darm| 0.062 a7flip 0.172 | post: |darm| 0.064 a7flip 0.303
+TRAIN post-release steps with hand<12cm of carton n=84: orig motion toward carton med -0.33 cm/step | change toward carton mean -0.496 p90 +0.650 cm/step
+TARGET post-release steps with hand<12cm of carton n=43: orig motion toward carton med -0.78 cm/step | change toward carton mean -1.643 p90 -0.432 cm/step
+
+```

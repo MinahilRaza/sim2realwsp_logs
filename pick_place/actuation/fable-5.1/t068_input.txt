@@ -1,0 +1,8 @@
+OUTPUT of code run 67 of at most 150:
+```
+release state pre7 -1.49, holding state pre7 +1.79; swap-in-holding effects: {'eef_quat_s': 1.11}
+reverse (holding state with release-state groups): {'milk_pos': -0.27, 'joint_vel': -1.08, 'eef_quat_s': -1.86}
+carry-state sensitivity of pre7 per group: {'milk_to_eef_pos': 0.89, 'milk_to_eef_quat': 0.63, 'milk_pos': 0.78, 'milk_quat': 0.48, 'joint_pos': 0.95, 'joint_pos_cos': 1.17, 'joint_pos_sin': 1.08, 'joint_vel': 2.05, 'joint_acc': 1.99, 'eef_pos': 0.69, 'eef_quat': 0.47, 'eef_quat_site': 0.63, 'gripper_qpos': 0.47, 'gripper_qvel': 0.28}
+train release: carton x median/10/90 [0.083 0.02  0.103]  carton y [0.075 0.031 0.124]
+
+```

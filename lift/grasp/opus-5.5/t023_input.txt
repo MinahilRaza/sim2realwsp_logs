@@ -1,0 +1,9 @@
+OUTPUT of code run 22 of at most 150:
+```
+train n 95 half range 0.0198 0.0217
+train uz vs (half/0.021)^3 slope 0.00021 intercept 0.00071 corr 0.13 | ux slope 0.00108 int -0.00034 corr 0.26
+target uz vs (half/0.021)^3 slope -0.00102 intercept 0.00352 corr -0.12 | ux slope 0.00278 int -0.00053 corr 0.23
+matched uz ratio target/train [3.01 2.34 0.18 2.43 3.2  2.83 3.27 2.76 3.11 2.32 3.26 2.94 3.17 3.09
+ 2.92 2.71] median 2.93
+
+```

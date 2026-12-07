@@ -1,0 +1,14 @@
+OUTPUT of code run 29 of at most 150:
+```
+slow-oscillation index (std of 5-step-smoothed wrist/redundant actions, t=60-220): train mean 0.130  target mean 0.346
+train corr(osc index, success) -0.24 ; corr(osc index, late cube-eef z offset) -0.26 ; success mean osc 0.128, failure mean osc 0.147
+target corr(osc index, success) 0.27 ; corr(osc index, late cube-eef z offset) -0.02 ; success mean osc 0.351, failure mean osc 0.325
+target per-ep osc index: [0.38 0.31 0.34 0.39 0.41 0.32 0.32 0.36 0.4  0.32 0.37 0.37 0.37 0.32 0.33 0.25 0.35 0.31 0.32 0.38]
+target success: [1 0 0 1 0 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1]
+<cell-29>:16: RuntimeWarning: Mean of empty slice
+  thr=np.median(oi_tg); print("train eps with osc index > target median %.3f: %d ; of those, success rate %.2f ; below: success rate %.2f"%(thr,(oi_tr>thr).sum(),tr['success'][oi_tr>thr].mean(),tr['success'][oi_tr<=thr].mean()))
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+train eps with osc index > target median 0.347: 0 ; of those, success rate nan ; below: success rate 0.91
+
+```

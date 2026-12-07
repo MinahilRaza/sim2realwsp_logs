@@ -1,0 +1,14 @@
+OUTPUT of code run 68 of at most 150:
+```
+base                         | train: valid 300/300 settle g2c_y mean +0.0051 sd 0.0074 max|.| 0.0196 slope 0.388 | target: valid 60/60 settle g2c_y mean +0.0048 sd 0.0080 max|.| 0.0157 slope 0.383
+      hover vy vs whole-system shift [-3,-1.5,0,1.5,3cm]: train [ 0.0464  0.0338  0.0107 -0.0178 -0.0406] | target [ 0.0487  0.0363  0.0082 -0.0247 -0.0471]
+f=0.60                       | train: valid 300/300 settle g2c_y mean +0.0031 sd 0.0060 max|.| 0.0158 slope 0.257 | target: valid 60/60 settle g2c_y mean +0.0030 sd 0.0072 max|.| 0.0163 slope 0.251
+      hover vy vs whole-system shift [-3,-1.5,0,1.5,3cm]: train [ 0.0355  0.0244  0.0107 -0.0039 -0.0179] | target [ 0.039   0.0264  0.0089 -0.0086 -0.0245]
+f=0.40                       | train: valid 300/300 settle g2c_y mean +0.0017 sd 0.0055 max|.| 0.0177 slope 0.168 | target: valid 60/60 settle g2c_y mean +0.0018 sd 0.0071 max|.| 0.0181 slope 0.161
+      hover vy vs whole-system shift [-3,-1.5,0,1.5,3cm]: train [ 0.0268  0.0188  0.0107  0.0032 -0.0035] | target [ 0.0305  0.0202  0.0092 -0.0002 -0.0083]
+f=0.25                       | train: valid 300/300 settle g2c_y mean +0.0004 sd 0.0054 max|.| 0.0195 slope 0.087 | target: valid 60/60 settle g2c_y mean +0.0007 sd 0.0074 max|.| 0.0201 slope 0.078
+      hover vy vs whole-system shift [-3,-1.5,0,1.5,3cm]: train [0.0188 0.0142 0.0107 0.0084 0.0074] | target [0.0218 0.0149 0.0095 0.006  0.0043]
+f=0.00                       | train: valid 300/300 settle g2c_y mean -0.0024 sd 0.0065 max|.| 0.0235 slope -0.089 | target: valid 60/60 settle g2c_y mean -0.0018 sd 0.0088 max|.| 0.0244 slope -0.102
+      hover vy vs whole-system shift [-3,-1.5,0,1.5,3cm]: train [0.0024 0.0058 0.0106 0.0165 0.023 ] | target [0.0032 0.0055 0.0099 0.0162 0.0232]
+
+```

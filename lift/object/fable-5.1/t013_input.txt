@@ -1,0 +1,13 @@
+OUTPUT of code run 12 of at most 150:
+```
+train off_f at grasp onset: quantiles [0.0009 0.0027 0.006  0.0096 0.0125]
+fraction with off_f>0.6cm: 0.48  >1cm: 0.21
+train eps predicted to collide if cube were 2.45cm: 0.26
+descent lateral gain x: 0.0093 (m/step per m offset) ; mean|g2c x|=0.0390
+descent lateral gain y: 0.0009 (m/step per m offset) ; mean|g2c y|=0.0093
+scale g2c xy x1.0: lateral gain x=0.0093 y=0.0009 | mean vz=-0.00166 | mean a7=-0.679 | max|a|=0.36
+scale g2c xy x1.5: lateral gain x=0.0101 y=0.0189 | mean vz=-0.00163 | mean a7=-0.620 | max|a|=0.43
+scale g2c xy x2.0: lateral gain x=0.0108 y=0.0331 | mean vz=-0.00160 | mean a7=-0.572 | max|a|=0.50
+scale g2c xy x3.0: lateral gain x=0.0119 y=0.0424 | mean vz=-0.00156 | mean a7=-0.494 | max|a|=0.58
+
+```

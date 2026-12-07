@@ -1,0 +1,8 @@
+OUTPUT of code run 23 of at most 150:
+```
+bias from first 25 steps: mean [ 0.01   -0.     -0.0002]  std across eps [0.0007 0.0004 0.0005]  (expected noise-limited std 0.003/sqrt(25)=0.0006)
+max |handle_qpos| in first 25 steps, target: 0.0595
+submitted b0 equals computed B: True  other tensors untouched: True
+final equivalence check: 7.459353690286719e-08
+
+```

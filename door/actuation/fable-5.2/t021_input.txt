@@ -1,0 +1,14 @@
+OUTPUT of code run 20 of at most 150:
+```
+keys in weight dict: ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+identity edit max diff: 0.0
+gamma=0.5 edit vs original fed 0.5*v: max diff 8.881784197001252e-16
+look-ahead edit vs original fed exact FK(q+0.1v): rms diff 0.017 (no edit: 0.054)
+
+TARGET plant, delay 2, turn states: slow root when one feedback path is removed from the ORIGINAL policy
+  full                 : slow-osc root: median 0.96 p90 1.05 frac>=1 0.29 (period 8.7) | chatter root: median 0.78 p90 0.88 | drift root p90 1.000
+  no joint_vel reading : slow-osc root: median 0.98 p90 1.01 frac>=1 0.24 (period 18.1) | chatter root: median 0.70 p90 0.79 | drift root p90 1.000
+  no joint_acc reading : slow-osc root: median 0.94 p90 1.02 frac>=1 0.18 (period 9.0) | chatter root: median 0.66 p90 0.74 | drift root p90 1.000
+  neither              : slow-osc root: median 0.98 p90 1.02 frac>=1 0.28 (period 17.0) | chatter root: median 0.00 p90 0.18 | drift root p90 1.000
+
+```

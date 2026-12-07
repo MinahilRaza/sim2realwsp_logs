@@ -1,0 +1,19 @@
+OUTPUT of code run 33 of at most 150:
+```
+V1                         r0 dev mm @10/20/30/39:  21.7  59.1  67.4  54.9 | r1 dev@39  31.7 | r0 peak spd 0.505, spd 30-39 0.344 | d0@20/30/39 0.069 0.114 0.105
+    one-step tr-states: reach all 0.0152 j1 0.0452 | grasp all 0.0096 j1 0.0182 | lift6 all 0.0067 j1 0.0067 | hold1 all 0.0023 j1 0.0008
+    one-step tg-states: reach all 0.0160 j1 0.0570 | grasp all 0.0095 j1 0.0175 | lift6 all 0.0066 j1 0.0101 | hold1 all 0.0030 j1 0.0035
+V2                         r0 dev mm @10/20/30/39:   9.5  13.8  16.8  22.6 | r1 dev@39  10.0 | r0 peak spd 0.431, spd 30-39 0.205 | d0@20/30/39 0.060 0.058 0.065
+    one-step tr-states: reach all 0.0107 j1 0.0136 | grasp all 0.0119 j1 0.0348 | lift6 all 0.0101 j1 0.0305 | hold1 all 0.0044 j1 0.0152
+    one-step tg-states: reach all 0.0102 j1 0.0170 | grasp all 0.0119 j1 0.0340 | lift6 all 0.0097 j1 0.0313 | hold1 all 0.0062 j1 0.0258
+V2b s1=.4                  r0 dev mm @10/20/30/39:  14.4  37.5  31.8  31.5 | r1 dev@39  20.4 | r0 peak spd 0.470, spd 30-39 0.243 | d0@20/30/39 0.061 0.082 0.088
+    one-step tr-states: reach all 0.0138 j1 0.0350 | grasp all 0.0103 j1 0.0230 | lift6 all 0.0090 j1 0.0223 | hold1 all 0.0039 j1 0.0118
+    one-step tg-states: reach all 0.0117 j1 0.0269 | grasp all 0.0103 j1 0.0225 | lift6 all 0.0084 j1 0.0226 | hold1 all 0.0054 j1 0.0197
+G1 s1=.5 gov j1            r0 dev mm @10/20/30/39:   9.7  16.2  15.0  18.6 | r1 dev@39  10.5 | r0 peak spd 0.438, spd 30-39 0.216 | d0@20/30/39 0.057 0.061 0.072
+    one-step tr-states: reach all 0.0131 j1 0.0301 | grasp all 0.0108 j1 0.0270 | lift6 all 0.0089 j1 0.0216 | hold1 all 0.0035 j1 0.0093
+    one-step tg-states: reach all 0.0190 j1 0.0782 | grasp all 0.0140 j1 0.0487 | lift6 all 0.0107 j1 0.0387 | hold1 all 0.0058 j1 0.0227
+G2 s1=.5 gov all           r0 dev mm @10/20/30/39:   7.2  14.0  16.3  15.0 | r1 dev@39   7.4 | r0 peak spd 0.356, spd 30-39 0.199 | d0@20/30/39 0.054 0.054 0.063
+    one-step tr-states: reach all 0.0157 j1 0.0301 | grasp all 0.0135 j1 0.0270 | lift6 all 0.0109 j1 0.0216 | hold1 all 0.0039 j1 0.0093
+    one-step tg-states: reach all 0.0392 j1 0.0782 | grasp all 0.0203 j1 0.0487 | lift6 all 0.0156 j1 0.0387 | hold1 all 0.0081 j1 0.0227
+
+```

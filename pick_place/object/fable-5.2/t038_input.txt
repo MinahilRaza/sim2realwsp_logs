@@ -1,0 +1,46 @@
+OUTPUT of code run 37 of at most 150:
+```
+recorded descent states: qvel0 percentiles [5,25,50,75,95] target [-0.065 -0.051 -0.01   0.012  0.053] train [-0.06  -0.046 -0.023  0.     0.036]
+   qvel1 percentiles target [-0.056 -0.014  0.007  0.044  0.064]  corr(qvel0, qvel1) -0.9
+TARGET
+   q 0.031 qvel0 -0.070: mean|d arm| 0.501 | d a0,a1,a3,a5 [-0.94  0.02 -0.38 -0.04] | extra motion mm/step [-2.12 -1.08 -1.48] | close frac 0.81
+   q 0.031 qvel0 -0.035: mean|d arm| 0.295 | d a0,a1,a3,a5 [-0.47  0.02  0.   -0.17] | extra motion mm/step [-0.78 -1.87 -0.31] | close frac 0.82
+   q 0.031 qvel0 -0.015: mean|d arm| 0.262 | d a0,a1,a3,a5 [ 0.03  0.    0.18 -0.04] | extra motion mm/step [ 0.5  -0.82  0.56] | close frac 0.68
+   q 0.031 qvel0 +0.000: mean|d arm| 0.263 | d a0,a1,a3,a5 [ 0.47 -0.01  0.27  0.14] | extra motion mm/step [1.6  1.   1.15] | close frac 0.48
+   q 0.031 qvel0 +0.015: mean|d arm| 0.286 | d a0,a1,a3,a5 [ 0.69 -0.01  0.35  0.2 ] | extra motion mm/step [2.27 2.2  1.46] | close frac 0.37
+   q 0.031 qvel0 +0.035: mean|d arm| 0.310 | d a0,a1,a3,a5 [0.78 0.01 0.41 0.19] | extra motion mm/step [2.67 3.16 1.48] | close frac 0.35
+   q 0.031 qvel0 +0.070: mean|d arm| 0.366 | d a0,a1,a3,a5 [0.84 0.02 0.45 0.17] | extra motion mm/step [3.15 4.76 1.38] | close frac 0.37
+   q 0.036 qvel0 -0.070: mean|d arm| 0.459 | d a0,a1,a3,a5 [-0.92  0.   -0.36 -0.05] | extra motion mm/step [-2.   -1.21 -1.29] | close frac 0.92
+   q 0.036 qvel0 -0.035: mean|d arm| 0.284 | d a0,a1,a3,a5 [-0.41  0.01  0.02 -0.15] | extra motion mm/step [-0.59 -1.73 -0.15] | close frac 0.92
+   q 0.036 qvel0 -0.015: mean|d arm| 0.265 | d a0,a1,a3,a5 [ 0.12 -0.01  0.2  -0.01] | extra motion mm/step [ 0.78 -0.28  0.7 ] | close frac 0.84
+   q 0.036 qvel0 +0.000: mean|d arm| 0.269 | d a0,a1,a3,a5 [ 0.52 -0.02  0.29  0.17] | extra motion mm/step [1.86 1.58 1.28] | close frac 0.68
+   q 0.036 qvel0 +0.015: mean|d arm| 0.290 | d a0,a1,a3,a5 [ 0.72 -0.01  0.36  0.23] | extra motion mm/step [2.5  2.84 1.52] | close frac 0.60
+   q 0.036 qvel0 +0.035: mean|d arm| 0.318 | d a0,a1,a3,a5 [ 0.8  -0.    0.41  0.22] | extra motion mm/step [2.87 3.72 1.54] | close frac 0.50
+   q 0.036 qvel0 +0.070: mean|d arm| 0.381 | d a0,a1,a3,a5 [0.86 0.01 0.45 0.19] | extra motion mm/step [3.3  5.12 1.46] | close frac 0.46
+TRAIN
+   q 0.031 qvel0 -0.070: mean|d arm| 0.472 | d a0,a1,a3,a5 [-0.77  0.01 -0.57 -0.02] | extra motion mm/step [-2.52 -0.32 -1.7 ] | close frac 0.59
+   q 0.031 qvel0 -0.035: mean|d arm| 0.265 | d a0,a1,a3,a5 [-0.38  0.02 -0.1  -0.15] | extra motion mm/step [-0.85 -0.91 -0.51] | close frac 0.65
+   q 0.031 qvel0 -0.015: mean|d arm| 0.260 | d a0,a1,a3,a5 [ 0.14 -0.    0.19 -0.06] | extra motion mm/step [0.76 0.23 0.56] | close frac 0.62
+   q 0.031 qvel0 +0.000: mean|d arm| 0.283 | d a0,a1,a3,a5 [ 0.55 -0.02  0.35  0.12] | extra motion mm/step [2.01 1.67 1.34] | close frac 0.54
+   q 0.031 qvel0 +0.015: mean|d arm| 0.346 | d a0,a1,a3,a5 [ 0.82 -0.05  0.47  0.2 ] | extra motion mm/step [2.85 2.71 1.88] | close frac 0.50
+   q 0.031 qvel0 +0.035: mean|d arm| 0.403 | d a0,a1,a3,a5 [ 0.99 -0.07  0.56  0.16] | extra motion mm/step [3.36 3.56 2.15] | close frac 0.51
+   q 0.031 qvel0 +0.070: mean|d arm| 0.467 | d a0,a1,a3,a5 [ 1.11 -0.05  0.61  0.11] | extra motion mm/step [3.72 4.72 2.13] | close frac 0.53
+   q 0.036 qvel0 -0.070: mean|d arm| 0.435 | d a0,a1,a3,a5 [-0.75 -0.01 -0.54 -0.02] | extra motion mm/step [-2.36 -0.44 -1.52] | close frac 0.74
+   q 0.036 qvel0 -0.035: mean|d arm| 0.256 | d a0,a1,a3,a5 [-0.3  -0.01 -0.06 -0.12] | extra motion mm/step [-0.52 -0.58 -0.24] | close frac 0.82
+   q 0.036 qvel0 -0.015: mean|d arm| 0.267 | d a0,a1,a3,a5 [ 0.24 -0.03  0.23 -0.01] | extra motion mm/step [1.16 0.8  0.84] | close frac 0.79
+   q 0.036 qvel0 +0.000: mean|d arm| 0.304 | d a0,a1,a3,a5 [ 0.62 -0.05  0.38  0.16] | extra motion mm/step [2.38 2.28 1.59] | close frac 0.71
+   q 0.036 qvel0 +0.015: mean|d arm| 0.361 | d a0,a1,a3,a5 [ 0.86 -0.07  0.48  0.24] | extra motion mm/step [3.11 3.27 2.05] | close frac 0.66
+   q 0.036 qvel0 +0.035: mean|d arm| 0.414 | d a0,a1,a3,a5 [ 1.02 -0.09  0.56  0.2 ] | extra motion mm/step [3.57 3.99 2.31] | close frac 0.64
+   q 0.036 qvel0 +0.070: mean|d arm| 0.481 | d a0,a1,a3,a5 [ 1.12 -0.09  0.62  0.14] | extra motion mm/step [3.9  4.89 2.37] | close frac 0.66
+   TARGET recorded qvel0 in [-1,-0.04): n 113 mean hand motion mm/step [-0.76 -0.66 -3.52]
+   TARGET recorded qvel0 in [-0.04,-0.005): n  66 mean hand motion mm/step [-0.12 -1.   -2.3 ]
+   TARGET recorded qvel0 in [-0.005,0.005): n  39 mean hand motion mm/step [-0.08  0.02 -2.39]
+   TARGET recorded qvel0 in [0.005,0.04): n  66 mean hand motion mm/step [ 1.    1.07 -2.31]
+   TARGET recorded qvel0 in [0.04,1): n  27 mean hand motion mm/step [ 1.25  0.14 -2.16]
+   TRAIN recorded qvel0 in [-1,-0.04): n 185 mean hand motion mm/step [-0.85 -1.09 -3.26]
+   TRAIN recorded qvel0 in [-0.04,-0.005): n 120 mean hand motion mm/step [ 0.44 -0.46 -2.04]
+   TRAIN recorded qvel0 in [-0.005,0.005): n 125 mean hand motion mm/step [-0.31  0.34 -2.8 ]
+   TRAIN recorded qvel0 in [0.005,0.04): n  87 mean hand motion mm/step [ 0.99  1.29 -2.02]
+   TRAIN recorded qvel0 in [0.04,1): n  14 mean hand motion mm/step [ 1.51  0.64 -2.2 ]
+
+```

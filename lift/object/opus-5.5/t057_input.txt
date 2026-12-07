@@ -1,0 +1,8 @@
+OUTPUT of code run 56 of at most 150:
+```
+fit n train 32427 target 5146, R2 per joint [1.    1.    1.    1.    1.    0.999 0.999]
+dA re-derived: [ 0.0002 -0.0926 -0.0064  0.0492 -0.0007  0.0476 -0.0011]  Jz.dA_re 0.0692
+dA stored    : [ 0.    -0.093 -0.006  0.048  0.     0.046 -0.002]  Jz.dA    0.0689
+Jz.dA_re bootstrap 5/50/95 pct: [0.0678 0.0691 0.0707]
+
+```

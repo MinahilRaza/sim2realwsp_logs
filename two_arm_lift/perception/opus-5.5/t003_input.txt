@@ -1,0 +1,51 @@
+OUTPUT of code run 2 of at most 150:
+```
+        label  episode_return reach0 reach1 grasp0 grasp1 lift success
+seed                                                                  
+0     success          432.32     19     no     47     36   60     117
+1     success          411.58     31     no     70     37   81     136
+2     success          430.19     no     40     34     42   50      91
+3     success          452.19     19     24     41     43   48      71
+4     success          414.32     42     no     69     46   83     135
+5     success          404.00     24     21    110     40  118     141
+6     success          424.35     21     no     51     40   71     128
+7     success          446.26     15     21     49     50   46      70
+8     success          447.56     37     21     33     50   46      77
+9     success          444.27     18     21     40     41   47      71
+10    success          444.35     21     25     41     41   49      70
+11    failure          322.64     20     35     34     41   45      82
+12    success          415.36     26     no     53     41   65     121
+13    success          446.69     21     27     45     52   51      73
+28    success          163.42     26     no     59    362  379     456
+30    failure          336.89     28     no     52     40   63     124
+33    failure          122.39     13     19     no     95   no      no
+36    failure          248.01    273     30     36     40   47      84
+37    success          448.23     20     16     38     37   47      69
+43    success          446.33     25     25     56     33   49      71
+['pot_pos', 'pot_quat', 'handle0_xpos', 'handle1_xpos', 'gripper0_to_handle0', 'gripper1_to_handle1', 'robot0_joint_pos', 'robot0_joint_pos_cos', 'robot0_joint_pos_sin', 'robot0_joint_vel', 'robot0_joint_acc', 'robot0_eef_pos', 'robot0_eef_quat', 'robot0_eef_quat_site', 'robot0_gripper_qpos', 'robot0_gripper_qvel', 'robot1_joint_pos', 'robot1_joint_pos_cos', 'robot1_joint_pos_sin', 'robot1_joint_vel', 'robot1_joint_acc', 'robot1_eef_pos', 'robot1_eef_quat', 'robot1_eef_quat_site', 'robot1_gripper_qpos', 'robot1_gripper_qvel']
+seed 0 first diverge step 0 diff at step 0 0.010377191
+   t 0 [('handle1_xpos', 0.01038), ('handle0_xpos', 0.01038), ('gripper1_to_handle1', 0.01038), ('pot_pos', 0.01038), ('gripper0_to_handle0', 0.01038)]
+   t 1 [('robot1_joint_acc', 0.14398), ('robot0_joint_acc', 0.0796), ('robot1_joint_vel', 0.01113), ('handle1_xpos', 0.01031), ('handle0_xpos', 0.01031)]
+   t 2 [('robot1_joint_acc', 0.20697), ('robot0_joint_acc', 0.08449), ('robot1_joint_vel', 0.02793), ('pot_pos', 0.01391), ('handle1_xpos', 0.01391)]
+seed 1 first diverge step 0 diff at step 0 0.011036754
+   t 0 [('handle1_xpos', 0.01104), ('handle0_xpos', 0.01104), ('gripper1_to_handle1', 0.01104), ('gripper0_to_handle0', 0.01104), ('pot_pos', 0.01104)]
+   t 1 [('robot1_joint_acc', 0.20314), ('robot0_joint_acc', 0.03546), ('robot1_joint_vel', 0.01578), ('gripper0_to_handle0', 0.00609), ('handle1_xpos', 0.00609)]
+   t 2 [('robot0_joint_acc', 0.11005), ('robot1_joint_acc', 0.06104), ('robot1_joint_vel', 0.01413), ('robot0_joint_vel', 0.0085), ('pot_pos', 0.00839)]
+seed 2 first diverge step 0 diff at step 0 0.01056716
+   t 0 [('pot_pos', 0.01057), ('handle1_xpos', 0.01057), ('handle0_xpos', 0.01057), ('gripper1_to_handle1', 0.01057), ('gripper0_to_handle0', 0.01057)]
+   t 1 [('robot1_joint_acc', 0.13495), ('robot0_joint_acc', 0.07119), ('robot1_joint_vel', 0.01028), ('robot0_joint_vel', 0.00575), ('gripper1_to_handle1', 0.00545)]
+   t 2 [('robot1_joint_acc', 0.08757), ('robot0_joint_acc', 0.04814), ('robot1_joint_vel', 0.01427), ('handle1_xpos', 0.00902), ('handle0_xpos', 0.00902)]
+seed 3 first diverge step 0 diff at step 0 0.016122758
+   t 0 [('handle1_xpos', 0.01612), ('handle0_xpos', 0.01612), ('gripper1_to_handle1', 0.01612), ('gripper0_to_handle0', 0.01612), ('pot_pos', 0.01612)]
+   t 1 [('robot1_joint_acc', 0.24971), ('robot0_joint_acc', 0.18424), ('robot1_joint_vel', 0.01938), ('robot0_joint_vel', 0.01371), ('gripper0_to_handle0', 0.00831)]
+   t 2 [('robot1_joint_acc', 0.16364), ('robot0_joint_acc', 0.13295), ('robot1_joint_vel', 0.00843), ('robot0_joint_vel', 0.00571), ('pot_pos', 0.00394)]
+seed 4 first diverge step 0 diff at step 0 0.00804463
+   t 0 [('handle0_xpos', 0.00804), ('gripper0_to_handle0', 0.00804), ('pot_pos', 0.00804), ('handle1_xpos', 0.00804), ('gripper1_to_handle1', 0.00804)]
+   t 1 [('robot1_joint_acc', 0.16602), ('robot0_joint_acc', 0.07773), ('robot1_joint_vel', 0.01278), ('handle0_xpos', 0.01198), ('pot_pos', 0.01198)]
+   t 2 [('robot1_joint_acc', 0.1518), ('robot0_joint_acc', 0.1343), ('robot1_joint_vel', 0.01017), ('robot0_joint_vel', 0.00994), ('handle1_xpos', 0.00813)]
+seed 5 first diverge step 0 diff at step 0 0.007594213
+   t 0 [('handle0_xpos', 0.00759), ('pot_pos', 0.00759), ('handle1_xpos', 0.00759), ('gripper1_to_handle1', 0.00759), ('gripper0_to_handle0', 0.00759)]
+   t 1 [('robot1_joint_acc', 0.10309), ('robot0_joint_acc', 0.06775), ('handle1_xpos', 0.01126), ('pot_pos', 0.01126), ('handle0_xpos', 0.01126)]
+   t 2 [('robot1_joint_acc', 0.15121), ('robot0_joint_acc', 0.11853), ('robot0_joint_vel', 0.00953), ('pot_pos', 0.00834), ('handle1_xpos', 0.00834)]
+
+```

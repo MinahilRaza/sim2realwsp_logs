@@ -1,0 +1,14 @@
+OUTPUT of code run 6 of at most 150:
+```
+dict_keys(['obs_mean', 'obs_var', 'epsilon', 'clip_obs'])
+pot_pos std mm [40.26 57.98 65.67]  3mm in sd units [0.07 0.05 0.05]  10mm [0.25 0.17 0.15]
+handle0_xpos std mm [107.4   72.    76.53]  3mm in sd units [0.03 0.04 0.04]  10mm [0.09 0.14 0.13]
+handle1_xpos std mm [118.67  82.29  58.26]  3mm in sd units [0.03 0.04 0.05]  10mm [0.08 0.12 0.17]
+gripper0_to_handle0 std mm [27.76 22.91 24.83]  3mm in sd units [0.11 0.13 0.12]  10mm [0.36 0.44 0.4 ]
+gripper1_to_handle1 std mm [27.62 18.48 22.69]  3mm in sd units [0.11 0.16 0.13]  10mm [0.36 0.54 0.44]
+pot_quat std mm [ 50.24  55.01  98.52 417.68]  3mm in sd units [0.06 0.05 0.03 0.01]  10mm [0.2  0.18 0.1  0.02]
+robot0_eef_pos std mm [113.12  72.35  77.64]  3mm in sd units [0.03 0.04 0.04]  10mm [0.09 0.14 0.13]
+robot1_eef_pos std mm [103.09  74.31  53.18]  3mm in sd units [0.03 0.04 0.06]  10mm [0.1  0.13 0.19]
+clip_obs 10.0
+
+```

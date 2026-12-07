@@ -1,0 +1,40 @@
+OUTPUT of code run 57 of at most 150:
+```
+finger 0  bins of e=(ctrl-q): mean dv(next-step velocity change, m/s) [n]  train100 | target
+   train linear fit (|e|<0.006): dv = 5.10*e + -1.047*v
+  e in [-0.0450,-0.0300): n=0 | n=0
+  e in [-0.0300,-0.0200): n=0 | n=0
+  e in [-0.0200,-0.0150): n=0 | n=0
+  e in [-0.0150,-0.0100): dv=-0.0035 (lin-pred +0.0113, ratio -0.31) n=25 | dv=-0.0000 (lin-pred -0.0031, ratio 0.01) n=22
+  e in [-0.0100,-0.0075): dv=-0.0114 (lin-pred +0.0004, ratio -30.92) n=157 | dv=-0.0058 (lin-pred +0.0014, ratio -4.12) n=25
+  e in [-0.0075,-0.0050): dv=-0.0185 (lin-pred -0.0114, ratio 1.62) n=283 | dv=-0.0185 (lin-pred -0.0112, ratio 1.65) n=58
+  e in [-0.0050,-0.0025): dv=-0.0149 (lin-pred -0.0131, ratio 1.13) n=549 | dv=-0.0137 (lin-pred -0.0122, ratio 1.12) n=117
+  e in [-0.0025,+0.0000): dv=+0.0038 (lin-pred +0.0007, ratio 5.90) n=1923 | dv=+0.0025 (lin-pred -0.0006, ratio -4.53) n=342
+  e in [+0.0000,+0.0025): dv=+0.0026 (lin-pred +0.0049, ratio 0.54) n=344 | dv=+0.0113 (lin-pred +0.0139, ratio 0.81) n=80
+  e in [+0.0025,+0.0050): dv=+0.0181 (lin-pred +0.0180, ratio 1.01) n=276 | dv=+0.0189 (lin-pred +0.0185, ratio 1.02) n=49
+  e in [+0.0050,+0.0075): dv=+0.0233 (lin-pred +0.0170, ratio 1.37) n=163 | dv=+0.0236 (lin-pred +0.0170, ratio 1.39) n=26
+  e in [+0.0075,+0.0100): dv=+0.0119 (lin-pred +0.0004, ratio 26.83) n=44 | n=4
+  e in [+0.0100,+0.0150): n=1 | n=0
+  e in [+0.0150,+0.0200): n=0 | n=0
+  e in [+0.0200,+0.0300): n=0 | n=0
+  e in [+0.0300,+0.0450): n=0 | n=0
+finger 1  bins of e=(ctrl-q): mean dv(next-step velocity change, m/s) [n]  train100 | target
+   train linear fit (|e|<0.006): dv = 4.86*e + -1.057*v
+  e in [-0.0450,-0.0300): n=0 | n=0
+  e in [-0.0300,-0.0200): n=0 | n=0
+  e in [-0.0200,-0.0150): n=0 | n=0
+  e in [-0.0150,-0.0100): n=1 | n=0
+  e in [-0.0100,-0.0075): dv=-0.0117 (lin-pred +0.0020, ratio -5.93) n=44 | n=4
+  e in [-0.0075,-0.0050): dv=-0.0238 (lin-pred -0.0159, ratio 1.50) n=163 | dv=-0.0243 (lin-pred -0.0163, ratio 1.49) n=27
+  e in [-0.0050,-0.0025): dv=-0.0178 (lin-pred -0.0171, ratio 1.04) n=263 | dv=-0.0183 (lin-pred -0.0176, ratio 1.04) n=47
+  e in [-0.0025,+0.0000): dv=-0.0026 (lin-pred -0.0045, ratio 0.58) n=357 | dv=-0.0107 (lin-pred -0.0130, ratio 0.82) n=81
+  e in [+0.0000,+0.0025): dv=-0.0037 (lin-pred -0.0004, ratio 10.42) n=1896 | dv=-0.0024 (lin-pred +0.0009, ratio -2.73) n=331
+  e in [+0.0025,+0.0050): dv=+0.0124 (lin-pred +0.0108, ratio 1.15) n=557 | dv=+0.0125 (lin-pred +0.0111, ratio 1.12) n=124
+  e in [+0.0050,+0.0075): dv=+0.0193 (lin-pred +0.0116, ratio 1.66) n=272 | dv=+0.0182 (lin-pred +0.0102, ratio 1.79) n=53
+  e in [+0.0075,+0.0100): dv=+0.0133 (lin-pred +0.0008, ratio 17.00) n=165 | dv=+0.0064 (lin-pred -0.0020, ratio -3.19) n=30
+  e in [+0.0100,+0.0150): dv=+0.0046 (lin-pred -0.0120, ratio -0.38) n=47 | dv=+0.0001 (lin-pred +0.0027, ratio 0.02) n=26
+  e in [+0.0150,+0.0200): n=0 | n=0
+  e in [+0.0200,+0.0300): n=0 | n=0
+  e in [+0.0300,+0.0450): n=0 | n=0
+
+```

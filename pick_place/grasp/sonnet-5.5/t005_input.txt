@@ -1,0 +1,20 @@
+OUTPUT of code run 4 of at most 150:
+```
+joint 0: coef act 0.0025 vel 0.0333; rmse train 0.00021 target 0.00025 bias 0.00008
+joint 1: coef act 0.0019 vel 0.0375; rmse train 0.00032 target 0.00049 bias -0.00002
+joint 2: coef act 0.0024 vel 0.0329; rmse train 0.00040 target 0.00075 bias -0.00003
+joint 3: coef act 0.0021 vel 0.0359; rmse train 0.00032 target 0.00060 bias 0.00004
+joint 4: coef act 0.0025 vel 0.0340; rmse train 0.00027 target 0.00030 bias -0.00001
+joint 5: coef act 0.0025 vel 0.0342; rmse train 0.00032 target 0.00065 bias 0.00017
+joint 6: coef act 0.0024 vel 0.0334; rmse train 0.00041 target 0.00054 bias 0.00001
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-4>", line 20, in <module>
+    print(nm, 'finger vel model coef [sign(a), a, vel, pos]', m.coef_.round(4), m.intercept_.round(4), 'R2', m.score(X,y).round(3))
+                                                                                                             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'float' object has no attribute 'round'
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of code run 60 of at most 150:
+```
+ G     crit dh   j1sat  resp(turn) resp(appr) |da|appr  maxpole j4  j6   
+1.00   0.0049   0.29    0.61       0.60      0.017     0.866 0.851
+1.25   0.0061   0.51    0.66       0.63      0.035     0.910 0.886
+1.50   0.0067   0.69    0.70       0.66      0.081     0.949 0.918
+1.75   0.0070   0.81    0.71       0.68      0.122     0.983 0.946
+2.00   0.0072   0.86    0.73       0.70      0.160     1.015 0.973
+2.50   0.0074   0.93    0.74       0.73      0.218     1.072 1.022
+ess eps) because a linear gate in layer 0 is not one-sided -> rejected (also a hack on phase logic).
+- handle_qpos scaling: wrong direction (j1 -0.40 -> -0.16 as h 0->1.57), rejected.
+- Non-yaw failures (target ep 9; train eps 9,34,49,56,78): gripper hovers ~4 cm from handle, d never <0.03, handle drifts negative; same in train => pre-existing policy mode, untouched.
+## Current best: /work/best_1 (W2, b2 rows 0-6 x [1.75,1.75,1.75,1.75,1.4,1.75,1.5]). Expected: low-yaw stalls (8/20 target eps) mostly resolved; high-yaw successes keep succeeding; train-env behaviour over-driven (not required).
+
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of code run 38 of at most 150:
+```
+train: hold states n=40439; |finger vel| quantiles mm/s 50/90/99/99.9/max: [  0.6   4.6  13.9  28.3 127.9]
+   |v| in [0,2) mm/s: n= 30451 (75.30%)  mean|da| arm0 0.003 arm1 0.003  lift0 orig +18.6 -> edit +18.6  grip0 sign flips 0.000 (to open 0.000)
+   |v| in [2,5) mm/s: n=  6460 (15.97%)  mean|da| arm0 0.016 arm1 0.013  lift0 orig +15.5 -> edit +15.4  grip0 sign flips 0.000 (to open 0.000)
+   |v| in [5,10) mm/s: n=  2590 ( 6.40%)  mean|da| arm0 0.035 arm1 0.029  lift0 orig +17.9 -> edit +17.5  grip0 sign flips 0.001 (to open 0.001)
+   |v| in [10,30) mm/s: n=   903 ( 2.23%)  mean|da| arm0 0.067 arm1 0.061  lift0 orig +16.7 -> edit +15.0  grip0 sign flips 0.001 (to open 0.001)
+   |v| in [30,1000) mm/s: n=    35 ( 0.09%)  mean|da| arm0 0.200 arm1 0.194  lift0 orig  -8.6 -> edit -15.9  grip0 sign flips 0.000 (to open 0.000)
+target: hold states n=5901; |finger vel| quantiles mm/s 50/90/99/99.9/max: [  1.    4.9  14.5  71.8 176.6]
+   |v| in [0,2) mm/s: n=  4078 (69.11%)  mean|da| arm0 0.004 arm1 0.003  lift0 orig +17.8 -> edit +17.8  grip0 sign flips 0.000 (to open 0.000)
+   |v| in [2,5) mm/s: n=  1263 (21.40%)  mean|da| arm0 0.016 arm1 0.013  lift0 orig +14.9 -> edit +14.7  grip0 sign flips 0.000 (to open 0.000)
+   |v| in [5,10) mm/s: n=   420 ( 7.12%)  mean|da| arm0 0.037 arm1 0.032  lift0 orig +18.4 -> edit +18.0  grip0 sign flips 0.000 (to open 0.000)
+   |v| in [10,30) mm/s: n=   119 ( 2.02%)  mean|da| arm0 0.069 arm1 0.060  lift0 orig +16.8 -> edit +14.9  grip0 sign flips 0.000 (to open 0.000)
+   |v| in [30,1000) mm/s: n=    21 ( 0.36%)  mean|da| arm0 0.216 arm1 0.211  lift0 orig  +1.9 -> edit  -4.3  grip0 sign flips 0.048 (to open 0.048)
+
+```

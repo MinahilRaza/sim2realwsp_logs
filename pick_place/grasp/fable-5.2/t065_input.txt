@@ -1,0 +1,22 @@
+OUTPUT of code run 64 of at most 150:
+```
+advance of the open command (steps) if a7 is lowered by kappa during the carry
+kappa=1.0  train: median  3.0  p10  2.0  p25  3.0  p75  6.0  p90  8.1  share<8: 0.86  share>20: 0.00 | target (8 eps): [2, 9, 3, 3, 3, 5, 2, 9]
+kappa=1.5  train: median  6.0  p10  3.0  p25  4.8  p75  8.0  p90 11.0  share<8: 0.69  share>20: 0.00 | target (8 eps): [4, 12, 7, 5, 6, 8, 3, 12]
+kappa=2.0  train: median  9.0  p10  5.9  p25  8.0  p75 11.0  p90 13.0  share<8: 0.24  share>20: 0.00 | target (8 eps): [6, 18, 9, 8, 9, 12, 5, 18]
+kappa=2.5  train: median 12.5  p10  7.0  p25  9.0  p75 15.0  p90 16.1  share<8: 0.11  share>20: 0.01 | target (8 eps): [7, 25, 11, 13, 9, 14, 7, 24]
+kappa=3.0  train: median 14.0  p10  9.0  p25 10.0  p75 16.2  p90 18.0  share<8: 0.09  share>20: 0.03 | target (8 eps): [7, 61, 11, 16, 9, 17, 7, 26]
+kappa=3.5  train: median 16.0  p10 10.0  p25 12.0  p75 18.0  p90 20.1  share<8: 0.03  share>20: 0.10 | target (8 eps): [9, 65, 13, 18, 11, 17, 19, 56]
+kappa=4.0  train: median 18.0  p10 12.9  p25 15.0  p75 20.0  p90 24.0  share<8: 0.00  share>20: 0.24 | target (8 eps): [10, 68, 17, 19, 11, 18, 19, 58]
+
+train a7 pre-activation at offsets from the open command:
+      -40   -30   -25   -20   -16   -13   -10   -8    -6    -4    -2     0     2     5     10    20    40
+p10 -0.10  3.58  3.89  2.97  2.22  1.77  1.13  0.82  0.53  0.28  0.17 -0.34 -0.85 -1.21 -1.01 -2.35 -2.05
+p25  0.89  4.43  4.50  3.77  2.53  2.14  1.65  1.40  0.97  0.54  0.26 -0.22 -0.65 -1.04 -0.56 -1.61 -1.73
+med  3.71  5.29  5.04  4.20  3.02  2.40  1.99  1.70  1.42  0.88  0.41 -0.12 -0.54 -0.81  0.47 -0.76 -0.97
+p75  5.31  5.69  5.49  4.61  4.13  3.28  2.64  1.98  1.68  1.17  0.67 -0.06 -0.43 -0.60  1.22  0.13  1.00
+p90  5.97  6.06  5.84  5.30  4.54  4.00  3.17  2.66  2.10  1.62  0.88 -0.03 -0.23 -0.36  1.89  1.41  1.57
+
+train, after release (from 15 steps after open cmd to episode end): median a7 -0.65; median of per-episode p90 1.29; median of per-episode max 1.77; share of steps with a7 > -0.8: 0.504
+
+```

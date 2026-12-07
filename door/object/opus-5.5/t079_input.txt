@@ -1,0 +1,8 @@
+OUTPUT of code run 78 of at most 150:
+```
+TRAIN per-ep turn/pull h1[248]: min of means -0.97  min of 10th pct -1.0  n eps 99
+TARGET per-ep (mean, p10) h1[248] in turn/pull: [(np.float64(0.91), np.float64(0.83)), (np.float64(0.69), np.float64(-0.46)), (np.float64(0.67), np.float64(-0.04)), (np.float64(0.78), np.float64(0.41)), (np.float64(0.81), np.float64(0.46)), (np.float64(0.78), np.float64(0.36)), (np.float64(0.68), np.float64(-0.03)), (np.float64(0.79), np.float64(0.26)), (np.float64(0.71), np.float64(0.24)), (np.float64(0.66), np.float64(0.08)), (np.float64(0.73), np.float64(0.11)), (np.float64(0.74), np.float64(0.15)), (np.float64(0.79), np.float64(0.3)), (np.float64(0.67), np.float64(-0.04)), (np.float64(0.78), np.float64(0.33)), (np.float64(0.71), np.float64(-0.04)), (np.float64(0.74), np.float64(0.26)), (np.float64(0.65), np.float64(-0.05)), (np.float64(0.72), np.float64(0.0)), (np.float64(0.75), np.float64(0.12))]
+c248 -0.994  => gripper offset at h=+0.0:  -0.6  at h=+0.6: -0.96
+398
+
+```

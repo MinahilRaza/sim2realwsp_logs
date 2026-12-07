@@ -1,0 +1,10 @@
+OUTPUT of code run 78 of at most 150:
+```
+lag 0 corr(joint_vel[t+lag], 20*(q[t]-q[t-1])) 0.9188  ratio 1.03
+lag 1 corr(joint_vel[t+lag], 20*(q[t]-q[t-1])) 0.814  ratio 0.912
+corr(joint_acc[t], 20*(v[t]-v[t-1])) 0.993  ratio 0.66
+local Jacobian fit R2 near grasp: median 0.998 min 0.994
+TR per joint (A,B,R2): [(np.float32(0.839), np.float32(0.0222), np.float32(0.944)), (np.float32(0.832), np.float32(0.0249), np.float32(0.982)), (np.float32(0.84), np.float32(0.0209), np.float32(0.948)), (np.float32(0.706), np.float32(0.0453), np.float32(0.979)), (np.float32(0.837), np.float32(0.0222), np.float32(0.967)), (np.float32(0.846), np.float32(0.0216), np.float32(0.981)), (np.float32(0.841), np.float32(0.0219), np.float32(0.975))]
+TG per joint (A,B,R2): [(np.float32(0.814), np.float32(0.0258), np.float32(0.943)), (np.float32(0.871), np.float32(0.0184), np.float32(0.979)), (np.float32(0.85), np.float32(0.0215), np.float32(0.948)), (np.float32(0.794), np.float32(0.0318), np.float32(0.976)), (np.float32(0.824), np.float32(0.0245), np.float32(0.975)), (np.float32(0.83), np.float32(0.0236), np.float32(0.98)), (np.float32(0.821), np.float32(0.0243), np.float32(0.975))]
+
+```

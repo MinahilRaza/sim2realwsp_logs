@@ -1,0 +1,9 @@
+OUTPUT of code run 59 of at most 150:
+```
+difference-in-prediction estimate of L04 settle g2c_y (cm): train mean -0.09 sd 0.25 max|.| 1.09 | target mean -0.05 sd 0.29 max|.| 0.63
+recorded (base):                                   train mean +0.56 sd 0.62 max|.| 1.77 | target mean +0.52 sd 0.67 max|.| 1.58
+target offset+extent (cm): recorded >=4.2 in 4 episodes, L04 estimate >=4.2 in 0 ; max L04 estimate 4.05
+train |offset| > 1.0 cm: recorded 0.27, L04 estimate 0.01 ; > 0.7 cm: recorded 0.43, L04 est 0.01
+saved; edited = ['W0', 'b0']  max|W0-L04| 0.00e+00
+
+```

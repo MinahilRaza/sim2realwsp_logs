@@ -1,0 +1,19 @@
+OUTPUT of code run 100 of at most 150:
+```
+=== 100 TRAIN initial states, carton shrunk to target height ===
+D2 d0=.014 fs=35 a=3   n=100 | shallow 0.00 good 0.72 palm-first 0.26 abort 0.02 still approaching 0.00
+        depth at 30 mm: p10 2.32 med 2.83 p90 3.95 | at 25 mm: med 3.90 | min half-gap while shallower than 1 cm: p5 32.3 med 34.9 | dive rate med 2.9 mm/step
+D2  : min half-gap while site between 1.5 cm above and 1 cm below top: min 32.3 p5 32.5 med 35.1 | frac < 30 mm: 0.00 | depth when half-gap first <= 28 mm: p5 2.56 p10 2.70 med 3.27; frac < 1.75: 0.00
+orig: min half-gap while site between 1.5 cm above and 1 cm below top: min 11.0 p5 20.0 med 25.7 | frac < 30 mm: 0.87 | depth when half-gap first <= 28 mm: p5 -3.92 p10 -2.80 med -0.36; frac < 1.75: 0.85
+TRAIN  D2     pre-contact        n   7163 | close frac orig 0.168 new 0.093 | sign flips: close->open 0.076 open->close 0.002 | arm |d action| mean 0.0112 p95 0.055
+TRAIN  D2     hold near floor    n   1733 | close frac orig 0.901 new 0.877 | sign flips: close->open 0.029 open->close 0.004 | arm |d action| mean 0.0195 p95 0.103
+TRAIN  D2     hold lifted        n   3369 | close frac orig 0.878 new 0.879 | sign flips: close->open 0.000 open->close 0.001 | arm |d action| mean 0.0099 p95 0.058
+TRAIN  D2     placed, hand free  n  31772 | close frac orig 0.486 new 0.317 | sign flips: close->open 0.169 open->close 0.000 | arm |d action| mean 0.0094 p95 0.038
+TRAIN  D2     other              n   5963 | close frac orig 0.523 new 0.412 | sign flips: close->open 0.113 open->close 0.003 | arm |d action| mean 0.0213 p95 0.110
+TARGET D2     pre-contact        n   1859 | close frac orig 0.160 new 0.081 | sign flips: close->open 0.080 open->close 0.001 | arm |d action| mean 0.0112 p95 0.054
+TARGET D2     hold near floor    n    524 | close frac orig 0.880 new 0.865 | sign flips: close->open 0.017 open->close 0.002 | arm |d action| mean 0.0235 p95 0.119
+TARGET D2     hold lifted        n    510 | close frac orig 0.904 new 0.906 | sign flips: close->open 0.000 open->close 0.002 | arm |d action| mean 0.0122 p95 0.066
+TARGET D2     placed, hand free  n   3483 | close frac orig 0.470 new 0.411 | sign flips: close->open 0.059 open->close 0.000 | arm |d action| mean 0.0093 p95 0.037
+TARGET D2     other              n   3624 | close frac orig 0.553 new 0.277 | sign flips: close->open 0.281 open->close 0.005 | arm |d action| mean 0.0227 p95 0.111
+
+```

@@ -1,0 +1,56 @@
+OUTPUT of code run 8 of at most 150:
+```
+NAMES ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+NORM keys ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+clip_obs 10.0  std of pot-related inputs:
+  col  0  mean 0.0086 std 0.0403   3mm noise = 0.075 normalised;  1cm bias = 0.243
+  col  1  mean 0.0195 std 0.0580   3mm noise = 0.052 normalised;  1cm bias = 0.169
+  col  2  mean 0.9201 std 0.0657   3mm noise = 0.046 normalised;  1cm bias = 0.149
+  col  7  mean -0.0122 std 0.1074   3mm noise = 0.028 normalised;  1cm bias = 0.091
+  col  8  mean -0.0799 std 0.0720   3mm noise = 0.042 normalised;  1cm bias = 0.136
+  col  9  mean 0.9743 std 0.0765   3mm noise = 0.039 normalised;  1cm bias = 0.128
+  col 10  mean 0.0337 std 0.1187   3mm noise = 0.025 normalised;  1cm bias = 0.083
+  col 11  mean 0.1121 std 0.0823   3mm noise = 0.036 normalised;  1cm bias = 0.119
+  col 12  mean 0.9843 std 0.0583   3mm noise = 0.051 normalised;  1cm bias = 0.168
+  col 13  mean 0.0095 std 0.0278   3mm noise = 0.108 normalised;  1cm bias = 0.353
+  col 14  mean -0.0094 std 0.0229   3mm noise = 0.131 normalised;  1cm bias = 0.428
+  col 15  mean -0.0043 std 0.0248   3mm noise = 0.121 normalised;  1cm bias = 0.395
+  col 16  mean -0.0323 std 0.0276   3mm noise = 0.109 normalised;  1cm bias = 0.355
+  col 17  mean 0.0051 std 0.0185   3mm noise = 0.162 normalised;  1cm bias = 0.530
+  col 18  mean 0.0045 std 0.0227   3mm noise = 0.132 normalised;  1cm bias = 0.432
+fraction of normalised inputs at clip: train 0.00002 target 0.00016; pot cols: train 0.00002 target 0.00000
+max |normalised| pot cols: train [ 5.52  3.95  2.28  2.12  3.31  2.21  2.02  2.99  2.7   6.37  8.59 10.    8.7   9.36  9.66] 
+ target [6.75 4.12 2.26 3.36 3.26 2.22 1.8  2.7  2.71 6.09 8.28 8.79 6.63 7.85 9.65]
+check 1: max |act_A(obs) - act_orig(obs - bias)| = 1.5543122344752192e-15 ; mean |act_orig(obs) - act_orig(obs-bias)| = 0.03984506396017603
+check 3 (t=0): rms(act_orig(target obs) - train act) = 0.0542 ; rms(act_A(target obs) - train act) = 0.0310
+  recorded target action == act_orig(target obs)? max diff 2.9802099676956573e-08  train: 2.9802293299852067e-08
+steps 0-20:
+   mean action shift from +x bias  r0: [-0.06   0.    -0.081  0.019  0.014  0.001  0.019 -0.028] 
+                                   r1: [ 0.066  0.     0.111  0.007  0.056  0.026 -0.002 -0.003]
+   rms action change from noise    r0: [0.027 0.    0.032 0.028 0.017 0.006 0.024 0.028] 
+                                   r1: [0.026 0.006 0.049 0.082 0.026 0.027 0.016 0.016]
+   std of clean action             r0: [0.703 0.    0.496 0.38  0.589 0.073 0.496 0.263] 
+                                   r1: [0.501 0.088 0.535 0.525 0.473 0.448 0.176 0.243]
+steps 20-45:
+   mean action shift from +x bias  r0: [-0.035 -0.017 -0.084  0.043  0.001  0.032  0.039 -0.051] 
+                                   r1: [ 0.07   0.003  0.182  0.021  0.038 -0.018 -0.002 -0.02 ]
+   rms action change from noise    r0: [0.027 0.031 0.038 0.035 0.024 0.022 0.048 0.048] 
+                                   r1: [0.029 0.029 0.069 0.104 0.024 0.027 0.038 0.032]
+   std of clean action             r0: [0.829 0.729 0.734 0.498 0.609 0.668 0.8   0.666] 
+                                   r1: [0.535 0.72  0.696 0.67  0.671 0.761 0.648 0.55 ]
+steps 45-100:
+   mean action shift from +x bias  r0: [-0.02  -0.018 -0.058  0.019 -0.015  0.028  0.027 -0.035] 
+                                   r1: [ 0.044  0.005  0.084  0.022  0.042 -0.024  0.011 -0.019]
+   rms action change from noise    r0: [0.018 0.039 0.029 0.021 0.023 0.019 0.041 0.045] 
+                                   r1: [0.021 0.032 0.046 0.072 0.026 0.025 0.037 0.031]
+   std of clean action             r0: [0.84  0.584 0.8   0.475 0.633 0.78  0.38  0.405] 
+                                   r1: [0.718 0.491 0.825 0.81  0.677 0.888 0.678 0.335]
+steps 100-500:
+   mean action shift from +x bias  r0: [-0.038 -0.042 -0.047  0.026 -0.025  0.043  0.065 -0.028] 
+                                   r1: [ 0.043  0.017  0.07   0.012  0.071 -0.049  0.005 -0.004]
+   rms action change from noise    r0: [0.024 0.041 0.024 0.026 0.026 0.021 0.05  0.039] 
+                                   r1: [0.02  0.047 0.041 0.059 0.03  0.03  0.04  0.022]
+   std of clean action             r0: [0.656 0.392 0.763 0.462 0.381 0.572 0.414 0.329] 
+                                   r1: [0.538 0.388 0.741 0.765 0.466 0.626 0.54  0.322]
+
+```

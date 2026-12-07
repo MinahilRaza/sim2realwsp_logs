@@ -1,0 +1,12 @@
+OUTPUT of code run 36 of at most 150:
+```
+A2 arm |da| mean 0.0135 p99 0.1470 max 0.497 | gate-off grip offset check (train post-place mean dg): -0.057
+A2 train: close->open flips 1396 (2.79% of steps); open->close 42; flips while grasp/lift/carry phase 9; flips with s<-0.02: 19; flips in steps<30: 335
+A2 target: close->open flips 1089 (10.89% of steps); open->close 36; flips while grasp/lift/carry phase 3; flips with s<-0.02: 17; flips in steps<30: 40
+A2 closing cmds before first clamp (orig->new): 0:9->6 1:6->0 2:10->5 3:6->3 4:6->0 5:6->0 6:9->0 7:10->5 8:10->7 9:7->0 10:10->5 11:10->0 12:7->0 15:10->2 24:6->0 25:7->1 35:6->0 37:9->2 39:10->10 40:6->0
+B arm |da| mean 0.0135 p99 0.1470 max 0.497 | gate-off grip offset check (train post-place mean dg): -0.048
+B train: close->open flips 1611 (3.22% of steps); open->close 45; flips while grasp/lift/carry phase 144; flips with s<-0.02: 441; flips in steps<30: 329
+B target: close->open flips 532 (5.32% of steps); open->close 37; flips while grasp/lift/carry phase 0; flips with s<-0.02: 98; flips in steps<30: 40
+B closing cmds before first clamp (orig->new): 0:9->3 1:6->1 2:10->3 3:6->1 4:6->1 5:6->1 6:9->0 7:10->6 8:10->4 9:7->0 10:10->3 11:10->1 12:7->1 15:10->4 24:6->1 25:7->2 35:6->1 37:9->2 39:10->10 40:6->1
+
+```

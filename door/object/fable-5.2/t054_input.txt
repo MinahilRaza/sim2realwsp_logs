@@ -1,0 +1,69 @@
+OUTPUT of code run 53 of at most 150:
+```
+output-bias vector db2: [ 0.02 -0.25 -0.23  0.86  0.39  0.05 -0.52 -0.71]
+phase                              edit                mismatch(mm/step)  along-bias  normal  up   | grip diff (abs) | attractor shift s* (mm)
+near approach yaw tercile 0        orig                  35.0   n -13.2 up -20.9 | +1.02 (1.02) | s*   -0.1
+near approach yaw tercile 0        T1 handle relabel     20.4   n -14.3 up  -7.8 | +0.38 (0.39) | s*  -38.1
+near approach yaw tercile 0        S1 steer b1           10.4   n  -5.7 up  -0.3 | +0.42 (0.42) | s*  -39.9
+near approach yaw tercile 0        B2 output bias        13.0   n  -6.6 up  -0.1 | +0.45 (0.47) | s*  -42.2
+near approach yaw tercile 0        V1                     6.3   n  -0.9 up  -0.1 | -0.11 (0.11) | s*  -42.7
+near approach yaw tercile 0        V3                     6.7   n  -0.9 up  -0.3 | -0.12 (0.12) | s*  -43.1
+near approach yaw tercile 0        V4                     5.7   n  -0.5 up  -0.5 | -0.09 (0.09) | s*  -43.4
+near approach yaw tercile 1        orig                  35.3   n -14.6 up -22.5 | +1.04 (1.04) | s*   -0.1
+near approach yaw tercile 1        T1 handle relabel     19.4   n -13.7 up  -8.9 | +0.50 (0.50) | s*  -42.6
+near approach yaw tercile 1        S1 steer b1           10.0   n  -5.4 up  -1.4 | +0.51 (0.51) | s*  -44.2
+near approach yaw tercile 1        B2 output bias        12.3   n  -6.3 up  -1.9 | +0.57 (0.57) | s*  -46.7
+near approach yaw tercile 1        V1                     5.9   n  -1.0 up  -0.3 | -0.07 (0.07) | s*  -44.9
+near approach yaw tercile 1        V3                     6.3   n  -1.0 up  -0.6 | -0.08 (0.08) | s*  -45.3
+near approach yaw tercile 1        V4                     5.5   n  -0.6 up  -0.6 | -0.06 (0.07) | s*  -45.1
+near approach yaw tercile 2        orig                  33.6   n -13.6 up -22.1 | +1.06 (1.06) | s*   -0.2
+near approach yaw tercile 2        T1 handle relabel     17.2   n -10.1 up  -7.3 | +0.62 (0.62) | s*  -51.3
+near approach yaw tercile 2        S1 steer b1           12.2   n  -3.6 up  -0.5 | +0.57 (0.57) | s*  -54.6
+near approach yaw tercile 2        B2 output bias        13.4   n  -3.5 up  -1.4 | +0.69 (0.69) | s*  -55.3
+near approach yaw tercile 2        V1                     5.0   n  +0.3 up  +0.0 | -0.04 (0.06) | s*  -46.8
+near approach yaw tercile 2        V3                     5.4   n  +0.2 up  -0.2 | -0.05 (0.06) | s*  -47.5
+near approach yaw tercile 2        V4                     5.0   n  +0.5 up  -0.2 | -0.04 (0.06) | s*  -46.8
+contact/early turn (0.02<q<0.3)    orig                  42.7   n -16.3 up -22.1 | +0.98 (0.98) | s*   -0.0
+contact/early turn (0.02<q<0.3)    T1 handle relabel     18.9   n -12.3 up  -7.2 | +0.72 (0.72) | s*  -35.9
+contact/early turn (0.02<q<0.3)    S1 steer b1           12.6   n  -3.6 up  -3.3 | +0.75 (0.75) | s*  -33.1
+contact/early turn (0.02<q<0.3)    B2 output bias        17.4   n  -5.0 up  -6.0 | +0.80 (0.80) | s*  -26.3
+contact/early turn (0.02<q<0.3)    V1                     6.1   n  -3.5 up  -2.1 | +0.11 (0.12) | s*  -41.1
+contact/early turn (0.02<q<0.3)    V3                     5.8   n  -3.6 up  -1.9 | +0.10 (0.12) | s*  -42.5
+contact/early turn (0.02<q<0.3)    V4                     6.4   n  -2.9 up  -2.3 | +0.14 (0.15) | s*   15.0
+turn (0.3<q<1.1,h<0.05)            orig                  38.8   n  -8.0 up  -0.8 | +0.75 (0.75) | s*   -0.1
+turn (0.3<q<1.1,h<0.05)            T1 handle relabel     15.0   n  -6.6 up  -1.7 | +0.43 (0.48) | s*  -32.6
+turn (0.3<q<1.1,h<0.05)            S1 steer b1           13.4   n  -2.0 up  -0.7 | +0.38 (0.48) | s*  -32.6
+turn (0.3<q<1.1,h<0.05)            B2 output bias        16.7   n  +0.5 up  -0.3 | +0.32 (0.44) | s*  -24.2
+turn (0.3<q<1.1,h<0.05)            V1                     7.8   n  -2.3 up  -0.4 | +0.30 (0.30) | s*  -40.6
+turn (0.3<q<1.1,h<0.05)            V3                     7.0   n  -1.5 up  -0.1 | +0.28 (0.28) | s*  -41.0
+turn (0.3<q<1.1,h<0.05)            V4                    12.3   n  +1.2 up  +1.7 | +0.46 (0.46) | s*  -35.4
+release (q>1.1,h<0.05)             orig                  23.7   n  -2.0 up  +9.0 | +0.18 (0.19) | s*   -0.0
+release (q>1.1,h<0.05)             T1 handle relabel      9.9   n  -1.9 up  +0.5 | -0.29 (0.29) | s*  -32.3
+release (q>1.1,h<0.05)             S1 steer b1            9.6   n  +1.4 up  -0.8 | -0.51 (0.51) | s*  -48.4
+release (q>1.1,h<0.05)             B2 output bias         7.8   n  +2.2 up  -0.4 | -0.51 (0.51) | s*  -48.4
+release (q>1.1,h<0.05)             V1                     5.1   n  -1.8 up  -1.0 | +0.14 (0.14) | s*  -56.0
+release (q>1.1,h<0.05)             V3                     4.6   n  -0.7 up  -0.6 | +0.12 (0.12) | s*  -55.0
+release (q>1.1,h<0.05)             V4                    10.5   n  +5.7 up  +4.9 | +0.49 (0.49) | s*  -45.5
+pull (0.05<h<0.3)                  orig                  21.3   n  +9.9 up +11.8 | -0.64 (0.64) | s*   -0.0
+pull (0.05<h<0.3)                  T1 handle relabel     15.1   n +10.8 up  +4.3 | -0.81 (0.81) | s*  -49.2
+pull (0.05<h<0.3)                  S1 steer b1           17.6   n +12.5 up  +4.2 | -1.01 (1.01) | s*  -37.0
+pull (0.05<h<0.3)                  B2 output bias        17.0   n +13.2 up  +2.8 | -1.02 (1.02) | s*    nan
+pull (0.05<h<0.3)                  V1                     5.9   n  -0.1 up  -2.4 | -0.18 (0.23) | s*  -72.4
+pull (0.05<h<0.3)                  V3                     5.9   n  +1.1 up  -1.8 | -0.19 (0.24) | s*  -71.7
+pull (0.05<h<0.3)                  V4                     9.1   n  +5.1 up  +0.9 | +0.28 (0.35) | s*  -63.0
+hold (h>0.3)                       orig                   8.1   n  +3.4 up  +4.1 | -0.86 (0.86) | s*    0.1
+hold (h>0.3)                       T1 handle relabel      9.1   n  +4.0 up  -3.2 | -0.98 (0.98) | s*  -71.6
+hold (h>0.3)                       S1 steer b1           10.9   n  +7.9 up  +1.9 | -1.44 (1.44) | s*  -75.0
+hold (h>0.3)                       B2 output bias        10.3   n  +7.0 up  -2.1 | -1.50 (1.50) | s*    nan
+hold (h>0.3)                       V1                    12.0   n  -3.2 up  -6.9 | -0.48 (0.48) | s*    nan
+hold (h>0.3)                       V3                    12.1   n  -2.8 up  -6.9 | -0.48 (0.48) | s*    nan
+hold (h>0.3)                       V4                     9.4   n  -1.6 up  -3.2 | -0.10 (0.22) | s*    nan
+reach (d>0.10)                     orig                  17.3   n  -0.2 up  -8.4 | +0.65 (0.65) | s*   -0.1
+reach (d>0.10)                     T1 handle relabel      9.5   n  -2.5 up  -1.2 | +0.35 (0.35) | s*  -38.6
+reach (d>0.10)                     S1 steer b1            7.9   n  -0.2 up  +3.1 | +0.23 (0.23) | s*  -49.9
+reach (d>0.10)                     B2 output bias        12.4   n  -0.0 up  +7.2 | +0.18 (0.21) | s*  -66.4
+reach (d>0.10)                     V1                     6.3   n  +4.4 up  +0.3 | -0.17 (0.17) | s*  -35.8
+reach (d>0.10)                     V3                     6.5   n  +4.5 up  +0.2 | -0.16 (0.16) | s*  -35.2
+reach (d>0.10)                     V4                     6.2   n  +4.5 up  +0.5 | -0.16 (0.16) | s*  -36.5
+
+```

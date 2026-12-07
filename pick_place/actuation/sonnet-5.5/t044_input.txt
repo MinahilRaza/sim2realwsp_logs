@@ -1,0 +1,16 @@
+OUTPUT of code run 40 of at most 150:
+```
+== target: a7 sign flip frac overall 0.088; mean|a7 diff| 0.192
+   pre-grasp  n=  5560 flip 0.130 |da7| 0.260  arm |a| orig 0.774 edit 0.623
+   grasp      n=  1467 flip 0.023 |da7| 0.049  arm |a| orig 0.824 edit 0.648
+   placed     n=  2973 flip 0.041 |da7| 0.133  arm |a| orig 0.612 edit 0.469
+   orig: first a7>0 step median 4, |m2e| median 0.270, frac d>0.17: 1.00
+   edit: first a7>0 step median 30, |m2e| median 0.172, frac d>0.17: 0.50
+== train: a7 sign flip frac overall 0.029; mean|a7 diff| 0.108
+   pre-grasp  n= 13037 flip 0.087 |da7| 0.255  arm |a| orig 0.790 edit 0.646
+   grasp      n=  5105 flip 0.022 |da7| 0.038  arm |a| orig 0.838 edit 0.656
+   placed     n= 31858 flip 0.006 |da7| 0.059  arm |a| orig 0.703 edit 0.581
+   orig: first a7>0 step median 6, |m2e| median 0.195, frac d>0.17: 0.55
+   edit: first a7>0 step median 60, |m2e| median 0.085, frac d>0.17: 0.03
+
+```

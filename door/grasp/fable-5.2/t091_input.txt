@@ -1,0 +1,25 @@
+OUTPUT of code run 90 of at most 150:
+```
+target: relay-on states Q3 534 -> Q4 896 ; episodes gaining relay states: [(7, 50), (9, 309), (16, 3)]
+   Q4 relay on by phase: entry |hq|<.15 685, turn 211, pull (hinge .02-.3) 0, hold (hinge>.3) 0 ; max |Q4-Q3| where relay state is equal: 1.58e-02
+train: relay-on states Q3 47 -> Q4 160 ; episodes gaining relay states: [(9, 81), (47, 1), (53, 8), (56, 22), (74, 1)]
+   Q4 relay on by phase: entry |hq|<.15 147, turn 13, pull (hinge .02-.3) 0, hold (hinge>.3) 0 ; max |Q4-Q3| where relay state is equal: 5.98e-03
+
+pinned states (B on): median command depth/sideways/along and a7
+  target ep  7 (n  57): original [-0.65 -0.46  0.35] a7 -0.18 | reread-only [-0.3  -0.48  0.1 ] | Q3 [-0.58 -0.46  0.25] a7 -0.25 | Q4 [ 0.68 -0.56  0.03] a7 -1.00 | Q4 depth>0 share 0.93
+  target ep  9 (n 313): original [-0.01 -0.55  0.02] a7 -0.03 | reread-only [ 0.3  -0.59 -0.21] | Q3 [ 0.03 -0.57 -0.04] a7 -0.11 | Q4 [ 0.68 -0.67  0.03] a7 -1.00 | Q4 depth>0 share 0.99
+  train ep  9 (n  82): original [ 0.26 -0.58 -0.16] a7 -0.10 | reread-only [ 0.43 -0.58 -0.25] | Q3 [ 0.15 -0.56 -0.1 ] a7 +0.01 | Q4 [ 0.68 -0.65  0.03] a7 -1.00 | Q4 depth>0 share 1.00
+  train ep 53 (n   9): original [ 0.16 -0.52 -0.17] a7 -0.53 | reread-only [ 0.23 -0.54 -0.23] | Q3 [-0.02 -0.53 -0.08] a7 -0.51 | Q4 [ 0.67 -0.58  0.02] a7 -1.00 | Q4 depth>0 share 1.00
+  train ep 56 (n  23): original [-0.09 -0.62  0.04] a7 -0.18 | reread-only [ 0.12 -0.63 -0.1 ] | Q3 [-0.14 -0.61  0.06] a7 -0.05 | Q4 [ 0.68 -0.69  0.03] a7 -1.00 | Q4 depth>0 share 0.96
+  reference target ep 5 jam: original [-0.66 -0.11  0.35] -> Q4 [ 0.68 -0.2   0.02]
+
+corridor states (n 206): nominal fingers f0 q50 0.0051 ; original command [ 0.09 -0.62 -0.12] a7 -0.52
+   f0 0.000 f1 -0.020 v0 0.00 (finger 0 closed and stalled (would be pinned)): Q4 cmd [ 0.68 -0.65  0.03] a7 -1.00 relay-on share 1.00 | original cmd [-0.25 -0.55  0.14] a7 -0.55
+   f0 0.004 f1 -0.025 v0 0.05 (freed, moving at cap                        ): Q4 cmd [-0.26 -0.56  0.05] a7 -0.13 relay-on share 0.00 | original cmd [-0.2  -0.59  0.02] a7 -0.16
+   f0 0.012 f1 -0.033 v0 0.05 (freed, moving                               ): Q4 cmd [-0.3  -0.56  0.06] a7 -0.15 relay-on share 0.00 | original cmd [-0.44 -0.57  0.15] a7 +0.01
+   f0 0.020 f1 -0.038 v0 0.05 (half open, moving                           ): Q4 cmd [-0.48 -0.54  0.15] a7 -0.04 relay-on share 0.00 | original cmd [-0.59 -0.55  0.22] a7 +0.10
+   f0 0.030 f1 -0.039 v0 0.05 (nearly open, moving                         ): Q4 cmd [-0.6  -0.51  0.2 ] a7 +0.01 relay-on share 0.00 | original cmd [-0.63 -0.52  0.22] a7 +0.09
+   f0 0.020 f1 -0.038 v0 0.00 (half open, stalled                          ): Q4 cmd [ 0.68 -0.67  0.03] a7 -1.00 relay-on share 1.00 | original cmd [-0.69 -0.51  0.38] a7 +0.08
+   f0 0.039 f1 -0.039 v0 0.00 (both open                                   ): Q4 cmd [-0.74 -0.47  0.39] a7 +0.08 relay-on share 0.00 | original cmd [-0.74 -0.48  0.4 ] a7 +0.09
+
+```

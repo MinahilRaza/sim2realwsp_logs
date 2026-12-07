@@ -1,0 +1,24 @@
+OUTPUT of code run 31 of at most 150:
+```
+TRAIN successes, first crossing of bar+25mm: n=170, inward pct 10/50/90 = [-9. 21. 58.], |along| pct = [ 7. 31. 55.], t pct [18. 24. 31.], frac inward>30mm 0.36, frac inward>45 0.21
+TRAIN successes, first crossing of bar+20mm: n=170, inward pct 10/50/90 = [-12.  14.  55.], |along| pct = [ 7. 33. 56.], t pct [19. 25. 34.], frac inward>30mm 0.31, frac inward>45 0.16
+TRAIN successes, first crossing of bar+15mm: n=170, inward pct 10/50/90 = [-16.   2.  51.], |along| pct = [ 6. 33. 56.], t pct [21. 27. 43.], frac inward>30mm 0.22, frac inward>45 0.14
+TARGET first crossing of bar+20mm: inward [92. 66. 53. 83. 50. 63. 41. 99. 70. 25. 14. 44. 80. 43. 57. 55. 35. 46.
+ 49. 62. 33. 43. 59. 19. 10. 46. 57. 14. 12. 82. 44. 30. 64. 25. 60. 56.
+ 72. 54. 45.] 
+   along [ 66.  52.  30.  18.  50. -25.   5.  32.  59. -34.  11.  22.  64. -10.
+   9.   8.  35.  12.   6.  23.  24.  31.  20.  -4.  -8.  30.  27. -13.
+  26.  26.  45.  26.  48. -38.  56.  19.  52.  29.  46.] 
+   t [ 8 14 11 12 17 16 23 14 85 21 22 17 12 13 13  6 17 16 16 17 24 17  6 21
+ 29 14 12 21 22 12 16  7 12 30 10 24 11 13 16]
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-29>", line 18, in <module>
+    m=ci>thr; print(f'target: inward>{thr}: n={m.sum()}, grasp within 100 steps: {np.mean((gr[m]>=0)&(gr[m]<100)):.2f} | inward<={thr}: n={(~m).sum()}, grasp<100: {np.mean((gr[~m]>=0)&(gr[~m]<100)):.2f}')
+                                                                                           ~~^^^
+IndexError: boolean index did not match indexed array along axis 0; size of axis is 40 but size of corresponding boolean axis is 39
+
+```

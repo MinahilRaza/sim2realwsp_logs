@@ -1,0 +1,15 @@
+OUTPUT of code run 25 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-9>", line 13, in <module>
+    rows=[dict(env='tr',ep=i,**first_attempt(tr,i)) for i in range(100)]+[dict(env='tg',ep=i,**first_attempt(tg,i)) for i in range(20)]
+                               ~~~~~~~~~~~~~^^^^^^
+  File "<cell-9>", line 10, in first_attempt
+    tiltmax = max(tilt_of(O[t,3:7]) for t in range(t85, tc+5))
+ValueError: max() iterable argument is empty
+
+```

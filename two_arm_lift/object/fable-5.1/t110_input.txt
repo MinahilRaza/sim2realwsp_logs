@@ -1,0 +1,24 @@
+OUTPUT of code run 109 of at most 150:
+```
+policy own clipped action at stall onsets (mean, arm0 j0..j6): [-0.09  0.98  0.68 -0.05  0.18  0.82 -0.26]
+policy own clipped action at stall onsets (mean, arm1 j0..j6): [-0.29  1.    0.33  0.09 -0.44  0.13 -0.82]
+--- arm0: option -> [inboard, along, up] mm/step intended: median (min..max of up), count up>8, count inboard<=0
+  cur0         med [ 3.  10.3 32.7]  up min 15.7 max 42.8  n(up>8) 12/12  n(in<=0) 6/12  in max 37.3
+  cur1         med [ 3.  10.3 31.5]  up min 15.7 max 42.8  n(up>8) 12/12  n(in<=0) 6/12  in max 37.3
+  j1only       med [ 3.  11.2 28.9]  up min 15.7 max 42.5  n(up>8) 12/12  n(in<=0) 6/12  in max 36.8
+  j1_j3m05     med [-1.6 13.7 21.6]  up min 12.9 max 35.4  n(up>8) 12/12  n(in<=0) 6/12  in max 24.0
+  j1_j3m10     med [-6.1 12.  16. ]  up min 11.0 max 28.3  n(up>8) 12/12  n(in<=0) 9/12  in max 11.2
+  j1_j3m15     med [-7.3 13.4 14.6]  up min 8.3 max 21.1  n(up>8) 12/12  n(in<=0) 11/12  in max 3.0
+  j1_j3m05_j5  med [-0.7 12.1 23.5]  up min 13.8 max 35.7  n(up>8) 12/12  n(in<=0) 6/12  in max 24.5
+  j1_j3m3      med [-9.6 13.4 14.2]  up min 8.3 max 16.1  n(up>8) 12/12  n(in<=0) 11/12  in max 3.0
+--- arm1: option -> [inboard, along, up] mm/step intended: median (min..max of up), count up>8, count inboard<=0
+  cur0         med [ 12.3 -20.2  32.5]  up min 10.9 max 43.9  n(up>8) 9/9  n(in<=0) 4/9  in max 48.3
+  cur1         med [ 12.3 -17.2  31.3]  up min 8.9 max 41.9  n(up>8) 9/9  n(in<=0) 4/9  in max 48.3
+  j1only       med [  9.3 -11.3  27.1]  up min 4.9 max 38.0  n(up>8) 8/9  n(in<=0) 4/9  in max 42.6
+  j1_j3m05     med [-1.9 -0.4 19.7]  up min 4.9 max 30.8  n(up>8) 7/9  n(in<=0) 5/9  in max 31.7
+  j1_j3m10     med [-8.   2.1 15.3]  up min 4.9 max 24.0  n(up>8) 7/9  n(in<=0) 6/9  in max 20.9
+  j1_j3m15     med [-16.7   8.8  12.6]  up min 4.8 max 17.1  n(up>8) 6/9  n(in<=0) 7/9  in max 10.0
+  j1_j3m05_j5  med [ 1.1 -4.8 22.8]  up min 7.9 max 33.7  n(up>8) 8/9  n(in<=0) 4/9  in max 36.7
+  j1_j3m3      med [-17.1   6.6   9.7]  up min 4.6 max 15.3  n(up>8) 6/9  n(in<=0) 9/9  in max -0.9
+
+```

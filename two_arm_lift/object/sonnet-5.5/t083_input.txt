@@ -1,0 +1,165 @@
+OUTPUT of code run 82 of at most 150:
+```
+notes: str=# Notes (context restarted at run 41; earlier runs
+Jz: dict keys [0, 1]
+model_rollout_bias: func(W, D, ep, T, amp)
+amp: float=0.6
+zs0: list
+zs1: list
+z0m: ndarray(70,)
+z1m: ndarray(70,)
+land_metric: func(paths, ztop=0.022, yover=-0.02)
+eval_model: func(W, D, eps, T=60, tf=None, amp=0.0)
+fmt: func(L)
+tr_eps: range
+tg_eps: range
+RES: dict keys [0.0, 0.15, 0.3, 0.45]
+Ltr: dict keys [0, 1]
+Ltg: dict keys [0, 1]
+Lt0: dict keys [0, 1]
+site_axes_potframe: func(D, r)
+Rrel: ndarray(20, 500, 3, 3)
+Rt0: ndarray(20, 3, 3)
+ang0: ndarray(20,)
+z_contrib_cols: func(W2, r)
+H1_tr: ndarray(100, 500, 256)
+ph: ndarray(100, 500, 6)
+zc: func(a)
+held: ndarray(100, 500)
+Ha: ndarray(4245, 256)
+Hh: ndarray(31044, 256)
+contrib_a: ndarray(256,)
+contrib_h: ndarray(256,)
+shift_world_up: func(obs, dz)
+Oh: ndarray(4845, 119)
+d0_: ndarray(61, 3)
+d1_: ndarray(61, 3)
+half: float=0.084
+hm: ndarray(20, 500)
+c1_: ndarray(1742, 3)
+bot: ndarray(1742,)
+bot_end: ndarray(10,)
+shift_parts: func(obs, dz, parts)
+approach_metrics: func(P)
+model_rollout_init: func(W, D, ep, T, dz)
+zmin0: list
+zmin1: list
+z40_0: list
+z40_1: list
+st0: list
+st1: list
+perceive_parts: func(obs, dz, parts)
+variants: dict keys ['orig', 'q', 'q+eef', 'full', 'pot+hdl']
+zmin: list
+z20: list
+zone_mask: func(D, d0, d1, r, t0=10, t1=200)
+line: str=robot1 TARGET zone states  1294: cmd z orig -0.019
+c2: tuple
+eval_combo: func(D, eps, qshift=0.0, amp=0.0, T=61)
+crossing_features: func(D, d0, d1)
+stuck_tr: dict keys [(0, 0), (0, 1), (1, 0), (1, 1), (2, 0), (2, 1), (3, 0), (3, 1), (4, 0), (4, 1)]
+stuck_tg: dict keys [(0, 0), (0, 1), (1, 0), (1, 1), (2, 0), (2, 1), (3, 0), (3, 1), (4, 0), (4, 1)]
+idx_rows: list
+env: str=TARGET
+LogisticRegression: func(penalty='deprecated', *, C=1.0, l1_ratio=0.0, dual=False, tol=0.0001, fit_intercept=True, intercept_scaling=1, class_weight=None, random_state=None, solver='lbfgs', max_iter=100, verbose=0, warm_start=False, n_jobs=None)
+Xs: ndarray(240, 5)
+lr: LogisticRegression
+pred_stuck: func(P)
+rates: ndarray(5,)
+p_stuck_binned: func(rad)
+eval_cross: func(D, eps, qshift=0.0, amps=(0.0, 0.0), T=61)
+radial_dirs: func(obs)
+mtg: ndarray(20, 500)
+pre0: ndarray(3000, 256)
+pre1: ndarray(3000, 256)
+Ot: ndarray(660, 119)
+u0: ndarray(660, 3)
+u1: ndarray(660, 3)
+c_base: tuple
+radial_cmd: func(c, r, u)
+pert: func(O_, what, r, dist)
+what: str=potandh
+run_paths: func(D, eps, tf=<function <lambda> at 0x759014489d00>, amps=(0, 0), T=41)
+gz_shift: func(o, dz=0.028)
+cases: list
+amps: tuple
+Jy: dict keys [0, 1]
+run_paths2: func(D, eps, amps_z=(0, 0), amp_out=0.0, T=41, qshift=0.0)
+cross_stats: func(P)
+fz: float=1.0
+ao: float=0.6
+cue: func(o)
+SINBAR: dict keys [0, 1]
+COSBAR: dict keys [0, 1]
+perceive_gated_lin: func(o)
+perceive_gated_exact: func(o)
+c_: ndarray(1429,)
+ae: ndarray(1429, 16)
+al: ndarray(1429, 16)
+cmd_twist: func(obs, W, r)
+phase_nm: str=held
+mfun: func(D)
+Op: ndarray(871, 119)
+tw0: ndarray(250, 6)
+tw1: ndarray(250, 6)
+dq_arm_only: func(r, dp, joints=(0, 1, 2, 3))
+DQV: dict keys [('up', 0), ('up', 1), ('up+out', 0), ('up+out', 1)]
+dp0: list
+dp1: list
+real: ndarray(3,)
+perceive_dq: func(o, nm, scale=1.0)
+OA: ndarray(250, 119)
+pa: func(W, obs)
+PP: dict keys [0, 1]
+run_paths3: func(D, eps, amps_z=(0, 0), perc=None, T=61)
+perc: str=up+out
+Oall: ndarray(60000, 119)
+Os: ndarray(3000, 119)
+x: ndarray(3000, 119)
+H0: ndarray(3000, 256)
+H1: ndarray(3000, 256)
+W1_: ndarray(256, 256)
+b1_: ndarray(256,)
+W2_: ndarray(16, 256)
+b2_: ndarray(16,)
+act0: ndarray(3000, 16)
+eff1: ndarray(256,)
+eff0: ndarray(256,)
+dpre1: ndarray(3000, 256)
+h1k: ndarray(3000, 256)
+o1: ndarray(6,)
+SD: ndarray(119,)
+MU: ndarray(119,)
+CUE_C: dict keys [2, 9, 12]
+CUE_0: float=-0.06
+CUE_T: float=0.0135
+edit_perception: func(W, joints_dq={('up', 0): array([ 0.0001003 , -0.06782214,  0.00036394, -0.02770239,  0.        ,
+        0.        ,  0.        ]), ('up', 1): array([ 0.00438678, -0.09649561,  0.0040254 , -0.03516784,  0.        ,
+        0.        ,  0.        ]), ('up+out', 0): array([ 0.00221474, -0.09581906,  0.00271172, -0.06862316,  0.        ,
+        0.        ,  0.        ]), ('up+out', 1): array([ 0.00904968, -0.12869111,  0.00854168, -0.07406581,  0.        ,
+        0.        ,  0.        ])}, nm='up', scale=1.0)
+edit_drive: func(W, k=7, m=150, amps=(0.42, 0.6), kappa=2.0)
+WA: dict keys ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+WB: dict keys ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+WC: dict keys ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+KH: dict keys [0, 1]
+report: func(Wn, nm)
+Wn: dict keys ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+eval_weights_model: func(Wn, D, eps, T=61)
+G: ndarray(20, 61, 2)
+O0: ndarray(80, 119)
+H0b: ndarray(80, 256)
+H1b: ndarray(80, 256)
+outb: ndarray(80, 16)
+a_orig: ndarray(80, 16)
+a_B: ndarray(80, 16)
+drive: ndarray(16,)
+a_intended: ndarray(80, 16)
+Wab: dict keys ['W0', 'b0', 'W1', 'b1', 'W2', 'b2']
+H0s_: ndarray(3000, 256)
+H1s_: ndarray(3000, 256)
+a_ab: ndarray(80, 16)
+Jr: ndarray(7, 3)
+g: dict keys ['sys', 'types', 'np', 'NAMES', 'SHAPES', 'NORM', 'OBS_FIELDS', 'load_original', 'load', 'save_edit']
+
+```

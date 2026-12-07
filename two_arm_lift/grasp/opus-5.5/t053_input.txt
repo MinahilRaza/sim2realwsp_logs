@@ -1,0 +1,19 @@
+OUTPUT of code run 51 of at most 150:
+```
+edited: ['b2']
+== TRAIN rollouts, F1
+  approach (pre-onset)                   n=  3007  a7 sign flips 0.071  open-cmd frac orig 0.655 -> edit 0.584  max|da other| 0.0e+00
+  near, pre-onset                        n=  2873  a7 sign flips 0.511  open-cmd frac orig 0.918 -> edit 0.407  max|da other| 0.0e+00
+  post-onset, no grasp0                  n= 16084  a7 sign flips 0.026  open-cmd frac orig 0.039 -> edit 0.013  max|da other| 0.0e+00
+  grasp0 & not lift                      n=  2256  a7 sign flips 0.071  open-cmd frac orig 0.103 -> edit 0.032  max|da other| 0.0e+00
+  grasp0 & lift                          n= 26680  a7 sign flips 0.003  open-cmd frac orig 0.003 -> edit 0.000  max|da other| 0.0e+00
+  closed on nothing (gap<.01,no grasp)   n=   864  a7 sign flips 0.052  open-cmd frac orig 0.061 -> edit 0.009  max|da other| 0.0e+00
+== TARGET rollouts, F1
+  approach (pre-onset)                   n=   411  a7 sign flips 0.129  open-cmd frac orig 0.981 -> edit 0.852  max|da other| 0.0e+00
+  near, pre-onset                        n=   305  a7 sign flips 0.456  open-cmd frac orig 0.856 -> edit 0.400  max|da other| 0.0e+00
+  post-onset, no grasp0                  n=  4586  a7 sign flips 0.126  open-cmd frac orig 0.246 -> edit 0.120  max|da other| 0.0e+00
+  grasp0 & not lift                      n=  1095  a7 sign flips 0.076  open-cmd frac orig 0.180 -> edit 0.104  max|da other| 0.0e+00
+  grasp0 & lift                          n=  3603  a7 sign flips 0.001  open-cmd frac orig 0.001 -> edit 0.000  max|da other| 0.0e+00
+  closed on nothing (gap<.01,no grasp)   n=   378  a7 sign flips 0.198  open-cmd frac orig 0.275 -> edit 0.077  max|da other| 0.0e+00
+
+```

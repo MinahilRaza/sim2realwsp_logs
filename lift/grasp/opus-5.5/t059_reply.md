@@ -1,0 +1,10 @@
+HYPOTHESIS: The target cube is about 3x heavier. Besides causing sag, it slides 2-3x faster in the grasp. The policy regulates its gripper height and is blind to the cube's position within the grip, so held cubes end markedly lower, near the 0.84 m threshold. Diagonal grasps also slip out, which a weight edit cannot prevent.
+
+The hold-phase data identifies the main target-specific, weight-addressable effect. Target cubes end 5.7 mm lower than in training (0.8578 against 0.8635). Only 1.8 mm of that is arm sag (gripper end height 0.8628 against 0.8646). The rest is the cube sitting 2.6 mm lower in the grip right after lift-off and creeping down 3.6 mm per 400 steps instead of 1.6 mm. Two of the 17 target successes finished only 3-4 mm above the threshold (0.8431 and 0.8442), while no training episode finished below 0.850. Fix A only restores the 1.8 mm of sag. The cause-level fix is to make the hold loop respond to where the cube is: raise the arm when the cube slides down in the grip, which the policy was never trained to need. To design that, I need the hold-loop sensitivities. I will measure how the vertical command responds to a pure in-grip slip (cube z and gripper-to-cube z both lowered, arm unchanged) and to the individual cz, g2c_z and eef z inputs, on held states of both environments. First I will check how uz and the J fit are defined so I can also compute the response to a true arm drop. If the slip response is about zero against a clearly positive arm-drop response, the "blind to slip" mechanism is confirmed quantitatively, and I get the gain needed for a slip-compensating edit.
+
+```python
+print(inspect.getsource(uz))
+for nm_ in ['J','Jz','Jx','us','dA']:
+    v_=globals().get(nm_); print(nm_, type(v_), getattr(v_,'shape',None) if v_ is not None else None)
+print("Jz",np.round(Jz,5) if np.ndim(Jz)<=1 else np.round(Jz,4))
+```

@@ -1,0 +1,12 @@
+OUTPUT of code run 60 of at most 150:
+```
+identity max |a_edit(obs) - a_orig(virtual obs)|: 4.7455095408821535e-14 | clip_obs 10.0 | max |x| orig 20.17 virtual 20.17 | frac clipped entries orig 7.8125e-06 virtual 7.8125e-06
+relative change of W0 (Frobenius): 3.631417495769325 | b0: 6.643963581058684 | rank of dW0: 3
+
+Predicted geometry in TARGET for V4 (training trajectories mapped to true states), vs TRAIN reference:
+  TRAIN (tip +25): crossing clearance min/5%/50% = 1.0/1.8/6.0 | overlap min/5%/50% = 14.8/23.6/34.3 | hook_y mean 20.7 | f1z at crossing mean -9.2
+  V4, tip -18: n=94 crossing clearance min/5%/50% = -0.9/-0.0/3.6 (frac<0: 0.05) | overlap min/5%/50% = 9.5/18.4/29.1 (frac<14.8: 0.04) | hook_y mean 15.3 | f1z at crossing -3.3
+  V4, tip -20: n=94 crossing clearance min/5%/50% = 1.1/2.0/5.6 (frac<0: 0.00) | overlap min/5%/50% = 7.5/16.4/27.1 (frac<14.8: 0.04) | hook_y mean 15.3 | f1z at crossing -3.3
+  V4, tip -22: n=94 crossing clearance min/5%/50% = 3.1/4.0/7.6 (frac<0: 0.00) | overlap min/5%/50% = 5.5/14.4/25.1 (frac<14.8: 0.05) | hook_y mean 15.3 | f1z at crossing -3.3
+
+```

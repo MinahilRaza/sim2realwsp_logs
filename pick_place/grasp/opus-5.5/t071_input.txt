@@ -1,0 +1,7 @@
+OUTPUT of code run 69 of at most 150:
+```
+train opening: n 6970 median 0.0184 p90 0.0848 | closing: n 6537 median 0.0184 p90 0.0649
+target opening: n 590 median 0.0408 p90 0.0414 | closing: n 491 median 0.0282 p90 0.0414
+ratio train/target (p90 width speed): opening 2.05 closing 1.57
+
+```

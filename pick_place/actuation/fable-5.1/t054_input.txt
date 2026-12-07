@@ -1,0 +1,71 @@
+OUTPUT of code run 53 of at most 150:
+```
+TARGET ep | succ | first commit | first topple(>30deg) | max tilt before grasp | grasp | lift
+ 0 | 1 | 106 |   -1 |   1.5 |  113 |  148
+ 1 | 0 | 138 |  223 |  51.4 |  242 |   -1
+ 2 | 0 |  48 |   61 |  92.3 |   -1 |   -1
+ 3 | 1 | 132 |  278 |   3.0 |  142 |  228
+ 4 | 1 | 137 |  264 |   0.1 |  141 |  231
+ 5 | 0 | 113 |  220 |   1.1 |  120 |  198
+ 6 | 1 | 106 |  194 |   5.6 |  114 |  135
+ 7 | 1 |  91 |   -1 |  12.1 |  106 |  134
+ 8 | 1 |  86 |  155 |   8.5 |   84 |  107
+ 9 | 0 |  82 |  237 |   9.5 |  121 |   -1
+10 | 0 |  50 |  112 |  91.5 |  173 |   -1
+11 | 1 | 133 |  260 |  93.3 |   -1 |   -1
+12 | 1 |  76 |   -1 |  16.4 |   98 |  119
+13 | 0 | 138 |  238 |   9.2 |  140 |  171
+14 | 1 | 115 |  227 |  17.3 |  175 |   -1
+15 | 1 |  55 |  129 |  90.3 |  209 |  304
+16 | 0 |  56 |   92 |  98.5 |   -1 |   -1
+17 | 1 | 124 |  262 |   6.5 |  148 |  215
+18 | 0 | 105 |  181 |  60.3 |   -1 |   -1
+19 | 0 |  80 |  204 |  13.1 |  147 |  172
+TRAIN: episodes with topple>30deg: 75  of which success: 63  failures total 14
+train failures ep: [ 5 19 22 24 26 39 40 46 71 78 79 80 92 97]  topple step for them [114  99  90 159  -1 140  -1 130  99 176 110 189 140 119]
+=== TARGET ep 13 [139 140 171  -1  -1  -1]
+171 milk xyz +0.217 -0.176 0.935  eef xyz +0.207 -0.172 0.984 a7 +1.00 fing 0.0243 grasp 1 tilt   5.1
+196 milk xyz +0.233 -0.092 1.001  eef xyz +0.224 -0.093 1.052 a7 +1.00 fing 0.0243 grasp 1 tilt   5.1
+221 milk xyz +0.187 +0.102 1.041  eef xyz +0.181 +0.095 1.094 a7 +0.79 fing 0.0245 grasp 1 tilt  11.8
+246 milk xyz +0.202 +0.220 0.838  eef xyz +0.103 +0.230 1.090 a7 -1.00 fing 0.0384 grasp 0 tilt  90.1
+271 milk xyz +0.202 +0.220 0.838  eef xyz +0.178 +0.174 1.081 a7 -0.07 fing 0.0400 grasp 0 tilt  90.0
+296 milk xyz +0.202 +0.220 0.838  eef xyz +0.182 +0.162 1.054 a7 -0.39 fing 0.0395 grasp 0 tilt  90.0
+321 milk xyz +0.202 +0.220 0.838  eef xyz +0.183 +0.149 1.061 a7 -0.79 fing 0.0400 grasp 0 tilt  90.0
+346 milk xyz +0.202 +0.220 0.838  eef xyz +0.182 +0.160 1.079 a7 -1.00 fing 0.0398 grasp 0 tilt  89.9
+371 milk xyz +0.202 +0.220 0.837  eef xyz +0.178 +0.164 1.102 a7 -1.00 fing 0.0390 grasp 0 tilt  89.9
+396 milk xyz +0.202 +0.220 0.838  eef xyz +0.175 +0.158 1.101 a7 +0.21 fing 0.0393 grasp 0 tilt  90.0
+421 milk xyz +0.202 +0.220 0.838  eef xyz +0.170 +0.151 1.115 a7 -1.00 fing 0.0396 grasp 0 tilt  90.0
+446 milk xyz +0.202 +0.220 0.838  eef xyz +0.169 +0.147 1.120 a7 +0.06 fing 0.0393 grasp 0 tilt  90.0
+471 milk xyz +0.202 +0.220 0.838  eef xyz +0.171 +0.139 1.131 a7 -1.00 fing 0.0398 grasp 0 tilt  89.9
+496 milk xyz +0.202 +0.220 0.838  eef xyz +0.161 +0.136 1.126 a7 -0.09 fing 0.0391 grasp 0 tilt  90.0
+=== TARGET ep 5 [ -1 120 198  -1  -1  -1]
+198 milk xyz +0.076 -0.028 0.935  eef xyz +0.092 -0.020 1.009 a7 +1.00 fing 0.0143 grasp 1 tilt  18.8
+223 milk xyz +0.042 -0.038 0.905  eef xyz +0.057 +0.032 1.029 a7 -0.09 fing 0.0198 grasp 0 tilt  34.3
+248 milk xyz +0.027 -0.077 0.881  eef xyz +0.044 +0.005 1.014 a7 -0.50 fing 0.0159 grasp 0 tilt   0.0
+273 milk xyz +0.027 -0.077 0.881  eef xyz +0.063 -0.016 1.019 a7 +1.00 fing 0.0226 grasp 0 tilt   0.0
+298 milk xyz +0.027 -0.077 0.881  eef xyz +0.034 -0.013 1.008 a7 -0.87 fing 0.0124 grasp 0 tilt   0.0
+323 milk xyz +0.027 -0.077 0.881  eef xyz +0.048 -0.027 0.987 a7 +0.52 fing 0.0295 grasp 0 tilt   0.0
+348 milk xyz +0.027 -0.077 0.881  eef xyz +0.026 -0.016 0.996 a7 -1.00 fing 0.0031 grasp 0 tilt   0.0
+373 milk xyz +0.027 -0.077 0.881  eef xyz +0.032 -0.019 0.996 a7 +1.00 fing 0.0261 grasp 0 tilt   0.0
+398 milk xyz +0.026 -0.076 0.881  eef xyz +0.037 -0.017 1.020 a7 -0.38 fing 0.0119 grasp 0 tilt   0.1
+423 milk xyz +0.027 -0.076 0.881  eef xyz +0.031 +0.008 1.025 a7 -0.82 fing 0.0184 grasp 0 tilt   0.0
+448 milk xyz +0.027 -0.077 0.881  eef xyz +0.055 +0.013 1.067 a7 +0.71 fing 0.0242 grasp 0 tilt   0.0
+473 milk xyz +0.026 -0.077 0.881  eef xyz +0.060 +0.017 1.089 a7 +1.00 fing 0.0282 grasp 0 tilt   0.0
+498 milk xyz +0.026 -0.077 0.881  eef xyz +0.056 +0.023 1.105 a7 +0.73 fing 0.0292 grasp 0 tilt   0.0
+=== TARGET ep 19 [139 147 172 199  -1  -1]
+172 milk xyz +0.153 -0.075 0.933  eef xyz +0.143 -0.066 0.972 a7 +1.00 fing 0.0199 grasp 1 tilt  10.9
+197 milk xyz +0.114 +0.052 0.970  eef xyz +0.103 +0.059 1.011 a7 +0.30 fing 0.0183 grasp 1 tilt  14.3
+222 milk xyz +0.159 +0.118 0.878  eef xyz +0.064 +0.187 1.018 a7 -1.00 fing 0.0393 grasp 0 tilt 129.7
+247 milk xyz +0.159 +0.118 0.878  eef xyz +0.134 +0.139 0.994 a7 -0.82 fing 0.0400 grasp 0 tilt 129.7
+272 milk xyz +0.159 +0.118 0.878  eef xyz +0.171 +0.123 0.960 a7 -0.56 fing 0.0396 grasp 0 tilt 129.5
+297 milk xyz +0.162 +0.115 0.877  eef xyz +0.151 +0.166 0.994 a7 -1.00 fing 0.0390 grasp 0 tilt 126.7
+322 milk xyz +0.162 +0.115 0.877  eef xyz +0.185 +0.112 1.002 a7 -0.46 fing 0.0322 grasp 0 tilt 126.7
+347 milk xyz +0.162 +0.115 0.876  eef xyz +0.165 +0.152 1.014 a7 -1.00 fing 0.0398 grasp 0 tilt 126.7
+372 milk xyz +0.162 +0.115 0.876  eef xyz +0.203 +0.097 1.005 a7 +0.91 fing 0.0392 grasp 0 tilt 126.7
+397 milk xyz +0.162 +0.115 0.876  eef xyz +0.179 +0.148 1.035 a7 -0.05 fing 0.0357 grasp 0 tilt 126.7
+422 milk xyz +0.162 +0.114 0.876  eef xyz +0.196 +0.105 1.011 a7 -0.60 fing 0.0400 grasp 0 tilt 126.7
+447 milk xyz +0.162 +0.114 0.876  eef xyz +0.178 +0.152 1.052 a7 -0.44 fing 0.0370 grasp 0 tilt 126.7
+472 milk xyz +0.162 +0.114 0.876  eef xyz +0.204 +0.116 1.033 a7 -0.92 fing 0.0367 grasp 0 tilt 126.7
+497 milk xyz +0.162 +0.114 0.876  eef xyz +0.196 +0.093 1.020 a7 -0.13 fing 0.0191 grasp 0 tilt 126.7
+
+```

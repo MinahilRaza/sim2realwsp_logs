@@ -1,0 +1,24 @@
+OUTPUT of code run 50 of at most 150:
+```
+def jac_virtual(OB, s=0.87, K=2.0, mode='V2'):
+    Jq, Jv, Ja, pre = jac_robot0(W, OB)   # orig, saturated rows zeroed
+    v = np.array(OB)[:, 40:47]
+    if mode == 'V2':
+        z = s*np.clip(pre,-1,1) - K*v
+        Jq2, Jv2, Ja2 = s*Jq, s*Jv - K*np.eye(7)[None], s*Ja
+    else:  # V1: clip(s*pre - Kv), needs unsaturated-at-edit derivative of pre
+        Jq_u, Jv_u, Ja_u = jac_raw(W, OB)
+        z = s*pre - K*v
+        Jq2, Jv2, Ja2 = s*Jq_u, s*Jv_u - K*np.eye(7)[None], s*Ja_u
+    out = np.abs(z) > 1
+    for Jx in (Jq2, Jv2, Ja2): Jx[out] = 0.0
+    return Jq2, Jv2, Ja2
+
+def jac_virtual_V1(OB, s, K):
+    Jq_u, Jv_u, Ja_u = jac_raw(W, OB); pre = preclip(W, np.array(OB))[:, 0:7]; v = np.array(OB)[:, 40:47]
+    z = s*pre - K*v; Jq2, Jv2, Ja2 = s*Jq_u, s*Jv_u - K*np.eye(7)[None], s*Ja_u
+    for Jx in (Jq2, Jv2, Ja2): Jx[np.abs(z) > 1] = 0.0
+    return Jq2, Jv2, Ja2
+
+
+```

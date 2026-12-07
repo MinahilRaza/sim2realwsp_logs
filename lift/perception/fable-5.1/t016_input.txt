@@ -1,0 +1,13 @@
+OUTPUT of code run 15 of at most 150:
+```
+                 cand  rms dA vs debiased ref (target obs)  rms dA7 (target)  rms dA on clean train obs  rms dA clean reach+grasp  mean|dA7| clean
+0       A_full_debias                               0.0000            0.0000                     0.0592                    0.0563           0.0527
+1         B_cube_only                               0.0153            0.0144                     0.0474                    0.0452           0.0441
+2          B_g2c_only                               0.0464            0.0606                     0.0155                    0.0139           0.0098
+3      C_debias+0.5cm                               0.0292            0.0355                     0.0885                    0.0850           0.0771
+4  D_debias+g2c_y*0.5                               0.0931            0.0521                     0.0918                    0.1380           0.0530
+original: rms dA vs debiased ref (target obs): 0.0584
+A_full_debias noise-induced rms dA per action: [0.078 0.063 0.239 0.037 0.073 0.045 0.065 0.066]
+D_debias+g2c_y*0.5 noise-induced rms dA per action: [0.049 0.04  0.138 0.032 0.04  0.036 0.051 0.047]
+
+```

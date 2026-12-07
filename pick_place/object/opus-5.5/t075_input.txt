@@ -1,0 +1,34 @@
+OUTPUT of code run 74 of at most 150:
+```
+TRAIN gate vs finger opening (all frames from onset-4 to onset+9):
+   fq [0.038,0.041) n  163 gate mean -1.00 p10 -1.00 p90 -1.00 | grasped frac 0.00
+   fq [0.035,0.038) n  308 gate mean -0.97 p10 -1.00 p90 -0.95 | grasped frac 0.00
+   fq [0.030,0.035) n  466 gate mean -0.92 p10 -1.00 p90 -0.83 | grasped frac 0.01
+   fq [0.026,0.030) n  195 gate mean -0.62 p10 -1.00 p90 +0.43 | grasped frac 0.14
+   fq [0.023,0.026) n  116 gate mean -0.45 p10 -1.00 p90 +0.50 | grasped frac 0.34
+   fq [0.020,0.023) n   66 gate mean -0.16 p10 -1.00 p90 +0.98 | grasped frac 0.50
+   fq [0.000,0.020) n   86 gate mean -0.06 p10 -1.00 p90 +0.99 | grasped frac 0.58
+   step onset-4: fq 0.0379 gate -0.99
+   step onset-2: fq 0.0371 gate -0.99
+   step onset+0: fq 0.0339 gate -0.97
+   step onset+2: fq 0.0312 gate -0.91
+   step onset+4: fq 0.0288 gate -0.83
+   step onset+6: fq 0.0276 gate -0.62
+   step onset+8: fq 0.0271 gate -0.32
+TARGET gate vs finger opening (all frames from onset-4 to onset+9):
+   fq [0.038,0.041) n   51 gate mean -1.00 p10 -1.00 p90 -1.00 | grasped frac 0.00
+   fq [0.035,0.038) n   57 gate mean -0.99 p10 -1.00 p90 -0.98 | grasped frac 0.00
+   fq [0.030,0.035) n   87 gate mean -0.99 p10 -1.00 p90 -0.97 | grasped frac 0.00
+   fq [0.026,0.030) n   44 gate mean -0.99 p10 -1.00 p90 -0.96 | grasped frac 0.00
+   fq [0.023,0.026) n   13 gate mean -0.98 p10 -1.00 p90 -0.98 | grasped frac 0.00
+   fq [0.020,0.023) n   13 gate mean -0.96 p10 -1.00 p90 -0.89 | grasped frac 0.00
+   fq [0.000,0.020) n   15 gate mean -0.70 p10 -0.99 p90 +0.03 | grasped frac 0.07
+   step onset-4: fq 0.0385 gate -1.00
+   step onset-2: fq 0.0379 gate -1.00
+   step onset+0: fq 0.0340 gate -1.00
+   step onset+2: fq 0.0303 gate -0.99
+   step onset+4: fq 0.0277 gate -0.99
+   step onset+6: fq 0.0281 gate -0.95
+   step onset+8: fq 0.0295 gate -0.91
+
+```

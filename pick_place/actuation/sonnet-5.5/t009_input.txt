@@ -1,0 +1,39 @@
+OUTPUT of code run 7 of at most 150:
+```
+policy_act reproduces recorded actions: train 2.9795257372455808e-08  target 2.9798177036965967e-08
+first close step train(all 100) median 48.0  target [100, 123, 16, 4, 137, 8, 66, 14, 5, 71, 1, 102, 14, 48, 90, 55, 19, 124, 15, 8]
+cols: |m2e| , m2e_z(grip frame), eef_z, mean|jvel|, mean|jacc|, grip width
+ train mean [0.121 0.093 0.98  0.104 0.402 0.075]  std [0.067 0.033 0.024 0.018 0.225 0.005]
+ target mean [0.175 0.119 0.992 0.08  0.128 0.07 ]  std [0.081 0.033 0.022 0.022 0.082 0.01 ]
+train group -> mean|d a[0:7]|, mean|d a7|
+  milk_to_eef_pos  0.161 0.162
+  milk_to_eef_quat 0.058 0.121
+  milk_pos         0.093 0.110
+  milk_quat        0.065 0.058
+  joint_pos        0.076 0.086
+  joint_pos_cos    0.046 0.055
+  joint_pos_sin    0.087 0.083
+  joint_vel        0.366 0.719
+  joint_acc        0.177 0.275
+  eef_pos          0.061 0.062
+  eef_quat         0.044 0.044
+  eef_quat_site    0.068 0.071
+  gripper_qpos     0.082 0.155
+  gripper_qvel     0.083 0.053
+target group -> mean|d a[0:7]|, mean|d a7|
+  milk_to_eef_pos  0.183 0.259
+  milk_to_eef_quat 0.059 0.208
+  milk_pos         0.122 0.193
+  milk_quat        0.078 0.085
+  joint_pos        0.103 0.133
+  joint_pos_cos    0.055 0.090
+  joint_pos_sin    0.112 0.129
+  joint_vel        0.374 0.849
+  joint_acc        0.080 0.136
+  eef_pos          0.087 0.104
+  eef_quat         0.055 0.081
+  eef_quat_site    0.056 0.086
+  gripper_qpos     0.119 0.327
+  gripper_qvel     0.124 0.130
+
+```

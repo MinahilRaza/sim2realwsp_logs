@@ -1,0 +1,22 @@
+OUTPUT of code run 13 of at most 150:
+```
+t=  0  g2c x mean +0.1040 sd 0.0227 | g2c y mean +0.0012 sd 0.0224 |y|mean 0.0189
+t= 20  g2c x mean +0.1123 sd 0.0143 | g2c y mean +0.0108 sd 0.0079 |y|mean 0.0113
+t= 40  g2c x mean +0.0679 sd 0.0137 | g2c y mean +0.0109 sd 0.0080 |y|mean 0.0114
+t= 60  g2c x mean +0.0338 sd 0.0135 | g2c y mean +0.0077 sd 0.0076 |y|mean 0.0089
+t= 70  g2c x mean +0.0197 sd 0.0133 | g2c y mean +0.0066 sd 0.0071 |y|mean 0.0079
+t= 80  g2c x mean +0.0081 sd 0.0128 | g2c y mean +0.0056 sd 0.0064 |y|mean 0.0069
+t= 85  g2c x mean +0.0029 sd 0.0125 | g2c y mean +0.0044 sd 0.0060 |y|mean 0.0060
+signed finger-axis offset at onset: mean -0.0050 sd 0.0057
+corr(initial g2c y, onset signed offset): 0.79
+scale 1.0 train hover   vz=0.00009 vxy=(+0.00008,-0.00000) a7=+0.550 mean|da|=0.000
+scale 1.0 target hover  vz=0.00043 vxy=(+0.00039,-0.00002) a7=+0.481 mean|da|=0.000
+scale 1.0 onset         vz=-0.00159 vxy=(+0.00041,+0.00027) a7=+0.442 mean|da|=0.000
+scale 1.5 train hover   vz=0.00007 vxy=(+0.00006,+0.00000) a7=+0.551 mean|da|=0.013
+scale 1.5 target hover  vz=0.00038 vxy=(+0.00035,+0.00002) a7=+0.490 mean|da|=0.024
+scale 1.5 onset         vz=-0.00159 vxy=(+0.00041,+0.00035) a7=+0.478 mean|da|=0.056
+scale 2.0 train hover   vz=0.00006 vxy=(+0.00004,+0.00000) a7=+0.552 mean|da|=0.027
+scale 2.0 target hover  vz=0.00033 vxy=(+0.00032,+0.00006) a7=+0.499 mean|da|=0.047
+scale 2.0 onset         vz=-0.00158 vxy=(+0.00041,+0.00040) a7=+0.507 mean|da|=0.102
+
+```

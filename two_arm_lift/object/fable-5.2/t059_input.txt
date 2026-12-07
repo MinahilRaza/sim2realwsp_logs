@@ -1,0 +1,30 @@
+OUTPUT of code run 58 of at most 150:
+```
+robot0: median early (t3-12) shoulder pre-clip under B: train 3.26, target 2.81 -> gamma 3.03 (old 3.26)
+robot1: median early (t3-12) shoulder pre-clip under B: train 2.26, target 1.67 -> gamma 1.97 (old 2.26)
+  A(d_B)+B x0.85             TARGET clean r0 0.72 r1 0.75 both 0.50 | t_touch med 28/23 p90 53/43 | not down 0.00/0.00 | rise mm 18/10
+  A(d_B)+B x0.85             TRAIN  clean r0 0.79 r1 0.84 both 0.69 | t_touch med 35/30 p90 44/46 | not down 0.00/0.00 | rise mm 9/3
+  A(d_B)+B x1.0              TARGET clean r0 0.84 r1 0.74 both 0.59 | t_touch med 37/27 p90 66/45 | not down 0.00/0.00 | rise mm 32/16
+  A(d_B)+B x1.0              TRAIN  clean r0 0.75 r1 0.90 both 0.66 | t_touch med 44/34 p90 57/50 | not down 0.00/0.00 | rise mm 24/12
+  A(d_B)+B x1.15             TARGET clean r0 0.77 r1 0.76 both 0.57 | t_touch med 50/32 p90 84/51 | not down 0.02/0.00 | rise mm 44/23
+  A(d_B)+B x1.15             TRAIN  clean r0 0.63 r1 0.96 both 0.60 | t_touch med 60/40 p90 78/56 | not down 0.01/0.00 | rise mm 41/22
+--- TARGET recorded hold states: n=600 states; pot bottom above table (cm) median 11.6
+   system raised -1.4 cm: | orig: intended dz mm/step r0 +20.93 r1 +4.96, grip>0 share 1.00/0.96 | B: intended dz mm/step r0 +21.37 r1 +10.77, grip>0 share 1.00/1.00 | A(d_B)+B: intended dz mm/step r0 +21.62 r1 +10.77, grip>0 share 1.00/1.00 
+   system raised +0.0 cm: | orig: intended dz mm/step r0 +18.28 r1 +0.71, grip>0 share 1.00/1.00 | B: intended dz mm/step r0 +25.59 r1 +7.89, grip>0 share 1.00/1.00 | A(d_B)+B: intended dz mm/step r0 +24.34 r1 +8.16, grip>0 share 1.00/1.00 
+   system raised +1.4 cm: | orig: intended dz mm/step r0 +17.82 r1 -5.08, grip>0 share 1.00/1.00 | B: intended dz mm/step r0 +26.67 r1 +4.01, grip>0 share 1.00/1.00 | A(d_B)+B: intended dz mm/step r0 +22.83 r1 +3.49, grip>0 share 1.00/1.00 
+   system raised +2.8 cm: | orig: intended dz mm/step r0 +18.82 r1 -9.75, grip>0 share 1.00/1.00 | B: intended dz mm/step r0 +25.41 r1 -0.30, grip>0 share 1.00/1.00 | A(d_B)+B: intended dz mm/step r0 +20.92 r1 -2.36, grip>0 share 1.00/1.00 
+   system raised +4.2 cm: | orig: intended dz mm/step r0 +20.33 r1 -13.25, grip>0 share 1.00/1.00 | B: intended dz mm/step r0 +25.28 r1 -4.21, grip>0 share 1.00/1.00 | A(d_B)+B: intended dz mm/step r0 +20.17 r1 -6.95, grip>0 share 1.00/1.00 
+--- TRAIN recorded hold states: n=600 states; pot bottom above table (cm) median 14.0
+   system raised -1.4 cm: | orig: intended dz mm/step r0 +22.02 r1 +10.97, grip>0 share 1.00/0.92 | B: intended dz mm/step r0 +21.45 r1 +9.19, grip>0 share 1.00/0.92 | A(d_B)+B: intended dz mm/step r0 +22.25 r1 +9.53, grip>0 share 1.00/0.92 
+   system raised +0.0 cm: | orig: intended dz mm/step r0 +17.07 r1 +7.29, grip>0 share 1.00/0.95 | B: intended dz mm/step r0 +16.28 r1 +6.06, grip>0 share 1.00/0.94 | A(d_B)+B: intended dz mm/step r0 +16.44 r1 +7.81, grip>0 share 1.00/0.94 
+   system raised +1.4 cm: | orig: intended dz mm/step r0 +15.90 r1 +4.12, grip>0 share 1.00/0.96 | B: intended dz mm/step r0 +15.39 r1 +3.03, grip>0 share 0.99/0.94 | A(d_B)+B: intended dz mm/step r0 +13.71 r1 +4.68, grip>0 share 0.99/0.94 
+   system raised +2.8 cm: | orig: intended dz mm/step r0 +15.24 r1 -3.04, grip>0 share 0.99/0.96 | B: intended dz mm/step r0 +14.78 r1 -3.70, grip>0 share 0.98/0.96 | A(d_B)+B: intended dz mm/step r0 +14.28 r1 -1.88, grip>0 share 0.98/0.96 
+   system raised +4.2 cm: | orig: intended dz mm/step r0 +16.50 r1 -9.35, grip>0 share 0.97/0.96 | B: intended dz mm/step r0 +16.07 r1 -9.80, grip>0 share 0.96/0.95 | A(d_B)+B: intended dz mm/step r0 +15.17 r1 -8.33, grip>0 share 0.96/0.95 
+  train  grasp: shoulder pre-clip change r0 [-0.65 -0.34  0.01  0.32  0.64] | r1 [-0.42 -0.22  0.01  0.21  0.41]
+  train  lift : shoulder pre-clip change r0 [-0.67 -0.27  0.01  0.31  0.54] | r1 [-0.44 -0.17  0.    0.2   0.35]
+  train  hold : shoulder pre-clip change r0 [-0.41 -0.2   0.01  0.21  0.38] | r1 [-0.27 -0.13  0.01  0.13  0.24]
+  target grasp: shoulder pre-clip change r0 [-0.57 -0.24  0.04  0.23  0.47] | r1 [-0.37 -0.15  0.03  0.15  0.3 ]
+  target lift : shoulder pre-clip change r0 [-0.5  -0.24 -0.02  0.2   0.55] | r1 [-0.32 -0.16 -0.01  0.13  0.36]
+  target hold : shoulder pre-clip change r0 [-0.43 -0.17 -0.01  0.19  0.41] | r1 [-0.28 -0.11 -0.01  0.13  0.26]
+
+```

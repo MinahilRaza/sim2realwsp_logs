@@ -1,0 +1,86 @@
+OUTPUT of code run 82 of at most 150:
+```
+G_FINAL dict keys: [0, 1]
+    0 3.0348098470707705
+    1 1.4116591543802255
+g_final dict keys: [0, 1]
+    0 2.640265860452337
+    1 1.2200080160787738
+gam dict keys: [0, 1]
+    0 np.float64(2.8003736838881377)
+    1 np.float64(1.804618640523716)
+gamB dict keys: [0, 1]
+    0 np.float64(3.0348098470707705)
+    1 np.float64(1.9675973100787603)
+gam0 dict keys: [0, 1]
+    0 np.float64(3.2603736838881376)
+    1 np.float64(2.264618640523716)
+gam_t dict keys: [0, 1]
+    0 np.float64(3.2603736838881376)
+    1 np.float64(2.264618640523716)
+g_tcal dict keys: [0, 1]
+    0 2.908222363042031
+    1 1.7294343563114964
+KAPPA float 0.45999999999999996
+notes_add str '\n## Runs 41-64 (after restart)\n- Approach geometry (run 53): train path rel. to own handle is a straight diagonal (radial -70,+81 mm height) -> touchdown (-18,+20) at t=25. Target start (-84,+53): same motion hits\n  bar-top height at t=15 while 50 mm inside -> stall (recorded failures sit at (-51,+20)). Delay edit makes gripper rise to ~+79 (= training start height) then follow the diagonal.\n- Hover test (run 52): with shoulder forced 0 alignment does NOT converge (clear share 0.2-0.5) -> alignment coupled to shoulder travel; delay must be timed (level 0), not maximal.\n- OLD A (d_c2/d_n on original h1) had a BAD interaction with B: phase projection shifted -0.11..-0.19 in target grasp/lift/hold -> +0.4..0.6 push-down bias on r0 shoulder,\n  r0 lifting effort halved (run 54/55). DISCARDED.\n- NEW A (run 56/58): direction d_B built on h1 of W_B: hi = mean(train early t3-12, target early t3-12), lo = train close t33-41, Gram-Schmidt against\n  post/lift/hold time classes (train), grasp/lift/hold phase classes (train+target, under B), and hold-height displacement (+-2.8 cm, train+target). mref_B = close mean.\n  gammas = mean of train/target median early shoulder pre-clip under B: r0 3.03, r1 1.97. Projection: early 1.04/0.97, grasp/lift/hold median 0.00 (5-95% +-0.13..0.2), height-flat.\n  Predictor (freeze at touchdown, 300 steps), clean r0/r1: TARGET orig 0.24/0.46, B 0.23/0.43, A+B x0.85 0.72/0.75, x1.0 0.84/0.74, x1.15 0.77/0.76 (deadlock <=2%);\n  TRAIN orig 0.71/0.89
+cand array (100, 500, 4) 
+best tuple (np.float64(0.0002653552654670666), 0.2, {0: (array([0.7005, 0.0134, 0.2862, 0.0002]), array([-6.404 ,  0.0437,  6.1294,  0.0046]), np.float64(8.977694570788165e-05), np.float64(0.0025764549454647206)), 1: (array([0.7399, 0.0196, 0.238 , 0.0006]), array([-5.5824,  0.1757,  5.1194,  0.0119]), np.float64(0.00017557831975918497), np.float64(0.003833076957898007))})
+RES_S dict keys: [('orig', 0.75), ('virt', 0.75), ('orig', 0.5), ('virt', 0.5), ('orig', 0.35), ('virt', 0.35)]
+    ('orig', 0.75) dict {0: 'dict', 1: 'dict'}
+    ('virt', 0.75) dict {0: 'dict', 1: 'dict'}
+    ('orig', 0.5) dict {0: 'dict', 1: 'dict'}
+    ('virt', 0.5) dict {0: 'dict', 1: 'dict'}
+    ('orig', 0.35) dict {0: 'dict', 1: 'dict'}
+    ('virt', 0.35) dict {0: 'dict', 1: 'dict'}
+RES2 dict keys: [0.85, 1.0, 1.15]
+    0.85 dict {'TARGET': 'dict', 'TRAIN': 'dict'}
+    1.0 dict {'TARGET': 'dict', 'TRAIN': 'dict'}
+    1.15 dict {'TARGET': 'dict', 'TRAIN': 'dict'}
+RES dict keys: ['orig', 'B', 'AB0.85', 'AB1.0', 'AB1.15', 'AB1.3', 'A1.0']
+    orig dict {'TARGET': 'dict', 'TRAIN': 'dict'}
+    B dict {'TARGET': 'dict', 'TRAIN': 'dict'}
+    AB0.85 dict {'TARGET': 'dict', 'TRAIN': 'dict'}
+    AB1.0 dict {'TARGET': 'dict', 'TRAIN': 'dict'}
+    AB1.15 dict {'TARGET': 'dict', 'TRAIN': 'dict'}
+    AB1.3 dict {'TARGET': 'dict', 'TRAIN': 'dict'}
+    A1.0 dict {'TARGET': 'dict', 'TRAIN': 'dict'}
+CAL dict keys: [('TRAIN recorded', 0, -1), ('TRAIN recorded', 0, -0.015), ('TRAIN recorded', 0, -0.008), ('TRAIN recorded', 0, -0.003), ('TRAIN recorded', 0, 0.004), ('TRAIN recorded', 0, 0.01), ('TRAIN recorded', 1, -1), ('TRAIN recorded', 1, -0.015), ('TRAIN recorded', 1, -0.008), ('TRAIN recorded', 1, -0.003), ('TRAIN recorded', 1, 0.004), ('TRAIN recorded', 1, 0.01), ('TARGET recorded', 0, -1), ('TARGET recorded', 0, -0.015), ('TARGET recorded', 0, -0.008), ('TARGET recorded', 0, -0.003), ('TARGET recorded', 0, 0.004), ('TARGET recorded', 0, 0.01), ('TARGET recorded', 1, -1), ('TARGET recorded', 1, -0.015), ('TARGET recorded', 1, -0.008), ('TARGET recorded', 1, -0.003), ('TARGET recorded', 1, 0.004), ('TARGET recorded', 1, 0.01)]
+    ('TRAIN recorded', 0, -1) (np.int64(0), np.int64(0))
+    ('TRAIN recorded', 0, -0.015) (np.int64(9), np.int64(8))
+    ('TRAIN recorded', 0, -0.008) (np.int64(11), np.int64(9))
+    ('TRAIN recorded', 0, -0.003) (np.int64(10), np.int64(8))
+    ('TRAIN recorded', 0, 0.004) (np.int64(9), np.int64(9))
+    ('TRAIN recorded', 0, 0.01) (np.int64(61), np.int64(61))
+    ('TRAIN recorded', 1, -1) (np.int64(0), np.int64(0))
+    ('TRAIN recorded', 1, -0.015) (np.int64(0), np.int64(0))
+    ('TRAIN recorded', 1, -0.008) (np.int64(1), np.int64(0))
+    ('TRAIN recorded', 1, -0.003) (np.int64(7), np.int64(4))
+    ('TRAIN recorded', 1, 0.004) (np.int64(21), np.int64(21))
+    ('TRAIN recorded', 1, 0.01) (np.int64(71), np.int64(70))
+    ('TARGET recorded', 0, -1) (np.int64(1), np.int64(0))
+    ('TARGET recorded', 0, -0.015) (np.int64(6), np.int64(2))
+    ('TARGET recorded', 0, -0.008) (np.int64(4), np.int64(0))
+    ('TARGET recorded', 0, -0.003) (np.int64(5), np.int64(2))
+    ('TARGET recorded', 0, 0.004) (np.int64(1), np.int64(1))
+    ('TARGET recorded', 0, 0.01) (np.int64(3), np.int64(3))
+    ('TARGET recorded', 1, -1) (np.int64(0), np.int64(0))
+    ('TARGET recorded', 1, -0.015) (np.int64(0), np.int64(0))
+    ('TARGET recorded', 1, -0.008) (np.int64(3), np.int64(1))
+    ('TARGET recorded', 1, -0.003) (np.int64(7), np.int64(2))
+    ('TARGET recorded', 1, 0.004) (np.int64(3), np.int64(3))
+    ('TARGET recorded', 1, 0.01) (np.int64(7), np.int64(7))
+ALT dict keys: [0.5, 0.3]
+    0.5 dict {'W0': 'ndarray', 'b0': 'ndarray', 'W1': 'ndarray', 'b1': 'ndarray', 'W2': 'ndarray', 'b2': 'ndarray'}
+    0.3 dict {'W0': 'ndarray', 'b0': 'ndarray', 'W1': 'ndarray', 'b1': 'ndarray', 'W2': 'ndarray', 'b2': 'ndarray'}
+W_final1: max diff to edited 0.08945, to best_1 0.00000, b2[1],b2[9] = -0.3603, -0.2388
+W_final2: max diff to edited 0.00000, to best_1 0.08945, b2[1],b2[9] = -0.3603, -0.1494
+W_fin: max diff to edited 0.00000, to best_1 0.08945, b2[1],b2[9] = -0.3603, -0.1494
+W_AB: max diff to edited 0.11803, to best_1 0.03139, b2[1],b2[9] = -0.3690, -0.2674
+W_AB2: max diff to edited 0.08945, to best_1 0.00000, b2[1],b2[9] = -0.3603, -0.2388
+W_B: max diff to edited 0.48830, to best_1 0.48830, b2[1],b2[9] = 0.1280, 0.0778
+W_Bg: max diff to edited 2.35374, to best_1 2.35374, b2[1],b2[9] = 0.1280, 0.0778
+W_Bv: max diff to edited 4.47327, to best_1 4.47327, b2[1],b2[9] = 0.1280, 0.0778
+W_Bz: max diff to edited 6.12463, to best_1 6.12463, b2[1],b2[9] = 0.1280, 0.0778
+orig b2[1], b2[9]: [0.128  0.0778] | edited: [-0.3603 -0.1494] | best_1: [-0.3603 -0.2388]
+
+```

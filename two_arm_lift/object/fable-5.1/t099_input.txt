@@ -1,0 +1,11 @@
+OUTPUT of code run 98 of at most 150:
+```
+W0 differing entries 238; b0 differing entries 2; W1 differing entries 510; b1 differing entries 256; W2 differing entries 0; b2 differing entries 0; 
+target gate-on steps cand2 vs cand3 (arm0 | arm1): 3264 2371 | 2685 2211
+train  gate-on steps cand2 vs cand3 (arm0 | arm1): 1838 1725 | 1121 920
+tg0 n differ 893 new-on-only 0 gq range at diffs [0.0003 0.031 ] episodes [0, 1, 4, 8, 9, 16, 18] steps [0, 1, 2, 36, 37, 38, 39, 40, 41, 42, 43, 44]
+tg1 n differ 474 new-on-only 0 gq range at diffs [0.0015 0.0299] episodes [0, 4, 11, 18] steps [0, 13, 14, 15, 19, 26, 27, 28, 83, 84, 85, 86]
+tr0 n differ 113 new-on-only 0 gq range at diffs [0.0006 0.0305] episodes [4, 5, 11, 14, 22, 42, 47, 57, 68, 89, 97, 98] steps [26, 32, 34, 38, 39, 40, 42, 43, 45, 46, 47, 48]
+tr1 n differ 201 new-on-only 0 gq range at diffs [0.001  0.0297] episodes [11, 20, 28, 36, 42, 78, 87] steps [34, 35, 36, 37, 38, 39, 40, 41, 42, 44, 45, 46]
+
+```

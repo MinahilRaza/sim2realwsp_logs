@@ -1,0 +1,41 @@
+OUTPUT of code run 26 of at most 150:
+```
+TARGET 19 (early open) t_open 26 dist 0.094
+    22 q0 0.0062 q1 -0.0063 a7 -0.13 dist 0.109 hx,hy,hz [-0.016 -0.107  0.013] handle -0.012 eefz 1.063
+    26 q0 0.0058 q1 -0.0059 a7 +0.27 dist 0.094 hx,hy,hz [-0.011 -0.094  0.005] handle -0.010 eefz 1.072
+    30 q0 0.0027 q1 -0.0028 a7 +0.16 dist 0.074 hx,hy,hz [-0.001 -0.074 -0.002] handle -0.010 eefz 1.078
+    34 q0 0.0022 q1 -0.0022 a7 -0.16 dist 0.059 hx,hy,hz [ 0.01  -0.058 -0.001] handle -0.010 eefz 1.077
+    38 q0 0.0073 q1 -0.0073 a7 +0.18 dist 0.048 hx,hy,hz [ 0.02  -0.044  0.004] handle -0.011 eefz 1.073
+    42 q0 0.0134 q1 -0.0134 a7 +0.00 dist 0.040 hx,hy,hz [ 0.027 -0.029  0.008] handle -0.011 eefz 1.068
+    46 q0 0.0190 q1 -0.0189 a7 -1.00 dist 0.030 hx,hy,hz [ 0.024 -0.015  0.009] handle -0.011 eefz 1.067
+    50 q0 0.0238 q1 -0.0275 a7 +0.26 dist 0.027 hx,hy,hz [ 0.021 -0.015  0.01 ] handle +0.010 eefz 1.064
+    54 q0 0.0311 q1 -0.0328 a7 -0.40 dist 0.023 hx,hy,hz [ 0.016 -0.013  0.011] handle +0.029 eefz 1.061
+    58 q0 0.0372 q1 -0.0376 a7 +0.24 dist 0.017 hx,hy,hz [ 0.007 -0.013  0.009] handle +0.056 eefz 1.059
+    62 q0 0.0382 q1 -0.0361 a7 -0.02 dist 0.016 hx,hy,hz [-0.006 -0.013  0.008] handle +0.068 eefz 1.059
+TARGET 17 t_open 51 dist 0.064
+    47 q0 0.0016 q1 -0.0016 a7 -0.54 dist 0.074 hx,hy,hz [ 0.018 -0.072 -0.004] handle -0.077 eefz 1.089
+    51 q0 0.0052 q1 -0.0051 a7 -0.43 dist 0.064 hx,hy,hz [ 0.031 -0.056 -0.   ] handle -0.077 eefz 1.085
+    55 q0 0.0121 q1 -0.0121 a7 -0.73 dist 0.054 hx,hy,hz [ 0.037 -0.039  0.002] handle -0.077 eefz 1.082
+    59 q0 0.0220 q1 -0.0217 a7 -0.07 dist 0.043 hx,hy,hz [ 0.035 -0.024  0.002] handle -0.076 eefz 1.082
+    63 q0 0.0319 q1 -0.0314 a7 -0.53 dist 0.035 hx,hy,hz [ 0.029 -0.021  0.003] handle -0.076 eefz 1.082
+    67 q0 0.0375 q1 -0.0371 a7 -0.02 dist 0.029 hx,hy,hz [ 0.021 -0.019  0.005] handle -0.076 eefz 1.080
+    71 q0 0.0389 q1 -0.0388 a7 -0.22 dist 0.020 hx,hy,hz [ 0.007 -0.019  0.004] handle -0.076 eefz 1.080
+    75 q0 0.0397 q1 -0.0384 a7 +0.28 dist 0.018 hx,hy,hz [-0.005 -0.016  0.004] handle -0.070 eefz 1.080
+    79 q0 0.0383 q1 -0.0361 a7 -0.45 dist 0.021 hx,hy,hz [-0.015 -0.013  0.004] handle -0.054 eefz 1.078
+    83 q0 0.0378 q1 -0.0341 a7 +0.78 dist 0.026 hx,hy,hz [-0.022 -0.012  0.005] handle -0.023 eefz 1.073
+    87 q0 0.0371 q1 -0.0308 a7 +0.69 dist 0.026 hx,hy,hz [-0.022 -0.011  0.006] handle +0.037 eefz 1.064
+train eps with dist-at-open>0.07: [17 20 35 59 90] success [ True  True  True  True  True]
+TRAIN 17 (early open) t_open 34 dist 0.111
+    30 q0 0.0022 q1 -0.0022 a7 -0.74 dist 0.116 hx,hy,hz [-0.019 -0.113  0.016] handle -0.143 eefz 1.077
+    34 q0 0.0052 q1 -0.0052 a7 +0.49 dist 0.111 hx,hy,hz [-0.015 -0.109  0.009] handle -0.138 eefz 1.084
+    38 q0 0.0026 q1 -0.0027 a7 -0.18 dist 0.092 hx,hy,hz [-0.005 -0.092 -0.002] handle -0.088 eefz 1.088
+    42 q0 0.0019 q1 -0.0019 a7 -0.36 dist 0.075 hx,hy,hz [ 0.01  -0.074 -0.003] handle -0.082 eefz 1.088
+    46 q0 0.0039 q1 -0.0039 a7 +0.20 dist 0.063 hx,hy,hz [ 0.024 -0.059  0.001] handle -0.081 eefz 1.084
+    50 q0 0.0103 q1 -0.0103 a7 +0.06 dist 0.055 hx,hy,hz [ 0.034 -0.043  0.005] handle -0.081 eefz 1.080
+    54 q0 0.0181 q1 -0.0180 a7 -0.00 dist 0.045 hx,hy,hz [ 0.036 -0.026  0.006] handle -0.080 eefz 1.079
+    58 q0 0.0269 q1 -0.0267 a7 -0.36 dist 0.038 hx,hy,hz [ 0.031 -0.021  0.007] handle -0.079 eefz 1.078
+    62 q0 0.0363 q1 -0.0362 a7 -0.70 dist 0.034 hx,hy,hz [ 0.026 -0.02   0.01 ] handle -0.078 eefz 1.075
+    66 q0 0.0387 q1 -0.0386 a7 -0.25 dist 0.025 hx,hy,hz [ 0.013 -0.019  0.008] handle -0.068 eefz 1.075
+    70 q0 0.0394 q1 -0.0383 a7 -1.00 dist 0.019 hx,hy,hz [-0.    -0.018  0.006] handle -0.055 eefz 1.076
+
+```

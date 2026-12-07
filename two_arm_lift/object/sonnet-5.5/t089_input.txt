@@ -1,0 +1,40 @@
+OUTPUT of code run 88 of at most 150:
+```
+cue mean 0.013996248 h0[7] 0.7907798849353899 h1[150] 0.658850014288707
+r0 mean aB-aO [ 0.077 -0.074 -0.115 -0.047 -0.029 -0.16   0.019]
+r0 mean intended-aO [ 0.121 -0.419 -0.142 -0.056 -0.036 -0.367  0.051]
+r1 mean aB-aO [ 0.042 -0.126 -0.004  0.002  0.267 -0.38  -0.099]
+r1 mean intended-aO [ 0.043 -0.592  0.013  0.014  0.319 -0.435 -0.102]
+W2 col150 r0 [ 0.112 -0.327 -0.124 -0.044 -0.031 -0.287  0.05 ] b2 diff [ 0.075 -0.209 -0.076 -0.031 -0.022 -0.184  0.035]
+model_rollout src head:
+def model_rollout(W, D, ep, T=30, actions=None):
+    o0 = D['obs'][ep,0].copy()
+    q = [o0[19+50*r:26+50*r].copy() for r in (0,1)]
+    dq = [o0[40+50*r:47+50*r]/20 for r in (0,1)]
+    v_prev = [o0[40+50*r:47+50*r].copy() for r in (0,1)]
+    c = [0.0, 0.0]; quat_prev = {(r,k): o0[(57 if k=='quat' else 61)+50*r:(61 if k=='quat' else 65)+50*r].copy() for r in (0,1) for k in ('quat','site')}
+    obs = o0.copy(); traj=[]; acts=[]
+    for t in range(T):
+        traj.append(obs.copy())
+        a = policy_act(W, obs[None])[0] if actions is None else actions[t]
+        acts.append(a)
+        new = obs.copy()
+        for r in (0,1):
+            A,B = DYN[r]
+            dqn = A*dq[r] + B*0.05*a[8*r:8*r+7]
+            q[r] = q[r] + dqn; dq[r] = dqn
+            v = dqn*20; acc = 0.655*(v - v_prev[r])*20; v_prev[r] = v
+            b = 50*r
+            new[19+b:26+b]=q[r]; new[26+b:33+b]=np.cos(q[r]); new[33+b:40+b]=np.sin(q[r])
+            new[40+b:47+b]=v; new[47+b:54+b]=acc
+            p,Rw = fk_full(q[r][None],r); new[54+b:57+b]=p[0]
+            for k,off in (('quat',57),('site',61)):
+                qq = Rot.from_matrix(Rw[0]@Coff[(r,k)]).as_quat()
+                if np.dot(qq, quat_prev[(r,k)])<0: qq=-qq
+                quat_prev[(r,k)]=qq; new[off+b:off+4+b]=qq
+            cold = c[r]; c[r] = float(np.clip(c[r]+0.2*np.sign(a[8*r+7]),-1,1))
+            f = np.polyval(cc, c[r]); fold = new[65+b]
+            new[65+b]=f; new[66+b]=-f; new[67+b]=(f-fold)*20; new[68+b]=-(f-fold)*20
+     
+
+```

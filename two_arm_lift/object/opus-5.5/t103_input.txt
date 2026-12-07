@@ -1,0 +1,18 @@
+OUTPUT of code run 102 of at most 150:
+```
+new L0U [88, 35, 198, 101, 7, 129, 116, 223, 124, 224, 17, 78] appr eff [0.0181 0.0192 0.0201 0.0203 0.0202 0.0195 0.0209 0.0211 0.0165 0.0204 0.0212 0.0212] hold eff [0.0156 0.0168 0.0148 0.0169 0.018  0.0183 0.018  0.0154 0.0186 0.0186 0.0178 0.0187]
+old L0U [20, 198, 230, 88, 223, 221, 35, 101, 73, 177, 124, 17] appr eff [0.0213 0.0201 0.0233 0.0181 0.0211 0.0237 0.0192 0.0203 0.022  0.0219 0.0165 0.0212] hold eff [0.0117 0.0148 0.014  0.0156 0.0154 0.0155 0.0168 0.0169 0.017  0.0168 0.0186 0.0178]
+new L1U [150, 71] [0.0119 0.0142] [0.0115 0.0148] | old [150, 71] [0.0119 0.0142] [0.0115 0.0148]
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-102>", line 16, in <module>
+    WG3 = build_gate_band(WV, L0U2, L1U2, mu0, mu1)
+  File "<cell-98>", line 17, in build_gate_band
+    for u, (w_, b_) in zip(units, raws): W['W0'][u, :] = w_*s_; W['b0'][u] = w_ @ m_ + b_
+                                                         ~~^~~
+numpy._core._exceptions._UFuncNoLoopError: ufunc 'multiply' did not contain a loop with signature matching types (dtype('float64'), dtype('<U35')) -> None
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 60 of at most 150:
+```
+edited: ['W0', 'W1', 'b0', 'b1']
+W0 saved vs built max diff 0.0 | vs original max diff 8.182588531595378
+b0 saved vs built max diff 0.0 | vs original max diff 15.919246250157547
+W1 saved vs built max diff 0.0 | vs original max diff 1.8904163327626446
+b1 saved vs built max diff 0.0 | vs original max diff 1.8243286898040578
+W2 saved vs built max diff 0.0 | vs original max diff 0.0
+b2 saved vs built max diff 0.0 | vs original max diff 0.0
+['b0.npy', 'W0.npy', 'b1.npy', 'W1.npy']
+notes updated
+
+```

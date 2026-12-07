@@ -1,0 +1,49 @@
+OUTPUT of code run 26 of at most 150:
+```
+
+=== near approach (0.02<d<0.10,|q|<0.05) (n=1000)   [s* = along-lever attractor shift, want about -45 mm; res = command residual at -45 mm]
+  none       s*   -0.1 mm | res  34.7 mm/step | d_normal  -14.3 d_up  -21.9 | a7 mean diff +1.04 (abs 1.04)
+  A T1 w0    s*  -44.4 mm | res  19.6 mm/step | d_normal  -13.0 d_up   -8.0 | a7 mean diff +0.51 (abs 0.51)
+  B T1 w.5   s*  -44.4 mm | res  19.4 mm/step | d_normal  -13.0 d_up   -7.9 | a7 mean diff +0.51 (abs 0.51)
+  C T2 w0    s*  -48.9 mm | res  23.6 mm/step | d_normal  -17.3 d_up   -7.4 | a7 mean diff +0.28 (abs 0.29)
+  D T2 w.5   s*  -49.0 mm | res  23.4 mm/step | d_normal  -17.3 d_up   -7.3 | a7 mean diff +0.29 (abs 0.29)
+
+=== turn (0.1<q<1.4,h<0.05) (n=1000)   [s* = along-lever attractor shift, want about -45 mm; res = command residual at -45 mm]
+  none       s*   -0.1 mm | res  39.2 mm/step | d_normal   -8.7 d_up   -4.2 | a7 mean diff +0.75 (abs 0.75)
+  A T1 w0    s*  -33.1 mm | res  15.1 mm/step | d_normal   -6.7 d_up   -2.5 | a7 mean diff +0.45 (abs 0.49)
+  B T1 w.5   s*  -32.5 mm | res  15.5 mm/step | d_normal   -6.7 d_up   -2.6 | a7 mean diff +0.45 (abs 0.50)
+  C T2 w0    s*  -38.8 mm | res  17.1 mm/step | d_normal  -12.7 d_up   -4.4 | a7 mean diff +0.28 (abs 0.38)
+  D T2 w.5   s*  -38.2 mm | res  17.3 mm/step | d_normal  -12.6 d_up   -4.5 | a7 mean diff +0.30 (abs 0.39)
+
+=== pull (0.05<h<0.3) (n=1000)   [s* = along-lever attractor shift, want about -45 mm; res = command residual at -45 mm]
+  none       s*   -0.0 mm | res  21.5 mm/step | d_normal   10.1 d_up   11.9 | a7 mean diff -0.62 (abs 0.63)
+  A T1 w0    s*  -48.0 mm | res  15.4 mm/step | d_normal   11.0 d_up    4.5 | a7 mean diff -0.80 (abs 0.80)
+  B T1 w.5   s*  -47.9 mm | res  15.3 mm/step | d_normal   10.9 d_up    4.5 | a7 mean diff -0.80 (abs 0.80)
+  C T2 w0    s*  -62.6 mm | res  15.2 mm/step | d_normal   11.0 d_up    2.5 | a7 mean diff -0.81 (abs 0.81)
+  D T2 w.5   s*  -62.3 mm | res  15.1 mm/step | d_normal   10.9 d_up    2.5 | a7 mean diff -0.81 (abs 0.81)
+
+=== hold (h>0.3) (n=1000)   [s* = along-lever attractor shift, want about -45 mm; res = command residual at -45 mm]
+  none       s*    0.1 mm | res   8.2 mm/step | d_normal    3.4 d_up    3.9 | a7 mean diff -0.88 (abs 0.88)
+  A T1 w0    s*  -71.5 mm | res   9.4 mm/step | d_normal    4.1 d_up   -3.1 | a7 mean diff -0.99 (abs 0.99)
+  B T1 w.5   s*  -70.4 mm | res   9.2 mm/step | d_normal    4.3 d_up   -2.7 | a7 mean diff -0.95 (abs 0.95)
+  C T2 w0    s*    nan mm | res   9.9 mm/step | d_normal    3.9 d_up   -4.1 | a7 mean diff -0.94 (abs 0.94)
+  D T2 w.5   s*    nan mm | res  10.0 mm/step | d_normal    4.2 d_up   -4.0 | a7 mean diff -0.90 (abs 0.90)
+
+=== near approach by door-yaw tercile
+  yaw dev in [-0.130,-0.045) n=700
+      A T1 w0    s*  -34.8 mm | res  21.8 | d_normal  -14.7 d_up   -9.8 | a7 diff +0.41 (abs 0.41)
+      B T1 w.5   s*  -35.8 mm | res  21.2 | d_normal  -14.4 d_up   -9.2 | a7 diff +0.39 (abs 0.39)
+      C T2 w0    s*  -39.2 mm | res  25.3 | d_normal  -18.4 d_up   -8.9 | a7 diff +0.20 (abs 0.21)
+      D T2 w.5   s*  -40.1 mm | res  24.7 | d_normal  -18.1 d_up   -8.2 | a7 diff +0.18 (abs 0.20)
+  yaw dev in [-0.045,+0.045) n=700
+      A T1 w0    s*  -43.1 mm | res  18.9 | d_normal  -13.0 d_up   -8.9 | a7 diff +0.52 (abs 0.52)
+      B T1 w.5   s*  -43.1 mm | res  18.9 | d_normal  -13.0 d_up   -8.9 | a7 diff +0.51 (abs 0.51)
+      C T2 w0    s*  -47.5 mm | res  22.8 | d_normal  -16.8 d_up   -8.1 | a7 diff +0.29 (abs 0.29)
+      D T2 w.5   s*  -47.6 mm | res  22.7 | d_normal  -16.8 d_up   -8.1 | a7 diff +0.29 (abs 0.29)
+  yaw dev in [+0.045,+0.130) n=700
+      A T1 w0    s*  -56.7 mm | res  16.5 | d_normal   -9.2 d_up   -5.4 | a7 diff +0.62 (abs 0.62)
+      B T1 w.5   s*  -55.5 mm | res  16.7 | d_normal   -9.6 d_up   -6.1 | a7 diff +0.64 (abs 0.64)
+      C T2 w0    s*  -60.2 mm | res  20.6 | d_normal  -13.7 d_up   -5.3 | a7 diff +0.37 (abs 0.37)
+      D T2 w.5   s*  -59.1 mm | res  20.7 | d_normal  -14.0 d_up   -6.0 | a7 diff +0.39 (abs 0.39)
+
+```

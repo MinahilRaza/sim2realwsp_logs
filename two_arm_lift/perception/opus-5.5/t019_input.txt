@@ -1,0 +1,9 @@
+OUTPUT of code run 18 of at most 150:
+```
+4 pot_quat n clipped 254
+15 gripper0_to_handle0 n clipped 13
+28 robot0_joint_pos_cos n clipped 44
+100 robot1_joint_acc n clipped 12
+col 15 example raw values [-0.259 -0.272 -0.271 -0.269 -0.268] mean -0.004 sd 0.0248
+
+```

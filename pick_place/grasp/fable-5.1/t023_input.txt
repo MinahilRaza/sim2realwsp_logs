@@ -1,0 +1,10 @@
+OUTPUT of code run 22 of at most 150:
+```
+s=0.15: r_close=0.28 r_rel=0.23 r_mean=0.26 | grasp-before-move 0.96 | landing inside 1.00 | within 500 steps 0.55
+s=0.20: r_close=0.37 r_rel=0.30 r_mean=0.35 | grasp-before-move 0.92 | landing inside 1.00 | within 500 steps 0.87
+s=0.25: r_close=0.46 r_rel=0.38 r_mean=0.43 | grasp-before-move 0.91 | landing inside 1.00 | within 500 steps 0.99
+s=0.30: r_close=0.55 r_rel=0.45 r_mean=0.52 | grasp-before-move 0.88 | landing inside 1.00 | within 500 steps 0.99
+s=0.33: r_close=0.59 r_rel=0.50 r_mean=0.56 | grasp-before-move 0.82 | landing inside 1.00 | within 500 steps 0.99
+s=1.00: r_close=1.00 r_rel=1.00 r_mean=1.00 | grasp-before-move 0.28 | landing inside 0.41 | within 500 steps 1.00
+
+```

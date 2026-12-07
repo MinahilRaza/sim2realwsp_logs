@@ -1,0 +1,23 @@
+OUTPUT of code run 72 of at most 150:
+```
+          env           phase      n  median |wvel|  mean|da_arm|  max|da_arm|  a7 sign flips
+0   tg k=2.63       pre-grasp   5844         0.0060         0.308         5.32          0.024
+1   tg k=2.63  grasped (lift)    457         0.0013         0.090         2.68          0.000
+2   tg k=2.63           carry    150         0.0006         0.048         0.66          0.007
+3   tg k=2.63          placed   3549         0.0010         0.056         3.76          0.006
+4   tr k=2.63       pre-grasp  13037         0.0069         0.370         8.49          0.053
+5   tr k=2.63  grasped (lift)   4643         0.0011         0.093         7.30          0.003
+6   tr k=2.63           carry    462         0.0009         0.077         3.86          0.028
+7   tr k=2.63          placed  31858         0.0184         0.314         5.99          0.009
+8   tg k=3.05       pre-grasp   5844         0.0060         0.372         6.11          0.030
+9   tg k=3.05  grasped (lift)    457         0.0013         0.112         3.11          0.000
+10  tg k=3.05           carry    150         0.0006         0.059         0.85          0.013
+11  tg k=3.05          placed   3549         0.0010         0.068         4.62          0.008
+12  tr k=3.05       pre-grasp  13037         0.0069         0.438         9.65          0.064
+13  tr k=3.05  grasped (lift)   4643         0.0011         0.113         8.50          0.004
+14  tr k=3.05           carry    462         0.0009         0.096         3.98          0.035
+15  tr k=3.05          placed  31858         0.0184         0.383         6.67          0.010
+target successes, lift phase, k 2.63 mean intended eef move orig [-4.1 49.7 14.9] edit [-3.8 48.3 15.3] mean |diff| [1.4 1.8 1.3]
+target successes, lift phase, k 3.05 mean intended eef move orig [-4.1 49.7 14.9] edit [-3.7 47.9 15.4] mean |diff| [1.7 2.3 1.6]
+
+```

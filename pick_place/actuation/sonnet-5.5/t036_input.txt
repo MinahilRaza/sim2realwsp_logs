@@ -1,0 +1,5 @@
+OUTPUT of code run 33 of at most 150:
+```
+{'W0': True, 'b0': True, 'W1': False, 'b1': False, 'W2': True, 'b2': True}
+
+```

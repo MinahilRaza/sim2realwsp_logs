@@ -1,0 +1,11 @@
+OUTPUT of code run 19 of at most 150:
+```
+ORIGINAL policy
+  train plant, delay 0, approach (train states):  slow-osc root: median 0.71 p90 0.82 frac>=1 0.00 (period 6.0) | chatter root: median 0.84 p90 1.11 | drift root p90 1.000
+  train plant, delay 0, turn (train states):      slow-osc root: median 0.80 p90 0.87 frac>=1 0.00 (period 15.8) | chatter root: median 0.82 p90 1.15 | drift root p90 1.000
+  target plant, delay 2, approach (target states): slow-osc root: median 0.94 p90 1.00 frac>=1 0.12 (period 8.8) | chatter root: median 0.80 p90 0.87 | drift root p90 1.000
+  target plant, delay 2, turn (target states):     slow-osc root: median 0.96 p90 1.05 frac>=1 0.29 (period 8.7) | chatter root: median 0.78 p90 0.88 | drift root p90 1.000
+  target plant, delay 0, turn (target states):     slow-osc root: median 0.73 p90 0.82 frac>=1 0.00 (period 20.5) | chatter root: median 0.42 p90 0.71 | drift root p90 1.000
+  train plant, delay 2, turn (target states):      slow-osc root: median 1.08 p90 1.17 frac>=1 0.86 (period 7.7) | chatter root: median 0.91 p90 1.03 | drift root p90 1.000
+
+```

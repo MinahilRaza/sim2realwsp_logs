@@ -1,0 +1,15 @@
+OUTPUT of code run 66 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-66>", line 16, in <module>
+    Cd = per_unit_abs_contrib(Wbase, Od[::2]); Ch_tr = per_unit_abs_contrib(Wbase, O_hover_tr[::5]); Ch_tg = per_unit_abs_contrib(Wbase, O_hover_tg[::3])
+  File "<cell-66>", line 12, in per_unit_abs_contrib
+    Wout = 0.05*(J[1,:] @ W2[:7,:])                                    # (256,) maps h1 -> vy
+                          ^^
+NameError: name 'W2' is not defined. Did you mean: 'Wd'?
+
+```

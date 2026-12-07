@@ -1,0 +1,9 @@
+OUTPUT of code run 34 of at most 150:
+```
+train orig   n  576 L0 mean -0.04 median -0.37 frac>+1 0.29 frac>0 0.43
+train A      n  576 L0 mean -0.20 median -0.72 frac>+1 0.29 frac>0 0.42
+target orig  n  185 L0 mean +0.46 median +0.53 frac>+1 0.32 frac>0 0.66
+target A     n  185 L0 mean -0.03 median -0.15 frac>+1 0.21 frac>0 0.45
+target F     n  185 L0 mean -0.31 median -0.48 frac>+1 0.16 frac>0 0.37
+
+```

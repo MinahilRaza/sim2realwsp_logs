@@ -1,0 +1,13 @@
+OUTPUT of code run 73 of at most 150:
+```
+n 31
+grip site height above carton centre (m) median: t0-12 0.081 t0-8 0.075 t0-4 0.067 t0 0.057 t0+6 0.052
+   p10:  [0.061 0.049 0.039 0.033 0.026]  p90: [0.104 0.09  0.076 0.07  0.064]
+horizontal offset (m) median: t0-12 0.021 t0-8 0.016 t0-4 0.011 t0 0.009
+eef z velocity cm/step t0-8..t0 median: [-0.19 -0.21 -0.19 -0.22 -0.2  -0.21 -0.19 -0.21 -0.23]
+if closing starts L=6 steps early at target rate: gap at t0 = 0.065; at t0-4 = 0.074
+if closing starts L=8 steps early at target rate: gap at t0 = 0.060; at t0-4 = 0.069
+if closing starts L=10 steps early at target rate: gap at t0 = 0.055; at t0-4 = 0.065
+if closing starts L=12 steps early at target rate: gap at t0 = 0.050; at t0-4 = 0.060
+
+```

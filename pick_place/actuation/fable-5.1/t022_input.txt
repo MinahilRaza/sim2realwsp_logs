@@ -1,0 +1,10 @@
+OUTPUT of code run 21 of at most 150:
+```
+lag milk 1 eef 0 rot 0 median 0.00000 p95 0.00000 max 0.00000
+lag milk 1 eef 0 rot 1 median 0.00015 p95 0.00143 max 0.00210
+lag milk 1 eef 0 rot 2 median 0.00021 p95 0.00283 max 0.00412
+lag milk 2 eef 1 rot 0 median 0.00032 p95 0.00530 max 0.04918
+baseline (1,1,1): (np.float32(0.00028401613), np.float32(0.0091125965), np.float32(0.011015857))
+corr err vs eef speed 0.9873378994866252  err top steps [ 96 102  94 103  95] [0.0105 0.0106 0.0107 0.0107 0.011 ]
+
+```

@@ -1,0 +1,32 @@
+OUTPUT of code run 90 of at most 150:
+```
+app0.7 + units{2,76} k1.5
+  train  advance: median  6.0 p10  3.0 p25  4.0 p75  8.0 p90 11.0 | in [8,18]: 0.30, >20: 0.00, <6: 0.47 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 1.79 | mean change of a7 in approach +0.69
+  target advance: median  6.5 p10  3.7 p25  4.8 p75  9.0 p90 12.0 | in [8,18]: 0.38, >20: 0.00, <6: 0.38 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 0.00 | mean change of a7 in approach +0.70
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [4, 12, 7, 5, 6, 8, 3, 12]
+  post-release  train: share of close cmds after release 0.409 (orig 0.456) | target: share of close cmds after release 0.275 (orig 0.278)
+train states / k1.5                  open cmds in [rev-2, rev+12]: mean 0.02, any: 0.02, run>=3: 0.00 | min a7: p10 1.17 med 2.73 | fingers on carton by rev+12: 0.99, arrival median -1.5 steps before reversal
+app0.7 + units{2,76} k2.0
+  train  advance: median  9.0 p10  5.0 p25  7.8 p75 11.0 p90 13.0 | in [8,18]: 0.75, >20: 0.00, <6: 0.11 | early-hold open cmds 0.001 | close cmds inside release window (mean count) 1.04 | mean change of a7 in approach +0.69
+  target advance: median  9.0 p10  5.7 p25  7.5 p75 13.5 p90 18.0 | in [8,18]: 0.75, >20: 0.00, <6: 0.12 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 0.12 | mean change of a7 in approach +0.70
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [6, 18, 9, 8, 9, 12, 5, 18]
+  post-release  train: share of close cmds after release 0.385 (orig 0.456) | target: share of close cmds after release 0.268 (orig 0.278)
+train states / k2.0                  open cmds in [rev-2, rev+12]: mean 0.02, any: 0.02, run>=3: 0.00 | min a7: p10 1.17 med 2.53 | fingers on carton by rev+12: 0.99, arrival median -1.5 steps before reversal
+app0.7 + units{2,76} k2.5
+  train  advance: median 12.0 p10  6.9 p25  9.0 p75 14.0 p90 16.0 | in [8,18]: 0.85, >20: 0.01, <6: 0.06 | early-hold open cmds 0.002 | close cmds inside release window (mean count) 0.70 | mean change of a7 in approach +0.69
+  target advance: median 12.0 p10  7.0 p25  8.5 p75 16.5 p90 24.3 | in [8,18]: 0.50, >20: 0.25, <6: 0.00 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 0.12 | mean change of a7 in approach +0.70
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [7, 25, 11, 13, 9, 14, 7, 24]
+  post-release  train: share of close cmds after release 0.343 (orig 0.456) | target: share of close cmds after release 0.250 (orig 0.278)
+train states / k2.5                  open cmds in [rev-2, rev+12]: mean 0.02, any: 0.02, run>=3: 0.00 | min a7: p10 1.13 med 2.47 | fingers on carton by rev+12: 0.99, arrival median -1.5 steps before reversal
+app0.7 + units{2,76} k3.0
+  train  advance: median 14.0 p10  7.9 p25 10.0 p75 16.0 p90 18.0 | in [8,18]: 0.82, >20: 0.03, <6: 0.04 | early-hold open cmds 0.002 | close cmds inside release window (mean count) 0.42 | mean change of a7 in approach +0.69
+  target advance: median 13.5 p10  7.0 p25  8.5 p75 19.2 p90 28.4 | in [8,18]: 0.50, >20: 0.25, <6: 0.00 | early-hold open cmds 0.017 | close cmds inside release window (mean count) 0.00 | mean change of a7 in approach +0.70
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [7, 34, 11, 16, 9, 17, 7, 26]
+  post-release  train: share of close cmds after release 0.308 (orig 0.456) | target: share of close cmds after release 0.208 (orig 0.278)
+train states / k3.0                  open cmds in [rev-2, rev+12]: mean 0.02, any: 0.02, run>=3: 0.00 | min a7: p10 0.90 med 2.32 | fingers on carton by rev+12: 0.99, arrival median -1.5 steps before reversal
+approach-only
+  post-release  train: share of close cmds after release 0.460 (orig 0.456) | target: share of close cmds after release 0.287 (orig 0.278)
+bias-only
+  post-release  train: share of close cmds after release 0.503 (orig 0.456) | target: share of close cmds after release 0.325 (orig 0.278)
+
+```

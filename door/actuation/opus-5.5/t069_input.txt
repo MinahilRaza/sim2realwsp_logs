@@ -1,0 +1,12 @@
+OUTPUT of code run 63 of at most 150:
+```
+R1.0             stab tg turn 0.896/0.984 reach 0.877/0.923 | tr turn 0.785/0.961 reach 0.757/0.914 | tol a1@+.4/+.8 [0.94 0.78] | max |d phase-mean a| tr [0.02 0.   0.01] tg [0.01 0.29 0.03]
+                 a1 by phase train [ 0.99  0.97  0.98  0.61 -0.05] tg succ [ 1.    0.83   nan  0.52 -0.01]
+R1.0+vel.5acc.5  stab tg turn 0.862/0.946 reach 0.742/0.840 | tr turn 0.717/0.781 reach 0.489/0.606 | tol a1@+.4/+.8 [0.96 0.79] | max |d phase-mean a| tr [0.27 0.39 0.03] tg [0.17 0.39 0.02]
+                 a1 by phase train [ 1.    0.97  0.99  0.61 -0.06] tg succ [ 1.    0.83   nan  0.52 -0.03]
+R1.0+acc.5       stab tg turn 0.877/0.971 reach 0.870/0.930 | tr turn 0.577/0.792 reach 0.534/0.681 | tol a1@+.4/+.8 [0.95 0.79] | max |d phase-mean a| tr [0.02 0.07 0.01] tg [0.01 0.29 0.03]
+                 a1 by phase train [ 1.    0.97  0.99  0.61 -0.05] tg succ [ 1.    0.83   nan  0.52 -0.01]
+R1.0+acc0        stab tg turn 0.873/0.973 reach 0.861/0.915 | tr turn 0.417/0.769 reach 0.330/0.641 | tol a1@+.4/+.8 [0.95 0.79] | max |d phase-mean a| tr [0.04 0.13 0.01] tg [0.02 0.29 0.03]
+                 a1 by phase train [ 1.    0.97  0.99  0.6  -0.05] tg succ [ 1.    0.83   nan  0.52 -0.01]
+
+```

@@ -1,0 +1,25 @@
+OUTPUT of code run 96 of at most 150:
+```
+def cart_cmd(Wd, O):
+    a = policy_act(Wd, O)
+    J, _, _ = jac6(O[:, 14:21])
+    return np.einsum('nij,nj->ni', J, 0.05 * a[:, :7]), a
+
+----
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-88>", line 37, in <module>
+    s_star, slope, med, p10, p90, okf, gdiff = attractor(Wd, OB[mk], lB[mk])
+                                               ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "<cell-88>", line 14, in attractor
+    ref, gref = along_cmd(Worig, O)
+                ~~~~~~~~~^^^^^^^^^^
+  File "<cell-88>", line 11, in along_cmd
+    J = jac6(O_[:, 14:21])[:, :3, :]                       # positional Jacobian
+        ~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: tuple indices must be integers or slices, not tuple
+
+```

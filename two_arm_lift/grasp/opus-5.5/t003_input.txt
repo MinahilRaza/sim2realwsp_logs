@@ -1,0 +1,30 @@
+OUTPUT of code run 2 of at most 150:
+```
+{"editable": ["W0", "b0", "W1", "b1", "W2", "b2"], "blocked_imports": ["torch.optim", "jax", "tensorflow", "mujoco", "robosuite", "pybullet", "gymnasium", "gym", "pinocchio", "roboticstoolbox", "ikpy"], "refuse_whole_tensor_scaling": true}
+<cell-2>:5: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  cmp = tgl[['label','episode_return','reach0','reach1','grasp0','grasp1','lift','success']].join(trl[['label','episode_return','reach0','reach1','grasp0','grasp1','lift','success']], rsuffix='_tr')
+        label  episode_return reach0 reach1 grasp0 grasp1 lift success label_tr  episode_return_tr reach0_tr reach1_tr grasp0_tr grasp1_tr lift_tr success_tr
+seed                                                                                                                                                         
+0     success          430.84     19     no     54     34   63     119  success             432.32        19        no        47        36      60        117
+1     success          416.06     29     no     74     39   83     134  success             411.58        31        no        70        37      81        136
+2     success          426.61     32     37     47     40   55      93  success             430.19        no        40        34        42      50         91
+3     success          449.05     19     24     48     44   52      72  success             452.19        19        24        41        43      48         71
+4     success          410.28     39     no     81     39   91     137  success             414.32        42        no        69        46      83        135
+5     success          364.25     24     22    160     42  165     189  success             404.00        24        21       110        40     118        141
+6     success          426.62     21     no     58     37   69     120  success             424.35        21        no        51        40      71        128
+7     success          448.37     15     21     41     35   48      75  success             446.26        15        21        49        50      46         70
+8     success          446.98     13     21     37     49   46      77  success             447.56        37        21        33        50      46         77
+9     success          449.97     19     22     44     45   49      69  success             444.27        18        21        40        41      47         71
+11    failure          279.79     19     64    108     32  102     173  failure             322.64        20        35        34        41      45         82
+14    failure          114.50     25     no    102     no   no      no  failure             119.37        32        no        49        no      no         no
+28    failure          130.91     25     no     59    456  477      no  success             163.42        26        no        59       362     379        456
+53    failure          105.59     28     42     no     29  171      no  success             447.58        no        44        31        31      45         87
+56    failure          249.71    314     29     43     38   49      83  success             440.92        42        30        35        56      46         86
+65    failure           89.72     29     19    129     51   no      no  success             444.74        29        19        50        48      57         80
+68    failure          279.42     15     28     37     37   47      83  failure             208.81        20        27        31        36      44         86
+72    failure          353.37     21     29     99     36  105     185  success             450.14        22        28        33        35      42         77
+73    failure          123.69     21     21     60     34   54      75  success             450.54        21        20        45        33      52         72
+79    failure          235.53     26     27     54     49   59      80  success             444.67        26        25        50        48      57         79
+train success rate 0.85 mean return 398.63073896577066
+
+```

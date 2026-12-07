@@ -1,0 +1,28 @@
+OUTPUT of code run 1 of at most 150:
+```
+no notes
+env () <U5
+seed (100,) int64
+success (100,) bool
+episode_return (100,) float64
+obs (100, 500, 60) float32
+actions (100, 500, 8) float32
+rewards (100, 500) float32
+is_success (100, 500) bool
+obs_fields (13,) <U24
+{'cube_pos': slice(0, 3, None), 'cube_quat': slice(3, 7, None), 'gripper_to_cube_pos': slice(7, 10, None), 'joint_pos': slice(10, 17, None), 'joint_pos_cos': slice(17, 24, None), 'joint_pos_sin': slice(24, 31, None), 'joint_vel': slice(31, 38, None), 'joint_acc': slice(38, 45, None), 'eef_pos': slice(45, 48, None), 'eef_quat': slice(48, 52, None), 'eef_quat_site': slice(52, 56, None), 'gripper_qpos': slice(56, 58, None), 'gripper_qvel': slice(58, 60, None)}
+file                 label  
+target_rollouts.npz  success    17
+                     failure     3
+train_rollouts.npz   success    91
+                     failure     9
+Name: count, dtype: int64
+train succ 0.91 ret 395.20237248673914
+target succ 0.85 ret 365.9807514507178
+target per-ep succ [1 1 0 1 1 1 1 1 1 1 0 1 1 1 1 0 1 1 1 1] 
+train first20 [1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1]
+target ret [417.5 289.5 109.  355.7 424.7 363.2 379.8 418.6 416.  419.1 260.3 410.3 416.  416.8 419.7 378.  324.2 410.5 275.5 415.2]
+train ret 20 [413.7 414.2 417.9 418.2 424.2 413.2 410.5 415.6 378.4 417.8 420.1 409.7 414.3 415.8 418.1 315.1 352.7 411.3 349.  413.9]
+[ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19] [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19]
+
+```

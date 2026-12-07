@@ -1,0 +1,22 @@
+OUTPUT of code run 11 of at most 150:
+```
+descent 25 15
+  train          radius median 1.094  90% 1.391  max 1.641
+  target none    radius median 0.984  90% 0.994  max 0.996
+  target g1.41   radius median 0.987  90% 1.066  max 1.223
+  target g1.6    radius median 0.991  90% 1.208  max 1.410
+  target g1.8    radius median 1.082  90% 1.367  max 1.610
+  target g2      radius median 1.211  90% 1.529  max 1.813
+hold 25 15
+  train          radius median 1.283  90% 1.456  max 1.636
+  target none    radius median 0.953  90% 0.964  max 0.970
+  target g1.41   radius median 1.004  90% 1.078  max 1.215
+  target g1.6    radius median 1.110  90% 1.215  max 1.401
+  target g1.8    radius median 1.239  90% 1.398  max 1.600
+  target g2      radius median 1.394  90% 1.581  max 1.804
+train hold raw a7: n 32021 frac<0 0.197 frac 0..0.1 0.028 0..0.2 0.062 median 0.84
+target hold raw a7: n 2804 frac<0 0.000 frac 0..0.1 0.007 0..0.2 0.013 median 0.54
+train raw a1 by k [ 1.2665  1.5465  1.2101  1.0662  0.6913  0.7105  0.445  -0.193 ] raw a3 [1.1394 1.1091 0.8633 0.577  0.5247 0.4445 0.4327 0.2388]
+target raw a1 by k [ 1.27    1.6646  1.445   1.246   0.938   0.8135  0.2827 -0.0037] raw a3 [1.1693 1.2071 0.674  0.5838 0.3923 0.1752 0.1715 0.1694]
+
+```

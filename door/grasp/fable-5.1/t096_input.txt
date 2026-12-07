@@ -1,0 +1,36 @@
+OUTPUT of code run 94 of at most 150:
+```
+turn phase n 7041
+<cell-94>:8: RuntimeWarning: Mean of empty slice
+  print(f'finger0 in [{lo:.3f},{hi:.3f}) n={m.sum():5d} mean dh/step {dh[m].mean():.4f}  mean a7 {a7t[m].mean():+.2f}')
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+finger0 in [0.000,0.015) n=    0 mean dh/step nan  mean a7 +nan
+finger0 in [0.015,0.025) n=   89 mean dh/step 0.0174  mean a7 -0.02
+finger0 in [0.025,0.032) n= 2173 mean dh/step 0.0145  mean a7 +0.03
+finger0 in [0.032,0.036) n= 2759 mean dh/step 0.0138  mean a7 +0.02
+finger0 in [0.036,0.041) n= 2020 mean dh/step 0.0132  mean a7 +0.08
+finger response during turn: a7>0.3 -> mean dv0 -0.0031  a7<-0.3 ->  0.0018
+    ep      f0      f1      dh      a7  succ
+0    0  0.0289 -0.0214  0.0142 -0.0232     1
+55  59  0.0290 -0.0227  0.0156  0.0153     1
+60  64  0.0296 -0.0256  0.0186 -0.0055     1
+80  85  0.0305 -0.0253  0.0171 -0.0251     1
+53  57  0.0305 -0.0239  0.0160  0.0045     1
+66  70  0.0307 -0.0244  0.0159  0.0693     1
+27  28  0.0308 -0.0259  0.0172  0.1081     1
+87  92  0.0309 -0.0234  0.0154  0.0754     1
+    ep      f0      f1      dh      a7  succ
+10  11  0.0377 -0.0392  0.0040 -0.2987     0
+93  98  0.0375 -0.0320  0.0095  0.0043     1
+64  68  0.0380 -0.0316  0.0103 -0.0229     1
+34  36  0.0364 -0.0291  0.0111  0.0343     1
+2    2  0.0394 -0.0336  0.0112  0.0319     1
+56  60  0.0379 -0.0304  0.0119  0.0425     1
+corr(f0, dh)       f0    f1    dh    a7
+f0  1.00 -0.70 -0.74 -0.04
+f1 -0.70  1.00  0.51  0.19
+dh -0.74  0.51  1.00  0.49
+a7 -0.04  0.19  0.49  1.00
+
+```

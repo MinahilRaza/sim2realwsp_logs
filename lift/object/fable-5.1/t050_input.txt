@@ -1,0 +1,14 @@
+OUTPUT of code run 49 of at most 150:
+```
+J@Jp =
+ [[ 1.  0.  0.]
+ [-0.  1.  0.]
+ [ 0.  0.  1.]]
+V1 rm eef_y+joint_y          | train: valid 300/300 settle g2c_y mean +0.0039 sd 0.0060 max|.| 0.0285 slope -0.059 | target: valid 59/60 settle g2c_y mean +0.0042 sd 0.0078 max|.| 0.0293 slope -0.039
+V2 rm eef_y+joint_y+cube_y   | train: valid 300/300 settle g2c_y mean +0.0044 sd 0.0060 max|.| 0.0257 slope 0.111 | target: valid 60/60 settle g2c_y mean +0.0047 sd 0.0080 max|.| 0.0259 slope 0.082
+V3 rm eef_y+cube_y           | train: valid 300/300 settle g2c_y mean +0.0050 sd 0.0072 max|.| 0.0195 slope 0.351 | target: valid 60/60 settle g2c_y mean +0.0047 sd 0.0080 max|.| 0.0173 slope 0.333
+base  descent dvy per cm: arm -0.0422 cube 0.0273 g2c-only 0.0241  ratio cube/arm 0.65
+V1    descent dvy per cm: arm -0.0259 cube 0.0264 g2c-only 0.0238  ratio cube/arm 1.02
+V2    descent dvy per cm: arm -0.0280 cube 0.0254 g2c-only 0.0254  ratio cube/arm 0.90
+
+```

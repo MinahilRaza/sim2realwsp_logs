@@ -1,0 +1,22 @@
+OUTPUT of code run 45 of at most 150:
+```
+TRAIN robot 0 z0 0.081 y0 -0.072 | y_ent mean -0.026 | stuck 0.10 | grasp-ever 0.95 | gfrac 0.58
+TRAIN robot 1 z0 0.082 y0 -0.068 | y_ent mean -0.029 | stuck 0.05 | grasp-ever 0.96 | gfrac 0.68
+TARGET robot 0 z0 0.049 y0 -0.081 | y_ent mean -0.061 | stuck 0.60 | grasp-ever 0.55 | gfrac 0.26
+TARGET robot 1 z0 0.057 y0 -0.086 | y_ent mean -0.057 | stuck 0.35 | grasp-ever 0.75 | gfrac 0.55
+                     n  stuck  gfrac
+ybin           env                  
+(-0.2, -0.06]  tg   17   0.59   0.38
+               tr   24   0.17   0.76
+(-0.06, -0.04] tg   18   0.44   0.43
+               tr   40   0.10   0.76
+(-0.04, -0.03] tg    2   0.50   0.21
+               tr   34   0.09   0.57
+(-0.03, -0.02] tg    2   0.00   0.63
+               tr   30   0.03   0.64
+(-0.02, -0.01] tg    1   0.00   0.22
+               tr   17   0.06   0.54
+(-0.01, 0.0]   tr   20   0.05   0.54
+(0.0, 0.1]     tr   35   0.03   0.52
+
+```

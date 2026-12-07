@@ -1,0 +1,11 @@
+OUTPUT of code run 35 of at most 150:
+```
+mean diagonal of the velocity Jacobian: original [-3.93 -0.04 -1.63 -4.2  -3.94 -2.17 -1.6 ] | edited [-6.07 -2.88 -5.76 -8.1  -6.15 -4.71 -4.04]
+training env, original policy  unclipped: spectral radius median 0.58, 95% 0.76, max 0.95; most negative real part median -0.12, 5% -0.53 | with clipping: radius median 0.52, 95% 0.68; most negative real part 5% -0.39
+target env, original policy    unclipped: spectral radius median 0.79, 95% 0.99, max 1.23; most negative real part median -0.02, 5% -0.50 | with clipping: radius median 0.72, 95% 0.91; most negative real part 5% -0.33
+target env, edited policy      unclipped: spectral radius median 0.49, 95% 0.79, max 1.18; most negative real part median -0.30, 5% -0.78 | with clipping: radius median 0.64, 95% 0.67; most negative real part 5% -0.62
+reach 0-25  spectral radius median (95%): training 0.50 (0.61) | target unedited 0.70 (0.83) | target edited 0.64 (0.85) ; most negative real part 5%: training -0.49, unedited -0.45, edited -0.85
+25-80       spectral radius median (95%): training 0.48 (0.72) | target unedited 0.68 (0.97) | target edited 0.64 (0.72) ; most negative real part 5%: training -0.37, unedited -0.32, edited -0.64
+hold 150+   spectral radius median (95%): training 0.52 (0.66) | target unedited 0.72 (0.90) | target edited 0.64 (0.64) ; most negative real part 5%: training -0.39, unedited -0.33, edited -0.60
+
+```

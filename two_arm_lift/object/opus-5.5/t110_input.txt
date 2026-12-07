@@ -1,0 +1,14 @@
+OUTPUT of code run 109 of at most 150:
+```
+r0: stall states 621, uncovered 243 (0.39)
+   uncovered: rh p10/50/90 [13.2 13.6 14.3]  up p10/50/90 [1.4 1.7 1.9]  out med -4.5 side med 4.3
+   covered  : rh p10/50/90 [11.2 12.4 13. ]  up p10/50/90 [2.  2.5 2.8]
+   uncovered by seed: {np.int64(3): np.int64(1), np.int64(5): np.int64(19), np.int64(8): np.int64(223)} | covered by seed: {np.int64(5): np.int64(56), np.int64(7): np.int64(73), np.int64(8): np.int64(134), np.int64(9): np.int64(49), np.int64(10): np.int64(66)}
+   uncovered because below band: 1, because rh>=13: 242, both: 0
+r1: stall states 1378, uncovered 449 (0.33)
+   uncovered: rh p10/50/90 [13.2 13.2 14.1]  up p10/50/90 [1.7 2.1 2.1]  out med -3.9 side med -2.6
+   covered  : rh p10/50/90 [10.8 11.7 12.2]  up p10/50/90 [1.9 2.  2.1]
+   uncovered by seed: {np.int64(3): np.int64(391), np.int64(10): np.int64(58)} | covered by seed: {np.int64(3): np.int64(48), np.int64(4): np.int64(3), np.int64(7): np.int64(439), np.int64(9): np.int64(439)}
+   uncovered because below band: 0, because rh>=13: 449, both: 0
+
+```

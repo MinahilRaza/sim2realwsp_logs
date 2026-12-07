@@ -1,0 +1,28 @@
+OUTPUT of code run 47 of at most 150:
+```
+=== ep 7 ===
+t=  5 maxact diff 0.000 | handle_to_eef_pos[12] +0.000 (raw +0.0000), handle_pos[5] +0.000 (raw +0.0000), handle_qpos[13] -0.000 (raw -0.0000), joint_vel[38] +0.000 (raw +0.0000)
+t= 10 maxact diff 0.000 | gripper_qvel[63] +0.001 (raw +0.0000), joint_acc[45] +0.000 (raw +0.0002), joint_acc[42] -0.000 (raw -0.0001), joint_acc[47] +0.000 (raw +0.0001)
+t= 20 maxact diff 0.068 | joint_acc[45] -0.509 (raw -0.3276), joint_acc[46] -0.237 (raw -0.1425), joint_acc[48] -0.179 (raw -0.1014), joint_acc[47] -0.149 (raw -0.0957)
+t= 30 maxact diff 0.024 | joint_vel[36] -0.053 (raw -0.0030), handle_to_eef_pos[10] -0.044 (raw -0.0008), joint_vel[35] -0.044 (raw -0.0021), joint_vel[38] -0.036 (raw -0.0013)
+t= 40 maxact diff 0.869 | joint_vel[38] -3.323 (raw -0.1185), joint_acc[44] -2.526 (raw -1.7060), gripper_qpos[60] -1.910 (raw -0.0197), joint_acc[47] +1.784 (raw +1.1422)
+t= 50 maxact diff 1.054 | joint_vel[38] -4.135 (raw -0.1474), gripper_qpos[60] -3.634 (raw -0.0375), joint_vel[36] -2.106 (raw -0.1212), joint_vel[40] -1.876 (raw -0.0904)
+t= 60 maxact diff 1.112 | gripper_qpos[60] -3.569 (raw -0.0368), joint_vel[36] -3.166 (raw -0.1822), joint_vel[35] -2.788 (raw -0.1312), handle_to_eef_pos[10] +2.369 (raw +0.0420)
+=== ep 0 ===
+t=  5 maxact diff 0.002 | joint_acc[47] -0.007 (raw -0.0047), joint_vel[40] -0.005 (raw -0.0003), gripper_qpos[61] -0.004 (raw -0.0000), gripper_qpos[60] +0.002 (raw +0.0000)
+t= 10 maxact diff 0.013 | gripper_qvel[62] -0.073 (raw -0.0011), gripper_qvel[63] +0.070 (raw +0.0013), gripper_qpos[61] -0.026 (raw -0.0003), gripper_qpos[60] +0.018 (raw +0.0002)
+t= 20 maxact diff 0.055 | joint_acc[43] -0.241 (raw -0.1342), joint_vel[41] -0.187 (raw -0.0060), joint_acc[44] +0.176 (raw +0.1186), joint_acc[45] -0.141 (raw -0.0907)
+t= 30 maxact diff 0.675 | joint_acc[44] -3.049 (raw -2.0586), joint_acc[42] -2.472 (raw -1.4418), joint_vel[37] +2.208 (raw +0.1164), joint_acc[45] -1.699 (raw -1.0927)
+t= 40 maxact diff 0.656 | gripper_qvel[62] -2.751 (raw -0.0421), gripper_qvel[63] +2.256 (raw +0.0424), joint_vel[36] -0.780 (raw -0.0449), joint_vel[35] -0.649 (raw -0.0306)
+t= 50 maxact diff 0.510 | joint_vel[37] -1.526 (raw -0.0804), joint_vel[38] -1.307 (raw -0.0466), joint_vel[35] -0.918 (raw -0.0432), gripper_qpos[61] +0.807 (raw +0.0082)
+t= 60 maxact diff 1.241 | joint_acc[48] -1.720 (raw -0.9744), joint_vel[38] -1.442 (raw -0.0514), joint_acc[44] -1.401 (raw -0.9462), joint_vel[40] -1.316 (raw -0.0634)
+=== ep 5 ===
+t=  5 maxact diff 0.000 | handle_to_eef_pos[12] +0.000 (raw +0.0000), handle_pos[5] +0.000 (raw +0.0000), handle_qpos[13] -0.000 (raw -0.0000), joint_vel[39] +0.000 (raw +0.0000)
+t= 10 maxact diff 0.002 | gripper_qvel[63] +0.016 (raw +0.0003), gripper_qvel[62] -0.010 (raw -0.0002), joint_acc[47] +0.004 (raw +0.0026), joint_acc[48] -0.003 (raw -0.0018)
+t= 20 maxact diff 0.098 | joint_acc[44] -0.297 (raw -0.2004), joint_vel[35] +0.219 (raw +0.0103), joint_vel[37] +0.194 (raw +0.0102), gripper_qvel[62] -0.176 (raw -0.0027)
+t= 30 maxact diff 0.110 | joint_vel[38] -0.382 (raw -0.0136), joint_acc[45] -0.264 (raw -0.1695), joint_vel[36] -0.201 (raw -0.0115), joint_acc[48] +0.193 (raw +0.1092)
+t= 40 maxact diff 0.290 | joint_acc[48] +3.356 (raw +1.9011), joint_acc[43] -3.029 (raw -1.6870), joint_acc[44] +2.229 (raw +1.5049), joint_vel[38] +1.652 (raw +0.0589)
+t= 50 maxact diff 0.358 | joint_acc[46] +1.679 (raw +1.0107), joint_vel[39] +1.347 (raw +0.0478), joint_vel[36] -0.943 (raw -0.0543), gripper_qpos[60] -0.772 (raw -0.0080)
+t= 60 maxact diff 0.633 | joint_vel[38] -3.766 (raw -0.1343), joint_acc[45] +1.819 (raw +1.1696), gripper_qvel[62] -1.473 (raw -0.0226), joint_vel[36] -1.423 (raw -0.0819)
+
+```

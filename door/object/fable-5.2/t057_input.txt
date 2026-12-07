@@ -1,0 +1,61 @@
+OUTPUT of code run 56 of at most 150:
+```
+def hand_pts_handle_frame(D, i, ts):
+    o = D['obs'][i, ts]; Rw = handle_frames(D, i)[ts]; Re = quat_to_R_batch(o[:, 52:56])
+    origin = o[:, 49:52] - 0.097 * Re[:, :, 2]
+    A = np.einsum('tji,tjk->tik', Rw, Re)            # hand axes in handle frame
+    off = np.einsum('tji,tj->ti', Rw, origin - o[:, 3:6])
+    out = {}
+    out['palm'] = off[:, None, :] + np.einsum('tik,nk->tni', A, PALM)
+    f1 = FU[None].repeat(len(ts), 0).copy(); f1[:, :, 1] = o[:, 60][:, None] + FU[None, :, 1]
+    f2 = FU[None].repeat(len(ts), 0).copy(); f2[:, :, 1] = o[:, 61][:, None] - FU[None, :, 1]
+    out['f1'] = off[:, None, :] + np.einsum('tik,tnk->tni', A, f1)
+    out['f2'] = off[:, None, :] + np.einsum('tik,tnk->tni', A, f2)
+    return out
+
+-----
+def geom(D, n):
+    o = D['obs'][:n]
+    v = o[:, 0, 3:6] - o[:, 0, 0:3]; psi0 = np.arctan2(v[:, 1], v[:, 0]) - PHI0            # door yaw (latch-frame x axis angle) per episode
+    psi = psi0[:, None] + o[:, :, 6]; q = o[:, :, 13]
+    u = np.stack([np.cos(psi), np.sin(psi), np.zeros_like(psi)], -1); nrm = np.stack([-np.sin(psi), np.cos(psi), np.zeros_like(psi)], -1)
+    lever = np.cos(q)[..., None] * u + np.sin(q)[..., None] * np.array([0, 0, -1.0])
+    return psi0, psi, u, nrm, lever
+
+-----
+def box_dist(P, lo, hi):
+    # signed-ish distance from points to axis-aligned box: positive outside, negative = penetration depth inside
+    c = (lo + hi) / 2; h = (hi - lo) / 2
+    d = np.abs(P - c) - h
+    outside = np.linalg.norm(np.maximum(d, 0), axis=-1)
+    inside = np.minimum(d.max(axis=-1), 0)
+    return outside + inside
+
+-----
+def in_lever(P, shrink=0.003):
+    return (P[..., 0] > -0.125 + shrink) & (P[..., 0] < 0.025 - shrink) & (np.abs(P[..., 1]) < 0.015 - shrink) & (np.abs(P[..., 2]) < 0.02 - shrink)
+
+-----
+def finger_tracks(D, i):
+    o = D['obs'][i]; ts = np.arange(500)
+    Rw = handle_frames(D, i); Re = quat_to_R_batch(o[:, 52:56])
+    origin = o[:, 49:52] - 0.097 * Re[:, :, 2]
+    A = np.einsum('tji,tjk->tik', Rw, Re); off = np.einsum('tji,tj->ti', Rw, origin - o[:, 3:6])
+    # finger 1 inner-face centre near the tip (z=0.097 along approach axis) and finger 2
+    f1 = off + np.einsum('tik,tk->ti', A, np.c_[np.zeros(500), o[:, 60], np.full(500, 0.097)])
+    f2 = off + np.einsum('tik,tk->ti', A, np.c_[np.zeros(500), o[:, 61], np.full(500, 0.097)])
+    xdir = A[:, :, 0]                      # finger width direction in handle frame
+    return f1, f2, xdir, A
+
+-----
+def gap_series(D, i):
+    ts = np.arange(500)
+    H = hand_pts_handle_frame(D, i, ts)
+    g = np.full(500, np.inf)
+    for k in H:
+        g = np.minimum(g, box_dist(H[k], LEV_LO, LEV_HI).min(axis=1))
+    return g
+
+-----
+
+```

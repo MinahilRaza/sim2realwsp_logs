@@ -1,0 +1,22 @@
+OUTPUT of code run 58 of at most 150:
+```
+Response ratio (target dynamics + edited policy) / (train dynamics + original policy); orig-policy-in-target = 0.61
+phase                         all-yaw   yaw<0.90  0.90-0.97  >0.97   | cos-sim(all)
+approach (d>0.05,h<.15)       0.68   0.68   0.68   0.69    | 0.981
+at handle, h<.15              0.73   0.72   0.73   0.73    | 0.978
+handle turning/pulling        0.71   0.71   0.71   0.73    | 0.980
+door opened (hinge>0.1)       0.76   0.77   0.78   0.75    | 0.986
+train critical window (h .95-1.15):  match 0.70  cos 0.981  n=1291
+fully unsaturated train frames: match 1.04 (n=9)  [ideal = rho*g = 1.07]
+
+per-episode predicted handle speed in critical frames (beta_target), orig -> edit ; yaw
+ ep  2 yaw 0.884: 0.0048 -> 0.0067  (+39%)   j1 sat frac 0.29 -> 0.83
+ ep  4 yaw 0.914: 0.0047 -> 0.0067  (+41%)   j1 sat frac 0.27 -> 0.78
+ ep  5 yaw 0.863: 0.0049 -> 0.0075  (+51%)   j1 sat frac 0.04 -> 0.93
+ ep 11 yaw 0.890: 0.0055 -> 0.0073  (+34%)   j1 sat frac 0.39 -> 0.87
+ ep 12 yaw 0.913: 0.0049 -> 0.0073  (+50%)   j1 sat frac 0.23 -> 0.80
+ ep 13 yaw 0.887: 0.0051 -> 0.0070  (+37%)   j1 sat frac 0.41 -> 0.77
+ ep 14 yaw 0.865: 0.0047 -> 0.0070  (+47%)   j1 sat frac 0.21 -> 0.79
+ ep 15 yaw 0.920: 0.0049 -> 0.0070  (+43%)   j1 sat frac 0.33 -> 0.76
+
+```

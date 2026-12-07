@@ -1,0 +1,7 @@
+OUTPUT of code run 104 of at most 150:
+```
+saved == W3: True  edited(): ['W0', 'W1', 'W2', 'b0', 'b1', 'b2']
+gate-on steps target from saved: 2522 2240
+files best_3: ['W0.npy', 'W1.npy', 'W2.npy', 'b0.npy', 'b1.npy', 'b2.npy']
+
+```

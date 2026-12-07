@@ -1,0 +1,21 @@
+OUTPUT of code run 18 of at most 150:
+```
+orig target-recorded states (held approx by cube z):
+  approach/grasp: d1 kp37.5 med 1.00 p90 1.08 | d2 kp30 med 1.03 p90 1.09 | d2 kp37.5 med 1.08 p90 1.14 | d2 kp45 med 1.11 p90 1.19 | d3 kp37.5 med 1.11 p90 1.15 | d2 kp50 med 1.13 p90 1.22 | d0 kp50 med 1.00 p90 1.24
+  hold: d1 kp37.5 med 1.01 p90 1.16 | d2 kp30 med 1.02 p90 1.12 | d2 kp37.5 med 1.05 p90 1.18 | d2 kp45 med 1.09 p90 1.24 | d3 kp37.5 med 1.08 p90 1.18 | d2 kp50 med 1.12 p90 1.27 | d0 kp50 med 1.11 p90 1.42
+lat.4 j5.5 target-recorded states (held approx by cube z):
+  approach/grasp: d1 kp37.5 med 1.00 p90 1.00 | d2 kp30 med 1.00 p90 1.00 | d2 kp37.5 med 1.00 p90 1.00 | d2 kp45 med 1.00 p90 1.00 | d3 kp37.5 med 1.00 p90 1.01 | d2 kp50 med 1.00 p90 1.01 | d0 kp50 med 1.00 p90 1.00
+  hold: d1 kp37.5 med 0.98 p90 1.00 | d2 kp30 med 0.98 p90 1.00 | d2 kp37.5 med 0.98 p90 1.00 | d2 kp45 med 0.98 p90 1.01 | d3 kp37.5 med 0.99 p90 1.01 | d2 kp50 med 0.99 p90 1.02 | d0 kp50 med 0.98 p90 1.01
+lat.5 j5.5 target-recorded states (held approx by cube z):
+  approach/grasp: d1 kp37.5 med 1.00 p90 1.00 | d2 kp30 med 1.00 p90 1.00 | d2 kp37.5 med 1.00 p90 1.00 | d2 kp45 med 1.00 p90 1.01 | d3 kp37.5 med 1.00 p90 1.02 | d2 kp50 med 1.00 p90 1.01 | d0 kp50 med 1.00 p90 1.00
+  hold: d1 kp37.5 med 0.98 p90 1.01 | d2 kp30 med 0.98 p90 1.01 | d2 kp37.5 med 0.99 p90 1.01 | d2 kp45 med 1.00 p90 1.03 | d3 kp37.5 med 1.00 p90 1.04 | d2 kp50 med 1.00 p90 1.06 | d0 kp50 med 0.98 p90 1.04
+lat.4 target-recorded states (held approx by cube z):
+  approach/grasp: d1 kp37.5 med 1.00 p90 1.00 | d2 kp30 med 1.00 p90 1.00 | d2 kp37.5 med 1.00 p90 1.00 | d2 kp45 med 1.00 p90 1.00 | d3 kp37.5 med 1.00 p90 1.01 | d2 kp50 med 1.00 p90 1.00 | d0 kp50 med 1.00 p90 1.00
+  hold: d1 kp37.5 med 0.97 p90 1.00 | d2 kp30 med 0.97 p90 1.00 | d2 kp37.5 med 0.98 p90 1.00 | d2 kp45 med 0.99 p90 1.02 | d3 kp37.5 med 1.00 p90 1.02 | d2 kp50 med 1.00 p90 1.04 | d0 kp50 med 0.97 p90 1.01
+orig lateral restoring rate (1/step) approach [0.656 0.776 0.878] grasp [0.569 0.869 1.036]
+lat.4 j5.5 lateral restoring rate (1/step) approach [0.271 0.319 0.36 ] grasp [0.306 0.363 0.482]
+lat.5 j5.5 lateral restoring rate (1/step) approach [0.338 0.398 0.45 ] grasp [0.383 0.454 0.603]
+train y-offset |g2c y| mm (t=0,30,60,80): [np.float32(18.9), np.float32(12.7), np.float32(8.9), np.float32(6.9)] max [np.float32(47.9), np.float32(26.2), np.float32(21.2), np.float32(18.3)]
+target y-offset |g2c y| mm: [np.float32(20.1), np.float32(11.0), np.float32(9.3), np.float32(7.4)]
+
+```

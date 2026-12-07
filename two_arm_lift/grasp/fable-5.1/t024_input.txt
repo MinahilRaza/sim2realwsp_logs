@@ -1,0 +1,8 @@
+OUTPUT of code run 23 of at most 150:
+```
+b2[7]+=0.0: train close onset median 31 (orig 31), premature-close episodes train 0.05, target 0.05; target onset shift mean 0.0 steps
+b2[7]+=0.3: train close onset median 26 (orig 31), premature-close episodes train 0.62, target 0.45; target onset shift mean -5.2 steps
+b2[7]+=0.5: train close onset median 23 (orig 31), premature-close episodes train 0.83, target 0.60; target onset shift mean -9.6 steps
+b2[7]+=0.8: train close onset median 20 (orig 31), premature-close episodes train 0.94, target 0.95; target onset shift mean -15.8 steps
+
+```

@@ -1,0 +1,15 @@
+OUTPUT of code run 9 of at most 150:
+```
+train first-contact steps: mean 36.2 min 14 max 67
+   palm: no penetration
+   f1: no penetration
+   f2: no penetration
+target first-contact steps: mean 49.1 min 41 max 64
+   palm: 118 sampled points inside nominal lever before contact; episodes [2, 8, 9, 13, 14]
+      x [0.004, 0.021] y [-0.012, 0.009] z [0.002, 0.017]
+   f1: 17 sampled points inside nominal lever before contact; episodes [0, 5, 7, 9]
+      x [0.019, 0.022] y [-0.011, 0.010] z [-0.017, -0.005]
+   f2: no penetration
+elapsed 0.13865995407104492
+
+```

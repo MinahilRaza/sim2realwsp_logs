@@ -1,0 +1,11 @@
+OUTPUT of code run 17 of at most 150:
+```
+eef_pos - FK: mean [-0.56   0.     0.912] std [0. 0. 0.] max abs dev from mean [0. 0. 0.]
+R7^T R_eef mean:
+ [[ 0.707  0.707 -0.   ]
+ [-0.707  0.707  0.   ]
+ [ 0.     0.     1.   ]] 
+ std max 0.00013440423775484792
+target: eef_pos - FK mean [-0.56   0.     0.912] std [0. 0. 0.]
+
+```

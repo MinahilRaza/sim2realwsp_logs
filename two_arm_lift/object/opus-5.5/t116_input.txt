@@ -1,0 +1,7 @@
+OUTPUT of code run 115 of at most 150:
+```
+max diff saved vs WG5: 0.0
+{'W0': ((256, 119), dtype('float64')), 'b0': ((256,), dtype('float64')), 'W1': ((256, 256), dtype('float64')), 'b1': ((256,), dtype('float64')), 'W2': ((16, 256), dtype('float64')), 'b2': ((16,), dtype('float64'))}
+saved WG5 + notes
+
+```

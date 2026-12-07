@@ -1,0 +1,13 @@
+OUTPUT of code run 75 of at most 150:
+```
+  A(up>-3.8)       frac active(>0.5): 1.00
+  B(up<-1)         frac active(>0.5): 0.81
+  C(zd>-0.3)       frac active(>0.5): 0.80
+  C'(zd<+0.3)      frac active(>0.5): 0.72
+  L(not lifted)    frac active(>0.5): 1.00
+arm0 stall: zdot est mm/step pct 5/25/50/75/95: [-0.43 -0.07  0.01  0.2   0.4 ]
+true dz mm/step pct 5/50/95: [-0.18  0.01  0.26]
+gate off & in band & not lifted: n=40 of 185
+arm0 stall |qdot| mean per joint: [0.044 0.007 0.032 0.013 0.035 0.039 0.079]  arm1: [0.017 0.003 0.02  0.015 0.029 0.04  0.026]
+
+```

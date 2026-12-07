@@ -1,0 +1,16 @@
+OUTPUT of code run 30 of at most 150:
+```
+A up 5mm | TARGET: cross step median 15; radial median r0 -5.0cm r1 -4.8cm; frac |inboard|<3cm r0 0.17 r1 0.30 both 0.07; no-cross frac 0.00
+A up 5mm | TRAIN : cross step median 24; radial median r0 -1.4cm r1 -1.9cm; frac |inboard|<3cm r0 0.71 r1 0.64 both 0.52; no-cross frac 0.00
+A up 10mm | TARGET: cross step median 14; radial median r0 -4.8cm r1 -4.4cm; frac |inboard|<3cm r0 0.17 r1 0.33 both 0.08; no-cross frac 0.01
+A up 10mm | TRAIN : cross step median 24; radial median r0 -0.9cm r1 -1.4cm; frac |inboard|<3cm r0 0.78 r1 0.68 both 0.56; no-cross frac 0.00
+A up 15mm | TARGET: cross step median 14; radial median r0 -4.8cm r1 -4.0cm; frac |inboard|<3cm r0 0.16 r1 0.37 both 0.07; no-cross frac 0.04
+A up 15mm | TRAIN : cross step median 23; radial median r0 -0.7cm r1 -0.7cm; frac |inboard|<3cm r0 0.79 r1 0.73 both 0.62; no-cross frac 0.03
+A up 20mm | TARGET: cross step median 14; radial median r0 -4.9cm r1 -3.5cm; frac |inboard|<3cm r0 0.14 r1 0.43 both 0.08; no-cross frac 0.10
+A up 20mm | TRAIN : cross step median 23; radial median r0 -0.4cm r1 -0.0cm; frac |inboard|<3cm r0 0.73 r1 0.77 both 0.66; no-cross frac 0.10
+B perceive lower | TARGET: cross step median 15; radial median r0 -5.1cm r1 -4.8cm; frac |inboard|<3cm r0 0.13 r1 0.28 both 0.05; no-cross frac 0.02
+B perceive lower | TRAIN : cross step median 24; radial median r0 -1.4cm r1 -1.6cm; frac |inboard|<3cm r0 0.74 r1 0.62 both 0.55; no-cross frac 0.00
+B perceive higher | TARGET: cross step median 15; radial median r0 -5.6cm r1 -5.3cm; frac |inboard|<3cm r0 0.13 r1 0.25 both 0.06; no-cross frac 0.00
+B perceive higher | TRAIN : cross step median 26; radial median r0 -2.5cm r1 -2.4cm; frac |inboard|<3cm r0 0.60 r1 0.54 both 0.47; no-cross frac 0.00
+
+```

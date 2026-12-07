@@ -1,0 +1,6 @@
+OUTPUT of code run 69 of at most 150:
+```
+median lateral error during final descent band before commit: train (np.float32(0.0138), array([0.0083, 0.0266]), 99)  target (np.float32(0.0361), array([0.0223, 0.0466]), 17)
+lateral error when hand first below dz 0.07: train (np.float32(0.009), 98)  target (np.float32(0.0168), 20)
+
+```

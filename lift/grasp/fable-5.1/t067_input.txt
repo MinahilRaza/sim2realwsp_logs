@@ -1,0 +1,9 @@
+OUTPUT of code run 66 of at most 150:
+```
+s=0.5 | tg6 dz +1.09 a7 +0.46 | tg16 dz +1.13 a7 +0.50 | tg18 dz +0.31 a7 +0.21 | TRAIN hold mean|da_arm| 0.061 a7flip 0.015 | recovery mean|da| 0.025 a7flip 0.008
+s=0.4 | tg6 dz +1.09 a7 +0.45 | tg16 dz +1.17 a7 +0.48 | tg18 dz +0.33 a7 +0.22 | TRAIN hold mean|da_arm| 0.066 a7flip 0.019 | recovery mean|da| 0.025 a7flip 0.008
+s=0.0 TRAIN hold mean|da_arm| 0.088 a7flip 0.032
+saved; check cols 3,4 = 0.5*orig: 0.0  cols 56,57 B intact: 0.0
+['W0', 'b0']
+
+```

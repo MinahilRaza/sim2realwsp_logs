@@ -1,0 +1,22 @@
+OUTPUT of code run 65 of at most 150:
+```
+onsets [99, 91, 87, 88, 82, 94, 82, 96, 97, 90, 85, 100, 95, 93, 88, 87, 80, 99, 78, 63]
+pairs 200 mean |a7 diff| 0.14  mean|arm diff| 0.154
+joint_acc              swap-only: |da7| 0.089  |da arm| 0.092  signed da7 +0.015
+joint_vel              swap-only: |da7| 0.081  |da arm| 0.089  signed da7 +0.025
+gripper_qvel           swap-only: |da7| 0.033  |da arm| 0.047  signed da7 +0.023
+cube_quat              swap-only: |da7| 0.017  |da arm| 0.013  signed da7 +0.014
+gripper_to_cube_pos    swap-only: |da7| 0.015  |da arm| 0.022  signed da7 -0.013
+eef_quat               swap-only: |da7| 0.013  |da arm| 0.016  signed da7 +0.007
+gripper_qpos           swap-only: |da7| 0.010  |da arm| 0.023  signed da7 +0.003
+eef_quat_site          swap-only: |da7| 0.008  |da arm| 0.011  signed da7 +0.005
+joint_pos              swap-only: |da7| 0.006  |da arm| 0.012  signed da7 +0.001
+joint_pos_sin          swap-only: |da7| 0.006  |da arm| 0.011  signed da7 +0.001
+eef_pos                swap-only: |da7| 0.005  |da arm| 0.010  signed da7 -0.003
+joint_pos_cos          swap-only: |da7| 0.005  |da arm| 0.009  signed da7 -0.002
+cube_pos               swap-only: |da7| 0.005  |da arm| 0.008  signed da7 +0.003
+jacc0:0.009/0.023 jacc1:0.009/0.028 jacc2:0.049/0.029 jacc3:0.057/0.021 jacc4:0.018/0.038 jacc5:0.031/0.031 jacc6:0.032/0.047 jvel0:0.014/0.029 jvel1:0.012/0.010 jvel2:0.059/0.043 jvel3:0.010/0.024 jvel4:0.007/0.028 jvel5:0.045/0.024 jvel6:0.027/0.035 cq0:0.011/0.006 cq1:0.007/0.010 cq2:0.001/0.001 cq3:0.001/0.001 g2c:0.015/0.022 cube_pos:0.005/0.008
+only jvel+jacc from target: |da7| 0.122 |da arm| 0.130
+target obs but jvel+jacc from train: |da7 vs tg| 0.114 |da arm| 0.130
+
+```

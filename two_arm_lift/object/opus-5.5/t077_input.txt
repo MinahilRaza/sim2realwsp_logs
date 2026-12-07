@@ -1,0 +1,15 @@
+OUTPUT of code run 76 of at most 150:
+```
+vertical-only translation, TARGET hold: d v_up cmd r0 2.92 r1 4.59 mm/step -> approx shift 12.4 mm
+none TGT                  | r0 P(wedge) 0.211 wall<2.5 0.61 zone 0.68 @t23 | r1 P(wedge) 0.226 wall<2.5 0.70 zone 0.62 @t22 | P(no wedge both) 0.612
+none TRAIN                | r0 P(wedge) 0.127 wall<2.5 0.20 zone 0.68 @t29 | r1 P(wedge) 0.147 wall<2.5 0.35 zone 0.61 @t30 | P(no wedge both) 0.743
+vtransl TGT               | r0 P(wedge) 0.212 wall<2.5 0.61 zone 0.77 @t23 | r1 P(wedge) 0.215 wall<2.5 0.65 zone 0.77 @t23 | P(no wedge both) 0.619
+vtransl TRAIN             | r0 P(wedge) 0.099 wall<2.5 0.06 zone 0.49 @t26 | r1 P(wedge) 0.120 wall<2.5 0.23 zone 0.66 @t27 | P(no wedge both) 0.792
+vtransl+gate k2=3 k4=0 TGT| r0 P(wedge) 0.186 wall<2.5 0.48 zone 0.78 @t28 | r1 P(wedge) 0.102 wall<2.5 0.10 zone 0.65 @t31 | P(no wedge both) 0.729
+vtransl+gate k2=3 k4=0 TRAIN| r0 P(wedge) 0.089 wall<2.5 0.01 zone 0.57 @t46 | r1 P(wedge) 0.075 wall<2.5 0.00 zone 0.66 @t32 | P(no wedge both) 0.843
+vtransl+gate k2=3 k4=0.5 TGT| r0 P(wedge) 0.190 wall<2.5 0.50 zone 0.86 @t28 | r1 P(wedge) 0.090 wall<2.5 0.05 zone 0.72 @t30 | P(no wedge both) 0.736
+vtransl+gate k2=3 k4=0.5 TRAIN| r0 P(wedge) 0.097 wall<2.5 0.05 zone 0.60 @t43 | r1 P(wedge) 0.072 wall<2.5 0.00 zone 0.68 @t31 | P(no wedge both) 0.837
+vtransl+gate k2=4 k4=0.8 TGT| r0 P(wedge) 0.164 wall<2.5 0.37 zone 0.82 @t35 | r1 P(wedge) 0.088 wall<2.5 0.05 zone 0.68 @t30 | P(no wedge both) 0.761
+vtransl+gate k2=4 k4=0.8 TRAIN| r0 P(wedge) 0.091 wall<2.5 0.02 zone 0.66 @t43 | r1 P(wedge) 0.073 wall<2.5 0.00 zone 0.65 @t31 | P(no wedge both) 0.842
+
+```

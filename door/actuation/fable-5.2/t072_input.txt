@@ -1,0 +1,45 @@
+OUTPUT of code run 71 of at most 150:
+```
+
+TRAINING: engaged 94 of 100
+  engaged=True: n=94  arrival step (d<0.05): median 37 [30..65]  finger gap at arrival: median 14.6 mm [2.8..44.1]  step fingers open (>50 mm): median 46 [42..68]  open minus arrival: median 9 [1..16]
+  engaged=False: n=6  arrival step (d<0.05): median 34 [29..36]  finger gap at arrival: median 5.8 mm [2.8..20.6]  step fingers open (>50 mm): median 46 [42..116]  open minus arrival: median 12 [6..87]
+
+TARGET: engaged 19 of 20
+  engaged=True: n=19  arrival step (d<0.05): median 54 [44..84]  finger gap at arrival: median 27.4 mm [5.6..74.3]  step fingers open (>50 mm): median 56 [7..80]  open minus arrival: median 4 [-46..14]
+  engaged=False: n=1  arrival step (d<0.05): median 41 [41..41]  finger gap at arrival: median 12.7 mm [12.7..12.7]  step fingers open (>50 mm): median 52 [52..52]  open minus arrival: median 11 [11..11]
+
+not-engaged episodes in detail:
+    t_arr  gap_arr  f1_arr  t_open  engaged  t_closed  gap_min   d20   d40  q1_arr  proxy  dmin     env
+9      29    0.003   0.001     116    False        27    0.001 0.089 0.047   0.060  0.071 0.043   train
+11     32    0.004   0.002      45    False        29    0.002 0.104 0.039  -0.020  0.070 0.032   train
+34     36    0.021   0.010      42    False        28    0.001 0.114 0.045   0.016  0.064 0.041   train
+49     34    0.008   0.004      46    False        30    0.001 0.113 0.046   0.045  0.068 0.042   train
+56     34    0.004   0.002      62    False        31    0.001 0.119 0.045   0.028  0.054 0.041   train
+78     36    0.010   0.005      44    False        30    0.001 0.124 0.044   0.015  0.053 0.042   train
+9      41    0.013   0.006      52    False        32    0.001 0.128 0.051   0.032  0.071 0.044  target
+
+target episodes (all):
+    t_arr  gap_arr  f1_arr  t_open  engaged  t_closed  gap_min   d20   d40  q1_arr  proxy  dmin
+0      73    0.053   0.027      73     True        34    0.002 0.149 0.114  -0.046  0.058 0.006
+1      57    0.050   0.025      57     True        43    0.001 0.186 0.080  -0.054  0.051 0.008
+2      58    0.071   0.036      55     True        41    0.001 0.172 0.069   0.037  0.071 0.012
+3      54    0.035   0.018      60     True        37    0.001 0.175 0.079   0.009  0.057 0.009
+4      51    0.026   0.013      55     True        35    0.004 0.155 0.064   0.012  0.068 0.012
+5      44    0.006   0.003       7     True        36    0.004 0.140 0.058   0.012  0.073 0.016
+6      47    0.015   0.007      52     True        38    0.001 0.149 0.058  -0.016  0.066 0.012
+7      60    0.018   0.009      65     True        44    0.004 0.128 0.093  -0.029  0.062 0.009
+8      55    0.026   0.013      59     True        33    0.002 0.145 0.080  -0.019  0.063 0.010
+9      41    0.013   0.006      52    False        32    0.001 0.128 0.051   0.032  0.071 0.044
+10     50    0.029   0.014      54     True        36    0.002 0.147 0.060  -0.013  0.058 0.011
+11     44    0.010   0.005      58     True        36    0.004 0.144 0.056  -0.025  0.070 0.011
+12     52    0.023   0.011      56     True        35    0.004 0.159 0.063   0.011  0.068 0.010
+13     59    0.068   0.034      55     True        39    0.001 0.172 0.068   0.009  0.071 0.012
+14     58    0.074   0.037      54     True        40    0.002 0.173 0.072   0.030  0.072 0.015
+15     53    0.059   0.030      52     True        36    0.001 0.150 0.065   0.015  0.068 0.007
+16     54    0.026   0.013      58     True        38    0.001 0.154 0.071   0.002  0.057 0.010
+17     84    0.072   0.036      80     True        62    0.002 0.156 0.118  -0.082  0.065 0.009
+18     52    0.022   0.011      56     True        38    0.001 0.150 0.069  -0.017  0.061 0.007
+19     53    0.027   0.014       7     True        42    0.004 0.158 0.080  -0.011  0.059 0.007
+
+```

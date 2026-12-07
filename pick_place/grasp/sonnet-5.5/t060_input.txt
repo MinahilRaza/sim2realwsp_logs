@@ -1,0 +1,30 @@
+OUTPUT of code run 59 of at most 150:
+```
+TARGET actual hand displacement during closing (cm) and outcome
+ s 0 succ0 gap@t0 0.079 d8 [0.3 0.1 0. ] d14 [0.9 5.2 0.7] maxtilt(t0..+20) 76 grasp@-1 eef-milk at grasp nan eefz-milkz@grasp +nan
+ s 1 succ1 gap@t0 0.079 d8 [ 0.5 -1.3 -1.1] d14 [ 0.8  0.2 -0.4] maxtilt(t0..+20) 7 grasp@117 eef-milk at grasp 0.055 eefz-milkz@grasp +0.054
+ s 2 succ1 gap@t0 0.063 d8 [0.5 1.6 0.6] d14 [3.  4.2 3.6] maxtilt(t0..+20) 13 grasp@69 eef-milk at grasp 0.060 eefz-milkz@grasp +0.059
+ s 3 succ0 gap@t0 0.080 d8 [ 1.5 -2.   0.1] d14 [ 1.9 -2.8 -0.8] maxtilt(t0..+20) 22 grasp@-1 eef-milk at grasp nan eefz-milkz@grasp +nan
+ s 4 succ0 gap@t0 0.079 d8 [ 0.5 -0.4 -2.3] d14 [ 0.4 -1.2 -4.1] maxtilt(t0..+20) 16 grasp@110 eef-milk at grasp 0.025 eefz-milkz@grasp +0.025
+ s 5 succ1 gap@t0 0.079 d8 [ 0.8  0.7 -2.7] d14 [ 0.5 -0.4 -3.3] maxtilt(t0..+20) 5 grasp@104 eef-milk at grasp 0.054 eefz-milkz@grasp +0.054
+ s 6 succ1 gap@t0 0.059 d8 [-0.2  1.4  1.2] d14 [1.5 5.6 4.1] maxtilt(t0..+20) 7 grasp@-1 eef-milk at grasp nan eefz-milkz@grasp +nan
+ s 7 succ1 gap@t0 0.079 d8 [ 0.2 -0.6 -1.3] d14 [ 0.4  2.7 -0.5] maxtilt(t0..+20) 8 grasp@82 eef-milk at grasp 0.065 eefz-milkz@grasp +0.064
+ s 8 succ1 gap@t0 0.075 d8 [ 0.6  1.1 -0.2] d14 [2.  5.1 1.8] maxtilt(t0..+20) 10 grasp@-1 eef-milk at grasp nan eefz-milkz@grasp +nan
+ s 9 succ0 gap@t0 0.066 d8 [0.6 1.5 1.6] d14 [1.5 4.8 3.8] maxtilt(t0..+20) 14 grasp@-1 eef-milk at grasp nan eefz-milkz@grasp +nan
+ s10 succ0 gap@t0 0.062 d8 [0.5 0.9 1.3] d14 [1.9 3.8 3.6] maxtilt(t0..+20) 12 grasp@-1 eef-milk at grasp nan eefz-milkz@grasp +nan
+ s11 succ1 gap@t0 0.075 d8 [-0.2  0.  -3.3] d14 [-0.8 -0.2 -4.8] maxtilt(t0..+20) 3 grasp@100 eef-milk at grasp 0.056 eefz-milkz@grasp +0.055
+ s12 succ1 gap@t0 0.079 d8 [ 0.2  0.8 -2.9] d14 [-0.5  0.4 -4.4] maxtilt(t0..+20) 4 grasp@84 eef-milk at grasp 0.056 eefz-milkz@grasp +0.056
+ s13 succ1 gap@t0 0.077 d8 [ 0.5 -1.4 -1.5] d14 [ 0.3  0.2 -0.5] maxtilt(t0..+20) 4 grasp@107 eef-milk at grasp 0.063 eefz-milkz@grasp +0.063
+ s14 succ0 gap@t0 0.056 d8 [0.7 1.7 1.2] d14 [0.  4.5 2.2] maxtilt(t0..+20) 13 grasp@-1 eef-milk at grasp nan eefz-milkz@grasp +nan
+ s15 succ1 gap@t0 0.058 d8 [-0.4  0.5  0.8] d14 [1.7 2.8 4.2] maxtilt(t0..+20) 5 grasp@69 eef-milk at grasp 0.059 eefz-milkz@grasp +0.059
+ s17 succ0 gap@t0 0.079 d8 [ 1.3 -2.1 -0. ] d14 [ 1.2 -3.6 -0.4] maxtilt(t0..+20) 18 grasp@112 eef-milk at grasp 0.054 eefz-milkz@grasp +0.050
+ s18 succ0 gap@t0 0.079 d8 [0.6 0.4 0.5] d14 [0.5 4.4 1.5] maxtilt(t0..+20) 64 grasp@-1 eef-milk at grasp nan eefz-milkz@grasp +nan
+ s21 succ0 gap@t0 0.073 d8 [-0.5  0.5 -2.6] d14 [-0.7 -0.3 -3.4] maxtilt(t0..+20) 18 grasp@-1 eef-milk at grasp nan eefz-milkz@grasp +nan
+ s22 succ0 gap@t0 0.079 d8 [ 0.9 -0.1 -1.9] d14 [ 0.8 -0.  -4. ] maxtilt(t0..+20) 5 grasp@-1 eef-milk at grasp nan eefz-milkz@grasp +nan
+train: corr(eef z - milk z at grasp, open-cmd milk x) = 0.07 ; corr(dist, open x) = 0.04 ; n 67
+  eef-milk z in [-1,0.03): n3 open-cmd x median +0.021 success 1.00
+  eef-milk z in [0.03,0.045): n3 open-cmd x median +0.112 success 0.67
+  eef-milk z in [0.045,0.06): n54 open-cmd x median +0.061 success 0.98
+  eef-milk z in [0.06,1): n7 open-cmd x median +0.070 success 0.86
+
+```

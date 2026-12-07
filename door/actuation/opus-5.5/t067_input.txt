@@ -1,0 +1,10 @@
+OUTPUT of code run 61 of at most 150:
+```
+mean onset lead (rad handle-equiv) 0.44
+a1 (mean) vs added lead (rad): [0, 0.2, 0.4, 0.6, 0.8, 1.0, 1.2]
+orig       train hq.9-1.13: [0.99 0.96 0.89 0.77 0.58 0.38 0.21] | target pre-onset hq.9-1.13: [0.92 0.82 0.66 0.47 0.28 0.13 0.02]
+R1.0       train hq.9-1.13: [0.99 0.99 0.98 0.96 0.92 0.85 0.75] | target pre-onset hq.9-1.13: [0.99 0.98 0.94 0.88 0.78 0.66 0.53]
+RQ1+RJ.5   train hq.9-1.13: [1.   0.99 0.99 0.99 0.98 0.98 0.96] | target pre-onset hq.9-1.13: [1.   1.   0.99 0.99 0.98 0.96 0.94]
+RQ1+RJ1    train hq.9-1.13: [1. 1. 1. 1. 1. 1. 1.] | target pre-onset hq.9-1.13: [1. 1. 1. 1. 1. 1. 1.]
+
+```

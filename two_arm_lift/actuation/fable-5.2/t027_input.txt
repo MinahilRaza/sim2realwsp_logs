@@ -1,0 +1,28 @@
+OUTPUT of code run 26 of at most 150:
+```
+edited: ['W0', 'W1', 'W2', 'b0', 'b1', 'b2'] | shapes ok True | finite True | reproduces checked outputs: max diff 1.33e-15
+copied to /work/best_2: ['W0.npy', 'W1.npy', 'W2.npy', 'b0.npy', 'b1.npy', 'b2.npy']
+W0: 833 of 30464 entries changed
+b0: 7 of 256 entries changed
+W1: 4033 of 65536 entries changed
+b1: 256 of 256 entries changed
+W2: 1873 of 4096 entries changed
+b2: 16 of 16 entries changed
+pace by joint with the saved network:
+  reach 0-25      [0.93 1.03 0.86 0.87 0.9  1.14 1.42]  all joints 1.06
+  approach 25-40  [1.18 1.05 1.17 0.9  1.04 0.93 1.2 ]  all joints 1.08
+  lift 40-80      [1.31 1.09 1.22 1.15 1.03 1.1  1.18]  all joints 1.16
+  hold 150+       [1.09 0.84 1.05 0.98 0.93 0.95 0.77]  all joints 0.98
+seed 9 target episode: step | gap cm | v1 | joint-1 cmd original / first / second | joint-0 cmd original / second | gripper0 cmd original / second
+  8 |  -5.7 | 0.284 | +1.00 +1.00 +0.32 | +0.77 +0.34 | -1.00 -1.00
+ 10 |  -4.9 | 0.289 | +1.00 +1.00 +0.48 | +0.88 +0.28 | -1.00 -1.00
+ 12 |  -3.9 | 0.291 | +1.00 +1.00 +0.44 | +0.83 +0.16 | -0.80 -0.90
+ 14 |  -3.0 | 0.293 | +1.00 +1.00 +0.37 | +0.92 +0.12 | -0.36 -0.45
+ 16 |  -1.9 | 0.294 | +1.00 +0.90 +0.44 | +0.99 +0.09 | -0.10 -0.18
+ 18 |  -0.8 | 0.295 | +1.00 +0.56 +0.32 | +1.00 +0.10 | +0.06 +0.02
+ 20 |  -0.3 | 0.159 | +1.00 +1.00 +0.43 | +0.04 -0.63 | -0.24 -0.20
+ 22 |   0.3 | 0.172 | +1.00 +0.87 +0.48 | +0.84 +0.17 | +0.07 +0.07
+ 24 |   1.1 | 0.212 | +0.56 -0.05 -0.08 | +0.63 +0.48 | +0.01 -0.03
+notes updated
+
+```

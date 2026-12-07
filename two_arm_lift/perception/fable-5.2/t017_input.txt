@@ -1,0 +1,24 @@
+OUTPUT of code run 16 of at most 150:
+```
+robot0 residual rms per joint (mrad):
+   train twins of target successes  [0.14 0.31 0.54 0.37 0.21 0.21 0.45]
+   target successes                 [0.14 0.3  0.54 0.4  0.19 0.23 0.42]
+   train twins of target failures   [0.15 0.43 0.58 0.48 0.16 0.28 0.35]
+   target failures                  [0.2  0.71 0.77 0.61 0.22 0.47 0.55]
+   pre-contact window: train twins  [0.2  0.33 0.81 0.68 0.2  0.34 0.38]
+   pre-contact window: target       [0.2  0.31 0.8  0.67 0.2  0.34 0.39]
+robot1 residual rms per joint (mrad):
+   train twins of target successes  [0.13 0.32 0.51 0.6  0.23 0.47 0.46]
+   target successes                 [0.13 0.3  0.53 0.59 0.25 0.44 0.45]
+   train twins of target failures   [0.17 0.5  0.67 0.62 0.27 0.54 0.51]
+   target failures                  [0.19 0.63 0.82 0.75 0.29 0.68 0.55]
+   pre-contact window: train twins  [0.16 0.36 0.61 0.89 0.3  0.46 0.51]
+   pre-contact window: target       [0.17 0.32 0.65 0.97 0.3  0.45 0.49]
+robot0 train twins: opening change per step over the first 4 consecutive closing commands: mean -4.03 mm, sd 0.52 (n=19)
+robot0 target: opening change per step over the first 4 consecutive closing commands: mean -4.09 mm, sd 0.48 (n=18)
+robot1 train twins: opening change per step over the first 4 consecutive closing commands: mean -3.87 mm, sd 0.66 (n=20)
+robot1 target: opening change per step over the first 4 consecutive closing commands: mean -4.04 mm, sd 0.66 (n=20)
+train twins: corr(dq_t, a_t) = 0.961, corr(dq_t, a_t-1) = 0.971
+target: corr(dq_t, a_t) = 0.962, corr(dq_t, a_t-1) = 0.971
+
+```

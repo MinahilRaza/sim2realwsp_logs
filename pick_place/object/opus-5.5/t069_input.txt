@@ -1,0 +1,8 @@
+OUTPUT of code run 68 of at most 150:
+```
+ORIG train geom                    succ 0.27 | grasp 0.98 1st-try 0.61 depth med 0.036 | released 0.98 rel-step med 172 | min bottom@cross med 0.845
+   agree with recorded 0.41  release pos sample [[-0.864, -0.314, 0.867], [0.136, -0.482, 0.786], [0.033, 0.164, 1.076], [0.192, -0.245, 0.85], [-0.842, -0.089, 0.904], [-0.448, -0.181, 1.008]]
+   target20 pred [0 0 1 0 0 0 0 0 1 0 1 0 0 1 0 0 0 0 0 0]  rec [1 0 1 1 0 0 1 1 1 1 1 1 1 0 0 0 0 0 0 0]  agree 0.6
+ORIG target geom                   succ 0.35 | grasp 0.93 1st-try 0.24 depth med 0.031 | released 0.93 rel-step med 164 | min bottom@cross med 0.852
+
+```

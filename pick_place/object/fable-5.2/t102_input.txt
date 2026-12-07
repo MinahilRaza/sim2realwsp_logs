@@ -1,0 +1,14 @@
+OUTPUT of code run 101 of at most 150:
+```
+tr: grasp half-gap = 12.8 mm * (|cos|+|sin|) + 6.0 mm   (n=87, corr 0.51, rms resid 2.70 mm) | at aligned (1.0): 18.8, diagonal (1.414): 24.2
+tg: grasp half-gap = 22.6 mm * (|cos|+|sin|) + -5.0 mm   (n=10, corr 0.86, rms resid 1.49 mm) | at aligned (1.0): 17.7, diagonal (1.414): 27.0
+pooled k, b: [13.4  5.4]
+TARGET site -1 cm rel. top (n=20): carton half-extent along fingers med 22.5 max 24.3 | |side offset| mm med 11.2 p90 21.5 max 24.6 | required half-gap: med 32.0 p90 45.1 p95 45.9 max 47.9 | frac > 32.3: 0.50 | recorded half-gap med 30.5; frac recorded < required: 0.55
+TARGET site +0 cm rel. top (n=20): carton half-extent along fingers med 22.9 max 24.3 | |side offset| mm med 11.2 p90 21.9 max 25.3 | required half-gap: med 33.0 p90 45.4 p95 45.7 max 46.1 | frac > 32.3: 0.55 | recorded half-gap med 30.5; frac recorded < required: 0.55
+TARGET site +1 cm rel. top (n=13): carton half-extent along fingers med 22.8 max 24.3 | |side offset| mm med 5.6 p90 12.0 max 16.9 | required half-gap: med 28.5 p90 34.9 p95 37.5 max 40.8 | frac > 32.3: 0.31 | recorded half-gap med 30.1; frac recorded < required: 0.38
+TRAIN  site -1 cm rel. top (n=99): carton half-extent along fingers med 22.7 max 24.3 | |side offset| mm med 6.7 p90 22.6 max 64.0 | required half-gap: med 28.6 p90 44.1 p95 53.0 max 86.2 | frac > 32.3: 0.39 | recorded half-gap med 36.8; frac recorded < required: 0.27
+TRAIN  site +0 cm rel. top (n=91): carton half-extent along fingers med 22.6 max 24.3 | |side offset| mm med 6.2 p90 14.3 max 61.8 | required half-gap: med 28.5 p90 36.5 p95 39.9 max 83.4 | frac > 32.3: 0.27 | recorded half-gap med 33.4; frac recorded < required: 0.15
+TRAIN  site +1 cm rel. top (n=76): carton half-extent along fingers med 22.4 max 24.3 | |side offset| mm med 4.5 p90 12.1 max 41.1 | required half-gap: med 26.3 p90 35.6 p95 39.9 max 61.5 | frac > 32.3: 0.21 | recorded half-gap med 32.8; frac recorded < required: 0.14
+target, at top crossing: recorded half-gap minus required (mm) | failures: [-23.8 -21.6   7.5  -2.7   5.5  -3.6 -14.4  -1.4 -19.5 -13.9] | successes: [-16.1   9.1   4.6  -5.8   2.8   4.6   4.3   7.8  -0.5   7.6]
+
+```

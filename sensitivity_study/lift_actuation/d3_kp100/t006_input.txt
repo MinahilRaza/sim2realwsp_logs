@@ -1,0 +1,35 @@
+OUTPUT of code run 5 of at most 150:
+```
+reach t30 
+ diag Kq [ -42.058    -9.7758 -100.1315  -21.7316  -35.5691  -25.4298  -49.2268] diag Kv [-1.8874 -1.7138 -9.4167 -0.2757 -9.0794 -1.3524 -4.9626] diag Ka [-0.0471 -0.2399  0.0021  0.0852  0.1189 -0.1235  0.1351]
+ sv Kq [128.8  56.3  48.7  36.1  26.5  13.5   0.3] sv Kv [13.   11.54  9.74  3.18  2.49  1.37  0.65] sv Ka [0.819 0.725 0.32  0.24  0.182 0.026 0.   ]
+  d 0 spec(first 2 states) [[(np.float64(1.17), np.float64(2.3)), (np.float64(1.003), inf), (np.float64(0.893), np.float64(338.0)), (np.float64(0.851), np.float64(5.7))], [(np.float64(1.227), np.float64(2.0)), (np.float64(1.003), inf), (np.float64(0.92), inf), (np.float64(0.865), inf)]]
+  d 1 spec(first 2 states) [[(np.float64(1.215), np.float64(4.8)), (np.float64(1.023), np.float64(9.7)), (np.float64(1.003), inf), (np.float64(0.988), np.float64(7.1))], [(np.float64(1.128), np.float64(4.2)), (np.float64(1.003), inf), (np.float64(0.973), np.float64(8.3)), (np.float64(0.949), np.float64(6.4))]]
+  d 3 spec(first 2 states) [[(np.float64(1.15), np.float64(10.0)), (np.float64(1.13), np.float64(11.8)), (np.float64(1.097), np.float64(16.5)), (np.float64(1.057), np.float64(2.8))], [(np.float64(1.178), np.float64(11.5)), (np.float64(1.092), np.float64(8.9)), (np.float64(1.078), np.float64(15.2)), (np.float64(1.051), np.float64(2.7))]]
+reach t50 
+ diag Kq [-48.7818 -10.8038 -96.9991 -20.7404 -39.2596 -28.9902 -53.697 ] diag Kv [-2.2902 -1.5083 -9.2003 -1.8759 -9.2076 -2.1034 -4.1881] diag Ka [-0.0764 -0.3363  0.0096  0.088   0.1734 -0.268   0.1472]
+ sv Kq [130.7  62.   51.9  35.1  30.2  16.4   0.5] sv Kv [13.28 11.85  9.18  3.93  3.51  1.11  0.64] sv Ka [0.861 0.844 0.401 0.233 0.159 0.099 0.041]
+  d 0 spec(first 2 states) [[(np.float64(1.348), np.float64(2.0)), (np.float64(1.062), np.float64(5.4)), (np.float64(0.996), inf), (np.float64(0.881), np.float64(192.9))], [(np.float64(1.453), np.float64(2.0)), (np.float64(0.994), inf), (np.float64(0.917), inf), (np.float64(0.881), np.float64(284.0))]]
+  d 1 spec(first 2 states) [[(np.float64(1.24), np.float64(4.5)), (np.float64(1.118), np.float64(8.8)), (np.float64(0.996), inf), (np.float64(0.929), np.float64(4.6))], [(np.float64(1.188), np.float64(4.2)), (np.float64(1.091), np.float64(7.5)), (np.float64(0.994), inf), (np.float64(0.927), np.float64(3.9))]]
+  d 3 spec(first 2 states) [[(np.float64(1.191), np.float64(10.1)), (np.float64(1.13), np.float64(16.0)), (np.float64(1.087), np.float64(10.8)), (np.float64(1.074), np.float64(2.7))], [(np.float64(1.155), np.float64(12.4)), (np.float64(1.124), np.float64(9.0)), (np.float64(1.091), np.float64(2.7)), (np.float64(1.044), np.float64(12.6))]]
+near t75 
+ diag Kq [ -58.1816  -10.2916 -105.9652  -18.9629  -45.0592  -28.8132  -59.7653] diag Kv [ -4.1491  -0.6451 -10.5224  -2.8046  -8.5354  -1.1339  -4.2878] diag Ka [-0.0534 -0.363   0.0129  0.0623  0.2221 -0.1764  0.1456]
+ sv Kq [146.7  72.7  56.5  33.7  29.6  17.5   3.7] sv Kv [13.12 11.99  9.81  5.18  4.58  1.05  0.19] sv Ka [0.906 0.83  0.462 0.335 0.25  0.168 0.046]
+  d 0 spec(first 2 states) [[(np.float64(0.959), np.float64(121.1)), (np.float64(0.903), np.float64(97.2)), (np.float64(0.901), np.float64(5.7)), (np.float64(0.9), np.float64(3.1))], [(np.float64(1.199), np.float64(2.0)), (np.float64(0.962), inf), (np.float64(0.945), np.float64(5.0)), (np.float64(0.88), inf)]]
+  d 1 spec(first 2 states) [[(np.float64(1.136), np.float64(5.6)), (np.float64(1.045), np.float64(7.7)), (np.float64(0.963), np.float64(116.5)), (np.float64(0.904), np.float64(86.9))], [(np.float64(1.099), np.float64(5.0)), (np.float64(1.076), np.float64(8.2)), (np.float64(0.967), np.float64(4.5)), (np.float64(0.96), inf)]]
+  d 3 spec(first 2 states) [[(np.float64(1.168), np.float64(11.1)), (np.float64(1.137), np.float64(13.0)), (np.float64(1.013), np.float64(17.4)), (np.float64(0.969), np.float64(112.2))], [(np.float64(1.19), np.float64(10.8)), (np.float64(1.114), np.float64(14.9)), (np.float64(1.065), np.float64(10.0)), (np.float64(1.036), np.float64(2.7))]]
+hold t250 
+ diag Kq [-50.8503  -7.5776 -68.3084 -24.4681 -45.5981 -31.4953 -71.9466] diag Kv [ -6.3589  -0.1622 -12.6402  -1.9723  -6.8091  -0.8068  -4.7734] diag Ka [-0.0632 -0.2981 -0.0511  0.0112  0.2774 -0.0075  0.2477]
+ sv Kq [112.5  80.9  67.1  40.7  29.2  16.2   5. ] sv Kv [15.97 10.88  9.09  6.35  2.93  2.01  0.17] sv Ka [0.942 0.629 0.512 0.352 0.294 0.108 0.009]
+  d 0 spec(first 2 states) [[(np.float64(1.204), np.float64(2.0)), (np.float64(0.995), np.float64(3.9)), (np.float64(0.964), inf), (np.float64(0.905), np.float64(179.8))], [(np.float64(1.498), np.float64(2.0)), (np.float64(1.396), np.float64(5.3)), (np.float64(0.998), np.float64(2.2)), (np.float64(0.975), np.float64(37.0))]]
+  d 1 spec(first 2 states) [[(np.float64(1.15), np.float64(7.2)), (np.float64(1.126), np.float64(4.3)), (np.float64(0.963), inf), (np.float64(0.94), np.float64(8.6))], [(np.float64(1.404), np.float64(4.5)), (np.float64(1.324), np.float64(9.0)), (np.float64(1.098), np.float64(6.6)), (np.float64(1.054), np.float64(4.5))]]
+  d 3 spec(first 2 states) [[(np.float64(1.139), np.float64(14.3)), (np.float64(1.101), np.float64(9.0)), (np.float64(1.075), np.float64(12.8)), (np.float64(1.048), np.float64(2.7))], [(np.float64(1.275), np.float64(9.6)), (np.float64(1.229), np.float64(16.2)), (np.float64(1.18), np.float64(12.6)), (np.float64(1.126), np.float64(2.7))]]
+hold t400 
+ diag Kq [-47.456   -5.8002 -65.9813 -21.0649 -42.3948 -24.8253 -66.0347] diag Kv [ -6.0363   0.0289 -10.302   -1.4298  -7.1121  -0.7333  -5.4476] diag Ka [-0.0587 -0.2277 -0.0302  0.0027  0.2095  0.0454  0.2234]
+ sv Kq [103.7  70.   64.6  32.1  24.6  16.3   4.8] sv Kv [14.55 10.87  8.25  5.97  2.34  1.58  0.74] sv Ka [0.914 0.565 0.447 0.333 0.303 0.156 0.019]
+  d 0 spec(first 2 states) [[(np.float64(1.071), np.float64(2.0)), (np.float64(0.956), np.float64(918.7)), (np.float64(0.939), np.float64(97.1)), (np.float64(0.893), inf)], [(np.float64(1.108), np.float64(4.5)), (np.float64(0.95), np.float64(25.1)), (np.float64(0.933), inf), (np.float64(0.918), np.float64(72.5))]]
+  d 1 spec(first 2 states) [[(np.float64(1.042), np.float64(3.8)), (np.float64(1.037), np.float64(4.8)), (np.float64(0.955), np.float64(759.5)), (np.float64(0.942), np.float64(91.4))], [(np.float64(1.179), np.float64(7.6)), (np.float64(1.134), np.float64(5.3)), (np.float64(0.997), np.float64(29.0)), (np.float64(0.979), np.float64(9.5))]]
+  d 3 spec(first 2 states) [[(np.float64(1.108), np.float64(10.1)), (np.float64(1.033), np.float64(12.7)), (np.float64(1.023), np.float64(2.6)), (np.float64(0.988), np.float64(19.5))], [(np.float64(1.165), np.float64(13.7)), (np.float64(1.118), np.float64(10.7)), (np.float64(1.076), np.float64(15.8)), (np.float64(1.021), np.float64(37.0))]]
+dominant action period (steps) by joint, median over ep: T [np.float64(2.1), np.float64(2.1), np.float64(2.1), np.float64(2.3), np.float64(2.3), np.float64(2.3), np.float64(2.3)] G [np.float64(16.7), np.float64(75.0), np.float64(13.0), np.float64(87.5), np.float64(16.2), np.float64(23.0), np.float64(15.8)]
+
+```

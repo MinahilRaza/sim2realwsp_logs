@@ -1,0 +1,24 @@
+OUTPUT of code run 17 of at most 150:
+```
+far t60 out7 mean/frac>0 by width (vel 0, then closing 0.1 m/s total) [(0.08, -0.86, 0.0), (0.07, -0.94, 0.0), (0.06, -1.05, 0.0), (0.05, -1.17, 0.0), (0.04, -1.28, 0.0)] [(0.075, -0.58), (0.065, -0.65), (0.055, -0.72)]
+    arm out (joints 1,3,5) at width .08 vs .05: [2.18 1.57 0.31] [2.18 1.11 0.89]
+pre (-8) out7 mean/frac>0 by width (vel 0, then closing 0.1 m/s total) [(0.08, -0.13, 0.17), (0.07, -0.2, 0.04), (0.06, -0.3, 0.04), (0.05, -0.39, 0.04), (0.04, -0.47, 0.04)] [(0.075, 0.29), (0.065, 0.24), (0.055, 0.19)]
+    arm out (joints 1,3,5) at width .08 vs .05: [1.07 1.36 0.46] [0.73 0.99 1.25]
+near(-4) out7 mean/frac>0 by width (vel 0, then closing 0.1 m/s total) [(0.08, 0.09, 0.79), (0.07, 0.02, 0.46), (0.06, -0.07, 0.33), (0.05, -0.16, 0.17), (0.04, -0.25, 0.08)] [(0.075, 0.5), (0.065, 0.45), (0.055, 0.39)]
+    arm out (joints 1,3,5) at width .08 vs .05: [0.76 1.19 0.46] [0.38 0.82 1.23]
+hold out7 by width [(0.06, 1.05, 0.0), (0.05, 0.99, 0.0), (0.04, 0.88, 0.0), (0.03, 0.75, 0.0), (0.02, 0.63, 0.0)]
+hold out7 at actual width, finger vel opening .05, closing .05: 0.58 1.26
+pj10           train calm hold    d3 med 0.947 p95 0.973 unst 0.000 | d4 unst 0.010
+pj10           tgt held           d3 med 0.788 p95 0.925 unst 0.000 | d4 unst 0.000
+pj10           train grasp/lift   d3 med 0.861 p95 0.941 unst 0.000 | d4 unst 0.000
+pj10+lead.05   train calm hold    d3 med 0.947 p95 0.986 unst 0.000 | d4 unst 0.156
+pj10+lead.05   tgt held           d3 med 0.780 p95 0.883 unst 0.000 | d4 unst 0.000
+pj10+lead.05   train grasp/lift   d3 med 0.838 p95 0.920 unst 0.000 | d4 unst 0.000
+pj10+lead.15   train calm hold    d3 med 1.005 p95 1.057 unst 0.500 | d4 unst 0.760
+pj10+lead.15   tgt held           d3 med 0.833 p95 0.920 unst 0.000 | d4 unst 0.000
+pj10+lead.15   train grasp/lift   d3 med 0.885 p95 0.954 unst 0.000 | d4 unst 0.004
+lead.15 only   train calm hold    d3 med 1.461 p95 1.547 unst 1.000 | d4 unst 1.000
+lead.15 only   tgt held           d3 med 1.195 p95 1.327 unst 0.978 | d4 unst 0.985
+lead.15 only   train grasp/lift   d3 med 1.297 p95 1.404 unst 1.000 | d4 unst 1.000
+
+```

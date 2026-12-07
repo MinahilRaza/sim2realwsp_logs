@@ -1,0 +1,21 @@
+OUTPUT of code run 74 of at most 150:
+```
+/opt/python/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/opt/python/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+TRAIN100 | mean|da| t<30: mean 0.0004 max 0.0005 | t30-60: mean 0.0030 max 0.0727 | t>=60: mean 0.0396 95% 0.0526 max 0.0556 | frac steps with any |da|>0.3 (t>=60): mean 0.001 max 0.059 | max |da| in t<45: 0.327
+TARGET20 | mean|da| t<30: mean 0.0005 max 0.0007 | t30-60: mean 0.0163 max 0.1173 | t>=60: mean 0.0822 95% 0.1114 max 0.1275 | frac steps with any |da|>0.3 (t>=60): mean 0.086 max 0.700 | max |da| in t<45: 0.446
+train eps with largest mean change (t>=60): [87 58 39 15 36] [0.056 0.054 0.054 0.053 0.053]
+target eps with largest mean change (t>=60): [ 1  9  8 16 18] [0.128 0.111 0.101 0.1   0.1  ]
+s-bin: n | mean d a7 | mean d j3 | mean d j2 | mean d j5
+  [-0.050,-0.020):    327 | -0.268 | -0.461 | -0.015 | -0.136
+  [-0.020,-0.005):    619 | -0.180 | -0.028 | -0.047 | -0.077
+  [-0.005,+0.005):   6317 | +0.013 | +0.014 | +0.003 | +0.008
+  [+0.005,+0.015):  22234 | +0.094 | +0.079 | +0.027 | +0.049
+  [+0.015,+0.025):  13179 | +0.116 | +0.078 | +0.047 | +0.070
+  [+0.025,+0.035):   4690 | +0.132 | +0.056 | +0.061 | +0.093
+  [+0.035,+0.060):   5434 | +0.211 | +0.191 | +0.119 | +0.129
+edited: ['W0', 'b0']
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 79 of at most 150:
+```
+train states / original            open commands in [rev-2, rev+12]: mean 0.01, share of states with any 0.01, with a run >=3: 0.00 | min a7 in window: p10 0.78 median 3.00 | simulated opening 12 steps after reversal (no carton in model): median 32.9 mm
+train states / edit d0.7 k2.0      open commands in [rev-2, rev+12]: mean 0.30, share of states with any 0.18, with a run >=3: 0.00 | min a7 in window: p10 -0.36 median 1.01 | simulated opening 12 steps after reversal (no carton in model): median 22.7 mm
+train states / edit d0.7 k2.5      open commands in [rev-2, rev+12]: mean 0.63, share of states with any 0.36, with a run >=3: 0.00 | min a7 in window: p10 -0.71 median 0.54 | simulated opening 12 steps after reversal (no carton in model): median 23.5 mm
+train states / edit d0.7 k3.0      open commands in [rev-2, rev+12]: mean 1.02, share of states with any 0.46, with a run >=3: 0.02 | min a7 in window: p10 -0.94 median 0.08 | simulated opening 12 steps after reversal (no carton in model): median 23.5 mm
+target states / original           open commands in [rev-2, rev+12]: mean 0.00, share of states with any 0.00, with a run >=3: 0.00 | min a7 in window: p10 0.97 median 2.62 | simulated opening 12 steps after reversal (no carton in model): median 29.4 mm
+target states / edit d0.7 k2.0     open commands in [rev-2, rev+12]: mean 0.80, share of states with any 0.20, with a run >=3: 0.05 | min a7 in window: p10 -0.40 median 1.06 | simulated opening 12 steps after reversal (no carton in model): median 18.8 mm
+target states / edit d0.7 k2.5     open commands in [rev-2, rev+12]: mean 1.15, share of states with any 0.25, with a run >=3: 0.10 | min a7 in window: p10 -0.65 median 0.75 | simulated opening 12 steps after reversal (no carton in model): median 18.8 mm
+target states / edit d0.7 k3.0     open commands in [rev-2, rev+12]: mean 1.65, share of states with any 0.45, with a run >=3: 0.10 | min a7 in window: p10 -1.13 median 0.50 | simulated opening 12 steps after reversal (no carton in model): median 20.5 mm
+train recorded hold phase: original min a7 median 4.04 (p10 2.95); edited min a7 median 1.85 (p10 0.54); episodes with any open command 4 of 77; open-command steps 5 of 1500
+target recorded hold phase: original min a7 median 4.30 (p10 2.28); edited min a7 median 1.80 (p10 -0.22); episodes with any open command 1 of 8; open-command steps 3 of 294
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of code run 24 of at most 150:
+```
+end-of-episode carton z: train mean 0.87251645 std 0.014798964 | target mean 0.8765217 per-step std 0.009182113 -> z bias late 0.0040052533
+carry-phase rel (gripper frame) train mean [-0.0114  0.0142  0.0442] std [0.0125 0.0067 0.0112]  n 44
+carry-phase rel target after removing R^T b: mean [-0.0215  0.0218  0.0429] std [0.0056 0.0055 0.0048]  n 6  (diff [-0.0101  0.0076 -0.0013] , SE~ [0.0051 0.0027 0.0046] )
+carry world offset train [-0.0052  0.0042 -0.0488] | target-b [-0.0132  0.0013 -0.0523]  diff [-0.008  -0.0029 -0.0035]
+
+```

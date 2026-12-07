@@ -1,0 +1,18 @@
+OUTPUT of code run 30 of at most 150:
+```
+fixed-shoulder IK: eef shift [0.01   0.006  0.0056]  dq [ 12.547   0.     -6.287  -0.009  25.105   0.065 -18.843]  | min-norm dq [-0.001  0.092  0.001  0.027 -0.     0.066 -0.002]
+virtual target init vs train init: max |diff| in joints 779.596  g2h0 0.0172  s at home 5/50/95: [-0.35 -0.01  0.4 ]
+
+progress-indexed virtualisation, perceived offset in feedback joints only (shoulder truthful), exact, TARGET starts (100 seeds), b=0.084
+ fixed-shoulder, z_ref 0.014 r0: touch in 0.67; t_touch 10/50/90 [13.6 22.  41.8]; sd mm 10/25/50/75 [-13.3  -7.4  -1.6   7.2]; share sd>4mm 0.33; straddle 0.75; g2h_local at touch median [ 29.2  62.8 -20.4] mm
+ fixed-shoulder, z_ref 0.014 r1: touch in 1.00; t_touch 10/50/90 [ 8.9 13.  20. ]; sd mm 10/25/50/75 [-7.1 -1.5  5.5 12.5]; share sd>4mm 0.57; straddle 0.71; g2h_local at touch median [  6.4  55.6 -19.3] mm
+     path z_ref 0.014 r0 median eef (radial y, z) mm in pot frame at t=(0, 10, 20, 25, 30, 40): (85,127) (90,118) (103,102) (108,100) (110,97) (112,96)
+     path z_ref 0.014 r1 median eef (radial y, z) mm in pot frame at t=(0, 10, 20, 25, 30, 40): (88,129) (107,104) (129,79) (143,65) (154,57) (172,43)
+ fixed-shoulder, z_ref 0.02 r0: touch in 0.69; t_touch 10/50/90 [15. 24. 46.]; sd mm 10/25/50/75 [-19.7  -7.   -1.1   5.2]; share sd>4mm 0.33; straddle 0.77; g2h_local at touch median [ 35.2  61.  -20.5] mm
+ fixed-shoulder, z_ref 0.02 r1: touch in 1.00; t_touch 10/50/90 [ 7.  13.  21.1]; sd mm 10/25/50/75 [-7.1 -3.5  5.2 10.8]; share sd>4mm 0.53; straddle 0.71; g2h_local at touch median [  7.6  55.4 -19.5] mm
+     path z_ref 0.02 r0 median eef (radial y, z) mm in pot frame at t=(0, 10, 20, 25, 30, 40): (85,127) (92,117) (105,102) (111,100) (112,98) (118,95)
+     path z_ref 0.02 r1 median eef (radial y, z) mm in pot frame at t=(0, 10, 20, 25, 30, 40): (88,129) (108,104) (134,77) (145,66) (158,56) (181,44)
+ min-norm IK (shoulder included), z_ref 0.014 r0: touch in 1.00; t_touch 10/50/90 [ 9.  15.  21.1]; sd mm 10/25/50/75 [-16.4  -7.9  -3.6   1.7]; share sd>4mm 0.21; straddle 0.78; g2h_local at touch median [-12.6  51.8 -19.1] mm
+ min-norm IK (shoulder included), z_ref 0.014 r1: touch in 1.00; t_touch 10/50/90 [ 9. 15. 23.]; sd mm 10/25/50/75 [-9.6 -6.   0.3  7.9]; share sd>4mm 0.37; straddle 0.95; g2h_local at touch median [-28.8  55.2 -19.8] mm
+
+```

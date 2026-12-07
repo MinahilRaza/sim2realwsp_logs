@@ -1,0 +1,18 @@
+OUTPUT of code run 23 of at most 150:
+```
+joint_pos          R2 of 1-step dO ~ J dq: [1. 1. 1. 1. 1. 1. 1.]
+joint_pos_cos      R2 of 1-step dO ~ J dq: [0.65 0.68 0.9  0.98 0.85 0.52 1.  ]
+joint_pos_sin      R2 of 1-step dO ~ J dq: [1.   0.99 1.   1.   1.   1.   1.  ]
+eef_pos            R2 of 1-step dO ~ J dq: [0.95 0.99 0.96]
+eef_quat           R2 of 1-step dO ~ J dq: [0.81 0.99 0.96 0.87]
+eef_quat_site      R2 of 1-step dO ~ J dq: [0.97 0.99 0.92 0.91]
+handle_to_eef_pos  R2 of 1-step dO ~ J dq: [0.72 0.95 0.81]
+door_to_eef_pos    R2 of 1-step dO ~ J dq: [0.96 0.98 0.96]
+tau=0.00  mean|pi(lead o_t)-pi(o_t+2)| per joint [0.131 0.08  0.089 0.101 0.182 0.241 0.114] avg 0.1341  vs o_t+3 avg 0.1664
+tau=0.05  mean|pi(lead o_t)-pi(o_t+2)| per joint [0.132 0.079 0.088 0.1   0.186 0.241 0.118] avg 0.1347  vs o_t+3 avg 0.1677
+tau=0.10  mean|pi(lead o_t)-pi(o_t+2)| per joint [0.134 0.079 0.088 0.099 0.19  0.241 0.124] avg 0.1364  vs o_t+3 avg 0.1696
+tau=0.15  mean|pi(lead o_t)-pi(o_t+2)| per joint [0.138 0.08  0.089 0.099 0.196 0.242 0.131] avg 0.1392  vs o_t+3 avg 0.1722
+tau=0.20  mean|pi(lead o_t)-pi(o_t+2)| per joint [0.143 0.083 0.089 0.098 0.202 0.243 0.14 ] avg 0.1427  vs o_t+3 avg 0.1755
+tau=0.30  mean|pi(lead o_t)-pi(o_t+2)| per joint [0.154 0.091 0.093 0.099 0.216 0.245 0.16 ] avg 0.1513  vs o_t+3 avg 0.1835
+
+```

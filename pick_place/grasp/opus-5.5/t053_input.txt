@@ -1,0 +1,11 @@
+OUTPUT of code run 51 of at most 150:
+```
+train closing states n 1451 dz mean/median -22.3 -21.9 frac dz>0 0.12
+target closing states n 565
+  orig dz mean/median -15.9 -18.8 frac>0 0.29
+  FixA dz mean/median -22.4 -23.2 frac>0 0.26
+pre-lift: train n 1212 dz med -25.4 frac>0 0.05 | tg orig med -22.7 frac>0 0.07 | tg A med -33.2 frac>0 0.04 n 392
+already lifting target closing states n 173 orig frac>0 0.79 A frac>0 0.75
+closing steps per ep: train median 12.0  target median 19.0
+
+```

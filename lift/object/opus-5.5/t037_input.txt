@@ -1,0 +1,20 @@
+OUTPUT of code run 36 of at most 150:
+```
+weight lift 0.0689  net reading deficit 0.0312  scale 1.452
+dA_s [ 0.     -0.135  -0.0087  0.0697  0.      0.0668 -0.0029]
+edit    env      phase     n  mean_abs_arm  max_abs_arm  dlift  grip_change
+ E1s  train appr_early  3000        0.0000       0.0000 0.0000          0.0
+ E1s  train  appr_near  4700        0.0007       0.1345 0.0016          0.0
+ E1s  train      table   655        0.0252       0.1350 0.0646          0.0
+ E1s  train      carry 37008        0.0390       0.1350 0.0974          0.0
+ E1s  train      empty  1287        0.0389       0.1350 0.0953          0.0
+ E1s target appr_early   600        0.0000       0.0000 0.0000          0.0
+ E1s target  appr_near  1044        0.0003       0.1212 0.0007          0.0
+ E1s target      table   144        0.0219       0.1350 0.0542          0.0
+ E1s target      carry  7095        0.0380       0.1350 0.0951          0.0
+ E1s target      empty   100        0.0267       0.1350 0.0476          0.0
+pred rise target 0.64 cm, train 0.64 cm
+train carry frac |pre-clip|>1 joints1,3,5 orig: [0.01  0.065 0.003]  edited: [0.019 0.067 0.007]
+target carry frac |pre-clip|>1 joints1,3,5 orig: [0.006 0.055 0.004]  edited: [0.015 0.059 0.014]
+
+```

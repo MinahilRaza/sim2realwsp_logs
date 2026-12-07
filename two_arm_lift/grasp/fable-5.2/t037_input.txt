@@ -1,0 +1,23 @@
+OUTPUT of code run 36 of at most 150:
+```
+edited tensors: ['W0', 'b0']
+columns changed: [67 68]  max |db0| 0.00707909409598613
+train   closing&hover&near         n=  328 | orig:  -12.2 (0.08) saved:  -19.9 (0.00)
+train   closing&near(all)          n=  654 | orig:  -15.4 (0.05) saved:  -21.1 (0.00)
+train   stopped-on-handle&hover    n=29423 | orig:  +16.6 (0.91) saved:  +16.5 (0.91)
+train   stopped-on-handle(all)     n=32229 | orig:  +17.9 (0.92) saved:  +17.8 (0.92)
+target  closing&hover&near         n=  171 | orig:   -1.1 (0.37) saved:  -12.0 (0.10)
+target  closing&near(all)          n=  279 | orig:   -0.0 (0.41) saved:  -10.3 (0.16)
+target  stopped-on-handle&hover    n= 4553 | orig:  +11.6 (0.80) saved:  +11.6 (0.80)
+target  stopped-on-handle(all)     n= 5020 | orig:  +13.5 (0.81) saved:  +13.5 (0.81)
+frozen arrival (96 train-episode states) finger rate 0.2 orig  closing : lift0 mean   -9.5 frac>5 0.15
+frozen arrival (96 train-episode states) finger rate 0.2 orig  stopped : lift0 mean  +17.3 frac>5 0.80
+frozen arrival (96 train-episode states) finger rate 0.2 saved closing : lift0 mean  -20.5 frac>5 0.00
+frozen arrival (96 train-episode states) finger rate 0.2 saved stopped : lift0 mean  +17.3 frac>5 0.80
+frozen arrival (96 train-episode states) finger rate 0.1 orig  closing : lift0 mean   +0.8 frac>5 0.42
+frozen arrival (96 train-episode states) finger rate 0.1 orig  stopped : lift0 mean  +17.3 frac>5 0.80
+frozen arrival (96 train-episode states) finger rate 0.1 saved closing : lift0 mean  -10.8 frac>5 0.15
+frozen arrival (96 train-episode states) finger rate 0.1 saved stopped : lift0 mean  +17.3 frac>5 0.80
+['b0.npy', 'W0.npy']
+
+```

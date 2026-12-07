@@ -1,0 +1,14 @@
+OUTPUT of code run 8 of at most 150:
+```
+up axis in obj frame (train ep0): [0. 0. 1.]
+train episodes ever tipped>70: 22 / 100
+  resting tipped carton z: median 0.8379 min 0.8231 max 0.8636 n=5155
+  min eef z over all: 0.8296, p1 0.8750
+target episodes ever tipped>70: 6 / 20
+  resting tipped carton z: median 0.8382 min 0.8364 max 0.8533 n=1415
+  min eef z over all: 0.8309, p1 0.8340
+target per-episode max tilt: [ 18  25  24  26  90  30  32  19  14  36  74  19  40  92 101  20  91  91
+  61  65]
+train(matched) max tilt: [19 59 27 51 55 54 14 41 14 15 91 37 46 14 92 42 47 59 47 19]
+
+```

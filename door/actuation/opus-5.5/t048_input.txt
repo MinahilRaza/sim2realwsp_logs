@@ -1,0 +1,18 @@
+OUTPUT of code run 44 of at most 150:
+```
+mean joint offset target - train(same ep, same handle angle); dt = steps target - train
+hq>0.15 succ: n=11 dq=[ 0.05 -0.   -0.06 -0.01 -0.    0.01 -0.  ] |dq|max-mean=0.06 dt= 40.3 dquat=0.013
+hq>0.15 fail: n=8 dq=[ 0.06  0.01 -0.06  0.01 -0.01  0.01  0.  ] |dq|max-mean=0.06 dt= 32.4 dquat=0.024
+hq>0.30 succ: n=11 dq=[ 0.05  0.01 -0.06 -0.02 -0.01  0.02 -0.01] |dq|max-mean=0.06 dt= 45.3 dquat=0.018
+hq>0.30 fail: n=8 dq=[ 0.05  0.01 -0.05  0.01 -0.    0.01 -0.  ] |dq|max-mean=0.06 dt= 34.4 dquat=0.022
+hq>0.60 succ: n=11 dq=[ 0.06  0.02 -0.06 -0.01 -0.01  0.04 -0.  ] |dq|max-mean=0.06 dt= 56.8 dquat=0.039
+hq>0.60 fail: n=8 dq=[ 0.05  0.01 -0.05  0.   -0.01  0.01 -0.  ] |dq|max-mean=0.08 dt= 38.6 dquat=0.051
+hq>0.90 succ: n=11 dq=[ 0.08  0.05 -0.06 -0.02 -0.    0.08 -0.  ] |dq|max-mean=0.08 dt= 71.2 dquat=0.067
+hq>0.90 fail: n=7 dq=[ 0.11  0.08 -0.09 -0.02  0.    0.11 -0.  ] |dq|max-mean=0.12 dt= 71.1 dquat=0.113
+hq>1.00 succ: n=11 dq=[ 0.09  0.07 -0.07 -0.02  0.    0.09 -0.  ] |dq|max-mean=0.10 dt= 78.3 dquat=0.088
+hq>1.00 fail: n=7 dq=[ 0.13  0.11 -0.1  -0.02  0.    0.14 -0.  ] |dq|max-mean=0.14 dt= 81.3 dquat=0.150
+train    q(hq=1.0)-q(hq=0.3): [ 0.23  0.32 -0.13  0.08  0.01  0.27 -0.  ]  sd [0.03 0.04 0.03 0.02 0.01 0.03 0.  ]
+tg succ  q(hq=1.0)-q(hq=0.3): [ 0.25  0.36 -0.14  0.08  0.02  0.32 -0.  ]  sd [0.02 0.03 0.01 0.01 0.01 0.03 0.  ]
+tg fail  q(hq=1.0)-q(hq=0.3): [ 0.34  0.47 -0.21  0.09  0.03  0.4  -0.  ]  sd [0.02 0.03 0.02 0.01 0.   0.02 0.  ]
+
+```

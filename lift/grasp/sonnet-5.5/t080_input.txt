@@ -1,0 +1,14 @@
+OUTPUT of code run 79 of at most 150:
+```
+pinched-tilted states: train 256 in 11 eps (final success of those eps 0.73) ; target 636 in 4 eps, success 0.75
+train eps: [10, 16, 18, 37, 52, 66, 67, 82, 84, 86, 88]  target eps: [0, 8, 16, 18]
+n states 892
+scale 1.0: mean cos-to-lift -0.29  frac cos>0.3 0.18  mean|arm| 0.56  a7>0 frac 0.93
+scale 0.5: mean cos-to-lift +0.03  frac cos>0.3 0.23  mean|arm| 0.67  a7>0 frac 0.93
+scale 0.25: mean cos-to-lift +0.13  frac cos>0.3 0.27  mean|arm| 0.78  a7>0 frac 0.93
+scale 0.0: mean cos-to-lift +0.19  frac cos>0.3 0.31  mean|arm| 0.90  a7>0 frac 0.93
+ep    10    16    18    37    52    66    67    82    84    86    88    1000  1008  1016  1018
+c1    0.33  0.07  0.26  0.02  0.48  0.53  0.07  0.68  0.63  0.01  0.46 -0.85 -0.36 -0.50 -0.43
+c025  0.17  0.21  0.30  0.12  0.50  0.53  0.09  0.68  0.59 -0.22  0.43 -0.84 -0.39  0.21 -0.05
+
+```

@@ -1,0 +1,15 @@
+OUTPUT of code run 21 of at most 150:
+```
+top units by |pre-activation shift|: [119  74  38 244 253 210  34 145 179 251  81 152] [0.201 0.2   0.192 0.188 0.186 0.186 0.176 0.167 0.163 0.153 0.15  0.147]
+top   5 units: fraction of full action change explained 0.12; cmd disp change (mm) [ 0.59 -0.25 -0.12] vs full [3.32 2.03 1.2 ]; grip0 change -0.005 vs full -0.057
+top  10 units: fraction of full action change explained 0.23; cmd disp change (mm) [0.33 0.24 0.24] vs full [3.32 2.03 1.2 ]; grip0 change -0.011 vs full -0.057
+top  20 units: fraction of full action change explained 0.41; cmd disp change (mm) [1.35 0.71 0.44] vs full [3.32 2.03 1.2 ]; grip0 change -0.018 vs full -0.057
+top  40 units: fraction of full action change explained 0.68; cmd disp change (mm) [2.46 0.8  0.44] vs full [3.32 2.03 1.2 ]; grip0 change -0.041 vs full -0.057
+top  80 units: fraction of full action change explained 0.87; cmd disp change (mm) [3.14 0.98 0.57] vs full [3.32 2.03 1.2 ]; grip0 change -0.039 vs full -0.057
+pot_pos x: ||W0[:,i]*delta_i|| = 0.416
+handle0_xpos x: ||W0[:,i]*delta_i|| = 0.139
+handle1_xpos x: ||W0[:,i]*delta_i|| = 0.129
+gripper0_to_handle0 x: ||W0[:,i]*delta_i|| = 0.686
+gripper1_to_handle1 x: ||W0[:,i]*delta_i|| = 0.708
+
+```

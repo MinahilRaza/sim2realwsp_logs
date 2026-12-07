@@ -1,0 +1,15 @@
+OUTPUT of code run 109 of at most 150:
+```
+train n 96  corr(decisive, g_tc) 0.05  corr(decisive, g_tc6) 0.21  corr(decisive, t_turn) -0.15  corr(openfrac, g_tc6) 0.29
+   low-decisive half: mean g_tc 0.0251 g_tc6 0.0334 t_turn 144 succ 0.96 | high half: g_tc 0.0244 g_tc6 0.0337 t_turn 132 succ 1.00
+target n 20  corr(decisive, g_tc) 0.12  corr(decisive, g_tc6) 0.4  corr(decisive, t_turn) -0.39  corr(openfrac, g_tc6) -0.21
+   low-decisive half: mean g_tc 0.0228 g_tc6 0.0297 t_turn 208 succ 0.80 | high half: g_tc 0.0244 g_tc6 0.0326 t_turn 164 succ 0.90
+      env  ep  decisive  openfrac  nwin   g_tc  g_tc6  t_turn  succ
+10  train  11     0.333     0.583    12  0.028  0.033     500     0
+53  train  56     0.342     0.605    38  0.040  0.040     500     0
+19  train  20     0.500     0.750    12  0.031  0.038     171     1
+48  train  51     0.636     0.818    11  0.030  0.038     161     1
+16  train  17     0.538     0.769    13  0.036  0.039     154     1
+92  train  96     0.545     0.818    11  0.027  0.036     153     1
+
+```

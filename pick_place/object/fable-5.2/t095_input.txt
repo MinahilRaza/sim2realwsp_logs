@@ -1,0 +1,63 @@
+OUTPUT of code run 94 of at most 150:
+```
+TRAIN  episodes reaching depth>=3.0 cm near first touch: 19 of 100 | success among them 0.63 (overall 0.86)
+   of these, fingers still >3 mm wider than the eventual grasp at depth 3.0: n=9, success 0.89 | steps from depth 3.0 to both-pad grasp: med 3.0 max 18
+   depth 3.0 reached BEFORE the carton first moved: n=6, success 0.67
+TARGET episodes reaching depth>=3.0 cm near first touch: 5 of 20 | success among them 1.00 (overall 0.50)
+   of these, fingers still >3 mm wider than the eventual grasp at depth 3.0: n=3, success 1.00 | steps from depth 3.0 to both-pad grasp: med 2.0 max 3
+   depth 3.0 reached BEFORE the carton first moved: n=1, success 1.00
+    ep   succ   fm  t_depth3_minus_fm  depth_at_fm  f_at_depth3  f_grasp  f_excess_at_depth3  steps_depth3_to_grasp  max_depth
+1    3   True  100                  4         2.90        25.63    20.90                4.72                    3.0       3.07
+2    7   True   74                 -1         3.04        29.25    21.50                7.75                    6.0       5.43
+4   35   True   99                 -1         3.10        30.28    21.82                8.46                    2.0       4.14
+7   50   True   66                 -6         4.55        32.55    20.33               12.22                   18.0       7.53
+8   51   True   70                  1         2.71        25.85    20.26                5.59                   17.0       5.57
+10  66   True   78                  0         2.67        31.35    25.37                5.99                    3.0       3.12
+11  72   True   83                 -1         3.38        30.29    23.34                6.95                    1.0       4.34
+14  80  False   98                 -8         3.80        39.83    24.46               15.37                   14.0       4.67
+17  94   True  105                  0         2.92        25.23    21.63                3.60                    2.0       3.28
+   ep  succ  fm  t_depth3_minus_fm  depth_at_fm  f_at_depth3  f_grasp  f_excess_at_depth3  steps_depth3_to_grasp  max_depth
+0   6  True  88                  0         2.77        31.56    22.07                9.50                      3       3.18
+1   7  True  80                  3         1.75        23.01    20.34                2.66                     -1       3.36
+2   8  True  72                 -1         3.06        31.50    27.45                4.04                      2       3.22
+3   9  True  82                  0         2.96        27.62    23.56                4.05                      1       3.19
+4  10  True  71                  5         1.78        29.28    27.16                2.12                      0       3.10
+train first-touch depth -9.00..1.00: n=24 success 0.83
+train first-touch depth 1.00..1.75: n=18 success 0.72
+train first-touch depth 1.75..2.50: n=40 success 0.95
+train first-touch depth 2.50..3.00: n=12 success 0.92
+train first-touch depth 3.00..9.00: n=6 success 0.67
+TG  D d0=.013 fs=35        n= 20 | min half-gap while above top+0.5cm: med 32.8 p10 11.2 | dive rate -1..+1 cm: med 3.1 mm/step (n=20)
+      half-gap first <= 31 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.80 | palm-first(>3.3) 0.20 | never 0.00 || depth p10 2.10 med 2.53 p90 3.54
+      half-gap first <= 29 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.80 | palm-first(>3.3) 0.20 | never 0.00 || depth p10 2.48 med 2.91 p90 3.94
+      half-gap first <= 25 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.25 | palm-first(>3.3) 0.75 | never 0.00 || depth p10 2.86 med 3.61 p90 4.55
+TRs D d0=.013 fs=35        n=100 | min half-gap while above top+0.5cm: med 32.8 p10 8.1 | dive rate -1..+1 cm: med 3.3 mm/step (n=98)
+      half-gap first <= 31 mm: shallow(<1.75) 0.01 | good(1.75-3.3) 0.88 | palm-first(>3.3) 0.09 | never 0.02 || depth p10 1.97 med 2.50 p90 3.15
+      half-gap first <= 29 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.76 | palm-first(>3.3) 0.22 | never 0.02 || depth p10 2.37 med 2.92 p90 3.61
+      half-gap first <= 25 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.26 | palm-first(>3.3) 0.72 | never 0.02 || depth p10 2.90 med 3.76 p90 5.05
+TG  D d0=.016 fs=35        n= 20 | min half-gap while above top+0.5cm: med 32.9 p10 30.7 | dive rate -1..+1 cm: med 3.1 mm/step (n=20)
+      half-gap first <= 31 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.65 | palm-first(>3.3) 0.35 | never 0.00 || depth p10 2.23 med 2.77 p90 3.77
+      half-gap first <= 29 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.55 | palm-first(>3.3) 0.45 | never 0.00 || depth p10 2.60 med 3.22 p90 4.06
+      half-gap first <= 25 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.20 | palm-first(>3.3) 0.80 | never 0.00 || depth p10 3.01 med 4.12 p90 5.14
+TRs D d0=.016 fs=35        n=100 | min half-gap while above top+0.5cm: med 32.8 p10 11.2 | dive rate -1..+1 cm: med 3.3 mm/step (n=98)
+      half-gap first <= 31 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.78 | palm-first(>3.3) 0.20 | never 0.02 || depth p10 2.35 med 2.88 p90 3.78
+      half-gap first <= 29 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.51 | palm-first(>3.3) 0.47 | never 0.02 || depth p10 2.78 med 3.29 p90 4.26
+      half-gap first <= 25 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.12 | palm-first(>3.3) 0.86 | never 0.02 || depth p10 3.26 med 4.18 p90 5.26
+TG  D d0=.013 fs=36        n= 20 | min half-gap while above top+0.5cm: med 35.5 p10 35.2 | dive rate -1..+1 cm: med 2.9 mm/step (n=20)
+      half-gap first <= 31 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.90 | palm-first(>3.3) 0.10 | never 0.00 || depth p10 2.15 med 2.66 p90 3.28
+      half-gap first <= 29 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.70 | palm-first(>3.3) 0.30 | never 0.00 || depth p10 2.54 med 3.14 p90 3.71
+      half-gap first <= 25 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.30 | palm-first(>3.3) 0.70 | never 0.00 || depth p10 2.96 med 3.91 p90 4.87
+TRs D d0=.013 fs=36        n=100 | min half-gap while above top+0.5cm: med 35.5 p10 8.0 | dive rate -1..+1 cm: med 3.3 mm/step (n=94)
+      half-gap first <= 31 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.79 | palm-first(>3.3) 0.15 | never 0.06 || depth p10 2.18 med 2.65 p90 3.49
+      half-gap first <= 29 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.63 | palm-first(>3.3) 0.31 | never 0.06 || depth p10 2.59 med 3.08 p90 3.87
+      half-gap first <= 25 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.27 | palm-first(>3.3) 0.66 | never 0.07 || depth p10 3.02 med 3.71 p90 5.36
+TG  D d0=.016 fs=36        n= 20 | min half-gap while above top+0.5cm: med 35.5 p10 35.2 | dive rate -1..+1 cm: med 2.9 mm/step (n=20)
+      half-gap first <= 31 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.75 | palm-first(>3.3) 0.25 | never 0.00 || depth p10 2.42 med 3.14 p90 3.48
+      half-gap first <= 29 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.45 | palm-first(>3.3) 0.55 | never 0.00 || depth p10 2.88 med 3.54 p90 3.89
+      half-gap first <= 25 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.10 | palm-first(>3.3) 0.90 | never 0.00 || depth p10 3.34 med 3.97 p90 4.77
+TRs D d0=.016 fs=36        n=100 | min half-gap while above top+0.5cm: med 35.5 p10 9.1 | dive rate -1..+1 cm: med 3.3 mm/step (n=94)
+      half-gap first <= 31 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.68 | palm-first(>3.3) 0.26 | never 0.06 || depth p10 2.52 med 2.89 p90 3.72
+      half-gap first <= 29 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.43 | palm-first(>3.3) 0.51 | never 0.06 || depth p10 2.90 med 3.36 p90 4.17
+      half-gap first <= 25 mm: shallow(<1.75) 0.00 | good(1.75-3.3) 0.09 | palm-first(>3.3) 0.84 | never 0.07 || depth p10 3.36 med 4.08 p90 5.36
+
+```

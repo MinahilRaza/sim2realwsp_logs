@@ -1,0 +1,16 @@
+OUTPUT of code run 10 of at most 150:
+```
+tr min hq -0.465 per-ep min (first 20) [-0.065 -0.003 -0.002 -0.001 -0.002 -0.001 -0.002 -0.001 -0.017 -0.265
+ -0.002 -0.002 -0.002 -0.002 -0.002 -0.002 -0.002 -0.147 -0.001 -0.013]
+tg min hq -0.014 per-ep min (first 20) [-0.002 -0.003 -0.014 -0.002 -0.014 -0.002 -0.002 -0.002 -0.002 -0.002
+ -0.002 -0.002 -0.002 -0.003 -0.003 -0.002 -0.002 -0.002 -0.002 -0.002]
+bin, n, dhq/step, |track err|, sum|a|
+tr (0.0, np.int64(2048), np.float32(0.009), np.float32(0.0716), np.float32(3.55))  tg (0.0, np.int64(452), np.float32(0.0087), np.float32(0.0661), np.float32(3.33))
+tr (0.2, np.int64(1137), np.float32(0.0166), np.float32(0.0735), np.float32(3.57))  tg (0.2, np.int64(384), np.float32(0.0121), np.float32(0.0581), np.float32(2.86))
+tr (0.4, np.int64(1279), np.float32(0.0145), np.float32(0.0771), np.float32(3.8))  tg (0.4, np.int64(341), np.float32(0.0099), np.float32(0.0565), np.float32(2.74))
+tr (0.6, np.int64(1469), np.float32(0.0129), np.float32(0.0823), np.float32(4.07))  tg (0.6, np.int64(307), np.float32(0.0083), np.float32(0.0577), np.float32(2.79))
+tr (0.8, np.int64(1422), np.float32(0.0132), np.float32(0.0818), np.float32(4.03))  tg (0.8, np.int64(158), np.float32(0.0094), np.float32(0.0601), np.float32(2.89))
+tr (1.0, np.int64(1132), np.float32(0.0171), np.float32(0.0824), np.float32(4.06))  tg (1.0, np.int64(51), np.float32(0.0154), np.float32(0.0633), np.float32(3.08))
+tr (1.2, np.int64(836), np.float32(0.0221), np.float32(0.0803), np.float32(4.02))  tg (1.2, np.int64(22), np.float32(0.0198), np.float32(0.0749), np.float32(3.62))
+
+```

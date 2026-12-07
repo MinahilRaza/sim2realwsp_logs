@@ -1,0 +1,18 @@
+OUTPUT of code run 34 of at most 150:
+```
+edited: ['W2', 'b2']
+TARGET mean |delta clipped action| per dim by phase:
+  far approach (d>0.06)        n=  1740 [0.057 0.    0.065 0.    0.082 0.08  0.06  0.   ]  mean|a_orig| wrist: 0.2
+  near approach (d<=0.06)      n=   543 [0.064 0.    0.146 0.    0.102 0.077 0.09  0.   ]  mean|a_orig| wrist: 0.27
+  closing (0.022<f<0.0385)     n=   581 [0.155 0.    0.18  0.    0.182 0.206 0.175 0.   ]  mean|a_orig| wrist: 0.51
+  lifted/hold (cube z>0.835)   n=  5952 [0.135 0.    0.169 0.    0.191 0.128 0.203 0.   ]  mean|a_orig| wrist: 0.5
+TRAIN mean |delta clipped action| per dim by phase:
+  far approach (d>0.06)        n=  5813 [0.041 0.    0.036 0.    0.063 0.082 0.039 0.   ]  mean|a_orig| wrist: 0.14
+  near approach (d<=0.06)      n=  2023 [0.057 0.    0.084 0.    0.059 0.068 0.037 0.   ]  mean|a_orig| wrist: 0.15
+  closing (0.022<f<0.0385)     n=  2076 [0.103 0.    0.142 0.    0.154 0.209 0.129 0.   ]  mean|a_orig| wrist: 0.4
+  lifted/hold (cube z>0.835)   n= 37124 [0.134 0.    0.217 0.    0.141 0.143 0.154 0.   ]  mean|a_orig| wrist: 0.42
+train-env loop osc |eig| (approach|hold): orig []
+train-env loop max|eig| (kp50, delay0): orig {'app': 0.997, 'hold': 0.937}  edited {'app': 0.997, 'hold': 0.947}
+1175
+
+```

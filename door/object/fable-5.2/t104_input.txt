@@ -1,0 +1,16 @@
+OUTPUT of code run 103 of at most 150:
+```
+O_s layout check: True True
+full-data constants reproduce saved ones: |A diff| 0.0e+00, |g diff| 0.0e+00
+half-data vs full-data: max |A diff| 0.0191 (scale 3.14), max |g diff| 0.0009 (scale 0.115), n states for g: 1342 vs 2663
+                           phase      n  half_al  full_al  half_n  full_n  half_u  full_u  max_abs_diff_mm
+0  approach d<0.10,|q|<0.1,h<.05   1834   -43.89   -43.89    2.57    2.46    4.20    4.24             0.14
+1                    q 0.10-0.30    710   -41.86   -41.88   -1.16   -1.28    0.86    0.87             0.13
+2                    q 0.30-0.50    573   -41.38   -41.40   -1.82   -1.92    0.57    0.55             0.12
+3                    q 0.50-0.70    712   -42.70   -42.72   -0.94   -1.04    0.15    0.12             0.11
+4                    q 0.70-0.90    712   -45.06   -45.09    0.23    0.14   -0.94   -0.99             0.11
+5                    q 0.90-1.13    750   -48.08   -48.12    1.37    1.29   -2.56   -2.60             0.12
+6                  pull .05<h<.3   2323   -48.73   -48.81    1.03    1.02   -0.60   -0.59             0.14
+7                      hold h>.3  14699   -44.46   -44.54    0.16    0.15   -1.37   -1.41             0.14
+
+```

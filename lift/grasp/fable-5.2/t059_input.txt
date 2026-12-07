@@ -1,0 +1,23 @@
+OUTPUT of code run 58 of at most 150:
+```
+train holds  : gy mean  +0.16 sd  1.72 | midpoint mean  -0.42 sd  0.69 | gy + midpoint: mean  -0.27 sd  1.62 | slope gy~mid -0.85
+target holds : gy mean  -0.17 sd  2.84 | midpoint mean  -0.09 sd  2.91 | gy + midpoint: mean  -0.26 sd  2.14 | slope gy~mid -0.71
+ep6 stall    : gy mean +10.32 sd  0.43 | midpoint mean -10.14 sd  0.37 | gy + midpoint: mean  +0.18 sd  0.34 | slope gy~mid -0.73
+ep16 jam     : gy mean  +9.35 sd  0.26 | midpoint mean -11.35 sd  0.61 | gy + midpoint: mean  -1.99 sd  0.45 | slope gy~mid -0.32
+ep18 jam     : gy mean +11.02 sd  2.19 | midpoint mean  -9.32 sd  3.77 | gy + midpoint: mean  +1.70 sd  5.23 | slope gy~mid +0.30
+approach (t=5..75, all train eps): |midpoint| mean 0.0181 mm, max 0.0808 mm
+all train states with gripper >45 mm above cube: n=8475, |midpoint| mean 0.0252 mm, 99th pct 0.0876, max 1.5673
+sanity: max |G1(obs) - original(obs with gy+midpoint)| = 5.589177795584099e-08
+normalised clip check: max |x8| over all data 5.64 (clip 10)
+
+group: drive base -> F1 -> G1 | a1 base -> G1 | a7 base -> G1 (flips) | mean |d arm a| under G1
+  train hold            : drive +0.012 -> +0.014 -> +0.016 | a1 -0.025 -> -0.032 | a7 +0.55 -> +0.55 (flips 0.007) | mean|d arm| 0.0107 max 0.362
+  target hold           : drive +0.059 -> +0.062 -> +0.061 | a1 -0.078 -> -0.084 | a7 +0.53 -> +0.54 (flips 0.008) | mean|d arm| 0.0438 max 0.818
+  ep6 stall             : drive +0.052 -> +0.095 -> +0.183 | a1 -0.072 -> -0.339 | a7 +0.47 -> +0.42 (flips 0.049) | mean|d arm| 0.2490 max 1.241
+  ep16 jam              : drive -0.067 -> -0.015 -> +0.129 | a1 +0.189 -> -0.184 | a7 +0.77 -> +0.73 (flips 0.000) | mean|d arm| 0.3018 max 1.029
+  ep18 jam              : drive -0.145 -> -0.108 -> -0.048 | a1 +0.169 -> -0.073 | a7 +0.26 -> +0.27 (flips 0.000) | mean|d arm| 0.2431 max 1.050
+  approach t=30-75      : drive -0.245 -> -0.245 -> -0.245 | a1 +1.000 -> +1.000 | a7 -0.66 -> -0.66 (flips 0.000) | mean|d arm| 0.0004 max 0.004
+  pre-close t=76-84     : drive -0.286 -> -0.284 -> -0.285 | a1 +0.978 -> +0.977 | a7 -0.27 -> -0.27 (flips 0.001) | mean|d arm| 0.0023 max 0.284
+  closing/lift t=85-104 : drive +0.105 -> +0.104 -> +0.109 | a1 -0.062 -> -0.070 | a7 +0.51 -> +0.51 (flips 0.004) | mean|d arm| 0.0194 max 1.181
+
+```

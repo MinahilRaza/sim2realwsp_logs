@@ -1,0 +1,19 @@
+OUTPUT of code run 16 of at most 150:
+```
+train reach {'n': 1150, 'd2a': array([0.537, 0.332, 0.277, 0.473, 0.578, 0.782, 0.499], dtype=float32), 'd2a_g': np.float32(0.939), 'vrms': array([0.099, 0.115, 0.122, 0.052, 0.05 , 0.043, 0.03 ], dtype=float32)}
+train turn {'n': 2435, 'd2a': array([0.555, 0.16 , 0.425, 0.569, 0.499, 0.592, 0.408], dtype=float32), 'd2a_g': np.float32(1.359), 'vrms': array([0.085, 0.11 , 0.054, 0.046, 0.015, 0.084, 0.01 ], dtype=float32)}
+train pull {'n': 655, 'd2a': array([0.163, 0.176, 0.155, 0.261, 0.284, 0.487, 0.285], dtype=float32), 'd2a_g': np.float32(0.669), 'vrms': array([0.116, 0.061, 0.027, 0.063, 0.011, 0.094, 0.013], dtype=float32)}
+train open {'n': 5720, 'd2a': array([0.026, 0.018, 0.028, 0.036, 0.022, 0.043, 0.022], dtype=float32), 'd2a_g': np.float32(0.074), 'vrms': array([0.018, 0.008, 0.007, 0.017, 0.003, 0.014, 0.002], dtype=float32)}
+target reach {'n': 1718, 'd2a': array([0.21 , 0.268, 0.197, 0.312, 0.326, 0.379, 0.285], dtype=float32), 'd2a_g': np.float32(0.559), 'vrms': array([0.083, 0.091, 0.092, 0.057, 0.038, 0.04 , 0.031], dtype=float32)}
+target turn {'n': 5293, 'd2a': array([0.23 , 0.15 , 0.27 , 0.309, 0.256, 0.335, 0.175], dtype=float32), 'd2a_g': np.float32(0.572), 'vrms': array([0.055, 0.07 , 0.039, 0.021, 0.021, 0.06 , 0.01 ], dtype=float32)}
+target pull {'n': 547, 'd2a': array([0.11 , 0.13 , 0.07 , 0.121, 0.152, 0.216, 0.171], dtype=float32), 'd2a_g': np.float32(0.493), 'vrms': array([0.07 , 0.034, 0.014, 0.04 , 0.01 , 0.07 , 0.01 ], dtype=float32)}
+target open {'n': 2402, 'd2a': array([0.011, 0.009, 0.016, 0.017, 0.012, 0.019, 0.009], dtype=float32), 'd2a_g': np.float32(0.051), 'vrms': array([0.01 , 0.008, 0.009, 0.015, 0.002, 0.012, 0.002], dtype=float32)}
+j 0 acf diff turn train [ 1.   -0.79  0.49 -0.31  0.21 -0.15  0.13 -0.11]  target [ 1.    0.11  0.02 -0.5  -0.4  -0.32  0.09  0.33]
+j 1 acf diff turn train [ 1.   -0.49  0.02 -0.02  0.09 -0.08  0.04  0.  ]  target [ 1.   -0.12 -0.06 -0.23 -0.21 -0.1   0.03  0.2 ]
+<cell-16>:23: RuntimeWarning: invalid value encountered in scalar divide
+  vals.append([ (x[:-l]*x[l:]).mean()/(x*x).mean() if l>0 else 1 for l in range(L)])
+j 3 acf diff turn train [ 1. nan nan nan nan nan nan nan]  target [ 1. nan nan nan nan nan nan nan]
+j 5 acf diff turn train [ 1.   -0.63  0.19 -0.14  0.13 -0.05  0.   -0.01]  target [ 1.    0.22 -0.05 -0.45 -0.5  -0.32 -0.03  0.38]
+j 7 acf diff turn train [ 1.   -0.64  0.15 -0.03  0.01  0.02 -0.03  0.02]  target [ 1.    0.27  0.02 -0.49 -0.63 -0.39  0.05  0.44]
+
+```

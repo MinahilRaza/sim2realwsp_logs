@@ -1,0 +1,17 @@
+OUTPUT of code run 5 of at most 150:
+```
+TRAIN  sanity: n=9411, mean(d_true - d_read)=-0.00002, max|diff|=0.02567
+TARGET        : n=1987, mean(d_true - d_read)=-0.00464, std=0.00447
+train  bias estimate [m] = [-0. -0. -0.]  intercept=-2.814e-06  (-> implied sigma if b known: 0.0000)  resid std 2.27e-05
+target bias estimate [m] = [ 0.0098 -0.0005 -0.0004]  intercept=1.066e-04  (-> implied sigma if b known: 0.0018)  resid std 7.32e-04
+target, read-distance in [0.00, 0.08): n=758  bias=[ 0.0074 -0.0002 -0.0004]
+target, read-distance in [0.08, 0.20): n=959  bias=[ 0.0078 -0.0006 -0.0034]
+target, read-distance in [0.20, 1.00): n=270  bias=[ 0.0174 -0.0004 -0.007 ]
+bias removed [0. 0. 0.]: mean(d_true - d_corr)=-0.00464  rms=0.00644
+bias removed [0.01 0.   0.  ]: mean(d_true - d_corr)=-0.00035  rms=0.00373
+
+min true distance before/without lift (grasp bonus removed where r>0.444):
+ train[0:20] [0.0042 0.0233 0.0168 0.0056 0.011  0.0145 0.0109 0.0036 0.0015 0.0135 0.0117 0.0079 0.0024 0.0081 0.0146 0.004  0.0006 0.0073 0.01   0.0031]
+ target      [0.0019 0.0218 0.0159 0.0079 0.0092 0.0048 0.0129 0.0058 0.0016 0.014  0.0022 0.0046 0.0082 0.0062 0.0078 0.0081 0.0017 0.0025 0.0008 0.0021]
+
+```

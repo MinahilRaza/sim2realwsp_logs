@@ -1,0 +1,33 @@
+OUTPUT of code run 32 of at most 150:
+```
+in-hand far-side states: n 122, mean cube y 19.5 mm, mean g2c y 3.0 mm
+
+orig
+  lateral equilibrium shift: far-side +0.1 mm (target +8.8), near-side +0.8 mm (target -1.7)
+  pre-lift a1: all -0.075 | far-side +0.004 | cube y>25mm -0.156 | a7>0 0.977 | ep 6 stall a1 -0.056 a7 +0.480
+  approach states: mean |change| a1 0.0000 a3 0.0000 a5 0.0000 a7 0.0000 | closing trigger step on recorded states: mean shift +0.00, max |shift| 0
+  steady hold: change in mean a1 +0.0000 a3 +0.0000 a5 +0.0000 a7>0 0.792 (orig 0.792) | early hold: a1 +0.0000 a7>0 0.878 (orig 0.878)
+  in-hand far-side lateral drive -4.375 mm/step (negative = towards preferred position)
+
+full remap g=1.4
+  lateral equilibrium shift: far-side +8.9 mm (target +8.8), near-side -1.0 mm (target -1.7)
+  pre-lift a1: all +0.052 | far-side +0.254 | cube y>25mm +0.148 | a7>0 0.987 | ep 6 stall a1 +0.406 a7 +0.572
+  approach states: mean |change| a1 0.0000 a3 0.0266 a5 0.0759 a7 0.1173 | closing trigger step on recorded states: mean shift -3.76, max |shift| 30
+  steady hold: change in mean a1 +0.0113 a3 +0.0024 a5 +0.0039 a7>0 0.793 (orig 0.792) | early hold: a1 +0.0074 a7>0 0.877 (orig 0.878)
+  in-hand far-side lateral drive +3.692 mm/step (negative = towards preferred position)
+
+selective C (n=38, unit factor 1.66)
+  lateral equilibrium shift: far-side +8.2 mm (target +8.8), near-side -0.5 mm (target -1.7)
+  pre-lift a1: all -0.090 | far-side -0.016 | cube y>25mm -0.172 | a7>0 0.990 | ep 6 stall a1 -0.008 a7 +0.602
+  approach states: mean |change| a1 0.0000 a3 0.0195 a5 0.0877 a7 0.0865 | closing trigger step on recorded states: mean shift -3.89, max |shift| 30
+  steady hold: change in mean a1 +0.0005 a3 +0.0015 a5 +0.0019 a7>0 0.794 (orig 0.792) | early hold: a1 -0.0003 a7>0 0.880 (orig 0.878)
+  in-hand far-side lateral drive +1.501 mm/step (negative = towards preferred position)
+
+selective D (n=53, unit factor 1.53)
+  lateral equilibrium shift: far-side +7.9 mm (target +8.8), near-side -0.5 mm (target -1.7)
+  pre-lift a1: all -0.085 | far-side -0.013 | cube y>25mm -0.174 | a7>0 0.987 | ep 6 stall a1 -0.006 a7 +0.606
+  approach states: mean |change| a1 0.0000 a3 0.0204 a5 0.0721 a7 0.0880 | closing trigger step on recorded states: mean shift -3.69, max |shift| 30
+  steady hold: change in mean a1 +0.0014 a3 -0.0009 a5 +0.0005 a7>0 0.795 (orig 0.792) | early hold: a1 -0.0000 a7>0 0.880 (orig 0.878)
+  in-hand far-side lateral drive +1.370 mm/step (negative = towards preferred position)
+
+```

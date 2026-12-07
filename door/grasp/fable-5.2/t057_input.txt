@@ -1,0 +1,23 @@
+OUTPUT of code run 56 of at most 150:
+```
+helper constants: CRED 0.03 CENTRE 0.0035 WIDTH 0.00125 BETA 5.0 U 61
+s60 0.010310 s61 0.010118 m60 0.026864 m61 -0.015805 s13 0.56989 m13 0.49477
+Sall shape (60000, 64)
+def h0_of(Wd, S): return policy_forward(Wd, S)[2]
+
+gamma implied by saved weights: 30.000 ; beta implied: 5.000 ; width implied (mm): 1.2500 ; centre implied (mm): 
+rebuild(c=0.025) vs saved W0 max abs diff 0.0
+rebuild(c=0.025) vs saved b0 max abs diff 0.0
+rebuild(c=0.025) vs saved W1 max abs diff 0.003686124357124787
+rebuild(c=0.025) vs saved b1 max abs diff 0.003686124357124787
+rebuild(c=0.025) vs saved W2 max abs diff 0.0
+rebuild(c=0.025) vs saved b2 max abs diff 0.0
+rebuild(c=0.04) vs patched W40 W0 max abs diff 0.0
+rebuild(c=0.04) vs patched W40 b0 max abs diff 0.0
+rebuild(c=0.04) vs patched W40 W1 max abs diff 0.0
+rebuild(c=0.04) vs patched W40 b1 max abs diff 2.220446049250313e-16
+rebuild(c=0.04) vs patched W40 W2 max abs diff 0.0
+rebuild(c=0.04) vs patched W40 b2 max abs diff 0.0
+|v(0.04)|/|v(0.025)| = 1.332
+
+```

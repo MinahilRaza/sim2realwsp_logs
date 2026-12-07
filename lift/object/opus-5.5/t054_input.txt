@@ -1,0 +1,23 @@
+OUTPUT of code run 53 of at most 150:
+```
+target final z (orig) and predicted:
+  ep 1 0.8429 E1 0.8466 E2 0.8484 E1+Rclo 0.8498
+  ep 3 0.8456 E1 0.8498 E2 0.8517 E1+Rclo 0.8518
+  ep 8 0.8455 E1 0.8491 E2 0.8508 E1+Rclo 0.8498
+  ep 9 0.8461 E1 0.8498 E2 0.8515 E1+Rclo 0.8527
+  ep10 0.8371 E1 0.8419 E2 0.8441 E1+Rclo 0.8431
+  ep15 0.8367 E1 0.8413 E2 0.8433 E1+Rclo 0.8440
+  ep 0 0.8469 E1 0.8503 E2 0.8519 E1+Rclo 0.8505
+  ep11 0.8485 E1 0.8521 E2 0.8537 E1+Rclo 0.8530
+E1       train  held eps  95: predicted final z <0.84: 4, <0.845: 4, min 0.8243, 5th pct 0.8545
+E1       target held eps  19: predicted final z <0.84: 0, <0.845: 2, min 0.8413, 5th pct 0.8418
+E2       train  held eps  95: predicted final z <0.84: 3, <0.845: 4, min 0.8260, 5th pct 0.8560
+E2       target held eps  19: predicted final z <0.84: 0, <0.845: 2, min 0.8433, 5th pct 0.8440
+E1+Rclo  train  held eps  95: predicted final z <0.84: 2, <0.845: 4, min 0.8280, 5th pct 0.8566
+E1+Rclo  target held eps  19: predicted final z <0.84: 0, <0.845: 2, min 0.8431, 5th pct 0.8439
+train approach states with max|da|>0.03: 160 of 7848 | their gap pct 10/50/90 [42.3 58.7 71.6] | gap of all approach pct 10/50 [77.9 79.5]
+   closed-on-nothing states 1028 | a7 sign agree 0.982 | a7 mean 0.823 -> 0.684 | max|da| arm med 0.25
+target approach states with max|da|>0.03: 67 of 1724 | their gap pct 10/50/90 [50.2 66.1 71.3] | gap of all approach pct 10/50 [76.5 79.4]
+   closed-on-nothing states 132 | a7 sign agree 0.894 | a7 mean 0.093 -> 0.03 | max|da| arm med 0.232
+
+```

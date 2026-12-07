@@ -1,0 +1,22 @@
+OUTPUT of code run 1 of at most 150:
+```
+False
+['edited']
+                 file  episode  seed    label  ... grasp0 grasp1 lift success
+0  train_rollouts.npz        0     0  success  ...     47     36   60     117
+1  train_rollouts.npz        1     1  success  ...     70     37   81     136
+2  train_rollouts.npz        2     2  success  ...     34     42   50      91
+
+[3 rows x 11 columns]
+file                 label  
+target_rollouts.npz  failure    10
+                     success    10
+train_rollouts.npz   success    85
+                     failure    15
+Name: count, dtype: int64
+['env', 'seed', 'success', 'episode_return', 'obs', 'actions', 'rewards', 'is_success', 'obs_fields', 'phases', 'phase_names', 'phase_first_step']
+(100, 500, 119) (20, 500, 119) ['reach0' 'reach1' 'grasp0' 'grasp1' 'lift' 'success'] [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19]
+['W0', 'b0', 'W1', 'b1', 'W2', 'b2'] {'W0': (256, 119), 'b0': (256,), 'W1': (256, 256), 'b1': (256,), 'W2': (16, 256), 'b2': (16,)}
+{'pot_pos': slice(0, 3, None), 'pot_quat': slice(3, 7, None), 'handle0_xpos': slice(7, 10, None), 'handle1_xpos': slice(10, 13, None), 'gripper0_to_handle0': slice(13, 16, None), 'gripper1_to_handle1': slice(16, 19, None), 'robot0_joint_pos': slice(19, 26, None), 'robot0_joint_pos_cos': slice(26, 33, None), 'robot0_joint_pos_sin': slice(33, 40, None), 'robot0_joint_vel': slice(40, 47, None), 'robot0_joint_acc': slice(47, 54, None), 'robot0_eef_pos': slice(54, 57, None), 'robot0_eef_quat': slice(57, 61, None), 'robot0_eef_quat_site': slice(61, 65, None), 'robot0_gripper_qpos': slice(65, 67, None), 'robot0_gripper_qvel': slice(67, 69, None), 'robot1_joint_pos': slice(69, 76, None), 'robot1_joint_pos_cos': slice(76, 83, None), 'robot1_joint_pos_sin': slice(83, 90, None), 'robot1_joint_vel': slice(90, 97, None), 'robot1_joint_acc': slice(97, 104, None), 'robot1_eef_pos': slice(104, 107, None), 'robot1_eef_quat': slice(107, 111, None), 'robot1_eef_quat_site': slice(111, 115, None), 'robot1_gripper_qpos': slice(115, 117, None), 'robot1_gripper_qvel': slice(117, 119, None)}
+
+```

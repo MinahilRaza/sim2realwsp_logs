@@ -1,0 +1,10 @@
+OUTPUT of code run 92 of at most 150:
+```
+W_orig + remap_meandir target good 0.62 above 0.17 | hd med 8.2mm p90 20.5mm | depth med 2.2cm | step 82
+F2m weights            target good 0.62 above 0.17 | hd med 8.2mm p90 20.5mm | depth med 2.2cm | step 82
+W_orig + remap_meandir train good 0.97 above 0.00 | hd med 8.1mm p90 15.5mm | depth med 5.9cm | step 82
+F2m weights            train good 0.97 above 0.00 | hd med 8.1mm p90 15.5mm | depth med 5.9cm | step 82
+train frames 5-200: max |da| 1.2175214008092183e-06 mean 4.45873623242458e-08
+remapped clip frac 2.403846153846154e-06 cols clipped [43 47 63]
+
+```

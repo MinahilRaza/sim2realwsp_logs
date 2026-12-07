@@ -1,0 +1,19 @@
+OUTPUT of code run 50 of at most 150:
+```
+def self_consistent(Aq, G, L, c0, O, l, nn):
+    Wd = build_from(G, L, c0); Ot, delta = true_state_from(O, Aq, L, c0); up = np.cross(l, nn)
+    tw_e, a_e = twist_net(Wd, Ot); tw_o, a_o = twist_net(W, O)
+    dp = Ot[:, 49:52] - O[:, 49:52]
+    return dict(along=(dp * l).sum(1).mean() * 1000, along_sd=(dp * l).sum(1).std() * 1000, normal=(dp * nn).sum(1).mean() * 1000, up=(dp * up).sum(1).mean() * 1000,
+                res=np.sqrt(((tw_e[:, :3] - tw_o[:, :3]) ** 2).sum(1).mean()) * 1000, dv_l=((tw_e[:, :3] - tw_o[:, :3]) * l).sum(1).mean() * 1000,
+                dv_n=((tw_e[:, :3] - tw_o[:, :3]) * nn).sum(1).mean() * 1000, dv_u=((tw_e[:, :3] - tw_o[:, :3]) * up).sum(1).mean() * 1000,
+                da7=(a_e[:, 7] - a_o[:, 7]).mean(), abs_da7=np.abs(a_e[:, 7] - a_o[:, 7]).mean(), act_rms=np.sqrt(((a_e - a_o)[:, :7] ** 2).sum(1).mean()))
+
+----
+qb in globals: True | CG keys: ['V1', 'V2', 'LS']
+Jpb == pinv(J6b)[:,:,:3]: 0.0
+Ob phases: handle q range -0.098345354 1.57515 hinge max 0.40068048 | lb = lever dir? check unit: [1. 1. 1.]
+V1 reconstruction diff: 0.0
+Qxy1 diff 0.0 Qz1 diff 0.0
+
+```

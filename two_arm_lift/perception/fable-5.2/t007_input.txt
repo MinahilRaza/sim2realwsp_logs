@@ -1,0 +1,12 @@
+OUTPUT of code run 6 of at most 150:
+```
+robot0 train: n=28924  local g_to_h while grasped: mean [-0.0105  0.0215 -0.0078]  std [0.0143 0.0215 0.0112]   world mean [ 0.0187 -0.0164 -0.0017]
+robot0 target: n=3510  local g_to_h while grasped: mean [-0.0059  0.0201 -0.0087]  std [0.0176 0.0246 0.0137]   world mean [ 0.0208 -0.0131  0.001 ]
+robot0 target, bias removed: local mean [-0.0105  0.0132 -0.0081]  std [0.0158 0.0231 0.0133]   world mean [ 0.011  -0.0131  0.001 ]
+robot1 train: n=33682  local g_to_h while grasped: mean [-0.0269  0.0243 -0.0118]  std [0.0174 0.0131 0.0069]   world mean [-0.0331  0.0154  0.0123]
+robot1 target: n=5256  local g_to_h while grasped: mean [-0.0289  0.0178 -0.0131]  std [0.0162 0.0142 0.0081]   world mean [-0.0293  0.0167  0.0144]
+robot1 target, bias removed: local mean [-0.0333  0.0265 -0.013 ]  std [0.0169 0.014  0.0082]   world mean [-0.0391  0.0167  0.0144]
+train std of 2nd difference of pot_pos t>=300 (x,y,z): [0.00073 0.00048 0.00048]  implied iid noise std = /sqrt(6): [0.0003  0.00019 0.0002 ]
+target std of 2nd difference of pot_pos t>=300 (x,y,z): [0.00761 0.00712 0.00748]  implied iid noise std = /sqrt(6): [0.00311 0.00291 0.00305]
+
+```

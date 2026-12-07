@@ -1,0 +1,19 @@
+OUTPUT of code run 2 of at most 150:
+```
+STEP 0 differences target - train (mean, std, max abs) for dims with |mean|>1e-5:
+   2 cube_pos[2]                mean +0.00350 std 0.00028 maxabs 0.00396 | train val mean +0.8310
+   9 gripper_to_cube_pos[2]     mean +0.00350 std 0.00028 maxabs 0.00396 | train val mean -0.1805
+t=1 top diffs: [('joint_acc[0]', -0.0139), ('joint_acc[4]', -0.0063), ('joint_acc[6]', -0.0059), ('cube_pos[2]', 0.0035), ('gripper_to_cube_pos[2]', 0.0035), ('joint_acc[2]', 0.0016), ('joint_acc[3]', 0.002), ('joint_acc[5]', 0.0015)]
+t=2 top diffs: [('joint_acc[5]', 0.0065), ('joint_acc[0]', 0.0051), ('joint_acc[6]', -0.0023), ('joint_acc[3]', -0.0042), ('joint_acc[4]', -0.0015), ('joint_acc[2]', 0.0011), ('cube_pos[2]', 0.0035), ('gripper_to_cube_pos[2]', 0.0035)]
+t=3 top diffs: [('joint_acc[6]', -0.0051), ('joint_acc[2]', -0.0043), ('joint_acc[3]', 0.0042), ('joint_acc[4]', 0.0001), ('joint_acc[0]', 0.0022), ('cube_pos[2]', 0.0035), ('gripper_to_cube_pos[2]', 0.0035), ('joint_acc[5]', -0.0008)]
+t=5 top diffs: [('joint_acc[4]', -0.0008), ('joint_acc[6]', 0.0006), ('joint_acc[5]', -0.0016), ('joint_acc[3]', 0.0016), ('joint_acc[2]', -0.0016), ('cube_pos[2]', 0.0035), ('gripper_to_cube_pos[2]', 0.0035), ('joint_acc[0]', -0.0)]
+t=10 top diffs: [('joint_acc[6]', 0.0025), ('joint_acc[4]', 0.0021), ('cube_pos[2]', 0.0035), ('gripper_to_cube_pos[2]', 0.0034), ('joint_acc[3]', 0.0014), ('joint_acc[0]', 0.0011), ('joint_acc[2]', 0.0004), ('joint_acc[5]', -0.0008)]
+t=20 top diffs: [('joint_acc[4]', -0.003), ('joint_acc[5]', -0.001), ('joint_acc[2]', 0.0006), ('joint_acc[6]', -0.0015), ('cube_pos[2]', 0.0035), ('gripper_to_cube_pos[2]', 0.0034), ('joint_acc[0]', -0.0012), ('joint_acc[3]', -0.0012)]
+
+action step0 train: [-0.5118  1.     -0.5243 -0.7274 -0.5259  0.9786  0.1322 -0.5303]
+action step0 target: [-0.5239  1.     -0.523  -0.7256 -0.5313  0.98    0.1271 -0.5175]
+max abs action diff at step0: 0.022838697
+policy_act vs recorded actions target maxabs: 2.9800715339867168e-08
+policy_act vs recorded actions train maxabs: 2.9802048828742045e-08
+
+```

@@ -1,0 +1,40 @@
+OUTPUT of code run 64 of at most 150:
+```
+equiv check 0.3 0.0 1.424567003249777e-07
+equiv check 0.5 0.5 7.806740087712427e-08
+equiv check 0.3 0.7 1.714344912695509e-07
+
+hold t=260-500 mean action: train(orig) [ 0.139 -0.04   0.697  0.908 -0.342  0.188 -0.025  0.581]
+                              target(orig) [ 0.129 -0.021  0.52   0.778 -0.301  0.229 -0.051  0.349]
+
+A (g=.3,d=0)
+  target edited [ 0.123 -0.08   0.635  0.951 -0.38   0.347 -0.057  0.543]
+  gap to train-orig: before [0.01  0.019 0.177 0.13  0.041 0.041 0.026 0.232]
+                      after  [0.017 0.04  0.062 0.043 0.038 0.159 0.033 0.038]   sum before 0.678 after 0.430
+  train edited (vs orig): d mean a [-0.01  -0.032  0.044  0.071 -0.035  0.063 -0.009  0.108]
+  TRAIN t 30- 60 mean|da| joints 0.003 a7 0.007 flips 0.005
+  TRAIN t 60-150 mean|da| joints 0.022 a7 0.068 flips 0.060
+  TRAIN t150-260 mean|da| joints 0.034 a7 0.104 flips 0.046
+  stalled target states: ep5 x 21->18 a7 -0.17->-0.41 | ep14 x 25->24 a7 -0.42->-0.51 | ep7 x 11->-1 a7 -0.21->-0.60 | ep9 x -12->-22 a7 -0.32->-0.40
+
+B gap-only (.5,.5)
+  target edited [ 0.071 -0.151  0.697  0.958 -0.303  0.389 -0.217  0.718]
+  gap to train-orig: before [0.01  0.019 0.177 0.13  0.041 0.041 0.026 0.232]
+                      after  [0.068 0.111 0.    0.049 0.039 0.201 0.192 0.137]   sum before 0.678 after 0.798
+  train edited (vs orig): d mean a [-0.032 -0.058  0.073  0.084  0.003  0.079 -0.092  0.2  ]
+  TRAIN t 30- 60 mean|da| joints 0.004 a7 0.011 flips 0.009
+  TRAIN t 60-150 mean|da| joints 0.034 a7 0.112 flips 0.093
+  TRAIN t150-260 mean|da| joints 0.056 a7 0.193 flips 0.070
+  stalled target states: ep5 x 21->18 a7 -0.17->-0.55 | ep14 x 25->24 a7 -0.42->-0.55 | ep7 x 11->-6 a7 -0.21->-0.83 | ep9 x -12->-26 a7 -0.32->-0.48
+
+D equalise (.3,.7)
+  target edited [ 0.057 -0.131  0.636  0.934 -0.22   0.281 -0.274  0.643]
+  gap to train-orig: before [0.01  0.019 0.177 0.13  0.041 0.041 0.026 0.232]
+                      after  [0.082 0.091 0.061 0.026 0.122 0.093 0.249 0.062]   sum before 0.678 after 0.787
+  train edited (vs orig): d mean a [-0.033 -0.039  0.05   0.052  0.046  0.024 -0.117  0.148]
+  TRAIN t 30- 60 mean|da| joints 0.003 a7 0.006 flips 0.005
+  TRAIN t 60-150 mean|da| joints 0.027 a7 0.066 flips 0.060
+  TRAIN t150-260 mean|da| joints 0.048 a7 0.134 flips 0.049
+  stalled target states: ep5 x 21->20 a7 -0.17->-0.39 | ep14 x 25->25 a7 -0.42->-0.48 | ep7 x 11->6 a7 -0.21->-0.65 | ep9 x -12->-18 a7 -0.32->-0.44
+
+```

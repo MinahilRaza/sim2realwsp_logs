@@ -1,0 +1,17 @@
+OUTPUT of code run 94 of at most 150:
+```
+phase-wise P(a7>0), orig -> edited
+  approach       TRAIN 0.321 -> 0.259 (n=13037) | TARGET 0.385 -> 0.319 (n=5560)
+  grasp/lift     TRAIN 0.957 -> 0.957 (n=4643) | TARGET 0.966 -> 0.973 (n=1396)
+  carry          TRAIN 0.383 -> 0.515 (n=462) | TARGET 0.437 -> 0.648 (n=71)
+  place/backoff  TRAIN 0.485 -> 0.487 (n=31858) | TARGET 0.310 -> 0.330 (n=2973)
+TRAIN held states n=5105: P(open cmd) orig 0.095 edit 0.083; hold->open flips 0.006
+TARGET held states n=1467: P(open cmd) orig 0.059 edit 0.042; hold->open flips 0.001
+max |da| in first 3 steps: target 0.200 train 1.335
+  TARGET approach       share of total joint change 0.64
+  TARGET grasp/lift     share of total joint change 0.19
+  TARGET carry          share of total joint change 0.01
+  TARGET place/backoff  share of total joint change 0.17
+edited W0 == best_1 W0: True  files in best_1: ['W0.npy']
+
+```

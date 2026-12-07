@@ -1,0 +1,17 @@
+OUTPUT of code run 13 of at most 150:
+```
+arm row gains [0.199 0.3   0.113 0.3   0.25  0.3   0.164]
+train gripper change 0.0 arm sat frac before [0.01 0.2  0.21 0.17 0.02 0.04 0.03] after [0. 0. 0. 0. 0. 0. 0.]
+   phase 0 60 |a| before 0.41 after 0.18 cos(before,after) 0.94 step-to-step change before 0.05 after 0.02
+   phase 60 100 |a| before 0.4 after 0.14 cos(before,after) 0.96 step-to-step change before 0.23 after 0.05
+   phase 100 150 |a| before 0.36 after 0.09 cos(before,after) 0.96 step-to-step change before 0.53 after 0.12
+   phase 150 500 |a| before 0.4 after 0.09 cos(before,after) 0.95 step-to-step change before 0.74 after 0.17
+target gripper change 0.0 arm sat frac before [0.22 0.25 0.44 0.14 0.43 0.07 0.37] after [0. 0. 0. 0. 0. 0. 0.]
+   phase 0 60 |a| before 0.69 after 0.23 cos(before,after) 0.91 step-to-step change before 0.19 after 0.06
+   phase 60 100 |a| before 0.64 after 0.18 cos(before,after) 0.94 step-to-step change before 0.28 after 0.09
+   phase 100 150 |a| before 0.58 after 0.15 cos(before,after) 0.95 step-to-step change before 0.27 after 0.08
+   phase 150 500 |a| before 0.56 after 0.14 cos(before,after) 0.95 step-to-step change before 0.28 after 0.08
+['W2', 'b2']
+805
+
+```

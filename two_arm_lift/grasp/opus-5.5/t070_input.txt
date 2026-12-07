@@ -1,0 +1,13 @@
+OUTPUT of code run 68 of at most 150:
+```
+        lead  dz_new  dh_new  vz_new  dz_orig  dh_orig  dz_lowest  succ
+cls                                                                    
+hover   20.0  -0.031   0.037  -2.670   -0.009    0.027     -0.001   1.0
+normal   5.0  -0.020   0.033  -3.169   -0.007    0.039      0.007   1.0
+cls     hover        normal       
+          0.1    0.9    0.1    0.9
+dz_new -0.043 -0.021 -0.034 -0.005
+normal frac dz_new < -0.012: 0.76 | frac vz_new < -1.5 mm/step: 0.91
+hover frac dz_new < -0.012: 1.0 | frac vz_new < -1.5 mm/step: 0.95
+
+```

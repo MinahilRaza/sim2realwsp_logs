@@ -1,0 +1,80 @@
+OUTPUT of code run 88 of at most 150:
+```
+train local handle offset (x depth, y finger axis, z along handle), median over episodes: t=0 [-24.6 247.3 -66.2]  t=30 [32.8 56.5  6.6]  t=60 [ 7.1 15.2 -7.2]  hold (hinge>.3) [26.4  7.4  3.4]
+target local handle offset (x depth, y finger axis, z along handle), median over episodes: t=0 [-17.6 240.9 -65.8]  t=30 [31.7 48.1  8.5]  t=60 [12.9 13.1 -7. ]  hold (hinge>.3) [25.7 23.7  3.4]
+train successes, handle 25-45 mm deep before turning: y q02 -2.7 q50 25.8 q98 249.2 | z q02 -64.1 q50 -0.0 q98 16.1 (n 2386)
+target successes, handle 25-45 mm deep before turning: y q02 -1.3 q50 33.5 q98 96.1 | z q02 -7.2 q50 -2.5 q98 15.6 (n 756)
+
+PINNED cases (finger 0 held closed):
+  target ep 7
+    t  34: f0 -0.0005 f1 -0.0076 | local handle offset x   34.5 y   26.1 z    7.5 mm | hq +0.02 hinge -0.000
+    t  40: f0 +0.0002 f1 -0.0194 | local handle offset x   38.4 y   17.0 z    3.9 mm | hq +0.06 hinge -0.000
+    t  50: f0 -0.0003 f1 -0.0327 | local handle offset x   38.1 y   10.9 z    2.0 mm | hq +0.08 hinge -0.000
+    t  70: f0 -0.0001 f1 -0.0380 | local handle offset x   38.4 y    7.7 z    3.8 mm | hq +0.02 hinge -0.000
+    t  85: f0 -0.0001 f1 -0.0381 | local handle offset x   38.4 y    2.7 z    5.3 mm | hq -0.03 hinge -0.000
+    t  90: f0 +0.0116 f1 -0.0388 | local handle offset x   35.7 y   -0.5 z    5.6 mm | hq -0.03 hinge -0.000
+    t 100: f0 +0.0363 f1 -0.0393 | local handle offset x   32.0 y    0.1 z    0.1 mm | hq -0.03 hinge -0.000
+    t 110: f0 +0.0380 f1 -0.0381 | local handle offset x   10.8 y   11.3 z   -4.8 mm | hq -0.02 hinge -0.000
+  target ep 9
+    t  36: f0 -0.0003 f1 -0.0105 | local handle offset x   31.5 y   33.6 z   -6.4 mm | hq +0.07 hinge -0.000
+    t  45: f0 -0.0004 f1 -0.0207 | local handle offset x   32.2 y   33.4 z   -7.0 mm | hq +0.09 hinge -0.000
+    t  60: f0 -0.0003 f1 -0.0218 | local handle offset x   32.3 y   33.6 z   -7.0 mm | hq +0.09 hinge -0.000
+    t 120: f0 -0.0003 f1 -0.0218 | local handle offset x   31.8 y   33.8 z   -6.4 mm | hq +0.06 hinge -0.000
+    t 240: f0 -0.0004 f1 -0.0275 | local handle offset x   30.1 y   34.8 z   -2.5 mm | hq -0.10 hinge -0.000
+    t 340: f0 +0.0023 f1 -0.0381 | local handle offset x   39.1 y   12.9 z    5.9 mm | hq -0.23 hinge -0.000
+    t 350: f0 +0.0277 f1 -0.0385 | local handle offset x   33.3 y   11.8 z   17.9 mm | hq -0.09 hinge -0.000
+    t 360: f0 +0.0383 f1 -0.0383 | local handle offset x   21.3 y   14.5 z   14.3 mm | hq -0.08 hinge -0.000
+  train ep 9
+    t  40: f0 -0.0001 f1 -0.0155 | local handle offset x   32.3 y   33.5 z   -6.8 mm | hq +0.08 hinge -0.001
+    t  60: f0 +0.0001 f1 -0.0181 | local handle offset x   32.2 y   33.9 z   -6.2 mm | hq +0.06 hinge -0.000
+    t 100: f0 +0.0000 f1 -0.0181 | local handle offset x   33.7 y   33.5 z   -4.6 mm | hq +0.02 hinge -0.000
+    t 113: f0 +0.0080 f1 -0.0199 | local handle offset x   38.5 y   31.7 z   -5.8 mm | hq +0.02 hinge -0.000
+    t 120: f0 +0.0350 f1 -0.0352 | local handle offset x   42.3 y   14.3 z  -11.8 mm | hq +0.03 hinge -0.001
+    t 200: f0 +0.0399 f1 -0.0399 | local handle offset x   39.8 y   14.5 z   -9.8 mm | hq -0.02 hinge -0.001
+    t 499: f0 +0.0400 f1 -0.0400 | local handle offset x   34.6 y   16.2 z   -6.5 mm | hq -0.26 hinge -0.001
+  train ep 56
+    t  40: f0 -0.0002 f1 -0.0114 | local handle offset x   35.9 y   26.5 z   -6.3 mm | hq +0.03 hinge -0.001
+    t  55: f0 +0.0007 f1 -0.0241 | local handle offset x   36.3 y   27.3 z   -5.8 mm | hq +0.02 hinge -0.001
+    t  59: f0 +0.0074 f1 -0.0256 | local handle offset x   39.5 y   24.9 z   -5.4 mm | hq +0.01 hinge -0.001
+    t  65: f0 +0.0354 f1 -0.0362 | local handle offset x   42.4 y    8.4 z   -9.6 mm | hq +0.02 hinge -0.001
+    t 100: f0 +0.0397 f1 -0.0397 | local handle offset x   41.0 y    8.6 z   -8.4 mm | hq -0.02 hinge -0.001
+    t 200: f0 +0.0400 f1 -0.0400 | local handle offset x   39.5 y    8.9 z   -7.1 mm | hq -0.09 hinge -0.001
+    t 499: f0 +0.0400 f1 -0.0399 | local handle offset x   31.3 y   13.4 z   -2.5 mm | hq -0.47 hinge -0.001
+
+FRICTIONAL jams (finger 0 part open):
+  target ep 5
+    t  42: f0 +0.0199 f1 -0.0207 | local handle offset x   34.0 y    9.0 z   -3.5 mm | hq +0.02 hinge 0.000
+    t  45: f0 +0.0223 f1 -0.0271 | local handle offset x   33.6 y   11.7 z   -4.8 mm | hq +0.05 hinge -0.000
+    t  60: f0 +0.0231 f1 -0.0389 | local handle offset x   32.6 y   13.5 z   -7.7 mm | hq +0.15 hinge -0.000
+    t 200: f0 +0.0196 f1 -0.0386 | local handle offset x   33.2 y   10.1 z   -7.4 mm | hq +0.15 hinge -0.000
+    t 499: f0 +0.0291 f1 -0.0400 | local handle offset x   33.8 y   16.1 z   -3.7 mm | hq +0.02 hinge -0.000
+  target ep 14
+    t  48: f0 +0.0281 f1 -0.0280 | local handle offset x   31.2 y    9.0 z   -3.7 mm | hq -0.00 hinge -0.000
+    t  52: f0 +0.0296 f1 -0.0346 | local handle offset x   31.1 y   10.5 z   -5.1 mm | hq +0.04 hinge -0.000
+    t  80: f0 +0.0335 f1 -0.0395 | local handle offset x   29.5 y   13.7 z   -9.2 mm | hq +0.20 hinge -0.000
+    t 105: f0 +0.0342 f1 -0.0399 | local handle offset x   31.4 y   13.0 z  -10.7 mm | hq +0.33 hinge 0.009
+    t 111: f0 +0.0357 f1 -0.0399 | local handle offset x   31.8 y   13.6 z  -10.9 mm | hq +0.38 hinge 0.014
+    t 130: f0 +0.0402 f1 -0.0380 | local handle offset x   25.9 y   19.1 z  -10.3 mm | hq +0.50 hinge 0.015
+  train ep 11
+    t  50: f0 +0.0324 f1 -0.0326 | local handle offset x   30.0 y   11.3 z   -3.9 mm | hq +0.03 hinge -0.000
+    t  54: f0 +0.0335 f1 -0.0377 | local handle offset x   29.8 y   12.8 z   -5.1 mm | hq +0.06 hinge -0.000
+    t  60: f0 +0.0338 f1 -0.0387 | local handle offset x   29.4 y   13.4 z   -6.5 mm | hq +0.11 hinge -0.000
+    t  72: f0 +0.0343 f1 -0.0393 | local handle offset x   29.0 y   14.8 z   -8.7 mm | hq +0.18 hinge -0.000
+    t  80: f0 +0.0350 f1 -0.0395 | local handle offset x   29.5 y   15.4 z   -9.7 mm | hq +0.22 hinge -0.001
+
+reference: successful entries
+  target ep 0
+    t  34: f0 +0.0019 f1 -0.0019 | local handle offset x   29.9 y   90.0 z    2.8 mm | hq -0.07 hinge 0.000
+    t  40: f0 +0.0016 f1 -0.0016 | local handle offset x   38.5 y   54.8 z    7.9 mm | hq -0.07 hinge 0.002
+    t  46: f0 +0.0052 f1 -0.0051 | local handle offset x   45.7 y   25.1 z    2.8 mm | hq -0.07 hinge 0.004
+    t  52: f0 +0.0170 f1 -0.0168 | local handle offset x   38.4 y    0.3 z   -1.5 mm | hq -0.07 hinge 0.005
+    t  60: f0 +0.0285 f1 -0.0284 | local handle offset x   29.1 y   -2.6 z   -4.1 mm | hq -0.05 hinge -0.000
+  target ep 6
+    t  38: f0 +0.0126 f1 -0.0145 | local handle offset x   37.7 y    9.0 z   -1.4 mm | hq +0.01 hinge 0.000
+    t  42: f0 +0.0188 f1 -0.0242 | local handle offset x   32.1 y    5.3 z   -3.2 mm | hq +0.03 hinge -0.000
+    t  50: f0 +0.0217 f1 -0.0366 | local handle offset x   30.6 y    6.5 z   -5.4 mm | hq +0.09 hinge -0.000
+    t  56: f0 +0.0265 f1 -0.0388 | local handle offset x   28.4 y    4.7 z   -6.7 mm | hq +0.12 hinge -0.000
+    t  60: f0 +0.0361 f1 -0.0390 | local handle offset x   24.2 y    6.5 z   -8.2 mm | hq +0.12 hinge -0.000
+    t  66: f0 +0.0383 f1 -0.0385 | local handle offset x   12.7 y   13.4 z   -8.4 mm | hq +0.15 hinge -0.000
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of code run 92 of at most 150:
+```
+max |init_T - target_init_from_train(init_R, 0.014)| = 1.5443432865858142e-08
+pot growth mm | weights: clean r0 / r1 / both (touch step r0/r1, not-down share)
+     0 mm | orig: 0.71/0.89/0.66 (t 25/24, nd 0.00) | B: 0.71/0.89/0.66 (t 25/24, nd 0.00) | best_1: 0.75/0.90/0.66 (t 44/34, nd 0.00) | best_2: 0.75/0.88/0.65 (t 44/30, nd 0.00) 
+     7 mm | orig: 0.47/0.74/0.41 (t 20/20, nd 0.00) | B: 0.52/0.67/0.44 (t 20/19, nd 0.00) | best_1: 0.83/0.83/0.69 (t 40/30, nd 0.00) | best_2: 0.82/0.83/0.67 (t 40/26, nd 0.00) 
+    14 mm | orig: 0.24/0.46/0.12 (t 15/15, nd 0.00) | B: 0.23/0.43/0.09 (t 14/14, nd 0.00) | best_1: 0.84/0.74/0.59 (t 37/27, nd 0.00) | best_2: 0.86/0.75/0.65 (t 36/22, nd 0.00) 
+    21 mm | orig: 0.07/0.24/0.01 (t 10/8, nd 0.00) | B: 0.20/0.24/0.02 (t 9/11, nd 0.00) | best_1: 0.69/0.62/0.45 (t 34/24, nd 0.01) | best_2: 0.70/0.55/0.38 (t 33/18, nd 0.02) 
+    28 mm | orig: 0.10/0.12/0.00 (t 4/3, nd 0.00) | B: 0.11/0.10/0.01 (t 3/4, nd 0.00) | best_1: 0.39/0.31/0.16 (t 30/14, nd 0.14) | best_2: 0.37/0.22/0.06 (t 29/11, nd 0.12) 
+  growth 0 mm: size signal s = 0.00
+  growth 7 mm: size signal s = 0.50
+  growth 14 mm: size signal s = 1.00
+  growth 21 mm: size signal s = 1.50
+  growth 28 mm: size signal s = 2.00
+
+```

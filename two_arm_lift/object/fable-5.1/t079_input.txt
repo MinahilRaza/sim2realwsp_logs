@@ -1,0 +1,10 @@
+OUTPUT of code run 78 of at most 150:
+```
+approach  (n=48): |d intended motion| arm0 3.68 mm/step (mean vec [0.   0.34 0.8 ]), arm1 2.90 (mean [-0.84  0.08  0.47]); gripper cmd |da| arm0 0.019 arm1 0.038
+grasping  (n=19): |d intended motion| arm0 2.31 mm/step (mean vec [ 0.12 -1.24 -0.86]), arm1 2.52 (mean [-1.21 -0.25 -0.  ]); gripper cmd |da| arm0 0.042 arm1 0.056
+holding   (n=1402): |d intended motion| arm0 1.79 mm/step (mean vec [0.38 0.03 0.25]), arm1 1.26 (mean [ 0.21 -0.32  0.41]); gripper cmd |da| arm0 0.015 arm1 0.028
+reference: natural step-to-step |d intended motion| arm0 in hold: 20.83 mm/step
+lifted 3mm & rising 1mm/step: gate on frac 0.00; policy net (out,side,up) mean [ 19.4 -20.5 -17.9]
+lifted 3mm & stationary:      gate on frac 0.97; net (out,side,up) mean [ -2.6 -21.6  25.3]
+
+```

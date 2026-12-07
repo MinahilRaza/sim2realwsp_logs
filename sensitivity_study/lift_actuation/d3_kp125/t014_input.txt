@@ -1,0 +1,16 @@
+OUTPUT of code run 12 of at most 150:
+```
+3-step free response: q shift per v 0.0492 v_remaining 0.0561 plant dq/dv 0.0322 dv/dv 0.3828
+identity check 0.0
+                     kind     s  hold d3  app d3  hold d0  app d0
+0  predictor T,fv derived  1.00    1.155   1.160    0.949     1.0
+1  predictor T,fv derived  0.60    1.077   1.061    0.970     1.0
+2  predictor T,fv derived  0.45    1.030   1.000    0.977     1.0
+3                   plain  1.00    1.191   1.165    0.951     1.0
+4                   plain  0.60    1.086   1.047    0.967     1.0
+5                   plain  0.45    1.035   1.000    0.977     1.0
+6                 fv only  1.00    1.151   1.143    0.945     1.0
+7                 fv only  0.60    1.095   1.075    0.969     1.0
+8                 fv only  0.45    1.052   1.027    0.977     1.0
+
+```

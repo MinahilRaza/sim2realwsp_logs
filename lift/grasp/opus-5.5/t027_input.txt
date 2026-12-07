@@ -1,0 +1,7 @@
+OUTPUT of code run 26 of at most 150:
+```
+free model k=0.073 bias=0.00056 R2=0.433
+train hold: within-episode slope dw/da7_avg3 = -0.00059 m per unit a7, corr -0.07
+target hold: within-episode slope dw/da7_avg3 = 0.00040 m per unit a7, corr 0.08
+
+```

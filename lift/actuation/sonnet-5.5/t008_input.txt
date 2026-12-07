@@ -1,0 +1,29 @@
+OUTPUT of code run 7 of at most 150:
+```
+train dq[0]/a[0] per joint: [0.00258 0.00257 0.00255 0.00254 0.00249 0.00249 0.00239]
+target dq[2]/a_tg[0] per joint: [0.00137 0.00136 0.00135 0.00132 0.00128 0.00127 0.00122]
+j 0 train coef(a1,a0) [2.59 3.  ] target dq[3] pred vs actual (mean abs): 0.00393 0.00221 corr 0.999 ratio 0.566
+/opt/python/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/opt/python/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+j 1 train coef(a1,a0) [2.79 2.79] target dq[3] pred vs actual (mean abs): 0.00559 0.00321 corr nan ratio 0.575
+j 2 train coef(a1,a0) [2.56 2.93] target dq[3] pred vs actual (mean abs): 0.00393 0.00225 corr 1.0 ratio 0.576
+j 3 train coef(a1,a0) [2.63 2.87] target dq[3] pred vs actual (mean abs): 0.00399 0.00225 corr 0.999 ratio 0.567
+j 4 train coef(a1,a0) [2.84 2.55] target dq[3] pred vs actual (mean abs): 0.00278 0.00154 corr 0.997 ratio 0.564
+j 5 train coef(a1,a0) [2.51 2.93] target dq[3] pred vs actual (mean abs): 0.00461 0.00255 corr 0.999 ratio 0.553
+j 6 train coef(a1,a0) [2.62 2.32] target dq[3] pred vs actual (mean abs): 0.00294 0.00155 corr 0.995 ratio 0.536
+a_tg[0] eps0-3 [[-0.6   1.   -1.   -0.39 -0.21  1.    0.1 ]
+ [-0.92  1.    0.3  -1.   -1.    1.   -0.12]
+ [-0.98  1.   -1.   -1.    0.18  1.    1.  ]
+ [-0.84  1.   -1.   -1.   -1.    0.94 -0.62]]
+a_tg[1] [[-1.    1.   -1.   -0.3   0.14  1.    1.  ]
+ [-1.    1.    0.55 -1.   -1.    0.17  1.  ]
+ [-1.    1.   -0.8  -1.    0.4   0.61  1.  ]
+ [-1.    1.   -1.   -1.   -0.33  0.27  0.2 ]]
+a_tg[2] [[-1.    1.   -1.   -0.31  0.14  1.    1.  ]
+ [-1.    1.    0.55 -1.   -1.    0.17  1.  ]
+ [-1.    1.   -0.79 -1.    0.4   0.6   1.  ]
+ [-1.    1.   -1.   -1.   -0.33  0.27  0.2 ]]
+
+```

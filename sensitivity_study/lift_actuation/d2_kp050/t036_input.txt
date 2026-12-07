@@ -1,0 +1,15 @@
+OUTPUT of code run 35 of at most 150:
+```
+train              1.013
+train_f            0.134
+target             1.084
+target_f           0.115
+tg_no_pos          1.013
+tg_no_vel          1.056
+tg_no_acc          1.075
+tg_vel*0.5         1.045
+tg_pos*0.5         1.035
+tg_no_vel_wrist    1.050
+frac>1 {'train': 0.52, 'target': 0.85}
+
+```

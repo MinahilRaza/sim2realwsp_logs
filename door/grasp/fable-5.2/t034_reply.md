@@ -1,0 +1,10 @@
+HYPOTHESIS: The policy reads the gripper's state almost entirely from finger 1; with the target's weak fingers, finger 0 (the one that meets and carries the handle) behaves differently from finger 1: on entry it stalls against the handle while finger 1 opens, so the policy thinks the gripper is open and jams the arm forward; in the pull it is forced fully open while finger 1 closes on nothing, so the policy thinks the grasp is empty and pulls 20-30% less.
+
+The table gives a workable setting. With a perceived-opening reduction of 2.5 cm and switch-on at 3.5 mm lag, the push in the face-contact stalls is removed (target episode 5: +33 to -4 and -8; episode 14: +32 to +7 and +14), ordinary training entries are unchanged (+27 to +26), and adding the hinge angle keeps the detector at exactly zero throughout pull and hold in both environments. In the cases where finger 0 is pinned fully closed (target episodes 7 and 9, training episodes 9 and 56) the response is a firm retreat of about -31 to -38 mm/step regardless of the setting. Since target episodes 7 and 9 eventually succeed under the base policy, I want to understand how they escaped before deciding whether a retreat is the right reaction there. I will trace target episodes 7 and 16 in the gripper frame through the pinned period, with the handle angle and both fingers, to see where the handle sits relative to finger 0 and what freed it.
+
+```python
+ts = [26,28,30,32,34,36,38,40,44,48,52,56,60,70,80,90,96,100,104,108,112,120,130]
+print('===== TARGET ep 7 (late success)'); trace3(Go,HLg,c_tg,Ga,7,ts)
+print('===== TRAIN ep 7 (success)'); trace3(To,HLt,c_tr,Ta,7,[26,28,30,32,34,36,38,40,44,48,52,56,60])
+print('===== TARGET ep 16 (success, lag 26 mm at t38-60)'); trace3(Go,HLg,c_tg,Ga,16,[28,32,34,36,38,40,42,44,48,52,56,60,64,70])
+```

@@ -1,0 +1,28 @@
+OUTPUT of code run 70 of at most 150:
+```
+equiv check velocity shear: 9.914530346710748e-08
+TARGET lag eps (smin<-0.006)
+  ep  5 ta  32  x-push mm/step: orig    5.3  A    4.7  A+V    4.2 | a7: orig -0.27 A -0.30 A+V -0.41 | y push orig  -17.9 A+V  -17.4
+  ep  6 ta  33  x-push mm/step: orig   10.3  A    9.4  A+V    6.1 | a7: orig -0.21 A -0.27 A+V -0.59 | y push orig  -18.9 A+V  -19.6
+  ep  7 ta  32  x-push mm/step: orig    3.1  A   -3.0  A+V  -12.9 | a7: orig -0.19 A -0.34 A+V -0.84 | y push orig  -25.5 A+V  -17.4
+  ep 14 ta  32  x-push mm/step: orig    1.9  A    2.0  A+V    2.0 | a7: orig -0.23 A -0.23 A+V -0.23 | y push orig  -16.1 A+V  -16.1
+  ep 16 ta  33  x-push mm/step: orig    9.0  A    6.1  A+V   -2.9 | a7: orig -0.24 A -0.36 A+V -0.84 | y push orig  -26.6 A+V  -24.2
+TARGET non-lag eps
+  ep  0 ta  42  x-push mm/step: orig   -0.0  A    0.0  A+V    0.1 | a7: orig -0.43 A -0.43 A+V -0.42 | y push orig  -20.8 A+V  -20.9
+  ep  1 ta  37  x-push mm/step: orig    7.5  A    7.6  A+V    7.8 | a7: orig -0.26 A -0.26 A+V -0.25 | y push orig  -16.8 A+V  -16.9
+  ep  2 ta  34  x-push mm/step: orig    5.1  A    5.1  A+V    5.3 | a7: orig -0.30 A -0.30 A+V -0.28 | y push orig  -14.2 A+V  -14.1
+  ep  3 ta  35  x-push mm/step: orig    6.5  A    6.3  A+V    6.4 | a7: orig -0.35 A -0.36 A+V -0.34 | y push orig  -17.8 A+V  -17.8
+  ep  4 ta  30  x-push mm/step: orig   -0.5  A   -0.4  A+V   -0.3 | a7: orig -0.25 A -0.25 A+V -0.24 | y push orig  -18.7 A+V  -18.8
+  ep  8 ta  34  x-push mm/step: orig    1.0  A    1.0  A+V    1.1 | a7: orig -0.40 A -0.40 A+V -0.39 | y push orig  -19.5 A+V  -19.5
+  ep 10 ta  32  x-push mm/step: orig    3.7  A    3.6  A+V    3.8 | a7: orig -0.40 A -0.40 A+V -0.40 | y push orig  -17.7 A+V  -17.8
+  ep 11 ta  32  x-push mm/step: orig   -2.0  A   -2.3  A+V   -1.3 | a7: orig -0.37 A -0.37 A+V -0.30 | y push orig  -15.6 A+V  -15.7
+  ep 12 ta  32  x-push mm/step: orig    1.0  A    1.0  A+V    1.1 | a7: orig -0.26 A -0.26 A+V -0.26 | y push orig  -16.3 A+V  -16.3
+  ep 13 ta  33  x-push mm/step: orig    1.4  A    1.4  A+V    1.5 | a7: orig -0.35 A -0.35 A+V -0.35 | y push orig  -17.6 A+V  -17.6
+  ep 15 ta  31  x-push mm/step: orig    2.8  A    2.8  A+V    2.9 | a7: orig -0.36 A -0.36 A+V -0.35 | y push orig  -15.7 A+V  -15.7
+  ep 17 ta  47  x-push mm/step: orig   -1.6  A   -1.5  A+V   -1.4 | a7: orig -0.30 A -0.30 A+V -0.29 | y push orig  -22.2 A+V  -22.2
+  ep 18 ta  33  x-push mm/step: orig   10.4  A   10.0  A+V    9.4 | a7: orig -0.13 A -0.14 A+V -0.17 | y push orig  -16.0 A+V  -16.3
+  ep 19 ta  36  x-push mm/step: orig    5.9  A    5.9  A+V    4.6 | a7: orig -0.38 A -0.39 A+V -0.48 | y push orig  -18.8 A+V  -19.0
+A TRAIN non-lag eps: mean d(x push) -0.04 mm/step, d a7 -0.001, mean|d joints| 0.0007 | TRAIN lag eps: d(x) -2.30, d a7 -0.055, |dj| 0.0236 | TARGET non-lag: -0.06 -0.002 0.0013
+A+V TRAIN non-lag eps: mean d(x push) -0.04 mm/step, d a7 +0.004, mean|d joints| 0.0103 | TRAIN lag eps: d(x) -2.06, d a7 -0.093, |dj| 0.0914 | TARGET non-lag: -0.03 +0.002 0.0113
+
+```

@@ -1,0 +1,7 @@
+OUTPUT of code run 48 of at most 150:
+```
+<class 'dict'> ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+build_A() == saved edit: {'W0': True, 'b0': True, 'W1': True, 'b1': True, 'W2': True, 'b2': True}
+max abs diff {'W0': 0.0, 'b0': 0.0, 'W1': 0.0, 'b1': 0.0, 'W2': 0.0, 'b2': 0.0}
+
+```

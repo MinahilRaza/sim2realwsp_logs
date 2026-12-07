@@ -1,0 +1,28 @@
+OUTPUT of code run 97 of at most 150:
+```
+band+open rho13      TRAIN  r0 on|grasped 0.000 on|t<60 0.083 on|stall 0.99 | r1 on|grasped 0.000 on|t<60 0.071 on|stall 1.00
+band+open rho13      TARGET r0 on|grasped 0.000 on|t<60 0.407 on|stall 0.61 | r1 on|grasped 0.000 on|t<60 0.355 on|stall 0.67
+   TG band+open rho13     | r0 P(wedge) 0.190 wall<2.5 0.50 zone 0.82 @t27 | r1 P(wedge) 0.137 wall<2.5 0.28 zone 0.75 @t28 | P(no wedge both) 0.698
+   TG band+open rho13     | r0 cross  -3.7 ok(>-2.5) 0.31 grasp-pose reached 0.75 at t~33 t60 [-4.4 -3.3  3. ] | r1 cross  -3.1 ok(>-2.5) 0.42 grasp-pose reached 0.65 at t~28 t60 [-2.9 -5.3  2.3] 
+   TR band+open rho13     | r0 P(wedge) 0.093 wall<2.5 0.03 zone 0.61 @t35 | r1 P(wedge) 0.080 wall<2.5 0.03 zone 0.67 @t30 | P(no wedge both) 0.834
+   TR band+open rho13     | r0 cross   0.4 ok(>-2.5) 0.90 grasp-pose reached 0.67 at t~34 t60 [-3.7 -3.3  4.9] | r1 cross  -1.1 ok(>-2.5) 0.76 grasp-pose reached 0.62 at t~31 t60 [-2.1 -4.3  2.6] 
+band noopen rho13    TRAIN  r0 on|grasped 0.023 on|t<60 0.092 on|stall 0.99 | r1 on|grasped 0.000 on|t<60 0.074 on|stall 1.00
+band noopen rho13    TARGET r0 on|grasped 0.000 on|t<60 0.481 on|stall 0.61 | r1 on|grasped 0.000 on|t<60 0.375 on|stall 0.67
+   TG band noopen rho13   | r0 P(wedge) 0.188 wall<2.5 0.49 zone 0.81 @t25 | r1 P(wedge) 0.092 wall<2.5 0.05 zone 0.68 @t26 | P(no wedge both) 0.738
+   TG band noopen rho13   | r0 cross  -2.9 ok(>-2.5) 0.38 grasp-pose reached 0.59 at t~24 t60 [-4.8 -3.7  3.3] | r1 cross  -2.4 ok(>-2.5) 0.44 grasp-pose reached 0.61 at t~28 t60 [-2.8 -5.5  2.7] 
+   TR band noopen rho13   | r0 P(wedge) 0.093 wall<2.5 0.03 zone 0.68 @t42 | r1 P(wedge) 0.075 wall<2.5 0.00 zone 0.66 @t29 | P(no wedge both) 0.838
+   TR band noopen rho13   | r0 cross   0.1 ok(>-2.5) 0.95 grasp-pose reached 0.74 at t~36 t60 [-4.2 -3.9  5. ] | r1 cross  -0.8 ok(>-2.5) 0.81 grasp-pose reached 0.59 at t~31 t60 [-1.9 -4.5  3.5] 
+nolo +open rho13     TRAIN  r0 on|grasped 0.000 on|t<60 0.087 on|stall 0.99 | r1 on|grasped 0.004 on|t<60 0.103 on|stall 1.00
+nolo +open rho13     TARGET r0 on|grasped 0.000 on|t<60 0.429 on|stall 0.61 | r1 on|grasped 0.000 on|t<60 0.380 on|stall 0.67
+   TG nolo +open rho13    | r0 P(wedge) 0.190 wall<2.5 0.50 zone 0.83 @t26 | r1 P(wedge) 0.136 wall<2.5 0.28 zone 0.74 @t28 | P(no wedge both) 0.699
+   TG nolo +open rho13    | r0 cross  -3.7 ok(>-2.5) 0.31 grasp-pose reached 0.75 at t~33 t60 [-4.3 -3.2  2.8] | r1 cross  -3.1 ok(>-2.5) 0.42 grasp-pose reached 0.65 at t~28 t60 [-2.9 -5.3  2.3] 
+   TR nolo +open rho13    | r0 P(wedge) 0.093 wall<2.5 0.03 zone 0.61 @t35 | r1 P(wedge) 0.080 wall<2.5 0.03 zone 0.67 @t30 | P(no wedge both) 0.834
+   TR nolo +open rho13    | r0 cross   0.4 ok(>-2.5) 0.90 grasp-pose reached 0.67 at t~34 t60 [-3.7 -3.3  4.9] | r1 cross  -1.1 ok(>-2.5) 0.76 grasp-pose reached 0.62 at t~31 t60 [-2.1 -4.3  2.6] 
+band+open rho12      TRAIN  r0 on|grasped 0.000 on|t<60 0.040 on|stall 0.26 | r1 on|grasped 0.000 on|t<60 0.056 on|stall 1.00
+band+open rho12      TARGET r0 on|grasped 0.000 on|t<60 0.277 on|stall 0.24 | r1 on|grasped 0.000 on|t<60 0.287 on|stall 0.64
+   TG band+open rho12     | r0 P(wedge) 0.192 wall<2.5 0.51 zone 0.79 @t24 | r1 P(wedge) 0.174 wall<2.5 0.46 zone 0.80 @t25 | P(no wedge both) 0.666
+   TG band+open rho12     | r0 cross  -3.8 ok(>-2.5) 0.27 grasp-pose reached 0.71 at t~26 t60 [-5.1 -2.6  2.9] | r1 cross  -3.8 ok(>-2.5) 0.31 grasp-pose reached 0.65 at t~26 t60 [-3.3 -5.   2.3] 
+   TR band+open rho12     | r0 P(wedge) 0.093 wall<2.5 0.03 zone 0.54 @t28 | r1 P(wedge) 0.078 wall<2.5 0.02 zone 0.67 @t28 | P(no wedge both) 0.836
+   TR band+open rho12     | r0 cross  -0.4 ok(>-2.5) 0.77 grasp-pose reached 0.57 at t~32 t60 [-3.9 -2.7  5. ] | r1 cross  -1.3 ok(>-2.5) 0.63 grasp-pose reached 0.61 at t~31 t60 [-2.3 -4.2  2.6] 
+
+```

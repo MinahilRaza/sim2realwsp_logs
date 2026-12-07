@@ -1,0 +1,18 @@
+OUTPUT of code run 3 of at most 150:
+```
+train tracking slope dq/cmd [0.042 0.151 0.025 0.142 0.063 0.109 0.052]
+target tracking slope dq/cmd [ 0.025  0.107 -0.007  0.105  0.036  0.078  0.023]
+0 train eef [-0.117  0.005  0.997] cube z 0.83 grip [ 0.021 -0.021] a7 -1.0 | target eef [-0.117  0.005  0.997] cube z 0.83 grip [ 0.021 -0.021] a7 -1.0
+20 train eef [-0.103 -0.016  0.959] cube z 0.82 grip [ 0.039 -0.039] a7 -0.53 | target eef [-0.123 -0.014  0.966] cube z 0.82 grip [ 0.039 -0.039] a7 -0.79
+40 train eef [-0.058 -0.015  0.928] cube z 0.82 grip [ 0.04 -0.04] a7 -0.81 | target eef [-0.083 -0.015  0.95 ] cube z 0.82 grip [ 0.04 -0.04] a7 -0.65
+60 train eef [-0.025 -0.012  0.888] cube z 0.82 grip [ 0.04 -0.04] a7 -0.89 | target eef [-0.055 -0.014  0.926] cube z 0.82 grip [ 0.04 -0.04] a7 -0.74
+80 train eef [-0.    -0.011  0.842] cube z 0.82 grip [ 0.04 -0.04] a7 -0.07 | target eef [-0.032 -0.016  0.898] cube z 0.82 grip [ 0.04 -0.04] a7 -0.78
+100 train eef [ 0.028 -0.005  0.82 ] cube z 0.823 grip [ 0.027 -0.027] a7 1.0 | target eef [-0.011 -0.015  0.866] cube z 0.82 grip [ 0.04 -0.04] a7 -1.0
+120 train eef [ 0.02  -0.018  0.856] cube z 0.859 grip [ 0.025 -0.026] a7 0.46 | target eef [ 0.005 -0.01   0.833] cube z 0.82 grip [ 0.036 -0.036] a7 -1.0
+140 train eef [ 0.005 -0.016  0.857] cube z 0.859 grip [ 0.023 -0.025] a7 -0.14 | target eef [ 0.034 -0.017  0.841] cube z 0.836 grip [ 0.03  -0.028] a7 0.27
+160 train eef [ 0.001 -0.016  0.855] cube z 0.858 grip [ 0.022 -0.023] a7 0.39 | target eef [ 0.022 -0.021  0.859] cube z 0.855 grip [ 0.029 -0.029] a7 0.96
+200 train eef [-0.007 -0.017  0.857] cube z 0.859 grip [ 0.019 -0.021] a7 0.37 | target eef [ 0.011 -0.016  0.861] cube z 0.856 grip [ 0.029 -0.029] a7 0.78
+300 train eef [-0.018 -0.016  0.861] cube z 0.862 grip [ 0.015 -0.015] a7 0.24 | target eef [ 0.008 -0.013  0.858] cube z 0.853 grip [ 0.028 -0.029] a7 -0.5
+499 train eef [-0.03  -0.02   0.867] cube z 0.866 grip [ 0.008 -0.008] a7 1.0 | target eef [ 0.009 -0.014  0.861] cube z 0.856 grip [ 0.024 -0.025] a7 1.0
+
+```

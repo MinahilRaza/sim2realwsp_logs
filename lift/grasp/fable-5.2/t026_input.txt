@@ -1,0 +1,13 @@
+OUTPUT of code run 25 of at most 150:
+```
+equivalence check, max abs action diff: 1.3322676295501878e-15
+max |normalized input| in data (clip is 10): [3.5224 2.6435 3.6074 5.6354]
+
+far-side cubes: n 80 mean cube y 21.3 mm mean g2c y 16.6 mm | near-side: n 80 mean cube y -21.4 mean g2c y -2.4
+ g_y=1.0: equilibrium gripper displacement far-side  +0.1 mm (calibration law predicts  +0.0) -> g2c y +16.5 | near-side  +0.8 mm (pred  -0.0) -> g2c y  -3.2
+ g_y=1.2: equilibrium gripper displacement far-side  +4.5 mm (calibration law predicts  +4.4) -> g2c y +12.1 | near-side  -0.0 mm (pred  -0.8) -> g2c y  -2.3
+ g_y=1.3: equilibrium gripper displacement far-side  +6.7 mm (calibration law predicts  +6.6) -> g2c y  +9.9 | near-side  -0.5 mm (pred  -1.3) -> g2c y  -1.8
+ g_y=1.4: equilibrium gripper displacement far-side  +8.9 mm (calibration law predicts  +8.8) -> g2c y  +7.7 | near-side  -1.0 mm (pred  -1.7) -> g2c y  -1.4
+ g_y=1.6: equilibrium gripper displacement far-side +13.2 mm (calibration law predicts +13.2) -> g2c y  +3.4 | near-side  -1.9 mm (pred  -2.5) -> g2c y  -0.5
+
+```

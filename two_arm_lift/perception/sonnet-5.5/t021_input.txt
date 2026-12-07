@@ -1,0 +1,12 @@
+OUTPUT of code run 20 of at most 150:
+```
+n 300 bias mm [ 9.79 -0.26 -0.12] SE mm [0.17 0.16 0.16] noise sd mm [2.93 2.81 2.82]
+axis 0 kurtosis 0.28 skew 0.04 shapiro p 0.653
+axis 1 kurtosis -0.22 skew -0.18 shapiro p 0.485
+axis 2 kurtosis -0.16 skew 0.02 shapiro p 0.692
+corr between axes [[ 1.   -0.01  0.05]
+ [-0.01  1.   -0.06]
+ [ 0.05 -0.06  1.  ]]
+lag1 autocorr [-0.03 -0.03 -0.06]
+
+```

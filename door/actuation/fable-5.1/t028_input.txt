@@ -1,0 +1,8 @@
+OUTPUT of code run 27 of at most 150:
+```
+edited tensors: ['W0', 'b0']
+reload check stall actions [ 0.98  0.92  0.8   0.99 -0.7   0.89  0.14  0.6 ]
+max |W0 change| 0.926, max |b0 change| 0.222, frac W0 entries changed 0.484
+notes written
+
+```

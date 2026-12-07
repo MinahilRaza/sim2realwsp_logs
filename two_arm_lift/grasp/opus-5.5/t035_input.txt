@@ -1,0 +1,19 @@
+OUTPUT of code run 34 of at most 150:
+```
+n approach 970 hold 36757 reopen 220
+mean preact a7: approach -0.49 hold 0.72 reopen -1.00
+units most negative in approach relative to hold:
+131 appr -0.056 hold 0.085 reopen -0.045  w7 -0.091
+101 appr -0.060 hold 0.061 reopen -0.045  w7 -0.083
+244 appr -0.067 hold 0.053 reopen -0.027  w7 0.079
+161 appr -0.050 hold 0.053 reopen -0.049  w7 0.082
+175 appr -0.030 hold 0.067 reopen 0.041  w7 -0.072
+88 appr -0.043 hold 0.044 reopen -0.036  w7 -0.051
+23 appr -0.052 hold 0.034 reopen -0.035  w7 0.064
+185 appr -0.048 hold 0.032 reopen 0.000  w7 0.058
+223 appr -0.044 hold 0.033 reopen -0.040  w7 -0.064
+31 appr -0.033 hold 0.042 reopen -0.016  w7 0.045
+78 appr -0.037 hold 0.036 reopen -0.028  w7 0.045
+17 appr -0.013 hold 0.056 reopen 0.006  w7 -0.059
+
+```

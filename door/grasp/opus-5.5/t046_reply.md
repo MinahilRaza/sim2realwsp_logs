@@ -1,0 +1,8 @@
+HYPOTHESIS: The weak target finger 1 cannot get past the lever during the lateral approach. In training, the strong finger presses the lever down (handle 0.01→0.13 rad) and slips past it, so the lever enters the finger gap (local y 0.039→0.000 by t72). In the target, the same contact pushes the finger back instead. The policy keeps pushing sideways (+30..+36 mm), reading "open" from finger 2.
+
+With correct data, the ep14 comparison is clear. Training slides the handle from local y +0.039 to about 0 between t48 and t72. The target stalls at y ≈ +0.030 from t54 onward, with finger 1 held at 32-34 mm (training 37-40) while finger 2 is fully open. The asymmetry is only 6 mm, so A1's linear remap barely changes the ep14 push (+33 vs +35). A1 relieves deep jams like ep7 (q1 = 0) but not shallow ones like ep14. To see which behaviour actually lets a weak finger get past the lever, I will look at the successful escapes recorded in the target. These are ep7 (escape near t86), ep16 (short jam t39-49) and ep9 (late success, turn at t393). For each I will trace push, handle local position and finger readings around the escape. If escapes consistently follow a drop or reversal of the lateral push while finger 1 reopens, then reducing lateral push under finger-1 blockage is the right lever, and its gain must also cover shallow jams. If instead escapes involve a z/x motion, the fix should target that pathway.
+
+```python
+for e, ts in [(7, list(range(76, 112, 3))), (16, list(range(38, 62, 2))), (9, list(range(370, 400, 3)))]:
+    print(f'TARGET ep{e} escape window'); trace_push(Otg, Atg, e, ts)
+```

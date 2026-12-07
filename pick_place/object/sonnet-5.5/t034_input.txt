@@ -1,0 +1,12 @@
+OUTPUT of code run 33 of at most 150:
+```
+s=-0.030 h_u=-1.000 h_v=0.000 penalty=-0.00
+s=-0.020 h_u=-0.999 h_v=0.000 penalty=-0.00
+s=-0.015 h_u=-0.964 h_v=0.018 penalty=-0.08
+s=-0.010 h_u=-0.000 h_v=0.462 penalty=-2.12
+s=-0.005 h_u=0.964 h_v=0.754 penalty=-3.46
+s=0.000 h_u=0.999 h_v=0.761 penalty=-3.50
+s=0.020 h_u=1.000 h_v=0.762 penalty=-3.50
+arm |da| mean 0.0109 p99 0.1067 max 0.386
+
+```

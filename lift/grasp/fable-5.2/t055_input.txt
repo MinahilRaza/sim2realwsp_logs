@@ -1,0 +1,93 @@
+OUTPUT of code run 54 of at most 150:
+```
+mean change in vertical drive (Jz.a) | change in a7 | fraction of a7 sign flips ; slope reference: hold drive falls 0.02 per mm of real height
+
+train hold: n=600 base drive +0.012  a7 mean +0.55 (frac>0 0.80)  mean g2c (x,y,z) mm (-6.2,+0.1,-0.8)
+   cube z -5      : d drive +0.009 | d a7 -0.027 flips 0.018 | d|arm a| 0.021
+   cube z -10     : d drive +0.018 | d a7 -0.055 flips 0.030 | d|arm a| 0.042
+   cube z +10     : d drive -0.020 | d a7 +0.051 flips 0.030 | d|arm a| 0.042
+   eef z -10      : d drive +0.033 | d a7 +0.002 flips 0.002 | d|arm a| 0.022
+   cube&eef z -10 : d drive +0.052 | d a7 -0.053 flips 0.033 | d|arm a| 0.052
+   g2c z -5       : d drive -0.007 | d a7 -0.009 flips 0.008 | d|arm a| 0.005
+   g2c z +5       : d drive +0.007 | d a7 +0.008 flips 0.003 | d|arm a| 0.005
+   g2c y -5       : d drive +0.056 | d a7 -0.065 flips 0.038 | d|arm a| 0.108
+   g2c y -> 0     : d drive +0.003 | d a7 -0.001 flips 0.017 | d|arm a| 0.027
+
+target hold: n=600 base drive +0.059  a7 mean +0.53 (frac>0 0.81)  mean g2c (x,y,z) mm (-6.7,-0.3,-3.2)
+   cube z -5      : d drive +0.007 | d a7 -0.027 flips 0.008 | d|arm a| 0.020
+   cube z -10     : d drive +0.014 | d a7 -0.054 flips 0.013 | d|arm a| 0.041
+   cube z +10     : d drive -0.017 | d a7 +0.051 flips 0.025 | d|arm a| 0.041
+   eef z -10      : d drive +0.033 | d a7 +0.002 flips 0.002 | d|arm a| 0.021
+   cube&eef z -10 : d drive +0.047 | d a7 -0.052 flips 0.013 | d|arm a| 0.050
+   g2c z -5       : d drive -0.007 | d a7 -0.009 flips 0.000 | d|arm a| 0.005
+   g2c z +5       : d drive +0.007 | d a7 +0.008 flips 0.003 | d|arm a| 0.005
+   g2c y -5       : d drive +0.055 | d a7 -0.064 flips 0.028 | d|arm a| 0.110
+   g2c y -> 0     : d drive -0.002 | d a7 +0.007 flips 0.007 | d|arm a| 0.049
+
+ep6 stall: n=369 base drive +0.052  a7 mean +0.47 (frac>0 0.97)  mean g2c (x,y,z) mm (-3.0,+10.3,-11.9)
+   cube z -5      : d drive -0.008 | d a7 -0.044 flips 0.024 | d|arm a| 0.020
+   cube z -10     : d drive -0.015 | d a7 -0.090 flips 0.054 | d|arm a| 0.039
+   cube z +10     : d drive +0.015 | d a7 +0.084 flips 0.003 | d|arm a| 0.040
+   eef z -10      : d drive +0.026 | d a7 +0.002 flips 0.000 | d|arm a| 0.017
+   cube&eef z -10 : d drive +0.011 | d a7 -0.087 flips 0.051 | d|arm a| 0.043
+   g2c z -5       : d drive -0.008 | d a7 -0.015 flips 0.008 | d|arm a| 0.005
+   g2c z +5       : d drive +0.008 | d a7 +0.015 flips 0.000 | d|arm a| 0.005
+   g2c y -5       : d drive +0.067 | d a7 -0.024 flips 0.022 | d|arm a| 0.129
+   g2c y -> 0     : d drive +0.132 | d a7 -0.058 flips 0.049 | d|arm a| 0.253
+
+ep16 jam: n=290 base drive -0.067  a7 mean +0.77 (frac>0 1.00)  mean g2c (x,y,z) mm (+10.4,+9.4,-12.9)
+   cube z -5      : d drive -0.012 | d a7 -0.049 flips 0.000 | d|arm a| 0.022
+   cube z -10     : d drive -0.023 | d a7 -0.100 flips 0.000 | d|arm a| 0.045
+   cube z +10     : d drive +0.028 | d a7 +0.093 flips 0.000 | d|arm a| 0.044
+   eef z -10      : d drive +0.023 | d a7 -0.002 flips 0.000 | d|arm a| 0.019
+   cube&eef z -10 : d drive +0.001 | d a7 -0.102 flips 0.000 | d|arm a| 0.051
+   g2c z -5       : d drive -0.005 | d a7 -0.017 flips 0.000 | d|arm a| 0.005
+   g2c z +5       : d drive +0.005 | d a7 +0.017 flips 0.000 | d|arm a| 0.005
+   g2c y -5       : d drive +0.092 | d a7 -0.014 flips 0.000 | d|arm a| 0.153
+   g2c y -> 0     : d drive +0.166 | d a7 -0.027 flips 0.000 | d|arm a| 0.274
+
+ep18 jam: n=280 base drive -0.145  a7 mean +0.26 (frac>0 0.90)  mean g2c (x,y,z) mm (+3.1,+11.0,-27.9)
+   cube z -5      : d drive -0.006 | d a7 -0.050 flips 0.004 | d|arm a| 0.018
+   cube z -10     : d drive -0.012 | d a7 -0.100 flips 0.007 | d|arm a| 0.035
+   cube z +10     : d drive +0.014 | d a7 +0.098 flips 0.004 | d|arm a| 0.036
+   eef z -10      : d drive +0.020 | d a7 -0.005 flips 0.000 | d|arm a| 0.017
+   cube&eef z -10 : d drive +0.009 | d a7 -0.105 flips 0.007 | d|arm a| 0.042
+   g2c z -5       : d drive -0.006 | d a7 -0.013 flips 0.000 | d|arm a| 0.005
+   g2c z +5       : d drive +0.006 | d a7 +0.014 flips 0.000 | d|arm a| 0.005
+   g2c y -5       : d drive +0.045 | d a7 +0.006 flips 0.004 | d|arm a| 0.134
+   g2c y -> 0     : d drive +0.100 | d a7 -0.001 flips 0.007 | d|arm a| 0.277
+
+approach t=30-75: n=1600 base drive -0.245  a7 mean -0.66 (frac>0 0.00)  mean g2c (x,y,z) mm (+47.6,+9.0,-83.9)
+   cube z -5      : d drive -0.000 | d a7 -0.024 flips 0.001 | d|arm a| 0.011
+   cube z -10     : d drive -0.001 | d a7 -0.047 flips 0.001 | d|arm a| 0.022
+   cube z +10     : d drive +0.001 | d a7 +0.048 flips 0.004 | d|arm a| 0.023
+   eef z -10      : d drive +0.002 | d a7 -0.003 flips 0.000 | d|arm a| 0.010
+   cube&eef z -10 : d drive +0.001 | d a7 -0.050 flips 0.001 | d|arm a| 0.022
+   g2c z -5       : d drive +0.000 | d a7 -0.006 flips 0.001 | d|arm a| 0.002
+   g2c z +5       : d drive -0.000 | d a7 +0.006 flips 0.001 | d|arm a| 0.002
+   g2c y -5       : d drive -0.002 | d a7 -0.078 flips 0.001 | d|arm a| 0.100
+   g2c y -> 0     : d drive -0.005 | d a7 -0.176 flips 0.002 | d|arm a| 0.174
+
+pre-close t=76-84: n=900 base drive -0.286  a7 mean -0.27 (frac>0 0.19)  mean g2c (x,y,z) mm (+8.1,+5.5,-25.3)
+   cube z -5      : d drive -0.002 | d a7 -0.031 flips 0.038 | d|arm a| 0.014
+   cube z -10     : d drive -0.004 | d a7 -0.061 flips 0.044 | d|arm a| 0.028
+   cube z +10     : d drive +0.005 | d a7 +0.062 flips 0.068 | d|arm a| 0.028
+   eef z -10      : d drive +0.004 | d a7 +0.013 flips 0.010 | d|arm a| 0.011
+   cube&eef z -10 : d drive +0.000 | d a7 -0.048 flips 0.043 | d|arm a| 0.027
+   g2c z -5       : d drive -0.001 | d a7 -0.018 flips 0.026 | d|arm a| 0.003
+   g2c z +5       : d drive +0.001 | d a7 +0.018 flips 0.016 | d|arm a| 0.003
+   g2c y -5       : d drive +0.003 | d a7 -0.093 flips 0.056 | d|arm a| 0.106
+   g2c y -> 0     : d drive +0.000 | d a7 -0.131 flips 0.066 | d|arm a| 0.138
+
+closing/lift t=85-104: n=2000 base drive +0.105  a7 mean +0.51 (frac>0 0.81)  mean g2c (x,y,z) mm (-3.1,+2.0,-4.4)
+   cube z -5      : d drive -0.003 | d a7 -0.027 flips 0.017 | d|arm a| 0.016
+   cube z -10     : d drive -0.007 | d a7 -0.055 flips 0.038 | d|arm a| 0.032
+   cube z +10     : d drive +0.006 | d a7 +0.050 flips 0.033 | d|arm a| 0.032
+   eef z -10      : d drive +0.020 | d a7 +0.008 flips 0.006 | d|arm a| 0.016
+   cube&eef z -10 : d drive +0.013 | d a7 -0.047 flips 0.030 | d|arm a| 0.034
+   g2c z -5       : d drive -0.005 | d a7 -0.012 flips 0.009 | d|arm a| 0.004
+   g2c z +5       : d drive +0.005 | d a7 +0.012 flips 0.008 | d|arm a| 0.004
+   g2c y -5       : d drive +0.034 | d a7 -0.058 flips 0.038 | d|arm a| 0.106
+   g2c y -> 0     : d drive +0.013 | d a7 -0.026 flips 0.033 | d|arm a| 0.074
+
+```

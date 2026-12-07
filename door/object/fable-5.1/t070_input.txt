@@ -1,0 +1,10 @@
+OUTPUT of code run 69 of at most 150:
+```
+target near states with a7>0 under H4: n=884 of 7725 ; mean dist 0.045, dz 0.024, dy -0.036, handle 0.71, grip 0.011, t median 330
+   vs all target near: dist 0.042, dz 0.026, dy -0.028, handle 0.44, grip 0.020
+   per-episode counts: [186, 0, 7, 93, 39, 10, 13, 135, 74, 9, 28, 10, 95, 22, 20, 38, 9, 24, 71, 1]
+gripper model fit: mean abs err 0.0004 m with speed 0.20, lag 0.30
+ep2 train actual grip t=30..50: [0.    0.002 0.007 0.015 0.024 0.033]
+ep2 model           : [0.    0.002 0.007 0.014 0.024 0.032]
+
+```

@@ -1,0 +1,24 @@
+OUTPUT of code run 30 of at most 150:
+```
+finger means 0.0268642066207664 -0.015804866308954627  sds 0.01031023074751336 0.01011847322188023
+hold train (f0,f1)=(0.0244,-0.0071) target (0.0396,-0.0007) -> invariant share lambda = 0.294
+max |d action| on symmetric-finger states: 8.881784197001252e-16
+max |weights-edit - obs-counterfactual| : 3.094218699040141e-07
+train
+   reach t<25           mean|d arm| 0.000 | adv   -2.6->  -2.7 | turn -398.2->-398.0 | pull  -37.2-> -37.2 | a7 +0.35->+0.35 | a7 sign flips 0.2%
+   approach 25-45       mean|d arm| 0.001 | adv   -2.6->  -2.7 | turn -131.3->-130.9 | pull  -63.6-> -63.8 | a7 -0.16->-0.16 | a7 sign flips 0.1%
+   entry h<0.3,t45-90   mean|d arm| 0.010 | adv  +17.0-> +17.8 | turn  +30.2-> +27.0 | pull  +14.3-> +16.2 | a7 -0.10->-0.08 | a7 sign flips 2.6%
+   turn .3<h<1.4        mean|d arm| 0.023 | adv  +17.2-> +19.6 | turn +164.9->+155.8 | pull  +58.8-> +65.1 | a7 +0.03->+0.11 | a7 sign flips 4.9%
+   pull hinge .05-.3    mean|d arm| 0.024 | adv  +23.8-> +26.0 | turn +133.4->+123.8 | pull +101.6->+108.1 | a7 +0.05->+0.14 | a7 sign flips 11.2%
+   hold hinge>.3        mean|d arm| 0.036 | adv  +28.4-> +31.5 | turn  -12.5-> -23.1 | pull  +98.5->+107.8 | a7 +0.55->+0.66 | a7 sign flips 0.2%
+   stuck t>150,h<1.4    mean|d arm| 0.004 | adv  +27.9-> +28.2 | turn  -83.4-> -84.6 | pull  +50.4-> +51.4 | a7 -0.35->-0.33 | a7 sign flips 1.5%
+target
+   reach t<25           mean|d arm| 0.000 | adv   -1.1->  -1.2 | turn -400.8->-400.6 | pull  -34.4-> -34.5 | a7 +0.30->+0.30 | a7 sign flips 0.0%
+   approach 25-45       mean|d arm| 0.002 | adv   -1.6->  -1.8 | turn -118.6->-117.7 | pull  -62.8-> -63.5 | a7 -0.12->-0.13 | a7 sign flips 0.5%
+   entry h<0.3,t45-90   mean|d arm| 0.026 | adv  +19.2-> +18.1 | turn   -4.9->  +1.8 | pull  +13.1->  +9.2 | a7 -0.10->-0.15 | a7 sign flips 4.1%
+   turn .3<h<1.4        mean|d arm| 0.021 | adv  +21.6-> +23.8 | turn +130.6->+122.6 | pull  +77.4-> +83.1 | a7 -0.09->-0.02 | a7 sign flips 5.0%
+   pull hinge .05-.3    mean|d arm| 0.060 | adv  +22.6-> +28.3 | turn  +99.8-> +76.0 | pull  +92.2->+109.0 | a7 +0.17->+0.37 | a7 sign flips 14.5%
+   hold hinge>.3        mean|d arm| 0.083 | adv  +26.0-> +33.4 | turn  -18.8-> -42.1 | pull  +87.7->+111.2 | a7 +0.36->+0.55 | a7 sign flips 0.2%
+   stuck t>150,h<1.4    mean|d arm| 0.043 | adv  +25.9-> +23.0 | turn  -42.4-> -25.3 | pull  +63.2-> +53.2 | a7 -0.20->-0.30 | a7 sign flips 8.0%
+
+```

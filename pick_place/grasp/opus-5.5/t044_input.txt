@@ -1,0 +1,24 @@
+OUTPUT of code run 42 of at most 150:
+```
+4 200 tg milk [0.063 0.047 0.991] eef [0.073 0.048 1.015] m2e [-0.014  0.011  0.023]
+   swap {'base': 2.55, 'ref': -0.6, 'm2e_pos': 2.51, 'm2e_quat': 2.64, 'milk_pos': 2.37, 'milk_quat': 2.54, 'joint_pos': 2.16, 'joint_vel': -0.16, 'joint_acc': 2.82, 'eef_pos': 2.54, 'eef_quat': 2.73, 'grip_qpos': 2.68, 'grip_qvel': 2.33}
+4 205 tg milk [0.045 0.079 1.002] eef [0.055 0.08  1.025] m2e [-0.011  0.008  0.022]
+   swap {'base': 1.97, 'ref': -0.6, 'm2e_pos': 1.86, 'm2e_quat': 2.03, 'milk_pos': 1.86, 'milk_quat': 1.94, 'joint_pos': 1.75, 'joint_vel': -0.24, 'joint_acc': 2.17, 'eef_pos': 2.0, 'eef_quat': 2.07, 'grip_qpos': 2.07, 'grip_qvel': 1.81}
+4 210 tg milk [0.024 0.104 1.01 ] eef [0.034 0.106 1.034] m2e [-0.012  0.008  0.022]
+   swap {'base': 1.69, 'ref': -0.6, 'm2e_pos': 1.58, 'm2e_quat': 1.76, 'milk_pos': 1.55, 'milk_quat': 1.56, 'joint_pos': 1.37, 'joint_vel': -0.58, 'joint_acc': 1.57, 'eef_pos': 1.85, 'eef_quat': 1.64, 'grip_qpos': 1.82, 'grip_qvel': 1.53}
+4 215 tg milk [-0.002  0.125  1.016] eef [0.009 0.128 1.039] m2e [-0.012  0.007  0.022]
+   swap {'base': 1.38, 'ref': -0.6, 'm2e_pos': 1.22, 'm2e_quat': 1.44, 'milk_pos': 1.37, 'milk_quat': 1.17, 'joint_pos': 1.31, 'joint_vel': -0.92, 'joint_acc': 1.48, 'eef_pos': 1.63, 'eef_quat': 1.44, 'grip_qpos': 1.52, 'grip_qvel': 1.22}
+   tr ref milk [0.062 0.104 0.959] eef [0.089 0.095 1.023] m2e [-0.036  0.021  0.048] gq [ 0.0246 -0.0188]
+   tg gq [ 0.0218 -0.0178]
+17 185 tg milk [0.047 0.054 0.986] eef [0.079 0.067 1.034] m2e [-0.04   0.028  0.037]
+   swap {'base': 1.51, 'ref': 0.05, 'm2e_pos': 1.47, 'm2e_quat': 1.68, 'milk_pos': 1.4, 'milk_quat': 1.45, 'joint_pos': 1.0, 'joint_vel': 0.22, 'joint_acc': 1.94, 'eef_pos': 1.47, 'eef_quat': 1.4, 'grip_qpos': 1.48, 'grip_qvel': 1.52}
+17 190 tg milk [0.024 0.083 0.994] eef [0.056 0.098 1.041] m2e [-0.04   0.026  0.036]
+   swap {'base': 1.79, 'ref': 0.05, 'm2e_pos': 1.78, 'm2e_quat': 2.03, 'milk_pos': 1.73, 'milk_quat': 1.77, 'joint_pos': 1.52, 'joint_vel': -0.46, 'joint_acc': 2.24, 'eef_pos': 1.84, 'eef_quat': 1.97, 'grip_qpos': 1.74, 'grip_qvel': 1.8}
+17 195 tg milk [0.002 0.11  1.004] eef [0.034 0.128 1.05 ] m2e [-0.04   0.026  0.037]
+   swap {'base': 0.79, 'ref': 0.05, 'm2e_pos': 0.72, 'm2e_quat': 0.92, 'milk_pos': 0.83, 'milk_quat': 0.71, 'joint_pos': 0.69, 'joint_vel': -0.49, 'joint_acc': 0.9, 'eef_pos': 1.01, 'eef_quat': 0.77, 'grip_qpos': 0.78, 'grip_qvel': 0.79}
+17 200 tg milk [-0.024  0.132  1.011] eef [0.008 0.153 1.056] m2e [-0.041  0.025  0.037]
+   swap {'base': 0.48, 'ref': 0.05, 'm2e_pos': 0.43, 'm2e_quat': 0.59, 'milk_pos': 0.66, 'milk_quat': 0.34, 'joint_pos': 0.6, 'joint_vel': -0.87, 'joint_acc': 0.66, 'eef_pos': 0.78, 'eef_quat': 0.47, 'grip_qpos': 0.47, 'grip_qvel': 0.47}
+   tr ref milk [0.072 0.094 0.982] eef [0.09  0.1   1.039] m2e [-0.026  0.029  0.045] gq [ 0.0199 -0.0172]
+   tg gq [ 0.02   -0.0178]
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 23 of at most 150:
+```
+<prelude>:195: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.4692452809939027e-09.
+first 30 steps: residual std train(held-out) [0.     0.     0.     0.     0.     0.     0.     0.0004 0.0004]
+                residual std train(matched seeds) [0.     0.     0.     0.     0.     0.     0.     0.0004 0.0004]
+                residual std target [0.     0.     0.     0.     0.     0.     0.     0.0004 0.0004]
+                residual mean target [-0.  0.  0.  0. -0. -0.  0.  0. -0.]
+hand-carton dist 0-0.06: n 513 mean max|res| 0.00113
+hand-carton dist 0.06-0.1: n 773 mean max|res| 0.00085
+hand-carton dist 0.1-0.2: n 1570 mean max|res| 0.00088
+hand-carton dist 0.2-1: n 599 mean max|res| 0.00061
+
+```

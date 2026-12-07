@@ -1,0 +1,16 @@
+OUTPUT of code run 8 of at most 150:
+```
+TRAIN delay0 (R2, best-scale):
+0 0.9953 0.99
+1 0.9993 0.992
+2 0.8743 0.973
+3 0.967 0.956
+4 0.9261 0.907
+5 0.9922 0.954
+6 0.8724 0.837
+TARGET delay 0  R2: [np.float64(0.773), np.float64(0.775), np.float64(0.714), np.float64(0.32), np.float64(0.396), np.float64(0.516), np.float64(0.595)]  scale: [np.float64(0.9), np.float64(0.91), np.float64(0.87), np.float64(0.84), np.float64(0.78), np.float64(0.82), np.float64(0.71)]
+TARGET delay 1  R2: [np.float64(0.834), np.float64(0.842), np.float64(0.742), np.float64(0.606), np.float64(0.602), np.float64(0.766), np.float64(0.712)]  scale: [np.float64(0.9), np.float64(0.91), np.float64(0.88), np.float64(0.86), np.float64(0.79), np.float64(0.86), np.float64(0.73)]
+TARGET delay 2  R2: [np.float64(0.89), np.float64(0.896), np.float64(0.769), np.float64(0.832), np.float64(0.752), np.float64(0.927), np.float64(0.772)]  scale: [np.float64(0.9), np.float64(0.91), np.float64(0.88), np.float64(0.86), np.float64(0.79), np.float64(0.82), np.float64(0.72)]
+TARGET delay 3  R2: [np.float64(0.851), np.float64(0.866), np.float64(0.761), np.float64(0.679), np.float64(0.656), np.float64(0.771), np.float64(0.681)]  scale: [np.float64(0.9), np.float64(0.9), np.float64(0.88), np.float64(0.81), np.float64(0.77), np.float64(0.73), np.float64(0.68)]
+
+```

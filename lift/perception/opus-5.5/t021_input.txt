@@ -1,0 +1,12 @@
+OUTPUT of code run 20 of at most 150:
+```
+linearised action shift from bias (grasp phase): [ 0.009 -0.006 -0.015  0.138  0.025  0.016  0.063 -0.12 ]
+measured mean action shift (grasp phase, bias only): [ 0.008  0.001 -0.016  0.097  0.024  0.016  0.061 -0.094]
+                           tgt_approach_dx  tgt_approach_|da|  tgt_grasp_dx  tgt_grasp_|da|  tgt_lift_dx  tgt_lift_|da|  tgt_grasp_|da7|  train_grasp_dx  train_|da|all
+fix                                                                                                                                                                    
+original                             1.059              0.026         2.908           0.041        2.706          0.045            0.094          -0.000          0.000
+A: input b0                         -0.028              0.001        -0.061           0.001       -0.055          0.001            0.002          -3.168          0.043
+B: hidden b1 (linearised)           -0.305              0.007        -0.125           0.007       -0.275          0.009            0.009          -3.226          0.042
+C: output b2 (linearised)           -0.323              0.018        -0.232           0.024       -1.201          0.033            0.030          -3.312          0.035
+
+```

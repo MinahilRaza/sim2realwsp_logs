@@ -1,0 +1,18 @@
+OUTPUT of code run 56 of at most 150:
+```
+tr s in (-0.045,-0.035] open-finger pre-grasp states n=  23  P(close cmd)=0.43  median g_pre=-0.07
+tr s in (-0.035,-0.025] open-finger pre-grasp states n=  95  P(close cmd)=0.61  median g_pre=0.76
+tr s in (-0.025,-0.02] open-finger pre-grasp states n= 107  P(close cmd)=0.64  median g_pre=0.57
+tr s in (-0.02,-0.01] open-finger pre-grasp states n= 278  P(close cmd)=0.45  median g_pre=-0.11
+/opt/python/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tg s in (-0.045,-0.035] open-finger pre-grasp states n=   0  P(close cmd)=nan  median g_pre=nan
+tg s in (-0.035,-0.025] open-finger pre-grasp states n=  10  P(close cmd)=0.90  median g_pre=0.54
+tg s in (-0.025,-0.02] open-finger pre-grasp states n=   8  P(close cmd)=0.75  median g_pre=0.82
+tg s in (-0.02,-0.01] open-finger pre-grasp states n=  19  P(close cmd)=0.79  median g_pre=0.99
+max g_pre in gate-on pre-grasp states: 6.87  #>6: 3  #>3.5: 125
+held-phase states with gate on & orig closing: 64  s pct [-0.02  -0.017 -0.005]  lifted (mz>z0+0.01) frac 0.03
+
+```

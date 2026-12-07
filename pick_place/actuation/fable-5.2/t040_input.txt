@@ -1,0 +1,26 @@
+OUTPUT of code run 39 of at most 150:
+```
+edited tensors: ['W0', 'b0']
+  W0: shape (256, 64) dtype float64 unchanged=False
+  b0: shape (256,) dtype float64 unchanged=False
+  W1: shape (256, 256) dtype float64 unchanged=True
+  b1: shape (256,) dtype float64 unchanged=True
+  W2: shape (8, 256) dtype float64 unchanged=True
+  b2: shape (8,) dtype float64 unchanged=True
+submitted == /work/best_1: True True
+submitted == recomputed edit: max |dW0| 0.0  max |db0| 0.0
+column scale check W0_new/W0_old on columns 35-41: [1.41 1.41 1.41 1.41 1.41 1.41 1.41]  other columns changed: False
+counterfactual reproduction on all recorded states (both environments): max abs diff 4.98560815631599e-07
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-39>", line 16, in <module>
+    st = sat_speed(obs_tr[:, :250], act_tr[:, :250], 10); sg = sat_speed(obs_tg[:, :250], act_tg[:, :250], 10)
+  File "<cell-4>", line 12, in sat_speed
+    s = np.sign(a[e, t]) if abs(a[e, t]) > 0.999 else 0
+                                ~^^^^^^
+IndexError: index 250 is out of bounds for axis 1 with size 250
+
+```

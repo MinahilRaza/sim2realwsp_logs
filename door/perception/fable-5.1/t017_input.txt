@@ -1,0 +1,10 @@
+OUTPUT of code run 16 of at most 150:
+```
+5-step running-mean a7 change due to noise (std): 0.014
+opening-time shift (steps) due to noise: mean 0.16 std 1.32  |shift|>=2 steps fraction 0.121
+eef x speed near opening (m/step): 0.0022  -> clearance scatter from timing ~ 0.0028 m
+only ch3 (handle_pos x): RMS |edited(biased) - original(clean)| per action [0.032 0.018 0.043 0.124 0.027 0.025 0.081 0.141]
+only ch10 (h2e x): RMS |edited(biased) - original(clean)| per action [0.019 0.008 0.02  0.048 0.024 0.012 0.012 0.051]
+both: RMS |edited(biased) - original(clean)| per action [0. 0. 0. 0. 0. 0. 0. 0.]
+
+```

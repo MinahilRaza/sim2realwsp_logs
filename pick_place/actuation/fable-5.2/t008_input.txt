@@ -1,0 +1,56 @@
+OUTPUT of code run 7 of at most 150:
+```
+ep | TRAIN succ, grasp onsets, t(tilt>30), final milk z | TARGET succ, grasp onsets, t(tilt>30), final tilt, final milk pos, phases reached
+ 0 | 1  1   -1 0.881 | 1  1   -1   0.0 [0.044 0.149 0.881] .XXXXX
+ 1 | 1  1  170 0.875 | 0  3  223  33.6 [ 0.225 -0.457  0.883] XX....
+ 2 | 1  1   -1 0.881 | 0  0   61  90.0 [ 0.057 -0.149  0.838] X.....
+ 3 | 1  1  191 0.876 | 1  2  278  37.4 [0.047 0.107 0.881] .XXXXX
+ 4 | 1  1  182 0.877 | 1  1  264  56.3 [0.028 0.152 0.875] .XXXXX
+ 5 | 0  4  114 0.900 | 0  6  220   0.0 [ 0.027 -0.077  0.881] .XX...
+ 6 | 1  1   -1 0.881 | 1  1  194  90.0 [0.012 0.196 0.838] XXXXXX
+ 7 | 1  1  148 0.884 | 1  1   -1   0.0 [0.019 0.113 0.881] XXXXXX
+ 8 | 1  1   -1 0.881 | 1  2  155  85.7 [-0.009  0.143  0.852] .XXXXX
+ 9 | 1  1   -1 0.881 | 0  2  237 104.2 [ 0.137 -0.413  0.857] XX....
+10 | 1  1  117 0.838 | 0  1  112 152.1 [-0.069 -0.045  0.902] XX....
+11 | 1  1  164 0.881 | 1  0  260  90.0 [0.    0.08  0.837] ....XX
+12 | 1  1  120 0.880 | 1  1   -1   0.0 [0.055 0.116 0.881] XXXXXX
+13 | 1  1  173 0.883 | 0  1  238  90.0 [0.202 0.22  0.838] XXX...
+14 | 1  1  150 0.881 | 1  1  227  90.0 [-0.005  0.088  0.838] .X..XX
+15 | 1  1   -1 0.881 | 1  1  129 136.0 [-0.046  0.1    0.883] XXXXXX
+16 | 1  2  105 0.881 | 0  0   92  98.5 [ 0.209 -0.137  0.848] X.....
+17 | 1  1  176 0.877 | 1  1  262  33.1 [0.053 0.182 0.884] XXXXXX
+18 | 1  1   -1 0.881 | 0  0  181  60.3 [0.241 0.128 0.899] X.....
+19 | 0  0   99 0.840 | 0  1  204 126.7 [0.162 0.114 0.876] XXXX..
+
+mean sign flips per episode, steps 0-250, per action dim
+ train(20): [130.8  34.8 121.   50.4 122.   97.6 107.  103.7]
+ target   : [40.3 11.8 40.2 21.8 30.6 18.  19.4 33.3]
+mean sign flips per episode, steps 0-80
+ train(20): [19.4  0.7 20.9  6.4 11.3  4.4  2.5  8.4]
+ target   : [12.3  0.3 16.   1.9  6.2  2.6  1.  14.4]
+
+pre-clip |out| percentiles (train): [[0.34 0.04 0.24 0.03 0.6  0.52 1.03 0.54]
+ [1.16 0.21 1.4  0.2  1.76 0.85 3.51 1.4 ]
+ [1.84 2.27 2.13 3.58 3.14 3.26 6.66 2.32]]
+pre-clip |out| percentiles (target): [[0.17 0.1  0.12 0.13 0.27 0.17 0.48 0.18]
+ [0.91 1.03 0.72 0.84 1.26 0.91 3.2  0.93]
+ [2.25 2.45 1.74 4.09 2.5  3.75 7.52 2.66]]
+check forward == recorded actions (target): max diff 2.9798177036965967e-08
+normalised input |x| max per field (target vs train):
+  milk_to_eef_pos    train p99   2.61 max   6.97 | target p99   2.89 max   6.97
+  milk_to_eef_quat   train p99   2.56 max   3.02 | target p99   3.52 max   4.15
+  milk_pos           train p99   1.90 max   1.90 | target p99   1.71 max   1.93
+  milk_quat          train p99   3.01 max   3.10 | target p99   3.78 max   4.01
+  joint_pos          train p99   2.08 max   4.52 | target p99   2.61 max   3.94
+  joint_pos_cos      train p99   1.72 max  10.00 | target p99   3.10 max   4.60
+  joint_pos_sin      train p99   2.15 max   5.32 | target p99   2.37 max   3.28
+  joint_vel          train p99   2.45 max   2.99 | target p99   1.88 max   2.50
+  joint_acc          train p99   2.29 max  10.00 | target p99   1.67 max  10.00
+  eef_pos            train p99   2.03 max   2.40 | target p99   1.80 max   2.01
+  eef_quat           train p99   2.17 max   4.01 | target p99   2.74 max   4.40
+  eef_quat_site      train p99   3.05 max   5.17 | target p99   3.28 max   4.57
+  gripper_qpos       train p99   1.43 max   2.26 | target p99   1.94 max   2.28
+  gripper_qvel       train p99   3.52 max   8.37 | target p99   3.82 max   7.67
+clip_obs 10.0
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 12 of at most 150:
+```
+bias estimate (m): [ 0.01 -0.   -0.  ]  standard error: [0. 0. 0.]
+per-episode bias vs yaw / door xy correlations (x-bias): -0.39887935825765264 0.03820647747667331 0.218094808608236
+
+candidate                                  | target: rms vs intended (all / J4 / grip) | train: rms change vs original (all / J4 / grip)
+orig                                       | 0.0974 / 0.1892 / 0.1573                | 0.0000 / 0.0000 / 0.0000
+A: b0 -= dpre (input reading)              | 0.0328 / 0.0587 / 0.0473                | 0.0754 / 0.1391 / 0.1252
+B1: b1 -= mean shift of layer-2 input      | 0.0371 / 0.0684 / 0.0523                | 0.0737 / 0.1350 / 0.1249
+B2: b2 -= mean action shift                | 0.0523 / 0.1008 / 0.0721                | 0.0846 / 0.1685 / 0.1411
+C: read handle x from door sensors         | 0.3678 / 0.6848 / 0.6460                | 0.2354 / 0.3534 / 0.4477
+
+```

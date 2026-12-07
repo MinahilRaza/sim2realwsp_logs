@@ -1,0 +1,23 @@
+OUTPUT of code run 53 of at most 150:
+```
+def coeffs(kp, kd, T=0.05):
+    A = np.array([[0,1],[-kp,-kd]]); Ad = expm(A*T)
+    return np.array([1-Ad[0,0], Ad[0,1], -Ad[1,0], Ad[1,1]])
+
+target al,be,ga,de [0.05518 0.04125 2.06239 0.6532 ]
+train  al,be,ga,de [0.04955 0.03511 1.75555 0.45398]
+s from position 0.898, s from velocity 0.851
+K from position 2.224, K from velocity 1.932
+s=0.87 K=2.00: continuous kd_eff 12.07 (train 14.14), steady speed/a 0.180 (train 0.177), static torque ratio 0.87
+s=1.00 K=2.83: continuous kd_eff 14.14 (train 14.14), steady speed/a 0.177 (train 0.177), static torque ratio 1.00
+s=0.93 K=2.40: continuous kd_eff 13.07 (train 14.14), steady speed/a 0.178 (train 0.177), static torque ratio 0.93
+target  V1 s=0.87 K=2.00  kd5.66 0.614 kd7.07 0.482 kd8.5 0.388 kd14.14 0.375
+target  V1 s=0.93 K=2.40  kd5.66 0.639 kd7.07 0.512 kd8.5 0.418 kd14.14 0.381
+target  V1 s=1.00 K=2.83  kd5.66 0.706 kd7.07 0.566 kd8.5 0.469 kd14.14 0.399
+target  V1 s=1.00 K=2.00  kd5.66 0.694 kd7.07 0.528 kd8.5 0.418 kd14.14 0.313
+train   V1 s=0.87 K=2.00  kd5.66 0.692 kd7.07 0.549 kd8.5 0.450 kd14.14 0.391
+train   V1 s=0.93 K=2.40  kd5.66 0.750 kd7.07 0.612 kd8.5 0.514 kd14.14 0.406
+train   V1 s=1.00 K=2.83  kd5.66 0.848 kd7.07 0.696 kd8.5 0.583 kd14.14 0.441
+train   V1 s=1.00 K=2.00  kd5.66 0.802 kd7.07 0.615 kd8.5 0.505 kd14.14 0.344
+
+```

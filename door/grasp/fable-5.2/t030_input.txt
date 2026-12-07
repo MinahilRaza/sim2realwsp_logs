@@ -1,0 +1,22 @@
+OUTPUT of code run 29 of at most 150:
+```
+least influential first-layer units: unit | mean h0 | sd h0 | |W1 col| | sd*norm
+    61 | +0.244 | 0.237 | 1.524 | 0.361
+   191 | -0.062 | 0.246 | 1.535 | 0.377
+   215 | -0.092 | 0.242 | 1.640 | 0.397
+   249 | +0.122 | 0.252 | 1.596 | 0.402
+     9 | -0.183 | 0.260 | 1.658 | 0.431
+   217 | +0.068 | 0.276 | 1.587 | 0.438
+   175 | -0.488 | 0.267 | 1.670 | 0.446
+   165 | -0.194 | 0.297 | 1.536 | 0.456
+   116 | +0.004 | 0.275 | 1.685 | 0.462
+    92 | -0.325 | 0.277 | 1.667 | 0.463
+median sd*norm over units 0.762  median |W1 col| 1.64
+unit 61: frozen at mean -> mean|d action| 0.0028  q99 0.050  max 0.090  sign flips of a7: 0.12%
+unit 191: frozen at mean -> mean|d action| 0.0050  q99 0.053  max 0.086  sign flips of a7: 0.11%
+unit 215: frozen at mean -> mean|d action| 0.0034  q99 0.044  max 0.083  sign flips of a7: 0.24%
+unit 249: frozen at mean -> mean|d action| 0.0045  q99 0.052  max 0.081  sign flips of a7: 0.12%
+unit 9: frozen at mean -> mean|d action| 0.0035  q99 0.043  max 0.080  sign flips of a7: 0.14%
+unit 217: frozen at mean -> mean|d action| 0.0051  q99 0.057  max 0.100  sign flips of a7: 0.71%
+
+```

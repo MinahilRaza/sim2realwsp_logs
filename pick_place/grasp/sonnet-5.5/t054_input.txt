@@ -1,0 +1,8 @@
+OUTPUT of code run 53 of at most 150:
+```
+clip_obs 10.0 eps 1e-08
+train peak free-closing speed (total, m/s): median 0.121 p10 0.102 p90 0.129 n 17
+target peak: median 0.041, ramp median 0.041 n 12
+gap-based peak closing speed: train median 0.008, target median 0.020, ratio 0.41
+
+```

@@ -1,0 +1,22 @@
+OUTPUT of code run 65 of at most 150:
+```
+  f1x           vs initial along-lever pos x0: slope -0.014 (se 0.012), r=-0.12, p=0.23 -> predicted change for +45 mm start: -0.6
+  hand_x_cross  vs initial along-lever pos x0: slope +0.050 (se 0.010), r=+0.46, p=3.4e-06 -> predicted change for +45 mm start: +2.2
+  t             vs initial along-lever pos x0: slope -0.032 (se 0.020), r=-0.16, p=0.12 -> predicted change for +45 mm start: -1.4
+  cross_clear   vs initial along-lever pos x0: slope -0.027 (se 0.012), r=-0.22, p=0.031 -> predicted change for +45 mm start: -1.2
+  hook_x        vs initial along-lever pos x0: slope +0.128 (se 0.016), r=+0.65, p=2e-12 -> predicted change for +45 mm start: +5.7
+  overlap       vs initial along-lever pos x0: slope -0.128 (se 0.016), r=-0.65, p=2e-12 -> predicted change for +45 mm start: -5.7
+  f1y           vs initial along-lever pos x0: slope +0.005 (se 0.007), r=+0.07, p=0.49 -> predicted change for +45 mm start: +0.2
+  f1z           vs initial along-lever pos x0: slope +0.014 (se 0.014), r=+0.11, p=0.3 -> predicted change for +45 mm start: +0.6
+  x0 tercile [ -63.5, -11.2] n=32: t_cross 43.8 | f1x at crossing 41.6 sd 2.8 | clearance 7.9 min 3.2 | hook_x -1.7 | overlap 37.2
+  x0 tercile [ -11.2,  13.3] n=32: t_cross 42.7 | f1x at crossing 39.6 sd 3.5 | clearance 5.3 min 1.1 | hook_x 2.8 | overlap 32.7
+  x0 tercile [  13.3,  52.7] n=32: t_cross 41.8 | f1x at crossing 40.5 sd 3.1 | clearance 6.0 min 1.0 | hook_x 6.8 | overlap 28.7
+failed train episodes x0: [  5.5  35.5 -18.3   8.3 -43.9 -55.6]
+top-20 x0 episodes: x0 range [25.2, 52.7]
+  t= 0: baseline cmd along   +4.1 | d=15: d(along)   -3.5 (min  -7.4, max  +0.3) grip -0.08 | d=30: d(along)   -7.9 (min -14.0, max  -2.8) grip -0.24 | d=45: d(along)  -12.4 (min -21.2, max  -7.2) grip -0.41 |
+  t= 5: baseline cmd along  -16.2 | d=15: d(along)   -2.3 (min  -5.8, max  -0.4) grip -0.19 | d=30: d(along)   -4.2 (min  -8.8, max  -1.4) grip -0.30 | d=45: d(along)   -6.3 (min  -9.8, max  -3.1) grip -0.36 |
+  t=10: baseline cmd along   -9.0 | d=15: d(along)   -4.0 (min  -6.5, max  -2.2) grip -0.22 | d=30: d(along)   -6.9 (min -10.1, max  -5.4) grip -0.30 | d=45: d(along)   -9.1 (min -12.9, max  -6.4) grip -0.31 |
+  t=20: baseline cmd along   +4.8 | d=15: d(along)   -4.9 (min  -6.6, max  +0.0) grip -0.17 | d=30: d(along)   -9.4 (min -12.2, max  -0.6) grip -0.29 | d=45: d(along)  -12.6 (min -17.1, max  -8.5) grip -0.42 |
+  t=30: baseline cmd along  +12.3 | d=15: d(along)   -7.2 (min  -9.4, max  -0.2) grip -0.38 | d=30: d(along)  -11.1 (min -14.2, max  -0.6) grip -0.66 | d=45: d(along)  -13.8 (min -16.5, max  -4.0) grip -0.83 |
+
+```

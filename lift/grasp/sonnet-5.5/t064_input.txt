@@ -1,0 +1,14 @@
+OUTPUT of code run 63 of at most 150:
+```
+stuck states: a7 / mean|arm| for scale of q_x,q_y inputs
+scale 1.0: +0.55/0.01 +0.52/0.02 +1.00/0.01 +1.00/0.01 +1.00/0.06
+scale 0.5: -0.18/0.36 +0.41/0.14 +0.71/0.27 +0.74/0.24 +0.85/0.34
+scale 0.25: -0.45/0.51 +0.33/0.22 +0.52/0.44 +0.56/0.39 +0.75/0.51
+scale 0.0: -0.67/0.63 +0.22/0.30 +0.25/0.54 +0.26/0.49 +0.55/0.57
+train [0-80] a7 0.005 arm 0.006 [80-120] a7 0.036 arm 0.030 [120-200] a7 0.049 arm 0.047 [200-500] a7 0.069 arm 0.067
+target [0-80] a7 0.005 arm 0.006 [80-120] a7 0.049 arm 0.039 [120-200] a7 0.099 arm 0.069 [200-500] a7 0.114 arm 0.082
+target ep6 steps 80-130: mean a7 orig +0.43 -> edit +0.42; mean|arm| 0.410->0.410; max norm q_xy 0.1
+target ep16 steps 80-130: mean a7 orig +0.68 -> edit +0.48; mean|arm| 0.249->0.345; max norm q_xy 3.0
+target ep15 steps 85-150: mean a7 orig +0.70 -> edit +0.09; mean|arm| 0.270->0.504; max norm q_xy 6.4
+
+```

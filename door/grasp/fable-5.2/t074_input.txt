@@ -1,0 +1,42 @@
+OUTPUT of code run 73 of at most 150:
+```
+
+tg5 start t=47 hl(mm) [33.4 12.3 -5.4] f0 0.023 f1 -0.029
+2.5cm closed-response      max depth  38.3 mm at step  7 (y   +6.5 z  -15.7) | lag clear at step  8: hl [ 38.0   +4.8  -17.1] | back at contact depth step 11: y   +1.2 z  -19.1
+4cm closed-response        max depth  45.4 mm at step  8 (y   +3.4 z  -19.1) | lag clear at step  8: hl [ 45.4   +3.4  -19.1] | back at contact depth step 14: y   -1.6 z  -19.7
+Q depth relief             max depth  54.7 mm at step 11 (y  +12.8 z   +2.0) | lag clear at step  9: hl [ 52.7  +13.6   +2.4] | back at contact depth step 20: y   +9.6 z   +5.2
+      Q trajectory (step: x y z f0 | cmd x y z a7): 0: 33 12 -5 0.023 | +32 -4 +2 -1.0 ; 2: 35 13 -5 0.023 | +28 -3 +0 -0.8 ; 4: 39 14 -3 0.025 | +28 -4 +0 -1.0 ; 6: 44 14 -1 0.030 | +28 -9 +3 -0.2 ; 8: 50 14 1 0.035 | +24 -7 +2 -0.8 ; 10: 54 13 3 0.040 | -34 -14 +3 -0.6 ; 12: 54 12 2 0.040 | -35 -6 +12 -0.7 ; 15: 47 10 3 0.040 | -32 +1 +9 -0.4 ; 18: 37 9 4 0.040 | -30 +4 +6 -0.3 ; 22: 22 10 6 0.040 | -28 +4 +2 +0.0
+
+tg14 start t=52 hl(mm) [31.1 10.5 -5.1] f0 0.030 f1 -0.035
+2.5cm closed-response      max depth  35.9 mm at step  9 (y  +10.0 z  -12.2) | lag clear at step  8: hl [ 35.7  +10.6  -10.5] | back at contact depth step 12: y   +8.0 z  -14.8
+4cm closed-response        max depth  37.3 mm at step  6 (y   +7.3 z  -15.2) | lag clear at step  5: hl [ 36.8   +8.4  -13.2] | back at contact depth step  9: y   +4.6 z  -18.0
+Q depth relief             max depth  40.1 mm at step  7 (y  +14.6 z   +0.1) | lag clear at step  6: hl [ 38.9  +14.1   +0.2] | back at contact depth step 12: y  +12.9 z   -2.4
+      Q trajectory (step: x y z f0 | cmd x y z a7): 0: 31 11 -5 0.030 | +23 +4 +7 +0.2 ; 2: 32 11 -4 0.032 | +26 -9 +5 +0.2 ; 4: 35 13 -2 0.035 | +26 -9 +5 +0.1 ; 6: 39 14 0 0.037 | -35 -10 +4 +0.0 ; 8: 40 15 -0 0.040 | -31 -20 +1 -0.3 ; 10: 38 14 -2 0.040 | -32 +0 +8 -0.3 ; 12: 33 13 -2 0.040 | -29 +4 +5 -0.2 ; 15: 24 13 -3 0.040 | -27 +6 +1 -0.0 ; 18: 14 14 -3 0.040 | -26 +7 -1 +0.2 ; 22: 0 17 -6 0.040 | -19 +11 -6 +0.7
+
+tg6 start t=43 hl(mm) [32.   5.5 -3.6] f0 0.019 f1 -0.027
+2.5cm closed-response      max depth  39.2 mm at step  8 (y   -4.8 z  -17.7) | lag clear at step  8: hl [ 39.2   -4.8  -17.7] | back at contact depth step 12: y  -10.0 z  -20.6
+4cm closed-response        max depth  47.3 mm at step  9 (y   -9.0 z  -20.8) | lag clear at step  8: hl [ 47.1   -6.8  -19.4] | back at contact depth step 15: y  -14.9 z  -19.9
+Q depth relief             max depth  50.6 mm at step 10 (y   +8.7 z   +2.7) | lag clear at step  8: hl [ 48.1   +8.1   +3.6] | back at contact depth step 18: y   +6.4 z   +4.2
+      Q trajectory (step: x y z f0 | cmd x y z a7): 0: 32 5 -4 0.019 | +31 -4 +3 -0.5 ; 2: 33 6 -3 0.021 | +28 -6 +4 -0.2 ; 4: 37 6 -1 0.026 | +28 -0 +3 -0.4 ; 6: 42 7 2 0.031 | +28 +1 +2 -0.6 ; 8: 48 8 4 0.036 | -34 -2 +5 -0.8 ; 10: 51 9 3 0.040 | -32 -20 +4 -0.9 ; 12: 49 8 2 0.040 | -33 -3 +12 -0.7 ; 15: 41 6 3 0.040 | -31 +4 +8 -0.5 ; 18: 31 6 4 0.040 | -29 +6 +5 -0.4 ; 22: 17 8 5 0.040 | -27 +6 +2 -0.2
+
+tg16 start t=40 hl(mm) [40.5 10.2 -7.1] f0 0.010 f1 -0.019
+2.5cm closed-response      max depth  51.1 mm at step  8 (y   -4.3 z  -18.0) | lag clear at step 12: hl [ 48.2  -14.9  -21.6] | back at contact depth step 18: y  -23.0 z  -19.1
+4cm closed-response        max depth  59.6 mm at step 12 (y  -18.1 z  -23.7) | lag clear at step 12: hl [ 59.6  -18.1  -23.7] | back at contact depth step 21: y  -30.7 z  -16.5
+Q depth relief             max depth  76.2 mm at step 14 (y   +5.1 z   +2.7) | lag clear at step 12: hl [ 73.8   +6.1   +2.0] | back at contact depth step 29: y   -7.3 z  +13.6
+      Q trajectory (step: x y z f0 | cmd x y z a7): 0: 40 10 -7 0.010 | +35 -21 +1 -0.4 ; 2: 43 10 -7 0.012 | +31 -14 +2 -0.4 ; 4: 47 9 -5 0.017 | +29 -6 +2 -0.6 ; 6: 53 8 -3 0.022 | +28 -4 +2 -0.8 ; 8: 59 7 -1 0.027 | +28 -3 +2 -0.9 ; 10: 66 7 1 0.032 | +30 -6 +0 -1.0 ; 12: 74 6 2 0.037 | -38 -6 +17 -1.0 ; 15: 76 4 3 0.040 | -35 -16 +18 -1.0 ; 18: 69 -0 6 0.040 | -32 -7 +12 -0.8 ; 22: 56 -5 10 0.040 | -29 +0 +7 -0.8
+
+tg18 start t=42 hl(mm) [31.4  4.2 -6.2] f0 0.020 f1 -0.024
+2.5cm closed-response      max depth  36.4 mm at step  7 (y   -4.9 z  -17.9) | lag clear at step  8: hl [ 35.8   -6.8  -19.4] | back at contact depth step 10: y   -9.6 z  -20.8
+4cm closed-response        max depth  42.8 mm at step  8 (y   -9.2 z  -21.0) | lag clear at step  8: hl [ 42.8   -9.2  -21.0] | back at contact depth step 13: y  -14.9 z  -21.4
+Q depth relief             max depth  46.0 mm at step 10 (y   +6.7 z   +0.9) | lag clear at step  8: hl [ 43.8   +6.2   +1.9] | back at contact depth step 16: y   +5.0 z   +2.3
+      Q trajectory (step: x y z f0 | cmd x y z a7): 0: 31 4 -6 0.020 | +26 -8 +5 -0.6 ; 2: 31 4 -5 0.023 | +28 -6 +4 -0.3 ; 4: 34 5 -3 0.028 | +29 -0 +2 -0.5 ; 6: 38 5 -0 0.033 | +28 +2 +2 -0.6 ; 8: 44 6 2 0.038 | -32 -2 +3 -0.8 ; 10: 46 7 1 0.040 | -34 -9 +13 -1.0 ; 12: 44 6 1 0.040 | -32 -4 +11 -0.6 ; 15: 36 5 2 0.040 | -29 +3 +6 -0.4 ; 18: 27 5 3 0.040 | -28 +6 +4 -0.3 ; 22: 13 7 3 0.040 | -26 +6 +1 -0.1
+
+tr11 start t=54 hl(mm) [29.8 12.8 -5.1] f0 0.034 f1 -0.038
+2.5cm closed-response      max depth  30.8 mm at step  5 (y  +13.2 z   -7.5) | lag clear at step  4: hl [ 30.6  +13.3   -6.0] | back at contact depth step  5: y  +13.2 z   -7.5
+4cm closed-response        max depth  31.8 mm at step  4 (y  +11.9 z   -9.7) | lag clear at step  3: hl [ 31.2  +12.5   -7.8] | back at contact depth step  4: y  +11.9 z   -9.7
+Q depth relief             max depth  32.8 mm at step  4 (y  +14.9 z   -3.5) | lag clear at step  3: hl [ 32.0  +14.3   -3.2] | back at contact depth step  4: y  +14.9 z   -3.5
+      Q trajectory (step: x y z f0 | cmd x y z a7): 0: 30 13 -5 0.034 | +26 +0 +4 -0.2 ; 2: 31 13 -4 0.034 | +29 +1 +0 -0.6 ; 4: 33 15 -4 0.036 | -36 -7 +10 -0.3 ; 6: 31 16 -4 0.040 | -30 -15 +3 -0.1 ; 8: 27 15 -5 0.040 | -31 +3 +6 -0.1 ; 10: 22 16 -5 0.040 | -29 +4 +4 +0.0 ; 12: 15 16 -5 0.040 | -28 +4 +2 +0.2 ; 15: 5 18 -6 0.040 | -26 +4 -0 +0.6 ; 18: -5 20 -7 0.040 | -23 +7 -3 +1.0 ; 22: -17 23 -10 0.040 | -10 +7 -10 +1.0
+
+constant joint map over 120 episodes (6-step windows, entry approach): mean recorded motion 25.4 mm ; depth error mean 0.7 mm, worst episode 2.5 mm ; direction cosine mean 0.979, min 0.743, 5th pct 0.928
+
+```

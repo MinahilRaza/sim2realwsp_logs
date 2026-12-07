@@ -1,0 +1,9 @@
+OUTPUT of code run 14 of at most 150:
+```
+damping channel response to +0.1 rad/s (expect -0.2): [-0.1993 -0.1991 -0.1993 -0.1992 -0.1994 -0.1994 -0.1994]  min/max -0.2 -0.1892
+train plant mismatch (dq/T rms-abs, v rms) original: [0.0051 0.0147]  A: [0.0037 0.011 ]
+   mean|dA| robot0 arm 0.077 grip0 0.026 robot1 arm 0.036 grip1 0.030 | gripper sign flips 0.0065 0.0137
+target plant mismatch (dq/T rms-abs, v rms) original: [0.0074 0.0202]  A: [0.0047 0.0132]
+   mean|dA| robot0 arm 0.111 grip0 0.035 robot1 arm 0.046 grip1 0.038 | gripper sign flips 0.0107 0.0184
+
+```

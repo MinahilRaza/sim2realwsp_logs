@@ -1,0 +1,9 @@
+OUTPUT of code run 115 of at most 150:
+```
+saved E6; diff 0.0
+TG r0 aligned pre-grasp (-1.5..1cm) n 84: cmd z orig -9.2 E6 -4.6 mm/step; grip act orig +0.46 E6 +0.47
+TG r1 aligned pre-grasp (-1.5..1cm) n 41: cmd z orig -10.5 E6 -2.9 mm/step; grip act orig +0.55 E6 +0.49
+TR r0 aligned pre-grasp (-1.5..1cm) n 770: cmd z orig -8.5 E6 -8.5 mm/step; grip act orig +0.56 E6 +0.57
+TR r1 aligned pre-grasp (-1.5..1cm) n 668: cmd z orig -12.8 E6 -13.0 mm/step; grip act orig +0.51 E6 +0.46
+
+```

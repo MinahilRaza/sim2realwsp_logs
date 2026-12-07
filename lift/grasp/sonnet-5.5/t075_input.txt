@@ -1,0 +1,8 @@
+OUTPUT of code run 74 of at most 150:
+```
+mu/sd gz -0.022544791118825753 0.049438660097951996  f+ 0.02455979284819292 0.008334541226050362  f- -0.02486642956722139 0.008280793216804925
+train all steps: mean|d arm| 0.0128  mean|d a7| 0.1256 ; frac steps a7 sign flipped 0.0354
+target all steps: mean|d arm| 0.0139 ; sign flips 0.0540
+recon check old net vs recorded (train): 2.9802048828742045e-08
+
+```

@@ -1,0 +1,19 @@
+OUTPUT of code run 11 of at most 150:
+```
+g2c vs cube-eef max err 8.940697e-08  vs eef-cube 0.43380165
+eef_pos r2 [0.9753 0.9878 0.989 ]
+eef_quat r2 [0.9277 0.9947 0.9995 0.9474]
+eef_quat_site r2 [0.9944 0.9944 0.9874 0.9908]
+mean sin q [ 0.017  0.672 -0.044 -0.801 -0.089  0.038  0.718] std [0.01  0.11  0.011 0.089 0.016 0.029 0.01 ]
+mean cos q [ 1.     0.729  0.999 -0.585  0.996 -0.999  0.696] std [0.    0.072 0.    0.091 0.001 0.003 0.01 ]
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-11>", line 20, in <module>
+    print('eef_quat sample', obs_tr[0,::100,48:52].round(3)); print('eef_quat_site sample', obs_tr[0,::100,52:56].round(3))
+                             ~~~~~~^^^^^^^^^^^^^^^
+IndexError: too many indices for array: array is 2-dimensional, but 3 were indexed
+
+```

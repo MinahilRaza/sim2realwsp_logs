@@ -1,0 +1,13 @@
+OUTPUT of code run 52 of at most 150:
+```
+open finger readings (99.5 pct): [ 0.0399 -0.04  ]  max/min 0.03995 -0.04033
+mean half train 0.0209 target 0.0245 -> closure per finger train 18.99 mm target 15.43 mm, k = 1.231
+train carry q56/half median 0.963
+R_clo
+   train: appr mean|da| 0.0023 p99 0.076 | close-step shift med +0 |>3| 0.00 | carry a7>0 0.817->0.804 | rise mm med 3.0 [0.6,10.1]
+   target: appr mean|da| 0.0033 p99 0.087 | close-step shift med +0 |>3| 0.00 | carry a7>0 0.857->0.853 | rise mm med 2.1 [0.3,3.2]
+E1+R_clo
+   train: appr mean|da| 0.0023 p99 0.075 | close-step shift med +0 |>3| 0.00 | carry a7>0 0.817->0.804 | rise mm med 6.2 [3.6,14.0]
+   target: appr mean|da| 0.0033 p99 0.087 | close-step shift med +0 |>3| 0.00 | carry a7>0 0.857->0.853 | rise mm med 5.7 [3.6,7.3]
+
+```

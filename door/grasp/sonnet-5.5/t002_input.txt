@@ -1,0 +1,17 @@
+OUTPUT of code run 1 of at most 150:
+```
+{'env': (), 'seed': (100,), 'success': (100,), 'episode_return': (100,), 'obs': (100, 500, 64), 'actions': (100, 500, 8), 'rewards': (100, 500), 'is_success': (100, 500), 'obs_fields': (16,)}
+{'env': (), 'seed': (20,), 'success': (20,), 'episode_return': (20,), 'obs': (20, 500, 64), 'actions': (20, 500, 8), 'rewards': (20, 500), 'is_success': (20, 500), 'obs_fields': (16,)}
+train success 0.94 target success 0.85
+train ret 346.5288385073954 target ret 315.3568320226473
+matched train ret (first 20): [358. 341. 369. 365. 377. 378. 378. 377. 372.  79. 363. 121. 374. 372.
+ 371. 376. 363. 350. 373. 367.]
+target ret: [347. 192. 373. 363. 373.  86. 368. 322. 366.  99. 362. 376. 371. 375.
+ 127. 375. 354. 348. 370. 360.]
+train succ first 20: [1 1 1 1 1 1 1 1 1 0 1 0 1 1 1 1 1 1 1 1]
+target succ: [1 0 1 1 1 0 1 1 1 1 1 1 1 1 0 1 1 1 1 1]
+[]
+{'door_pos': slice(0, 3, None), 'handle_pos': slice(3, 6, None), 'hinge_qpos': slice(6, 7, None), 'door_to_eef_pos': slice(7, 10, None), 'handle_to_eef_pos': slice(10, 13, None), 'handle_qpos': slice(13, 14, None), 'joint_pos': slice(14, 21, None), 'joint_pos_cos': slice(21, 28, None), 'joint_pos_sin': slice(28, 35, None), 'joint_vel': slice(35, 42, None), 'joint_acc': slice(42, 49, None), 'eef_pos': slice(49, 52, None), 'eef_quat': slice(52, 56, None), 'eef_quat_site': slice(56, 60, None), 'gripper_qpos': slice(60, 62, None), 'gripper_qvel': slice(62, 64, None)}
+28
+
+```

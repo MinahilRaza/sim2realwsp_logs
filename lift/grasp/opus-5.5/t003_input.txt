@@ -1,0 +1,24 @@
+OUTPUT of code run 2 of at most 150:
+```
+ 0 first obs diff t=5 first act diff t=5 [('gripper_qvel', '4.26e-05'), ('joint_acc', '1.15e-05'), ('gripper_qpos', '5.23e-06'), ('joint_vel', '2.68e-07')] cubez=0.820 grip=[ 0.03341259 -0.0334795 ]
+ 1 first obs diff t=2 first act diff t=1 [('joint_acc', '2.24e-06'), ('cube_pos', '3.58e-07'), ('gripper_to_cube_pos', '3.43e-07'), ('joint_vel', '1.79e-07')] cubez=0.818 grip=[ 0.02352793 -0.02362179]
+ 2 first obs diff t=2 first act diff t=1 [('joint_acc', '1.52e-06'), ('gripper_to_cube_pos', '3.13e-07'), ('cube_pos', '2.98e-07'), ('joint_vel', '1.19e-07')] cubez=0.819 grip=[ 0.02348587 -0.023651  ]
+ 3 first obs diff t=2 first act diff t=1 [('joint_acc', '1.38e-06'), ('gripper_to_cube_pos', '3.28e-07'), ('cube_pos', '2.98e-07'), ('joint_vel', '1.04e-07')] cubez=0.819 grip=[ 0.02349151 -0.02364531]
+ 4 first obs diff t=2 first act diff t=1 [('joint_acc', '1.95e-06'), ('gripper_to_cube_pos', '3.13e-07'), ('cube_pos', '2.98e-07'), ('joint_vel', '1.56e-07')] cubez=0.819 grip=[ 0.02357251 -0.02357828]
+ 5 first obs diff t=2 first act diff t=1 [('joint_acc', '1.79e-06'), ('cube_pos', '3.58e-07'), ('gripper_to_cube_pos', '3.28e-07'), ('joint_vel', '1.38e-07')] cubez=0.818 grip=[ 0.02350659 -0.02363323]
+ 6 first obs diff t=2 first act diff t=1 [('joint_acc', '1.58e-06'), ('gripper_to_cube_pos', '3.28e-07'), ('cube_pos', '2.98e-07'), ('joint_vel', '1.21e-07')] cubez=0.818 grip=[ 0.01930778 -0.01924174]
+ 7 first obs diff t=5 first act diff t=2 [('gripper_qvel', '4.23e-05'), ('joint_acc', '1.15e-05'), ('gripper_qpos', '5.20e-06'), ('joint_vel', '2.68e-07')] cubez=0.821 grip=[ 0.03341212 -0.0334808 ]
+ 8 first obs diff t=3 first act diff t=2 [('joint_acc', '1.04e-06'), ('cube_pos', '1.79e-07'), ('gripper_to_cube_pos', '1.64e-07'), ('joint_vel', '1.04e-07')] cubez=0.819 grip=[ 0.02637452 -0.02649732]
+ 9 first obs diff t=3 first act diff t=1 [('joint_acc', '1.13e-06'), ('cube_pos', '1.79e-07'), ('gripper_to_cube_pos', '1.49e-07'), ('joint_vel', '5.22e-08')] cubez=0.820 grip=[ 0.02634779 -0.02650937]
+10 first obs diff t=2 first act diff t=1 [('joint_acc', '1.22e-06'), ('gripper_to_cube_pos', '3.13e-07'), ('cube_pos', '2.98e-07'), ('joint_vel', '8.94e-08')] cubez=0.819 grip=[ 0.02352662 -0.02362103]
+11 first obs diff t=2 first act diff t=1 [('joint_acc', '1.79e-06'), ('gripper_to_cube_pos', '3.28e-07'), ('cube_pos', '2.98e-07'), ('joint_vel', '1.42e-07')] cubez=0.819 grip=[ 0.02353575 -0.02361556]
+12 first obs diff t=2 first act diff t=1 [('joint_acc', '2.67e-06'), ('cube_pos', '3.58e-07'), ('gripper_to_cube_pos', '3.43e-07'), ('joint_vel', '2.09e-07')] cubez=0.818 grip=[ 0.02352058 -0.02362615]
+13 first obs diff t=2 first act diff t=3 [('joint_acc', '1.03e-06'), ('gripper_to_cube_pos', '3.13e-07'), ('cube_pos', '2.98e-07'), ('joint_vel', '7.45e-08')] cubez=0.819 grip=[ 0.02349137 -0.0236445 ]
+14 first obs diff t=2 first act diff t=1 [('joint_acc', '1.94e-06'), ('gripper_to_cube_pos', '3.13e-07'), ('cube_pos', '2.98e-07'), ('joint_vel', '1.49e-07')] cubez=0.819 grip=[ 0.02350288 -0.02363729]
+15 first obs diff t=3 first act diff t=1 [('joint_acc', '1.07e-06'), ('cube_pos', '1.79e-07'), ('gripper_to_cube_pos', '1.64e-07'), ('joint_vel', '8.94e-08')] cubez=0.819 grip=[ 0.0138855  -0.01392423]
+16 first obs diff t=2 first act diff t=1 [('joint_acc', '1.97e-06'), ('gripper_to_cube_pos', '3.43e-07'), ('cube_pos', '2.98e-07'), ('joint_vel', '1.56e-07')] cubez=0.818 grip=[ 0.02351094 -0.02363402]
+17 first obs diff t=5 first act diff t=5 [('gripper_qvel', '3.05e-05'), ('gripper_qpos', '3.73e-06'), ('joint_acc', '7.67e-07'), ('joint_vel', '9.50e-08')] cubez=0.821 grip=[ 0.03346427 -0.03345862]
+18 first obs diff t=3 first act diff t=1 [('joint_acc', '1.15e-06'), ('gripper_to_cube_pos', '1.64e-07'), ('cube_pos', '1.19e-07'), ('joint_vel', '8.94e-08')] cubez=0.819 grip=[ 0.0264405  -0.02645816]
+19 first obs diff t=2 first act diff t=1 [('joint_acc', '1.63e-06'), ('cube_pos', '3.58e-07'), ('gripper_to_cube_pos', '3.28e-07'), ('joint_vel', '1.29e-07')] cubez=0.818 grip=[ 0.02352231 -0.02362267]
+
+```

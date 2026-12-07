@@ -1,0 +1,10 @@
+OUTPUT of code run 11 of at most 150:
+```
+[np.str_('reach'), np.str_('grasp'), np.str_('lift'), np.str_('carry'), np.str_('place'), np.str_('back_off')]
+raw place-flag agreement 0.9998 disagree 2
+debiased place-flag agreement 0.9998 disagree 2
+raw late (t>150) disagree 0 of 6980
+debiased late (t>150) disagree 0 of 6980
+train raw disagree 0
+
+```

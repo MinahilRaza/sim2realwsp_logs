@@ -1,0 +1,8 @@
+OUTPUT of code run 109 of at most 150:
+```
+orig      TARGET z7<0 frac steps1-10 [0.   0.   0.   0.2  0.   0.15 0.15 0.05 0.1  0.15] sum 0.80 | lift score steps 9-12 seeds 0,18,9,22 [0.87 0.69 0.47 0.23] | (y,z) steps2-6 [-0.5 -1.7] steps7-12 [ 3.  -0.2] | TRAIN lift after contact med 1.04
+E1 full   TARGET z7<0 frac steps1-10 [0.   0.   0.2  0.25 0.05 0.2  0.15 0.   0.1  0.2 ] sum 1.15 | lift score steps 9-12 seeds 0,18,9,22 [0.35 0.2  0.08 0.01] | (y,z) steps2-6 [-1.9 -3.3] steps7-12 [ 2.2 -0.7] | TRAIN lift after contact med 1.03
+S8 x2.5   TARGET z7<0 frac steps1-10 [0.   0.   0.   0.2  0.   0.15 0.15 0.05 0.05 0.15] sum 0.75 | lift score steps 9-12 seeds 0,18,9,22 [0.35 0.2  0.08 0.01] | (y,z) steps2-6 [-1.1 -1.9] steps7-12 [ 2.7 -0.3] | TRAIN lift after contact med 1.03
+S12 x2.5  TARGET z7<0 frac steps1-10 [0.   0.   0.   0.2  0.   0.15 0.15 0.05 0.05 0.15] sum 0.75 | lift score steps 9-12 seeds 0,18,9,22 [0.35 0.2  0.08 0.01] | (y,z) steps2-6 [-1.1 -1.9] steps7-12 [ 2.8 -0.3] | TRAIN lift after contact med 1.03
+
+```

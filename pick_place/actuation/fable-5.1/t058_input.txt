@@ -1,0 +1,32 @@
+OUTPUT of code run 57 of at most 150:
+```
+== vel1.39
+  transit         train: joints 0.118 grip 0.311 signflip 0.077 | target: joints 0.078 grip 0.392 signflip 0.190
+  final approach  train: joints 0.125 grip 0.404 signflip 0.196 | target: joints 0.108 grip 0.276 signflip 0.144
+  hold/lift       train: joints 0.104 grip 0.030 signflip 0.010 | target: joints 0.125 grip 0.035 signflip 0.014
+  carry           train: joints 0.119 grip 0.217 signflip 0.021 | target: joints 0.081 grip 0.093 signflip 0.000
+  after release   train: joints 0.040 grip 0.031 signflip 0.011 | target: joints 0.069 grip 0.083 signflip 0.040
+  no grasp        train: joints 0.071 grip 0.104 signflip 0.052 | target: joints 0.106 grip 0.168 signflip 0.083
+== acc0
+  transit         train: joints 0.072 grip 0.210 signflip 0.091 | target: joints 0.035 grip 0.127 signflip 0.090
+  final approach  train: joints 0.196 grip 0.297 signflip 0.160 | target: joints 0.115 grip 0.220 signflip 0.125
+  hold/lift       train: joints 0.149 grip 0.069 signflip 0.038 | target: joints 0.089 grip 0.035 signflip 0.013
+  carry           train: joints 0.082 grip 0.181 signflip 0.031 | target: joints 0.037 grip 0.046 signflip 0.000
+  after release   train: joints 0.402 grip 0.604 signflip 0.402 | target: joints 0.211 grip 0.296 signflip 0.180
+  no grasp        train: joints 0.252 grip 0.408 signflip 0.276 | target: joints 0.162 grip 0.222 signflip 0.128
+== acc0.5
+  transit         train: joints 0.035 grip 0.089 signflip 0.035 | target: joints 0.016 grip 0.052 signflip 0.045
+  final approach  train: joints 0.094 grip 0.142 signflip 0.079 | target: joints 0.057 grip 0.108 signflip 0.053
+  hold/lift       train: joints 0.075 grip 0.032 signflip 0.013 | target: joints 0.043 grip 0.018 signflip 0.006
+  carry           train: joints 0.043 grip 0.096 signflip 0.021 | target: joints 0.018 grip 0.023 signflip 0.000
+  after release   train: joints 0.144 grip 0.236 signflip 0.035 | target: joints 0.101 grip 0.157 signflip 0.104
+  no grasp        train: joints 0.108 grip 0.141 signflip 0.045 | target: joints 0.077 grip 0.106 signflip 0.072
+== vel1.39_acc0.5
+  transit         train: joints 0.125 grip 0.336 signflip 0.085 | target: joints 0.081 grip 0.405 signflip 0.192
+  final approach  train: joints 0.171 grip 0.486 signflip 0.244 | target: joints 0.126 grip 0.337 signflip 0.177
+  hold/lift       train: joints 0.134 grip 0.050 signflip 0.019 | target: joints 0.136 grip 0.044 signflip 0.017
+  carry           train: joints 0.136 grip 0.275 signflip 0.021 | target: joints 0.085 grip 0.107 signflip 0.000
+  after release   train: joints 0.108 grip 0.178 signflip 0.032 | target: joints 0.125 grip 0.175 signflip 0.103
+  no grasp        train: joints 0.122 grip 0.185 signflip 0.082 | target: joints 0.134 grip 0.230 signflip 0.132
+
+```

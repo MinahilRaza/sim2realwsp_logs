@@ -1,0 +1,22 @@
+OUTPUT of code run 81 of at most 150:
+```
+edited(): ['W0', 'W1', 'W2', 'b0', 'b1', 'b2']
+best_1 ['W0.npy', 'W1.npy', 'b0.npy', 'b1.npy']
+best_2 ['W0.npy', 'W1.npy', 'b0.npy', 'b1.npy']
+best_3 ['W0.npy', 'W1.npy', 'W2.npy', 'b0.npy', 'b1.npy', 'b2.npy']
+edited ['W0.npy', 'W1.npy', 'W2.npy', 'b0.npy', 'b1.npy', 'b2.npy']
+['W0', '529a5e5b95', '529a5e5b95', 'ecbb2b60c6', 'ecbb2b60c6', 'changed entries vs original: 636 of 16384']
+['b0', 'ad88e7dc34', 'ad88e7dc34', 'aea97400e3', 'aea97400e3', 'changed entries vs original: 256 of 256']
+['W1', 'ccad0e421c', '1a922aa0e8', '90d5ad09de', '90d5ad09de', 'changed entries vs original: 766 of 65536']
+['b1', '8a90a95d8a', '46c3756fc1', 'c9af24718b', 'c9af24718b', 'changed entries vs original: 256 of 256']
+['W2', 'none', 'none', '30caae5ac8', '30caae5ac8', 'changed entries vs original: 8 of 2048']
+['b2', 'none', 'none', '809afd333e', '809afd333e', 'changed entries vs original: 8 of 8']
+kernel variables present: ['tr', 'tg', 'J', 'ux', 'WQ', 'WQ3']
+success train (first 20, all): 0.9 0.94  target: 0.85
+target failures: [ 1  5 14]  train failures: [ 9 11 34 49 56 78]
+train max |finger vel| f0 f1: 0.1568 0.0797  q99: 0.0532 0.0521
+train finger lag -(f0+f1) in entry phase: q50 -0.0000 q95 0.0011 max 0.0234 ; share of entry states with lag > 3.5 mm: 0.029
+target max |finger vel| f0 f1: 0.0528 0.0501  q99: 0.0502 0.049
+target finger lag -(f0+f1) in entry phase: q50 0.0074 q95 0.0335 max 0.0388 ; share of entry states with lag > 3.5 mm: 0.523
+
+```

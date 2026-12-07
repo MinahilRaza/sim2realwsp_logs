@@ -1,0 +1,28 @@
+OUTPUT of code run 77 of at most 150:
+```
+
+TRAINING rollouts, saved edit vs original
+  approach far (d>0.06)      mean change a0..a7 [-0.035 -0.094 -0.    -0.047  0.135  0.026 -0.018 -0.013] | a1 -0.78 -> -0.88 (|a1|=1: 0.66 -> 0.87) | gripper sign flips 0.028 | max other-joint mean |change| 0.149
+  approach near (d<0.06)     mean change a0..a7 [-0.017  0.248 -0.004 -0.014  0.028  0.002 -0.019 -0.   ] | a1 +0.44 -> +0.69 (|a1|=1: 0.15 -> 0.42) | gripper sign flips 0.022 | max other-joint mean |change| 0.061
+  turn 0.1-0.85              mean change a0..a7 [ 0.01   0.019 -0.02  -0.023 -0.021 -0.017  0.012  0.032] | a1 +0.90 -> +0.92 (|a1|=1: 0.76 -> 0.94) | gripper sign flips 0.024 | max other-joint mean |change| 0.056
+  turn 0.85-1.2              mean change a0..a7 [-0.002  0.01  -0.018 -0.012 -0.001 -0.012  0.011  0.036] | a1 +0.99 -> +1.00 (|a1|=1: 0.92 -> 1.00) | gripper sign flips 0.040 | max other-joint mean |change| 0.031
+  opening (hinge 0.1-0.3)    mean change a0..a7 [-0.003  0.157 -0.004 -0.    -0.001 -0.007  0.01   0.01 ] | a1 +0.35 -> +0.50 (|a1|=1: 0.10 -> 0.44) | gripper sign flips 0.025 | max other-joint mean |change| 0.025
+  open (hinge>0.3)           mean change a0..a7 [-0.    -0.092  0.     0.     0.001 -0.     0.    -0.001] | a1 -0.05 -> -0.14 (|a1|=1: 0.00 -> 0.00) | gripper sign flips 0.000 | max other-joint mean |change| 0.002
+
+TARGET rollouts, saved edit vs original
+  approach far (d>0.06)      mean change a0..a7 [-0.024 -0.063 -0.    -0.034  0.101  0.015 -0.012 -0.009] | a1 -0.76 -> -0.82 (|a1|=1: 0.67 -> 0.88) | gripper sign flips 0.013 | max other-joint mean |change| 0.110
+  approach near (d<0.06)     mean change a0..a7 [-0.007  0.11   0.002 -0.001  0.006 -0.001 -0.007 -0.004] | a1 +0.72 -> +0.83 (|a1|=1: 0.40 -> 0.80) | gripper sign flips 0.041 | max other-joint mean |change| 0.095
+  turn 0.1-0.85              mean change a0..a7 [ 0.021  0.02  -0.011 -0.007 -0.01  -0.006  0.003  0.025] | a1 +0.98 -> +1.00 (|a1|=1: 0.84 -> 1.00) | gripper sign flips 0.015 | max other-joint mean |change| 0.097
+  turn 0.85-1.2              mean change a0..a7 [ 0.    -0.069 -0.    -0.     0.005 -0.     0.002  0.007] | a1 +0.24 -> +0.17 (|a1|=1: 0.19 -> 0.37) | gripper sign flips 0.009 | max other-joint mean |change| 0.018
+  opening (hinge 0.1-0.3)    mean change a0..a7 [-0.002  0.115 -0.    -0.    -0.001 -0.004  0.009  0.001] | a1 +0.19 -> +0.31 (|a1|=1: 0.03 -> 0.30) | gripper sign flips 0.009 | max other-joint mean |change| 0.021
+  open (hinge>0.3)           mean change a0..a7 [-0.001 -0.079  0.     0.     0.001 -0.     0.001 -0.001] | a1 -0.04 -> -0.12 (|a1|=1: 0.00 -> 0.00) | gripper sign flips 0.000 | max other-joint mean |change| 0.002
+
+TARGET rollouts, OLD edit (best_1) vs original
+  approach far (d>0.06)      mean change a0..a7 [-0.108 -0.031 -0.    -0.193  0.087  0.004 -0.018  0.   ] | a1 -0.76 -> -0.79 (|a1|=1: 0.67 -> 0.78) | gripper sign flips 0.011 | max other-joint mean |change| 0.211
+  approach near (d<0.06)     mean change a0..a7 [ 0.113  0.083 -0.119  0.038  0.013  0.004 -0.004 -0.005] | a1 +0.72 -> +0.80 (|a1|=1: 0.40 -> 0.72) | gripper sign flips 0.025 | max other-joint mean |change| 0.155
+  turn 0.1-0.85              mean change a0..a7 [ 0.187  0.019  0.091  0.071  0.007  0.005 -0.     0.014] | a1 +0.98 -> +1.00 (|a1|=1: 0.84 -> 0.99) | gripper sign flips 0.010 | max other-joint mean |change| 0.187
+  turn 0.85-1.2              mean change a0..a7 [ 0.241 -0.001  0.015  0.009  0.01   0.003  0.     0.001] | a1 +0.24 -> +0.23 (|a1|=1: 0.19 -> 0.28) | gripper sign flips 0.002 | max other-joint mean |change| 0.241
+  opening (hinge 0.1-0.3)    mean change a0..a7 [ 0.204  0.066  0.011  0.02   0.004 -0.     0.007 -0.004] | a1 +0.19 -> +0.26 (|a1|=1: 0.03 -> 0.12) | gripper sign flips 0.009 | max other-joint mean |change| 0.204
+  open (hinge>0.3)           mean change a0..a7 [ 0.047 -0.022  0.214  0.001  0.    -0.001  0.001 -0.001] | a1 -0.04 -> -0.06 (|a1|=1: 0.00 -> 0.00) | gripper sign flips 0.000 | max other-joint mean |change| 0.214
+
+```

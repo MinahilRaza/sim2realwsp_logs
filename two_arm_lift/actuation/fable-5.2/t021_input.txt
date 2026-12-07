@@ -1,0 +1,20 @@
+OUTPUT of code run 20 of at most 150:
+```
+target top speed 0.279, training speed per unit command 0.155
+pace of robot0 relative to training (sum of steady speeds over joint-steps), by strength and phase; then per joint over the whole episode
+no edit       reach 0-25 1.79 | approach 25-40 1.79 | lift 40-80 1.79 | hold 150+ 1.79 | per joint [1.79 1.79 1.79 1.79 1.79 1.79 1.79] | unsat speed factor 1.79
+c = 1.93      reach 0-25 1.36 | approach 25-40 1.28 | lift 40-80 1.33 | hold 150+ 1.15 | per joint [1.32 1.21 1.23 1.18 1.07 1.18 1.17] | unsat speed factor 1.00
+c = 2.86      reach 0-25 1.24 | approach 25-40 1.14 | lift 40-80 1.17 | hold 150+ 1.00 | per joint [1.17 1.08 1.08 1.02 0.92 1.02 1.02] | unsat speed factor 0.85
+c = 3.50      reach 0-25 1.17 | approach 25-40 1.05 | lift 40-80 1.08 | hold 150+ 0.91 | per joint [1.08 1.   0.99 0.93 0.84 0.93 0.94] | unsat speed factor 0.78
+c = 4.00      reach 0-25 1.12 | approach 25-40 0.99 | lift 40-80 1.01 | hold 150+ 0.85 | per joint [1.01 0.95 0.93 0.87 0.78 0.87 0.88] | unsat speed factor 0.73
+c = 5.00      reach 0-25 1.03 | approach 25-40 0.88 | lift 40-80 0.90 | hold 150+ 0.75 | per joint [0.9  0.86 0.82 0.76 0.69 0.77 0.78] | unsat speed factor 0.64
+joint 1 only, c = 1.93: reach 0-25 1.78 | approach 25-40 1.46 | lift 40-80 1.27 | hold 150+ 1.05
+joint 1 only, c = 2.86: reach 0-25 1.77 | approach 25-40 1.33 | lift 40-80 1.12 | hold 150+ 0.90
+joint 1 only, c = 4.00: reach 0-25 1.74 | approach 25-40 1.17 | lift 40-80 0.96 | hold 150+ 0.76
+saturated robot0 joint-steps: share 0.28 ; |raw| percentiles 10/25/50/75/90: [1.06 1.16 1.37 1.72 2.15] ; share above 1.8: 0.21, above 2.5: 0.05
+  reach 0-25      saturated share 0.44, median |raw| when saturated 1.87, 75th pct 2.77
+  approach 25-40  saturated share 0.37, median |raw| when saturated 1.55, 75th pct 2.00
+  lift 40-80      saturated share 0.52, median |raw| when saturated 1.51, 75th pct 1.87
+  hold 150+       saturated share 0.22, median |raw| when saturated 1.29, 75th pct 1.55
+
+```

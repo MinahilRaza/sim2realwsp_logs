@@ -1,0 +1,8 @@
+OUTPUT of code run 54 of at most 150:
+```
+pre: critical gain train 1.136, target 1.188 -> margin-matching g = 1.046
+hold: critical gain train 1.069, target 1.177 -> margin-matching g = 1.101
+train: all-steps frac|pre|>1 0.092, >1.43 0.040, >2 0.018 | approach t60-160: >1 0.110, >1.43 0.053
+target: all-steps frac|pre|>1 0.168, >1.43 0.078, >2 0.029 | approach t60-160: >1 0.214, >1.43 0.131
+
+```

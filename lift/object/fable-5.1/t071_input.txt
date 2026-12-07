@@ -1,0 +1,11 @@
+OUTPUT of code run 70 of at most 150:
+```
+units saturated in ALL hover states (max 1-h0^2 < 0.08) but active in descent (mean > 0.3): n=0
+Empty DataFrame
+Columns: [unit, gain_desc, gain_hover_mean, gain_hover_max, dvy_dh0_desc, h0_hover, sign_consistency]
+Index: []
+looser (hover max<0.2, descent>0.5): n=0 []
+available descent lateral gain through sel units (sum |dvy/dh0|*g): 0.0000 per unit of pre-activation
+for reference, needed extra pull cancellation: ~0.018 per cm of cube displacement -> pre-activation change per cm needed ~ 18000000.00
+
+```

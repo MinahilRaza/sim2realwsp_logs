@@ -1,0 +1,13 @@
+OUTPUT of code run 34 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-32>", line 2, in <module>
+    'own_jpos': list(F['robot0_joint_pos'])+list(range(F['robot0_joint_pos_cos'].start,F['robot0_joint_pos_sin'].stop)),
+                ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'slice' object is not iterable
+
+```

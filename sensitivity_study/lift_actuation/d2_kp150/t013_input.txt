@@ -1,0 +1,20 @@
+OUTPUT of code run 12 of at most 150:
+```
+columns: step, |g2c|, g2c z, g2c xy (m)
+TRAIN original, all 100 (quantiles 5/25/50/75/95)
+ [[78.95   0.007 -0.025  0.003]
+ [84.     0.011 -0.016  0.007]
+ [87.     0.016 -0.008  0.011]
+ [92.     0.02   0.002  0.015]
+ [98.     0.029  0.006  0.018]]
+  successes mean [87.912  0.016 -0.008  0.011]  failures mean [88.222  0.021 -0.013  0.01 ]
+TARGET original actions, +2 steps: successes [76.1    0.021 -0.007  0.017]  failures [78.7    0.025 -0.002  0.024]
+alpha0.25 comp (run 9)   target, +2 steps: step/|g2c|/z/xy mean [78.15   0.023 -0.005  0.021] | |g2c| outside train 5-95%: 10 of 20 | per ep |g2c| [0.006 0.019 0.042 0.009 0.038 0.03  0.03  0.005 0.021 0.005 0.014 0.017 0.029 0.033 0.019 0.042 0.032 0.016 0.026 0.02 ]
+   train obs edited: mean [87.17   0.017 -0.01   0.011]  (orig) [87.94   0.017 -0.008  0.011]
+phys, lead + pending     target, +2 steps: step/|g2c|/z/xy mean [77.85   0.022 -0.006  0.02 ] | |g2c| outside train 5-95%: 9 of 20 | per ep |g2c| [0.004 0.018 0.042 0.01  0.042 0.009 0.03  0.007 0.021 0.005 0.014 0.017 0.029 0.034 0.012 0.042 0.032 0.016 0.026 0.028]
+   train obs edited: mean [87.84   0.017 -0.009  0.011]  (orig) [87.94   0.017 -0.008  0.011]
+hand travel over 2 steps at training onset (mean |d eef|):  0.0047  target original 0.0132
+saved: ['W0', 'W2', 'b0', 'b2']  max |saved - intended| 0.0
+250
+
+```

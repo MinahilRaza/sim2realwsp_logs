@@ -1,0 +1,11 @@
+OUTPUT of code run 73 of at most 150:
+```
+TARGET qshift + drive 0.00 r0 t@x 12.0 rad@x -0.059 Pst 0.30 hov 0.00 | rad20 -0.037 z20 +0.006 rad40 -0.034 z40 +0.021 || r1 t@x 14.1 rad@x -0.054 Pst 0.26 hov 0.00 | rad20 -0.036 z20 +0.008 rad40 -0.008 z40 -0.011
+TARGET qshift + drive 0.50 r0 t@x 15.2 rad@x -0.052 Pst 0.27 hov 0.00 | rad20 -0.043 z20 +0.016 rad40 -0.028 z40 +0.015 || r1 t@x 19.9 rad@x -0.048 Pst 0.22 hov 0.00 | rad20 -0.047 z20 +0.026 rad40 -0.006 z40 -0.004
+TARGET qshift + drive 0.75 r0 t@x 17.2 rad@x -0.048 Pst 0.26 hov 0.00 | rad20 -0.046 z20 +0.022 rad40 -0.028 z40 +0.016 || r1 t@x 24.3 rad@x -0.045 Pst 0.24 hov 0.00 | rad20 -0.052 z20 +0.035 rad40 -0.011 z40 +0.005
+TRAIN cue mean -0.0011 sd 0.0036 p5 -0.0034 p95 0.0000
+   |a_exact - a_orig| mean 0.0321 ; |a_lin - a_exact| mean 0.0049 max 1.7474
+TARGET cue mean 0.0135 sd 0.0007 p5 0.0119 p95 0.0140
+   |a_exact - a_orig| mean 0.4276 ; |a_lin - a_exact| mean 0.0803 max 0.7247
+
+```

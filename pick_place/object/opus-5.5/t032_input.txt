@@ -1,0 +1,28 @@
+OUTPUT of code run 31 of at most 150:
+```
+rel -20 base dz above top med 0.020
+   hand -0.08: vz_cmd   -6.1  vxy  22.0  grip -0.26
+   hand -0.04: vz_cmd   -7.2  vxy  24.9  grip -0.45
+   hand -0.02: vz_cmd   -7.4  vxy  25.9  grip -0.51
+   hand +0.00: vz_cmd   -7.7  vxy  27.1  grip -0.55
+   hand +0.02: vz_cmd   -8.0  vxy  28.4  grip -0.57
+   hand +0.04: vz_cmd   -8.3  vxy  29.6  grip -0.57
+   hand +0.08: vz_cmd   -8.1  vxy  34.2  grip -0.56
+rel -10 base dz above top med 0.003
+   hand -0.08: vz_cmd  -10.7  vxy  25.2  grip +0.16
+   hand -0.04: vz_cmd  -11.2  vxy  29.9  grip -0.04
+   hand -0.02: vz_cmd  -11.5  vxy  32.2  grip -0.13
+   hand +0.00: vz_cmd  -11.8  vxy  34.3  grip -0.20
+   hand +0.02: vz_cmd  -11.9  vxy  36.5  grip -0.24
+   hand +0.04: vz_cmd  -11.8  vxy  38.1  grip -0.28
+   hand +0.08: vz_cmd  -12.0  vxy  41.0  grip -0.34
+rel -3 base dz above top med -0.014
+   hand -0.08: vz_cmd  -13.3  vxy  24.9  grip +0.51
+   hand -0.04: vz_cmd  -13.6  vxy  27.9  grip +0.33
+   hand -0.02: vz_cmd  -13.8  vxy  29.0  grip +0.23
+   hand +0.00: vz_cmd  -13.8  vxy  30.1  grip +0.13
+   hand +0.02: vz_cmd  -13.8  vxy  31.5  grip +0.05
+   hand +0.04: vz_cmd  -13.7  vxy  32.7  grip +0.00
+   hand +0.08: vz_cmd  -13.0  vxy  34.5  grip -0.06
+
+```

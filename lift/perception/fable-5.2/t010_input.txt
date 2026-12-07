@@ -1,0 +1,23 @@
+OUTPUT of code run 9 of at most 150:
+```
+edit A: |delta b0| mean 0.0456 max 0.1472 ; |b0| mean 0.0564 ; units with |delta b0|>0.05: 96 of 256
+
+check 1: max |edited(target obs) - original(de-biased target obs)| = 4.04e-08
+         recorded target actions reproduced by original weights: max diff 2.98e-08
+         mean |edited - original| on target obs per action: [0.025 0.017 0.028 0.076 0.025 0.053 0.065 0.056]
+
+check 2 (bias+noise on training obs), per phase: [max |mean shift| over 8 actions, rms change averaged over actions]
+  reach   original: 0.048, 0.074   edit A: 0.001, 0.063
+  near    original: 0.093, 0.107   edit A: 0.003, 0.083
+  lifted  original: 0.078, 0.115   edit A: 0.003, 0.090
+
+check 3: commanded eef dx [mm/step] and mean a7 vs x-reading shift
+ shift[mm]   original dx  a7      edit A dx  a7
+   -10        +2.916  +0.278     +0.136  +0.367
+    +0        +5.525  +0.187     +2.916  +0.278
+   +10        +7.840  +0.091     +5.525  +0.187
+   +20        +9.903  -0.007     +7.840  +0.091
+
+notes written; edited tensors so far: []
+
+```

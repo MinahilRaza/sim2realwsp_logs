@@ -1,0 +1,16 @@
+OUTPUT of code run 27 of at most 150:
+```
+saved == built: True
+edited diag slopes /(rad/s): [-6.58 -2.99 -4.73 -7.19 -6.51 -4.98 -4.31]
+off-diagonal robot0 slopes unchanged? max |S_edit - S_orig| off-diag: 0.027  robot1 rows max change: 0.024
+train approach  mean|da| robot0 joints 0.146 (max 0.77) grip0 0.044 robot1 0.049
+train grasping  mean|da| robot0 joints 0.095 (max 0.75) grip0 0.052 robot1 0.055
+train lifting   mean|da| robot0 joints 0.111 (max 0.69) grip0 0.034 robot1 0.051
+train holding   mean|da| robot0 joints 0.052 (max 0.58) grip0 0.017 robot1 0.029
+target approach  mean|da| robot0 joints 0.157 (max 0.95) grip0 0.044 robot1 0.064
+target grasping  mean|da| robot0 joints 0.114 (max 0.97) grip0 0.066 robot1 0.054
+target lifting   mean|da| robot0 joints 0.175 (max 1.00) grip0 0.040 robot1 0.053
+target holding   mean|da| robot0 joints 0.073 (max 0.86) grip0 0.025 robot1 0.032
+done
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of code run 107 of at most 150:
+```
+r0: stuck n 3128; height pct5/50/95 [-0.4  1.7  3.7] cm; inward pct5/50/95 [-1.1  4.7  6.5]; gate-on frac 0.56
+   failed eps (seed, stuck steps, gate-on frac): [(0, 33, 1.0), (1, 427, 1.0), (3, 468, 0.07), (4, 47, 0.94), (5, 318, 0.86), (7, 470, 0.4), (8, 457, 0.58), (9, 291, 0.47), (10, 465, 0.59)]
+r1: stuck n 2355; height pct5/50/95 [0.1 1.9 2.1] cm; inward pct5/50/95 [2.  4.9 7.9]; gate-on frac 0.88
+   failed eps (seed, stuck steps, gate-on frac): [(0, 66, 1.0), (3, 470, 1.0), (4, 210, 0.26), (5, 123, 0.0), (7, 470, 1.0), (9, 470, 1.0), (10, 470, 1.0)]
+B              TR: mean|da| 0.011 hold dh r0 -0.1cm r1 -0.1cm || TG: mean|da| 0.129 hold dh r0 +2.1cm r1 +2.1cm
+   stall z/out: r0 -20.4/+18.4 r1 -13.5/+8.0 | model TG r0 t@x 12.5 rad@x -0.059 Pst 0.30 hov 0.00  ...  r1 t@x 15.8 rad@x -0.055 Pst 0.28 hov 0.00 
+C              TR: mean|da| 0.015 hold dh r0 -0.1cm r1 -0.1cm || TG: mean|da| 0.146 hold dh r0 +2.4cm r1 +2.3cm
+   stall z/out: r0 -20.8/+20.8 r1 -13.4/+9.6 | model TG r0 t@x 11.6 rad@x -0.058 Pst 0.27 hov 0.00  ...  r1 t@x 14.9 rad@x -0.053 Pst 0.26 hov 0.00 
+E4             TR: mean|da| 0.028 hold dh r0 +0.0cm r1 -0.0cm || TG: mean|da| 0.192 hold dh r0 +2.0cm r1 +2.2cm
+   stall z/out: r0 -6.6/+20.8 r1 +1.9/+9.2 | model TG r0 t@x 15.1 rad@x -0.052 Pst 0.26 hov 0.00  ...  r1 t@x 15.8 rad@x -0.053 Pst 0.25 hov 0.00 
+F=A+band       TR: mean|da| 0.030 hold dh r0 -0.0cm r1 -0.0cm || TG: mean|da| 0.144 hold dh r0 +0.9cm r1 +1.3cm
+   stall z/out: r0 -8.7/+21.6 r1 -6.7/+13.1 | model TG r0 t@x 13.9 rad@x -0.051 Pst 0.26 hov 0.00  ...  r1 t@x 13.5 rad@x -0.057 Pst 0.27 hov 0.00 
+
+```

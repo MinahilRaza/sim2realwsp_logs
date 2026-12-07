@@ -1,0 +1,10 @@
+OUTPUT of code run 96 of at most 150:
+```
+train sat frac/joint [0.66 0.74 0.81 0.39 0.72 0.93 0.74] 
+   mean|a| [0.82 0.89 0.93 0.7  0.87 0.97 0.88] 
+   hand v mm/step (x,y,z,|xy|) & window len [-1.6   8.42  2.27  8.92 26.  ]
+target sat frac/joint [0.54 0.65 0.82 0.26 0.67 0.92 0.71] 
+   mean|a| [0.74 0.84 0.94 0.65 0.86 0.97 0.85] 
+   hand v mm/step (x,y,z,|xy|) & window len [-1.04  5.3   1.43  5.68 33.5 ]
+
+```

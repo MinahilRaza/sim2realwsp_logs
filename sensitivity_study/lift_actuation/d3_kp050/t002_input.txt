@@ -1,0 +1,50 @@
+OUTPUT of code run 1 of at most 150:
+```
+['target_rollouts.npz', 'policy.npz', 'rollout_labels.csv', 'edit_rules.json', 'train_rollouts.npz'] ['edited']
+env () ()
+seed (100,) (20,)
+success (100,) (20,)
+episode_return (100,) (20,)
+obs (100, 500, 60) (20, 500, 60)
+actions (100, 500, 8) (20, 500, 8)
+rewards (100, 500) (20, 500)
+is_success (100, 500) (20, 500)
+obs_fields (13,) (13,)
+{'cube_pos': slice(0, 3, None), 'cube_quat': slice(3, 7, None), 'gripper_to_cube_pos': slice(7, 10, None), 'joint_pos': slice(10, 17, None), 'joint_pos_cos': slice(17, 24, None), 'joint_pos_sin': slice(24, 31, None), 'joint_vel': slice(31, 38, None), 'joint_acc': slice(38, 45, None), 'eef_pos': slice(45, 48, None), 'eef_quat': slice(48, 52, None), 'eef_quat_site': slice(52, 56, None), 'gripper_qpos': slice(56, 58, None), 'gripper_qvel': slice(58, 60, None)} []
+train success 0.91
+0 tgt True 376.5 | train True 413.7
+1 tgt False 126.1 | train True 414.2
+2 tgt False 141.2 | train True 417.9
+3 tgt False 249.2 | train True 418.2
+4 tgt False 98.2 | train True 424.2
+5 tgt True 180.7 | train True 413.2
+6 tgt True 208.5 | train True 410.5
+7 tgt True 169.3 | train True 415.6
+8 tgt True 276.9 | train False 378.4
+9 tgt False 149.7 | train True 417.8
+10 tgt False 157.4 | train True 420.1
+11 tgt False 86.4 | train True 409.7
+12 tgt True 372.6 | train True 414.3
+13 tgt True 373.6 | train True 415.8
+14 tgt False 106.1 | train True 418.1
+15 tgt False 129.3 | train True 315.1
+16 tgt True 209.4 | train True 352.7
+17 tgt False 193.9 | train True 411.3
+18 tgt True 333.2 | train True 349.0
+27 tgt True 200.1 | train True 419.3
+cube_pos [0. 0. 0.]
+cube_quat [0. 0. 0. 0.]
+gripper_to_cube_pos [0. 0. 0.]
+joint_pos [0. 0. 0. 0. 0. 0. 0.]
+joint_pos_cos [0. 0. 0. 0. 0. 0. 0.]
+joint_pos_sin [0. 0. 0. 0. 0. 0. 0.]
+joint_vel [0. 0. 0. 0. 0. 0. 0.]
+joint_acc [0. 0. 0. 0. 0. 0. 0.]
+eef_pos [0. 0. 0.]
+eef_quat [0. 0. 0. 0.]
+eef_quat_site [0. 0. 0. 0.]
+gripper_qpos [0. 0.]
+gripper_qvel [0. 0.]
+a [0. 0. 0. 0. 0. 0. 0. 0.]
+
+```

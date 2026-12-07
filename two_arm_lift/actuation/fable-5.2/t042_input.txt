@@ -1,0 +1,45 @@
+OUTPUT of code run 41 of at most 150:
+```
+--- what changed ---
+W0 shape (256, 119) same shape True | entries changed 833 | rows touched 7 | cols touched 119
+   ratio edited/original: min -0.778 median 1.000 max 1.000 -> whole-tensor constant multiple: False
+b0 shape (256,) | entries changed 7
+   ratio edited/original: min -0.928 median 1.000 max 1.000 -> whole-tensor constant multiple: False
+W1 shape (256, 256) same shape True | entries changed 4033 | rows touched 256 | cols touched 256
+   ratio edited/original: min -2194.535 median 1.000 max 109.439 -> whole-tensor constant multiple: False
+b1 shape (256,) | entries changed 256
+   ratio edited/original: min -771.830 median 0.855 max 810.346 -> whole-tensor constant multiple: False
+W2 shape (16, 256) same shape True | entries changed 1873 | rows touched 16 | cols touched 256
+   ratio edited/original: min -2642.532 median 1.000 max 2769.070 -> whole-tensor constant multiple: False
+b2 shape (16,) | entries changed 16
+   ratio edited/original: min -7.353 median 1.088 max 6.237 -> whole-tensor constant multiple: False
+
+--- causal check: slope of raw command j w.r.t. robot0 joint j velocity (per rad/s) ---
+train dv=0.05 | original [-3.85 -0.07 -1.64 -4.14 -3.9  -2.16 -1.61] | edited [-6.   -2.9  -4.44 -6.37 -6.11 -4.71 -4.04] | edited - 0.856*original [-2.71 -2.84 -3.04 -2.83 -2.77 -2.86 -2.66] | mean |extra slope| on gripper0+robot1 rows 0.200
+train dv=0.10 | original [-3.83 -0.06 -1.64 -4.01 -3.9  -2.15 -1.62] | edited [-5.98 -2.89 -4.43 -6.27 -6.11 -4.7  -4.05] | edited - 0.856*original [-2.7  -2.83 -3.03 -2.83 -2.77 -2.86 -2.66] | mean |extra slope| on gripper0+robot1 rows 0.190
+train dv=0.20 | original [-3.73 -0.04 -1.62 -3.72 -3.9  -2.15 -1.58] | edited [-5.89 -2.85 -4.38 -6.03 -6.11 -4.67 -4.04] | edited - 0.856*original [-2.69 -2.82 -2.99 -2.84 -2.76 -2.84 -2.69] | mean |extra slope| on gripper0+robot1 rows 0.166
+target dv=0.05 | original [-3.41  0.34 -1.7  -3.94 -4.14 -2.08 -1.8 ] | edited [-5.63 -2.53 -4.43 -6.23 -6.34 -4.63 -4.27] | edited - 0.856*original [-2.71 -2.82 -2.97 -2.85 -2.8  -2.85 -2.73] | mean |extra slope| on gripper0+robot1 rows 0.197
+target dv=0.10 | original [-3.4   0.33 -1.69 -3.88 -4.11 -2.07 -1.8 ] | edited [-5.62 -2.53 -4.42 -6.18 -6.32 -4.61 -4.27] | edited - 0.856*original [-2.71 -2.82 -2.97 -2.86 -2.8  -2.84 -2.73] | mean |extra slope| on gripper0+robot1 rows 0.187
+target dv=0.20 | original [-3.33  0.33 -1.64 -3.67 -4.   -2.04 -1.75] | edited [-5.55 -2.52 -4.35 -6.   -6.21 -4.57 -4.22] | edited - 0.856*original [-2.7  -2.8  -2.95 -2.86 -2.79 -2.83 -2.72] | mean |extra slope| on gripper0+robot1 rows 0.162
+
+--- static check: robot0 joint velocities set to zero ---
+train joint 0: median edited/original 0.806 (10-90% 0.668..0.943), rms(edited - 0.856*original) 0.081
+train joint 1: ratio for base cmd <1.0: median 0.800 | base cmd >1.5: edited median 1.01 (10-90% 0.78..1.30), original median 2.80
+train joint 2: median edited/original 0.852 (10-90% 0.734..0.917), rms(edited - 0.856*original) 0.069
+train joint 3: median edited/original 0.855 (10-90% 0.806..0.940), rms(edited - 0.856*original) 0.036
+train joint 4: median edited/original 0.810 (10-90% 0.565..1.001), rms(edited - 0.856*original) 0.074
+train joint 5: median edited/original 0.772 (10-90% 0.610..0.992), rms(edited - 0.856*original) 0.089
+train joint 6: median edited/original 0.813 (10-90% 0.566..0.938), rms(edited - 0.856*original) 0.065
+train gripper0 / robot1 rows: rms raw change 0.083, rms executed change 0.067
+target joint 0: median edited/original 0.838 (10-90% 0.720..1.033), rms(edited - 0.856*original) 0.086
+target joint 1: ratio for base cmd <1.0: median 0.804 | base cmd >1.5: edited median 0.99 (10-90% 0.78..1.21), original median 2.56
+target joint 2: median edited/original 0.828 (10-90% 0.685..0.978), rms(edited - 0.856*original) 0.096
+target joint 3: median edited/original 0.853 (10-90% 0.755..1.006), rms(edited - 0.856*original) 0.057
+target joint 4: median edited/original 0.839 (10-90% 0.630..1.060), rms(edited - 0.856*original) 0.080
+target joint 5: median edited/original 0.845 (10-90% 0.655..1.041), rms(edited - 0.856*original) 0.089
+target joint 6: median edited/original 0.810 (10-90% 0.628..0.963), rms(edited - 0.856*original) 0.085
+target gripper0 / robot1 rows: rms raw change 0.096, rms executed change 0.080
+
+files identical to best_4: True
+
+```

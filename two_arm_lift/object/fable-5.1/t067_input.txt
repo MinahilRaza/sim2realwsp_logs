@@ -1,0 +1,28 @@
+OUTPUT of code run 66 of at most 150:
+```
+target episodes: gate first-on step per arm, number of on-steps, stall onset (first step eef speed<0.5mm/step after t=10), grasp step
+seed  0 succ 0 | arm0: first_on  18 n_on 346 stall_onset  33 grasp  -1 | arm1: first_on   9 n_on 491 stall_onset  13 grasp  -1
+seed  1 succ 0 | arm0: first_on  14 n_on 450 stall_onset  14 grasp  -1 | arm1: first_on  12 n_on  19 stall_onset  13 grasp  47
+seed  2 succ 1 | arm0: first_on  13 n_on  37 stall_onset  14 grasp  80 | arm1: first_on  -1 n_on   0 stall_onset  33 grasp  31
+seed  3 succ 0 | arm0: first_on  17 n_on  34 stall_onset  18 grasp  -1 | arm1: first_on  23 n_on 477 stall_onset  23 grasp  -1
+seed  4 succ 0 | arm0: first_on  39 n_on 315 stall_onset  43 grasp  -1 | arm1: first_on  21 n_on  85 stall_onset  20 grasp 269
+seed  5 succ 0 | arm0: first_on  22 n_on 269 stall_onset  26 grasp  -1 | arm1: first_on  -1 n_on   0 stall_onset  32 grasp  31
+seed  6 succ 1 | arm0: first_on  18 n_on  14 stall_onset  17 grasp  49 | arm1: first_on  -1 n_on   0 stall_onset  29 grasp  27
+seed  7 succ 0 | arm0: first_on  13 n_on 176 stall_onset  15 grasp  -1 | arm1: first_on  13 n_on 486 stall_onset  14 grasp  -1
+seed  8 succ 0 | arm0: first_on   0 n_on 435 stall_onset  11 grasp  -1 | arm1: first_on  -1 n_on   0 stall_onset  29 grasp  32
+seed  9 succ 0 | arm0: first_on  17 n_on 175 stall_onset  27 grasp  -1 | arm1: first_on  18 n_on 481 stall_onset  17 grasp  -1
+seed 10 succ 0 | arm0: first_on  18 n_on 199 stall_onset  19 grasp  -1 | arm1: first_on  26 n_on 472 stall_onset  29 grasp  -1
+seed 11 succ 0 | arm0: first_on  -1 n_on   0 stall_onset  33 grasp  31 | arm1: first_on   7 n_on  23 stall_onset  17 grasp  45
+seed 13 succ 1 | arm0: first_on  -1 n_on   0 stall_onset 125 grasp  47 | arm1: first_on  -1 n_on   0 stall_onset 108 grasp  46
+seed 17 succ 1 | arm0: first_on  -1 n_on   0 stall_onset 101 grasp  28 | arm1: first_on  -1 n_on   0 stall_onset  23 grasp  27
+seed 19 succ 1 | arm0: first_on  22 n_on  17 stall_onset  22 grasp  51 | arm1: first_on  -1 n_on   0 stall_onset 119 grasp  30
+seed 21 succ 1 | arm0: first_on  12 n_on  37 stall_onset  16 grasp  80 | arm1: first_on  -1 n_on   0 stall_onset  29 grasp  32
+seed 22 succ 1 | arm0: first_on   8 n_on  46 stall_onset  14 grasp 374 | arm1: first_on  13 n_on  23 stall_onset  13 grasp  48
+seed 26 succ 1 | arm0: first_on  16 n_on  11 stall_onset  15 grasp 378 | arm1: first_on  -1 n_on   0 stall_onset  36 grasp  31
+seed 30 succ 1 | arm0: first_on  26 n_on  81 stall_onset  45 grasp 148 | arm1: first_on  12 n_on 121 stall_onset  12 grasp 151
+seed 36 succ 1 | arm0: first_on  -1 n_on   0 stall_onset 160 grasp  27 | arm1: first_on  -1 n_on   0 stall_onset  25 grasp  32
+target pre-grasp max pot z: 0.9042  train resting max pot z (t<30): 0.878
+arm0: training straddle states n=1045, gate on frac 0.447; of those descending (zd<-0.3mm/step) 0.53
+arm1: training straddle states n=353, gate on frac 0.045; of those descending (zd<-0.3mm/step) 0.95
+
+```

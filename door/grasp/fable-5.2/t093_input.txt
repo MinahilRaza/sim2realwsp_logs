@@ -1,0 +1,33 @@
+OUTPUT of code run 92 of at most 150:
+```
+TRAIN hold: episodes 94 | resting below 0.395: 32 | commanded opening of those: [ 92. 100. 105.  96.  99.  96.  95.  87.  93.  98.  93.  94. 102.  96. 102.  94.  87. 102.  91. 107. 108.  86.  93. 103.  94. 104.  89. 106. 104.  86.  91.  92.] | resting angle of the 10 lowest-command episodes: [0.347 0.331 0.332 0.376 0.368 0.367 0.34  0.382 0.377 0.358] (commands [86. 86. 87. 87. 89. 91. 91. 92. 92. 93.])
+   train hold fingers at end: f0 q05 0.0145 q50 0.0218 q95 0.0357 | f1 q05 -0.0089 q50 -0.0062 q95 -0.0032
+
+matched episodes: step at which hinge passes 0.05 / 0.30, duration ; handle: step |hq| passes 0.3 / 1.0
+  ep  0 train: door 148/195 ( 47 steps), handle  87/138 ( 51) | target: door 152/209 ( 57 steps), handle  93/144 ( 51)
+  ep  1 train: door 126/226 (100 steps), handle  80/119 ( 39) | target: door 128/242 (114 steps), handle  81/121 ( 40)
+  ep  2 train: door 148/173 ( 25 steps), handle  74/137 ( 63) | target: door 143/168 ( 25 steps), handle  75/132 ( 57)
+  ep  3 train: door 126/190 ( 64 steps), handle  75/120 ( 45) | target: door 126/192 ( 66 steps), handle  76/118 ( 42)
+  ep  4 train: door 137/167 ( 30 steps), handle  77/125 ( 48) | target: door 138/173 ( 35 steps), handle  79/129 ( 50)
+  ep  5 train: door 139/163 ( 24 steps), handle  76/129 ( 53) | target: door  -1/ -1 ( -1 steps), handle  -1/ -1 ( -1)
+  ep  6 train: door 131/168 ( 37 steps), handle  71/122 ( 51) | target: door 139/181 ( 42 steps), handle  81/131 ( 50)
+  ep  7 train: door 126/171 ( 45 steps), handle  72/118 ( 46) | target: door 189/238 ( 49 steps), handle 136/181 ( 45)
+  ep  8 train: door 133/176 ( 43 steps), handle  76/124 ( 48) | target: door 138/184 ( 46 steps), handle  79/129 ( 50)
+  ep  9 train: door  -1/ -1 ( -1 steps), handle  -1/ -1 ( -1) | target: door 473/497 ( 24 steps), handle 401/462 ( 61)
+  ep 10 train: door 125/193 ( 68 steps), handle  74/117 ( 43) | target: door 130/194 ( 64 steps), handle  74/123 ( 49)
+  ep 11 train: door  -1/ -1 ( -1 steps), handle 103/ -1 ( -1) | target: door 140/168 ( 28 steps), handle  78/130 ( 52)
+  ep 12 train: door 141/170 ( 29 steps), handle  79/131 ( 52) | target: door 142/175 ( 33 steps), handle  79/133 ( 54)
+  ep 13 train: door 144/171 ( 27 steps), handle  78/134 ( 56) | target: door 141/167 ( 26 steps), handle  77/131 ( 54)
+  ep 14 train: door 148/172 ( 24 steps), handle  79/138 ( 59) | target: door  -1/ -1 ( -1 steps), handle 102/ -1 ( -1)
+  ep 15 train: door 134/170 ( 36 steps), handle  74/125 ( 51) | target: door 132/171 ( 39 steps), handle  74/123 ( 49)
+  ep 16 train: door 120/194 ( 74 steps), handle  71/113 ( 42) | target: door 135/204 ( 69 steps), handle  85/128 ( 43)
+  ep 17 train: door 163/200 ( 37 steps), handle 100/154 ( 54) | target: door 166/202 ( 36 steps), handle 103/158 ( 55)
+  ep 18 train: door 122/178 ( 56 steps), handle  71/115 ( 44) | target: door 126/182 ( 56 steps), handle  71/118 ( 47)
+  ep 19 train: door 130/185 ( 55 steps), handle  79/123 ( 44) | target: door 135/194 ( 59 steps), handle  81/128 ( 47)
+  door 0.05->0.30 duration: train median 40 (n 18), target median 44 (n 18)
+train door moving (0.05-0.30): n 4676 | realised opening mean 5.03 mrad/step | commanded mean 128.8 | ratio realised/commanded 0.0370 | handle angle median 1.57 | fingers f0 0.0252 f1 -0.0151
+target door moving (0.05-0.30): n 1085 | realised opening mean 4.13 mrad/step | commanded mean 114.9 | ratio realised/commanded 0.0365 | handle angle median 1.53 | fingers f0 0.0400 f1 -0.0123
+train hold: handle angle |hq| q05 1.51 q50 1.57 q95 1.57 | local handle offset y (finger axis) q50 7.4 mm
+target hold: handle angle |hq| q05 1.48 q50 1.55 q95 1.57 | local handle offset y (finger axis) q50 23.7 mm
+
+```

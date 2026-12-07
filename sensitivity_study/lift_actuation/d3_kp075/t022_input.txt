@@ -1,0 +1,13 @@
+OUTPUT of code run 21 of at most 150:
+```
+edited: ['W2', 'b2']
+W0 unchanged True
+b0 unchanged True
+W1 unchanged True
+b1 unchanged True
+row ratios W2 [0.25, 1.0, 0.25, 1.0, 0.25, 1.0, 0.25, 1.0]  b2 ratios [0.25 1.   0.25 1.   0.25 1.   0.25 1.  ]
+train all in-plane pre-clip max diff 0.0e+00 , a7 max diff 0.0e+00 , lateral ratio check 0.2500
+target in-plane pre-clip max diff 0.0e+00 , a7 max diff 0.0e+00 , lateral ratio check 0.2500
+1084
+
+```

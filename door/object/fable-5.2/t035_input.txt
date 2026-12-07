@@ -1,0 +1,15 @@
+OUTPUT of code run 34 of at most 150:
+```
+train: yaw-estimate error (rad): rms 0.0440; approach max 0.0212; turn max 0.0603; pull max 0.0914; hold max 0.0832 mean +0.0006; q<-0.05 max 0.3114
+target: yaw-estimate error (rad): rms 0.0363; approach max 0.0201; turn max 0.0591; pull max 0.0829; hold max 0.0936 mean +0.0534; q<-0.05 max nan
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-26>", line 7, in <module>
+    tabs = {'w=0': err_table_L(*shift_linear_map2(1.0, 0.0)), 'w=0.5': err_table_L(*shift_linear_map2(1.0, 0.5)), 'w=1': err_table_L(*shift_linear_map2(1.0, 1.0)),
+                   ^^^^^^^^^^^
+NameError: name 'err_table_L' is not defined
+
+```

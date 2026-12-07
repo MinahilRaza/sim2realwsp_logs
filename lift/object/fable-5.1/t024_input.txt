@@ -1,0 +1,31 @@
+OUTPUT of code run 23 of at most 150:
+```
+J+ vertical column (rad per m): [ 0.08 -2.84 -0.06 -1.7   0.04 -0.3  -0.03]
+data-derived posture change per +1cm eef z (from hover diff, includes x shift): [-0.007 -0.047  0.004 -0.064  0.005  0.012 -0.01 ]
+max |a_edit - a_ref| (should be ~0): 1.964141788246554e-05
+--- A+B + perceive lower by -0.005 ---
+  train approach   mean|da|=0.0173 max|da|=0.100  vz -0.00162->-0.00162  a7 -0.657->-0.681
+  target approach  mean|da|=0.0172 max|da|=0.099  vz -0.00162->-0.00162  a7 -0.623->-0.647
+  onset            mean|da|=0.0616 max|da|=0.406  vz -0.00159->-0.00149  a7 +0.442->+0.471
+  train hover      mean|da|=0.1260 max|da|=0.578  vz 0.00009->0.00053  a7 +0.550->+0.496
+  target hover     mean|da|=0.1011 max|da|=0.425  vz 0.00043->0.00097  a7 +0.481->+0.440
+--- A+B + perceive lower by -0.010 ---
+  train approach   mean|da|=0.0344 max|da|=0.199  vz -0.00162->-0.00163  a7 -0.657->-0.704
+  target approach  mean|da|=0.0341 max|da|=0.198  vz -0.00162->-0.00162  a7 -0.623->-0.669
+  onset            mean|da|=0.0830 max|da|=0.473  vz -0.00159->-0.00140  a7 +0.442->+0.483
+  train hover      mean|da|=0.1548 max|da|=0.740  vz 0.00009->0.00081  a7 +0.550->+0.480
+  target hover     mean|da|=0.1337 max|da|=0.656  vz 0.00043->0.00125  a7 +0.481->+0.425
+--- A+B + perceive lower by -0.015 ---
+  train approach   mean|da|=0.0517 max|da|=0.298  vz -0.00162->-0.00163  a7 -0.657->-0.726
+  target approach  mean|da|=0.0512 max|da|=0.297  vz -0.00162->-0.00163  a7 -0.623->-0.691
+  onset            mean|da|=0.1066 max|da|=0.542  vz -0.00159->-0.00127  a7 +0.442->+0.490
+  train hover      mean|da|=0.1839 max|da|=0.906  vz 0.00009->0.00108  a7 +0.550->+0.464
+  target hover     mean|da|=0.1676 max|da|=0.890  vz 0.00043->0.00150  a7 +0.481->+0.409
+--- A+B + perceive lower by -0.020 ---
+  train approach   mean|da|=0.0693 max|da|=0.396  vz -0.00162->-0.00164  a7 -0.657->-0.748
+  target approach  mean|da|=0.0684 max|da|=0.396  vz -0.00162->-0.00163  a7 -0.623->-0.712
+  onset            mean|da|=0.1322 max|da|=0.679  vz -0.00159->-0.00113  a7 +0.442->+0.492
+  train hover      mean|da|=0.2130 max|da|=1.100  vz 0.00009->0.00133  a7 +0.550->+0.447
+  target hover     mean|da|=0.2017 max|da|=1.116  vz 0.00043->0.00173  a7 +0.481->+0.393
+
+```

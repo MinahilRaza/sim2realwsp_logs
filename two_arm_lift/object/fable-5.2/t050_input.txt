@@ -1,0 +1,173 @@
+OUTPUT of code run 49 of at most 150:
+```
+===== orig_fn =====
+orig_fn = lambda o: policy_act(W_orig, o)
+
+
+===== virt_fn =====
+virt_fn = lambda o: policy_act(W_orig, virt_exact(o))
+
+
+===== sfn =====
+    sfn = lambda o, lam=lam, zr=zr: policy_act(W_orig, virt_stretch(o, lam, zr))
+
+
+===== fn =====
+for name, fn in (('A (delay) + exact full shift', lambda o: policy_act(W_A, virt_exact(o))), ('A (delay) + exact vertical-only shift', lambda o: policy_act(W_A, virt_zonly(o)))):
+
+
+===== fb_fn =====
+fb_fn = lambda o: policy_act(W_orig, virt_shift_fb(o))
+
+
+===== fb2_fn =====
+fb2_fn = lambda o: policy_act(W_orig, virt_shift_fb(o, joints=(0, 3, 4)))
+
+
+===== path_summary =====
+def path_summary(name, P, ts=(0, 5, 10, 15, 20, 25, 30)):
+    for r in (0, 1):
+        _, eloc = tips_local(P, r)
+        print(f'  {name} r{r} median eef (radial y, z) mm in pot frame at t={ts}: ' + ' '.join(f'({np.median(eloc[:, t, 1])*1000:.0f},{np.median(eloc[:, t, 2])*1000:.0f})' for t in ts))
+
+
+===== intended =====
+def intended(W, obs):
+    """intended eef offset (m) per robot implied by the action: J(q) * 0.05 * a ; plus gripper commands"""
+    a = policy_act(W, obs.reshape(-1, 119)).reshape(obs.shape[:-1] + (16,))
+    out = []
+    for r in (0, 1):
+        Jp, _ = jac_pos(obs[..., F[f'robot{r}_joint_pos']], r)
+        out.append(np.einsum('...ij,...j->...i', Jp, 0.05 * a[..., 8*r:8*r+7]))
+    return out[0], out[1], a[..., 7], a[..., 15]
+
+
+===== teacher_obs =====
+def teacher_obs(rec, t, acc_mode='rec', grip_mode='rec', prev=None):
+    st = {}
+    for r in (0, 1):
+        q = rec[:, t, F[f'robot{r}_joint_pos']]; v = rec[:, t, F[f'robot{r}_joint_vel']]
+        if acc_mode == 'rec': ac = rec[:, t, F[f'robot{r}_joint_acc']]
+        elif acc_mode == 'pred':
+            vp = rec[:, t-1, F[f'robot{r}_joint_vel']]; dp = 0.05 * prev[:, 8*r:8*r+7]; ac = RESP[r][:, 4] * vp + RESP[r][:, 5] * dp
+        elif acc_mode == 'zero': ac = 0 * v
+        if grip_mode == 'rec': g4 = np.concatenate([rec[:, t, F[f'robot{r}_gripper_qpos']], rec[:, t, F[f'robot{r}_gripper_qvel']]], 1)
+        elif grip_mode == 'frozen': g4 = np.concatenate([rec[:, 0, F[f'robot{r}_gripper_qpos']], 0 * rec[:, 0, F[f'robot{r}_gripper_qvel']]], 1)
+        elif grip_mode == 'qvel0': g4 = np.concatenate([rec[:, t, F[f'robot{r}_gripper_qpos']], 0 * rec[:, 0, F[f'robot{r}_gripper_qvel']]], 1)
+        st[r] = (q, v, ac, g4, rec[:, t, F[f'robot{r}_eef_quat']])
+    return build_obs(rec[:, t, :19].copy(), st)
+
+
+===== tips_local =====
+def tips_local(obs, r, tip=0.0):
+    """finger pad points (2 fingers) in pot frame, optional offset along approach axis; also eef local"""
+    Rp = quat_to_mat(obs[..., F['pot_quat']]); Re = eef_R(obs, r)
+    e = obs[..., F[f'robot{r}_eef_pos']] - obs[..., F['pot_pos']]
+    g = obs[..., F[f'robot{r}_gripper_qpos']]
+    ya = Re[..., :, 1]; za = Re[..., :, 2]
+    pts = np.stack([e + g[..., 0:1] * ya + tip * za, e + g[..., 1:2] * ya + tip * za], -2)     # [...,2,3]
+    loc = np.einsum('...ji,...kj->...ki', Rp, pts)
+    if r == 1: loc = loc * np.array([-1, -1, 1])     # mirror so that own handle is at +y for both robots (180 deg turn about z)
+    eloc = np.einsum('...ji,...j->...i', Rp, e)
+    if r == 1: eloc = eloc * np.array([-1, -1, 1])
+    return loc, eloc
+
+
+===== solid_sd =====
+def solid_sd(x, y, b):
+    """signed horizontal distance to union of body, side bars, main bar of own handle (handle at +y)"""
+    d = rect_sd(x, y, -b, b, -b, b)
+    d = np.minimum(d, rect_sd(x, y, 0.035, 0.055, b, b + 0.09)); d = np.minimum(d, rect_sd(x, y, -0.055, -0.035, b, b + 0.09))
+    d = np.minimum(d, rect_sd(x, y, -0.055, 0.055, b + 0.08, b + 0.10))
+    return d
+
+
+===== virt_progress =====
+def virt_progress(obs, z_ref=0.014, db=DB, fixed=(1,), radial_scaled=True, s_clip=None):
+    """exact virtual observation: handles/pot as for a training pot; each gripper perceived displaced by -s*D_r with
+    s = (REL_HOME - rel)/(REL_HOME - z_ref) (0 at home height, 1 at rel=z_ref), D_r = 2db*ez +- db*u; joints by IK with `fixed` joints unchanged"""
+    o = obs.copy()
+    h0 = obs[..., F['handle0_xpos']]; h1 = obs[..., F['handle1_xpos']]; c = obs[..., F['pot_pos']]
+    u = (h0 - h1) / np.linalg.norm(h0 - h1, axis=-1, keepdims=True); ez = np.array([0, 0, 1.0])
+    axis = ((h0 + h1) / 2 - c); axis = axis / np.linalg.norm(axis, axis=-1, keepdims=True)
+    o[..., F['pot_pos']] = c + db * axis - 2 * db * ez
+    Dr = {0: 2 * db * ez + db * u, 1: 2 * db * ez - db * u}
+    for r in (0, 1):
+        hv = obs[..., F[f'handle{r}_xpos']] - Dr[r]; o[..., F[f'handle{r}_xpos']] = hv
+        rel = -obs[..., F[f'gripper{r}_to_handle{r}']][..., 2]
+        s = (REL_HOME_TG - rel) / (REL_HOME_TG - z_ref)
+        if s_clip is not None: s = np.clip(s, s_clip[0], s_clip[1])
+        disp = -s[..., None] * 
+
+===== scaled_shoulder =====
+def scaled_shoulder(fn, k):
+    def f(o):
+        a = np.clip(fn(o), -1, 1).copy(); a[:, 1] *= k; a[:, 9] *= k; return a
+    return f
+
+
+===== vert_scaled =====
+def vert_scaled(fn, k):
+    def f(o):
+        a = np.clip(fn(o), -1, 1).copy()
+        for r in (0, 1):
+            q = o[:, F[f'robot{r}_joint_pos']]; Jp, Jr = jac_pos(q, r); J = np.concatenate([Jp, Jr], 1)
+            Jpinv = np.swapaxes(J, 1, 2) @ np.linalg.inv(J @ np.swapaxes(J, 1, 2) + 1e-8 * np.eye(6))
+            vz = np.einsum('nj,nj->n', Jp[:, 2, :], a[:, 8*r:8*r+7])
+            a[:, 8*r:8*r+7] -= (1 - k) * Jpinv[:, :, 2] * vz[:, None]
+        return np.clip(a, -1, 1)
+    return f
+
+
+===== prop_variant =====
+def prop_variant(obs, r, dz, mode):
+    full = move_robot(obs, r, np.array([0, 0, dz])); o = obs.copy()
+    if mode == 'full': return full
+    if mode == 'eef_only':
+        o[..., F[f'robot{r}_eef_pos']] = full[..., F[f'robot{r}_eef_pos']]
+    if mode == 'g2h_only':
+        o[..., F[f'gripper{r}_to_handle{r}']] = full[..., F[f'gripper{r}_to_handle{r}']]
+    if mode == 'joints_only':
+        for k in ('joint_pos', 'joint_pos_cos', 'joint_pos_sin'): o[..., F[f'robot{r}_{k}']] = full[..., F[f'robot{r}_{k}']]
+    if mode == 'eef+g2h':
+        o[..., F[f'robot{r}_eef_pos']] = full[..., F[f'robot{r}_eef_pos']]; o[..., F[f'gripper{r}_to_handle{r}']] = full[..., F[f'gripper{r}_to_handle{r}']]
+    return o
+
+
+===== stretch_params =====
+def stretch_params(z_ref):
+    lam = (Z_HOME_REL_TR - z_ref) / (Z_HOME_REL_TG - z_ref); return lam
+
+
+o0 ndarray (100, 119)
+ov0 ndarray (100, 119)
+ov_tg ndarray (20, 12, 119)
+P_tg ndarray (20, 46, 119)
+P_tr ndarray (100, 46, 119)
+P_ab ndarray (100, 91, 119)
+P_abt ndarray (100, 91, 119)
+P_At ndarray (100, 91, 119)
+P_b ndarray (100, 46, 119)
+P_bt ndarray (100, 61, 119)
+P_c ndarray (100, 46, 119)
+P_e ndarray (100, 91, 119)
+P_f ndarray (100, 61, 119)
+P_p ndarray (100, 61, 119)
+P_q ndarray (100, 61, 119)
+P_s ndarray (100, 71, 119)
+P_s2 ndarray (100, 71, 119)
+P_v ndarray (100, 81, 119)
+P_v5 ndarray (100, 81, 119)
+P_x ndarray (100, 91, 119)
+A_ab ndarray (100, 91, 16)
+A_At ndarray (100, 91, 16)
+init_T ndarray (100, 119)
+N_STEPS int 45
+OMH ndarray (1000, 119)
+EPI ndarray (1000,)
+S_B ndarray (119,)
+REL_HOME_TG float 0.05259999999999998
+Xtr ndarray (40000, 119)
+allobs ndarray (120, 500, 119)
+
+```

@@ -1,0 +1,10 @@
+OUTPUT of code run 16 of at most 150:
+```
+train20 robot 0 open-loop err median@5,10,15,20,25 [np.float32(0.38), np.float32(0.53), np.float32(0.59), np.float32(0.52), np.float32(0.42)]  closed-loop [np.float32(0.41), np.float32(0.57), np.float32(1.31), np.float32(1.46), np.float32(1.32)]
+train20 robot 1 open-loop err median@5,10,15,20,25 [np.float32(0.52), np.float32(0.55), np.float32(0.57), np.float32(0.59), np.float32(0.59)]  closed-loop [np.float32(0.31), np.float32(0.78), np.float32(0.86), np.float32(1.02), np.float32(0.79)]
+   grip0 qpos open-loop err cm [np.float32(0.962), np.float32(0.796), np.float32(0.142), np.float32(0.124)]
+target robot 0 open-loop err median@5,10,15,20,25 [np.float32(0.37), np.float32(0.59), np.float32(0.62), np.float32(0.98), np.float32(3.26)]  closed-loop [np.float32(0.44), np.float32(0.75), np.float32(1.17), np.float32(1.86), np.float32(3.69)]
+target robot 1 open-loop err median@5,10,15,20,25 [np.float32(0.55), np.float32(0.58), np.float32(0.65), np.float32(0.65), np.float32(0.8)]  closed-loop [np.float32(0.34), np.float32(0.82), np.float32(0.96), np.float32(1.21), np.float32(1.39)]
+   grip0 qpos open-loop err cm [np.float32(0.217), np.float32(0.668), np.float32(0.149), np.float32(0.131)]
+
+```

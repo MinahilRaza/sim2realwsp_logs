@@ -1,0 +1,22 @@
+OUTPUT of code run 21 of at most 150:
+```
+train eef -0.02 d dpz mm -0.07 d g_pre 0.052 |da| 0.017
+train eef 0.02 d dpz mm 0.07 d g_pre -0.050 |da| 0.017
+train eef 0.04 d dpz mm 0.14 d g_pre -0.098 |da| 0.034
+train joint -0.02 d dpz mm -0.17 d g_pre -0.022 |da| 0.039
+train joint 0.02 d dpz mm 0.26 d g_pre 0.025 |da| 0.040
+train joint 0.04 d dpz mm 0.61 d g_pre 0.052 |da| 0.080
+train full -0.02 d dpz mm 0.21 d g_pre 0.090 |da| 0.064
+train full 0.02 d dpz mm -0.28 d g_pre -0.060 |da| 0.064
+train full 0.04 d dpz mm -0.63 d g_pre -0.096 |da| 0.125
+target eef -0.02 d dpz mm -0.01 d g_pre 0.060 |da| 0.015
+target eef 0.02 d dpz mm 0.02 d g_pre -0.058 |da| 0.015
+target eef 0.04 d dpz mm 0.05 d g_pre -0.114 |da| 0.031
+target joint -0.02 d dpz mm 0.03 d g_pre -0.013 |da| 0.030
+target joint 0.02 d dpz mm 0.08 d g_pre 0.019 |da| 0.031
+target joint 0.04 d dpz mm 0.28 d g_pre 0.043 |da| 0.064
+target full -0.02 d dpz mm 0.63 d g_pre 0.084 |da| 0.054
+target full 0.02 d dpz mm -0.59 d g_pre -0.056 |da| 0.055
+target full 0.04 d dpz mm -1.08 d g_pre -0.076 |da| 0.110
+
+```

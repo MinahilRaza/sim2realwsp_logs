@@ -1,0 +1,16 @@
+OUTPUT of code run 9 of at most 150:
+```
+joint 0 train acc[t+1] ~ [a_applied, v_t, v_t+1] [  0.1   -13.492  11.853] R2 1.0
+joint 0 target acc[t+1] ~ [a_applied, v_t, v_t+1] [  0.089 -13.133  11.296] R2 0.998
+joint 1 train acc[t+1] ~ [a_applied, v_t, v_t+1] [  0.116 -13.409  11.571] R2 0.993
+joint 1 target acc[t+1] ~ [a_applied, v_t, v_t+1] [  0.018 -13.356  11.82 ] R2 0.904
+joint 3 train acc[t+1] ~ [a_applied, v_t, v_t+1] [  0.416 -11.726   8.   ] R2 0.997
+joint 3 target acc[t+1] ~ [a_applied, v_t, v_t+1] [  0.164 -12.717  10.363] R2 0.872
+approach max|eig| medians: train plant d0 1.0 target plant d3 1.167 target gains d0 1.0 train gains d3 1.129 | frac>1: d0 0.0 d3 1.0
+  mean |Kq| row norms [ 52.4   0.  101.1   8.7  60.8  43.5  58.7  28.9] mean |Kv| [ 4.44  0.   10.12  1.34 10.11  7.05  8.16  6.33]
+hold max|eig| medians: train plant d0 0.95 target plant d3 1.191 target gains d0 0.954 train gains d3 1.153 | frac>1: d0 0.02 d3 1.0
+  mean |Kq| row norms [69.1 31.8 77.4 40.  71.1 51.  70.2 21.5] mean |Kv| [8.67 5.34 8.36 5.31 9.73 7.1  8.61 5.77]
+tg approach max|eig| medians: train plant d0 1.0 target plant d3 1.035 target gains d0 1.0 train gains d3 1.01 | frac>1: d0 0.02 d3 0.73
+  mean |Kq| row norms [32.3  2.5 40.   8.5 24.4 24.3 27.8 17.6] mean |Kv| [4.05 0.51 4.5  1.7  3.73 3.4  3.79 3.99]
+
+```

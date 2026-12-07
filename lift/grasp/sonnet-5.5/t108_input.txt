@@ -1,0 +1,15 @@
+OUTPUT of code run 106 of at most 150:
+```
+frozen target samples: 563
+mean gx,gy,gz (cm): [ 0.692  0.984 -1.744]  mean fs 50.39857  cz-80 (cm) 2.6635349
+original on frozen obs: |a_arm| 0.078, a7 +0.59, approach-dir proj 0.151, lift-dir proj -0.160
+fs=50 mm (vel 0): |a_arm| 0.228  a7 +0.61 frac a7>0 1.00 | approach proj -0.101  lift proj +0.317
+fs=56 mm (vel 0): |a_arm| 0.251  a7 +0.64 frac a7>0 1.00 | approach proj +0.024  lift proj +0.270
+fs=62 mm (vel 0): |a_arm| 0.284  a7 +0.66 frac a7>0 1.00 | approach proj +0.133  lift proj +0.236
+fs=70 mm (vel 0): |a_arm| 0.348  a7 +0.66 frac a7>0 1.00 | approach proj +0.252  lift proj +0.211
+fs=80 mm (vel 0): |a_arm| 0.428  a7 +0.66 frac a7>0 1.00 | approach proj +0.367  lift proj +0.203
+fs=56 mm, opening vel 0.05: |a_arm| 0.437  a7 -0.15 | approach proj -0.418
+fs=62 mm, opening vel 0.1: |a_arm| 0.362  a7 -0.33 | approach proj -0.612
+reference pre-close states: |a_arm| 0.423 a7 +0.04 gz -1.43 cm fs 78.9
+
+```

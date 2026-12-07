@@ -1,0 +1,14 @@
+OUTPUT of code run 38 of at most 150:
+```
+dq2 = 0.1025 v + 0.00350 acc ; v2 = 1.0342 v + 0.0594 acc ; acc2 = -0.3992 v + 0.3070 acc
+delta recovery corr per joint [np.float64(0.998), np.float64(0.983), np.float64(0.975), np.float64(0.988), np.float64(0.997), np.float64(0.989), np.float64(0.991)] slope [np.float64(0.98), np.float64(0.92), np.float64(0.94), np.float64(0.93), np.float64(0.91), np.float64(0.88), np.float64(0.84)]
+hold orig (drift, osc, high): {'train': array([0.955, 0.988, 1.428]), 'target': array([0.963, 1.079, 0.907])}
+hold smith (drift, osc, high): {'train': array([0.965, 0.508, 3.693]), 'target': array([0.969, 1.312, 1.258])}
+hold smith_posonly (drift, osc, high): {'train': array([0.96 , 0.7  , 3.036]), 'target': array([0.968, 1.259, 1.144])}
+hold smith+out0.7 (drift, osc, high): {'train': array([0.97 , 0.432, 2.558]), 'target': array([0.979, 1.157, 1.114])}
+approach orig (drift, osc, high): {'train': array([0.991, 0.828, 1.107]), 'target': array([0.993, 1.048, 0.828])}
+approach smith (drift, osc, high): {'train': array([0.988, 0.319, 2.931]), 'target': array([0.991, 1.206, 1.158])}
+approach smith_posonly (drift, osc, high): {'train': array([0.989, 0.605, 2.182]), 'target': array([0.992, 1.164, 1.027])}
+approach smith+out0.7 (drift, osc, high): {'train': array([0.992, 0.   , 2.018]), 'target': array([0.994, 1.059, 1.024])}
+
+```

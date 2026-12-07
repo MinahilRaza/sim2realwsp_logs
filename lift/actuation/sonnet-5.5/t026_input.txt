@@ -1,0 +1,12 @@
+OUTPUT of code run 25 of at most 150:
+```
+hold: TRAIN env (kp50, delay0)     top |eig|, period(steps): [(np.float64(0.938), inf), (np.float64(0.932), np.float64(45.9)), (np.float64(0.932), np.float64(45.9)), (np.float64(0.91), inf)]
+hold: TARGET env (kp25, delay2)    top |eig|, period(steps): [(np.float64(0.986), np.float64(7.8)), (np.float64(0.986), np.float64(7.8)), (np.float64(0.971), np.float64(17.6)), (np.float64(0.971), np.float64(17.6))]
+hold: kp50, delay2                 top |eig|, period(steps): [(np.float64(1.172), np.float64(7.1)), (np.float64(1.172), np.float64(7.1)), (np.float64(1.036), np.float64(8.9)), (np.float64(1.036), np.float64(8.9))]
+hold: kp25, delay0                 top |eig|, period(steps): [(np.float64(0.95), inf), (np.float64(0.935), np.float64(58.4)), (np.float64(0.935), np.float64(58.4)), (np.float64(0.919), inf)]
+app: TRAIN env (kp50, delay0)      top |eig|, period(steps): [(np.float64(0.997), inf), (np.float64(0.994), np.float64(4.8)), (np.float64(0.994), np.float64(4.8)), (np.float64(0.971), np.float64(2.0))]
+app: TARGET env (kp25, delay2)     top |eig|, period(steps): [(np.float64(1.026), np.float64(13.7)), (np.float64(1.026), np.float64(13.7)), (np.float64(0.996), inf), (np.float64(0.977), np.float64(8.8))]
+app: kp50, delay2                  top |eig|, period(steps): [(np.float64(1.149), np.float64(7.7)), (np.float64(1.149), np.float64(7.7)), (np.float64(1.142), np.float64(11.5)), (np.float64(1.142), np.float64(11.5))]
+app: kp25, delay0                  top |eig|, period(steps): [(np.float64(0.997), inf), (np.float64(0.978), inf), (np.float64(0.885), inf), (np.float64(0.881), inf)]
+
+```

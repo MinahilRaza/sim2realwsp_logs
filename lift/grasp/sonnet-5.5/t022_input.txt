@@ -1,0 +1,47 @@
+OUTPUT of code run 21 of at most 150:
+```
+replay max err vs recorded actions 1.773434312636693
+=== phase approach  action std per dim [0.14 0.33 0.21 0.38 0.14 0.4  0.11 0.25]
+  ablate cube_pos             arm-rms 0.208  max-joint 0.376  grip 0.212
+  ablate cube_quat            arm-rms 0.141  max-joint 0.278  grip 0.128
+  ablate gripper_to_cube_pos  arm-rms 0.326  max-joint 0.775  grip 0.196
+  ablate joint_pos            arm-rms 0.247  max-joint 0.472  grip 0.119
+  ablate joint_pos_cos        arm-rms 0.202  max-joint 0.326  grip 0.168
+  ablate joint_pos_sin        arm-rms 0.243  max-joint 0.358  grip 0.113
+  ablate joint_vel            arm-rms 0.336  max-joint 0.570  grip 0.254
+  ablate joint_acc            arm-rms 0.081  max-joint 0.108  grip 0.078
+  ablate eef_pos              arm-rms 0.156  max-joint 0.244  grip 0.071
+  ablate eef_quat             arm-rms 0.321  max-joint 0.463  grip 0.222
+  ablate eef_quat_site        arm-rms 0.196  max-joint 0.357  grip 0.163
+  ablate gripper_qpos         arm-rms 0.406  max-joint 0.552  grip 0.242
+  ablate gripper_qvel         arm-rms 0.037  max-joint 0.056  grip 0.032
+=== phase grasp  action std per dim [0.31 0.84 0.53 0.76 0.34 0.47 0.35 0.61]
+  ablate cube_pos             arm-rms 0.194  max-joint 0.267  grip 0.288
+  ablate cube_quat            arm-rms 0.152  max-joint 0.266  grip 0.132
+  ablate gripper_to_cube_pos  arm-rms 0.165  max-joint 0.387  grip 0.105
+  ablate joint_pos            arm-rms 0.187  max-joint 0.273  grip 0.088
+  ablate joint_pos_cos        arm-rms 0.210  max-joint 0.298  grip 0.179
+  ablate joint_pos_sin        arm-rms 0.173  max-joint 0.273  grip 0.105
+  ablate joint_vel            arm-rms 0.381  max-joint 0.505  grip 0.438
+  ablate joint_acc            arm-rms 0.226  max-joint 0.263  grip 0.392
+  ablate eef_pos              arm-rms 0.153  max-joint 0.278  grip 0.072
+  ablate eef_quat             arm-rms 0.255  max-joint 0.381  grip 0.219
+  ablate eef_quat_site        arm-rms 0.201  max-joint 0.375  grip 0.130
+  ablate gripper_qpos         arm-rms 0.250  max-joint 0.329  grip 0.121
+  ablate gripper_qvel         arm-rms 0.156  max-joint 0.269  grip 0.147
+=== phase hold  action std per dim [0.45 0.42 0.89 0.52 0.45 0.44 0.5  0.75]
+  ablate cube_pos             arm-rms 0.120  max-joint 0.155  grip 0.156
+  ablate cube_quat            arm-rms 0.137  max-joint 0.217  grip 0.107
+  ablate gripper_to_cube_pos  arm-rms 0.091  max-joint 0.201  grip 0.065
+  ablate joint_pos            arm-rms 0.096  max-joint 0.135  grip 0.059
+  ablate joint_pos_cos        arm-rms 0.093  max-joint 0.140  grip 0.073
+  ablate joint_pos_sin        arm-rms 0.094  max-joint 0.121  grip 0.040
+  ablate joint_vel            arm-rms 0.333  max-joint 0.592  grip 0.383
+  ablate joint_acc            arm-rms 0.359  max-joint 0.437  grip 0.687
+  ablate eef_pos              arm-rms 0.057  max-joint 0.083  grip 0.025
+  ablate eef_quat             arm-rms 0.116  max-joint 0.170  grip 0.104
+  ablate eef_quat_site        arm-rms 0.091  max-joint 0.173  grip 0.061
+  ablate gripper_qpos         arm-rms 0.108  max-joint 0.156  grip 0.065
+  ablate gripper_qvel         arm-rms 0.011  max-joint 0.018  grip 0.013
+
+```

@@ -1,0 +1,22 @@
+OUTPUT of code run 81 of at most 150:
+```
+files in edited: ['W0.npy', 'W2.npy', 'b0.npy', 'b2.npy'] | best_2: ['W0.npy', 'W2.npy', 'b0.npy', 'b2.npy']
+W0: shape (256, 60) == (256, 60) | max|d| 0.3058 | n changed 1024 / 15360 | equals best_2: True | ratio range (np.float64(-86.73721870297113), np.float64(811.1036017845123))
+b0: shape (256,) == (256,) | max|d| 0.03219 | n changed 256 / 256 | equals best_2: True | ratio range (np.float64(-14.112233555049198), np.float64(9.183101993758207))
+W1: shape (256, 256) == (256, 256) | max|d| 0 | n changed 0 / 65536 | equals best_2: True | ratio range None
+b1: shape (256,) == (256,) | max|d| 0 | n changed 0 / 256 | equals best_2: True | ratio range None
+W2: shape (8, 256) == (8, 256) | max|d| 0.025 | n changed 3 / 2048 | equals best_2: True | ratio range (np.float64(0.6822079705614028), np.float64(1.6505402650644632))
+b2: shape (8,) == (8,) | max|d| 0.025 | n changed 3 / 8 | equals best_2: True | ratio range (np.float64(0.737127102744579), np.float64(1.3020779204770558))
+W0 columns changed: [ 3  4 56 57]
+W2 entries changed (row, col, delta): [(1, 125, -0.025), (3, 125, 0.013), (5, 125, 0.0115)]
+b2 delta: [ 0.    -0.025  0.     0.013  0.     0.011  0.     0.   ]
+train  pre-contact n=  8126 | mean|d arm| 0.0507 | mean d a1,a3,a5 +0.026 +0.049 -0.054 | a7>0 0.011 -> 0.010 | a7 mean -0.636 -> -0.647
+train  near/grasp  n=  4758 | mean|d arm| 0.1596 | mean d a1,a3,a5 -0.102 -0.111 +0.086 | a7>0 0.670 -> 0.665 | a7 mean +0.277 -> +0.150
+train  lifted      n= 37116 | mean|d arm| 0.0526 | mean d a1,a3,a5 -0.078 +0.013 +0.009 | a7>0 0.814 -> 0.803 | a7 mean +0.559 -> +0.533
+train: max |recorded action - original policy| = 2.98e-08 | success rate recorded 0.91
+target pre-contact n=  1593 | mean|d arm| 0.0007 | mean d a1,a3,a5 -0.000 +0.000 -0.001 | a7>0 0.008 -> 0.008 | a7 mean -0.659 -> -0.660
+target near/grasp  n=  2224 | mean|d arm| 0.3344 | mean d a1,a3,a5 -0.454 -0.112 -0.060 | a7>0 0.836 -> 0.654 | a7 mean +0.383 -> +0.125
+target lifted      n=  6183 | mean|d arm| 0.0913 | mean d a1,a3,a5 -0.070 +0.011 +0.020 | a7>0 0.799 -> 0.776 | a7 mean +0.527 -> +0.501
+target: max |recorded action - original policy| = 2.98e-08 | success rate recorded 0.85
+
+```

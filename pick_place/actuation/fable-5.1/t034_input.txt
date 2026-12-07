@@ -1,0 +1,28 @@
+OUTPUT of code run 33 of at most 150:
+```
+time per ep 0.08640657663345337
+train surrogate success 0.58 (recorded 0.86), collided 1.00, grasp reached 0.88 median grasp step 85 (rec 74), lift 0.59 place 0.58
+target surrogate success 0.10 (recorded 0.55), collided 1.00, grasp reached 0.75 median grasp step 141 (rec 140), lift 0.25 place 0.10
+     ep     env   succ  coll  reach  grasp  lift  carry  place  back_off  rec_succ  rec_grasp
+100   0  target  False  True    105    130    -1     -1     -1        -1         1        113
+101   1  target  False  True    139     -1    -1     -1     -1        -1         0        242
+102   2  target  False  True     75     58    -1     -1     -1        -1         0         -1
+103   3  target  False  True    143    148    -1     -1     -1        -1         1        142
+104   4  target  False  True    139     -1    -1     -1     -1        -1         1        141
+105   5  target  False  True    121     -1    -1     -1     -1        -1         0        120
+106   6  target  False  True    108    182    -1     -1     -1        -1         1        114
+107   7  target  False  True    102     73   373     -1     -1        -1         1        106
+108   8  target  False  True     85     68   169     -1     -1        -1         1         84
+109   9  target   True  True     97    188   223    265    267       267         0        121
+110  10  target  False  True     88     79    -1     -1     -1        -1         0        173
+111  11  target  False  True    136     -1    -1     -1     -1        -1         1         -1
+112  12  target  False  True     92    327    -1     -1     -1        -1         1         98
+113  13  target  False  True    132    144    -1     -1     -1        -1         0        140
+114  14  target  False  True    127    274   374    354     -1        -1         1        175
+115  15  target  False  True     88    351    -1     -1     -1        -1         1        209
+116  16  target  False  True     91     -1    -1     -1     -1        -1         0         -1
+117  17  target  False  True    131    141    -1     -1     -1        -1         1        148
+118  18  target   True  True    114    140   199    235    243       243         0         -1
+119  19  target  False  True    107     71    -1     -1     -1        -1         0        147
+
+```

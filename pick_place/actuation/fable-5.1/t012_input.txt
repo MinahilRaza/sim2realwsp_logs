@@ -1,0 +1,22 @@
+OUTPUT of code run 11 of at most 150:
+```
+out shape (3000, 8) frac saturated |out|>1 per action [0.58 0.31 0.64 0.24 0.77 0.33 0.88 0.69]
+                    a0    a1    a2    a3    a4    a5    a6    a7
+field                                                           
+milk_to_eef_pos   0.71  0.56  0.95  1.07  0.80  1.16  0.79  0.82
+milk_to_eef_quat  0.22  0.26  0.24  0.27  0.41  0.26  0.51  0.51
+milk_pos          0.37  0.30  0.40  0.40  0.38  0.54  0.51  0.49
+milk_quat         0.27  0.28  0.47  0.31  0.38  0.28  0.64  0.27
+joint_pos         0.49  0.53  0.65  0.57  0.84  0.46  1.05  0.62
+joint_pos_cos     0.45  0.46  0.73  0.54  0.70  0.52  0.87  0.78
+joint_pos_sin     0.56  0.53  0.65  0.63  0.91  0.50  1.07  0.70
+joint_vel         1.06  0.91  0.92  1.07  1.58  1.04  2.07  1.50
+joint_acc         1.06  0.86  1.16  0.95  1.91  1.04  1.64  1.51
+eef_pos           0.20  0.26  0.30  0.23  0.48  0.21  0.45  0.35
+eef_quat          0.23  0.25  0.32  0.27  0.44  0.27  0.55  0.32
+eef_quat_site     0.26  0.27  0.30  0.27  0.52  0.32  0.63  0.42
+gripper_qpos      0.25  0.21  0.22  0.30  0.39  0.19  0.84  0.61
+gripper_qvel      0.54  0.27  0.24  0.37  0.44  0.30  0.90  0.27
+W0 col norms by field: {'milk_to_eef_pos': 7.95, 'milk_to_eef_quat': 4.59, 'milk_pos': 5.04, 'milk_quat': 4.69, 'joint_pos': 5.73, 'joint_pos_cos': 5.91, 'joint_pos_sin': 5.86, 'joint_vel': 8.33, 'joint_acc': 8.77, 'eef_pos': 3.95, 'eef_quat': 4.2, 'eef_quat_site': 4.39, 'gripper_qpos': 4.3, 'gripper_qvel': 4.48}
+
+```

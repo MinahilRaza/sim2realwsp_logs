@@ -1,0 +1,15 @@
+OUTPUT of code run 97 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-46>", line 14, in <module>
+    gap0=w[trv]-gw_, lead=trv-t, tilt_pre=tilt[max(trv-10, 0):trv+1].max(), grasp_rel=tgr-trv if tgr >= 0 else np.nan, cx=o[1, 7]))
+                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py", line 41, in _amax
+    return umr_maximum(a, axis, None, out, keepdims, initial, where)
+ValueError: zero-size array to reduction operation maximum which has no identity
+
+```

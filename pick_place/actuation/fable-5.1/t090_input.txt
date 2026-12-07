@@ -1,0 +1,13 @@
+OUTPUT of code run 88 of at most 150:
+```
+target clean approach states 1644  well matched 1151  median match dist 0.224
+joint |a - intended| per joint  orig: [0.464 0.28  0.226 0.43  0.486 0.388 0.845]  mean 0.446
+                                edit: [0.416 0.204 0.283 0.365 0.369 0.296 0.564]  mean 0.357
+gripper: P(a7>0) orig 0.26 edit 0.06 intended (neighbour mean P) 0.03
+gripper sign agrees with neighbour majority: orig 0.76 edit 0.94
+s=1.2: joint err 0.372  grip agree 0.89  P(close) 0.12
+s=1.6: joint err 0.396  grip agree 0.97  P(close) 0.04
+s=2.0: joint err 0.526  grip agree 0.98  P(close) 0.02
+per-episode joint err orig->edit: ['0.40->0.34', '0.31->0.22', '0.70->0.54', '0.43->0.37', '0.30->0.20', '0.34->0.20', '0.54->0.43', '0.50->0.41', '0.51->0.40', '0.53->0.47', '0.76->0.66', '0.32->0.25', '0.66->0.50', '0.46->0.39', '0.44->0.37', '0.58->0.43', '0.77->0.76', '0.46->0.41', '0.42->0.34', '0.57->0.49']
+
+```

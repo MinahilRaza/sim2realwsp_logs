@@ -1,0 +1,17 @@
+OUTPUT of code run 95 of at most 150:
+```
+frozen samples 260  mean gz -4.728589  mean fs 1.099923
+mean approach-phase arm action [ 0.053  0.987 -0.062  0.949 -0.021  0.065 -0.064] norm 1.3746159
+original: |a_arm| 0.030  a7 +0.80  proj on approach dir 0.017
+closed qpos [ 0.    -0.001]
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-95>", line 27, in <module>
+    O2[:, gq[0] if isinstance(gq, slice) else 56] = fs_target / 2000.0
+          ~~^^^
+TypeError: 'slice' object is not subscriptable
+
+```

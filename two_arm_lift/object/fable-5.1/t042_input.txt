@@ -1,0 +1,35 @@
+OUTPUT of code run 41 of at most 150:
+```
+['file', 'episode', 'seed', 'label', 'episode_return', 'reach0', 'reach1', 'grasp0', 'grasp1', 'lift', 'success']
+[np.str_('reach0'), np.str_('reach1'), np.str_('grasp0'), np.str_('grasp1'), np.str_('lift'), np.str_('success')]
+    seed  tg_succ  tr_succ  tg_ret  tr_ret  tg_reach0  tg_reach1  tg_grasp0  tg_grasp1  tg_lift  tg_success  tr_reach0  tr_reach1  tr_grasp0  tr_grasp1  tr_lift  tr_success
+0      0    False     True    37.9   432.3         12         -1         -1         -1       -1          -1         19         -1         47         36       60         117
+1      1    False     True   101.3   411.6         56         -1         -1         47       45          -1         31         -1         70         37       81         136
+2      2     True     True   314.6   430.2         67         -1         80         31      165         275         -1         40         34         42       50          91
+3      3    False     True    47.2   452.2         -1         20         -1         -1       -1          -1         19         24         41         43       48          71
+4      4    False     True    75.6   414.3        210         -1         -1        269       -1          -1         42         -1         69         46       83         135
+5      5    False     True    91.2   404.0         20         15         -1         31      409          -1         24         21        110         40      118         141
+6      6     True     True   386.8   424.3         24         -1         49         27       69         149         21         -1         51         40       71         128
+7      7    False     True    37.3   446.3         12         -1         -1         -1       -1          -1         15         21         49         50       46          70
+8      8    False     True   116.8   447.6         -1         25         -1         32       -1          -1         37         21         33         50       46          77
+9      9    False     True    36.9   444.3         -1         -1         -1         -1       -1          -1         18         21         40         41       47          71
+10    10    False     True    45.3   444.4         -1         22         -1         -1       -1          -1         21         25         41         41       49          70
+11    11    False    False   372.5   322.6         -1         42         31         45       54         135         20         35         34         41       45          82
+12    13     True     True   447.8   446.7         17         21         47         46       51          77         21         27         45         52       51          73
+13    17     True     True   428.9   447.0         -1         -1         28         27       38         103         22         25         32         47       45          82
+14    19     True     True   445.8   447.9         17         16         51         30       59          82         20         23         43         47       53          74
+15    21     True     True   240.8   442.8         65        265         80         32      255         431         -1         36         33         40       48          88
+16    22     True     True   371.5   424.7          2         -1        374         48       87         165          8         37         55         34       66         132
+17    26     True     True   389.8   410.0         23         -1        378         31       60         142         20         34         58         33       70         154
+18    30     True    False   274.8   336.9         87         -1        148        151      172         269         28         -1         52         40       63         124
+19    36     True    False   447.5   248.0         -1         23         27         32       42          86        273         30         36         40       47          84
+train joint response ratio [0.033 0.079 0.013 0.018 0.045 0.03  0.082] [0.023 0.11  0.019 0.019 0.019 0.018 0.028]
+target joint response ratio [0.032 0.027 0.011 0.014 0.034 0.026 0.078] [0.026 0.042 0.017 0.016 0.018 0.017 0.021]
+train grip0 qpos range [ 0.0006 -0.0408] [0.041 0.   ] grip1 [-0.0003 -0.0405] [ 0.0406 -0.    ]
+train pot z range 0.868 1.07 pot z at t0 0.87
+train handle0 z t0 0.93 handle1 z t0 0.93 eef0 z t0 1.0106 eef1 z t0 1.0122
+target grip0 qpos range [-0.0007 -0.0407] [0.041 0.   ] grip1 [ 0.0015 -0.0404] [ 0.0407 -0.0021]
+target pot z range 0.884 1.038 pot z at t0 0.884
+target handle0 z t0 0.958 handle1 z t0 0.958 eef0 z t0 1.0074 eef1 z t0 1.0152
+
+```

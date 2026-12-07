@@ -1,0 +1,18 @@
+OUTPUT of code run 103 of at most 150:
+```
+edited tensors: ['W0', 'W1', 'W2', 'b0', 'b1', 'b2']
+saved vs float64 construction: max |d out| 0.00e+00 | saved vs in-kernel WD2: max |d out| 0.00e+00
+  W0: shape (256, 64) dtype float64 | entries changed 128 | finite True
+  b0: shape (256,) dtype float64 | entries changed 2 | finite True
+  W1: shape (256, 256) dtype float64 | entries changed 766 | finite True
+  b1: shape (256,) dtype float64 | entries changed 256 | finite True
+  W2: shape (8, 256) dtype float64 | entries changed 8 | finite True
+  b2: shape (8,) dtype float64 | entries changed 8 | finite True
+gate arithmetic on all recorded observations: max |h0[229]-tanh(250(d0-depth))| 2.4e-14 | max |h0[75]-tanh(500(fs-f))| 1.0e-15
+   push on gripper output, shallow (<1.0 cm) & narrow (<32 mm)  n=  8165: mean -9.973 min -9.975 max -9.867
+   push on gripper output, shallow & wide (>38 mm)              n= 18665: mean -0.036 min -0.044 max -0.007
+   push on gripper output, deep (>2.0 cm) & narrow              n= 10743: mean -0.025 min -0.043 max -0.014
+   push on gripper output, deep & wide                          n=   178: mean -0.000 min -0.000 max -0.000
+['best_1', 'best_2', 'best_3', 'edited', 'notes.md'] ['W0.npy', 'W1.npy', 'W2.npy', 'b0.npy', 'b1.npy', 'b2.npy']
+
+```

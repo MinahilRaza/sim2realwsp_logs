@@ -1,0 +1,18 @@
+OUTPUT of code run 68 of at most 150:
+```
+original step-to-step |a_t - a_t-1| arm: mean 0.9411  median 0.654
+G2 units(137,229)
+  tr-pre: arm 0.0138/0.264 gflip 12.9%
+  tr-held: arm 0.0124/0.185 gflip 1.2%
+  tr-post: arm 0.0117/0.090 gflip 0.1%
+  tr pre-grasp close cmds: orig 3376 (s>-0.015: 1543) -> new 2008 (s>-0.015: 346, s>-0.02: 348)
+  tg-pre: arm 0.0199/0.321 gflip 22.1%
+  tg-held: arm 0.0169/0.255 gflip 1.5%
+  tg-post: arm 0.0122/0.086 gflip 0.0%
+  tg pre-grasp close cmds: orig 1641 (s>-0.015: 774) -> new 816 (s>-0.015: 0, s>-0.02: 1)
+s0=-0.015 tr: close s pct10/50/90 [-0.03  -0.023 -0.017]  closes 1.00
+s0=-0.015 tg: close s pct10/50/90 [-0.031 -0.019 -0.017]  closes 1.00
+s0=-0.025 tr: close s pct10/50/90 [-0.031 -0.029 -0.026]  closes 1.00
+s0=-0.025 tg: close s pct10/50/90 [-0.031 -0.029 -0.027]  closes 1.00
+
+```

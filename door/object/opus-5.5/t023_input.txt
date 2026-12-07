@@ -1,0 +1,13 @@
+OUTPUT of code run 22 of at most 150:
+```
+tr hq 0.0 n 20 cmd rad/tang/ax mm/step [-13.88  -4.26  -1.84]  actual [-0.768 -1.067 -0.403]
+tr hq 0.3 n 19 cmd rad/tang/ax mm/step [-16.98 -14.74  19.03]  actual [ 0.223 -1.496  0.005]
+tr hq 0.6 n 19 cmd rad/tang/ax mm/step [-13.22 -22.45  29.72]  actual [ 0.2   -1.269  0.112]
+tr hq 0.9 n 18 cmd rad/tang/ax mm/step [ -4.09 -25.9   34.47]  actual [ 0.354 -1.286  0.515]
+tg hq 0.0 n 20 cmd rad/tang/ax mm/step [-15.56   4.32   0.57]  actual [-0.363 -0.243  0.038]
+tg hq 0.3 n 20 cmd rad/tang/ax mm/step [ 4.86 -6.98  2.24]  actual [ 0.286 -0.726  0.049]
+tg hq 0.6 n 20 cmd rad/tang/ax mm/step [ 2.43 -5.99  6.15]  actual [ 0.165 -0.279  0.022]
+tg hq 0.9 n 15 cmd rad/tang/ax mm/step [ -0.2  -10.67  16.57]  actual [ 0.199 -0.455  0.547]
+tg hq 1.2 n 1 cmd rad/tang/ax mm/step [  2.61 -21.12  23.52]  actual [ 0.759 -1.383  1.617]
+
+```

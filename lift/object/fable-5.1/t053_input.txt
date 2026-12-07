@@ -1,0 +1,16 @@
+OUTPUT of code run 52 of at most 150:
+```
+gate: train descent 0.99, train hover -0.25, target hover 0.19, target descent 1.00
+base A+B+D                   | train: valid 300/300 settle g2c_y mean +0.0051 sd 0.0074 max|.| 0.0196 slope 0.388 | target: valid 60/60 settle g2c_y mean +0.0048 sd 0.0080 max|.| 0.0157 slope 0.383
+V1                           | train: valid 300/300 settle g2c_y mean +0.0039 sd 0.0060 max|.| 0.0285 slope -0.059 | target: valid 59/60 settle g2c_y mean +0.0042 sd 0.0078 max|.| 0.0293 slope -0.039
+L04 = V1 + gated shift 0.4cm | train: valid 300/300 settle g2c_y mean -0.0008 sd 0.0060 max|.| 0.0240 slope -0.074 | target: valid 60/60 settle g2c_y mean -0.0000 sd 0.0083 max|.| 0.0248 slope -0.082
+L05 = V1 + gated 0.5cm       | train: valid 300/300 settle g2c_y mean -0.0019 sd 0.0060 max|.| 0.0229 slope -0.077 | target: valid 60/60 settle g2c_y mean -0.0012 sd 0.0083 max|.| 0.0237 slope -0.085
+U04 = V1 + ungated 0.4cm     | train: valid 300/300 settle g2c_y mean -0.0008 sd 0.0060 max|.| 0.0240 slope -0.073 | target: valid 60/60 settle g2c_y mean -0.0000 sd 0.0083 max|.| 0.0248 slope -0.082
+
+base  tr hover vz 0.00081 rel 0.24 | tg hover vz 0.00125 rel 0.27 | empty-closed a7<0: tg 0.54 tr 0.14
+V1    tr hover vz 0.00109 rel 0.28 | tg hover vz 0.00146 rel 0.34 | empty-closed a7<0: tg 0.30 tr 0.19
+L04   tr hover vz 0.00115 rel 0.28 | tg hover vz 0.00141 rel 0.33 | empty-closed a7<0: tg 0.33 tr 0.25
+L05   tr hover vz 0.00117 rel 0.29 | tg hover vz 0.00139 rel 0.33 | empty-closed a7<0: tg 0.34 tr 0.26
+U04   tr hover vz 0.00083 rel 0.24 | tg hover vz 0.00117 rel 0.31 | empty-closed a7<0: tg 0.27 tr 0.17
+
+```

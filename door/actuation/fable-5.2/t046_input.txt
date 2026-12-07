@@ -1,0 +1,132 @@
+OUTPUT of code run 45 of at most 150:
+```
+============================== geo_jac
+def geo_jac(q, eps=1e-6):
+    J = np.zeros((3, 7))
+    def p(qq):
+        T = fk_flange(qq); return base + T[:3, 3] + T[:3, :3] @ tool
+    for j in range(7):
+        d = np.zeros(7); d[j] = eps
+        J[:, j] = (p(q + d) - p(q - d)) / (2 * eps)
+    return J
+
+============================== handle_tangents
+def handle_tangents(D, e):
+    o = D['obs'][e]; m = (np.abs(o[:, 13]) > 0.05)
+    X = np.c_[o[m, 13], o[m, 6], np.ones(m.sum())]; Y = o[m, 3:6]
+    c, *_ = np.linalg.lstsq(X, Y, rcond=None)
+    res = np.sqrt(((X @ c - Y) ** 2).mean())
+    return c[0], c[1], res
+
+============================== local_tangent
+def local_tangent(D, e, lo, hi):
+    o = D['obs'][e]; m = (o[:, 13] > lo) & (o[:, 13] < hi) & (o[:, 6] < 0.08)
+    if m.sum() < 5: return None
+    X = np.c_[o[m, 13], o[m, 6], np.ones(m.sum())]; c, *_ = np.linalg.lstsq(X, o[m, 3:6], rcond=None)
+    return c[0]
+
+============================== joint_loads
+def joint_loads(D, eps, PL, delay, lo=0.3, hi=1.0, t_max=500):
+    out_load, out_cmd, out_v = [], [], []
+    for e in eps:
+        o = D['obs'][e]; a = D['actions'][e, :, :7]; v = o[:, 35:42]
+        for t in range(max(delay, 1), 499):
+            if lo < o[t, 13] < hi and o[t, 6] < 0.1 and t < t_max:
+                u = a[t - delay]
+                load = u - (v[t + 1] - PL['A'] * v[t]) / PL['B']
+                out_load.append(load * PL['kp'] * 0.05); out_cmd.append(u * PL['kp'] * 0.05); out_v.append(v[t])
+    return np.array(out_load), np.array(out_cmd), np.array(out_v)
+
+============================== tangent_efficiency
+def tangent_efficiency(Wd, e, lo=0.3, hi=1.05, delay=2, PL=PL_TG):
+    # recorded states of target episode e in the turn; loads from recorded data; commands from Wd at the same states (applied with the delay)
+    o = tg['obs'][e]; v = o[:, 35:42]
+    a_rec = tg['actions'][e, :, :7]
+    a_new = np.clip(policy_forward(Wd, o)[-1][:, :7], -1, 1)
+    t_dir = local_tangent(tg, e, 0.3, 1.09); that = t_dir / np.linalg.norm(t_dir); rad = np.linalg.norm(t_dir)
+    k = PL['B'] / (1 - PL['A'])
+    sp_rec, sp_mod, sp_new, v1_rec, v1_new, rate_obs = [], [], [], [], [], []
+    for t in range(delay + 1, 498):
+        if lo < o[t, 13] < hi and o[t, 6] < 0.1 and t < 280:
+            load = a_rec[t - delay] - (v[t + 1] - PL['A'] * v[t]) / PL['B']       # action units
+            r = that @ geo_jac(o[t, 14:21])
+            v_mod = k * (a_rec[t - delay] - load); v_new = k * (a_new[t - delay] - load)
+            sp_rec.append(r @ v[t]); sp_mod.append(r @ v_mod); sp_new.append(r @ v_new)
+            v1_rec.append(v[t, 1]); v1_new.append(v_new[1]); rate_obs.append((o[t + 1, 13] - o[t, 13]) / 0.05)
+    f = lambda x: float(np.mean(x))
+    return dict(tan_rec=f(sp_rec), tan_model=f(sp_mod), tan_new=f(sp_new), v1_rec=f(v1_rec), v1_new=f(v1_new), handle_rate=f(rate_obs), radius=rad, n=len(sp_rec))
+
+============================== eff_window
+def eff_window(Wd, e, lo, hi):
+    r = tangent_efficiency(Wd, e, lo=lo, hi=hi)
+    return r['tan_new'], r['tan_new'] / r['v1_new'], r['tan_rec'], r['n']
+
+============================== loaded
+def loaded(s, rows=(0, 1, 2, 3, 5)): return {r: s for r in rows}
+
+============================== delivered
+def delivered(Wd, O, kp):
+    return kp * 0.05 * np.clip(policy_forward(Wd, O)[-1][:, :7], -1, 1)
+
+============================== handle_at_q1
+def handle_at_q1(D, e, q1v):
+    o = D['obs'][e]
+    if not (o[:, 15] > q1v).any(): return np.nan
+    # first time after contact that q1 exceeds q1v
+    hstart = int(np.argmax(np.abs(o[:, 13]) > 0.05))
+    idxs = np.where((o[:, 15] > q1v) & (np.arange(500) >= hstart))[0]
+    return o[idxs[0], 13] if len(idxs) else np.nan
+
+============================== fk_flange
+def fk_flange(q):
+    T = np.eye(4)
+    for (a, d, al), th in zip(DH, q):
+        T = T @ dh_T(a, d, al, th)
+    return T @ dh_T(0, 0.107, 0, 0)
+
+============================== decompose
+def decompose(D, e, Wd=None, PL=PL_TG, delay=2, lo=0.3, hi=1.05, is_target=True):
+    o = D['obs'][e]; v = o[:, 35:42]; a_rec = D['actions'][e, :, :7]
+    mfit = (o[:, 13] > 0.3) & (o[:, 13] < 1.09) & (o[:, 6] < 0.08)
+    X = np.c_[o[mfit, 13], o[mfit, 6], np.ones(mfit.sum())]; c, *_ = np.linalg.lstsq(X, o[mfit, 3:6], rcond=None)
+    that = c[0] / np.linalg.norm(c[0])
+    a_new = np.clip(policy_forward(Wd, o)[-1][:, :7], -1, 1) if Wd is not None else a_rec
+    k = PL['B'] / (1 - PL['A'])
+    contr_rec, contr_new, loads, cmd_rec, cmd_new, rr = [], [], [], [], [], []
+    for t in range(delay + 1, 498):
+        if lo < o[t, 13] < hi and o[t, 6] < 0.1 and t < 280:
+            load = a_rec[t - delay] - (v[t + 1] - PL['A'] * v[t]) / PL['B']
+            r = that @ geo_jac(o[t, 14:21])
+            contr_rec.append(r * v[t]); contr_new.append(r * k * (a_new[t - delay] - load)); loads.append(load); cmd_rec.append(a_rec[t - delay]); cmd_new.append(a_new[t - delay]); rr.append(r)
+    m = lambda x: np.mean(x, 0)
+    return m(contr_rec), m(contr_new), m(loads), m(cmd_rec), m(cmd_new), m(rr), that
+
+============================== turn_regression
+def turn_regression(eps, win=8, cols=(0, 1, 2, 3, 4, 5, 6), lo=0.85, hi=1.08):
+    X, Y = [], []
+    for e in eps:
+        o = tg['obs'][e]; a = tg['actions'][e]
+        for t in range(10, 500 - win, 2):
+            if lo < o[t, 13] < hi and o[t, 6] < 0.1 and t < 280:
+                X.append(a[t - 2:t - 2 + win].mean(0)[list(cols)]); Y.append((o[t + win, 13] - o[t, 13]) / win)
+    X, Y = np.array(X), np.array(Y); Xc = np.c_[X, np.ones(len(X))]
+    c, *_ = np.linalg.lstsq(Xc, Y, rcond=None); r2 = 1 - ((Xc @ c - Y) ** 2).sum() / ((Y - Y.mean()) ** 2).sum()
+    return c, r2, len(Y), X.mean(0), Y.mean()
+
+============================== stall_regression
+def stall_regression(win=8, cols=(0, 1, 4, 5, 6)):
+    X, Y, Yh = [], [], []
+    for e in fail_tg:
+        o = tg['obs'][e]; a = tg['actions'][e]
+        am = a[280:500].mean(0)
+        for t in range(284, 500 - win, 2):
+            abar = a[t - 2:t - 2 + win].mean(0) - am          # commands that act during [t, t+win)
+            X.append(abar[list(cols)]); Y.append(o[t + win, 13] - o[t, 13]); Yh.append(o[t + win, 6] - o[t, 6])
+    X, Y, Yh = np.array(X), np.array(Y), np.array(Yh)
+    Xc = np.c_[X, np.ones(len(X))]
+    c, *_ = np.linalg.lstsq(Xc, Y, rcond=None); r2 = 1 - ((Xc @ c - Y) ** 2).sum() / ((Y - Y.mean()) ** 2).sum()
+    ch, *_ = np.linalg.lstsq(Xc, Yh, rcond=None); r2h = 1 - ((Xc @ ch - Yh) ** 2).sum() / ((Yh - Yh.mean()) ** 2).sum()
+    return c, r2, ch, r2h, X.std(0), Y.std()
+
+
+```

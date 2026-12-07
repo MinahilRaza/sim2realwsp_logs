@@ -1,0 +1,9 @@
+OUTPUT of code run 26 of at most 150:
+```
+Fix C (gain x0.5): target residual vs ideal mean|dA| 0.1180684791711585 | nominal change on train obs 0.09475031758554738  (task steps 0.09482895521568246 )
+Fix A2: target residual 0.002266348246277139 | change on train obs (expected, = acting on carton shifted by -b) 0.06041315025079338
+Fix B const: target residual 0.0216933014377785
+max |normalised input| fields 0-2: [4.2209 6.9719 2.9154]  7-9: [1.7066 1.9744 1.9641]  52-55: [5.0102 3.2212 5.0319 2.42  ]  clip 10.0
+saved == W_A2: True True
+
+```

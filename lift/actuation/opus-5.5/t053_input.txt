@@ -1,0 +1,10 @@
+OUTPUT of code run 52 of at most 150:
+```
+<prelude>:33: ComplexWarning: Casting complex values to real discards the imaginary part
+g=1.0: a7 vel/acc fluct power (low<3Hz, high) | train-plant (np.float64(1.7939), np.float64(42.0759)) | target-plant (np.float64(6.2139), np.float64(2.3876))
+g=0.8: a7 vel/acc fluct power (low<3Hz, high) | train-plant (np.float64(1.2055), np.float64(11.4762)) | target-plant (np.float64(2.0588), np.float64(1.4685))
+g=0.7: a7 vel/acc fluct power (low<3Hz, high) | train-plant (np.float64(0.9562), np.float64(7.322)) | target-plant (np.float64(1.2796), np.float64(1.1073))
+g=0.6: a7 vel/acc fluct power (low<3Hz, high) | train-plant (np.float64(0.7333), np.float64(4.7198)) | target-plant (np.float64(0.7937), np.float64(0.8033))
+1402
+
+```

@@ -1,0 +1,17 @@
+OUTPUT of code run 24 of at most 150:
+```
+target c=1 participation (vel comps by joint): [0.078 0.02  0.104 0.176 0.4   0.092 0.13 ]
+target c=2 participation: [0.111 0.019 0.099 0.185 0.359 0.091 0.136]
+target c=2 a=.5 participation: [0.046 0.026 0.186 0.151 0.32  0.058 0.214]
+reach target c=1: [0.068 0.041 0.049 0.234 0.36  0.087 0.162]
+Kq diag med [ -7.57   0.    -8.33 -14.46 -19.85  -5.   -48.55]
+Kv diag med [-3.44  0.   -0.28 -2.48 -8.33 -3.79 -5.38]  Ka*K diag [-2.65  0.    0.   -0.42  0.76  1.37 -0.41]
+0 train 0.959 target c1 0.965 c2 0.944
+1 train 1.0 target c1 1.0 c2 1.0
+2 train 0.929 target c1 0.94 c2 0.817
+3 train 0.909 target c1 0.915 c2 0.846
+4 train 0.93 target c1 0.934 c2 1.041
+5 train 0.974 target c1 0.979 c2 0.967
+6 train 0.756 target c1 0.78 c2 0.986
+
+```

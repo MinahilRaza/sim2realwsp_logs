@@ -1,0 +1,9 @@
+OUTPUT of code run 46 of at most 150:
+```
+columns with change > 1e-7: [35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
+changed non-vel/acc columns: []
+b0 change stats: mean 0.0005 std 0.0419
+train mean|dpre| per unit (avg over units): 0.0288  rms dpre: 0.4309
+target mean|dpre| per unit (avg over units): 0.0405  rms dpre: 0.2633
+
+```

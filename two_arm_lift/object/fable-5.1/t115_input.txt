@@ -1,0 +1,11 @@
+OUTPUT of code run 114 of at most 150:
+```
+gates identical to cand4: True True
+train: gate-off mean|da| cand4 0.0339 cand5 0.0339; identical off-actions: False
+   gate-on (>0.9) arm0 n=1643: mean a[1] -1.00 a[3] -0.89 (orig 0.70,-0.16); arm1 n=904: a[9] -1.00 a[11] -0.94 (orig 0.80,-0.61)
+target: gate-off mean|da| cand4 0.0358 cand5 0.0358; identical off-actions: False
+   gate-on (>0.9) arm0 n=2870: mean a[1] -1.00 a[3] -0.84 (orig 0.75,-0.35); arm1 n=2288: a[9] -1.00 a[11] -0.63 (orig 0.97,0.21)
+stall onsets: policy own [in,al,up] med [-18.2  10.  -18.9]  cand5 med [-6.4 10.9 14.1]  cand5 up min -4.3  n(in<0) 14 / 21
+saved == W5: True
+
+```

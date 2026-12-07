@@ -1,0 +1,9 @@
+OUTPUT of code run 20 of at most 150:
+```
+compensated   : arm sign agreement 0.962; gripper mean|diff| 0.092; gripper sign flips (|orig|>0.3) 0.012
+                 median new/orig arm action (unsaturated orig): nan
+uncompensated : arm sign agreement 0.803; gripper mean|diff| 0.470; gripper sign flips (|orig|>0.3) 0.223
+                 median new/orig arm action (unsaturated orig): nan
+exact-dilation reproduction: max |gripper diff| 0.17878  max |arm_new - clip(s*pre)| 0.86829
+
+```

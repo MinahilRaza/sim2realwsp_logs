@@ -1,0 +1,24 @@
+OUTPUT of code run 10 of at most 150:
+```
+policy damping c0=0: train zeta=1 -> disp 0.0081 vdecay 0.454 | target zeta=0.5 -> disp 0.0150 vdecay 0.653
+     target with added c=1: disp 0.0116 vdecay 0.550
+     target with added c=1.5: disp 0.0104 vdecay 0.498
+     target with added c=2: disp 0.0094 vdecay 0.447
+     target with added c=2.5: disp 0.0086 vdecay 0.395
+     target with added c=3: disp 0.0079 vdecay 0.344
+policy damping c0=2: train zeta=1 -> disp 0.0061 vdecay 0.278 | target zeta=0.5 -> disp 0.0094 vdecay 0.447
+     target with added c=1: disp 0.0079 vdecay 0.344
+     target with added c=1.5: disp 0.0074 vdecay 0.292
+     target with added c=2: disp 0.0069 vdecay 0.241
+     target with added c=2.5: disp 0.0064 vdecay 0.189
+     target with added c=3: disp 0.0060 vdecay 0.138
+policy damping c0=4: train zeta=1 -> disp 0.0049 vdecay 0.103 | target zeta=0.5 -> disp 0.0069 vdecay 0.241
+     target with added c=1: disp 0.0060 vdecay 0.138
+     target with added c=1.5: disp 0.0057 vdecay 0.086
+     target with added c=2: disp 0.0054 vdecay 0.034
+     target with added c=2.5: disp 0.0051 vdecay -0.017
+     target with added c=3: disp 0.0049 vdecay -0.069
+B train [0.0025 0.0878]  B target [0.0028 0.1031]
+zeta0.7:  (np.float64(0.011211054127945978), np.float64(0.5648235365355809)) (np.float64(0.007765069518492686), np.float64(0.37170081021312584))
+
+```

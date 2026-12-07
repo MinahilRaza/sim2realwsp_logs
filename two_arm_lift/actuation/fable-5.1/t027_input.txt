@@ -1,0 +1,9 @@
+OUTPUT of code run 26 of at most 150:
+```
+c=2.0: realized damping per rad/s: all fast 1.09, braking 1.20 (n=465), accelerating 1.08 (n=2842); max |term| at 0.5 rad/s 0.75; model vdecay target j1/j3 +0.40/-0.01, train +0.25/-0.11
+c=2.5: realized damping per rad/s: all fast 1.40, braking 1.46 (n=465), accelerating 1.39 (n=2842); max |term| at 0.5 rad/s 0.94; model vdecay target j1/j3 +0.35/-0.06, train +0.20/-0.15
+c=3.0: realized damping per rad/s: all fast 1.71, braking 1.70 (n=465), accelerating 1.72 (n=2842); max |term| at 0.5 rad/s 1.12; model vdecay target j1/j3 +0.30/-0.11, train +0.16/-0.19
+c=3.5: realized damping per rad/s: all fast 2.04, braking 1.91 (n=465), accelerating 2.05 (n=2842); max |term| at 0.5 rad/s 1.31; model vdecay target j1/j3 +0.25/-0.16, train +0.12/-0.23
+c=4.0: realized damping per rad/s: all fast 2.36, braking 2.10 (n=465), accelerating 2.40 (n=2842); max |term| at 0.5 rad/s 1.50; model vdecay target j1/j3 +0.20/-0.21, train +0.08/-0.28
+
+```

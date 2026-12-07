@@ -1,0 +1,10 @@
+OUTPUT of code run 23 of at most 150:
+```
+orig   pre_reach                 n= 2526 |mean dev| r0 0.0289 r1 0.0339  RMS r0 0.0562 r1 0.0817
+orig   reach/grasping(no lift)   n= 6470 |mean dev| r0 0.0393 r1 0.0411  RMS r0 0.0681 r1 0.0952
+orig   lifted                    n=41004 |mean dev| r0 0.0375 r1 0.0327  RMS r0 0.0584 r1 0.0691
+fixA   pre_reach                 n= 2526 |mean dev| r0 0.0003 r1 0.0003  RMS r0 0.0242 r1 0.0390
+fixA   reach/grasping(no lift)   n= 6470 |mean dev| r0 0.0002 r1 0.0005  RMS r0 0.0356 r1 0.0472
+fixA   lifted                    n=41004 |mean dev| r0 0.0005 r1 0.0004  RMS r0 0.0302 r1 0.0352
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of code run 15 of at most 150:
+```
+approach 5856 noise action std [0.017 0.02  0.006 0.039 0.01  0.011 0.022 0.047] 
+      bias |Δa| mean [0.043 0.013 0.012 0.126 0.026 0.021 0.07  0.153]
+turn 8145 noise action std [0.023 0.018 0.013 0.042 0.016 0.013 0.027 0.053] 
+      bias |Δa| mean [0.048 0.013 0.027 0.115 0.046 0.025 0.083 0.179]
+pull 35999 noise action std [0.009 0.018 0.006 0.026 0.011 0.012 0.02  0.029] 
+      bias |Δa| mean [0.015 0.022 0.01  0.072 0.032 0.042 0.061 0.099]
+per-step eef noise (mm, rms): [0.115 0.097 0.137]  -> over 30 uncorrelated steps rms: [0.63 0.53 0.75]
+
+```

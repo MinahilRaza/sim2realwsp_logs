@@ -1,0 +1,8 @@
+OUTPUT of code run 64 of at most 150:
+```
+stall: gate on 0.82 ; gate-on states net intended out 21.9, up 7.1 (10/50/90: [-9.2  8.7 17.4]), frac up>0 0.87
+train: gate on frac approach 0.026 grasping 0.014 holding 0.000 all 0.058 ; mean|da| gate-off: approach 0.0316 grasp 0.0347 hold 0.0237
+train episodes: mean gate-on steps (successful eps) 6.8, (failed eps) 155.1
+train eps with >20 gate-on steps: [(1, 25, True), (5, 41, True), (11, 31, False), (14, 473, False), (20, 54, False), (28, 251, True), (33, 371, False), (42, 149, False), (47, 29, True), (64, 23, True), (68, 62, False), (87, 184, False), (89, 52, False), (95, 437, False), (97, 405, False), (98, 81, False)]
+
+```

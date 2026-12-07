@@ -1,0 +1,16 @@
+OUTPUT of code run 29 of at most 150:
+```
+robot1 rows: 99th pct |da| per action [0.211 0.149 0.32  0.188 0.17  0.238 0.287 0.133]  max [0.34 0.29 0.51 0.34 0.34 0.4  0.57 0.24]
+gripper0: 99th pct 0.14  max 0.29
+robot0 joints: 99th pct [0.55 0.48 0.53 0.35 0.49 0.47 0.51]
+W0: 833 entries changed of 30464
+b0: 7 entries changed of 256
+W1: 3535 entries changed of 65536
+b1: 256 entries changed of 256
+W2: 112 entries changed of 4096
+b2: 16 entries changed of 16
+freed layer0 units: [np.int64(7), np.int64(20), np.int64(230), np.int64(17), np.int64(221), np.int64(223), np.int64(88)]  freed layer1 units: [np.int64(150), np.int64(107), np.int64(155), np.int64(71), np.int64(76), np.int64(70), np.int64(166)]  alpha 1.5  c [3. 3. 3. 3. 3. 3. 3.]
+W0 new rows (nonzero cols): [(7, 40, 0.0807, -0.0015), (20, 41, 0.0756, 0.0146), (230, 42, 0.0683, 0.0029), (17, 43, 0.0505, 0.01), (221, 44, 0.0668, 0.0049), (223, 45, 0.0727, 0.0153), (88, 46, 0.0769, 0.0201)]
+W2 new cols: [(150, 0, -2.0), (107, 1, -2.0), (155, 2, -2.0), (71, 3, -2.0), (76, 4, -2.0), (70, 5, -2.0), (166, 6, -2.0)]
+
+```

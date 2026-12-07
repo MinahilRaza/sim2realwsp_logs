@@ -1,0 +1,19 @@
+OUTPUT of code run 104 of at most 150:
+```
+TRAIN: episodes with such states: 9; total steps 133
+   ep  10 success=1 runs (start,len): [(90, 6)]
+   ep  16 success=1 runs (start,len): [(92, 33)]
+   ep  18 success=1 runs (start,len): [(88, 28)]
+   ep  37 success=0 runs (start,len): [(94, 11), (133, 14)]
+   ep  67 success=1 runs (start,len): [(84, 13)]
+   ep  82 success=1 runs (start,len): [(86, 5)]
+   ep  84 success=0 runs (start,len): [(99, 8)]
+   ep  86 success=0 runs (start,len): [(312, 4), (413, 4)]
+   ep  88 success=1 runs (start,len): [(92, 7)]
+TARGET: episodes with such states: 3; total steps 629
+   ep   8 success=1 runs (start,len): [(120, 1)]
+   ep  16 success=0 runs (start,len): [(93, 370)]
+   ep  18 success=1 runs (start,len): [(87, 257), (349, 1)]
+train: max tilt in 10 steps before first lift: quantiles [ 3.437  9.206 14.41  29.472]
+
+```

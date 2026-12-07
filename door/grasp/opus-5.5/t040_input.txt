@@ -1,0 +1,13 @@
+OUTPUT of code run 39 of at most 150:
+```
+k0 61 infl 0.361 (median 0.762 )  k1 164 infl 0.01 (median 0.053 )
+reflex arm action [-0.29 -1.    0.24 -1.   -0.12 -0.26 -0.26]  check local cmd mm [  0.3 -16.7  -6.8]
+orig jam push: ep7[-22,+36,-14] ep5[-16,+38,-13] ep16[-16,+33,-10] ep9[-27,-2,+1]
+A1   jam push: ep7[-27,-26,+19] ep5[-22,+21,-1] ep16[-24,+10,+2] ep9[-29,-38,+22]
+B    jam push: ep7[-25,+25,-22] ep5[-15,+49,-29] ep16[-16,+26,-18] ep9[-31,-12,-7]
+  A1 train: |da_arm| by phase [np.float64(0.0097), np.float64(0.0697), np.float64(0.0727), np.float64(0.0915)]  a7 sign agree [np.float64(0.98), np.float64(0.83), np.float64(0.732), np.float64(0.996)]
+  A1 target: |da_arm| by phase [np.float64(0.0996), np.float64(0.0652), np.float64(0.1465), np.float64(0.2081)]  a7 sign agree [np.float64(0.894), np.float64(0.847), np.float64(0.746), np.float64(0.997)]
+  B  train: |da_arm| by phase [np.float64(0.0127), np.float64(0.0053), np.float64(0.0063), np.float64(0.0021)]  a7 sign agree [np.float64(0.98), np.float64(0.998), np.float64(0.983), np.float64(1.0)]
+  B  target: |da_arm| by phase [np.float64(0.1361), np.float64(0.0086), np.float64(0.0053), np.float64(0.0035)]  a7 sign agree [np.float64(0.887), np.float64(0.997), np.float64(0.993), np.float64(1.0)]
+
+```

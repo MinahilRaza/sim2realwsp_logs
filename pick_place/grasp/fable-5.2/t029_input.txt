@@ -1,0 +1,20 @@
+OUTPUT of code run 28 of at most 150:
+```
+window sizes: {'K0': 3440, 'K1': 908, 'K2': 1860, 'K3': 1147, 'K4': 3276}
+N_c (closing lead needed) median 16.0  N_r (unwinding lead) median 19.0
+close-start relative to lift onset: median -16.0  open-start relative to original open cmd: median -14.0
+original a7 mean per window: {'K0': -0.7, 'K1': 0.01, 'K2': 4.83, 'K3': 1.62, 'K4': -0.35}  share positive: {'K0': 0.07, 'K1': 0.41, 'K2': 1.0, 'K3': 0.98, 'K4': 0.38}
+
+close-vote units (57): [8, 11, 15, 20, 34, 35, 39, 45, 51, 55, 62, 65, 67, 71, 78, 89, 93, 109, 110, 112, 114, 117, 131, 141, 144, 150, 155, 156, 161, 162, 171, 176, 179, 183, 186, 187, 199, 208, 215, 216, 221, 222, 223, 227, 231, 232, 234, 238, 239, 240, 247, 248, 249, 250, 253, 254, 255]
+release-vote units (23): [2, 17, 21, 44, 48, 50, 54, 74, 76, 79, 96, 120, 124, 128, 162, 175, 180, 189, 213, 219, 225, 230, 252]
+
+vote means per window          K0     K1     K2     K3     K4
+ close vote  :  -0.73  +0.10  +0.50  +0.11  -0.04   std within: 0.28 0.32 0.21 0.14 0.22
+ release vote:  -0.57  -0.62  -0.29  +0.75  +0.33   std within: 0.29 0.32 0.39 0.37 0.31
+ old 3-unit approach feature:  -0.87  +0.02  +0.50  -0.62  -0.42   std: 0.29 0.69 0.53 0.48 0.48
+ old 8-unit release feature :  -0.85  -0.83  -0.63  +0.66  +0.24   std: 0.22 0.25 0.43 0.46 0.37
+
+per-step separation (AUC): close vote K1 vs K0: 0.965  | old 3-unit: 0.886  | original a7: 0.752
+                           release vote K3 vs K2: 0.951  | old 8-unit: 0.951  | original a7 (negated): 0.966
+
+```

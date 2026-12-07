@@ -1,0 +1,20 @@
+OUTPUT of code run 60 of at most 150:
+```
+def hand_shift_obs(obs, dzw, mode):
+    o = obs.copy()
+    if mode in ('eef','full'):
+        o[:,O['eef_pos'].start+2] += dzw
+    if mode in ('joint','full'):
+        q = o[:,O['joint_pos']]
+        J = jac6(q)
+        tw = np.zeros((len(q),6)); tw[:,2]=dzw
+        dq = np.einsum('nij,nj->ni', np.linalg.pinv(J), tw)
+        qn = q+dq
+        o[:,O['joint_pos']]=qn; o[:,O['joint_pos_cos']]=np.cos(qn); o[:,O['joint_pos_sin']]=np.sin(qn)
+    if mode=='full':
+        R = Rr.from_quat(o[:,O['eef_quat']]).as_matrix()
+        o[:,O['milk_to_eef_pos']] -= np.einsum('nji,j->ni', R, np.array([0,0,dzw]))
+    return o
+
+
+```

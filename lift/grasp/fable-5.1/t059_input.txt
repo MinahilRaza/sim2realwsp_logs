@@ -1,0 +1,14 @@
+OUTPUT of code run 58 of at most 150:
+```
+g2c_z norm mean -0.0225 std 0.0494
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-42>", line 6, in <module>
+    print("%-18s | t_close (88.2) | eef-cube z at close (%.4f) | implied hold rise mm | hold a7>0 (0.75) | approach mean|da| a7flip | lat|dcmd|@close | recovery mean|da| a7flip | descent dz cmd@tclose-1 (-1.750)"%base_close)
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~
+TypeError: not enough arguments for format string
+
+```

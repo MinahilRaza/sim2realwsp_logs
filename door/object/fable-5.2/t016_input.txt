@@ -1,0 +1,48 @@
+OUTPUT of code run 15 of at most 150:
+```
+NAMES True
+SHAPES True
+OBS_FIELDS True
+NORM True
+load True
+load_original True
+save_edit True
+drop_edit True
+edited True
+current_weights True
+normalize True
+policy_forward True
+policy_act True
+{'W0': (256, 64), 'b0': (256,), 'W1': (256, 256), 'b1': (256,), 'W2': (8, 256), 'b2': (8,)}
+NORM keys ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+clip_obs 10.0 eps 1e-08
+
+idx name mean sigma | train obs min max (normalised)
+ 0 door_pos[0]            mu  -0.1993 sig   0.0065 | xnorm min   -3.83 max    2.73
+ 1 door_pos[1]            mu  -0.3258 sig   0.0302 | xnorm min   -1.02 max    3.51
+ 2 door_pos[2]            mu   1.1000 sig   0.0001 | xnorm min   -0.00 max   -0.00
+ 3 handle_pos[0]          mu  -0.1131 sig   0.0357 | xnorm min   -1.25 max    3.02
+ 4 handle_pos[1]          mu  -0.2282 sig   0.0431 | xnorm min   -0.70 max    3.31
+ 5 handle_pos[2]          mu   1.0273 sig   0.0495 | xnorm min   -1.56 max    2.09
+ 6 hinge_qpos             mu   0.0571 sig   0.1144 | xnorm min   -0.52 max    3.01
+ 7 door_to_eef_pos[0]     mu  -0.0790 sig   0.0333 | xnorm min   -2.30 max    1.93
+ 8 door_to_eef_pos[1]     mu  -0.1289 sig   0.0537 | xnorm min   -4.77 max    0.84
+ 9 door_to_eef_pos[2]     mu   0.0779 sig   0.0549 | xnorm min   -1.88 max    1.87
+10 handle_to_eef_pos[0]   mu   0.0072 sig   0.0177 | xnorm min   -4.03 max    1.73
+11 handle_to_eef_pos[1]   mu  -0.0313 sig   0.0538 | xnorm min   -4.79 max    0.64
+12 handle_to_eef_pos[2]   mu   0.0053 sig   0.0183 | xnorm min   -1.32 max    4.27
+13 handle_qpos            mu   0.4948 sig   0.5699 | xnorm min   -1.68 max    1.90
+14 joint_pos[0]           mu   0.1314 sig   0.1946 | xnorm min   -2.10 max    3.14
+15 joint_pos[1]           mu   0.3068 sig   0.3164 | xnorm min   -1.40 max    2.05
+16 joint_pos[2]           mu  -0.4862 sig   0.1521 | xnorm min   -1.75 max    3.60
+17 joint_pos[3]           mu  -2.5925 sig   0.0807 | xnorm min   -2.65 max    2.90
+18 joint_pos[4]           mu   0.0877 sig   0.0525 | xnorm min   -2.70 max    1.98
+19 joint_pos[5]           mu   3.1491 sig   0.3227 | xnorm min   -1.57 max    1.76
+20 joint_pos[6]           mu   0.7726 sig   0.0207 | xnorm min   -1.81 max    2.74
+49 eef_pos[0]             mu  -0.1203 sig   0.0337 | xnorm min   -2.12 max    2.79
+50 eef_pos[1]             mu  -0.1969 sig   0.0619 | xnorm min   -0.88 max    3.75
+51 eef_pos[2]             mu   1.0221 sig   0.0549 | xnorm min   -1.87 max    1.88
+max |policy_act - recorded| train: 2.9799367085026063e-08
+max |policy_act - recorded| target: 2.9798720713181126e-08
+
+```

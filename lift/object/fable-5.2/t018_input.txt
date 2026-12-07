@@ -1,0 +1,32 @@
+OUTPUT of code run 17 of at most 150:
+```
+Hover height vs finger opening reading (train hold states, original policy, load = train):
+  opening 0.020 -> predicted d eef (x,y,z) mm [-17.2   4.9   7.4]
+  opening 0.030 -> predicted d eef (x,y,z) mm [-9.7  2.8  4.2]
+  opening 0.042 -> predicted d eef (x,y,z) mm [-0.5  0.1  0.3]
+  opening 0.049 -> predicted d eef (x,y,z) mm [ 4.8 -1.6 -2. ]
+  opening 0.055 -> predicted d eef (x,y,z) mm [ 9.4 -3.  -4.1]
+  opening 0.062 -> predicted d eef (x,y,z) mm [14.7 -4.8 -6.6]
+  opening 0.070 -> predicted d eef (x,y,z) mm [20.5 -6.9 -9.4]
+  opening 0.080 -> predicted d eef (x,y,z) mm [ 27.2  -9.5 -12.9]
+
+mean half size train 0.0207 target 0.0243 ratio 0.8532
+sanity (max abs diff, unclipped inputs): 3.839357975987667e-08
+
+Edit: scale finger readings by size ratio 0.853
+  train  reach                   n= 9108 | mean|d arm| 0.089  max|mean d arm_j| 0.156 | mean d a7 -0.054  sign(a7) flips 0.008 | mean d lift cmd -0.0003
+  train  on-table after contact  n= 2776 | mean|d arm| 0.060  max|mean d arm_j| 0.092 | mean d a7 -0.029  sign(a7) flips 0.012 | mean d lift cmd -0.0051
+  train  carry                   n=37530 | mean|d arm| 0.066  max|mean d arm_j| 0.098 | mean d a7 -0.026  sign(a7) flips 0.011 | mean d lift cmd +0.0132
+  target reach                   n= 1737 | mean|d arm| 0.086  max|mean d arm_j| 0.152 | mean d a7 -0.052  sign(a7) flips 0.007 | mean d lift cmd -0.0015
+  target on-table after contact  n=  900 | mean|d arm| 0.079  max|mean d arm_j| 0.107 | mean d a7 -0.032  sign(a7) flips 0.016 | mean d lift cmd -0.0053
+  target carry                   n= 7136 | mean|d arm| 0.098  max|mean d arm_j| 0.140 | mean d a7 -0.034  sign(a7) flips 0.016 | mean d lift cmd +0.0220
+
+Edit: shift finger half-opening reading by -0.0036
+  train  reach                   n= 9108 | mean|d arm| 0.054  max|mean d arm_j| 0.094 | mean d a7 -0.032  sign(a7) flips 0.006 | mean d lift cmd +0.0001
+  train  on-table after contact  n= 2776 | mean|d arm| 0.066  max|mean d arm_j| 0.100 | mean d a7 -0.032  sign(a7) flips 0.013 | mean d lift cmd -0.0046
+  train  carry                   n=37530 | mean|d arm| 0.076  max|mean d arm_j| 0.112 | mean d a7 -0.029  sign(a7) flips 0.012 | mean d lift cmd +0.0139
+  target reach                   n= 1737 | mean|d arm| 0.052  max|mean d arm_j| 0.091 | mean d a7 -0.031  sign(a7) flips 0.006 | mean d lift cmd -0.0003
+  target on-table after contact  n=  900 | mean|d arm| 0.065  max|mean d arm_j| 0.086 | mean d a7 -0.028  sign(a7) flips 0.018 | mean d lift cmd -0.0029
+  target carry                   n= 7136 | mean|d arm| 0.085  max|mean d arm_j| 0.120 | mean d a7 -0.028  sign(a7) flips 0.013 | mean d lift cmd +0.0165
+
+```

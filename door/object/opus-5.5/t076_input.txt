@@ -1,0 +1,10 @@
+OUTPUT of code run 75 of at most 150:
+```
+orig        TG turn drive 0.30 cos 0.18 | TG pull drive 0.36 cos 0.23 | TRAIN |da| vs recorded: appr 0.036(base 0.036) enga 0.095(base 0.095) turn 0.111(base 0.111) pull 0.047(base 0.047) open 0.072(base 0.072)
+A248_0.4    TG turn drive 0.80 cos 0.50 | TG pull drive 1.10 cos 0.55 | TRAIN |da| vs recorded: appr 0.036(base 0.036) enga 0.092(base 0.095) turn 0.091(base 0.111) pull 0.138(base 0.047) open 0.071(base 0.072)
+A248_0.6    TG turn drive 0.93 cos 0.60 | TG pull drive 1.25 cos 0.57 | TRAIN |da| vs recorded: appr 0.036(base 0.036) enga 0.092(base 0.095) turn 0.108(base 0.111) pull 0.157(base 0.047) open 0.148(base 0.072)
+B248_k0.5   TG turn drive 0.79 cos 0.43 | TG pull drive 0.89 cos 0.67 | TRAIN |da| vs recorded: appr 0.036(base 0.036) enga 0.109(base 0.095) turn 0.134(base 0.111) pull 0.138(base 0.047) open 0.193(base 0.072)
+B248_k1.0   TG turn drive 1.22 cos 0.59 | TG pull drive 1.35 cos 0.80 | TRAIN |da| vs recorded: appr 0.036(base 0.036) enga 0.125(base 0.095) turn 0.177(base 0.111) pull 0.234(base 0.047) open 0.375(base 0.072)
+C_bias-0.4  TG turn drive 0.63 cos 0.40 | TG pull drive 0.77 cos 0.45 | TRAIN |da| vs recorded: appr 0.070(base 0.036) enga 0.100(base 0.095) turn 0.074(base 0.111) pull 0.076(base 0.047) open 0.067(base 0.072)
+
+```

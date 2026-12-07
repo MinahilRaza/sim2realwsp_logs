@@ -1,0 +1,23 @@
+OUTPUT of code run 98 of at most 150:
+```
+TARGET per episode: states with both grasped and not lifted
+  seed  2 succ 1 n= 50 first both t= 80 | grip height above handle mm r0  -5.3 r1 -16.1 | orig dz r0  -12.5 r1   +2.4 | B dz r0   -6.0 r1  +10.1 | best_2 dz r0   -1.2 r1  +11.0 
+  seed  6 succ 1 n=  1 first both t= 49 | grip height above handle mm r0 -13.0 r1 -15.9 | orig dz r0  -23.6 r1   -3.1 | B dz r0  -19.6 r1   +7.0 | best_2 dz r0  -19.2 r1   +7.2 
+  seed 11 succ 0 n=  9 first both t= 45 | grip height above handle mm r0 -12.0 r1  +1.9 | orig dz r0  +41.8 r1  +23.2 | B dz r0  +32.5 r1  +19.1 | best_2 dz r0  +32.5 r1  +19.1 
+  seed 13 succ 1 n=  3 first both t= 47 | grip height above handle mm r0 -16.8 r1 -12.7 | orig dz r0  +41.5 r1  +36.5 | B dz r0  +32.7 r1  +36.3 | best_2 dz r0  +32.7 r1  +36.3 
+  seed 17 succ 1 n= 10 first both t= 28 | grip height above handle mm r0 -16.4 r1 -19.6 | orig dz r0  +34.0 r1  +14.0 | B dz r0  +28.4 r1  +13.4 | best_2 dz r0  +28.4 r1  +13.4 
+  seed 19 succ 1 n=  7 first both t= 51 | grip height above handle mm r0  +4.8 r1 -12.0 | orig dz r0  +31.9 r1  +21.1 | B dz r0  +32.4 r1  +25.8 | best_2 dz r0  +32.4 r1  +25.8 
+  seed 21 succ 1 n=149 first both t= 80 | grip height above handle mm r0  -6.8 r1 -19.5 | orig dz r0  -12.1 r1   +2.4 | B dz r0   -3.5 r1  +11.5 | best_2 dz r0   -5.9 r1  +11.5 
+  seed 30 succ 1 n=  3 first both t=151 | grip height above handle mm r0 -18.4 r1  -5.0 | orig dz r0   +8.8 r1  -13.6 | B dz r0   +9.5 r1   +3.1 | best_2 dz r0   +8.7 r1   +4.3 
+  seed 36 succ 1 n= 10 first both t= 32 | grip height above handle mm r0  -9.6 r1 -12.7 | orig dz r0  +35.3 r1  +24.7 | B dz r0  +26.7 r1  +23.3 | best_2 dz r0  +26.7 r1  +23.3 
+TRAIN  first 5 steps after both grasped n=395: grip height above handle mm r0 -4.6 (p10 -16.8, p90 +5.1) r1 -11.9 | orig dz r0 +27.6 (share>0 0.91) r1 +14.4 (share>0 0.91) | B dz r0 +27.7 (share>0 0.91) r1 +14.4 (share>0 0.91) | best_2 dz r0 +27.1 (share>0 0.92) r1 +14.0 (share>0 0.90) 
+TARGET first 5 steps after both grasped n=37: grip height above handle mm r0 -9.7 (p10 -16.9, p90 +4.8) r1 -12.7 | orig dz r0 +27.7 (share>0 0.76) r1 +12.4 (share>0 0.73) | B dz r0 +21.2 (share>0 0.81) r1 +13.1 (share>0 0.97) | best_2 dz r0 +21.6 (share>0 0.73) r1 +13.1 (share>0 0.97) 
+  TRAIN  r0 height above handle [-40,-10) mm n=143: | orig dz r0  +27.6 r1  +14.8 | B dz r0  +27.7 r1  +14.8 | best_2 dz r0  +26.4 r1  +13.9 
+  TRAIN  r0 height above handle [-10,-2) mm n=130: | orig dz r0  +25.5 r1  +15.7 | B dz r0  +25.5 r1  +15.7 | best_2 dz r0  +24.4 r1  +15.2 
+  TRAIN  r0 height above handle [-2,+6) mm n=237: | orig dz r0  +21.2 r1  +14.0 | B dz r0  +21.2 r1  +14.0 | best_2 dz r0  +22.8 r1  +14.0 
+  TRAIN  r0 height above handle [+6,+40) mm n= 64: | orig dz r0  +19.4 r1  +13.5 | B dz r0  +19.5 r1  +13.5 | best_2 dz r0  +24.9 r1  +13.0 
+  TARGET r0 height above handle [-40,-10) mm n= 26: | orig dz r0  +33.8 r1  +14.0 | B dz r0  +27.9 r1  +13.4 | best_2 dz r0  +27.9 r1  +13.4 
+  TARGET r0 height above handle [-10,-2) mm n=209: | orig dz r0  -11.9 r1   +3.2 | B dz r0   -3.3 r1  +11.2 | best_2 dz r0   -4.3 r1  +11.4 
+  TARGET r0 height above handle [-2,+6) mm n=  7: | orig dz r0  +31.9 r1  +21.1 | B dz r0  +32.4 r1  +25.8 | best_2 dz r0  +32.4 r1  +25.8 
+
+```

@@ -1,0 +1,18 @@
+OUTPUT of code run 64 of at most 150:
+```
+TRAIN
+F1 -0.3                  n 87 release step shift median -1 p10 -3 | released earlier by >5 steps: 0.02 | orig release over compartment 0.45 -> new 0.60
+F1 -0.6                  n 87 release step shift median -2 p10 -5 | released earlier by >5 steps: 0.09 | orig release over compartment 0.45 -> new 0.61
+F1 -1.0                  n 87 release step shift median -3 p10 -8 | released earlier by >5 steps: 0.26 | orig release over compartment 0.45 -> new 0.60
+F1 -1.5                  n 87 release step shift median -6 p10 -11 | released earlier by >5 steps: 0.52 | orig release over compartment 0.45 -> new 0.45
+F2 0.036                 n 87 release step shift median -1 p10 -2 | released earlier by >5 steps: 0.02 | orig release over compartment 0.45 -> new 0.60
+F2 0.07                  n 87 release step shift median -1 p10 -3 | released earlier by >5 steps: 0.02 | orig release over compartment 0.45 -> new 0.61
+TARGET
+F1 -0.3                  n 12 release step shift median -0 p10 -4 | released earlier by >5 steps: 0.08 | orig release over compartment 0.42 -> new 0.50
+F1 -0.6                  n 12 release step shift median -2 p10 -4 | released earlier by >5 steps: 0.08 | orig release over compartment 0.42 -> new 0.67
+F1 -1.0                  n 12 release step shift median -4 p10 -6 | released earlier by >5 steps: 0.25 | orig release over compartment 0.42 -> new 0.83
+F1 -1.5                  n 12 release step shift median -6 p10 -9 | released earlier by >5 steps: 0.67 | orig release over compartment 0.42 -> new 0.83
+F2 0.036                 n 12 release step shift median -1 p10 -4 | released earlier by >5 steps: 0.00 | orig release over compartment 0.42 -> new 0.50
+F2 0.07                  n 12 release step shift median -2 p10 -4 | released earlier by >5 steps: 0.00 | orig release over compartment 0.42 -> new 0.58
+
+```

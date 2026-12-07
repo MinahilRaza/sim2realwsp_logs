@@ -1,0 +1,10 @@
+OUTPUT of code run 16 of at most 150:
+```
+t 0-80 response gain per joint: train [0.051 0.    0.051 0.05  0.051 0.05  0.044]  target [0.051 0.052 0.051 0.05  0.051 0.05  0.047]
+t 80-200 response gain per joint: train [0.051 0.05  0.048 0.05  0.049 0.05  0.048]  target [0.051 0.05  0.048 0.05  0.049 0.05  0.048]
+t 200-499 response gain per joint: train [0.051 0.051 0.05  0.05  0.049 0.048 0.047]  target [0.051 0.051 0.05  0.051 0.05  0.049 0.048]
+finger response slope (t 0-120): train -0.00124  target -0.0014
+joint vel rms t<10 train/target: 0.0851 0.0848
+hold eef z (t>300) train/target: 0.8638 0.8647
+
+```

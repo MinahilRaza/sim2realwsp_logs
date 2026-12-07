@@ -1,0 +1,14 @@
+OUTPUT of code run 98 of at most 150:
+```
+TRAIN: gap at first sustained close (cm) p10/50/90 [5.53 6.62 7.98]
+   reach-phase z7 (orig) p50 -0.73 p90 -0.05 p99 +0.64 frac>0 0.080
+   post-release z7 (current edit) with hand<10cm of carton: n 19 p50 -1.86 p99 +1.27 frac>-0.5 0.211
+TARGET: gap at first sustained close (cm) p10/50/90 [7.84 7.95 7.98]
+   reach-phase z7 (orig) p50 -0.82 p90 -0.36 p99 -0.09 frac>0 0.000
+   post-release z7 (current edit) with hand<10cm of carton: n 15 p50 -2.32 p99 -0.18 frac>-0.5 0.067
+TRAIN median gap t-20..t+7: [7.93 7.93 7.93 7.93 7.93 7.81 7.82 7.78 7.72 7.73 7.7  7.42 7.25 7.3
+ 7.22 7.1  7.09 6.93 6.72 6.54 6.62 6.64 6.36 5.85 5.51 5.29 4.79 4.69]
+TARGET median gap t-20..t+7: [7.93 7.93 7.94 7.94 7.94 7.94 7.95 7.95 7.95 7.95 7.96 7.96 7.96 7.96
+ 7.96 7.96 7.96 7.95 7.95 7.95 7.95 7.94 7.86 7.72 7.53 7.32 7.1  6.87]
+
+```

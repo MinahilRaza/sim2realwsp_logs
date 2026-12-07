@@ -1,0 +1,22 @@
+OUTPUT of code run 105 of at most 150:
+```
+rule-based strengths: r0 3.03 (mean of train 3.26 / target 2.81 medians), r1 1.97 (mean of train 2.26 / target 1.67 medians)
+--- robot0 strength varied, robot1 fixed at 1.97 (n=400 fresh starts per environment)
+   gamma0 2.20: TARGET r0 0.593 r1 0.713 both 0.410 not-down 0.000 | TRAIN r0 0.787 r1 0.823 both 0.642 not-down 0.000
+   gamma0 2.58: TARGET r0 0.743 r1 0.703 both 0.490 not-down 0.000 | TRAIN r0 0.810 r1 0.868 both 0.693 not-down 0.000
+   gamma0 2.81: TARGET r0 0.800 r1 0.730 both 0.557 not-down 0.000 | TRAIN r0 0.787 r1 0.887 both 0.690 not-down 0.000
+   gamma0 3.03: TARGET r0 0.845 r1 0.755 both 0.625 not-down 0.003 | TRAIN r0 0.790 r1 0.910 both 0.705 not-down 0.000
+   gamma0 3.26: TARGET r0 0.815 r1 0.748 both 0.600 not-down 0.013 | TRAIN r0 0.752 r1 0.922 both 0.682 not-down 0.003
+   gamma0 3.50: TARGET r0 0.645 r1 0.750 both 0.460 not-down 0.075 | TRAIN r0 0.618 r1 0.940 both 0.568 not-down 0.020
+   gamma0 3.90: TARGET r0 0.412 r1 0.718 both 0.212 not-down 0.275 | TRAIN r0 0.417 r1 0.912 both 0.385 not-down 0.105
+--- robot1 strength varied, robot0 fixed at 3.03
+   gamma1 1.00: TARGET r0 0.812 r1 0.657 both 0.520 not-down 0.000 | TRAIN r0 0.728 r1 0.910 both 0.647 not-down 0.000
+   gamma1 1.41: TARGET r0 0.843 r1 0.708 both 0.578 not-down 0.000 | TRAIN r0 0.748 r1 0.912 both 0.667 not-down 0.000
+   gamma1 1.67: TARGET r0 0.838 r1 0.708 both 0.570 not-down 0.000 | TRAIN r0 0.767 r1 0.915 both 0.690 not-down 0.000
+   gamma1 1.97: TARGET r0 0.845 r1 0.745 both 0.615 not-down 0.000 | TRAIN r0 0.780 r1 0.917 both 0.705 not-down 0.000
+   gamma1 2.26: TARGET r0 0.835 r1 0.750 both 0.608 not-down 0.000 | TRAIN r0 0.787 r1 0.917 both 0.710 not-down 0.000
+   gamma1 2.60: TARGET r0 0.843 r1 0.723 both 0.588 not-down 0.000 | TRAIN r0 0.795 r1 0.868 both 0.675 not-down 0.000
+   gamma1 3.00: TARGET r0 0.825 r1 0.790 both 0.630 not-down 0.000 | TRAIN r0 0.777 r1 0.708 both 0.552 not-down 0.000
+   original     : TARGET r0 0.228 r1 0.415 both 0.107 | TRAIN r0 0.750 r1 0.895 both 0.693
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of code run 96 of at most 150:
+```
+NORM keys ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+base_off [-0.50001635 -0.10001504  0.9119273 ] tool_off [ 1.69573263e-05 -3.62041093e-05  2.03439972e-01] | FK pos err max (mm) 0.43115196221481245
+joint model dq coef (a,qd): [[0.00258, 0.03426], [0.00263, 0.03399], [0.00255, 0.03375]] | finger model [ 0.71735  0.01142 -0.00529  0.00589]
+m0[229] 0.7368 m0[75] -0.4273 m1[190] 0.4846
+saved C3 vs rebuilt cand_C: max abs diff per tensor {'W0': 0.0, 'b0': 0.0, 'W1': 0.0, 'b1': 3.7142820815960764e-05, 'W2': 0.0, 'b2': 0.00018025941184360295}
+target carton rest z 0.8624474406242371
+time for 100 episodes x 20 steps: 0.0 s
+
+```

@@ -1,0 +1,26 @@
+OUTPUT of code run 14 of at most 150:
+```
+kinematic model: held-out abs error mm: mean [0.0314 0.0494 0.0321] max [0.2059 0.2413 0.3071]
+Jacobian d(eef xyz)/dq at a hold configuration (m/rad):
+ [[ 0.0151 -0.3711  0.0051  0.5474  0.0034  0.187  -0.0005]
+ [ 0.5424 -0.003   0.6502 -0.0038 -0.0794  0.0206  0.0059]
+ [-0.0046 -0.5444 -0.0221  0.2696 -0.0006  0.1178  0.0049]]
+check policy_forward reproduces recorded actions (target): max abs diff 2.98018755229279e-08
+
+train held: mean action at recorded states      a1 -0.0347 a3 -0.0035 a5 +0.0105 a7 +0.559
+  gripper+cube shifted -10.0 mm: a1 -0.2669 a3 +0.0236 a5 -0.0308 a7 +0.529 | change a1 -0.2322 a3 +0.0272 a5 -0.0413
+  gripper+cube shifted  -5.0 mm: a1 -0.1510 a3 +0.0110 a5 -0.0100 a7 +0.544 | change a1 -0.1163 a3 +0.0146 a5 -0.0206
+  gripper+cube shifted  -2.0 mm: a1 -0.0812 a3 +0.0025 a5 +0.0023 a7 +0.554 | change a1 -0.0464 a3 +0.0061 a5 -0.0082
+  gripper+cube shifted  +2.0 mm: a1 +0.0115 a3 -0.0099 a5 +0.0186 a7 +0.565 | change a1 +0.0462 a3 -0.0063 a5 +0.0081
+  gripper+cube shifted  +5.0 mm: a1 +0.0803 a3 -0.0199 a5 +0.0306 a7 +0.573 | change a1 +0.1150 a3 -0.0164 a5 +0.0201
+  gripper+cube shifted +10.0 mm: a1 +0.1927 a3 -0.0378 a5 +0.0500 a7 +0.586 | change a1 +0.2274 a3 -0.0343 a5 +0.0394
+
+target held: mean action at recorded states      a1 -0.0723 a3 +0.0226 a5 +0.0435 a7 +0.542
+  gripper+cube shifted -10.0 mm: a1 -0.2969 a3 +0.0458 a5 +0.0041 a7 +0.514 | change a1 -0.2245 a3 +0.0232 a5 -0.0394
+  gripper+cube shifted  -5.0 mm: a1 -0.1857 a3 +0.0353 a5 +0.0240 a7 +0.528 | change a1 -0.1134 a3 +0.0127 a5 -0.0195
+  gripper+cube shifted  -2.0 mm: a1 -0.1177 a3 +0.0279 a5 +0.0358 a7 +0.537 | change a1 -0.0454 a3 +0.0054 a5 -0.0077
+  gripper+cube shifted  +2.0 mm: a1 -0.0270 a3 +0.0168 a5 +0.0511 a7 +0.547 | change a1 +0.0454 a3 -0.0058 a5 +0.0076
+  gripper+cube shifted  +5.0 mm: a1 +0.0408 a3 +0.0074 a5 +0.0624 a7 +0.555 | change a1 +0.1131 a3 -0.0152 a5 +0.0189
+  gripper+cube shifted +10.0 mm: a1 +0.1524 a3 -0.0099 a5 +0.0805 a7 +0.567 | change a1 +0.2247 a3 -0.0325 a5 +0.0370
+
+```

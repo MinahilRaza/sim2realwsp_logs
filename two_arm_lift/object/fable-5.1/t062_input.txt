@@ -1,0 +1,10 @@
+OUTPUT of code run 61 of at most 150:
+```
+Jz0 mean [ 0.    -0.464  0.01   0.286 -0.002  0.123  0.   ] std [0.    0.019 0.006 0.018 0.002 0.009 0.   ]
+Jz1 mean [ 0.    -0.439  0.009  0.269  0.     0.092  0.   ] std [0.    0.026 0.016 0.028 0.001 0.009 0.   ]
+zdot estimate vs actual (m/s): arm0 corr 0.981, rms err 0.0092 (rms actual 0.0463); arm1 corr 0.978, rms err 0.0090 (rms 0.0431)
+corr with next-step dz 0.981, with previous-step dz 0.984
+train pre-grasp states with up>-3.5cm: zdot est pct 10/25/50/75/90 (mm/step): [-3.69 -3.03 -1.56 -0.02  1.18] n 5325
+stall states zdot est pct 10/50/90 (mm/step): [-0.11  0.    0.21]
+
+```

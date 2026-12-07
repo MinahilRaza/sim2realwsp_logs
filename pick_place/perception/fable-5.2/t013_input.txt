@@ -1,0 +1,31 @@
+OUTPUT of code run 12 of at most 150:
+```
+CHECK 1 / CHECK 2 summary (rms joint-action error | gripper sign-flip fraction), near pre-grasp and grasped states
+(b) b0 only, constant m2e offset           train-states: near 0.064|0.0116 grasped 0.033|0.0067   target-states: near 0.051|0.0142 grasped 0.033|0.0046
+(c) b0 + W0[eef_quat], taylor              train-states: near 0.010|0.0015 grasped 0.004|0.0012   target-states: near 0.006|0.0009 grasped 0.005|0.0023
+(d) b0 + W0[eef_quat], taylor+unit-norm    train-states: near 0.007|0.0009 grasped 0.002|0.0008   target-states: near 0.007|0.0005 grasped 0.005|0.0015
+(f) output bias b2 shift (mean effect)     train-states: near 0.141|0.0293 grasped 0.093|0.0143   target-states: near 0.117|0.0352 grasped 0.092|0.0077
+(a) original, no fix                       train-states: near 0.214|0.0356 grasped 0.106|0.0100   target-states: near 0.189|0.0403 grasped 0.109|0.0084
+(h) hidden mean-shift at b1                train-states: near 0.094|0.0176 grasped 0.049|0.0082   target-states: near 0.073|0.0183 grasped 0.047|0.0061
+
+effect in the training environment (clean obs): rms joint-action change vs original, near pre-grasp / grasped
+(b) b0 only, constant m2e offset           near 0.187  grasped 0.102
+(c) b0 + W0[eef_quat], taylor              near 0.216  grasped 0.111
+(d) b0 + W0[eef_quat], taylor+unit-norm    near 0.213  grasped 0.109
+(f) output bias b2 shift (mean effect)     near 0.125  grasped 0.105
+(a) original, no fix                       near 0.000  grasped 0.000
+(h) hidden mean-shift at b1                near 0.158  grasped 0.091
+
+tolerance: edit built for an assumed offset, evaluated on states corrupted with the true offset (0.015, 0.015, 0)
+   assumed exact                            rms joint-action error near pre-grasp 0.007, grasped 0.002, gripper flips near 0.0009
+   assumed scale 0.8                        rms joint-action error near pre-grasp 0.044, grasped 0.022, gripper flips near 0.0071
+   assumed scale 1.2                        rms joint-action error near pre-grasp 0.047, grasped 0.023, gripper flips near 0.0087
+   assumed +3 mm in x                       rms joint-action error near pre-grasp 0.037, grasped 0.015, gripper flips near 0.0104
+   assumed +3 mm in y                       rms joint-action error near pre-grasp 0.034, grasped 0.017, gripper flips near 0.0047
+   assumed +3 mm in z                       rms joint-action error near pre-grasp 0.011, grasped 0.007, gripper flips near 0.0031
+   assumed fitted (0.0151,0.0148,-0.0002)   rms joint-action error near pre-grasp 0.008, grasped 0.003, gripper flips near 0.0013
+   assumed none                             rms joint-action error near pre-grasp 0.214, grasped 0.106, gripper flips near 0.0356
+
+lambda from full-covariance trace formula: [-0.0028 -0.0095  0.0129]  (top-3-eigen version used before: [-0.0029 -0.0104  0.0135] )
+
+```

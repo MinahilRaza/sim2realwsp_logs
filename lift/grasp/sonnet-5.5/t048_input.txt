@@ -1,0 +1,16 @@
+OUTPUT of code run 47 of at most 150:
+```
+near-identical eps [1, 2, 3, 4, 5, 7, 9, 10, 11, 12, 13, 14, 17, 19]
+1 {'cube_pos': 0.01681, 'gripper_to_cube_pos': 0.00322, 'joint_pos': 0.0519, 'eef_pos': 0.01359, 'gripper_qpos': 0.00341} a7 maxdiff 1.8518 hold finger [ 0.0208 -0.0211] [ 0.0184 -0.0234]
+2 {'cube_pos': 0.01938, 'gripper_to_cube_pos': 0.00555, 'joint_pos': 0.06689, 'eef_pos': 0.01636, 'gripper_qpos': 0.00561} a7 maxdiff 1.7122 hold finger [ 0.0207 -0.0215] [ 0.0205 -0.0261]
+3 {'cube_pos': 0.01949, 'gripper_to_cube_pos': 0.00952, 'joint_pos': 0.05484, 'eef_pos': 0.0149, 'gripper_qpos': 0.01147} a7 maxdiff 2.0 hold finger [ 0.0259 -0.0277] [ 0.0276 -0.0164]
+4 {'cube_pos': 0.0113, 'gripper_to_cube_pos': 0.00384, 'joint_pos': 0.04216, 'eef_pos': 0.01159, 'gripper_qpos': 0.00514} a7 maxdiff 2.0 hold finger [ 0.0203 -0.0212] [ 0.0218 -0.0262]
+5 {'cube_pos': 0.00608, 'gripper_to_cube_pos': 0.00216, 'joint_pos': 0.01363, 'eef_pos': 0.00517, 'gripper_qpos': 0.00143} a7 maxdiff 2.0 hold finger [ 0.021  -0.0215] [ 0.0211 -0.022 ]
+7 {'cube_pos': 0.00923, 'gripper_to_cube_pos': 0.00222, 'joint_pos': 0.0233, 'eef_pos': 0.0093, 'gripper_qpos': 0.00208} a7 maxdiff 1.5171 hold finger [ 0.0202 -0.0226] [ 0.0221 -0.0213]
+train held eps 94
+finger sum (mm) mean 41.85 a7 mean 0.56 a7 std 0.546 a7 min per-ep mean 0.334
+drops per ep train(0..19): [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0]
+drops per ep target     : [2, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+train all 100 eps drop total 13  eps with drop 10
+
+```

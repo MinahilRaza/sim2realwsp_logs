@@ -1,0 +1,23 @@
+OUTPUT of code run 17 of at most 150:
+```
+Largest gain factor on joints 0,2,4,6 with no growing oscillatory mode (period < 40 steps), per state: 5th / 10th / 25th / 50th percentile, and fraction of states stable at g=0.55 and g=0.50
+  delay 2 descent/train  : 0.70 / 0.75 / 0.75 / 0.85   stable at 0.55: 1.00   at 0.50: 1.00   at 0.45: 1.00
+  delay 2 descent/target : 0.65 / 0.65 / 0.75 / 0.80   stable at 0.55: 1.00   at 0.50: 1.00   at 0.45: 1.00
+  delay 2 hold/train     : 0.65 / 0.70 / 0.80 / 0.85   stable at 0.55: 1.00   at 0.50: 1.00   at 0.45: 1.00
+  delay 2 hold/target    : 0.55 / 0.60 / 0.65 / 0.80   stable at 0.55: 0.99   at 0.50: 0.99   at 0.45: 1.00
+  delay 3 descent/train  : 0.50 / 0.55 / 0.60 / 0.65   stable at 0.55: 0.92   at 0.50: 1.00   at 0.45: 1.00
+  delay 3 descent/target : 0.45 / 0.50 / 0.55 / 0.60   stable at 0.55: 0.79   at 0.50: 0.94   at 0.45: 1.00
+  delay 3 hold/train     : 0.50 / 0.55 / 0.65 / 0.70   stable at 0.55: 0.92   at 0.50: 0.98   at 0.45: 0.99
+  delay 3 hold/target    : 0.40 / 0.45 / 0.55 / 0.65   stable at 0.55: 0.76   at 0.50: 0.86   at 0.45: 0.91
+
+Very slow modes (period >= 40 steps or non-oscillatory): fraction of states with radius > 1.001 and worst radius
+  original policy, training response        d/tr 0.00 / 0.940 | d/ta 0.02 / 1.015 | h/tr 0.01 / 1.038 | h/ta 0.04 / 1.033
+  original policy, target response          d/tr 0.00 / 0.959 | d/ta 0.00 / 0.997 | h/tr 0.01 / 1.017 | h/ta 0.03 / 1.015
+  joints 0,2,4,6 x0.55, target response     d/tr 0.00 / 0.959 | d/ta 0.00 / 0.992 | h/tr 0.01 / 1.008 | h/ta 0.03 / 1.013
+  joints 0,2,4,6 x0.55, training response   d/tr 0.00 / 0.948 | d/ta 0.00 / 1.001 | h/tr 0.01 / 1.019 | h/ta 0.04 / 1.029
+training descents with joints 1,3 velocity x1.00: trigger offset mean -0.0087 (shift vs recorded +0.0000 m, sd of shift 0.0000)
+training descents with joints 1,3 velocity x0.85: trigger offset mean -0.0101 (shift vs recorded -0.0014 m, sd of shift 0.0022)
+training descents with joints 1,3 velocity x0.71: trigger offset mean -0.0117 (shift vs recorded -0.0030 m, sd of shift 0.0036)
+training descents with joints 1,3 velocity x0.60: trigger offset mean -0.0123 (shift vs recorded -0.0036 m, sd of shift 0.0039)
+
+```

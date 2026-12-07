@@ -1,0 +1,11 @@
+OUTPUT of code run 103 of at most 150:
+```
+mean fs (mm): ep6 hold 47.852158  prelift tg 47.861916  prelift tr 48.500412  hold tg 46.08649
+rows: proj on lift dir / |mean arm a| / mean a7   for fs shift d (mm; negative = narrower reading)
+d=+0  ep6hold [0.054 0.088 0.507] | prelift_tg [0.778 0.783 0.744] | prelift_tr [0.713 0.722 0.693] | hold_tg [0.075 0.101 0.514]
+d=-1  ep6hold [0.047 0.094 0.513] | prelift_tg [0.78  0.782 0.75 ] | prelift_tr [0.713 0.72  0.697] | hold_tg [0.07  0.093 0.517]
+d=-2  ep6hold [0.041 0.108 0.519] | prelift_tg [0.781 0.783 0.755] | prelift_tr [0.714 0.72  0.702] | hold_tg [0.065 0.096 0.521]
+d=-3  ep6hold [0.035 0.127 0.525] | prelift_tg [0.782 0.784 0.761] | prelift_tr [0.714 0.721 0.706] | hold_tg [0.06  0.109 0.524]
+d=-5  ep6hold [0.023 0.172 0.535] | prelift_tg [0.784 0.792 0.771] | prelift_tr [0.715 0.728 0.714] | hold_tg [0.049 0.153 0.53 ]
+
+```

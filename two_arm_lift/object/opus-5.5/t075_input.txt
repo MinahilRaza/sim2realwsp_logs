@@ -1,0 +1,20 @@
+OUTPUT of code run 74 of at most 150:
+```
+wall_minup: AUC (lower -> wedge) 0.737  n=194 wedges 28; median wedge 2.29 cm vs no-wedge 4.73 cm
+     wall_minup < 1.5: wedge rate 0.10 (n31) | >=: 0.15 (n163)
+     wall_minup < 2.0: wedge rate 0.23 (n47) | >=: 0.12 (n147)
+     wall_minup < 2.5: wedge rate 0.29 (n56) | >=: 0.09 (n138)
+     wall_minup < 3.0: wedge rate 0.29 (n65) | >=: 0.07 (n129)
+bar_minup: AUC (lower -> wedge) 0.626  n=218 wedges 21; median wedge 2.04 cm vs no-wedge 2.75 cm
+     bar_minup < 1.5: wedge rate 0.04 (n67) | >=: 0.12 (n151)
+     bar_minup < 2.0: wedge rate 0.11 (n81) | >=: 0.09 (n137)
+     bar_minup < 2.5: wedge rate 0.18 (n110) | >=: 0.01 (n108)
+     bar_minup < 3.0: wedge rate 0.16 (n129) | >=: 0.00 (n89)
+cross_out: AUC (lower -> wedge) 0.742  n=239 wedges 28; median wedge -4.76 cm vs no-wedge -1.71 cm
+     cross_out < -5.0: wedge rate 0.24 (n51) | >=: 0.09 (n188)
+     cross_out < -4.0: wedge rate 0.24 (n75) | >=: 0.06 (n164)
+     cross_out < -3.0: wedge rate 0.21 (n97) | >=: 0.06 (n142)
+     cross_out < -2.0: wedge rate 0.20 (n118) | >=: 0.03 (n121)
+missing wall-zone passes: 46  wedge among those 0.021739130434782608
+
+```

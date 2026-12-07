@@ -1,0 +1,29 @@
+OUTPUT of code run 65 of at most 150:
+```
+mid-turn reference finger readings (pos1, pos2, vel1, vel2): [ 0.034 -0.025  0.001 -0.   ]
+
+q1 in [0.80,0.85): n=79, fingers now [ 0.039 -0.03 ]
+  pre-clip a1: recorded +0.675 | fingers restored (pos+vel) +0.751 | vel only +0.728 | pos only +0.702
+  pre-clip a7: recorded +0.013 (frac>0 0.43) | fingers restored -0.196 (frac>0 0.06)
+  other commands a0,a2,a3,a5: recorded [0.68 1.49 1.77 0.62] | fingers restored [0.64 1.46 1.71 0.57]
+
+q1 in [0.85,0.90): n=98, fingers now [ 0.04  -0.033]
+  pre-clip a1: recorded +0.495 | fingers restored (pos+vel) +0.573 | vel only +0.539 | pos only +0.540
+  pre-clip a7: recorded -0.021 (frac>0 0.46) | fingers restored -0.231 (frac>0 0.00)
+  other commands a0,a2,a3,a5: recorded [0.64 1.58 1.91 0.66] | fingers restored [0.59 1.55 1.77 0.57]
+
+q1 in [0.90,0.95): n=123, fingers now [ 0.04  -0.034]
+  pre-clip a1: recorded +0.306 | fingers restored (pos+vel) +0.369 | vel only +0.341 | pos only +0.351
+  pre-clip a7: recorded -0.075 (frac>0 0.44) | fingers restored -0.245 (frac>0 0.00)
+  other commands a0,a2,a3,a5: recorded [0.61 1.61 1.93 0.66] | fingers restored [0.56 1.6  1.78 0.55]
+
+q1 in [0.95,1.05): n=150, fingers now [ 0.04  -0.035]
+  pre-clip a1: recorded +0.072 | fingers restored (pos+vel) +0.124 | vel only +0.088 | pos only +0.113
+  pre-clip a7: recorded -0.131 (frac>0 0.39) | fingers restored -0.265 (frac>0 0.00)
+  other commands a0,a2,a3,a5: recorded [0.56 1.63 1.88 0.65] | fingers restored [0.5  1.63 1.72 0.52]
+mid-turn, finger gap changed by -10 mm: a7 -0.099  a1 +1.264
+mid-turn, finger gap changed by -5 mm: a7 -0.021  a1 +1.244
+mid-turn, finger gap changed by +5 mm: a7 +0.136  a1 +1.196
+mid-turn, finger gap changed by +10 mm: a7 +0.214  a1 +1.168
+
+```

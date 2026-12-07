@@ -1,0 +1,12 @@
+OUTPUT of code run 14 of at most 150:
+```
+R2 robot0 [0.461 0.524 0.751] robot1 [0.461 0.427 0.697]
+z-coefs robot0 [ 0.    -0.002 -0.     0.001  0.    -0.     0.   ] robot1 [ 0.    -0.002 -0.001  0.001 -0.    -0.     0.   ]
+dict_keys(['obs_mean', 'obs_var', 'epsilon', 'clip_obs'])
+robot0_gripper_qpos mean [ 0.019 -0.015] std [0.009 0.01 ]
+robot0_gripper_qvel mean [-0.  0.] std [0.014 0.014]
+robot1_gripper_qpos mean [ 0.019 -0.017] std [0.009 0.009]
+robot1_gripper_qvel mean [-0.  0.] std [0.015 0.015]
+gripper0_to_handle0 mean [ 0.009 -0.009 -0.004] std [0.028 0.023 0.025]
+
+```

@@ -1,0 +1,26 @@
+OUTPUT of code run 72 of at most 150:
+```
+milk_to_eef_pos via eef_quat, lag 0: max err 0.04081
+milk_to_eef_pos via eef_quat, lag 1: max err 0.01013
+milk_to_eef_pos via eef_quat_site, lag 0: max err 0.29270
+milk_to_eef_pos via eef_quat_site, lag 1: max err 0.28808
+eef_quat^T eef_quat_site (should be constant):
+ [[-0.  1.  0.]
+ [-1. -0.  0.]
+ [ 0.  0.  1.]]  spread 0.0
+milk_to_eef_quat milk*inv(eef) lag 0: max err 1.25034
+milk_to_eef_quat milk*inv(eef) lag 1: max err 1.24130
+milk_to_eef_quat inv(eef)*milk lag 0: max err 0.02238
+milk_to_eef_quat inv(eef)*milk lag 1: max err 0.00705
+milk_to_eef_quat milk*inv(site) lag 0: max err 1.30476
+milk_to_eef_quat milk*inv(site) lag 1: max err 1.31295
+milk_to_eef_quat inv(site)*milk lag 0: max err 0.76236
+milk_to_eef_quat inv(site)*milk lag 1: max err 0.76429
+milk_to_eef_quat eef*inv(milk) lag 0: max err 1.25034
+milk_to_eef_quat eef*inv(milk) lag 1: max err 1.24130
+milk_to_eef_quat inv(milk)*eef lag 0: max err 1.07888
+milk_to_eef_quat inv(milk)*eef lag 1: max err 1.07874
+joint_acc vs (v_t - v_{t-1})*20: corr 0.993  ratio 0.66
+gripper_qvel vs finite diff: corr 0.946  ratio 0.972  finger2/finger1 ratio -0.988
+
+```

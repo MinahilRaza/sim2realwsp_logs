@@ -1,0 +1,12 @@
+OUTPUT of code run 110 of at most 150:
+```
+
+            O[:, sl('robot%d_eef_quat'%r)] = quat_like(Rm @ QOFF[r], O[:, sl('robot%d_eef_quat'%r)])
+            O[:, sl('robot%d_eef_quat_site'%r)] = quat_site_rule(Rm @ QOFFS[r])
+            O[:, sl('robot%d_gripper_qpos'%r)] = np.stack([gn, -gn],1); O[:, sl('robot%d_gripper_qvel'%r)] = np.stack([gvn, -gvn],1)
+            O[:, sl('gripper%d_to_handle%d'%(r,r))] = O[:, sl('handle%d_xpos'%r)] - p
+        traj.append(O.copy())
+    return np.stack(traj, 1), np.stack(acts, 1)
+
+
+```

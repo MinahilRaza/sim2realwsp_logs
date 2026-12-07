@@ -1,0 +1,11 @@
+OUTPUT of code run 58 of at most 150:
+```
+columns edited: [67, 68]
+edited(): ['W0', 'b0']
+same as best_1: True True
+max |dW0| outside cols 67,68: 0.0 | max |db0|: 0.00707909409598613
+identity check (edited net @ half finger speed vs original net), max |da| over 50000 train states: 1.33e-15
+saved weights, real target travelling/not-risen states (n=178): r0 cmd xyz [-27.4, -7.1, -15.8] (train ref [-24.6, -6.5, -16.9]), lift0>5 share 0.05 (orig 0.22, train ref 0.02)
+notes updated
+
+```

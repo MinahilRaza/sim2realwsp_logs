@@ -1,0 +1,10 @@
+OUTPUT of code run 38 of at most 150:
+```
+turn states: recorded width mean 0.0562  d a7/d width (per m) median 18.9  mean 19.7  frac negative 0.0
+width set to 0.06: mean |Δa_arm| [0.026 0.015 0.045 0.19  0.078 0.129 0.08 ]  a7 mean 0.21 (orig 0.06)
+width set to 0.05: mean |Δa_arm| [0.037 0.016 0.054 0.24  0.106 0.143 0.12 ]  a7 mean 0.04 (orig 0.06)
+width set to 0.04: mean |Δa_arm| [0.071 0.021 0.109 0.446 0.166 0.243 0.165]  a7 mean -0.13 (orig 0.06)
+width set to 0.03: mean |Δa_arm| [0.111 0.023 0.181 0.72  0.232 0.373 0.211]  a7 mean -0.29 (orig 0.06)
+finger obs sample [ 0.0316 -0.0224] width 0.05398537
+
+```

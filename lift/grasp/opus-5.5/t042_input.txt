@@ -1,0 +1,15 @@
+OUTPUT of code run 41 of at most 150:
+```
+success train 0.91 target 0.85 [1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 0 0 1 1 1]
+returns target [316. 414. 417. 418. 424. 413. 209. 416. 319. 418. 420. 410. 414. 416.
+ 418. 110. 157. 411. 198. 413.]
+returns train[:20] [414. 414. 418. 418. 424. 413. 411. 416. 378. 418. 420. 410. 414. 416.
+ 418. 315. 353. 411. 349. 414.]
+227
+['sys', 'types', 'np', 'NAMES', 'SHAPES', 'NORM', 'OBS_FIELDS', 'load_original', 'load', 'save_edit', 'drop_edit', 'edited', 'current_weights', 'normalize', 'policy_forward', 'policy_act', 'pd', 'os', 'tr', 'tg', 'labels', 'i', 'Otr', 'Otg', 'Atr', 'Atg', 'fields', 'd', 'dm', 'idx', 't0', 'da', 'ia', 'ta', 's', 'f', 'W0', 'act_all', 'Ptr', 'Ptg', 'summ', 'Rtr', 'Rtg', 's1', 's2', 'tdv', 'a', 'b', 'held_stats', 't', 'lstsq', 'fit_dyn', 'eps', 'name', 'tmin', 'tmax', 'rt', 'rg', 'j', 'tilt', 'O', 'nm', 'cz', 'ez', 'off', 'tl', 'w', 'held', 'h0', 'h1', 'thr', 'static_hold', 'sa', 'sb', 'checks', 'r', 'rows', 'A', 'm', 'both', 'ts', 'rng', 'margin_stats', 'mt', 'mg', 'agg', 'at', 'ag', 'names', 'k', 'n', 'collect', 'dq', 'de', 'qs', 'J', 'r2', 'dq2', 'de2', 'qs2', 'r2t', 'dA', 'us', 'Jz', 'Jx', 'uz', 'ux', 'H', 'base', 'dz', 'Hc', 'He', 'Hj', 'c', 'Hk', 'd_', 'S6', 'base6', 'R6', 'groups', 'sl', 'Sc', 'chatter', 'ct', 'cg', 'offs', 'X', 'Ax', 'pre0', 'pre1', 'out', 'tt', 'phase', 'vz', 'W', 'W2_', 'sep', 'order', 'trace', 'size_and_hold', 'st', 'sg', 'v', 'cz_', 'cx_', 'common', 'phases', 'P', 'ep', 'hh', 'g', 'X6', 'hh6', 'g6', 'hold_rel', 'ht', 'hg', 'h', 'grip_cmd', 'errs', 'q1', 'tgt', 'ys', 'a7', 'Xf', 'yf', 'cf', 'res', 'lo', 'hi', 'mm', 'W_', 'A_', 'sim_target', 'fit_model', 'mode', 'ss', 'cmd_c', 'up', 'seg', 'creep', 'df', 'e', 'dropt', 'good', 'D', 'TR', 'm1', 'm2', 'dff_med', 'dff_mean', 'dff', 'make_fixA', 'Wor', 'WA', 'phase_eval', 'classify', 'drops', 'dt', 'dg', 'ntr', 'n20', 'ntg', 'shutil', 'notes', 'empty_segments', 'om', 'ov', 'q0', 'yaw0', 'qmul', 'Rot', 'sym', 'canon', 'canon_all', 'cases', 'env', 'line', 'Oc', 'ac', 'zero_xy', 'a0', 'a1', 'make_fixB', 'make_tilt', 'phase_eval2', 'inspect']
+edited: ['W2', 'b2']
+W2 same as best_1 0.023187851533293724
+b2 same as best_1 0.023187851533293724
+['b2.npy', 'W2.npy']
+
+```

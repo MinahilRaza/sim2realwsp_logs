@@ -1,0 +1,27 @@
+OUTPUT of code run 18 of at most 150:
+```
+norm gripper mean [ 0.0269 -0.0158  0.0005  0.0002]  std [0.0103 0.0101 0.0153 0.0188]
+norm h2e mean [ 0.007 -0.031  0.005]  std [0.018 0.054 0.018]
+total a7 pre change at opening -0.634
+units most pushing toward open (negative):
+  u162 dcontrib -0.099 consistency 0.99  W2[7,j] -0.064 h1 before -0.72 after +0.83
+  u 56 dcontrib -0.065 consistency 1.00  W2[7,j] -0.098 h1 before -1.00 after -0.33
+  u110 dcontrib -0.062 consistency 0.99  W2[7,j] -0.066 h1 before -0.86 after +0.07
+  u 36 dcontrib -0.060 consistency 0.97  W2[7,j] +0.057 h1 before +0.62 after -0.42
+  u111 dcontrib -0.050 consistency 0.99  W2[7,j] +0.046 h1 before +0.75 after -0.34
+  u194 dcontrib -0.050 consistency 1.00  W2[7,j] +0.092 h1 before +0.99 after +0.45
+  u 65 dcontrib -0.049 consistency 0.99  W2[7,j] +0.045 h1 before +0.96 after -0.13
+  u173 dcontrib -0.045 consistency 0.92  W2[7,j] +0.083 h1 before -0.06 after -0.61
+  u 30 dcontrib -0.043 consistency 1.00  W2[7,j] +0.042 h1 before +0.06 after -0.96
+  u 83 dcontrib -0.038 consistency 1.00  W2[7,j] -0.056 h1 before -0.94 after -0.26
+  u157 dcontrib -0.036 consistency 0.91  W2[7,j] +0.066 h1 before +0.93 after +0.38
+  u128 dcontrib -0.036 consistency 0.90  W2[7,j] +0.056 h1 before +0.70 after +0.06
+units pushing toward close:
+  u  4 dcontrib +0.040 consistency 1.00  W2[7,j] -0.032
+  u  7 dcontrib +0.045 consistency 0.98  W2[7,j] -0.046
+  u169 dcontrib +0.046 consistency 0.94  W2[7,j] -0.062
+  u 44 dcontrib +0.048 consistency 0.99  W2[7,j] -0.059
+  u179 dcontrib +0.061 consistency 0.92  W2[7,j] +0.078
+  u197 dcontrib +0.079 consistency 0.96  W2[7,j] +0.081
+
+```

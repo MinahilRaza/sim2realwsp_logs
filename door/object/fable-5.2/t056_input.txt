@@ -1,0 +1,20 @@
+OUTPUT of code run 55 of at most 150:
+```
+check lR vs LEV: 0.0  nR vs NRM: 0.0
+TARGET recorded states: commanded hand motion (mm/step) in lever frame [along lever(+ = outward), door normal, handle-up], gripper; hand x = along-lever pos rel. site (mm)
+  t=0..3                                 n=   80 hand x=   8.4 | orig v=(-11.2,+46.4,+18.9) grip +0.33 | V4 v=(-20.1,+46.3,+24.3) grip -0.36 | frac V4 along-cmd < orig: 1.00
+  reach d>0.10                           n=  360 hand x=  -2.5 | orig v=( -1.7,+45.8,+18.3) grip +0.27 | V4 v=( -9.2,+46.5,+23.7) grip -0.57 | frac V4 along-cmd < orig: 1.00
+  near approach (0.02<d<0.10,|q|<0.02)   n=  725 hand x=  16.0 | orig v=( -2.3,+15.0, +0.0) grip -0.17 | V4 v=(-11.3,+27.5,+13.7) grip -0.94 | frac V4 along-cmd < orig: 0.83
+  early turn 0.02<q<0.3                  n=  499 hand x=  -8.3 | orig v=( -5.6, -3.0, -9.7) grip +0.11 | V4 v=(-16.4,+22.0, +6.4) grip -0.98 | frac V4 along-cmd < orig: 0.73
+  turn 0.3<q<1.1 (t<200)                 n= 2238 hand x=  12.6 | orig v=( +2.8, -8.2, -7.6) grip +0.08 | V4 v=(-25.1, +0.7, -7.5) grip -0.38 | frac V4 along-cmd < orig: 1.00
+  after slip (t>250, h<0.05)             n= 3984 hand x=   9.2 | orig v=(-11.5, -1.1, +4.4) grip +0.05 | V4 v=(-28.8,+12.0,+13.1) grip -0.76 | frac V4 along-cmd < orig: 0.87
+  door open h>0.3                        n=  567 hand x=  11.8 | orig v=( -1.0,-19.9,-29.5) grip +0.65 | V4 v=(-11.0,-10.0,-30.7) grip +0.89 | frac V4 along-cmd < orig: 1.00
+  partly open 0.05<h<0.3                 n=  844 hand x=  14.9 | orig v=( +0.1, -7.0, -7.0) grip +0.11 | V4 v=(-18.1, +0.9,-12.0) grip +0.14 | frac V4 along-cmd < orig: 0.97
+    hand x in [-30,-15) mm n= 222: orig along-cmd  +2.8  V4 along-cmd -14.1 mm/step
+    hand x in [-15,-5) mm n= 395: orig along-cmd  +3.1  V4 along-cmd -17.6 mm/step
+    hand x in [-5,+5) mm n= 552: orig along-cmd  +1.5  V4 along-cmd -22.3 mm/step
+    hand x in [+5,+15) mm n= 721: orig along-cmd  -0.7  V4 along-cmd -22.2 mm/step
+    hand x in [+15,+30) mm n=1479: orig along-cmd  +0.0  V4 along-cmd -22.2 mm/step
+    hand x in [+30,+60) mm n=  93: orig along-cmd  -4.3  V4 along-cmd -13.7 mm/step
+
+```

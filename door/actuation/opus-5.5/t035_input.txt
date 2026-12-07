@@ -1,0 +1,9 @@
+OUTPUT of code run 34 of at most 150:
+```
+observed width train       {'reach': 0.0258, 'hq.05-.5': 0.061, 'hq.5-.9': 0.0587, 'hq.9+': 0.0493, 'pull': 0.0401}
+orig           predicted width {'reach': 0.0387, 'hq.05-.5': 0.0529, 'hq.5-.9': 0.0441, 'hq.9+': 0.0271, 'pull': 0.0157}
+F1 vel+acc     predicted width {'reach': 0.0396, 'hq.05-.5': 0.0158, 'hq.5-.9': 0.0017, 'hq.9+': 0.0023, 'pull': 0.0018}
+F1b vel only   predicted width {'reach': 0.037, 'hq.05-.5': 0.0178, 'hq.5-.9': 0.0036, 'hq.9+': 0.0035, 'pull': 0.0021}
+F1c vel j1-6   predicted width {'reach': 0.029, 'hq.05-.5': 0.0312, 'hq.5-.9': 0.006, 'hq.9+': 0.0099, 'pull': 0.0189}
+
+```

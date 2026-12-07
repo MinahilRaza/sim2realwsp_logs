@@ -1,0 +1,14 @@
+OUTPUT of code run 17 of at most 150:
+```
+robot 0 train moving close n 646 median -0.00561 p25 -0.00700 p75 -0.00141
+robot 0 target moving close n 344 median -0.00385 p25 -0.00399 p75 -0.00302
+robot 1 train moving close n 1068 median -0.00219 p25 -0.00681 p75 -0.00094
+robot 1 target moving close n 185 median -0.00536 p25 -0.00716 p75 -0.00145
+v 0  lz0 0.000124 lz1 -0.000034 a7 0.699 a15 0.513
+v 0.02  lz0 0.000052 lz1 -0.000010 a7 0.721 a15 0.512
+v 0.039  lz0 -0.000029 lz1 0.000005 a7 0.724 a15 0.509
+v 0.06  lz0 -0.000114 lz1 0.000015 a7 0.714 a15 0.502
+v 0.08  lz0 -0.000177 lz1 0.000017 a7 0.698 a15 0.487
+v 0.1  lz0 -0.000223 lz1 0.000009 a7 0.685 a15 0.465
+
+```

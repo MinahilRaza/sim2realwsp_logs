@@ -1,0 +1,20 @@
+OUTPUT of code run 28 of at most 150:
+```
+sanity: original forward reproduces recorded target actions: max diff 0.0
+target lift/carry steps: n=358; orig gripper>0: 0.726 ; edited gripper>0: 0.802
+seed  1: open cmd at 172; orig gripper cmd [ 1.   1.   0.7  0.3 -0.  -0.5] ; edited [1.  1.  0.9 0.7 0.5 0. ] ; edited arm |a| mean 0.39 vs orig 0.89
+seed  2: open cmd at 87; orig gripper cmd [-0.  -1.   1.  -0.9 -0.8 -0.2] ; edited [ 0.  -1.   0.8  0.1 -0.8  0.8] ; edited arm |a| mean 0.39 vs orig 0.80
+seed  5: open cmd at 148; orig gripper cmd [ 1.   1.   0.5  0.1  0.  -0.1] ; edited [1.  1.  1.  0.5 0.6 0.7] ; edited arm |a| mean 0.40 vs orig 0.87
+seed  6: open cmd at 115; orig gripper cmd [ 1.   0.9  0.7  0.4  0.1 -0.2] ; edited [1.  1.  1.  1.  1.  0.4] ; edited arm |a| mean 0.43 vs orig 0.82
+seed  7: open cmd at 123; orig gripper cmd [ 1.   1.   0.7  0.4  0.  -0.2] ; edited [ 1.   1.   1.   0.6  0.2 -0.2] ; edited arm |a| mean 0.41 vs orig 0.90
+seed  8: open cmd at 101; orig gripper cmd [ 1.   0.9  0.6  0.2 -0.2 -0.4] ; edited [ 1.   1.   1.   0.6  0.3 -0.1] ; edited arm |a| mean 0.43 vs orig 0.91
+seed 11: open cmd at 146; orig gripper cmd [ 1.   0.8  0.6  0.2 -0.1 -0.4] ; edited [1.  1.  0.9 0.7 0.6 0.5] ; edited arm |a| mean 0.43 vs orig 0.93
+seed 12: open cmd at 108; orig gripper cmd [ 0.8  0.7  0.5  0.3  0.1 -0.2] ; edited [1.  1.  1.  1.  1.  0.4] ; edited arm |a| mean 0.45 vs orig 0.96
+seed 13: open cmd at 164; orig gripper cmd [1.  0.9 0.8 0.2 0.1 0.1] ; edited [1.  1.  1.  1.  0.6 0.7] ; edited arm |a| mean 0.37 vs orig 0.80
+seed 15: open cmd at 98; orig gripper cmd [ 1.   1.   0.7  0.2 -0.3 -0.6] ; edited [ 1.   1.   1.   0.5 -0.3 -0.7] ; edited arm |a| mean 0.40 vs orig 0.90
+approach     n=  5844 gripper sign agreement 0.895
+grasped_low  n=   249 gripper sign agreement 0.996
+lift/carry   n=   358 gripper sign agreement 0.925
+after_place  n=  3549 gripper sign agreement 0.973
+
+```

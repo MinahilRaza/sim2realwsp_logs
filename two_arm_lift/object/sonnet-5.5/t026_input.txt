@@ -1,0 +1,12 @@
+OUTPUT of code run 25 of at most 150:
+```
+robot 0 up dir (rad per m) approach mean [-0.6  -3.33  0.67 -1.04  0.24 -2.48 -0.19] |cos| approach 0.898 lift 0.914 0.986 hold 0.426 0.788
+   norms approach/lift/hold 4.49 4.26 3.98
+   approach saturation per joint [0.36 0.87 0.23 0.02 0.14 0.57 0.54]
+   target-stall saturation [0.46 0.55 0.59 0.21 0.11 0.32 0.35]  hold sat [0.29 0.   0.46 0.42 0.03 0.18 0.03]
+robot 1 up dir (rad per m) approach mean [-0.39 -3.16  0.49 -0.94  0.47 -2.42 -0.33] |cos| approach 0.912 lift 0.909 0.975 hold 0.763 0.884
+   norms approach/lift/hold 4.24 4.45 5.26
+   approach saturation per joint [0.07 0.91 0.31 0.28 0.17 0.25 0.49]
+   target-stall saturation [0.11 0.54 0.58 0.35 0.21 0.56 0.36]  hold sat [0.13 0.01 0.69 0.72 0.07 0.29 0.19]
+
+```

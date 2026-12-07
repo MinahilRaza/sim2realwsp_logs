@@ -1,0 +1,33 @@
+OUTPUT of code run 73 of at most 150:
+```
+robot1 early drive (t3-12, under B) over negative-yaw starts: train 1.71 (n=52), target recorded 1.11 (n=10) -> gamma1 1.412; gamma0 3.035
+  FINAL B + A                TARGET clean r0 0.86 r1 0.75 both 0.65 | t_touch med 36/22 p90 68/39 | not down 0.00/0.00 | rise mm 31/5
+  FINAL B + A                TRAIN  clean r0 0.75 r1 0.88 both 0.65 | t_touch med 44/30 p90 56/42 | not down 0.00/0.00 | rise mm 20/0
+  FINAL B + A              TARGET entered r0 0.87 r1 0.91 both 0.78 | never blocked r0 0.76 r1 0.78 | t_enter med 41/29 p90 77/44
+  FINAL B + A              TRAIN  entered r0 0.76 r1 0.99 both 0.75 | never blocked r0 0.64 r1 0.96 | t_enter med 48/33 p90 62/48
+      TARGET entered by yaw: [-61,-40) r0 1.00 r1 1.00 | [-40,-20) r0 0.81 r1 1.00 | [-20,+0) r0 0.83 r1 1.00 | [+0,+20) r0 0.71 r1 1.00 | [+20,+40) r0 0.83 r1 0.94 | [+40,+61) r0 1.00 r1 0.50
+      TRAIN  entered by yaw: [-61,-40) r0 1.00 r1 1.00 | [-40,-20) r0 0.75 r1 1.00 | [-20,+0) r0 0.61 r1 1.00 | [+0,+20) r0 0.64 r1 1.00 | [+20,+40) r0 0.56 r1 1.00 | [+40,+61) r0 1.00 r1 0.94
+      TARGET clean by yaw:   [-61,-40) r0 0.94 (t 36, nd 0.00) r1 1.00 (t 40, nd 0.00) | [-40,-20) r0 0.75 (t 32, nd 0.00) r1 0.69 (t 30, nd 0.00) | [-20,+0) r0 0.89 (t 30, nd 0.00) r1 1.00 (t 24, nd 0.00) | [+0,+20) r0 0.86 (t 38, nd 0.00) r1 1.00 (t 20, nd 0.00) | [+20,+40) r0 0.72 (t 46, nd 0.00) r1 0.72 (t 15, nd 0.00) | [+40,+61) r0 1.00 (t 72, nd 0.00) r1 0.06 (t 16, nd 0.00)
+  ALT shoulder rows x0.5 (+B) TARGET clean r0 0.27 r1 0.56 both 0.15 | t_touch med 14/16 p90 28/32 | not down 0.00/0.00 | rise mm 0/0
+  ALT shoulder rows x0.5 (+B) TRAIN  clean r0 0.75 r1 0.90 both 0.70 | t_touch med 25/25 p90 34/36 | not down 0.00/0.00 | rise mm 0/0
+  ALT shoulder rows x0.5 (+B) TARGET entered r0 0.43 r1 0.79 both 0.38 | never blocked r0 0.29 r1 0.62 | t_enter med 23/21 p90 46/40
+  ALT shoulder rows x0.5 (+B) TRAIN  entered r0 0.70 r1 0.93 both 0.67 | never blocked r0 0.66 r1 0.82 | t_enter med 28/28 p90 41/43
+  ALT shoulder rows x0.3 (+B) TARGET clean r0 0.34 r1 0.67 both 0.19 | t_touch med 17/21 p90 40/45 | not down 0.00/0.00 | rise mm 0/0
+  ALT shoulder rows x0.3 (+B) TRAIN  clean r0 0.77 r1 0.85 both 0.67 | t_touch med 29/30 p90 47/47 | not down 0.00/0.00 | rise mm 0/0
+  ALT shoulder rows x0.3 (+B) TARGET entered r0 0.54 r1 0.71 both 0.37 | never blocked r0 0.41 r1 0.58 | t_enter med 36/25 p90 53/57
+  ALT shoulder rows x0.3 (+B) TRAIN  entered r0 0.71 r1 0.97 both 0.70 | never blocked r0 0.63 r1 0.63 | t_enter med 34/36 p90 63/78
+--- TARGET recorded hold states: n=600 states; pot bottom above table (cm) median 11.6
+   system raised -1.4 cm: | B: intended dz mm/step r0 +21.37 r1 +10.77, grip>0 share 1.00/1.00 | FINAL: intended dz mm/step r0 +21.62 r1 +10.77, grip>0 share 1.00/1.00 | ALT x0.5: intended dz mm/step r0 +11.11 r1 +5.50, grip>0 share 1.00/1.00 | ALT x0.3: intended dz mm/step r0 +4.69 r1 +1.65, grip>0 share 1.00/1.00 
+   system raised +0.0 cm: | B: intended dz mm/step r0 +25.59 r1 +7.89, grip>0 share 1.00/1.00 | FINAL: intended dz mm/step r0 +24.34 r1 +8.07, grip>0 share 1.00/1.00 | ALT x0.5: intended dz mm/step r0 +14.16 r1 +2.18, grip>0 share 1.00/1.00 | ALT x0.3: intended dz mm/step r0 +9.23 r1 -1.13, grip>0 share 1.00/1.00 
+   system raised +1.4 cm: | B: intended dz mm/step r0 +26.67 r1 +4.01, grip>0 share 1.00/1.00 | FINAL: intended dz mm/step r0 +22.83 r1 +3.79, grip>0 share 1.00/1.00 | ALT x0.5: intended dz mm/step r0 +17.88 r1 -1.27, grip>0 share 1.00/1.00 | ALT x0.3: intended dz mm/step r0 +13.89 r1 -5.20, grip>0 share 1.00/1.00 
+   system raised +2.8 cm: | B: intended dz mm/step r0 +25.41 r1 -0.30, grip>0 share 1.00/1.00 | FINAL: intended dz mm/step r0 +20.92 r1 -1.34, grip>0 share 1.00/1.00 | ALT x0.5: intended dz mm/step r0 +19.09 r1 -6.42, grip>0 share 1.00/1.00 | ALT x0.3: intended dz mm/step r0 +16.01 r1 -9.69, grip>0 share 1.00/1.00 
+   system raised +4.2 cm: | B: intended dz mm/step r0 +25.28 r1 -4.21, grip>0 share 1.00/1.00 | FINAL: intended dz mm/step r0 +20.17 r1 -6.16, grip>0 share 1.00/1.00 | ALT x0.5: intended dz mm/step r0 +19.10 r1 -9.38, grip>0 share 1.00/1.00 | ALT x0.3: intended dz mm/step r0 +15.61 r1 -11.67, grip>0 share 1.00/1.00 
+  target, both grasped on table: orig      intended dz mm/step r0 -10.0 r1 +5.1; grip>0 0.98/1.00
+  target, both grasped on table: B         intended dz mm/step r0 -1.0 r1 +11.6; grip>0 1.00/1.00
+  target, both grasped on table: FINAL     intended dz mm/step r0 -3.1 r1 +11.9; grip>0 1.00/1.00
+  target, both grasped on table: ALT x0.5  intended dz mm/step r0 -5.8 r1 +4.5; grip>0 1.00/1.00
+  target, both grasped on table: ALT x0.3  intended dz mm/step r0 -7.4 r1 +0.1; grip>0 1.00/1.00
+saved; max diff to intended: 0.0 | edited: ['W0', 'W2', 'b0', 'b2']
+copied to /work/best_2
+
+```

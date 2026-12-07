@@ -1,0 +1,29 @@
+OUTPUT of code run 96 of at most 150:
+```
+--- F2 dzh=0.037
+ train frames |da|, grip-sign flips: pregrasp: j0.087 g0.04 held: j0.089 g0.02 placed: j0.062 g0.00
+ target frames: pregrasp: j0.095 g0.04 held: j0.087 g0.01 placed: j0.063 g0.00
+ rel train F2 0.037        n 87 release shift median -1 p10 -2 p90 +0 | >5 early 0.02 | over compartment orig 0.95 new 0.89
+ rel target F2 0.037       n 12 release shift median -1 p10 -4 p90 +0 | >5 early 0.00 | over compartment orig 0.83 new 0.83
+--- F2 dzh=0.055
+ train frames |da|, grip-sign flips: pregrasp: j0.123 g0.06 held: j0.128 g0.04 placed: j0.092 g0.01
+ target frames: pregrasp: j0.135 g0.06 held: j0.124 g0.02 placed: j0.093 g0.00
+ rel train F2 0.055        n 87 release shift median -2 p10 -3 p90 -1 | >5 early 0.02 | over compartment orig 0.95 new 0.89
+ rel target F2 0.055       n 12 release shift median -2 p10 -4 p90 -0 | >5 early 0.00 | over compartment orig 0.83 new 0.83
+--- F2 dzh=0.065
+ train frames |da|, grip-sign flips: pregrasp: j0.142 g0.07 held: j0.148 g0.05 placed: j0.108 g0.01
+ target frames: pregrasp: j0.157 g0.07 held: j0.143 g0.02 placed: j0.108 g0.00
+ rel train F2 0.065        n 87 release shift median -2 p10 -3 p90 -1 | >5 early 0.02 | over compartment orig 0.95 new 0.86
+ rel target F2 0.065       n 12 release shift median -2 p10 -4 p90 -0 | >5 early 0.08 | over compartment orig 0.83 new 0.83
+--- F1 grip bias -0.6
+F1 -0.6          target: P^=0.77 med 2.9cm bins<0/<1.5/<2/<4/<7/>7 [0.22, 0.11, 0.05, 0.27, 0.27, 0.08] step 85 || train: P^=0.80 med 5.1cm bins<0/<1.5/<2/<4/<7/>7 [0.04, 0.04, 0.01, 0.23, 0.38, 0.3] step 80
+ train frames: pregrasp: j0.000 g0.11 held: j0.000 g0.07 placed: j0.000 g0.02
+ rel train F1 -0.6         n 87 release shift median -2 p10 -5 p90 -1 | >5 early 0.09 | over compartment orig 0.95 new 0.80
+ rel target F1 -0.6        n 12 release shift median -2 p10 -4 p90 -1 | >5 early 0.08 | over compartment orig 0.83 new 0.83
+--- F1 grip bias -1.0
+F1 -1.0          target: P^=0.81 med 4.8cm bins<0/<1.5/<2/<4/<7/>7 [0.13, 0.07, 0.05, 0.15, 0.38, 0.22] step 91 || train: P^=0.81 med 7.8cm bins<0/<1.5/<2/<4/<7/>7 [0.04, 0.01, 0.02, 0.07, 0.28, 0.58] step 86
+ train frames: pregrasp: j0.000 g0.17 held: j0.000 g0.13 placed: j0.000 g0.16
+ rel train F1 -1.0         n 87 release shift median -3 p10 -8 p90 -2 | >5 early 0.26 | over compartment orig 0.95 new 0.62
+ rel target F1 -1.0        n 12 release shift median -4 p10 -6 p90 -2 | >5 early 0.25 | over compartment orig 0.83 new 0.83
+
+```

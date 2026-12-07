@@ -1,0 +1,16 @@
+OUTPUT of code run 72 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-72>", line 21, in <module>
+    cf_table(S_fail_tr,"TRAIN stuck")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell-72>", line 18, in cf_table
+    o=S.copy(); o=fn(o); out[name]=policy_act(W,o)[:,7]
+                                   ~~~~~~~~~~~~~~~^^^^^
+IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed
+
+```

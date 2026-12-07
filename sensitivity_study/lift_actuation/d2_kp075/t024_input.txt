@@ -1,0 +1,28 @@
+OUTPUT of code run 23 of at most 150:
+```
+train n=96 rest cube height (mm above table) vs grip2cube z: slope 0.59 intercept 63.3 corr 0.73 | g2c z mean -0.4 min -18.3 | cube z mean 63.1 min 50.9 | eef z mean 63.5 sd 4.6
+    g2c z -40..-20 n=0 cube height mean - min -
+    g2c z -20..-12 n=6 cube height mean 54.0 min 51.8
+    g2c z -12..-6 n=13 cube height mean 57.3 min 50.9
+    g2c z -6..0 n=26 cube height mean 62.5 min 56.5
+    g2c z 0..10 n=51 cube height mean 65.9 min 54.3
+target n=16 rest cube height (mm above table) vs grip2cube z: slope 0.92 intercept 61.9 corr 0.80 | g2c z mean -9.8 min -25.3 | cube z mean 53.0 min 38.9 | eef z mean 62.8 sd 5.1
+    g2c z -40..-20 n=1 cube height mean 43.8 min 43.8
+    g2c z -20..-12 n=6 cube height mean 44.9 min 38.9
+    g2c z -12..-6 n=4 cube height mean 57.4 min 49.1
+    g2c z -6..0 n=3 cube height mean 60.8 min 57.8
+    g2c z 0..10 n=2 cube height mean 61.1 min 61.0
+train grip2cube z when fingers first reach 62 mm: [  4. -20. -13.  -2. -12.   6.   6.   3.   9.  -8.  -9.   8.  -2.  -7.   0. -13.  -5.   1. -39.   5.] median -2.1
+target grip2cube z when fingers first reach 62 mm: [-11. -13. -26.   3. -49.   3.  -8.  -2.  -6.  -2. -19. -17. -27. -29.  -6. -12. -18. -10. -49. -13.] median -12.2
+  g2c z -40..-20 n=113 orig: vz at zero speed vs cube height, zero crossing 36.7 mm (slope -0.06)
+  g2c z -40..-20 n=113 edit: vz at zero speed vs cube height, zero crossing 38.3 mm (slope -0.06)
+  g2c z -20..-12 n=726 orig: vz at zero speed vs cube height, zero crossing 38.3 mm (slope -0.03)
+  g2c z -20..-12 n=726 edit: vz at zero speed vs cube height, zero crossing 39.4 mm (slope -0.03)
+  g2c z -12..-6 n=964 orig: vz at zero speed vs cube height, zero crossing 48.6 mm (slope -0.05)
+  g2c z -12..-6 n=964 edit: vz at zero speed vs cube height, zero crossing 49.7 mm (slope -0.05)
+  g2c z -6..0 n=1862 orig: vz at zero speed vs cube height, zero crossing 51.7 mm (slope -0.05)
+  g2c z -6..0 n=1862 edit: vz at zero speed vs cube height, zero crossing 53.5 mm (slope -0.05)
+  g2c z 0..10 n=3136 orig: vz at zero speed vs cube height, zero crossing 56.6 mm (slope -0.07)
+  g2c z 0..10 n=3136 edit: vz at zero speed vs cube height, zero crossing 57.9 mm (slope -0.07)
+
+```

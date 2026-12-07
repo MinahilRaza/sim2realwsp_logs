@@ -1,0 +1,11 @@
+OUTPUT of code run 45 of at most 150:
+```
+train_all   max|pred-db0| = 8.60e-02   max|db0| = 0.114
+target_all  max|pred-db0| = 1.24e-01   max|db0| = 0.114
+zero        max|pred-db0| = 1.14e-01   max|db0| = 0.114
+W0 J-cols exact x1.4: True
+other W0 cols unchanged: False
+W2 arm rows exact x0.5: True  b2 arm: True
+W2 row7, b2[7] unchanged: True True
+
+```

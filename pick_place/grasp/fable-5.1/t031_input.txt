@@ -1,0 +1,22 @@
+OUTPUT of code run 30 of at most 150:
+```
+edited: ['W0', 'W2', 'b0', 'b2']
+{'W0': (np.float64(1.5825), (256, 64)), 'b0': (np.float64(0.401), (256,)), 'W1': (np.float64(0.0), (256, 256)), 'b1': (np.float64(0.0), (256,)), 'W2': (np.float64(0.184), (8, 256)), 'b2': (np.float64(0.2751), (8,))}
+W2 arm rows ratio to original (should be 0.25): 0.25  gripper row unchanged: 0.0
+W0 vel/acc cols ratio: 2.4  gqvel cols ratio: 3.0  other cols unchanged: 0.0
+ementation);
+  s=0.2 (12% timeouts), s=0.33 (release drift x1.5, grasp margin 0.82).
+- Backup of edit: /work/best_1
+
+## Additional checks (runs 24-29)
+- Side effect of output scaling: joints 0,2,4,6 are held by symmetric +-1 dither with asymmetric pre-clip; scaled actions no longer cancel
+  (creep). In task phases hold fraction is low (0-26%, creep median 0.02-0.06); creep concentrated in post-place hover (hold ~0.9).
+  Jacobian-mapped hover creep: median 0.15-0.35 cm/s, mostly up/away; toward carton >0.3 cm/s in 14% of eps, downward in 1%. Accepted.
+- Velocity gain of network mixed in sign (+-2 per rad/s): slowdown via amplified velocity perception not viable.
+- Edited policy on recorded target obs (perceived velocities 2.4x inflated): gripper closed during lift/carry 80% (orig 73%);
+  gripper sign agreement approach 0.90, grasped 1.00, carry 0.93, after_place 0.97; arm |a| ~0.4 of original.
+- Anticipation alternative (shift perceived eef/milk y by +12 cm): open command only 2 steps earlier -> release is configuration-clocked; rejected.
+- FINAL submitted edit = run 23 (/work/edited, copy in /work/best_1): s=0.25 on W2[0:7],b2[0:7]; W0 cols 35-48 x2.4, 62-63 x3 with b0 correction.
+
+
+```

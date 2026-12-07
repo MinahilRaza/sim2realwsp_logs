@@ -1,0 +1,14 @@
+OUTPUT of code run 15 of at most 150:
+```
+target ep 0 jump steps []
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-15>", line 13, in <module>
+    t=jumps[0]
+      ~~~~~^^^
+IndexError: index 0 is out of bounds for axis 0 with size 0
+
+```

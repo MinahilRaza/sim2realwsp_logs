@@ -1,0 +1,16 @@
+OUTPUT of code run 5 of at most 150:
+```
+kp check: first-step and steady response
+kp=50 first step mrad 2.478  kp=75 3.531  observed train 2.57 target 3.66; ratio 1.4251432986647838
+train held phase: rel z begin 0.0003 end -0.0019 std 0.0007 | lateral jitter 0.00002 | gap 0.0411 | n 378 (eps 19)
+target held phase: rel z begin -0.0022 end -0.0050 std 0.0011 | lateral jitter 0.00006 | gap 0.0453 | n 289 (eps 16)
+train (0, 40) |raw|>1 frac per dim [0.   1.   0.03 0.49 0.02 0.28 0.02 0.24]  mean|raw| [0.13 2.38 0.15 0.89 0.29 0.6  0.21 0.78]
+train (40, 80) |raw|>1 frac per dim [0.   1.   0.03 0.71 0.   0.   0.   0.14]  mean|raw| [0.13 2.11 0.16 1.31 0.14 0.14 0.06 0.67]
+train (80, 200) |raw|>1 frac per dim [0.   0.12 0.19 0.12 0.02 0.03 0.03 0.34]  mean|raw| [0.26 0.5  0.56 0.53 0.31 0.35 0.37 0.78]
+target (0, 40) |raw|>1 frac per dim [0.04 1.   0.29 0.45 0.11 0.31 0.1  0.32]  mean|raw| [0.37 2.13 0.73 0.88 0.51 0.76 0.48 0.81]
+target (40, 80) |raw|>1 frac per dim [0.07 0.78 0.42 0.71 0.23 0.05 0.23 0.18]  mean|raw| [0.47 1.43 0.94 1.15 0.64 0.44 0.66 0.6 ]
+target (80, 200) |raw|>1 frac per dim [0.1  0.14 0.43 0.07 0.26 0.06 0.24 0.21]  mean|raw| [0.5  0.51 1.   0.45 0.71 0.43 0.67 0.64]
+train velocity sign change rate per joint t10-100 [0.152 0.011 0.209 0.028 0.158 0.166 0.116] |joint acc| mean [0.14 0.2  0.23 0.2  0.14 0.19 0.07]
+target velocity sign change rate per joint t10-100 [0.226 0.045 0.266 0.057 0.213 0.208 0.21 ] |joint acc| mean [0.54 0.38 0.91 0.39 0.6  0.57 0.57]
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 74 of at most 150:
+```
+train
+  model end-of-step acc vs recorded joint_acc: corr 0.905, slope 0.876, rmse 0.476 (acc std 1.072)
+target
+  model end-of-step acc vs recorded joint_acc: corr 0.808, slope 0.775, rmse 0.261 (acc std 0.411)
+train finger model delay 0: alpha 0.010, target ramp 0.0011/step, rmse 0.0172
+train finger model delay 1: alpha 0.010, target ramp 0.0011/step, rmse 0.0172
+target finger model delay 1: alpha 0.010, target ramp 0.0001/step, rmse 0.0146
+target finger model delay 2: alpha 0.010, target ramp 0.0001/step, rmse 0.0146
+target finger model delay 3: alpha 0.010, target ramp 0.0001/step, rmse 0.0146
+
+```

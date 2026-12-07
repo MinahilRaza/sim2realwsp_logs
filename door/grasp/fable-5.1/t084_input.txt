@@ -1,0 +1,21 @@
+OUTPUT of code run 83 of at most 150:
+```
+ep1 tr: final hinge 0.377 max hinge 0.377 t_open 226 max handle 1.57 t_turn 119 min d 0.008 d@200 0.037 d@499 0.031 grip@100 0.033 grip@499 0.013
+ep1 tg: final hinge 0.271 max hinge 0.303 t_open 242 max handle 1.57 t_turn 121 min d 0.007 d@200 0.048 d@499 0.046 grip@100 0.033 grip@499 0.040
+ep5 tr: final hinge 0.401 max hinge 0.401 t_open 163 max handle 1.57 t_turn 129 min d 0.016 d@200 0.031 d@499 0.036 grip@100 0.034 grip@499 0.035
+ep5 tg: final hinge -0.000 max hinge 0.009 t_open -1 max handle 0.20 t_turn -1 min d 0.035 d@200 0.035 d@499 0.038 grip@100 0.019 grip@499 0.029
+ep14 tr: final hinge 0.401 max hinge 0.401 t_open 172 max handle 1.58 t_turn 138 min d 0.012 d@200 0.031 d@499 0.035 grip@100 0.035 grip@499 0.038
+ep14 tg: final hinge 0.025 max hinge 0.025 t_open -1 max handle 0.91 t_turn -1 min d 0.033 d@200 0.040 d@499 0.044 grip@100 0.034 grip@499 0.041
+ep9 tr: final hinge -0.001 max hinge 0.000 t_open -1 max handle 0.09 t_turn -1 min d 0.039 d@200 0.043 d@499 0.039 grip@100 0.000 grip@499 0.040
+ep9 tg: final hinge 0.314 max hinge 0.314 t_open 497 max handle 1.57 t_turn 462 min d 0.015 d@200 0.046 d@499 0.032 grip@100 -0.000 grip@499 0.036
+ep0 tr: final hinge 0.400 max hinge 0.400 t_open 195 max handle 1.57 t_turn 138 min d 0.007 d@200 0.023 d@499 0.025 grip@100 0.032 grip@499 0.026
+ep0 tg: final hinge 0.390 max hinge 0.390 t_open 209 max handle 1.57 t_turn 144 min d 0.009 d@200 0.035 d@499 0.035 grip@100 0.035 grip@499 0.040
+ep7 tr: final hinge 0.400 max hinge 0.400 t_open 171 max handle 1.57 t_turn 118 min d 0.009 d@200 0.026 d@499 0.028 grip@100 0.031 grip@499 0.019
+ep7 tg: final hinge 0.400 max hinge 0.400 t_open 238 max handle 1.57 t_turn 181 min d 0.011 d@200 0.022 d@499 0.035 grip@100 0.036 grip@499 0.040
+
+handle tr [ 0.    -0.    -0.    -0.    -0.    -0.    -0.    -0.    -0.    -0.    -0.001 -0.001 -0.001 -0.001 -0.001 -0.001 -0.001 -0.001 -0.001  0.001  0.001
+  0.001  0.001  0.001  0.001  0.001  0.001  0.001  0.001  0.001  0.001  0.     0.001  0.003  0.003  0.003  0.003  0.003  0.002  0.002]
+handle tg [ 0.    -0.    -0.    -0.    -0.    -0.    -0.    -0.    -0.    -0.    -0.001 -0.001 -0.001 -0.001 -0.001 -0.001 -0.001 -0.001 -0.001 -0.002 -0.002
+ -0.002 -0.002 -0.002 -0.002 -0.002 -0.002 -0.002 -0.002 -0.002 -0.002 -0.002 -0.002  0.     0.004  0.01   0.017  0.017  0.017  0.017]
+
+```

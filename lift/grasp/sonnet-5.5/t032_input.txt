@@ -1,0 +1,27 @@
+OUTPUT of code run 31 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-31>", line 13, in <module>
+    print(H[H.env=='tr'].groupby('xbin',observed=True)[['tilt','tilt_mean','drop_later','succ']].agg(['mean']).round(2).join(H[H.env=='tr'].groupby('xbin',observed=True).size().rename('n')))
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/sandbox_venv/lib/python3.13/site-packages/pandas/core/frame.py", line 15900, in join
+    return merge(
+        self,
+    ...<7 lines>...
+        validate=validate,
+    )
+  File "/opt/sandbox_venv/lib/python3.13/site-packages/pandas/core/reshape/merge.py", line 391, in merge
+    op = _MergeOperation(
+        left_df,
+    ...<10 lines>...
+        validate=validate,
+    )
+  File "/opt/sandbox_venv/lib/python3.13/site-packages/pandas/core/reshape/merge.py", line 1004, in __init__
+    raise MergeError(msg)
+pandas.errors.MergeError: Not allowed to merge between different levels. (2 levels on the left, 1 on the right)
+
+```

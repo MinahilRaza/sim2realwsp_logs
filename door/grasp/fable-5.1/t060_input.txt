@@ -1,0 +1,8 @@
+OUTPUT of code run 59 of at most 150:
+```
+turn train: a7 mean +0.021; top inputs for a7: gripper_qvel[63] J=-0.40 x=+0.11, gripper_qpos[61] J=-0.39 x=-0.99, eef_pos[49] J=+0.24 x=+0.62, handle_to_eef_pos[10] J=-0.23 x=-0.39, joint_vel[35] J=-0.23 x=+1.62, hinge_qpos[6] J=+0.19 x=-0.27, joint_acc[44] J=+0.18 x=+0.18, handle_pos[3] J=-0.17 x=+0.39
+turn target: a7 mean -0.133; top inputs for a7: gripper_qvel[63] J=-0.37 x=+0.19, gripper_qpos[61] J=-0.36 x=-1.17, handle_to_eef_pos[10] J=-0.23 x=-0.14, eef_pos[49] J=+0.23 x=+0.78, joint_vel[35] J=-0.21 x=+1.42, joint_acc[44] J=+0.19 x=+0.01, handle_pos[3] J=-0.18 x=+0.66, hinge_qpos[6] J=+0.17 x=-0.28
+pull train: a7 mean +0.040; top inputs for a7: gripper_qpos[61] J=-0.31 x=+0.06, gripper_qvel[63] J=-0.26 x=+0.19, joint_vel[35] J=-0.17 x=+2.03, joint_pos[20] J=+0.17 x=+0.53, hinge_qpos[6] J=+0.15 x=+1.06, eef_pos[49] J=+0.15 x=+1.65, handle_to_eef_pos[10] J=-0.15 x=+0.75, joint_pos_cos[27] J=-0.14 x=-0.53
+pull target: a7 mean +0.173; top inputs for a7: gripper_qpos[61] J=-0.31 x=+0.53, gripper_qvel[63] J=-0.25 x=+0.18, joint_vel[35] J=-0.19 x=+1.67, joint_pos[20] J=+0.16 x=+0.77, hinge_qpos[6] J=+0.14 x=+1.21, joint_pos_cos[27] J=-0.14 x=-0.77, eef_pos[49] J=+0.13 x=+1.51, handle_to_eef_pos[10] J=-0.13 x=+0.77
+
+```

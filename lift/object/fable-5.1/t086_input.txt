@@ -1,0 +1,5 @@
+OUTPUT of code run 85 of at most 150:
+```
+edited vs orig: max|dW0| per input group: {'cube_pos': 0.0, 'g2c': 0.09827359020709991, 'q': 0.19495258317601946, 'cos/sin': 0.00966074929963595, 'vel/acc': 0.0, 'eef': 0.14441826939582825, 'quat': 0.0, 'fingers': 0.27012517289817334} max|db0| 0.2779219016817931 | edited: ['W0', 'b0']
+
+```

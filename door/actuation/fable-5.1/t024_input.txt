@@ -1,0 +1,18 @@
+OUTPUT of code run 23 of at most 150:
+```
+--- training OPEN phase (hinge>0.3): base
+base                                                    a1 -0.05 a0 +0.17 a7 +0.55
+hinge set to 0.04                                       a1 +0.03 a0 +0.19 a7 +0.19
+handle set to 1.0                                       a1 -0.08 a0 +0.13 a7 +0.48
+hinge 0.04 + handle 1.0                                 a1 -0.03 a0 +0.14 a7 +0.12
+posture -> turn-phase posture                           a1 +0.77 a0 +0.91 a7 +0.42
+door/handle/eef positions -> turn-phase                 a1 +0.55 a0 -0.08 a7 +0.40
+posture + vel/acc -> turn-phase                         a1 +0.66 a0 +0.40 a7 -0.29
+--- training TURN phase: base
+base                                                    a1 +0.90 a0 +0.71 a7 +0.02
+hinge set to 0.35                                       a1 +0.80 a0 +0.79 a7 +0.49
+handle set to 1.5                                       a1 +0.95 a0 +0.76 a7 +0.25
+posture -> open-phase posture                           a1 +0.24 a0 -0.35 a7 +0.19
+door/handle/eef positions -> open-phase                 a1 +0.20 a0 +0.59 a7 +0.08
+
+```

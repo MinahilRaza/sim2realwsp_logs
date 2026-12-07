@@ -1,0 +1,12 @@
+OUTPUT of code run 95 of at most 150:
+```
+unit0 act-median 0.42 hold -0.76 | unit238 act 0.54
+retry states 911  orig a7<0 share there 0.08
+orig         late 0.84 early 0.00 | high/mid all 0.03/0.08 y<0 0.02/0.04 y>0nh 0.00/0.12 hov 0.08/0.12 | tg high 0.15 ok 0.80 | flips far 0.000 hold 0.0000 retry->close 0.000
+best3        late 0.12 early 0.08 | high/mid all 0.12/0.15 y<0 0.08/0.13 y>0nh 0.12/0.12 hov 0.21/0.21 | tg high 0.10 ok 0.65 | flips far 0.004 hold 0.0000 retry->close 0.021
+C1 V.50      late 0.32 early 0.05 | high/mid all 0.07/0.08 y<0 0.06/0.06 y>0nh 0.08/0.08 hov 0.08/0.12 | tg high 0.20 ok 0.75 | flips far 0.016 hold 0.0000 retry->close 0.052
+D1 U0.5      late 0.23 early 0.12 | high/mid all 0.13/0.13 y<0 0.08/0.12 y>0nh 0.08/0.17 hov 0.29/0.12 | tg high 0.25 ok 0.65 | flips far 0.003 hold 0.0010 retry->close 0.045
+D2 U0.3+V.2  late 0.22 early 0.08 | high/mid all 0.12/0.11 y<0 0.08/0.10 y>0nh 0.08/0.12 hov 0.25/0.12 | tg high 0.25 ok 0.65 | flips far 0.003 hold 0.0001 retry->close 0.052
+D3 U.35+A.15 late 0.17 early 0.15 | high/mid all 0.17/0.10 y<0 0.08/0.10 y>0nh 0.12/0.12 hov 0.42/0.08 | tg high 0.25 ok 0.60 | flips far 0.003 hold 0.0002 retry->close 0.043
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of code run 25 of at most 150:
+```
+orig                     robot0 v [-0.78  1.51  1.67]  robot1 v [0.22 0.08 0.21]  a7 0.75 a15 0.74
+r0 open static           robot0 v [0.29 0.98 1.41]  robot1 v [ 0.62 -0.28  0.5 ]  a7 0.60 a15 0.74
+r0 half 0.025 static     robot0 v [-0.28  1.39  1.95]  robot1 v [ 0.43 -0.16  0.59]  a7 0.71 a15 0.74
+r0 closed 0.012 static   robot0 v [-0.7   1.7   2.34]  robot1 v [ 0.25 -0.02  0.63]  a7 0.78 a15 0.74
+r0 0.03 closing 0.06     robot0 v [-1.28  1.39  0.97]  robot1 v [-0.01  0.21 -0.31]  a7 0.71 a15 0.71
+r1 open static           robot0 v [-0.41  1.49  1.  ]  robot1 v [ 0.22  0.25 -0.13]  a7 0.64 a15 0.56
+r0&r1 open               robot0 v [0.86 0.8  0.6 ]  robot1 v [ 0.62 -0.08  0.12]  a7 0.50 a15 0.56
+
+```

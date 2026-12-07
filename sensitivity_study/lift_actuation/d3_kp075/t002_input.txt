@@ -1,0 +1,39 @@
+OUTPUT of code run 1 of at most 150:
+```
+/data ['target_rollouts.npz', 'policy.npz', 'rollout_labels.csv', 'edit_rules.json', 'train_rollouts.npz']
+/work ['edited']
+/work/edited []
+env () ()
+seed (100,) (20,)
+success (100,) (20,)
+episode_return (100,) (20,)
+obs (100, 500, 60) (20, 500, 60)
+actions (100, 500, 8) (20, 500, 8)
+rewards (100, 500) (20, 500)
+is_success (100, 500) (20, 500)
+obs_fields (13,) (13,)
+{'cube_pos': slice(0, 3, None), 'cube_quat': slice(3, 7, None), 'gripper_to_cube_pos': slice(7, 10, None), 'joint_pos': slice(10, 17, None), 'joint_pos_cos': slice(17, 24, None), 'joint_pos_sin': slice(24, 31, None), 'joint_vel': slice(31, 38, None), 'joint_acc': slice(38, 45, None), 'eef_pos': slice(45, 48, None), 'eef_quat': slice(48, 52, None), 'eef_quat_site': slice(52, 56, None), 'gripper_qpos': slice(56, 58, None), 'gripper_qvel': slice(58, 60, None)}
+train success 0.91 target 0.5
+target seeds [ 0  1  2  3  4  5  6  7  8  9 10 11 14 22 25 28 30 42 43 50]
+target succ [0 0 0 0 1 1 0 0 0 0 0 0 1 1 1 1 1 1 1 1]
+train action repro max err per dim [2.97987531e-08 2.98016209e-08 2.97990802e-08 2.98001375e-08
+ 2.98002489e-08 2.97995640e-08 2.98015144e-08 2.98020488e-08] mean [5.75559213e-09 6.31584946e-09 6.46858294e-09 6.49873644e-09
+ 6.21234058e-09 6.78269236e-09 6.32522749e-09 6.52189350e-09]
+target action repro max err per dim [2.97510631e-08 2.97967540e-08 2.98011883e-08 2.97845982e-08
+ 2.97921172e-08 2.97945414e-08 2.97947332e-08 2.97974454e-08] mean [7.16425477e-09 4.80161898e-09 5.70742401e-09 6.12713516e-09
+ 5.79501186e-09 6.80710729e-09 6.15896130e-09 6.25742558e-09]
+cube_pos mean|d0| [0. 0. 0.] max 0.0
+cube_quat mean|d0| [0. 0. 0. 0.] max 0.0
+gripper_to_cube_pos mean|d0| [0. 0. 0.] max 0.0
+joint_pos mean|d0| [0. 0. 0. 0. 0. 0. 0.] max 0.0
+joint_pos_cos mean|d0| [0. 0. 0. 0. 0. 0. 0.] max 0.0
+joint_pos_sin mean|d0| [0. 0. 0. 0. 0. 0. 0.] max 0.0
+joint_vel mean|d0| [0. 0. 0. 0. 0. 0. 0.] max 0.0
+joint_acc mean|d0| [0. 0. 0. 0. 0. 0. 0.] max 0.0
+eef_pos mean|d0| [0. 0. 0.] max 0.0
+eef_quat mean|d0| [0. 0. 0. 0.] max 0.0
+eef_quat_site mean|d0| [0. 0. 0. 0.] max 0.0
+gripper_qpos mean|d0| [0. 0.] max 0.0
+gripper_qvel mean|d0| [0. 0.] max 0.0
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 26 of at most 150:
+```
+edits dropped, edited: []
+training reference |gtc_x| at first lift: median, 90th 0.008 0.018
+original predicted x(h) at edges 0.031 [0.147 0.101 0.079 0.063 0.049 0.039 0.031]
+bar (original +1cm at h=5cm): 0.041
+B (dropped) x left at h=5cm 0.173 full [0.152 0.159 0.163 0.167 0.172 0.176 0.173]
+C x left at h=5cm 0.049 full [0.151 0.123 0.102 0.086 0.07  0.059 0.049]
+F (lat only) x left at h=5cm 0.035 full [0.152 0.11  0.087 0.07  0.055 0.044 0.035]
+G x left at h=5cm 0.009 full [0.149 0.103 0.072 0.05  0.031 0.019 0.009]
+346
+
+```

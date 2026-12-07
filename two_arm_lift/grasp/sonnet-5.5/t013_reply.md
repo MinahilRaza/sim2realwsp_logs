@@ -1,0 +1,7 @@
+HYPOTHESIS: Robot0's gripper has a lower force limit in the target environment: finger speed is capped at about 0.0019 m/step in both directions, against 0.0036 opening and about 0.0023 closing in training. Its grip is therefore weaker, and grasps of marginal quality that hold in training slip in the target.
+
+The side-by-side of seed 73 shows that robot0's fingers close only slightly slower in the target: about 0.0018 m/step per finger against 0.0023 in training. Opening is nearly halved (0.0019 vs 0.0036). A single speed cap in both directions fits a lowered force limit better than a slower command ramp. The real divergence in seed 73 is earlier: from step 35, robot0's arm stays 5-7 mm higher above its handle (handle offset -0.010 vs -0.002 m). So the fingers clamp the handle off-centre, and that grasp then slips under the weaker grip. That divergence may simply be chaotic amplification of the small early finger differences. Before deciding what to fix, I need to see the other failure type, the late or never-achieved grasps (seeds 65, 72, 53). I will compare their grasp phase, robot0's gripper command, finger gap and handle offset, in the target and training, to see why robot0 fails to clamp the handle.
+
+```python
+side(15, range(36,140,5))
+```

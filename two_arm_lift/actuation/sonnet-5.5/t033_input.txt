@@ -1,0 +1,14 @@
+OUTPUT of code run 32 of at most 150:
+```
+train |v1| reach0-25   mean 0.146 95pct 0.160 99pct 0.160 max 0.160
+train |v1| grasp25-60  mean 0.088 95pct 0.159 99pct 0.160 max 0.164
+train |v1| lift60-120  mean 0.060 95pct 0.117 99pct 0.125 max 0.158
+train |v1| hold150+    mean 0.017 95pct 0.054 99pct 0.120 max 0.221
+L v0=.12 K=12              r0 dev mm @10/20/30/39:  17.4  38.0  31.1  31.4 | r1 dev@39  20.5 | r0 peak spd 0.473, spd 30-39 0.248 | d0@20/30/39 0.060 0.081 0.087
+    one-step target-states: reach0-25 j1 0.0455 | grasp25-60 j1 0.0343 | lift60-120 j1 0.0275 | hold150+ j1 0.0114
+L v0=.10 K=12              r0 dev mm @10/20/30/39:  15.6  32.8  26.0  28.4 | r1 dev@39  17.9 | r0 peak spd 0.465, spd 30-39 0.240 | d0@20/30/39 0.058 0.075 0.083
+    one-step target-states: reach0-25 j1 0.0548 | grasp25-60 j1 0.0411 | lift60-120 j1 0.0316 | hold150+ j1 0.0130
+L v0=.08 K=10              r0 dev mm @10/20/30/39:  16.2  34.9  27.5  29.6 | r1 dev@39  18.9 | r0 peak spd 0.469, spd 30-39 0.240 | d0@20/30/39 0.059 0.077 0.085
+    one-step target-states: reach0-25 j1 0.0470 | grasp25-60 j1 0.0412 | lift60-120 j1 0.0320 | hold150+ j1 0.0134
+
+```

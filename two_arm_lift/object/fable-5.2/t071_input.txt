@@ -1,0 +1,26 @@
+OUTPUT of code run 70 of at most 150:
+```
+  B only                   TARGET entered r0 0.41 r1 0.72 both 0.33 | never blocked r0 0.28 r1 0.53 | t_enter med 22/18 p90 46/34
+  B only                   TRAIN  entered r0 0.73 r1 0.94 both 0.71 | never blocked r0 0.65 r1 0.86 | t_enter med 28/27 p90 39/40
+  saved edit B + A x1.0    TARGET entered r0 0.86 r1 0.86 both 0.72 | never blocked r0 0.76 r1 0.78 | t_enter med 41/33 p90 78/50
+  saved edit B + A x1.0    TRAIN  entered r0 0.73 r1 0.94 both 0.68 | never blocked r0 0.69 r1 0.88 | t_enter med 47/37 p90 62/54
+  B + A x0.85              TARGET entered r0 0.86 r1 0.86 both 0.73 | never blocked r0 0.75 r1 0.75 | t_enter med 34/28 p90 64/50
+  B + A x0.85              TRAIN  entered r0 0.80 r1 0.93 both 0.74 | never blocked r0 0.76 r1 0.77 | t_enter med 38/33 p90 51/65
+  B + A x1.15              TARGET entered r0 0.77 r1 0.83 both 0.60 | never blocked r0 0.65 r1 0.79 | t_enter med 57/39 p90 104/58
+  B + A x1.15              TRAIN  entered r0 0.64 r1 1.00 both 0.64 | never blocked r0 0.57 r1 1.00 | t_enter med 65/43 p90 81/59
+  A x1.0 without B         TARGET entered r0 0.81 r1 0.79 both 0.68 | never blocked r0 0.75 r1 0.67 | t_enter med 39/29 p90 66/47
+  A x1.0 without B         TRAIN  entered r0 0.73 r1 0.94 both 0.68 | never blocked r0 0.69 r1 0.88 | t_enter med 47/37 p90 62/54
+orig    TARGET by yaw: [-61,-40) r0 0.39 r1 0.67 | [-40,-20) r0 0.38 r1 0.50 | [-20,+0) r0 0.39 r1 0.67 | [+0,+20) r0 0.57 r1 0.93 | [+20,+40) r0 0.44 r1 0.89 | [+40,+61) r0 0.12 r1 0.44
+orig    TRAIN  by yaw: [-61,-40) r0 0.89 r1 1.00 | [-40,-20) r0 0.88 r1 0.94 | [-20,+0) r0 0.89 r1 0.94 | [+0,+20) r0 0.86 r1 1.00 | [+20,+40) r0 0.50 r1 0.89 | [+40,+61) r0 0.38 r1 0.88
+B       TARGET by yaw: [-61,-40) r0 0.28 r1 0.72 | [-40,-20) r0 0.44 r1 0.81 | [-20,+0) r0 0.50 r1 0.56 | [+0,+20) r0 0.64 r1 0.93 | [+20,+40) r0 0.33 r1 0.94 | [+40,+61) r0 0.31 r1 0.38
+B       TRAIN  by yaw: [-61,-40) r0 0.89 r1 1.00 | [-40,-20) r0 0.88 r1 0.94 | [-20,+0) r0 0.89 r1 0.94 | [+0,+20) r0 0.86 r1 1.00 | [+20,+40) r0 0.50 r1 0.89 | [+40,+61) r0 0.38 r1 0.88
+AB1.0   TARGET by yaw: [-61,-40) r0 0.94 r1 1.00 | [-40,-20) r0 0.94 r1 1.00 | [-20,+0) r0 0.89 r1 1.00 | [+0,+20) r0 0.64 r1 1.00 | [+20,+40) r0 0.72 r1 1.00 | [+40,+61) r0 1.00 r1 0.12
+AB1.0   TRAIN  by yaw: [-61,-40) r0 1.00 r1 0.83 | [-40,-20) r0 0.81 r1 0.94 | [-20,+0) r0 0.78 r1 1.00 | [+0,+20) r0 0.50 r1 1.00 | [+20,+40) r0 0.28 r1 0.94 | [+40,+61) r0 1.00 r1 0.94
+orig    TARGET: r0 blocked at least once 0.72, of those entered later 0.14 (t med 36) | r1 blocked at least once 0.47, of those entered later 0.32 (t med 32) | 
+orig    TRAIN: r0 blocked at least once 0.35, of those entered later 0.23 (t med 44) | r1 blocked at least once 0.14, of those entered later 0.57 (t med 41) | 
+B       TARGET: r0 blocked at least once 0.72, of those entered later 0.18 (t med 36) | r1 blocked at least once 0.47, of those entered later 0.40 (t med 30) | 
+B       TRAIN: r0 blocked at least once 0.35, of those entered later 0.23 (t med 44) | r1 blocked at least once 0.14, of those entered later 0.57 (t med 41) | 
+AB1.0   TARGET: r0 blocked at least once 0.24, of those entered later 0.42 (t med 58) | r1 blocked at least once 0.22, of those entered later 0.36 (t med 40) | 
+AB1.0   TRAIN: r0 blocked at least once 0.31, of those entered later 0.13 (t med 56) | r1 blocked at least once 0.12, of those entered later 0.50 (t med 56) | 
+
+```

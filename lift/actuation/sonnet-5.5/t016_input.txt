@@ -1,0 +1,28 @@
+OUTPUT of code run 15 of at most 150:
+```
+a7 vs dist in approach phase (finger open): mean a7, mean joint-0..6 speed (|qd|), mean dz
+dist[0.02,0.03) train  n=  410 a7=-0.24 P(a7>0)=0.16 |qd|=0.051 |acc|=0.197 a1=+0.98 a3=+0.92
+dist[0.02,0.03) target n=  125 a7=-0.15 P(a7>0)=0.32 |qd|=0.039 |acc|=0.114 a1=+0.87 a3=+0.83
+dist[0.03,0.04) train  n=  437 a7=-0.42 P(a7>0)=0.04 |qd|=0.051 |acc|=0.176 a1=+1.00 a3=+0.96
+dist[0.03,0.04) target n=  121 a7=-0.38 P(a7>0)=0.10 |qd|=0.043 |acc|=0.125 a1=+0.97 a3=+0.93
+dist[0.04,0.05) train  n=  435 a7=-0.53 P(a7>0)=0.02 |qd|=0.049 |acc|=0.157 a1=+0.96 a3=+0.93
+dist[0.04,0.05) target n=  125 a7=-0.52 P(a7>0)=0.06 |qd|=0.043 |acc|=0.113 a1=+1.00 a3=+0.97
+dist[0.05,0.07) train  n=  916 a7=-0.63 P(a7>0)=0.01 |qd|=0.048 |acc|=0.135 a1=+0.93 a3=+0.91
+dist[0.05,0.07) target n=  257 a7=-0.63 P(a7>0)=0.02 |qd|=0.042 |acc|=0.106 a1=+1.00 a3=+0.97
+dist[0.07,0.10) train  n= 1202 a7=-0.72 P(a7>0)=0.00 |qd|=0.050 |acc|=0.107 a1=+0.99 a3=+0.98
+dist[0.07,0.10) target n=  343 a7=-0.71 P(a7>0)=0.00 |qd|=0.039 |acc|=0.070 a1=+1.00 a3=+0.98
+
+Counterfactuals on target approach states (n=500), dist 2-6cm: base mean a7 -0.43 P(a7>0) 0.13
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-15>", line 23, in <module>
+    o2=f(Os.copy()); a2=act(Wd,o2)
+  File "<cell-15>", line 17, in <lambda>
+    for nm,f in (("vel x1.5",lambda o:(o.__setitem__(slice(31,38),o[:,31:38]*1.5),o)[1]),
+                                       ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: could not broadcast input array from shape (500,7) into shape (7,60)
+
+```

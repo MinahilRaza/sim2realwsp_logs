@@ -1,0 +1,35 @@
+OUTPUT of code run 4 of at most 150:
+```
+TRAIN model check, kp=50 kd=2sqrt(50): rms err (q, v) by delay
+  delay 0 (np.float64(0.00043768559758368343), np.float64(0.015908665390749952))
+  delay 1 (np.float64(0.00074328887316222), np.float64(0.02575522812611546))
+  delay 2 (np.float64(0.0006809267507944596), np.float64(0.0238397993413027))
+  delay 3 (np.float64(0.00073163558090815), np.float64(0.025523326604652872))
+TARGET with train parameters by delay
+  delay 0 (np.float64(0.0010613281858660583), np.float64(0.036065575588974094))
+  delay 1 (np.float64(0.0008837094106235172), np.float64(0.0298779782714693))
+  delay 2 (np.float64(0.0006884451564503804), np.float64(0.023006447293232))
+  delay 3 (np.float64(0.0007866930277947029), np.float64(0.026447328582533496))
+  delay 4 (np.float64(0.0009308584559738322), np.float64(0.03149507094777408))
+TARGET with kp=30 critically damped by delay
+  delay 0 (np.float64(0.0006270670018393974), np.float64(0.022030978854137805))
+  delay 1 (np.float64(0.00045878560077170167), np.float64(0.0161615948893836))
+  delay 2 (np.float64(0.00025433316677981666), np.float64(0.008969607683404822))
+  delay 3 (np.float64(0.000420644340300496), np.float64(0.014632729998082223))
+  delay 4 (np.float64(0.0005730551809667197), np.float64(0.019964480674950102))
+fit train delay 0: (array([34.87 , 10.51 ,  0.976]), np.float64(0.0138729023932532))
+fit target delay 1 : (array([25.504,  4.556,  0.504]), np.float64(0.011127236802416715))
+fit target delay 2 : (array([33.52 ,  8.688,  0.669]), np.float64(0.007341825945178691))
+fit target delay 3 : (array([37.317,  4.31 ,  0.319]), np.float64(0.012165121374401133))
+train reward[t] vs reward(obs[t+0]) mean abs diff 0.00199
+train reward[t] vs reward(obs[t+1]) mean abs diff 0.0
+train reward[t] vs reward(obs[t+2]) mean abs diff 0.00199
+train reward[t] vs reward(obs[t+3]) mean abs diff 0.00398
+train reward[t] vs reward(obs[t+4]) mean abs diff 0.00597
+target reward[t] vs reward(obs[t+0]) mean abs diff 0.00153
+target reward[t] vs reward(obs[t+1]) mean abs diff 0.0
+target reward[t] vs reward(obs[t+2]) mean abs diff 0.00153
+target reward[t] vs reward(obs[t+3]) mean abs diff 0.00304
+target reward[t] vs reward(obs[t+4]) mean abs diff 0.00452
+
+```

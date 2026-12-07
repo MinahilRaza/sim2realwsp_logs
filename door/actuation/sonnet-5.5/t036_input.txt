@@ -1,0 +1,19 @@
+OUTPUT of code run 35 of at most 150:
+```
+mean |dq1_tr| [0.0025 0.0026 0.0026 0.0024 0.0006 0.0007 0.0016]
+mean |dq3_tg| [0.0016 0.0016 0.0016 0.0015 0.0003 0.0004 0.001 ]
+v at t=2 target (should be ~0): [0. 0. 0. 0. 0. 0. 0.]
+train first-step response per unit delta  (theory kp50: 0.0496) [0.0516 0.051  0.0511 0.051  0.0476 0.0469 0.047 ]
+target first-step response per unit delta (theory kp25: 0.0265) [0.0325 0.0319 0.0321 0.0318 0.028  0.0276 0.0289]
+ratio target/train per joint: [0.63  0.625 0.628 0.624 0.589 0.588 0.613]
+velocity after 2 moving steps / a0 : train [ 0.1285  0.1265  0.1232  0.0216  0.0171 -0.0084  0.1078]  target [0.0898 0.0869 0.0857 0.0779 0.0404 0.0099 0.0782]
+a0 mean [-0.97 -1.   -1.   -0.94 -0.08 -0.32  0.61]  n eps 20
+joint 0 implied kp 29.9
+joint 1 implied kp 29.6
+joint 2 implied kp 29.8
+joint 3 implied kp 29.6
+joint 4 implied kp 27.8
+joint 5 implied kp 27.7
+joint 6 implied kp 29.0
+
+```

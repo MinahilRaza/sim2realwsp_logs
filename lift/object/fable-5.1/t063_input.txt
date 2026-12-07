@@ -1,0 +1,33 @@
+OUTPUT of code run 62 of at most 150:
+```
+diagonal grasps (|rel|>30): n=33 success rate 0.79 ; non-diagonal n=67 success 0.97
+  abs_off_p succ mean +0.0083 (sd 0.0068)  fail mean +0.0065 (sd 0.0043)
+  off_p     succ mean +0.0052 (sd 0.0095)  fail mean +0.0023 (sd 0.0078)
+  abs_off_f succ mean +0.0061 (sd 0.0049)  fail mean +0.0046 (sd 0.0048)
+  off_f     succ mean -0.0046 (sd 0.0063)  fail mean -0.0043 (sd 0.0051)
+  cx        succ mean +0.0020 (sd 0.0157)  fail mean +0.0001 (sd 0.0156)
+  cy        succ mean +0.0002 (sd 0.0173)  fail mean -0.0007 (sd 0.0177)
+  hs        succ mean +0.0206 (sd 0.0006)  fail mean +0.0207 (sd 0.0006)
+  g2cz_on   succ mean -0.0106 (sd 0.0083)  fail mean -0.0126 (sd 0.0074)
+  absrel    succ mean +36.7674 (sd 4.2975)  fail mean +39.5607 (sd 4.1154)
+lifted episodes n=100; dropped later n=12
+  g2cx_h  held: mean -0.0055 sd 0.0094 | dropped: mean -0.0139 sd 0.0134
+  g2cy_h  held: mean +0.0004 sd 0.0023 | dropped: mean -0.0009 sd 0.0022
+  g2cz_h  held: mean +0.0005 sd 0.0066 | dropped: mean -0.0145 sd 0.0152
+  qs_h    held: mean +0.0461 sd 0.0056 | dropped: mean +0.0344 sd 0.0120
+  rel     held: mean +19.5596 sd 12.5808 | dropped: mean +34.3888 sd 11.7126
+ ep  succ     rel  g2cx_h  g2cy_h  g2cz_h   qs_h  dropped
+  8 False 44.8669 -0.0181  0.0013  0.0055 0.0414     True
+ 15  True 35.8308 -0.0253 -0.0022 -0.0034 0.0247     True
+ 22 False 36.1597 -0.0237 -0.0018 -0.0099 0.0238     True
+ 23  True 35.5268 -0.0135 -0.0005 -0.0353 0.0236     True
+ 37 False 43.4810 -0.0051  0.0046 -0.0167 0.0572     True
+ 38 False 42.1440 -0.0167 -0.0025 -0.0106 0.0380     True
+ 54  True 43.1464 -0.0192 -0.0012 -0.0081 0.0339     True
+ 57 False 12.8572 -0.0062 -0.0029 -0.0325 0.0298     True
+ 65 False  8.3793 -0.0073  0.0009 -0.0233 0.0416     True
+ 84 False 39.6782  0.0208 -0.0020 -0.0397 0.0522     True
+ 86 False 33.9758 -0.0280 -0.0029  0.0041 0.0199     True
+ 89 False 36.6195 -0.0243 -0.0013 -0.0039 0.0261     True
+
+```

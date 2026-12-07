@@ -1,0 +1,18 @@
+OUTPUT of code run 36 of at most 150:
+```
+premature releases (more than 8 steps before the training release) with a=0.75 b=1.75:
+  ep 36: release -9 steps; carton there (+0.093,+0.034); training release at step 124 pos (+0.037,+0.108,1.002); grasp width 49.3 mm; carry phase reached in training: True; training grasp onsets: 1
+  ep 65: release -36 steps; carton there (+0.109,-0.167); training release at step 110 pos (+0.104,-0.170,0.881); grasp width 53.7 mm; carry phase reached in training: True; training grasp onsets: 1
+  ep 66: release -60 steps; carton there (+0.155,-0.111); training release at step 131 pos (+0.037,+0.137,0.951); grasp width 51.0 mm; carry phase reached in training: True; training grasp onsets: 1
+  ep 76: release -10 steps; carton there (+0.070,+0.011); training release at step 102 pos (+0.023,+0.083,0.957); grasp width 39.9 mm; carry phase reached in training: False; training grasp onsets: 3
+  ep 93: release -20 steps; carton there (-0.012,+0.062); training release at step 124 pos (-0.059,+0.085,0.881); grasp width 52.2 mm; carry phase reached in training: True; training grasp onsets: 1
+orig                  : hold phase (3 steps after grip to 20 before release): mean share of open-command steps 0.003, max per episode 0.16, longest run of open commands: median 0, max 5
+votes a=0.75 b=1.75   : hold phase (3 steps after grip to 20 before release): mean share of open-command steps 0.028, max per episode 1.00, longest run of open commands: median 0, max 5
+
+share of close commands (a7>0), original -> edited, on recorded observations:
+  steps 0-9   : train 0.14 -> 0.06 | target 0.00 -> 0.00
+  steps 10-25 : train 0.11 -> 0.06 | target 0.00 -> 0.00
+  after release (+5..+60), train successes: 0.43 -> 0.28 ;  last 200 steps: 0.50 -> 0.43
+  arm outputs unchanged by construction: max |change| of rows 0-6 = 0.0 0.0
+
+```

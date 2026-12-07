@@ -1,0 +1,20 @@
+OUTPUT of code run 8 of at most 150:
+```
+obs std (norm) handle_pos [0.0357 0.0431 0.0495] h2e [0.0177 0.0538 0.0183] door_to_eef [0.0333 0.0537 0.0549] clip 10.0
+EDIT B  pre-contact rms err vs intended [0.02  0.033 0.006 0.051 0.012 0.012 0.024 0.054] mean [ 0.003  0.009  0.001  0.002 -0.001  0.002 -0.002  0.   ]
+ORIG    pre-contact rms err vs intended [0.062 0.042 0.018 0.168 0.032 0.029 0.075 0.172]
+ALL-PHASE corrupted train: orig err [0.036 0.032 0.021 0.115 0.038 0.041 0.072 0.134]
+ALL-PHASE corrupted train: edit B err [0.015 0.022 0.009 0.037 0.012 0.013 0.022 0.038]
+noise-only residual err (floor for any bias-only fix) [0.015 0.022 0.009 0.037 0.012 0.013 0.022 0.037]
+clean train obs: edit B vs orig action diff rms [0.037 0.025 0.019 0.136 0.04  0.039 0.068 0.122]
+top units by |dh0| [169  97 110 224 201 243 199 112 229 232 143  80 220  73 101 178 215  24
+  77 206] [0.145 0.132 0.124 0.115 0.113 0.112 0.111 0.107 0.107 0.103 0.101 0.099
+ 0.098 0.093 0.088 0.088 0.087 0.085 0.085 0.085]
+5 units patched -> remaining rms err [0.049 0.041 0.02  0.148 0.031 0.025 0.065 0.147]
+10 units patched -> remaining rms err [0.038 0.038 0.018 0.122 0.025 0.025 0.063 0.14 ]
+20 units patched -> remaining rms err [0.036 0.04  0.018 0.101 0.027 0.021 0.052 0.116]
+40 units patched -> remaining rms err [0.024 0.035 0.014 0.069 0.019 0.018 0.037 0.075]
+80 units patched -> remaining rms err [0.024 0.03  0.02  0.044 0.013 0.016 0.026 0.048]
+256 units patched -> remaining rms err [0. 0. 0. 0. 0. 0. 0. 0.]
+
+```

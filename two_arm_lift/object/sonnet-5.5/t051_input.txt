@@ -1,0 +1,16 @@
+OUTPUT of code run 50 of at most 150:
+```
+robot 0 quat max rot-matrix err 0.001
+   recorded quat mean [ 0.769  0.556  0.08  -0.192] w>0 frac 0.0
+robot 0 site max rot-matrix err 0.001
+   recorded quat mean [-0.15  -0.907 -0.19   0.079] w>0 frac 1.0
+robot 1 quat max rot-matrix err 0.0009
+   recorded quat mean [ 0.826 -0.554  0.027  0.028] w>0 frac 0.83
+robot 1 site max rot-matrix err 0.0009
+   recorded quat mean [0.456 0.089 0.007 0.047] w>0 frac 1.0
+robot 0 vel_obs ~ k*fd, k= 0.998 corr 0.989
+   acc_obs ~ k*dv, k= 0.653 corr 0.924 acc sd 0.6
+robot 1 vel_obs ~ k*fd, k= 1.0 corr 0.985
+   acc_obs ~ k*dv, k= 0.657 corr 0.924 acc sd 0.65
+
+```

@@ -1,0 +1,25 @@
+OUTPUT of code run 20 of at most 150:
+```
+constructed target init vs recorded target init (20 seeds): max abs diff 9.997189e-05
+
+(a) predictor, original policy, TRAIN starts, b=0.07  vs recorded train
+ pred r0: touch in 1.00; t_touch 10/50/90 [18. 25. 32.]; sd mm 10/25/50/75 [-6.6  2.1 14.  19.3]; share sd>4mm 0.70; straddle 0.97; g2h_local at touch median [-24.6  16.7 -19.3] mm
+ pred r1: touch in 1.00; t_touch 10/50/90 [19.  24.  32.1]; sd mm 10/25/50/75 [ 2.6  8.1 13.8 20.6]; share sd>4mm 0.87; straddle 1.00; g2h_local at touch median [-46.4  21.6 -20.1] mm
+ rec  r0: touch in 1.00; t_touch 10/50/90 [18.  25.  31.1]; sd mm 10/25/50/75 [-7.3  0.6 14.3 20.6]; share sd>4mm 0.70; straddle 0.98; g2h_local at touch median [-25.2  17.8 -19.3] mm
+ rec  r1: touch in 1.00; t_touch 10/50/90 [19. 24. 31.]; sd mm 10/25/50/75 [ 5.1  9.  15.4 20.5]; share sd>4mm 0.92; straddle 1.00; g2h_local at touch median [-47.1  22.1 -19.9] mm
+   r0: corr(pred sd, rec sd) = 0.967; median |diff| 1.6 mm; t_touch diff median 0.0
+   r1: corr(pred sd, rec sd) = 0.971; median |diff| 1.6 mm; t_touch diff median 0.0
+
+(b) predictor, original policy, TARGET starts (100 seeds), b=0.084
+ pred r0: touch in 1.00; t_touch 10/50/90 [ 9. 15. 22.]; sd mm 10/25/50/75 [-13.9  -7.7  -3.3   3.4]; share sd>4mm 0.24; straddle 0.70; g2h_local at touch median [ -9.7  51.9 -19.4] mm
+ pred r1: touch in 1.00; t_touch 10/50/90 [ 8.9 15.  23. ]; sd mm 10/25/50/75 [-8.1 -3.6  3.6 11.8]; share sd>4mm 0.49; straddle 0.96; g2h_local at touch median [-30.4  51.4 -20.1] mm
+ rec (20) r0: touch in 1.00; t_touch 10/50/90 [11.4 15.  21. ]; sd mm 10/25/50/75 [-12.2  -8.5  -5.7  -0.4]; share sd>4mm 0.20; straddle 0.75; g2h_local at touch median [-19.3  46.8 -20. ] mm
+ rec (20) r1: touch in 1.00; t_touch 10/50/90 [ 9.8 15.5 22.2]; sd mm 10/25/50/75 [-3.4  0.4  4.7 14.3]; share sd>4mm 0.50; straddle 0.95; g2h_local at touch median [-33.5  51.7 -20.1] mm
+   r0: pred sd on the 20 recorded seeds vs recorded sd: corr 0.909; median |diff| 2.3 mm
+   r1: pred sd on the 20 recorded seeds vs recorded sd: corr 0.970; median |diff| 0.8 mm
+
+(c) original network reading exact virtual observations (full coordinate change), TARGET starts
+ virt r0: touch in 0.99; t_touch 10/50/90 [ 8. 14. 21.]; sd mm 10/25/50/75 [-11.3  -6.7  -4.    1.6]; share sd>4mm 0.22; straddle 0.77; g2h_local at touch median [ -9.6  50.2 -19.3] mm
+ virt r1: touch in 1.00; t_touch 10/50/90 [ 9.  15.  23.1]; sd mm 10/25/50/75 [-7.4 -4.3  2.2  8.2]; share sd>4mm 0.44; straddle 0.98; g2h_local at touch median [-22.8  47.4 -19.4] mm
+
+```

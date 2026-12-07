@@ -1,0 +1,16 @@
+OUTPUT of code run 69 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-18>", line 19, in <module>
+    FA = pd.DataFrame(out).sort_values('k_med', ascending=False)
+  File "/opt/sandbox_venv/lib/python3.13/site-packages/pandas/core/frame.py", line 9330, in sort_values
+    k = self._get_label_or_level_values(by[0], axis=axis)
+  File "/opt/sandbox_venv/lib/python3.13/site-packages/pandas/core/generic.py", line 1708, in _get_label_or_level_values
+    raise KeyError(key)
+KeyError: 'k_med'
+
+```

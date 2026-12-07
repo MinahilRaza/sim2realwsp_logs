@@ -1,0 +1,18 @@
+OUTPUT of code run 35 of at most 150:
+```
+train hover: eef x drift over last 100 steps mean +0.0003 (|.| mean 0.0023) vs mean vx cmd*100 = +0.0079 | cube z sd mean 0.0014 max 0.0214 ; range mean 0.0048 max 0.0496
+target hover: eef x drift over last 100 steps mean +0.0002 (|.| mean 0.0019) vs mean vx cmd*100 = +0.0389 | cube z sd mean 0.0013 max 0.0048 ; range mean 0.0050 max 0.0149
+target ep 1 hover detail:
+t=400 eefz=0.8608 cubez=0.8406 d=0.0240 dz=-0.0203 qsum=0.0493 a7=-0.25 az_mean=-0.02 r=1.000
+t=410 eefz=0.8644 cubez=0.8440 d=0.0240 dz=-0.0203 qsum=0.0493 a7=+1.00 az_mean=-0.09 r=1.000
+t=420 eefz=0.8590 cubez=0.8387 d=0.0240 dz=-0.0203 qsum=0.0493 a7=+0.13 az_mean=+0.11 r=0.451
+t=430 eefz=0.8509 cubez=0.8307 d=0.0240 dz=-0.0203 qsum=0.0493 a7=+1.00 az_mean=-0.25 r=0.451
+t=440 eefz=0.8499 cubez=0.8295 d=0.0240 dz=-0.0203 qsum=0.0493 a7=-0.20 az_mean=-0.18 r=0.451
+t=450 eefz=0.8589 cubez=0.8383 d=0.0240 dz=-0.0206 qsum=0.0493 a7=+0.34 az_mean=-0.04 r=0.451
+t=460 eefz=0.8633 cubez=0.8427 d=0.0241 dz=-0.0206 qsum=0.0493 a7=+1.00 az_mean=-0.13 r=1.000
+t=470 eefz=0.8572 cubez=0.8367 d=0.0241 dz=-0.0205 qsum=0.0493 a7=+0.06 az_mean=+0.11 r=0.451
+t=480 eefz=0.8505 cubez=0.8300 d=0.0241 dz=-0.0205 qsum=0.0493 a7=+0.81 az_mean=+0.48 r=0.451
+t=490 eefz=0.8584 cubez=0.8376 d=0.0241 dz=-0.0207 qsum=0.0493 a7=+0.52 az_mean=-0.27 r=0.451
+target ep1 qsum, g2c over hover: 0.0493 [-0.0126 -0.0007 -0.0205]
+
+```

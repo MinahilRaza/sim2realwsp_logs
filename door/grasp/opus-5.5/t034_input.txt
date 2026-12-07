@@ -1,0 +1,9 @@
+OUTPUT of code run 33 of at most 150:
+```
+pull: train orig effort 51.7 | target orig 44.7  target w/ train-typical both fingers 47.5  only q2 48.6  only q1 43.6
+      a7: train +0.05 target +0.17 -> both +0.29 q2only +0.28
+hold: train orig effort 39.2 | target orig 33.7  target w/ train-typical both fingers 36.4  only q2 38.0  only q1 32.4
+      a7: train +0.55 target +0.36 -> both +0.53 q2only +0.47
+ep1 hold/pull effort orig 23.2  alpha0.5 39.2  alpha1 48.4  train ep1 32.7
+
+```

@@ -1,0 +1,20 @@
+OUTPUT of code run 14 of at most 150:
+```
+pre-grasp  orig        mean|dA| arm 0.0886 grip 0.0713 | grip sign disagree 3.70%  max arm 1.422
+pre-grasp  A quat-lin  mean|dA| arm 0.0074 grip 0.0089 | grip sign disagree 0.45%  max arm 0.273
+pre-grasp  B const     mean|dA| arm 0.0198 grip 0.0212 | grip sign disagree 1.08%  max arm 0.518
+grasp      orig        mean|dA| arm 0.0519 grip 0.0212 | grip sign disagree 0.84%  max arm 0.843
+grasp      A quat-lin  mean|dA| arm 0.0098 grip 0.0061 | grip sign disagree 0.08%  max arm 0.201
+grasp      B const     mean|dA| arm 0.0182 grip 0.0138 | grip sign disagree 0.31%  max arm 0.566
+carry      orig        mean|dA| arm 0.0403 grip 0.0385 | grip sign disagree 0.00%  max arm 0.430
+carry      A quat-lin  mean|dA| arm 0.0004 grip 0.0004 | grip sign disagree 0.00%  max arm 0.020
+carry      B const     mean|dA| arm 0.0096 grip 0.0189 | grip sign disagree 0.00%  max arm 0.116
+place      orig        mean|dA| arm 0.0618 grip 0.0070 | grip sign disagree 0.34%  max arm 0.763
+place      A quat-lin  mean|dA| arm 0.0007 grip 0.0002 | grip sign disagree 0.00%  max arm 0.045
+place      B const     mean|dA| arm 0.0252 grip 0.0041 | grip sign disagree 0.11%  max arm 0.435
+all        orig        mean|dA| arm 0.0696 grip 0.0375 | grip sign disagree 1.93%  max arm 1.422
+all        A quat-lin  mean|dA| arm 0.0054 grip 0.0056 | grip sign disagree 0.18%  max arm 0.273
+all        B const     mean|dA| arm 0.0226 grip 0.0152 | grip sign disagree 0.70%  max arm 0.566
+per-episode mean|dA| (A): [0.0012 0.0141 0.0036 0.0024 0.003  0.0036 0.0018 0.0015 0.0141 0.0013 0.0007 0.0034 0.0013 0.0022 0.0175 0.0025 0.0012 0.0099 0.0191 0.0048]
+
+```

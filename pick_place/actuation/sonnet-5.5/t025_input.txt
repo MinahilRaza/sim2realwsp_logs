@@ -1,0 +1,16 @@
+OUTPUT of code run 22 of at most 150:
+```
+vel mean (should be ~0): [ 0.0013  0.0189 -0.0013  0.0286  0.0119 -0.003   0.0141]  acc mean [-0.0008 -0.015  -0.0011 -0.0304 -0.0122  0.0042 -0.0158]  gripper qvel mean [ 0.0001 -0.0001]
+slow-component agreement with original on TRAIN obs (steps<250), 5-step MA
+ config                       arm mean|dMA|  a7 mean|dMA|  a7 MA sign agree   osc power arm / a7 (win5)
+ orig                       0.000         0.000        1.000              0.440 / 0.486
+ v,a x0.7                   0.110         0.283        0.742              0.410 / 0.391
+ v,a x0.5                   0.201         0.518        0.587              0.366 / 0.288
+ v,a x0.3                   0.306         0.710        0.543              0.295 / 0.192
+ v,a x0.5 g x0.5            0.227         0.534        0.586              0.334 / 0.266
+ v,a x0.3 g x0.3            0.345         0.730        0.546              0.229 / 0.152
+ v,a,g x0                   0.494         0.856        0.522              0.055 / 0.041
+ a only x0.3                0.119         0.222        0.807              0.376 / 0.329
+ v only x0.3                0.189         0.484        0.691              0.418 / 0.424
+
+```

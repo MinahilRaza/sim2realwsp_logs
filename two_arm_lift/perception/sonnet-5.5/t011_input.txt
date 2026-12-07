@@ -1,0 +1,8 @@
+OUTPUT of code run 10 of at most 150:
+```
+target max |pred - recorded| action 2.9802099676956573e-08
+train max |pred - recorded| 2.9802293299852067e-08
+robot 0 grip fit train [-0.00045  0.00015] target [-0.00052  0.00005]
+robot 1 grip fit train [-0.00096  0.00006] target [-0.00064  0.00001]
+
+```

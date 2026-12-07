@@ -1,0 +1,15 @@
+OUTPUT of code run 97 of at most 150:
+```
+=== 100 TRAIN initial states, carton shrunk to target height (free-space closed-loop model) ===
+orig                   n=100 | shallow 0.93 good 0.05 palm-first 0.02 abort 0.00 still approaching 0.00
+        depth at 30 mm: p10 -4.04 med -1.38 p90 1.05 | at 25 mm: med 1.50 | min half-gap while shallower than 1 cm: p5 30.3 med 30.6 | dive rate med 3.3 mm/step
+C3 depth-only          n=100 | shallow 0.00 good 0.06 palm-first 0.77 abort 0.17 still approaching 0.00
+        depth at 30 mm: p10 3.44 med 3.85 p90 4.25 | at 25 mm: med 4.47 | min half-gap while shallower than 1 cm: p5 35.3 med 39.6 | dive rate med 3.3 mm/step
+D d0=.013 fs=35        n=100 | shallow 0.00 good 0.79 palm-first 0.19 abort 0.02 still approaching 0.00
+        depth at 30 mm: p10 2.25 med 2.67 p90 3.69 | at 25 mm: med 3.87 | min half-gap while shallower than 1 cm: p5 32.3 med 35.1 | dive rate med 3.3 mm/step
+D d0=.013 fs=35.5      n=100 | shallow 0.00 good 0.78 palm-first 0.18 abort 0.03 still approaching 0.01
+        depth at 30 mm: p10 2.39 med 2.82 p90 3.57 | at 25 mm: med 3.73 | min half-gap while shallower than 1 cm: p5 32.3 med 35.1 | dive rate med 3.3 mm/step
+D d0=.013 fs=36        n=100 | shallow 0.00 good 0.77 palm-first 0.14 abort 0.08 still approaching 0.01
+        depth at 30 mm: p10 2.50 med 2.95 p90 3.49 | at 25 mm: med 3.72 | min half-gap while shallower than 1 cm: p5 35.1 med 35.4 | dive rate med 3.3 mm/step
+
+```

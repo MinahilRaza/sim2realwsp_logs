@@ -1,0 +1,46 @@
+OUTPUT of code run 13 of at most 150:
+```
+HOLD gripper stats (means)   : ['frac a7<0', 'longest open run', 'mean open run', 'gap sd', 'gap range', 'slip (m)', 'mean a7']
+  train (n=95): [0.1925 1.6421 1.0537 0.0023 0.0082 0.0012 0.556 ]
+  target(n=17): [0.2364 8.5882 3.5054 0.0029 0.0153 0.0009 0.4763]
+  target per episode:
+[[ 0.      0.2153  4.      3.1739  0.0021  0.0091  0.0008  0.5149]
+ [ 1.      0.2455  6.      2.7931  0.0002  0.0009  0.0009  0.5076]
+ [ 3.      0.1003  6.      1.8889  0.0022  0.0091  0.0054  0.6218]
+ [ 5.      0.2988  6.      3.7407  0.0004  0.0025 -0.0005  0.2953]
+ [ 6.      0.152   4.      2.5     0.0019  0.0063 -0.0007  0.5587]
+ [ 7.      0.2412  5.      3.4167  0.0004  0.0015  0.0002  0.5141]
+ [ 8.      0.3284  5.      4.8696  0.0003  0.0013  0.0011  0.3202]
+ [ 9.      0.1243  4.      2.1     0.0004  0.0021 -0.      0.5624]
+ [10.      0.2659  5.      3.8333  0.0005  0.0022  0.0011  0.4295]
+ [11.      0.3294 18.      4.48    0.0117  0.0748 -0.0053  0.3502]
+ [12.      0.1446  3.      2.1818  0.0002  0.0008  0.0005  0.614 ]
+ [13.      0.276  32.      4.8947  0.0122  0.0714  0.0072  0.4042]
+ [14.      0.0029  1.      1.      0.0007  0.0028  0.001   0.8364]
+ [16.      0.2763  5.      3.9444  0.0004  0.0016  0.0001  0.5032]
+ [17.      0.3716 31.      5.8571  0.011   0.0599  0.0007  0.2635]
+ [18.      0.3062  5.      4.0833  0.0005  0.0017  0.0001  0.4724]
+ [19.      0.3402  6.      4.8333  0.0036  0.0122  0.0032  0.3288]]
+
+hold states: train 85, target 79
+
+HOLD states, original policy. Columns: median radius, 90th pct, fraction unstable, period of unstable mode
+  train states / train plant  : 1.141 1.583 0.84   2.0
+  train states / target plant : 1.032 1.089 0.75  11.5
+  target states / target plant: 1.059 1.148 0.75   7.8
+  train states / kp25 delay 0 : 0.970 1.000 0.01  53.9
+  train states / kp50 delay 2 : 1.186 1.271 0.99   8.6
+
+Candidate B (output gain g) at HOLD states, target plant.  [lateral = joints 0,2,4,5,6 ; all = joints 0..6]
+  lateral  g=0.8 | train hold states: 0.986 1.022 0.21  11.2 | target hold states: 1.000 1.065 0.44   8.3 | descent(target states): 1.000 1.026 0.39  10.8
+  lateral  g=0.7 | train hold states: 0.971 1.000 0.08  12.4 | target hold states: 0.998 1.029 0.29   8.6 | descent(target states): 1.000 1.000 0.06  10.6
+  lateral  g=0.6 | train hold states: 0.972 0.993 0.01  73.2 | target hold states: 0.979 1.001 0.10  20.3 | descent(target states): 1.000 1.000 0.00   nan
+  lateral  g=0.5 | train hold states: 0.973 0.984 0.01  78.0 | target hold states: 0.974 0.989 0.08  95.5 | descent(target states): 1.000 1.000 0.00   nan
+  lateral  g=0.4 | train hold states: 0.975 0.985 0.01  84.4 | target hold states: 0.976 0.990 0.08 101.9 | descent(target states): 1.000 1.000 0.00   nan
+  all arm  g=0.8 | train hold states: 0.984 1.018 0.18  11.5 | target hold states: 1.000 1.064 0.44   8.3 | descent(target states): 1.000 1.025 0.37  10.7
+  all arm  g=0.7 | train hold states: 0.977 0.997 0.07  12.1 | target hold states: 0.993 1.028 0.24   8.6 | descent(target states): 1.000 1.000 0.07  10.1
+  all arm  g=0.6 | train hold states: 0.980 0.989 0.00   nan | target hold states: 0.979 1.000 0.04  20.2 | descent(target states): 1.000 1.000 0.01   9.7
+  all arm  g=0.5 | train hold states: 0.984 0.990 0.00   nan | target hold states: 0.981 0.988 0.00   nan | descent(target states): 0.991 1.000 0.00   nan
+  all arm  g=0.4 | train hold states: 0.988 0.992 0.00   nan | target hold states: 0.985 0.991 0.00   nan | descent(target states): 0.992 0.997 0.00   nan
+
+```

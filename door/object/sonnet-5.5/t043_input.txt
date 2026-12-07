@@ -1,0 +1,10 @@
+OUTPUT of code run 23 of at most 150:
+```
+['sys', 'types', 'np', 'NAMES', 'SHAPES', 'NORM', 'OBS_FIELDS', 'load_original', 'load', 'save_edit', 'drop_edit', 'edited', 'current_weights', 'normalize', 'policy_forward', 'policy_act', 'pd', 'os', 'lab', 'tr', 'tg', 'O_tr', 'A_tr', 'R_tr', 'O_tg', 'A_tg', 'R_tg', 'f', 'fld', 'name', 'O', 'd', 'hq', 'hg', 't', 'x_tr', 'x_tg', 'names', 'n', 's', 'i', 'diff', 'idx', 'e', 'jd', 't0', 'dd', 'top', 'summ', 'fail_tr', 'h', 't_h', 't_open', 'handle_vel_by_angle', 'succ_tr', 'act_stats', 'W', 'act', 'win', 'Ot', 'Otr', 'a_t', 'a_tr', 'groups', 'g', 'fl', 'Oc', 'fn', 'ac', 'sc', 'at_angle', 'rows', 'tag', 'df', 'phase_stats', 'r_tr', 'r_tg', 'h1_tr', 'h1_tg', 'W2', 'dm', 'contrib', 'imp', 'j', 'window_stats', 'Vt', 'DHt', 'At', 'Ht', 'Vr', 'DHr', 'Ar', 'Hr', 'lstsq', 'fit', 'nm', 'A_', 'H_', 'D_', 'V_', 'b', 'r2', 'o', 'dp', 'hp', 'off', 'yaw', 'w', 'dfe', 'Worig', 'make_gain', 'clipped', 'Otr_s', 'report', 'Wc', 'notes', 'make_h2e_scale', 'make_combo', 'c', 'h1_of']
+{'env': (), 'seed': (20,), 'success': (20,), 'episode_return': (20,), 'obs': (20, 500, 64), 'actions': (20, 500, 8), 'rewards': (20, 500), 'is_success': (20, 500), 'obs_fields': (16,)}
+ TR (|a| 0.67/0.70); turn pre-clip 0.41 vs 0.59, pull 0.34 vs 0.48. Distributed over many units (top12 = 18%).
+- Replacing gripper obs by train mean restores joint 3/5 push; h2e restores joints 0/1.
+## Candidate A: arm output gain rows0-6 of W2,b2: g=2 -> TG turn |a| 0.40->0.63, but dTR reach 0.18.
+
+
+```

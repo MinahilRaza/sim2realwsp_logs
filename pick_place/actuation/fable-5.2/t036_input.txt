@@ -1,0 +1,20 @@
+OUTPUT of code run 35 of at most 150:
+```
+approach states from step 12 to 10 steps before the first grasp:
+  target original              | open & still (g>0.036, |v|<0.01): n= 992 close share 0.15 med -0.49 | re-opening fast (v>0.02, g>0.030): n= 274 close share 0.51 med +0.02 | closing fast (v<-0.02): n= 401 close share 0.28 med -0.72 | part-closed & still (g<0.032, |v|<0.01): n= 276 close share 0.53 med +0.10
+  target edited                | open & still (g>0.036, |v|<0.01): n= 992 close share 0.01 med -1.25 | re-opening fast (v>0.02, g>0.030): n= 274 close share 0.04 med -0.80 | closing fast (v<-0.02): n= 401 close share 0.24 med -1.09 | part-closed & still (g<0.032, |v|<0.01): n= 276 close share 0.45 med -0.27
+  training (slowed-time window) | open & still (g>0.036, |v|<0.01): n=4737 close share 0.06 med -0.75 | re-opening fast (v>0.02, g>0.030): n= 335 close share 0.47 med -0.05 | closing fast (v<-0.02): n= 508 close share 0.40 med -0.31 | part-closed & still (g<0.032, |v|<0.01): n= 424 close share 0.74 med +1.22
+approach states from step 25 to 10 steps before the first grasp:
+  target original              | open & still (g>0.036, |v|<0.01): n= 969 close share 0.14 med -0.50 | re-opening fast (v>0.02, g>0.030): n= 196 close share 0.44 med -0.12 | closing fast (v<-0.02): n= 341 close share 0.33 med -0.63 | part-closed & still (g<0.032, |v|<0.01): n= 249 close share 0.56 med +0.26
+  target edited                | open & still (g>0.036, |v|<0.01): n= 969 close share 0.01 med -1.26 | re-opening fast (v>0.02, g>0.030): n= 196 close share 0.05 med -0.92 | closing fast (v<-0.02): n= 341 close share 0.28 med -1.03 | part-closed & still (g<0.032, |v|<0.01): n= 249 close share 0.49 med -0.09
+  training (slowed-time window) | open & still (g>0.036, |v|<0.01): n=4247 close share 0.06 med -0.77 | re-opening fast (v>0.02, g>0.030): n= 216 close share 0.56 med +0.20 | closing fast (v<-0.02): n= 456 close share 0.44 med -0.22 | part-closed & still (g<0.032, |v|<0.01): n= 390 close share 0.77 med +1.54
+
+close-command share in open/re-opening finger states by step window (target recorded states): original | edited
+   steps 5-12: n=  15  0.80 | 0.27
+   steps 12-20: n=  59  0.76 | 0.02
+   steps 20-30: n=  87  0.48 | 0.01
+   steps 30-45: n= 182  0.27 | 0.01
+   steps 45-60: n= 207  0.15 | 0.02
+   steps 60-90: n= 336  0.16 | 0.02
+
+```

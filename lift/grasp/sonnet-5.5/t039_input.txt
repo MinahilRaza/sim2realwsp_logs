@@ -1,0 +1,10 @@
+OUTPUT of code run 38 of at most 150:
+```
+clip_obs 10.0  sd[9], sd[56], sd[57]: 0.049438660097951996 0.008334541226050362 0.008280793216804925
+gate sigma>0.1 fraction of all train states: 0.1777 ; target: 0.1755
+time profile of gate>0.1 fraction per 50-step block: [0.91, 0.723, 0.008, 0.027, 0.013, 0.017, 0.019, 0.019, 0.021, 0.019]
+gate on lifted states: max 0.0000 mean 0.00000
+inactive states: arm max|d| mean 0.0167 p99 0.043 ; a7 d mean 0.0036 p99 abs 0.037
+active states: arm max|d| mean 0.0231 ; a7 d mean -0.356 (n=8885)
+
+```

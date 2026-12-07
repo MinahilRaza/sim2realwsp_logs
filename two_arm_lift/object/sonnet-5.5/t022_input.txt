@@ -1,0 +1,20 @@
+OUTPUT of code run 21 of at most 150:
+```
+r 0 speed 0.005 res p 0.0005 res v 0.01227
+r 0 speed 0.01 res p 0.0005 res v 0.01227
+r 0 speed 0.02 res p 0.0005 res v 0.01227
+r 0 speed 0.03 res p 0.0005 res v 0.01227
+r 0 speed 0.05 res p 0.0005 res v 0.01224
+r 0 speed 0.1 res p 0.0004 res v 0.01047
+r 0 speed 0.2 res p 0.00032 res v 0.00863
+best 0.2 [0.8048 0.0252 0.0033 0.0044] [-4.3782  0.2472  0.074   0.0976]
+r 1 speed 0.005 res p 0.00036 res v 0.00851
+r 1 speed 0.01 res p 0.00036 res v 0.00851
+r 1 speed 0.02 res p 0.00036 res v 0.00851
+r 1 speed 0.03 res p 0.00036 res v 0.00851
+r 1 speed 0.05 res p 0.00035 res v 0.00844
+r 1 speed 0.1 res p 0.00026 res v 0.00645
+r 1 speed 0.2 res p 0.00021 res v 0.00559
+best 0.2 [0.794  0.024  0.0034 0.0047] [-4.5341  0.2522  0.0751  0.1023]
+
+```

@@ -1,0 +1,19 @@
+OUTPUT of code run 31 of at most 150:
+```
+train alpha,beta 0.438 0.0864  target 0.641 0.1023
+train-states
+  R0     reach0-25 all 0.0287 j1 0.0455 | grasp25-60 all 0.0205 j1 0.0298 | lift60-120 all 0.0161 j1 0.0199 | hold150+ all 0.0077 j1 0.0047
+  V1     reach0-25 all 0.0152 j1 0.0452 | grasp25-60 all 0.0096 j1 0.0182 | lift60-120 all 0.0067 j1 0.0067 | hold150+ all 0.0023 j1 0.0008
+  V2     reach0-25 all 0.0107 j1 0.0136 | grasp25-60 all 0.0119 j1 0.0348 | lift60-120 all 0.0101 j1 0.0305 | hold150+ all 0.0044 j1 0.0152
+  D1     reach0-25 all 0.0118 j1 0.0209 | grasp25-60 all 0.0131 j1 0.0426 | lift60-120 all 0.0102 j1 0.0308 | hold150+ all 0.0036 j1 0.0096
+  D2     reach0-25 all 0.0140 j1 0.0369 | grasp25-60 all 0.0137 j1 0.0473 | lift60-120 all 0.0108 j1 0.0352 | hold150+ all 0.0031 j1 0.0062
+  ideal  reach0-25 all 0.0010 j1 0.0015 | grasp25-60 all 0.0010 j1 0.0010 | lift60-120 all 0.0008 j1 0.0007 | hold150+ all 0.0003 j1 0.0002
+target-states
+  R0     reach0-25 all 0.0355 j1 0.0604 | grasp25-60 all 0.0227 j1 0.0354 | lift60-120 all 0.0189 j1 0.0272 | hold150+ all 0.0113 j1 0.0139
+  V1     reach0-25 all 0.0160 j1 0.0570 | grasp25-60 all 0.0095 j1 0.0175 | lift60-120 all 0.0066 j1 0.0101 | hold150+ all 0.0030 j1 0.0035
+  V2     reach0-25 all 0.0102 j1 0.0170 | grasp25-60 all 0.0119 j1 0.0340 | lift60-120 all 0.0097 j1 0.0313 | hold150+ all 0.0062 j1 0.0258
+  D1     reach0-25 all 0.0207 j1 0.0901 | grasp25-60 all 0.0165 j1 0.0660 | lift60-120 all 0.0122 j1 0.0488 | hold150+ all 0.0063 j1 0.0263
+  D2     reach0-25 all 0.0214 j1 0.0951 | grasp25-60 all 0.0180 j1 0.0769 | lift60-120 all 0.0130 j1 0.0545 | hold150+ all 0.0060 j1 0.0243
+  ideal  reach0-25 all 0.0014 j1 0.0020 | grasp25-60 all 0.0015 j1 0.0012 | lift60-120 all 0.0010 j1 0.0009 | hold150+ all 0.0006 j1 0.0005
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of code run 28 of at most 150:
+```
+train turn ref                         [ 0.83  0.99  0.68  0.82 -0.13  0.44  0.1   0.03]
+original                     stall: [ 0.54  0.11  0.99  1.   -0.47  0.64 -0.17 -0.09] | tr-app 0.000 | tr-tur 0.000 | tr-rel 0.000 | tg-succ-turn 0.000 | tg-rel 0.000
+SAVED re-route               stall: [ 0.98  0.92  0.8   0.99 -0.7   0.89  0.14  0.6 ] | tr-app 0.040 | tr-tur 0.049 | tr-rel 0.062 | tg-succ-turn 0.027 | tg-rel 0.309
+alt A: gain x1.25            stall: [ 0.66  0.12  1.    1.   -0.59  0.79 -0.21 -0.09] | tr-app 0.049 | tr-tur 0.062 | tr-rel 0.062 | tg-succ-turn 0.058 | tg-rel 0.061
+alt A: gain x1.5             stall: [ 0.77  0.11  1.    1.   -0.7   0.89 -0.25 -0.09] | tr-app 0.091 | tr-tur 0.107 | tr-rel 0.104 | tg-succ-turn 0.098 | tg-rel 0.112
+alt B: lead 0.10s            stall: [ 0.54  0.11  0.99  0.99 -0.47  0.63 -0.17 -0.09] | tr-app 0.025 | tr-tur 0.023 | tr-rel 0.017 | tg-succ-turn 0.034 | tg-rel 0.016
+alt B: lead 0.15s            stall: [ 0.55  0.11  0.99  0.99 -0.47  0.63 -0.17 -0.09] | tr-app 0.037 | tr-tur 0.034 | tr-rel 0.026 | tg-succ-turn 0.050 | tg-rel 0.024
+alt C: quats x0.25           stall: [ 0.67  0.63  0.99  0.99 -0.95  0.59 -0.35  0.16] | tr-app 0.095 | tr-tur 0.127 | tr-rel 0.110 | tg-succ-turn 0.111 | tg-rel 0.192
+mismatch to pi(obs_t+2): original 0.174, lead 0.10 0.177, lead 0.15 0.179
+cos(dA, dB) = 1.0000
+d from eps 2,4,5,11          stall: [ 0.98  0.91  0.8   0.99 -0.7   0.89  0.14  0.61] | tr-app 0.040 | tr-tur 0.048 | tr-rel 0.062 | tg-succ-turn 0.028 | tg-rel 0.309
+d from eps 12,13,14,15       stall: [ 0.98  0.92  0.81  0.99 -0.7   0.89  0.14  0.6 ] | tr-app 0.041 | tr-tur 0.049 | tr-rel 0.062 | tg-succ-turn 0.027 | tg-rel 0.308
+
+```

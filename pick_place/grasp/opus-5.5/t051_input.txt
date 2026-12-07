@@ -1,0 +1,38 @@
+OUTPUT of code run 49 of at most 150:
+```
+     seed    label grasp lift carry place back_off
+100     0  failure    no   no    no    no       no
+101     1  success   117  145   173   196      196
+102     2  success    69   69    no    99       99
+103     3  failure    no   no    no    no       no
+104     4  failure   110  174   198    no       no
+105     5  success   104  125   146   169      169
+106     6  success    no   no    no   133      133
+107     7  success    82   94   124   145      145
+108     8  success    no   no    no   117      117
+109     9  failure    no   no    no    no       no
+110    10  failure    no   no    no    no       no
+111    11  success   100  123   149   165      165
+112    12  success    84   84   106   134      134
+113    13  success   107  135    no   177      177
+114    14  failure    no   no    no    no       no
+115    15  success    69   80    97   116      116
+116    17  failure   112  161   181    no       no
+117    18  failure    no   no    no    no       no
+118    21  failure    no   no    no    no       no
+119    22  failure    no   no    no    no       no
+target successes final milk pos:
+   1 [-0.005  0.222  0.855]
+   2 [-0.047  0.148  0.881]
+   5 [0.003 0.221 0.856]
+   6 [-0.044  0.179  0.881]
+   7 [0.008 0.176 0.857]
+   8 [-0.019  0.228  0.882]
+   11 [-0.032  0.183  0.881]
+   12 [-0.022  0.232  0.878]
+   13 [-0.026  0.205  0.881]
+   15 [-0.068  0.203  0.873]
+train succ final x mean/sd/min -0.007 0.032 -0.059  y mean/sd/max 0.169 0.042 0.238
+train release lag after carry onset: n 75 pct>4 0.133 pct>8 0.027 pct>12 0.013 [2.  3.  5.  6.3]
+
+```

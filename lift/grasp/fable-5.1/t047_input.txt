@@ -1,0 +1,28 @@
+OUTPUT of code run 46 of at most 150:
+```
+finger norm means [ 0.025 -0.025  0.    -0.   ] stds [0.008 0.008 0.015 0.016]
+algebra check max |diff| (pos): 7.172551050316223e-08
+pos-sym: train mean|da| 0.0050  frac any>0.1 0.0075  frac any>0.3 0.0003  a7 flips 0.0007
+pos+vel-sym: train mean|da| 0.0061  frac any>0.1 0.0155  frac any>0.3 0.0017  a7 flips 0.0013
+tg ep 0: steps changed>0.3:   8 (t 95..323), mean dz orig -0.19 -> new -1.01 mm/step, a7 0.66->0.83, asym 0.008
+tg ep 1: steps changed>0.3:   0
+tg ep 2: steps changed>0.3:   0
+tg ep 3: steps changed>0.3:   1 (t 90..90), mean dz orig 0.29 -> new -0.60 mm/step, a7 1.00->1.00, asym 0.007
+tg ep 4: steps changed>0.3:   0
+tg ep 5: steps changed>0.3:   0
+tg ep 6: steps changed>0.3: 280 (t 90..498), mean dz orig -0.14 -> new 0.77 mm/step, a7 0.50->0.51, asym 0.020
+tg ep 7: steps changed>0.3:   1 (t 96..96), mean dz orig 0.57 -> new -0.15 mm/step, a7 1.00->1.00, asym 0.002
+tg ep 8: steps changed>0.3:   4 (t 99..349), mean dz orig 0.72 -> new -0.39 mm/step, a7 0.69->0.94, asym 0.009
+tg ep 9: steps changed>0.3:   0
+tg ep10: steps changed>0.3:   1 (t 85..85), mean dz orig -1.11 -> new -1.77 mm/step, a7 1.00->1.00, asym 0.003
+tg ep11: steps changed>0.3:   1 (t 101..101), mean dz orig -1.11 -> new -0.46 mm/step, a7 1.00->1.00, asym 0.001
+tg ep12: steps changed>0.3:   0
+tg ep13: steps changed>0.3:   0
+tg ep14: steps changed>0.3:   0
+tg ep15: steps changed>0.3:   2 (t 92..93), mean dz orig 1.04 -> new 0.47 mm/step, a7 0.72->0.90, asym 0.002
+tg ep16: steps changed>0.3: 361 (t 90..457), mean dz orig 0.09 -> new 1.18 mm/step, a7 0.54->0.51, asym 0.022
+tg ep17: steps changed>0.3:   0
+tg ep18: steps changed>0.3: 193 (t 85..411), mean dz orig -0.38 -> new 0.45 mm/step, a7 0.41->0.41, asym 0.023
+tg ep19: steps changed>0.3:   2 (t 96..97), mean dz orig 0.61 -> new -0.16 mm/step, a7 0.97->1.00, asym 0.004
+
+```

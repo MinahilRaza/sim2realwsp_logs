@@ -1,0 +1,24 @@
+OUTPUT of code run 61 of at most 150:
+```
+ep  0: first full-open t= 70  d at that time 0.014 | close-cmd windows after: n=236 min dg5=-0.00000 | mid-open close near handle: n=  1 mean dg3=-0.00170
+ep  1: first full-open t= 60  d at that time 0.016 | close-cmd windows after: n=277 min dg5=-0.00003 | mid-open close near handle: n=  0 mean dg3=+nan
+ep  2: first full-open t= 81  d at that time 0.020 | close-cmd windows after: n= 11 min dg5=-0.00008 | mid-open close near handle: n=  1 mean dg3=+0.00400
+ep  3: first full-open t= 64  d at that time 0.019 | close-cmd windows after: n=272 min dg5=-0.00001 | mid-open close near handle: n=  0 mean dg3=+nan
+ep  4: first full-open t= 52  d at that time 0.022 | close-cmd windows after: n=  7 min dg5=-0.00000 | mid-open close near handle: n=  0 mean dg3=+nan
+ep  5: first full-open t= -1  d at that time nan | close-cmd windows after: n=  0 min dg5=+nan | mid-open close near handle: n=  0 mean dg3=+nan
+ep  6: first full-open t= 62  d at that time 0.024 | close-cmd windows after: n=296 min dg5=-0.00004 | mid-open close near handle: n=  0 mean dg3=+nan
+ep  7: first full-open t=102  d at that time 0.029 | close-cmd windows after: n=214 min dg5=-0.00003 | mid-open close near handle: n=  0 mean dg3=+nan
+ep  8: first full-open t= 57  d at that time 0.018 | close-cmd windows after: n=294 min dg5=-0.00019 | mid-open close near handle: n=  0 mean dg3=+nan
+ep  9: first full-open t=357  d at that time 0.033 | close-cmd windows after: n=  0 min dg5=+nan | mid-open close near handle: n=  0 mean dg3=+nan
+ep 10: first full-open t= 56  d at that time 0.015 | close-cmd windows after: n=277 min dg5=-0.00001 | mid-open close near handle: n=  0 mean dg3=+nan
+ep 11: first full-open t= 54  d at that time 0.026 | close-cmd windows after: n= 42 min dg5=-0.00020 | mid-open close near handle: n= 26 mean dg3=+0.00015
+ep 12: first full-open t= 57  d at that time 0.023 | close-cmd windows after: n=  0 min dg5=+nan | mid-open close near handle: n=  0 mean dg3=+nan
+ep 13: first full-open t= 57  d at that time 0.023 | close-cmd windows after: n= 78 min dg5=-0.00022 | mid-open close near handle: n= 34 mean dg3=+0.00066
+ep 14: first full-open t=113  d at that time 0.034 | close-cmd windows after: n=  0 min dg5=+nan | mid-open close near handle: n=  0 mean dg3=+nan
+ep 15: first full-open t= 56  d at that time 0.020 | close-cmd windows after: n=  0 min dg5=+nan | mid-open close near handle: n=  0 mean dg3=+nan
+ep 16: first full-open t= 63  d at that time 0.019 | close-cmd windows after: n=272 min dg5=-0.00002 | mid-open close near handle: n=  1 mean dg3=-0.00072
+ep 17: first full-open t= 68  d at that time 0.027 | close-cmd windows after: n=286 min dg5=-0.00009 | mid-open close near handle: n=132 mean dg3=+0.00024
+ep 18: first full-open t= 55  d at that time 0.017 | close-cmd windows after: n=294 min dg5=-0.00002 | mid-open close near handle: n=  0 mean dg3=+nan
+ep 19: first full-open t= 62  d at that time 0.016 | close-cmd windows after: n=250 min dg5=-0.00000 | mid-open close near handle: n=  0 mean dg3=+nan
+
+```

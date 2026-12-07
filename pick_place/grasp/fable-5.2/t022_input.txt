@@ -1,0 +1,26 @@
+OUTPUT of code run 21 of at most 150:
+```
+orig weights, TRAIN gripper model      n=84 | grip step minus training grip step: median +0, 10-90 pct [-2,+1], no grip 0 | opening at lift onset minus carton width: median 0.0 mm, 90th pct 12.1 | release step minus training-model release: median +0, 10-90 pct [+0,+0], none 0
+orig weights, TARGET gripper model     n=84 | grip step minus training grip step: median +7, 10-90 pct [+3,+12], no grip 0 | opening at lift onset minus carton width: median 15.4 mm, 90th pct 24.0 | release step minus training-model release: median +20, 10-90 pct [+16,+28], none 61
+training-model release vs observed fingers +3mm: -2.0
+
+seed | predicted (training trajectory + target gripper): grip delay, opening deficit at lift | actual target: grasp, lift, place, success
+  0 | grip delay +12 steps, deficit at lift  37.4 mm, release delay -131 | grasp n lift n place n F
+  1 | grip delay +10 steps, deficit at lift  15.2 mm, release delay -170 | grasp Y lift Y place Y S
+  2 | grip delay  +7 steps, deficit at lift  22.4 mm, release delay -92 | grasp Y lift Y place Y S
+  3 | grip delay +12 steps, deficit at lift  29.0 mm, release delay -188 | grasp n lift n place n F
+  4 | grip delay  +9 steps, deficit at lift  14.0 mm, release delay -181 | grasp Y lift Y place n F
+  6 | grip delay  +6 steps, deficit at lift  17.4 mm, release delay -121 | grasp n lift n place Y S
+  7 | grip delay  +8 steps, deficit at lift  12.3 mm, release delay -142 | grasp Y lift Y place Y S
+  8 | grip delay  +8 steps, deficit at lift  14.6 mm, release delay -109 | grasp n lift n place Y S
+  9 | grip delay  +2 steps, deficit at lift   6.3 mm, release delay -115 | grasp n lift n place n F
+ 10 | grip delay  +6 steps, deficit at lift  12.8 mm, release delay -109 | grasp n lift n place n F
+ 11 | grip delay  +7 steps, deficit at lift  20.2 mm, release delay +19 | grasp Y lift Y place Y S
+ 12 | grip delay  +2 steps, deficit at lift  19.0 mm, release delay +20 | grasp Y lift Y place Y S
+ 13 | grip delay +14 steps, deficit at lift  27.3 mm, release delay +16 | grasp Y lift Y place Y S
+ 14 | grip delay  +7 steps, deficit at lift  20.0 mm, release delay +22 | grasp n lift n place n F
+ 15 | grip delay  +6 steps, deficit at lift   9.6 mm, release delay -106 | grasp Y lift Y place Y S
+ 17 | grip delay +12 steps, deficit at lift  27.8 mm, release delay -171 | grasp Y lift Y place n F
+ 18 | grip delay  +9 steps, deficit at lift  17.3 mm, release delay +22 | grasp n lift n place n F
+
+```

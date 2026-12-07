@@ -1,0 +1,12 @@
+OUTPUT of code run 28 of at most 150:
+```
+stall j1 pre-clip r0,r1: 1.13 0.96  approach: 3.23 2.59
+stall with g2h from approach: j1 r0 +1.32  r1 +1.35
+stall with pot/handles from approach: j1 r0 +1.20  r1 +1.09
+stall with jpos from approach: j1 r0 +2.25  r1 +1.60
+stall with jvel from approach: j1 r0 +1.85  r1 +1.28
+stall with jacc from approach: j1 r0 +1.26  r1 +1.14
+stall with eef from approach: j1 r0 +1.45  r1 +1.24
+stall with grip from approach: j1 r0 +1.40  r1 +1.17
+
+```

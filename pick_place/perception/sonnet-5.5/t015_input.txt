@@ -1,0 +1,9 @@
+OUTPUT of code run 14 of at most 150:
+```
+policy reproduces recorded train actions: 2.9802265766321057e-08
+bias both mean|da| pre-grasp joints 0.0952 post 0.063 gripper pre 0.0698
+bias mp only mean|da| pre-grasp joints 0.0124 post 0.0073 gripper pre 0.0135
+bias m2e only mean|da| pre-grasp joints 0.0867 post 0.0565 gripper pre 0.0594
+noise only pre joints 0.0167 post 0.0116 gripper pre 0.0199
+
+```

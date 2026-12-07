@@ -1,0 +1,10 @@
+OUTPUT of code run 48 of at most 150:
+```
+n 36871 R2 eef_pos [0.982 0.979 0.979] eef_quat [0.97  0.988 0.982 0.97 ] site [0.987 0.989 0.985 0.974] cube_pos [0.965 0.967 0.931] cube_quat [0.111 0.042 0.139 0.392]
+Jz(fitted)  [-0.0451 -0.5394 -0.003   0.2627  0.0042  0.1038  0.0078] 
+Jz(stored)  [-0.0471 -0.5518 -0.0007  0.2707  0.0055  0.101   0.0059]
+target cond(M) median 23.2 | 7-D rise mm E1 median 3.5 [3.0, 4.6]  E2 median 5.1 [4.3, 6.7] | u.M.u median -20.89
+train cond(M) median 21.7 | 7-D rise mm E1 median 3.1 [2.9, 3.8]  E2 median 4.5 [4.2, 5.6] | u.M.u median -24.91
+target per-ep 7-D rise E1 (mm): [3.4, 3.8, nan, 4.2, 3.7, 3.5, 3.3, 3.1, 3.6, 3.8, 4.8, 3.6, 3.2, 2.9, 3.5, 4.6, 3.2, 3.0, 3.2, 3.1]
+
+```

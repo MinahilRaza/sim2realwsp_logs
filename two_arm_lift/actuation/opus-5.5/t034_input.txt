@@ -1,0 +1,22 @@
+OUTPUT of code run 33 of at most 150:
+```
+edited: ['W0', 'W1', 'W2', 'b0', 'b1', 'b2']
+max diff saved vs in-memory A: 0.0
+action check: 0.0
+['b0.npy', 'W0.npy', 'b2.npy', 'b1.npy', 'W1.npy', 'W2.npy']
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-33>", line 12, in <module>
+    notes = """# Notes (TwoArmLift target repair)
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    ...<15 lines>...
+    - Units used in A: L0 %s, L1 %s, g0=0.02, g1=1.
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    """ % (L0, L1)
+    ~~~~^~~~~~~~~~
+TypeError: %o format: an integer is required, not list
+
+```

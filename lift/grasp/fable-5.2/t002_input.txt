@@ -1,0 +1,68 @@
+OUTPUT of code run 1 of at most 150:
+```
+train keys ['env', 'seed', 'success', 'episode_return', 'obs', 'actions', 'rewards', 'is_success', 'obs_fields']
+env () ()
+seed (100,) (20,)
+success (100,) (20,)
+episode_return (100,) (20,)
+obs (100, 500, 60) (20, 500, 60)
+actions (100, 500, 8) (20, 500, 8)
+rewards (100, 500) (20, 500)
+is_success (100, 500) (20, 500)
+obs_fields (13,) (13,)
+file                 label  
+target_rollouts.npz  success    17
+                     failure     3
+train_rollouts.npz   success    91
+                     failure     9
+Name: count, dtype: int64
+                     count      mean  ...       75%     max
+file                                  ...                  
+target_rollouts.npz   20.0  356.4915  ...  417.5050  424.22
+train_rollouts.npz   100.0  395.2025  ...  418.1925  424.21
+
+[2 rows x 8 columns]
+OBS_FIELDS {'cube_pos': slice(0, 3, None), 'cube_quat': slice(3, 7, None), 'gripper_to_cube_pos': slice(7, 10, None), 'joint_pos': slice(10, 17, None), 'joint_pos_cos': slice(17, 24, None), 'joint_pos_sin': slice(24, 31, None), 'joint_vel': slice(31, 38, None), 'joint_acc': slice(38, 45, None), 'eef_pos': slice(45, 48, None), 'eef_quat': slice(48, 52, None), 'eef_quat_site': slice(52, 56, None), 'gripper_qpos': slice(56, 58, None), 'gripper_qvel': slice(58, 60, None)}
+NAMES ['W0', 'b0', 'W1', 'b1', 'W2', 'b2'] SHAPES {'W0': (256, 60), 'b0': (256,), 'W1': (256, 256), 'b1': (256,), 'W2': (8, 256), 'b2': (8,)}
+NORM keys {'obs_mean': (60,), 'obs_var': (60,), 'epsilon': (), 'clip_obs': ()}
+train success 0.91 target success 0.85
+train success first 20 [1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1]
+target success         [1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 0 0 1 1 1]
+train return first 20  [413.7 414.2 417.9 418.2 424.2 413.2 410.5 415.6 378.4 417.8 420.1 409.7 414.3 415.8 418.1 315.1 352.7 411.3 349.  413.9]
+target return          [315.8 414.3 417.4 418.2 424.2 413.3 208.9 415.6 318.6 417.8 420.1 409.9 413.9 415.8 418.1 109.6 156.6 410.8 197.8 413.2]
+max |obs diff| at step 0 per obs dim:
+  cube_pos               [0. 0. 0.]
+  cube_quat              [0. 0. 0. 0.]
+  gripper_to_cube_pos    [0. 0. 0.]
+  joint_pos              [0. 0. 0. 0. 0. 0. 0.]
+  joint_pos_cos          [0. 0. 0. 0. 0. 0. 0.]
+  joint_pos_sin          [0. 0. 0. 0. 0. 0. 0.]
+  joint_vel              [0. 0. 0. 0. 0. 0. 0.]
+  joint_acc              [0. 0. 0. 0. 0. 0. 0.]
+  eef_pos                [0. 0. 0.]
+  eef_quat               [0. 0. 0. 0.]
+  eef_quat_site          [0. 0. 0. 0.]
+  gripper_qpos           [0. 0.]
+  gripper_qvel           [0. 0.]
+0 first step with obs diff > 1e-3: 57  max cube z train/target: 0.866 / 0.867
+1 first step with obs diff > 1e-3: 91  max cube z train/target: 0.861 / 0.858
+2 first step with obs diff > 1e-3: 87  max cube z train/target: 0.857 / 0.858
+3 first step with obs diff > 1e-3: 37  max cube z train/target: 0.865 / 0.872
+4 first step with obs diff > 1e-3: 82  max cube z train/target: 0.865 / 0.862
+5 first step with obs diff > 1e-3: 94  max cube z train/target: 0.868 / 0.867
+6 first step with obs diff > 1e-3: 8  max cube z train/target: 0.870 / 0.833
+7 first step with obs diff > 1e-3: 40  max cube z train/target: 0.873 / 0.872
+8 first step with obs diff > 1e-3: 97  max cube z train/target: 0.868 / 0.869
+9 first step with obs diff > 1e-3: 56  max cube z train/target: 0.860 / 0.859
+10 first step with obs diff > 1e-3: 85  max cube z train/target: 0.861 / 0.866
+11 first step with obs diff > 1e-3: 100  max cube z train/target: 0.876 / 0.872
+12 first step with obs diff > 1e-3: 95  max cube z train/target: 0.869 / 0.869
+13 first step with obs diff > 1e-3: 93  max cube z train/target: 0.872 / 0.869
+14 first step with obs diff > 1e-3: 80  max cube z train/target: 0.872 / 0.868
+15 first step with obs diff > 1e-3: 11  max cube z train/target: 0.869 / 0.832
+16 first step with obs diff > 1e-3: 77  max cube z train/target: 0.867 / 0.833
+17 first step with obs diff > 1e-3: 98  max cube z train/target: 0.869 / 0.867
+18 first step with obs diff > 1e-3: 78  max cube z train/target: 0.859 / 0.860
+19 first step with obs diff > 1e-3: 7  max cube z train/target: 0.865 / 0.863
+
+```

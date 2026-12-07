@@ -1,0 +1,16 @@
+OUTPUT of code run 10 of at most 150:
+```
+kp 20 [0.99 0.99 0.99 1.   1.   1.  ]
+kp 25 [0.99 0.99 1.   1.   1.   1.  ]
+kp 30 [0.99 0.99 1.   1.   1.   1.  ]
+kp 35 [0.99 1.   1.   1.   1.   0.99]
+kp 40 [0.99 1.   1.   1.   1.   0.99]
+kp 50 [1.   1.   1.   0.99 0.99 0.97]
+scales: 0.6..1.1
+train sanity (delay0, kp50, s1): 0.999
+zeta 0.7 [np.float64(0.9957), np.float64(0.9919), np.float64(0.986), np.float64(0.978), np.float64(0.956)]
+zeta 1.0 [np.float64(0.9989), np.float64(0.9989), np.float64(0.9977), np.float64(0.9951), np.float64(0.9858)]
+zeta 1.3 [np.float64(0.9942), np.float64(0.9962), np.float64(0.9976), np.float64(0.9981), np.float64(0.9966)]
+zeta 1.6 [np.float64(0.9835), np.float64(0.9862), np.float64(0.9888), np.float64(0.991), np.float64(0.994)]
+
+```

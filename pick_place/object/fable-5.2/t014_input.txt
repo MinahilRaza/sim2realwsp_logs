@@ -1,0 +1,13 @@
+OUTPUT of code run 13 of at most 150:
+```
+IK residual 3.3306690738754696e-16 mean dq for -3.8 cm: [ 0.015  0.104 -0.014  0.048  0.009  0.057  0.002] std [0.007 0.002 0.008 0.003 0.005 0.004 0.002]
+eef z before/after [0.96  0.974 0.96 ] [0.922 0.936 0.922] rel before/after [[-0.009  0.019  0.083]
+ [ 0.027  0.058  0.12 ]
+ [-0.032  0.013  0.054]] [[ 0.009  0.015  0.05 ]
+ [ 0.046  0.054  0.087]
+ [-0.021  0.009  0.018]]
+axis 0 corr(cmd, actual next-step motion) 0.851 slope 0.109
+axis 1 corr(cmd, actual next-step motion) 0.871 slope 0.119
+axis 2 corr(cmd, actual next-step motion) 0.861 slope 0.112
+
+```

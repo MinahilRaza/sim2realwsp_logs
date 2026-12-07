@@ -1,0 +1,14 @@
+OUTPUT of code run 11 of at most 150:
+```
+compartment x in [-0.095,0.10], y in [0.035,0.28]
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-11>", line 16, in <module>
+    print(name, 'n',len(ys), 'y before', ys[:,0].round(3), '\n   y after', ys[:,1].round(3))
+                                         ~~^^^^^
+IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed
+
+```

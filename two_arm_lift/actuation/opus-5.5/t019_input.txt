@@ -1,0 +1,30 @@
+OUTPUT of code run 18 of at most 150:
+```
+train robot0 vel power by band (Hz): [10.6, 6.58, 0.87, 0.64, 40.79, 6.96]  peak f=6.91
+train robot1 vel power by band (Hz): [13.93, 7.82, 1.39, 0.97, 41.06, 8.0]  peak f=6.91
+train action sign-flip rate steps 150-500 robot0 0.321 robot1 0.322
+target robot0 vel power by band (Hz): [82.41, 78.75, 4.71, 2.58, 61.34, 6.86]  peak f=0.51
+target robot1 vel power by band (Hz): [42.03, 25.68, 3.32, 2.26, 68.19, 8.53]  peak f=6.74
+target action sign-flip rate steps 150-500 robot0 0.391 robot1 0.444
+seed  0 F  target >3Hz 230.52  1.5-3Hz 153.63  <1.5Hz 8199.77 | train >3Hz 606.16 1.5-3Hz 3.04
+seed  1 S  target >3Hz 769.42  1.5-3Hz 6.22  <1.5Hz 502.54 | train >3Hz 645.46 1.5-3Hz 5.07
+seed  2 S  target >3Hz 548.55  1.5-3Hz 10.28  <1.5Hz 1082.89 | train >3Hz 646.31 1.5-3Hz 7.90
+seed  3 S  target >3Hz 0.30  1.5-3Hz 0.26  <1.5Hz 8.47 | train >3Hz 0.04 1.5-3Hz 0.05
+seed  4 S  target >3Hz 743.64  1.5-3Hz 47.98  <1.5Hz 378.76 | train >3Hz 664.44 1.5-3Hz 3.32
+seed  5 F  target >3Hz 42.47  1.5-3Hz 18.40  <1.5Hz 107.11 | train >3Hz 3.79 1.5-3Hz 2.47
+seed  6 S  target >3Hz 744.02  1.5-3Hz 8.58  <1.5Hz 563.09 | train >3Hz 609.23 1.5-3Hz 4.28
+seed  7 F  target >3Hz 562.82  1.5-3Hz 18.72  <1.5Hz 745.64 | train >3Hz 23.04 1.5-3Hz 0.93
+seed  8 F  target >3Hz 502.67  1.5-3Hz 137.01  <1.5Hz 4678.31 | train >3Hz 663.43 1.5-3Hz 4.15
+seed  9 F  target >3Hz 607.68  1.5-3Hz 14.84  <1.5Hz 71.76 | train >3Hz 0.05 1.5-3Hz 0.05
+seed 10 F  target >3Hz 561.94  1.5-3Hz 7.77  <1.5Hz 63.07 | train >3Hz 0.06 1.5-3Hz 0.08
+seed 11 S  target >3Hz 668.43  1.5-3Hz 4.29  <1.5Hz 295.51 | train >3Hz 479.46 1.5-3Hz 21.48
+seed 12 S  target >3Hz 651.61  1.5-3Hz 5.38  <1.5Hz 65.82 | train >3Hz 617.54 1.5-3Hz 4.05
+seed 13 S  target >3Hz 0.03  1.5-3Hz 0.02  <1.5Hz 1.56 | train >3Hz 0.02 1.5-3Hz 0.02
+seed 14 F  target >3Hz 737.32  1.5-3Hz 122.72  <1.5Hz 1585.49 | train >3Hz 493.48 1.5-3Hz 6.68
+seed 15 F  target >3Hz 797.98  1.5-3Hz 16.87  <1.5Hz 1001.89 | train >3Hz 647.94 1.5-3Hz 3.56
+seed 16 S  target >3Hz 798.72  1.5-3Hz 9.45  <1.5Hz 346.51 | train >3Hz 615.33 1.5-3Hz 3.14
+seed 17 S  target >3Hz 683.77  1.5-3Hz 3.02  <1.5Hz 152.25 | train >3Hz 567.27 1.5-3Hz 3.04
+seed 18 F  target >3Hz 214.72  1.5-3Hz 64.36  <1.5Hz 2474.22 | train >3Hz 0.10 1.5-3Hz 0.12
+seed 19 F  target >3Hz 42.75  1.5-3Hz 9.24  <1.5Hz 237.76 | train >3Hz 0.02 1.5-3Hz 0.03
+
+```

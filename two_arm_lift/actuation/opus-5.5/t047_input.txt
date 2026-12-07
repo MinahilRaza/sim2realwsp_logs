@@ -1,0 +1,49 @@
+OUTPUT of code run 46 of at most 150:
+```
+def eval_cand(Wx, name):
+    line = '%-16s' % name
+    for lab_, d in [('train', tr), ('target', tg)]:
+        line += ' %s v-mis %.4f' % (lab_, plant_mismatch(Wx, d)[1])
+    for lab_, OB in [('train', OBS_free_tr), ('target', OBS_free_tg)]:
+        Mref = closed_loop_M(*JC[(lab_,'orig')], kd=14.14); Jx = jac_robot0(Wx, OB)[:3]
+        line += ' | %s qv8 tgt %.3f trn %.3f' % (lab_, np.median(mdist_qv(closed_loop_M(*Jx, kd=7.07),Mref,8)), np.median(mdist_qv(closed_loop_M(*Jx, kd=14.14),Mref,8)))
+    o = tg['obs'].reshape(-1,119); dA = np.abs(act(Wx,o)-act(W,o))
+    line += ' | tgt mean|dA| r0arm %.3f grip0 %.3f r1 %.3f' % (dA[:,0:7].mean(), dA[:,7].mean(), dA[:,8:16].mean())
+    print(line)
+
+-----
+def model_rollout(Wx, o_start, kd0, kd1=14.14, n=15, kp=50.0, acc_mode='ctrl'):
+    o_ = o_start.astype(float).copy(); traj=[o_.copy()]; acts=[]
+    C = {0: coeffs(kp, kd0), 1: coeffs(kp, kd1)}; KD = {0: kd0, 1: kd1}
+    for t in range(n):
+        a = act(Wx, o_[None])[0]; acts.append(a)
+        for r in (0,1):
+            R_ = ROB[r]; q = o_[R_['q']]; v = o_[R_['v']]; u = 0.05*a[R_['ao']:R_['ao']+7]
+            al,be,ga,de = C[r]; q2 = q + al*u + be*v; v2 = ga*u + de*v
+            acc = kp*(q + u - q2) - KD[r]*v2 if acc_mode=='ctrl' else (v2-v)/0.05
+            o_ = recompute(o_, r, q2, v2, acc)
+        traj.append(o_.copy())
+    return np.array(traj), np.array(acts)
+
+-----
+def mdist_qv(M, Mref, k=1):
+    Mk = np.linalg.matrix_power(Dsc@M@Dinv, k)[:, :14, :14]; Rk = np.linalg.matrix_power(Dsc@Mref@Dinv, k)[:, :14, :14]
+    return np.linalg.norm(Mk - Rk, axis=(1,2)) / np.linalg.norm(Rk - np.eye(14)[None], axis=(1,2))
+
+-----
+def build_A(s=0.87, K=2.0, L0=L0, L1=L1, joints=range(7), g0=0.02, g1=1.0):
+    E = {k: W[k].astype(np.float64).copy() for k in W}
+    for k, m in zip(L0, L1):
+        E['b1'] += E['W1'][:, k] * m0[k]; E['W1'][:, k] = 0.0
+    for k, m in zip(L0, L1):
+        E['b2'] += E['W2'][:, m] * m1[m]; E['W2'][:, m] = 0.0
+    E['W2'][0:7] *= s; E['b2'][0:7] *= s
+    for k, m, j in zip(L0, L1, joints):
+        E['W0'][k, :] = 0.0; E['W0'][k, 40+j] = g0; E['b0'][k] = 0.0
+        E['W1'][m, :] = 0.0; E['W1'][m, k] = g1; E['b1'][m] = 0.0
+        E['W2'][j, m] = -K * sig[40+j] / (g0*g1); E['b2'][j] += -K * mu[40+j]
+    return {k: E[k].astype(W[k].dtype) for k in E}
+
+-----
+
+```

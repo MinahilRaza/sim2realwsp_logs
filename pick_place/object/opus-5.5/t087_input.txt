@@ -1,0 +1,152 @@
+OUTPUT of code run 86 of at most 150:
+```
+[(5, 'rel_check'), (6, 'show'), (7, 'lying'), (8, 'closed_states'), (9, 'dh'), (10, 'cmd_disp'), (10, 'fk_batch'), (10, 'fk_eef'), (11, 'act'), (11, 'windows'), (13, 'shift_milk_z'), (15, 'cfgs'), (15, 'dq_up'), (17, 'trace'), (19, 'build_edit'), (19, 'transform_const'), (19, 'transform_exact'), (21, 'grip_integrator'), (22, 'relp'), (23, 'synth_obs'), (24, 'g_fit'), (25, 'fk_flange'), (26, 'closure_stats'), (27, 'grasp_depth'), (28, 'commit_idx'), (28, 'commit_stats'), (30, 'to_target_world'), (31, 'shift_hand'), (34, 'phase_windows'), (35, 'aligned_profile'), (37, 'commit_states'), (38, 'model_commit'), (38, 'n_signflips'), (38, 'rollout'), (39, 'fdepth'), (40, 'fold_h0'), (40, 'fold_h1'), (42, 'consist'), (43, 'grasp_geom'), (44, 'tilt'), (45, 'cf'), (45, 'vz'), (47, 'pre_grip'), (48, 'fk_T'), (48, 'fk_pos'), (48, 'resid'), (49, 'jac6'), (50, 'approach_frames'), (50, 'binned'), (50, 'ident'), (50, 'remap'), (51, 'remap_h'), (52, 'swap_attr'), (53, 'onset'), (54, 'pre_onset_frames'), (55, 'swap_group_attr'), (58, 'finger_target_hist'), (60, 'quat_cont'), (60, 'recorded_cross'), (60, 'surrogate'), (61, 'summarize'), (61, 'surrogate2'), (63, 'phase_masks'), (63, 'release_step'), (64, 'release_analysis'), (65, 'full_surrogate'), (66, 'first_cross_debug'), (67, 'hd_patch'), (67, 'run_full'), (68, 'RF'), (68, 'full_surrogate2'), (68, 'rep'), (69, 'fc_depth'), (70, 'release_clearance'), (72, 'release_analysis2'), (73, 'group_frames'), (74, 'gate'), (75, 'make_F1g'), (75, 'ov'), (75, 'rel'), (76, 'surr_grid'), (76, 'tfF2'), (77, 'contact_frames'), (78, 'build_F2'), (79, 'remap_meandir'), (80, 'remap_norel'), (80, 'remap_zonly'), (80, 'surrogate_hd'), (80, 'tf'), (84, 'eval_close'), (84, 'make_set'), (84, 'report'), (84, 'top_of')]
+==== quat_cont (cell 60)
+def quat_cont(qnew, qref):
+    s=np.sign((qnew*qref).sum(-1,keepdims=True)); s[s==0]=1; return qnew*s
+
+==== recorded_cross (cell 60)
+def recorded_cross(O,t0=30,top=None,width=0.0245):
+    r=np.full((O.shape[0],2),np.nan)
+    for i in range(O.shape[0]):
+        idx=np.where(O[i,t0:,60]<=width)[0]
+        if len(idx): t=idx[0]+t0; r[i]=[t,top-O[i,t,51]]
+    return r
+
+==== surrogate (cell 60)
+def surrogate(Wc, O, Aa, t0=30, H=140, top=None, dz_milk=0.0, width=0.0245):
+    E=O.shape[0]
+    o=O[:,t0].copy(); o[:,9]+=dz_milk
+    q=o[:,14:21].copy(); qd=o[:,35:42].copy(); qa=o[:,42:49].copy()
+    fq=o[:,60].copy(); fv=o[:,62].copy()
+    y=np.array([finger_target_hist(Aa[i,:t0,7],FK_K)[t0] for i in range(E)])
+    mp=o[:,7:10].copy(); mq=o[:,10:14].copy(); Rm=Rr.from_quat(mq)
+    eq_prev=o[:,52:56].copy(); es_prev=o[:,56:60].copy()
+    res=np.full((E,3),np.nan); done=np.zeros(E,bool)  # step, depth, eef_z at crossing
+    traj=[]
+    for t in range(t0,t0+H):
+        a=policy_act(Wc,o); traj.append((o[:,51].copy(),fq.copy(),a[:,7].copy()))
+        # dynamics
+        q1=q+CQ[:,0]*qd+CQ[:,1]*0.05*a[:,:7]; qd1=CV[:,0]*qd+CV[:,1]*0.05*a[:,:7]; qa1=CA[:,0]*qd+CA[:,1]*0.05*a[:,:7]
+        y=np.clip(y-FK_K*np.sign(a[:,7]),0,0.04)
+        fq1=np.clip(fq+FCP[0]*fv+FCP[1]*(y-fq),0,0.04); fv1=FCV[0]*fv+FCV[1]*(y-fq)
+        p,Rf=fk_pos(q1); Re_=Rf@R_REL
+        eq=quat_cont(Rr.from_matrix(Re_).as_quat(),eq_prev); es=quat_cont(Rr.from_matrix(Re_@C_SITE).as_quat(),es_prev)
+        # lagged relative fields use previous step's eef (fields of o)
+        Rprev=Rr.from_quat(o[:,52:56])
+        rel=np.einsum('nji,nj->ni',Rprev.as_matrix(),mp-o[:,49:52])
+        rq=(Rprev.inv()*Rm).as_quat(); rq=rq*np.where(rq[:,3:4]<0,-1,1)
+        hit=(~done)&(fq1<=width)
+        res[hit,0]=t+1; res[hit,1]=t
+==== summarize (cell 61)
+def summarize(res,lab):
+    d=res[:,1]; ok=d>=0.015
+    print(f'{lab:40s} cross rate {np.mean(~np.isnan(d)):.2f} depth median {np.nanmedian(d):+.4f} p10 {np.nanpercentile(d,10):+.4f} p90 {np.nanpercentile(d,90):+.4f} | frac depth>=1.5cm {np.nanmean(np.where(np.isnan(d),0,ok)):.2f} | frac above top {np.mean(d<0):.2f} | median step {np.nanmedian(res[:,0]):.0f}')
+    return d
+
+==== surrogate2 (cell 61)
+def surrogate2(Wc, O, Aa, t0, H, top, dz_milk=0.0, tf=None, grip_shift=0.0, width=0.0245):
+    E=O.shape[0]; o=O[:,t0].copy()
+    if dz_milk:
+        o[:,9]+=dz_milk; R0=Rr.from_quat(o[:,52:56]).as_matrix(); o[:,0:3]+=np.einsum('nji,j->ni',R0,np.array([0,0,dz_milk]))
+    q=o[:,14:21].copy(); qd=o[:,35:42].copy(); fq=o[:,60].copy(); fv=o[:,62].copy()
+    y=np.array([finger_target_hist(Aa[i,:t0,7],FK_K)[t0] for i in range(E)])
+    mp=o[:,7:10].copy(); Rm=Rr.from_quat(o[:,10:14]); eq_prev=o[:,52:56].copy(); es_prev=o[:,56:60].copy()
+    res=np.full((E,3),np.nan); done=np.zeros(E,bool); zs=[]
+    for t in range(t0,t0+H):
+        oi=tf(o) if tf is not None else o
+        x,p0,h0,p1,h1,out=policy_forward(Wc,oi); out=out.copy(); out[:,7]+=grip_shift; a=np.clip(out,-1,1)
+        q1=q+CQ[:,0]*qd+CQ[:,1]*0.05*a[:,:7]; qd1=CV[:,0]*qd+CV[:,1]*0.05*a[:,:7]; qa1=CA[:,0]*qd+CA[:,1]*0.05*a[:,:7]
+        y=np.clip(y-FK_K*np.sign(a[:,7]),0,0.04)
+        fq1=np.clip(fq+FCP[0]*fv+FCP[1]*(y-fq),0,0.04); fv1=FCV[0]*fv+FCV[1]*(y-fq)
+        p,Rf=fk_pos(q1); Re_=Rf@R_REL
+        eq=quat_cont(Rr.from_matrix(Re_).as_quat(),eq_prev); es=quat_cont(Rr.from_matrix(Re_@C_SITE).as_quat(),es_prev)
+        Rprev=Rr.from_quat(o[:,52:56]); rel=np.einsum('nji,nj->ni',Rprev.as_matrix(),mp-o[:,49:52])
+        rq=(Rprev.inv()*Rm).as_quat(); rq=rq*np.where(rq[:,3:4]<0,-1,1)
+        hit=(~done)&(fq1<=width); res[hit,0]
+==== phase_masks (cell 63)
+def phase_masks(D):
+    P=D['phases']; O=D['obs']
+    grasp=P[:,:,1]; lifted=P[:,:,2]; carry=P[:,:,3]; place=P[:,:,4]
+    # holding frames: grasped and lifted (obs at t+1 is state after step t)
+    hold=np.zeros(P.shape[:2],bool); hold[:,1:]=(grasp&lifted)[:,:-1]
+    return hold
+
+==== release_step (cell 63)
+def release_step(Wc,O,tf=None,shift=0.0):
+    # first step after carry phase start where grip command <0 ; per episode with carry
+    return None
+
+==== release_analysis (cell 64)
+def release_analysis(D, Wc, tf=None, shift=0.0, label=''):
+    O=D['obs']; P=D['phases']; out=[]
+    for i in range(O.shape[0]):
+        lift=D['phase_first_step'][i,2]
+        if lift<0: continue
+        o=O[i,lift:]; oi=tf(o) if tf is not None else o
+        x,_,_,_,_,pre=policy_forward(Wc,oi); s=np.sign(pre[:,7]+shift)
+        x0,_,_,_,_,pre0=policy_forward(Worig,o); s0=np.sign(pre0[:,7])
+        def rel(sg):
+            y=0.0
+            for k,v in enumerate(sg):
+                y=np.clip(y-FK_K*v,0,0.04)
+                if y>0.021: return k
+            return len(sg)
+        r0=rel(s0); r1=rel(s)
+        carry0=P[i,lift+min(r0,len(s)-1),3]; carry1=P[i,lift+min(r1,len(s)-1),3]
+        over1 = P[i,lift+min(r1,len(s)-1),3] or P[i,lift+min(r1,len(s)-1),4]
+        out.append([i,r0,r1,carry0,over1])
+    out=np.array(out)
+    d=out[:,2]-out[:,1]
+    print(f'{label:24s} n {len(out)} release step shift median {np.median(d):+.0f} p10 {np.percentile(d,10):+.0f} | released earlier by >5 steps: {(d<-5).mean():.2f} | orig release over compartment {out[:,3].mean():.2f} -> new {out[:,4].mean():.2f}')
+    return out
+
+==== full_surrogate (cell 65)
+def full_surrogate(Wc, O, Aa, top_off, t0=5, T=500, dz_milk=0.0, tf=None, grip_shift=0.0, fc=0.0225, dmin=0.008, dmax=0.05, return_info=False):
+    E=O.shape[0]; o=O[:,t0].copy(); half=top_off
+    if dz_milk:
+        o[:,9]+=dz_milk; R0=Rr.from_quat(o[:,52:56]).as_matrix(); o[:,0:3]+=np.einsum('nji,j->ni',R0,np.array([0,0,dz_milk]))
+    q=o[:,14:21].copy(); qd=o[:,35:42].copy(); fq=o[:,60].copy(); fv=o[:,62].copy()
+    y=np.array([finger_target_hist(Aa[i,:t0,7],FK_K)[t0] for i in range(E)])
+    mp=o[:,7:10].copy(); mq=o[:,10:14].copy()
+    att=np.zeros(E,bool); prel=np.zeros((E,3)); Rrel_=np.tile(np.eye(3),(E,1,1))
+    eq_prev=o[:,52:56].copy(); es_prev=o[:,56:60].copy()
+    info=dict(grasp_step=np.full(E,-1),grasp_depth=np.full(E,np.nan),n_miss=np.zeros(E,int),release_xy=np.full((E,2),np.nan),min_bottom_cross=np.full(E,np.nan))
+    for t in range(t0,T):
+        oi=tf(o) if tf is not None else o
+        x,_,_,_,_,out=policy_forward(Wc,oi); out=out.copy(); out[:,7]+=grip_shift; a=np.clip(out,-1,1)
+        q1=q+CQ[:,0]*qd+CQ[:,1]*0.05*a[:,:7]; qd1=CV[:,0]*qd+CV[:,1]*0.05*a[:,:7]; qa1=CA[:,0]*qd+CA[:,1]*0.05*a[:,:7]
+        y=np.clip(y-FK_K*np.sign(a[:,7]),0,0.04)
+        fq1=np.clip(fq+FCP[0]*fv+FCP[1]*(y-fq),0,0.04); fv1=FCV[0]*fv+FCV[1]*(y-fq)
+        p,Rf=fk_pos(q1); Re_=Rf@R_REL
+        # release
+        rel_now=att&(y>fc+0.001)
+        if rel_now.any():
+            att[rel_n
+==== first_cross_debug (cell 66)
+def first_cross_debug(Wc,O,Aa,top_off,t0=5,dz_milk=0.0,fc=0.0225,H=200):
+    E=O.shape[0]; o=O[:,t0].copy()
+    if dz_milk:
+        o[:,9]+=dz_milk; R0=Rr.from_quat(o[:,52:56]).as_matrix(); o[:,0:3]+=np.einsum('nji,j->ni',R0,np.array([0,0,dz_milk]))
+    q=o[:,14:21].copy(); qd=o[:,35:42].copy(); fq=o[:,60].copy(); fv=o[:,62].copy()
+    y=np.array([finger_target_hist(Aa[i,:t0,7],FK_K)[t0] for i in range(E)]); mp=o[:,7:10].copy()
+    eq_prev=o[:,52:56].copy(); es_prev=o[:,56:60].copy(); res=np.full((E,4),np.nan); done=np.zeros(E,bool)
+    for t in range(t0,t0+H):
+        a=policy_act(Wc,o)
+        q1=q+CQ[:,0]*qd+CQ[:,1]*0.05*a[:,:7]; qd1=CV[:,0]*qd+CV[:,1]*0.05*a[:,:7]; qa1=CA[:,0]*qd+CA[:,1]*0.05*a[:,:7]
+        y=np.clip(y-FK_K*np.sign(a[:,7]),0,0.04); fq1=np.clip(fq+FCP[0]*fv+FCP[1]*(y-fq),0,0.04); fv1=FCV[0]*fv+FCV[1]*(y-fq)
+        p,Rf=fk_pos(q1); Re_=Rf@R_REL
+        cross=(~done)&(fq1<=fc)
+        res[cross]=np.c_[np.full(cross.sum(),t+1),(mp[cross,2]+top_off)-p[cross,2],np.linalg.norm(p[cross,:2]-mp[cross,:2],axis=1),p[cross,2]]; done|=cross
+        Rprev=Rr.from_quat(o[:,52:56]); relp=np.einsum('nji,nj->ni',Rprev.as_matrix(),mp-o[:,49:52])
+        rq=(Rprev.inv()*Rr.from_quat(o[:,10:14])).as_quat(); rq=rq*np.where(rq[:,3:4]<0,-1,1)
+        q,qd,fq,fv=q1,qd1,fq1,fv1
+        eq=quat_cont(Rr.from_matrix(Re_).as_quat(),eq_prev); es=quat_cont(Rr.from_matrix(Re_@C_SITE).as_q
+==== hd_patch (cell 67)
+def hd_patch():
+    pass
+
+==== run_full (cell 67)
+def run_full(Wc, ge
+[output cut at 10,000 characters]
+```

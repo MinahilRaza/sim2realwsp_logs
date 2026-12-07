@@ -1,0 +1,36 @@
+OUTPUT of code run 41 of at most 150:
+```
+# Notes: TwoArmLift target repair
+## Diagnosis (runs 2-16)
+- Per-joint fit v_{t+1}=alpha v + beta a (steps 0-15): robot1 identical in both envs; robot0 in target alpha 0.64 vs 0.445, beta 0.10 vs 0.088.
+- Exact discretised impedance model (kp=50, 0.05 s): train robot0 fits zeta=1.05, target robot0 zeta=0.525 (grid fit), kp=50 both. => robot0 joint controller damping halved. Gripper dynamics unchanged.
+- Open-loop replay of recorded target actions with zeta=0.525 tracks robot0 eef to 2.5 mm @8 steps (vs 15.7 mm with zeta=1.05).
+- Failure mechanism (target eps 5, 19, 15, 7, 9): robot0 reaches ~1.5x faster, overshoots handle by ~2 cm, pushes/tilts pot (8-10 deg), closes on nothing, then jitters (joint speed 0.15-0.3 vs 0.03 in train hold); robot1 misses its handle as the pot moves.
+- Policy saturates robot0 commands a lot (joint 1 pre-clip z ~3 during reach). Under zeta=0.5, saturated command => top speed 0.285 vs 0.154 rad/s.
+## Model (runs 11-22)
+- Panda DH FK + fitted base (0,-+0.56,0.912, yaw +-90deg) + tool 0.203 m: eef err 0.06 mm. Quat offsets fitted. Closed-loop reach model (no contact) reproduces train (5 mm @17 steps).
+- Ideal compensation a0' = 0.851*clip(z) - 1.93 v restores reach (dev 2-6 mm); realizable clip(0.851 z - 1.93 v) only partial (59 mm @20) because of joint 1 saturation.
+## Candidates (runs 19-35)
+- B: velocity input rescale (m=1.44) + row scale: WORSE (dev 95 mm @24).
+- C: row scale only: little help.
+- V1 linear damping all joints s=.851 c=-1.93: one-step emulation halves error in grasp/lift/hold; reach still bad.
+- V2 = V1 + joint1 s=0.28: reach good (14-23 mm) but joint1 one-step error in lift x3.
+- G1 = V1 + joint1 s=0.5 + governor -12(v-0.154 tanh(v/0.154)) on joint1: reach 10-19 mm, one-step tr-states reach .013 grasp .011 lift .009 hold .0035 (orig .029/.021/.016/.008). CHOSEN DESIGN.
+- No redundant units (max corr .87/.91); relay cost (15 cheapest units mean-replaced) mean|da| 0.038.
+
+edited: ['W0', 'W1', 'W2', 'b0', 'b1', 'b2']
+best_1: ['b0.npy', 'W0.npy', 'b2.npy', 'b1.npy', 'W1.npy', 'W2.npy']
+W0 changed rows [7, 17, 20, 88, 101, 221, 223, 230] n 8 | changed cols [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39] n 119 max|d| 0.4453595226197671
+   best_1 equals current: True
+b0 changed idx [7, 17, 20, 88, 101, 221, 223, 230] max|d| 0.12604561931200267
+   best_1 equals current: True
+W1 changed rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39] n 256 | changed cols [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39] n 256 max|d| 1.2084033571481703
+   best_1 equals current: True
+b1 changed idx [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39] max|d| 0.34576905083988146
+   best_1 equals current: True
+W2 changed rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] n 16 | changed cols [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39] n 256 max|d| 50.00737731764093
+   best_1 equals current: True
+b2 changed idx [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] max|d| 0.08955034776899137
+   best_1 equals current: True
+
+```

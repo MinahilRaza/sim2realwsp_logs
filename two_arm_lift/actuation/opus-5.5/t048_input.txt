@@ -1,0 +1,16 @@
+OUTPUT of code run 47 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-47>", line 1, in <module>
+    cands = {'orig': W, 'A K2.0': build_A(K=2.0), 'A K1.5': build_A(K=1.5), 'A K2.5': build_A(K=2.5)}
+                                  ~~~~~~~^^^^^^^
+  File "<cell-14>", line 12, in build_A
+    E['W2'][j, m] = -K * sig[40+j] / (g0*g1); E['b2'][j] += -K * mu[40+j]
+                         ~~~^^^^^^
+IndexError: string index out of range
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 20 of at most 150:
+```
+train(100) frac early close (center-dist>0.022): 0.040 (4/100)
+target(20) frac early close (center-dist>0.022): 0.250 (5/20)
+train: success rate early 0.50 (n=4), non-early 0.93 (n=96)
+target: success rate early 0.80 (n=5), non-early 0.87 (n=15)
+train first-lift time early: [100 154  89 159]  non-early median 100.0
+target first-lift time early: [ 98  -1 148 162 290]  non-early: [100 127  90 182  98 102  97 115 108  99  99  93  98 105 103]
+train frac lifted: <0.7: 12/100 ; 0.7-0.75: 2 ; >0.75: 86
+target frac lifted: <0.7: 8/20 ; 0.7-0.75: 1 ; >0.75: 11
+hold collapse frac (t>=200 not lifted | lifted by 130): train mean 0.065, frac eps >0.1: 0.104 ; target mean 0.129, frac eps>0.1: 0.267
+target per-ep collapse [0.   0.57  nan 0.23 0.    nan  nan 0.   0.   0.   0.87 0.   0.   0.   0.   0.27  nan 0.    nan 0.  ]
+
+```

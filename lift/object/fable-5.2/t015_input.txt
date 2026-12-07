@@ -1,0 +1,38 @@
+OUTPUT of code run 14 of at most 150:
+```
+TRAIN outcome kinds:
+kind
+success            91
+lost_after_lift     9
+TARGET outcome kinds:
+kind
+success         17
+held_but_low     2
+never_lifted     1
+
+TRAIN failures:
+ ep            kind  t_close  t_move  early_contact  first_lift  lifted_steps  end_cube_z  end_eef_z  end_open  end_dist  frac_lift_last100  attempts
+  8 lost_after_lift       83      99              0         108           352      0.8301     0.8737    0.0054    0.0606               0.60         7
+ 22 lost_after_lift       84     109              0         119           200      0.8324     0.8691    0.0010    0.0425               0.00         9
+ 37 lost_after_lift       86      80              1         107            35      0.8211     0.8668    0.0491    0.0500               0.00        38
+ 38 lost_after_lift       87      96              0         115           376      0.8485     0.8677    0.0118    0.0334               0.91         7
+ 57 lost_after_lift       70      77              0         154            37      0.8207     0.8715    0.0010    0.0533               0.00         2
+ 65 lost_after_lift       74      80              0          89            96      0.8208     0.8705    0.0010    0.0524               0.00         1
+ 84 lost_after_lift       83      77              1         108            30      0.8216     0.8660    0.0800    0.0507               0.00         2
+ 86 lost_after_lift       81      94              0         108           125      0.8210     0.8862    0.0316    0.0741               0.00         8
+ 89 lost_after_lift       77      85              0          96           216      0.8213     0.8612    0.0010    0.0534               0.00         2
+
+TARGET failures and marginal (frac_lift_last100<1):
+ ep         kind  t_close  t_move  early_contact  first_lift  lifted_steps  end_cube_z  end_eef_z  end_open  end_dist  frac_lift_last100  attempts
+  1      success       84      90              0          98           171      0.8379     0.8585    0.0493    0.0241               0.36         1
+  2 never_lifted       77      77              1          -1             0      0.8254     0.8713    0.0517    0.0499               0.00        21
+  3      success       81      85              0         127           268      0.8442     0.8523    0.0596    0.0083               0.90         2
+ 10 held_but_low       80      83              0         115            80      0.8389     0.8508    0.0690    0.0128               0.05         3
+ 15 held_but_low       81      85              0          98           321      0.8378     0.8441    0.0554    0.0175               0.19         1
+
+early finger contact (cube moved at or before first close): train 8/100 (first 20: 2/20), target 5/20
+first lift step: train median 100, >130: 4/100 ; target median 102, >130: 4/20
+train successes with frac_lift_last100 < 1: 3 ; train success end_cube_z min 0.8367, 5th pct 0.8526
+target end_cube_z sorted: [0.8254 0.8378 0.8379 0.8389 0.8442 0.8464 0.8474 0.8474 0.848  0.8493 0.8504 0.8509 0.8509 0.8511 0.8529 0.8565 0.8579 0.8591 0.8592 0.8617]
+
+```

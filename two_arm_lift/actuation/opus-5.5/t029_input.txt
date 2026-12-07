@@ -1,0 +1,44 @@
+OUTPUT of code run 28 of at most 150:
+```
+seed  0 tr S no pot motion before both grasps
+seed  0 tg F n=  5 first= 25 pot v=0.08 yawrate=0.72 | r0 max|v|=0.207 sat=0.46 d0=0.041 | r1 max|v|=0.133 d1=0.060
+seed  1 tr S n=  1 first= 75 pot v=0.05 yawrate=0.04 | r0 max|v|=0.144 sat=0.43 d0=0.014 | r1 max|v|=0.129 d1=0.057
+seed  1 tg S n=  2 first= 24 pot v=0.05 yawrate=0.73 | r0 max|v|=0.154 sat=0.36 d0=0.072 | r1 max|v|=0.123 d1=0.058
+seed  2 tr S n=  1 first= 48 pot v=0.06 yawrate=0.15 | r0 max|v|=0.113 sat=0.57 d0=0.064 | r1 max|v|=0.138 d1=0.049
+seed  2 tg S n= 30 first= 35 pot v=0.07 yawrate=0.49 | r0 max|v|=0.196 sat=0.37 d0=0.073 | r1 max|v|=0.140 d1=0.049
+seed  3 tr S no pot motion before both grasps
+seed  3 tg S n= 22 first= 19 pot v=0.09 yawrate=0.37 | r0 max|v|=0.229 sat=0.34 d0=0.027 | r1 max|v|=0.146 d1=0.060
+seed  4 tr S n=  1 first= 46 pot v=0.06 yawrate=0.45 | r0 max|v|=0.131 sat=0.29 d0=0.047 | r1 max|v|=0.135 d1=0.064
+seed  4 tg S n=  5 first= 26 pot v=0.06 yawrate=0.41 | r0 max|v|=0.195 sat=0.26 d0=0.037 | r1 max|v|=0.152 d1=0.086
+seed  5 tr S n=  1 first=109 pot v=0.06 yawrate=0.12 | r0 max|v|=0.092 sat=0.57 d0=0.017 | r1 max|v|=0.089 d1=0.008
+seed  5 tg F n=  4 first= 20 pot v=0.09 yawrate=0.26 | r0 max|v|=0.245 sat=0.39 d0=0.048 | r1 max|v|=0.152 d1=0.027
+seed  6 tr S no pot motion before both grasps
+seed  6 tg S n=  5 first= 35 pot v=0.06 yawrate=0.17 | r0 max|v|=0.158 sat=0.49 d0=0.060 | r1 max|v|=0.141 d1=0.056
+seed  7 tr S no pot motion before both grasps
+seed  7 tg F n= 67 first= 37 pot v=0.11 yawrate=0.36 | r0 max|v|=0.242 sat=0.40 d0=0.049 | r1 max|v|=0.139 d1=0.104
+seed  8 tr S no pot motion before both grasps
+seed  8 tg F n= 95 first= 14 pot v=0.09 yawrate=0.37 | r0 max|v|=0.222 sat=0.39 d0=0.056 | r1 max|v|=0.143 d1=0.076
+seed  9 tr S n=  2 first= 40 pot v=0.02 yawrate=0.57 | r0 max|v|=0.104 sat=0.43 d0=0.036 | r1 max|v|=0.135 d1=0.021
+seed  9 tg F n= 54 first= 18 pot v=0.09 yawrate=0.64 | r0 max|v|=0.242 sat=0.34 d0=0.035 | r1 max|v|=0.150 d1=0.087
+seed 10 tr S no pot motion before both grasps
+seed 10 tg F n= 52 first= 18 pot v=0.10 yawrate=0.61 | r0 max|v|=0.242 sat=0.36 d0=0.035 | r1 max|v|=0.143 d1=0.087
+seed 11 tr F no pot motion before both grasps
+seed 11 tg S n=  2 first= 18 pot v=0.08 yawrate=0.87 | r0 max|v|=0.281 sat=0.14 d0=0.066 | r1 max|v|=0.158 d1=0.047
+seed 12 tr S n=  3 first= 38 pot v=0.07 yawrate=0.37 | r0 max|v|=0.131 sat=0.43 d0=0.024 | r1 max|v|=0.153 d1=0.065
+seed 12 tg S no pot motion before both grasps
+seed 13 tr S n=  4 first= 37 pot v=0.05 yawrate=0.12 | r0 max|v|=0.150 sat=0.39 d0=0.025 | r1 max|v|=0.139 d1=0.023
+seed 13 tg S n= 10 first= 30 pot v=0.06 yawrate=0.37 | r0 max|v|=0.217 sat=0.44 d0=0.026 | r1 max|v|=0.126 d1=0.013
+seed 14 tr F no pot motion before both grasps
+seed 14 tg F n= 14 first=113 pot v=0.06 yawrate=0.22 | r0 max|v|=0.208 sat=0.26 d0=0.016 | r1 max|v|=0.150 d1=0.101
+seed 15 tr S n=  1 first= 56 pot v=0.06 yawrate=0.01 | r0 max|v|=0.094 sat=0.57 d0=0.003 | r1 max|v|=0.144 d1=0.057
+seed 15 tg F n=  5 first= 40 pot v=0.06 yawrate=0.18 | r0 max|v|=0.155 sat=0.54 d0=0.079 | r1 max|v|=0.131 d1=0.052
+seed 16 tr S n=  2 first= 32 pot v=0.05 yawrate=0.30 | r0 max|v|=0.134 sat=0.29 d0=0.027 | r1 max|v|=0.121 d1=0.063
+seed 16 tg S no pot motion before both grasps
+seed 17 tr S no pot motion before both grasps
+seed 17 tg S n=  2 first= 17 pot v=0.07 yawrate=0.38 | r0 max|v|=0.253 sat=0.21 d0=0.077 | r1 max|v|=0.158 d1=0.047
+seed 18 tr S no pot motion before both grasps
+seed 18 tg F n= 15 first= 22 pot v=0.06 yawrate=0.47 | r0 max|v|=0.190 sat=0.51 d0=0.031 | r1 max|v|=0.120 d1=0.018
+seed 19 tr S no pot motion before both grasps
+seed 19 tg F n=  9 first= 19 pot v=0.09 yawrate=0.65 | r0 max|v|=0.191 sat=0.37 d0=0.053 | r1 max|v|=0.142 d1=0.026
+
+```

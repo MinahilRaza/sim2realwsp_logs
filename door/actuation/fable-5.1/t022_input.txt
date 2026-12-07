@@ -1,0 +1,12 @@
+OUTPUT of code run 21 of at most 150:
+```
+train turn ref                          [ 0.83  0.99  0.68  0.82 -0.13  0.44  0.1   0.03]
+original                     stall: [ 0.54  0.11  0.99  1.   -0.47  0.64 -0.17 -0.09] | tr-app 0.000 | tr-tur 0.000 | tr-rel 0.000 | tg-succ-turn 0.000 | tg-rel 0.000
+proj all-posture str=1.0     stall: [ 0.99  0.99  0.28  0.98 -0.6   0.91  0.26  0.76] | tr-app 0.150 | tr-tur 0.125 | tr-rel 0.240 | tg-succ-turn 0.099 | tg-rel 0.455
+proj all-posture str=0.75    stall: [ 0.99  0.85  0.87  0.98 -0.72  0.9   0.11  0.55] | tr-app 0.113 | tr-tur 0.093 | tr-rel 0.181 | tg-succ-turn 0.075 | tg-rel 0.334
+proj all-posture str=0.5     stall: [ 0.91  0.56  0.96  0.99 -0.71  0.87  0.    0.3 ] | tr-app 0.075 | tr-tur 0.061 | tr-rel 0.119 | tg-succ-turn 0.050 | tg-rel 0.225
+proj quat-part only          stall: [ 0.69  0.86  0.99  0.99 -0.93  0.64 -0.36  0.19] | tr-app 0.069 | tr-tur 0.048 | tr-rel 0.082 | tg-succ-turn 0.038 | tg-rel 0.216
+proj joint-part only         stall: [0.99 0.38 0.75 0.99 0.1  0.94 0.39 0.53] | tr-app 0.188 | tr-tur 0.148 | tr-rel 0.232 | tg-succ-turn 0.113 | tg-rel 0.370
+quats x0.25 (alt)            stall: [ 0.67  0.63  0.99  0.99 -0.95  0.59 -0.35  0.16] | tr-app 0.095 | tr-tur 0.127 | tr-rel 0.110 | tg-succ-turn 0.111 | tg-rel 0.192
+
+```

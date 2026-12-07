@@ -1,0 +1,9 @@
+OUTPUT of code run 89 of at most 150:
+```
+TR r0: corr inward 0.550, z 1.000; deficit true t5-20 mean -0.1cm, proxy t5-20 mean -2.6 p10/p90 proxy -6.4/+0.8
+TR r1: corr inward 0.270, z 1.000; deficit true t5-20 mean -0.8cm, proxy t5-20 mean -3.3 p10/p90 proxy -7.7/+0.2
+TG r0: corr inward 0.314, z 0.997; deficit true t5-20 mean +3.6cm, proxy t5-20 mean +0.8 p10/p90 proxy -3.2/+4.3
+TG r1: corr inward 0.394, z 0.999; deficit true t5-20 mean +3.1cm, proxy t5-20 mean +0.4 p10/p90 proxy -3.1/+3.7
+yaw-ish of handle axis (deg) range train: [-149.8  -91.9  -32. ]
+
+```

@@ -1,0 +1,27 @@
+OUTPUT of code run 61 of at most 150:
+```
+    env   e   succ   s_on  s_close_gated  descend_above  dz_med_above  orig_close_at_0
+99   tg   0   True -0.020         -0.025           True         -13.5             True
+100  tg   1  False  0.021         -0.024           True         -13.8             True
+101  tg   2   True -0.029         -0.029           True           NaN             True
+102  tg   3   True  0.000         -0.025           True         -21.2             True
+103  tg   4  False  0.029         -0.026           True         -13.2             True
+104  tg   5  False  0.047            NaN           True           NaN             True
+105  tg   6   True  0.023         -0.022           True         -16.0             True
+106  tg   7   True -0.029         -0.029           True           NaN             True
+107  tg   8   True -0.031         -0.031           True           NaN             True
+108  tg   9   True  0.022         -0.023           True         -14.5             True
+109  tg  10   True -0.031         -0.031           True           NaN             True
+110  tg  11   True  0.036         -0.024           True         -12.8             True
+111  tg  12   True  0.040         -0.025           True         -23.6             True
+112  tg  13  False -0.005         -0.020          False          -0.3             True
+113  tg  14  False  0.041         -0.024           True         -14.4             True
+114  tg  15  False  0.002         -0.023           True          -9.0             True
+115  tg  16  False  0.013         -0.022           True         -14.7             True
+116  tg  17  False -0.002         -0.022           True         -22.1             True
+117  tg  18  False -0.067         -0.067           True           NaN             True
+118  tg  19  False  0.041         -0.024           True         -12.5             True
+TRAIN: n 99  never closes within 6.5cm: 0  s_close_gated pct10/50/90 [-0.03  -0.025 -0.022]  frac descending above 0.98
+TRAIN gated close s < -0.02 frac: 1.0
+
+```

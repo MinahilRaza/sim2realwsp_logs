@@ -1,0 +1,17 @@
+OUTPUT of code run 30 of at most 150:
+```
+train  approach q1 0.0223 q2 -0.0221 | perceived q2: orig -0.0221 a0.5 -0.0222 a1 -0.0223
+train  turn     q1 0.0335 q2 -0.0265 | perceived q2: orig -0.0265 a0.5 -0.0300 a1 -0.0335
+train  pull     q1 0.0256 q2 -0.0150 | perceived q2: orig -0.0150 a0.5 -0.0203 a1 -0.0256
+train  hold     q1 0.0244 q2 -0.0071 | perceived q2: orig -0.0071 a0.5 -0.0157 a1 -0.0244
+target approach q1 0.0158 q2 -0.0236 | perceived q2: orig -0.0236 a0.5 -0.0197 a1 -0.0158
+target turn     q1 0.0349 q2 -0.0285 | perceived q2: orig -0.0285 a0.5 -0.0317 a1 -0.0349
+target pull     q1 0.0336 q2 -0.0103 | perceived q2: orig -0.0103 a0.5 -0.0220 a1 -0.0336
+target hold     q1 0.0396 q2 -0.0007 | perceived q2: orig -0.0007 a0.5 -0.0202 a1 -0.0396
+target ep 7 a0: push +36mm a7 -0.06 | a0.5: push +4mm a7 -0.75 | a0.75: push -12mm a7 -0.90 | a1.0: push -26mm a7 -0.95
+target ep 5 a0: push +38mm a7 -0.28 | a0.5: push +33mm a7 -0.66 | a0.75: push +28mm a7 -0.82 | a1.0: push +21mm a7 -0.92
+target ep 16 a0: push +33mm a7 -0.11 | a0.5: push +25mm a7 -0.41 | a0.75: push +18mm a7 -0.54 | a1.0: push +10mm a7 -0.64
+target ep 9 a0: push -2mm a7 -0.13 | a0.5: push -27mm a7 -0.48 | a0.75: push -34mm a7 -0.62 | a1.0: push -38mm a7 -0.71
+target ep 14 a0: push +31mm a7 -0.32 | a0.5: push +30mm a7 -0.40 | a0.75: push +30mm a7 -0.44 | a1.0: push +30mm a7 -0.48
+
+```

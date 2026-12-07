@@ -1,0 +1,22 @@
+OUTPUT of code run 105 of at most 150:
+```
+edited == best_2: True | edited tensors: ['W0', 'b0']
+saved vs in-memory V10: 0.0e+00 0.0e+00
+shapes/dtypes: (256, 64) float64 (256,) float64 | finite: True
+LAM 0.36 | c4 [ 0.046  0.078 -0.009] | w_b [22.102  2.312 22.222] | g [ 0.027  0.013 -0.059  0.056 -0.095 -0.059  0.115]
+A_v4 (rad per m):
+[[ 0.23  2.79  2.26]
+ [ 1.87 -0.78 -3.07]
+ [ 0.61 -1.01 -2.38]
+ [ 2.98 -1.44 -1.28]
+ [ 0.49 -1.46  0.44]
+ [-1.24  0.41 -1.93]
+ [ 0.59  3.14 -1.38]]
+target recorded states: mean |action change| per dim [0.39 0.53 0.24 0.54 0.33 0.23 0.48 0.87]
+reading lever between fingers (run 104): gap at overlap start ~63 mm; outer finger clearance in front of lever train 14-38, predicted 10.6-42; door-side finger clearance behind back face
+  train -0.6 mean (52% <0, slides round corner), predicted +5.7 (13% <0). Normal offset +3.5 mm toward door is benign.
+- Training env expectation with V10: finger would land on the long lever (crossing clearance about -38..-44 mm) -> no hook -> training success expected to drop strongly. Inherent: lever length not observable before contact.
+- SUBMISSION = V10 (/work/edited == /work/best_2). Code: L4,c4,A_v4,G_V4 from runs 41-68; w_b run 88; g_vec,Q_mid run 89; build_affine/G_V10/W_V10 run 91; saved run 100.
+
+
+```

@@ -1,0 +1,56 @@
+OUTPUT of code run 6 of at most 150:
+```
+target lift segments 27 lost 17
+1 302 316 len 14 a7 [ 0.5  0.  -0.2 -0.3 -0.3 -0.   0.3  0.3 -0.1 -0.1  0.3  0.4] width [0.045 0.045 0.045 0.044 0.044 0.044 0.044 0.044 0.045 0.045 0.045 0.044]
+3 155 300 len 145 a7 [0.3 0.3 0.2 0.3 0.3 0.6 0.7 0.9 1.  0.9 0.9 1. ] width [0.018 0.018 0.018 0.018 0.018 0.018 0.018 0.017 0.017 0.017 0.017 0.017]
+3 447 470 len 23 a7 [ 1.   0.9  0.5  0.3 -0.  -0.2 -0.1  0.1  0.3  0.4  0.7  1. ] width [0.025 0.025 0.025 0.025 0.025 0.024 0.024 0.024 0.024 0.025 0.025 0.023]
+5 148 149 len 1 a7 [ 1.   0.7 -0.3 -0.2 -0.1 -0.2 -0.3 -0.5 -0.6 -0.5  0.   0.2] width [0.047 0.044 0.044 0.044 0.043 0.043 0.043 0.044 0.044 0.044 0.045 0.045]
+5 243 248 len 5 a7 [ 0.5  0.2 -0.  -0.3 -0.6 -0.8 -0.9 -0.8 -0.8 -0.3  0.2  0.5] width [0.044 0.044 0.044 0.043 0.043 0.043 0.043 0.044 0.044 0.044 0.045 0.045]
+6 332 358 len 26 a7 [-0.1 -0.1 -0.   0.  -0.  -0.2 -0.5 -0.8 -1.  -0.9 -0.7 -0.6] width [0.047 0.047 0.047 0.047 0.047 0.047 0.047 0.047 0.047 0.048 0.048 0.05 ]
+7 233 256 len 23 a7 [ 0.4  0.2 -0.2 -0.5 -0.6 -0.7 -0.6 -0.4 -0.2  0.2  0.7  0.9] width [0.043 0.043 0.043 0.043 0.043 0.043 0.043 0.043 0.043 0.044 0.044 0.045]
+7 357 381 len 24 a7 [ 0.5  0.1 -0.3 -0.5 -0.6 -0.7 -0.6 -0.3 -0.1  0.4  0.9  1. ] width [0.043 0.043 0.043 0.043 0.043 0.043 0.043 0.043 0.044 0.044 0.044 0.045]
+8 281 460 len 179 a7 [0.2 0.2 0.3 0.3 0.5 0.8 1.  1.  1.  1.  1.  0.8] width [0.045 0.045 0.045 0.045 0.045 0.044 0.044 0.044 0.044 0.044 0.044 0.044]
+8 462 489 len 27 a7 [ 0.4 -0.1 -0.2 -0.4 -0.3 -0.2 -0.2  0.   0.4  0.5  0.6  0.9] width [0.044 0.044 0.044 0.044 0.044 0.044 0.044 0.044 0.045 0.045 0.046 0.046]
+14 315 331 len 16 a7 [ 0.3  0.4  0.6  0.8  0.9  0.8  0.7  0.6  0.4  0.1 -0.2  0.7] width [0.042 0.043 0.043 0.042 0.042 0.042 0.042 0.042 0.041 0.041 0.041 0.037]
+15 339 355 len 16 a7 [ 0.7  0.5  0.4  0.2  0.1 -0.  -0.2 -0.1 -0.  -0.  -0.1 -0.1] width [0.029 0.028 0.028 0.028 0.028 0.028 0.028 0.028 0.028 0.028 0.028 0.028]
+16 241 348 len 107 a7 [ 0.3 -0.2 -0.3 -0.5 -0.5 -0.4 -0.1  0.2  0.7  0.7  0.4  0.6] width [0.041 0.041 0.041 0.041 0.041 0.041 0.042 0.042 0.042 0.043 0.044 0.044]
+16 358 365 len 7 a7 [ 1.   1.   0.6 -0.4 -0.6 -0.6 -0.8 -0.9 -0.8 -0.5 -0.2  0.1] width [0.042 0.042 0.042 0.042 0.042 0.042 0.042 0.042 0.042 0.042 0.043 0.043]
+train lift segments 107 lost 16
+8 109 461 len 352 a7 [1.  0.7 1.  0.7 1.  0.7 1.  0.7 1.  0.7 1.  0.5] width [0.015 0.015 0.015 0.015 0.015 0.015 0.015 0.015 0.015 0.014 0.014 0.011]
+15 102 302 len 200 a7 [0.4 1.  0.4 1.  0.5 1.  0.4 0.9 0.5 1.  0.4 1. ] width [0.015 0.014 0.014 0.014 0.014 0.014 0.014 0.014 0.014 0.014 0.013 0.013]
+15 372 374 len 2 a7 [0.9 0.3 0.5 0.5 0.6 0.6 0.8 0.6 0.8 0.8 0.9 0.9] width [0.019 0.015 0.013 0.01  0.009 0.009 0.009 0.009 0.008 0.008 0.008 0.008]
+22 120 320 len 200 a7 [0.5 1.  0.5 1.  0.5 0.9 0.5 1.  0.5 1.  0.5 1. ] width [0.013 0.012 0.012 0.012 0.012 0.012 0.012 0.012 0.012 0.012 0.012 0.011]
+23 110 129 len 19 a7 [0.7 1.  0.3 1.  0.  1.  1.  0.7 0.8 0.2 1.  0.9] width [0.046 0.046 0.046 0.046 0.045 0.045 0.045 0.045 0.045 0.045 0.044 0.028]
+23 208 352 len 144 a7 [1.  0.7 1.  0.7 1.  0.7 1.  0.7 1.  0.7 1.  1. ] width [0.044 0.044 0.044 0.044 0.044 0.044 0.043 0.043 0.043 0.042 0.042 0.03 ]
+37 108 130 len 22 a7 [ 1.   0.6  0.9 -0.4  0.7 -0.5  1.   0.2  1.  -0.8  1.  -0.1] width [0.06  0.06  0.06  0.06  0.06  0.06  0.06  0.06  0.06  0.06  0.06  0.059]
+37 151 164 len 13 a7 [ 0.3  0.1  1.  -0.1  0.7 -0.4  0.3  1.  -0.4  0.8 -0.5  1. ] width [0.055 0.055 0.054 0.054 0.054 0.054 0.054 0.054 0.054 0.054 0.054 0.053]
+38 116 492 len 376 a7 [0.9 0.5 1.  0.5 1.  0.4 1.  0.4 1.  0.3 1.  0.3] width [0.012 0.012 0.012 0.012 0.012 0.012 0.012 0.012 0.012 0.012 0.012 0.011]
+54 97 432 len 335 a7 [0.2 1.  0.2 1.  0.2 1.  0.2 1.  0.2 1.  0.3 1. ] width [0.012 0.012 0.012 0.012 0.012 0.012 0.012 0.012 0.012 0.012 0.011 0.01 ]
+57 155 192 len 37 a7 [ 0.6  0.9  1.   0.6  1.  -0.7  1.   0.3  1.   0.7  0.9  0.9] width [0.042 0.042 0.042 0.042 0.042 0.042 0.042 0.041 0.041 0.04  0.04  0.031]
+65 90 186 len 96 a7 [ 1.   0.3  0.9  0.8  0.7  1.   0.8  1.  -0.5  1.   0.6  1. ] width [0.041 0.041 0.041 0.041 0.04  0.04  0.039 0.039 0.038 0.038 0.038 0.037]
+69 94 130 len 36 a7 [-0.6  1.   0.  -0.2  1.   0.1  1.  -0.5  1.   0.4  0.7  0.6] width [0.057 0.057 0.057 0.057 0.057 0.057 0.057 0.057 0.057 0.057 0.057 0.057]
+84 109 139 len 30 a7 [-0.9  0.9 -0.8  1.   0.4  0.3  0.8 -0.6  0.7 -0.9  1.   0.6] width [0.046 0.046 0.045 0.045 0.045 0.044 0.044 0.044 0.044 0.043 0.043 0.04 ]
+target held: frac a7>0 0.823404255319149 mean a7 0.5172875
+train held: frac a7>0 0.8135036103028344 mean a7 0.5590918
+T 0 succ True first d<30mm 115 first lift>0.04 151 steps lifted 349 cube moved xy mm 22.3 | R 0 succ True first d<30mm 79 first lift>0.04 106 steps lifted 394 cube moved xy mm 72.8 | 
+T 1 succ False first d<30mm 180 first lift>0.04 302 steps lifted 14 cube moved xy mm 37.3 | R 1 succ True first d<30mm 88 first lift>0.04 101 steps lifted 399 cube moved xy mm 23.8 | 
+T 2 succ False first d<30mm 178 first lift>0.04 -1 steps lifted 0 cube moved xy mm 54.8 | R 2 succ True first d<30mm 82 first lift>0.04 98 steps lifted 402 cube moved xy mm 33.0 | 
+T 3 succ False first d<30mm 114 first lift>0.04 155 steps lifted 168 cube moved xy mm 13.6 | R 3 succ True first d<30mm 78 first lift>0.04 100 steps lifted 400 cube moved xy mm 12.7 | 
+T 4 succ False first d<30mm 114 first lift>0.04 -1 steps lifted 0 cube moved xy mm 8.2 | R 4 succ True first d<30mm 75 first lift>0.04 91 steps lifted 409 cube moved xy mm 20.4 | 
+T 5 succ True first d<30mm 124 first lift>0.04 148 steps lifted 73 cube moved xy mm 32.6 | R 5 succ True first d<30mm 83 first lift>0.04 104 steps lifted 396 cube moved xy mm 19.3 | 
+T 6 succ True first d<30mm 120 first lift>0.04 332 steps lifted 116 cube moved xy mm 29.3 | R 6 succ True first d<30mm 85 first lift>0.04 108 steps lifted 392 cube moved xy mm 36.7 | 
+T 7 succ True first d<30mm 114 first lift>0.04 233 steps lifted 65 cube moved xy mm 5.9 | R 7 succ True first d<30mm 78 first lift>0.04 103 steps lifted 397 cube moved xy mm 16.9 | 
+T 8 succ True first d<30mm 117 first lift>0.04 281 steps lifted 214 cube moved xy mm 28.0 | R 8 succ False first d<30mm 80 first lift>0.04 109 steps lifted 352 cube moved xy mm 92.2 | 
+T 9 succ False first d<30mm 115 first lift>0.04 -1 steps lifted 0 cube moved xy mm 58.5 | R 9 succ True first d<30mm 80 first lift>0.04 99 steps lifted 401 cube moved xy mm 25.1 | 
+T 10 succ False first d<30mm 185 first lift>0.04 -1 steps lifted 0 cube moved xy mm 50.0 | R 10 succ True first d<30mm 76 first lift>0.04 98 steps lifted 402 cube moved xy mm 8.4 | 
+T 11 succ False first d<30mm 123 first lift>0.04 -1 steps lifted 0 cube moved xy mm 38.8 | R 11 succ True first d<30mm 83 first lift>0.04 109 steps lifted 391 cube moved xy mm 35.3 | 
+T 12 succ True first d<30mm 120 first lift>0.04 152 steps lifted 348 cube moved xy mm 42.4 | R 12 succ True first d<30mm 84 first lift>0.04 102 steps lifted 398 cube moved xy mm 38.4 | 
+T 13 succ True first d<30mm 118 first lift>0.04 153 steps lifted 347 cube moved xy mm 25.4 | R 13 succ True first d<30mm 81 first lift>0.04 101 steps lifted 399 cube moved xy mm 20.3 | 
+T 14 succ False first d<30mm 295 first lift>0.04 315 steps lifted 16 cube moved xy mm 42.2 | R 14 succ True first d<30mm 82 first lift>0.04 96 steps lifted 404 cube moved xy mm 31.1 | 
+T 15 succ False first d<30mm 109 first lift>0.04 339 steps lifted 16 cube moved xy mm 18.0 | R 15 succ True first d<30mm 75 first lift>0.04 102 steps lifted 253 cube moved xy mm 30.3 | 
+T 16 succ True first d<30mm 122 first lift>0.04 241 steps lifted 119 cube moved xy mm 53.0 | R 16 succ True first d<30mm 82 first lift>0.04 195 steps lifted 305 cube moved xy mm 35.9 | 
+T 17 succ False first d<30mm 126 first lift>0.04 152 steps lifted 89 cube moved xy mm 31.4 | R 17 succ True first d<30mm 87 first lift>0.04 105 steps lifted 395 cube moved xy mm 29.8 | 
+T 18 succ True first d<30mm 116 first lift>0.04 208 steps lifted 292 cube moved xy mm 26.3 | R 18 succ True first d<30mm 81 first lift>0.04 197 steps lifted 303 cube moved xy mm 26.9 | 
+T 27 succ True first d<30mm 347 first lift>0.04 376 steps lifted 124 cube moved xy mm 9.2 | R 27 succ True first d<30mm 78 first lift>0.04 98 steps lifted 402 cube moved xy mm 7.0 | 
+
+```

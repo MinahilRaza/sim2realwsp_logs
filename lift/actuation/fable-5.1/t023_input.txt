@@ -1,0 +1,43 @@
+OUTPUT of code run 22 of at most 150:
+```
+first 2 consecutive close votes: g2cz  (train orig, train A | target orig, target A)
+[[ 0.007  0.007 -0.021 -0.007]
+ [-0.03  -0.027 -0.042 -0.044]
+ [-0.022 -0.02  -0.032 -0.036]
+ [-0.01  -0.007 -0.026 -0.022]
+ [-0.021 -0.021 -0.037 -0.035]
+ [ 0.006  0.006 -0.004 -0.001]
+ [-0.007 -0.007 -0.012 -0.006]
+ [-0.001 -0.001 -0.023 -0.016]
+ [ 0.005  0.003 -0.02  -0.014]
+ [-0.018 -0.015 -0.016 -0.016]
+ [-0.017 -0.014 -0.027 -0.022]
+ [ 0.001  0.001 -0.026 -0.019]
+ [-0.012 -0.012 -0.017 -0.023]
+ [ 0.001  0.003 -0.006 -0.003]
+ [-0.021 -0.021 -0.039 -0.062]
+ [-0.013 -0.011 -0.021 -0.017]
+ [-0.018 -0.018 -0.024 -0.024]
+ [ 0.004  0.005  0.001  0.001]
+ [-0.023 -0.022 -0.03  -0.031]
+ [ 0.001 -0.    -0.015 -0.01 ]]
+means [-0.0093 -0.0086 -0.0219 -0.0203]
+train 100 eps: orig mean -0.0087 sd 0.0110 | A mean -0.0083 sd 0.0119
+train hold open-vote fraction: orig mean 0.190 max 0.502 | A mean 0.141 max 0.338
+target hold open-vote fraction: orig mean 0.223 max 0.334 | A mean 0.012 max 0.174
+target hold (A): frac|a4|>0.9 0.42  |a6|>0.9 0.46
+  swap cube_pos             frac|a4|>0.9 0.41 |a6|>0.9 0.47 mean|a4| 0.70 mean|a6| 0.71
+  swap cube_quat            frac|a4|>0.9 0.40 |a6|>0.9 0.45 mean|a4| 0.69 mean|a6| 0.71
+  swap gripper_to_cube_pos  frac|a4|>0.9 0.42 |a6|>0.9 0.47 mean|a4| 0.69 mean|a6| 0.71
+  swap joint_pos            frac|a4|>0.9 0.35 |a6|>0.9 0.31 mean|a4| 0.66 mean|a6| 0.65
+  swap joint_pos_cos        frac|a4|>0.9 0.36 |a6|>0.9 0.36 mean|a4| 0.67 mean|a6| 0.66
+  swap joint_pos_sin        frac|a4|>0.9 0.35 |a6|>0.9 0.30 mean|a4| 0.66 mean|a6| 0.64
+  swap joint_vel            frac|a4|>0.9 0.41 |a6|>0.9 0.46 mean|a4| 0.69 mean|a6| 0.72
+  swap joint_acc            frac|a4|>0.9 0.15 |a6|>0.9 0.22 mean|a4| 0.51 mean|a6| 0.58
+  swap eef_pos              frac|a4|>0.9 0.43 |a6|>0.9 0.48 mean|a4| 0.71 mean|a6| 0.72
+  swap eef_quat             frac|a4|>0.9 0.28 |a6|>0.9 0.30 mean|a4| 0.62 mean|a6| 0.64
+  swap eef_quat_site        frac|a4|>0.9 0.41 |a6|>0.9 0.46 mean|a4| 0.69 mean|a6| 0.71
+  swap gripper_qpos         frac|a4|>0.9 0.42 |a6|>0.9 0.46 mean|a4| 0.70 mean|a6| 0.71
+  swap gripper_qvel         frac|a4|>0.9 0.42 |a6|>0.9 0.47 mean|a4| 0.70 mean|a6| 0.71
+
+```

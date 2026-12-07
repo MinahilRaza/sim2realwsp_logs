@@ -1,0 +1,40 @@
+OUTPUT of code run 85 of at most 150:
+```
+approach+0.7 only
+  train  advance: median  0.0 p10  0.0 p25  0.0 p75  0.0 p90  0.0 | in [8,18]: 0.01, >20: 0.00, <6: 0.99 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 5.19 | mean change of a7 in approach +0.70
+  target advance: median  0.0 p10  0.0 p25  0.0 p75  0.0 p90  0.0 | in [8,18]: 0.00, >20: 0.00, <6: 1.00 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 0.00 | mean change of a7 in approach +0.70
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [0, 0, 0, 0, 0, 0, 0, 0]
+app0.7 + progress k1.5
+  train  advance: median  5.5 p10  3.0 p25  4.0 p75  8.0 p90 11.0 | in [8,18]: 0.26, >20: 0.00, <6: 0.50 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 1.25 | mean change of a7 in approach +0.59
+  target advance: median  6.5 p10  3.7 p25  4.8 p75  9.0 p90 12.0 | in [8,18]: 0.38, >20: 0.00, <6: 0.38 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 0.00 | mean change of a7 in approach +0.67
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [4, 12, 7, 5, 6, 8, 3, 12]
+app0.7 + progress k2.0
+  train  advance: median  9.0 p10  4.9 p25  6.8 p75 11.0 p90 13.0 | in [8,18]: 0.66, >20: 0.00, <6: 0.15 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 0.60 | mean change of a7 in approach +0.55
+  target advance: median  8.5 p10  5.7 p25  7.5 p75 13.5 p90 18.0 | in [8,18]: 0.75, >20: 0.00, <6: 0.12 | early-hold open cmds 0.002 | close cmds inside release window (mean count) 0.12 | mean change of a7 in approach +0.66
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [6, 18, 9, 8, 8, 12, 5, 18]
+app0.7 + progress k2.5
+  train  advance: median 11.5 p10  6.0 p25  8.8 p75 14.0 p90 16.0 | in [8,18]: 0.84, >20: 0.01, <6: 0.06 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 0.42 | mean change of a7 in approach +0.52
+  target advance: median 12.0 p10  6.4 p25  7.8 p75 16.5 p90 24.3 | in [8,18]: 0.50, >20: 0.25, <6: 0.12 | early-hold open cmds 0.003 | close cmds inside release window (mean count) 0.12 | mean change of a7 in approach +0.66
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [7, 25, 11, 13, 8, 14, 5, 24]
+app0.7 + progress k3.0
+  train  advance: median 13.0 p10  7.0 p25  9.0 p75 15.2 p90 17.0 | in [8,18]: 0.82, >20: 0.01, <6: 0.05 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 0.26 | mean change of a7 in approach +0.48
+  target advance: median 13.5 p10  7.0 p25  8.5 p75 19.2 p90 28.4 | in [8,18]: 0.50, >20: 0.25, <6: 0.00 | early-hold open cmds 0.017 | close cmds inside release window (mean count) 0.00 | mean change of a7 in approach +0.65
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [7, 34, 11, 16, 9, 17, 7, 26]
+combined A-units d0.7 k2.5
+  train  advance: median 12.5 p10  7.0 p25  9.0 p75 15.0 p90 16.1 | in [8,18]: 0.86, >20: 0.01, <6: 0.05 | early-hold open cmds 0.003 | close cmds inside release window (mean count) 0.21 | mean change of a7 in approach +0.68
+  target advance: median 12.0 p10  7.0 p25  8.5 p75 16.5 p90 24.3 | in [8,18]: 0.50, >20: 0.25, <6: 0.00 | early-hold open cmds 0.005 | close cmds inside release window (mean count) 0.12 | mean change of a7 in approach +0.69
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [7, 25, 11, 13, 9, 14, 7, 24]
+bias +0.7 (ungated)
+  train  advance: median  0.0 p10  0.0 p25  0.0 p75  0.0 p90  0.0 | in [8,18]: 0.00, >20: 0.00, <6: 1.00 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 12.91 | mean change of a7 in approach +0.70
+  target advance: median  0.0 p10  0.0 p25  0.0 p75  0.0 p90  0.0 | in [8,18]: 0.00, >20: 0.00, <6: 1.00 | early-hold open cmds 0.000 | close cmds inside release window (mean count) 3.50 | mean change of a7 in approach +0.70
+         target advances per episode (seeds [1, 4, 5, 7, 11, 12, 15, 17]): [0, 0, 0, 0, 0, 0, 0, 0]
+
+train states / approach+0.7 only     open cmds in [rev-2, rev+12]: mean 0.01, any: 0.01, run>=3: 0.00 | min a7: p10 1.39 med 2.99 | fingers on carton by rev+12: 0.99, arrival median -1.0 steps before reversal
+train states / app0.7 + progress k1.5 open cmds in [rev-2, rev+12]: mean 0.01, any: 0.01, run>=3: 0.00 | min a7: p10 1.21 med 2.91 | fingers on carton by rev+12: 0.99, arrival median -2.0 steps before reversal
+train states / app0.7 + progress k2.0 open cmds in [rev-2, rev+12]: mean 0.01, any: 0.01, run>=3: 0.00 | min a7: p10 1.24 med 2.86 | fingers on carton by rev+12: 0.99, arrival median -2.0 steps before reversal
+train states / app0.7 + progress k2.5 open cmds in [rev-2, rev+12]: mean 0.01, any: 0.01, run>=3: 0.00 | min a7: p10 1.20 med 2.81 | fingers on carton by rev+12: 0.98, arrival median -3.0 steps before reversal
+train states / app0.7 + progress k3.0 open cmds in [rev-2, rev+12]: mean 0.01, any: 0.01, run>=3: 0.00 | min a7: p10 1.20 med 2.73 | fingers on carton by rev+12: 0.98, arrival median -3.0 steps before reversal
+train states / combined A-units d0.7  open cmds in [rev-2, rev+12]: mean 0.10, any: 0.08, run>=3: 0.00 | min a7: p10 0.10 med 1.60 | fingers on carton by rev+12: 0.99, arrival median -1.0 steps before reversal
+train states / bias +0.7 (ungated)   open cmds in [rev-2, rev+12]: mean 0.01, any: 0.01, run>=3: 0.00 | min a7: p10 1.51 med 3.26 | fingers on carton by rev+12: 0.99, arrival median -1.0 steps before reversal
+
+```

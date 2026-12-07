@@ -1,0 +1,8 @@
+OUTPUT of code run 77 of at most 150:
+```
+chain quaternion vs recorded eef_quat: dot products min/max 1.0 1.0  frac sign-flipped 0.0
+eef_quat_site = w>=0 quat of R_eef*Rz(-90): dot min 1.0
+milk_to_eef_quat = inv(eef_{t-1})*milk_{t-1} (raw sign): dot min/max -1.0 1.0  frac negative 0.207
+with +45deg offset: dot min/max 0.707 0.707
+
+```

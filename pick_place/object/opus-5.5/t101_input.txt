@@ -1,0 +1,8 @@
+OUTPUT of code run 100 of at most 150:
+```
+TARGET: >2 above: n430 dz orig -14.5mm edit -14.9mm | 0-2 above: n94 dz orig -17.3mm edit -17.6mm | 0-2 below: n81 dz orig -18.4mm edit -20.1mm | 2-4 below: n22 dz orig -21.2mm edit -22.8mm | >4 below: n20 dz orig -17.1mm edit -16.5mm
+TRAIN : >2 above: n1010 dz orig -9.0mm edit -11.2mm | 0-2 above: n682 dz orig -14.5mm edit -15.0mm | 0-2 below: n587 dz orig -15.9mm edit -16.2mm | 2-4 below: n246 dz orig -19.3mm edit -20.3mm | >4 below: n136 dz orig -16.9mm edit -19.4mm
+perturbed rep 0 base: P^ 0.61 shallow 0.71 med 0.7cm hd 11mm | F2 .050: P^ 0.74 shallow 0.30 med 3.4cm hd 9mm | F2 .037: P^ 0.70 shallow 0.42 med 2.5cm hd 9mm
+perturbed rep 1 base: P^ 0.67 shallow 0.65 med 0.7cm hd 11mm | F2 .050: P^ 0.76 shallow 0.27 med 4.2cm hd 10mm | F2 .037: P^ 0.69 shallow 0.42 med 2.4cm hd 7mm
+
+```

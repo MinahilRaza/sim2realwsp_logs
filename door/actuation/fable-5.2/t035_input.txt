@@ -1,0 +1,32 @@
+OUTPUT of code run 34 of at most 150:
+```
+original: fast (high-pass) std of pre-clip a0,a2,a3: [0.305 0.284 0.315]  mean clipped a0,a2,a3: [0.717 0.683 0.867]
+channel smoothed  d_std_a0  d_std_a2  d_std_a3  d_mean_a0  d_mean_a2  d_mean_a3
+          vel_j0    -0.070    -0.001     0.008      0.017      0.005      0.001
+          vel_j1     0.003    -0.001    -0.001     -0.002      0.000     -0.000
+          vel_j2    -0.037     0.001    -0.007      0.012      0.004      0.005
+          vel_j3    -0.001    -0.009     0.005      0.004     -0.001     -0.001
+          vel_j4    -0.087     0.028     0.055      0.031      0.009     -0.003
+          vel_j5     0.012     0.077     0.055      0.014     -0.009     -0.012
+          vel_j6     0.004     0.022     0.005     -0.002      0.003     -0.001
+          acc_j0    -0.012     0.012     0.026      0.010     -0.001     -0.009
+          acc_j1     0.001     0.010     0.003     -0.000     -0.002      0.000
+          acc_j2    -0.002    -0.008     0.018      0.014      0.013     -0.006
+          acc_j3    -0.008    -0.000     0.005      0.003      0.004     -0.000
+          acc_j4    -0.028    -0.000     0.009      0.024      0.003      0.004
+          acc_j5     0.054     0.011    -0.001     -0.014     -0.000      0.001
+          acc_j6     0.009    -0.002    -0.004     -0.002      0.008      0.003
+       grip_pos0    -0.001     0.000     0.000      0.000      0.000     -0.000
+       grip_pos1    -0.006    -0.005     0.021      0.007      0.000     -0.002
+       grip_vel0     0.000     0.026     0.011     -0.002     -0.008     -0.003
+       grip_vel1    -0.033    -0.008     0.145      0.023      0.006     -0.028
+
+a2 pre-clip in target turn: mean 0.75, total std 0.43, slow-part std 0.33, fast-part std 0.28
+  scale 1.000: mean clipped a2 = 0.683 ; if fast part removed: 0.713
+  scale 1.539: mean clipped a2 = 0.801 ; if fast part removed: 0.854
+  scale 1.667: mean clipped a2 = 0.815 ; if fast part removed: 0.871
+  scale 2.500: mean clipped a2 = 0.856 ; if fast part removed: 0.935
+mean pre-clip a2 by handle bin (target): [0.3, 0.64, 0.95, 1.4]
+mean pre-clip a2 by handle bin (train):  [0.21, 0.6, 1.08, 0.63]
+
+```

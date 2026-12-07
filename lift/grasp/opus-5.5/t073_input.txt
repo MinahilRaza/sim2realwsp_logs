@@ -1,0 +1,7 @@
+OUTPUT of code run 72 of at most 150:
+```
+train: cz_end now mean 0.8635 min 0.8502 | predicted FixA mean 0.8664 min 0.8532 | duz +1.64 loop slope med 0.59
+target: cz_end now mean 0.8578 min 0.8431 | predicted FixA mean 0.8609 min 0.8465 | duz +1.63 loop slope med 0.53
+closure windows: 144  min duz over all closure steps 0.020 mm/step, mean 0.32
+
+```

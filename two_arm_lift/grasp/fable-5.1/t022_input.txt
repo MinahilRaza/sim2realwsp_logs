@@ -1,0 +1,12 @@
+OUTPUT of code run 21 of at most 150:
+```
+matched-episode action discrepancy at opening steps 1-12: mean |a_k(target obs) - a_orig(train obs)| (all comps; robot0 arm comps)
+k=1.0: all 0.103  robot0 arm 0.120  max-ep 0.265
+k=1.5: all 0.116  robot0 arm 0.135  max-ep 0.278
+k=2.0: all 0.137  robot0 arm 0.162  max-ep 0.284
+k=2.5: all 0.164  robot0 arm 0.201  max-ep 0.298
+k=3.0: all 0.190  robot0 arm 0.236  max-ep 0.309
+k=4.0: all 0.232  robot0 arm 0.291  max-ep 0.363
+natural across-episode std of actions at steps 1-12 (train): 0.275
+
+```

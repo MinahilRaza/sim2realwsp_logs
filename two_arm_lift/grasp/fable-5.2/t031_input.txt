@@ -1,0 +1,18 @@
+OUTPUT of code run 30 of at most 150:
+```
+TRAIN closing interval: n 96
+ mean duration 9.6
+ mean eef displacement xyz (mm) [-10.7  -1.4 -15.4]  std [12.2  7.5  4.9]
+ mean change of handle offset d0 xyz (mm) [ 6.   0.6 13.6]
+ mean commanded xyz (mm/step) [-16.2  -5.1 -15.5]
+ axis x free: v_next=0.725 v + 0.0436 cmd + -0.029; R2 0.98; steady gain 0.159; zero-motion cmd +0.7 mm/step (n=2336)
+ axis x near: v_next=0.703 v + 0.0356 cmd + +0.077; R2 0.91; steady gain 0.120; zero-motion cmd -2.2 mm/step (n=762)
+ axis y free: v_next=0.858 v + 0.0223 cmd + -0.108; R2 0.94; steady gain 0.157; zero-motion cmd +4.8 mm/step (n=2336)
+ axis y near: v_next=0.839 v + 0.0314 cmd + +0.204; R2 0.80; steady gain 0.196; zero-motion cmd -6.5 mm/step (n=762)
+ axis z free: v_next=0.902 v + 0.0157 cmd + -0.006; R2 0.93; steady gain 0.161; zero-motion cmd +0.4 mm/step (n=2336)
+ axis z near: v_next=0.795 v + 0.0255 cmd + +0.132; R2 0.85; steady gain 0.124; zero-motion cmd -5.2 mm/step (n=762)
+ approach t=5..15   mean cmd xyz [-17.8  -1.2 -16.5]  mean actual vel xyz (mm/step) [-2.29 -0.29 -2.48]
+ closing            mean cmd xyz [-16.1  -5.2 -15.5]  mean actual vel xyz (mm/step) [-1.13 -0.15 -1.61]
+ hold t=300..400    mean cmd xyz [-19.3  19.5  12.6]  mean actual vel xyz (mm/step) [ 0.04  0.02 -0.04]
+
+```

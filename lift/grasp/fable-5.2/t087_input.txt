@@ -1,0 +1,56 @@
+OUTPUT of code run 86 of at most 150:
+```
+upright training reference: quat z range -0.619 1.0 | quat w range -1.0 1.0
+
+ep84: quat (x,y,z,w) = [0.24  0.665 0.665 0.24 ]; inputs outside the upright-training 0.5-99.5 pct range (name, raw, normalised, range):
+   yaw sweep, ORIGINAL policy on upright cube at this state (yaw deg, quat sign, vy, vz, a7):
+     [(0, 1, -2.94, -0.3, -0.39), (0, -1, -2.37, 0.09, 0.01), (29, 1, -2.98, -0.33, -0.42), (29, -1, -2.36, 0.15, 0.05), (59, 1, -3.01, -0.34, -0.47), (59, -1, -2.35, 0.22, 0.08), (90, 1, -2.93, -0.35, -0.51), (90, -1, -2.36, 0.28, 0.07), (119, 1, -2.8, -0.33, -0.54), (119, -1, -2.39, 0.31, 0.04), (149, 1, -2.69, -0.3, -0.54), (149, -1, -2.45, 0.31, -0.01), (180, 1, -2.61, -0.25, -0.49), (180, -1, -2.52, 0.27, -0.08), (210, 1, -2.55, -0.18, -0.42), (210, -1, -2.62, 0.19, -0.16), (239, 1, -2.51, -0.11, -0.32), (239, -1, -2.74, 0.1, -0.23), (270, 1, -2.46, -0.05, -0.22), (270, -1, -2.81, -0.02, -0.31), (299, 1, -2.43, 0.01, -0.12), (299, -1, -2.82, -0.14, -0.36), (330, 1, -2.4, 0.05, -0.05), (330, -1, -2.88, -0.24, -0.38)]
+   EDITED policy on the actual state: v = [ 0.41 -2.77 -0.2 ], a7 -0.39
+   nearest normal upright state (g2c [ 25.  -2. -44.] mm): original v = [ 0.7   2.35 -0.61], a7 -0.36
+      edited policy with cube_pos             taken from the normal state: v = [ 0.12 -2.97 -0.31], |arm a| 0.83, a7 -0.12
+      edited policy with cube_quat zw         taken from the normal state: v = [ 0.27 -3.01 -0.33], |arm a| 0.83, a7 -0.47
+      edited policy with g2c                  taken from the normal state: v = [ 0.42 -2.69 -0.21], |arm a| 0.84, a7 -0.39
+      edited policy with joint pos/cos/sin    taken from the normal state: v = [-1.17 -1.32 -1.53], |arm a| 0.39, a7 -0.11
+      edited policy with joint vel/acc        taken from the normal state: v = [-0.24 -0.62 -0.86], |arm a| 0.68, a7 +0.25
+      edited policy with eef_pos              taken from the normal state: v = [ 0.25 -2.13 -0.4 ], |arm a| 0.82, a7 -0.34
+      edited policy with eef_quat(+site)      taken from the normal state: v = [ 0.79 -1.36 -0.29], |arm a| 0.61, a7 -1.00
+      edited policy with gripper q/qd         taken from the normal state: v = [ 0.41 -2.77 -0.2 ], |arm a| 0.84, a7 -0.39
+
+ep37: quat (x,y,z,w) = [0.114 0.698 0.698 0.114]; inputs outside the upright-training 0.5-99.5 pct range (name, raw, normalised, range):
+     ('joint_pos[6]', 0.849, 1.71, (-2.28, 1.34))
+     ('joint_pos_cos[6]', 0.661, -1.75, (-1.36, 2.26))
+     ('joint_pos_sin[6]', 0.751, 1.67, (-2.31, 1.32))
+   yaw sweep, ORIGINAL policy on upright cube at this state (yaw deg, quat sign, vy, vz, a7):
+     [(0, 1, -2.94, -0.91, -0.86), (0, -1, -2.51, -0.62, -0.44), (29, 1, -2.96, -0.92, -0.86), (29, -1, -2.62, -0.54, -0.46), (59, 1, -2.95, -0.94, -0.86), (59, -1, -2.69, -0.48, -0.5), (90, 1, -2.8, -0.97, -0.86), (90, -1, -2.73, -0.45, -0.54), (119, 1, -2.62, -1.0, -0.86), (119, -1, -2.74, -0.47, -0.59), (149, 1, -2.42, -0.99, -0.84), (149, -1, -2.76, -0.52, -0.63), (180, 1, -2.27, -0.97, -0.79), (180, -1, -2.8, -0.59, -0.67), (210, 1, -2.16, -0.92, -0.73), (210, -1, -2.83, -0.69, -0.72), (239, 1, -2.13, -0.86, -0.64), (239, -1, -2.85, -0.79, -0.76), (270, 1, -2.18, -0.8, -0.56), (270, -1, -2.88, -0.89, -0.8), (299, 1, -2.26, -0.74, -0.49), (299, -1, -2.9, -0.92, -0.83), (330, 1, -2.38, -0.69, -0.45), (330, -1, -2.92, -0.91, -0.85)]
+   EDITED policy on the actual state: v = [ 0.01 -2.55 -0.93], a7 -0.76
+   nearest normal upright state (g2c [ 19.   5. -58.] mm): original v = [ 0.74  2.2  -0.55], a7 -0.39
+      edited policy with cube_pos             taken from the normal state: v = [ 0.15 -2.93 -0.8 ], |arm a| 0.90, a7 -0.81
+      edited policy with cube_quat zw         taken from the normal state: v = [ 0.11 -2.95 -0.91], |arm a| 0.88, a7 -0.86
+      edited policy with g2c                  taken from the normal state: v = [ 0.03 -2.57 -0.91], |arm a| 0.85, a7 -0.76
+      edited policy with joint pos/cos/sin    taken from the normal state: v = [-1.44 -2.2  -1.66], |arm a| 0.51, a7 -0.52
+      edited policy with joint vel/acc        taken from the normal state: v = [-0.03 -0.53 -0.99], |arm a| 0.76, a7 +0.34
+      edited policy with eef_pos              taken from the normal state: v = [-0.01 -1.71 -0.99], |arm a| 0.82, a7 -0.72
+      edited policy with eef_quat(+site)      taken from the normal state: v = [ 0.52 -1.58 -0.64], |arm a| 0.63, a7 -1.00
+      edited policy with gripper q/qd         taken from the normal state: v = [ 0.01 -2.58 -0.97], |arm a| 0.87, a7 -0.74
+
+ep86: quat (x,y,z,w) = [ 0.105 -0.699  0.105  0.699]; inputs outside the upright-training 0.5-99.5 pct range (name, raw, normalised, range):
+     ('cube_pos[0]', -0.085, -3.47, (-1.68, 1.1))
+     ('cube_pos[1]', -0.045, -2.62, (-1.63, 2.31))
+     ('joint_pos[6]', 0.752, -2.79, (-2.28, 1.34))
+     ('joint_pos_cos[6]', 0.731, 2.74, (-1.36, 2.26))
+     ('joint_pos_sin[6]', 0.683, -2.83, (-2.31, 1.32))
+     ('eef_pos[1]', -0.04, -2.51, (-1.51, 1.71))
+   yaw sweep, ORIGINAL policy on upright cube at this state (yaw deg, quat sign, vy, vz, a7):
+     [(0, 1, 1.44, -0.88, 0.03), (0, -1, 1.29, -0.73, 0.07), (29, 1, 1.49, -0.92, 0.0), (29, -1, 1.24, -0.62, 0.09), (59, 1, 1.5, -0.91, -0.02), (59, -1, 1.17, -0.53, 0.12), (90, 1, 1.5, -0.9, -0.03), (90, -1, 1.09, -0.45, 0.15), (119, 1, 1.48, -0.9, -0.03), (119, -1, 1.03, -0.39, 0.17), (149, 1, 1.47, -0.89, -0.03), (149, -1, 1.0, -0.35, 0.19), (180, 1, 1.46, -0.89, -0.02), (180, -1, 1.0, -0.34, 0.19), (210, 1, 1.45, -0.88, -0.02), (210, -1, 1.03, -0.36, 0.19), (239, 1, 1.43, -0.87, -0.01), (239, -1, 1.08, -0.41, 0.17), (270, 1, 1.4, -0.86, 0.01), (270, -1, 1.17, -0.5, 0.15), (299, 1, 1.37, -0.86, 0.02), (299, -1, 1.26, -0.61, 0.11), (330, 1, 1.33, -0.84, 0.05), (330, -1, 1.36, -0.75, 0.07)]
+   EDITED policy on the actual state: v = [ 0.09  1.44 -0.84], a7 +0.03
+   nearest normal upright state (g2c [ -7.   5. -53.] mm): original v = [ 0.02  0.03 -0.42], a7 -1.00
+      edited policy with cube_pos             taken from the normal state: v = [ 0.31  1.63 -0.78], |arm a| 0.69, a7 -0.32
+      edited policy with cube_quat zw         taken from the normal state: v = [ 0.08  1.47 -0.89], |arm a| 0.63, a7 -0.03
+      edited policy with g2c                  taken from the normal state: v = [ 0.15  2.6  -0.91], |arm a| 0.70, a7 -0.04
+      edited policy with joint pos/cos/sin    taken from the normal state: v = [ 0.47  0.85 -0.7 ], |arm a| 0.49, a7 -0.23
+      edited policy with joint vel/acc        taken from the normal state: v = [-0.01  1.58 -0.53], |arm a| 0.42, a7 -0.35
+      edited policy with eef_pos              taken from the normal state: v = [ 0.05  0.55 -0.81], |arm a| 0.54, a7 +0.07
+      edited policy with eef_quat(+site)      taken from the normal state: v = [-0.4   1.14 -0.87], |arm a| 0.46, a7 +0.35
+      edited policy with gripper q/qd         taken from the normal state: v = [ 0.03  1.04 -0.46], |arm a| 0.42, a7 -0.44
+
+```

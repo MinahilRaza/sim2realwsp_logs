@@ -1,0 +1,10 @@
+OUTPUT of code run 45 of at most 150:
+```
+12-01 10:11:24 243840 /work/best_1/W0.npy
+12-01 10:11:24 2176 /work/best_1/b0.npy
+12-01 10:11:24 243840 /work/edited/W0.npy
+12-01 10:11:24 2176 /work/edited/b0.npy
+12-01 10:15:07 4182 /work/notes.md
+['- SAVED A (k=1.8, W0 cols 67,68 + b0) -> /work/edited, copy /work/best_1. k from measured speed ratio (1.74 close, 1.83 open), not tuned.', '- Run 41: verified /work/edited == A recomputed from original (k=1.8, cols 67,68, b0 += W0[:,c]*(k-1)*mean/s), W1/W2 untouched,', '  Cause under investigation (run 42): obs clipping before W0 -> edited net sees unclipped 1.8x values.', '- Run 42: mismatch only from obs clipping (clip_obs=10): edited net sees unclipped 1.8x qvel (up to 18) in 0.11% train / 0.16% target states,', '  all fast finger transients (target mean r0 qvel -0.074 m/s > free-space cap 0.04 -> contact snaps). Run 43 checks gripper flips/arm jerks there.', '- Run 43/44: clip-mismatch transients are (i) pre-lift finger spikes where a15 was already ~0 in the original (flips +0.02->-0.04 etc.,']
+
+```

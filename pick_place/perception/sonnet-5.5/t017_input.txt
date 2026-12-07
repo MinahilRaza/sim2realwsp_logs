@@ -1,0 +1,11 @@
+OUTPUT of code run 16 of at most 150:
+```
+quat sign: frac qx>0 1.0 target 1.0 min qx 0.4851945
+check vs scipy 2.0939303069233972e-09
+q0 [ 0.9182 -0.3141  0.2406 -0.019 ] c0=R0^T b [[ 0.0014 -0.0205  0.005 ]]
+const error (m) pre-grasp median/90%/max [0.0092 0.0153 0.0251]  post [0.014  0.0165 0.029 ]
+linear error (m) pre-grasp median/90%/max [0.0011 0.0031 0.0089]  post [0.0025 0.0036 0.0122]
+const error near grasp median/90%/max [0.005  0.0092 0.0157]
+linear error near grasp median/90%/max [0.0004 0.0012 0.0042]
+
+```

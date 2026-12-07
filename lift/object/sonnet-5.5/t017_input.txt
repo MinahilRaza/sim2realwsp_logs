@@ -1,0 +1,19 @@
+OUTPUT of code run 16 of at most 150:
+```
+n clean train 80 target 10 [4, 5, 6, 7, 9, 11, 12, 13, 14, 17]
+t_rel       [-5 -2  1  4  7 10 13 16 19 22 25 28 31 34 37 40 43 46 49 52]
+/opt/python/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-16>", line 23, in <module>
+    print('TR',nm, avg(A_tr,k)[[r+5 for r in rel]])
+                   ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+IndexError: invalid index to scalar variable.
+
+```

@@ -1,0 +1,12 @@
+OUTPUT of code run 17 of at most 150:
+```
+max |x| m2e [4.22 6.97 2.82] milk_pos [1.67 1.95 1.96] quat [5.01 3.22 4.73 2.42]
+                                bias pre  ...  clean grip pre
+orig                              0.0952  ...          0.0000
+A const                           0.0234  ...          0.0762
+B linear                          0.0039  ...          0.0735
+noise floor (orig, noise only)       NaN  ...             NaN
+
+[4 rows x 12 columns]
+
+```

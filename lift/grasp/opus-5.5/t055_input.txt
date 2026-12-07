@@ -1,0 +1,18 @@
+OUTPUT of code run 54 of at most 150:
+```
+gripper yaw vs q7 slope -0.479, offset 0.449 rad; q7 range 0.732..0.857, gy range deg -5.0..7.1
+clip_obs 10.0
+joint_pos mean [ 0.029  0.769 -0.044 -2.188 -0.089  3.108  0.812]  sd [0.0236 0.1965 0.0203 0.1955 0.0324 0.0458 0.0216]
+joint_pos_cos mean [ 0.999  0.704  0.999 -0.567  0.996 -0.998  0.688]  sd [0.0018 0.1177 0.0013 0.1463 0.0022 0.0045 0.0155]
+joint_pos_sin mean [ 0.029  0.683 -0.044 -0.801 -0.089  0.033  0.725]  sd [0.0235 0.1546 0.0202 0.1267 0.0323 0.0456 0.015 ]
+eef_quat mean [0.996 0.032 0.075 0.019]  sd [0.0015 0.0149 0.019  0.0089]
+eef_quat_site mean [0.678 0.723 0.04  0.067]  sd [0.074  0.0762 0.0115 0.0157]
+wrist -40deg: mean|da| arm 0.704 (per joint [0.26 0.53 0.58 0.5  1.03 1.04 1.  ]) a7 0.562 mean a6 shift +0.996
+wrist -25deg: mean|da| arm 0.639 (per joint [0.25 0.36 0.51 0.39 1.03 0.94 1.  ]) a7 0.512 mean a6 shift +0.996
+wrist -10deg: mean|da| arm 0.561 (per joint [0.24 0.23 0.43 0.33 1.02 0.69 1.  ]) a7 0.452 mean a6 shift +0.996
+wrist +10deg: mean|da| arm 0.605 (per joint [0.22 0.48 0.51 0.31 0.97 0.74 1.  ]) a7 0.849 mean a6 shift -1.004
+wrist +25deg: mean|da| arm 0.645 (per joint [0.23 0.43 0.64 0.45 0.97 0.79 1.  ]) a7 0.893 mean a6 shift -1.004
+wrist +40deg: mean|da| arm 0.687 (per joint [0.34 0.35 0.74 0.66 0.97 0.74 1.  ]) a7 0.768 mean a6 shift -1.004
+typical |a| arm 0.401
+
+```

@@ -1,0 +1,39 @@
+OUTPUT of code run 16 of at most 150:
+```
+tgt 10-60 n=100
+     orig        d3 med 1.056 p95 1.131 unstable 0.850 | d4 unstable 0.940
+     pj13        d3 med 0.871 p95 0.916 unstable 0.000 | d4 unstable 0.000
+     pj10 j1=.6  d3 med 0.743 p95 0.893 unstable 0.000 | d4 unstable 0.000
+     uniform.25  d3 med 0.830 p95 0.885 unstable 0.000 | d4 unstable 0.000
+tgt 60-110 (grasp) n=160
+     orig        d3 med 1.079 p95 1.177 unstable 0.806 | d4 unstable 0.894
+     pj13        d3 med 0.892 p95 0.946 unstable 0.000 | d4 unstable 0.000
+     pj10 j1=.6  d3 med 0.849 p95 0.913 unstable 0.000 | d4 unstable 0.000
+     uniform.25  d3 med 0.868 p95 0.928 unstable 0.000 | d4 unstable 0.006
+tgt 150-490 n=260
+     orig        d3 med 1.085 p95 1.225 unstable 0.819 | d4 unstable 0.881
+     pj13        d3 med 0.898 p95 0.964 unstable 0.000 | d4 unstable 0.015
+     pj10 j1=.6  d3 med 0.846 p95 0.937 unstable 0.000 | d4 unstable 0.000
+     uniform.25  d3 med 0.870 p95 0.946 unstable 0.000 | d4 unstable 0.015
+tgt held n=136
+     orig        d3 med 1.071 p95 1.200 unstable 0.779 | d4 unstable 0.904
+     pj13        d3 med 0.889 p95 0.959 unstable 0.000 | d4 unstable 0.000
+     pj10 j1=.6  d3 med 0.788 p95 0.925 unstable 0.000 | d4 unstable 0.000
+     uniform.25  d3 med 0.832 p95 0.924 unstable 0.000 | d4 unstable 0.000
+train grasp/lift n=495
+     orig        d3 med 1.171 p95 1.246 unstable 0.998 | d4 unstable 1.000
+     pj13        d3 med 0.910 p95 0.972 unstable 0.000 | d4 unstable 0.012
+     pj10 j1=.6  d3 med 0.861 p95 0.941 unstable 0.000 | d4 unstable 0.000
+     uniform.25  d3 med 0.875 p95 0.939 unstable 0.000 | d4 unstable 0.000
+train calm reach n=72
+     orig        d3 med 1.191 p95 1.254 unstable 1.000 | d4 unstable 1.000
+     pj13        d3 med 0.916 p95 0.947 unstable 0.000 | d4 unstable 0.000
+     pj10 j1=.6  d3 med 0.903 p95 0.953 unstable 0.000 | d4 unstable 0.000
+     uniform.25  d3 med 0.899 p95 0.931 unstable 0.000 | d4 unstable 0.000
+train calm hold n=96
+     orig        d3 med 1.309 p95 1.372 unstable 1.000 | d4 unstable 1.000
+     pj13        d3 med 0.994 p95 1.028 unstable 0.365 | d4 unstable 0.708
+     pj10 j1=.6  d3 med 0.947 p95 0.973 unstable 0.000 | d4 unstable 0.010
+     uniform.25  d3 med 0.948 p95 0.990 unstable 0.000 | d4 unstable 0.250
+
+```

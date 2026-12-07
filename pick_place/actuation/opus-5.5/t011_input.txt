@@ -1,0 +1,28 @@
+OUTPUT of code run 10 of at most 150:
+```
+train: tipped at any time 0.55, tipped before first grasp 0.07
+train success | tipped-before-grasp: 0.14285714285714285  | not: 0.9139784946236559
+target: tipped any 0.70, before grasp 0.35
+TG ep 0 tip_step -1 grasp_first 113 success True
+TG ep 1 tip_step 225 grasp_first 242 success False
+TG ep 2 tip_step 62 grasp_first -1 success False
+TG ep 3 tip_step -1 grasp_first 142 success True
+TG ep 4 tip_step 277 grasp_first 141 success True
+TG ep 5 tip_step -1 grasp_first 120 success False
+TG ep 6 tip_step 196 grasp_first 114 success True
+TG ep 7 tip_step -1 grasp_first 106 success True
+TG ep 8 tip_step 156 grasp_first 84 success True
+TG ep 9 tip_step 239 grasp_first 121 success False
+TG ep 10 tip_step 113 grasp_first 173 success False
+TG ep 11 tip_step 261 grasp_first -1 success True
+TG ep 12 tip_step -1 grasp_first 98 success True
+TG ep 13 tip_step 239 grasp_first 140 success False
+TG ep 14 tip_step 228 grasp_first 175 success True
+TG ep 15 tip_step 131 grasp_first 209 success True
+TG ep 16 tip_step 94 grasp_first -1 success False
+TG ep 17 tip_step -1 grasp_first 148 success True
+TG ep 18 tip_step 413 grasp_first -1 success False
+TG ep 19 tip_step 205 grasp_first 147 success False
+train first20 tip steps [-1, np.int64(177), -1, np.int64(193), np.int64(184), np.int64(115), -1, -1, -1, -1, np.int64(119), -1, np.int64(121), -1, -1, -1, np.int64(107), np.int64(178), -1, np.int64(100)]
+
+```

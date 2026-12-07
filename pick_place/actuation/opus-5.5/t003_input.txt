@@ -1,0 +1,42 @@
+OUTPUT of code run 2 of at most 150:
+```
+['milk_to_eef_pos:0:3' 'milk_to_eef_quat:3:7' 'milk_pos:7:10'
+ 'milk_quat:10:14' 'joint_pos:14:21' 'joint_pos_cos:21:28'
+ 'joint_pos_sin:28:35' 'joint_vel:35:42' 'joint_acc:42:49' 'eef_pos:49:52'
+ 'eef_quat:52:56' 'eef_quat_site:56:60' 'gripper_qpos:60:62'
+ 'gripper_qvel:62:64']
+{'milk_to_eef_pos': slice(0, 3, None), 'milk_to_eef_quat': slice(3, 7, None), 'milk_pos': slice(7, 10, None), 'milk_quat': slice(10, 14, None), 'joint_pos': slice(14, 21, None), 'joint_pos_cos': slice(21, 28, None), 'joint_pos_sin': slice(28, 35, None), 'joint_vel': slice(35, 42, None), 'joint_acc': slice(42, 49, None), 'eef_pos': slice(49, 52, None), 'eef_quat': slice(52, 56, None), 'eef_quat_site': slice(56, 60, None), 'gripper_qpos': slice(60, 62, None), 'gripper_qvel': slice(62, 64, None)}
+train (slope, corr, mean|dq|) per joint
+ [[0.033 0.525 0.002]
+ [0.134 0.933 0.003]
+ [0.031 0.516 0.002]
+ [0.125 0.904 0.003]
+ [0.042 0.589 0.002]
+ [0.061 0.671 0.002]
+ [0.05  0.606 0.003]]
+target
+ [[0.01  0.131 0.003]
+ [0.085 0.855 0.003]
+ [0.014 0.204 0.002]
+ [0.066 0.671 0.003]
+ [0.034 0.429 0.003]
+ [0.058 0.68  0.003]
+ [0.05  0.538 0.003]]
+train early steps 0-60
+ [[0.12  0.769 0.004]
+ [0.157 0.827 0.008]
+ [0.094 0.806 0.002]
+ [0.148 0.696 0.007]
+ [0.134 0.929 0.005]
+ [0.143 0.863 0.007]
+ [0.138 0.654 0.007]]
+target early steps 0-60
+ [[0.058 0.035 0.004]
+ [0.107 0.48  0.005]
+ [0.037 0.425 0.002]
+ [0.102 0.257 0.005]
+ [0.088 0.251 0.004]
+ [0.098 0.118 0.005]
+ [0.094 0.493 0.005]]
+
+```

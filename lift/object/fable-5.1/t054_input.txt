@@ -1,0 +1,19 @@
+OUTPUT of code run 53 of at most 150:
+```
+base        tr vz 0.00081 rel 0.24 | tg vz 0.00125 rel 0.27 | a7 mean tr 0.47 tg 0.37 | longest neg run max tr 360 tg 34 mean tr 7.1 tg 6.5 | empty a7<0 tg 0.54
+eef_y only  tr vz 0.00091 rel 0.25 | tg vz 0.00135 rel 0.29 | a7 mean tr 0.45 tg 0.35 | longest neg run max tr 360 tg 38 mean tr 7.2 tg 7.5 | empty a7<0 tg 0.44
+joints only tr vz 0.00099 rel 0.27 | tg vz 0.00138 rel 0.33 | a7 mean tr 0.41 tg 0.31 | longest neg run max tr 360 tg 40 mean tr 7.6 tg 7.5 | empty a7<0 tg 0.33
+V1          tr vz 0.00109 rel 0.28 | tg vz 0.00146 rel 0.34 | a7 mean tr 0.38 tg 0.28 | longest neg run max tr 360 tg 39 mean tr 7.6 tg 7.1 | empty a7<0 tg 0.30
+L04         tr vz 0.00115 rel 0.28 | tg vz 0.00141 rel 0.33 | a7 mean tr 0.37 tg 0.30 | longest neg run max tr 360 tg 40 mean tr 7.9 tg 6.8 | empty a7<0 tg 0.33
+L04 tail states (pg>1.2cm): 17 episodes: [np.int64(0), np.int64(7), np.int64(8), np.int64(11), np.int64(19), np.int64(22), np.int64(23), np.int64(26), np.int64(38), np.int64(39), np.int64(58), np.int64(60), np.int64(62), np.int64(75), np.int64(86), np.int64(96), np.int64(99)]
+position within the 3-state window of tail states (0=t-8): [ 0 17  0]
+ep 0 k=1 cx 0.011 cy -0.007 g2c_y 0.0038 g2c_z -0.0244  vy curve: [ 0.0265  0.0174  0.0075 -0.0032 -0.0146 -0.0264 -0.0358 -0.039  -0.0428
+ -0.0469 -0.0505 -0.0533 -0.0555]
+ep 7 k=1 cx -0.000 cy -0.015 g2c_y 0.0002 g2c_z -0.0295  vy curve: [ 0.0168  0.0066 -0.0041 -0.0154 -0.0271 -0.0388 -0.044  -0.0468 -0.0502
+ -0.0536 -0.0562 -0.0566 -0.0567]
+ep 8 k=1 cx 0.006 cy -0.017 g2c_y -0.0003 g2c_z -0.0265  vy curve: [ 0.0115  0.0014 -0.0092 -0.0205 -0.0321 -0.0423 -0.045  -0.048  -0.0514
+ -0.0547 -0.0567 -0.0568 -0.0568]
+ep 11 k=1 cx -0.002 cy -0.013 g2c_y 0.0009 g2c_z -0.0294  vy curve: [ 0.0177  0.0074 -0.0037 -0.0154 -0.0274 -0.0393 -0.0434 -0.0462 -0.0495
+ -0.0529 -0.0556 -0.0565 -0.0566]
+
+```

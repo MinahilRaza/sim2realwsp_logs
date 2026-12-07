@@ -1,0 +1,29 @@
+OUTPUT of code run 33 of at most 150:
+```
+j1 -0 | TARGET: cross step median 15; radial median r0 -5.2cm r1 -5.1cm; frac |inboard|<3cm r0 0.18 r1 0.26 both 0.07; no-cross frac 0.00
+j1 -0 | TRAIN : cross step median 25; radial median r0 -1.6cm r1 -2.2cm; frac |inboard|<3cm r0 0.71 r1 0.59 both 0.51; no-cross frac 0.00
+    lift: cmd z r0 +35.8 r1 +24.5 mm; outward r0 -18.1 r1 -1.1
+    hold: cmd z r0 +22.6 r1 +16.6 mm; outward r0 +16.3 r1 +19.6
+    tg_stall: cmd z r0 -13.8 r1 -9.5 mm; outward r0 +17.5 r1 +13.7
+j1 -1 | TARGET: cross step median 16; radial median r0 -4.7cm r1 -4.6cm; frac |inboard|<3cm r0 0.26 r1 0.34 both 0.10; no-cross frac 0.00
+j1 -1 | TRAIN : cross step median 25; radial median r0 -1.0cm r1 -1.8cm; frac |inboard|<3cm r0 0.77 r1 0.58 both 0.50; no-cross frac 0.01
+    lift: cmd z r0 +38.9 r1 +24.9 mm; outward r0 -18.9 r1 -1.2
+    hold: cmd z r0 +48.9 r1 +36.4 mm; outward r0 +14.4 r1 +16.8
+    tg_stall: cmd z r0 -1.4 r1 +4.1 mm; outward r0 +13.3 r1 +7.4
+j1 -1.5 | TARGET: cross step median 17; radial median r0 -4.6cm r1 -4.2cm; frac |inboard|<3cm r0 0.24 r1 0.38 both 0.12; no-cross frac 0.09
+j1 -1.5 | TRAIN : cross step median 27; radial median r0 -0.6cm r1 -3.1cm; frac |inboard|<3cm r0 0.64 r1 0.31 both 0.22; no-cross frac 0.27
+    lift: cmd z r0 +39.1 r1 +24.9 mm; outward r0 -19.0 r1 -1.2
+    hold: cmd z r0 +50.4 r1 +37.2 mm; outward r0 +14.2 r1 +16.6
+    tg_stall: cmd z r0 +4.9 r1 +12.2 mm; outward r0 +11.0 r1 +3.4
+j1 -2 | TARGET: cross step median 22; radial median r0 -4.2cm r1 -6.1cm; frac |inboard|<3cm r0 0.23 r1 0.07 both 0.01; no-cross frac 0.34
+j1 -2 | TRAIN : cross step median 81; radial median r0 -0.8cm r1 -5.8cm; frac |inboard|<3cm r0 0.39 r1 0.02 both 0.00; no-cross frac 0.65
+    lift: cmd z r0 +39.1 r1 +24.9 mm; outward r0 -19.0 r1 -1.2
+    hold: cmd z r0 +50.5 r1 +37.2 mm; outward r0 +14.2 r1 +16.6
+    tg_stall: cmd z r0 +11.1 r1 +18.9 mm; outward r0 +8.5 r1 +0.3
+j1 -2.5 | TARGET: cross step median 81; radial median r0 -4.5cm r1 -7.0cm; frac |inboard|<3cm r0 0.12 r1 0.00 both 0.00; no-cross frac 0.72
+j1 -2.5 | TRAIN : cross step median 81; radial median r0 -1.1cm r1 -6.5cm; frac |inboard|<3cm r0 0.09 r1 0.00 both 0.00; no-cross frac 0.95
+    lift: cmd z r0 +39.2 r1 +24.9 mm; outward r0 -19.0 r1 -1.2
+    hold: cmd z r0 +50.5 r1 +37.2 mm; outward r0 +14.2 r1 +16.5
+    tg_stall: cmd z r0 +16.9 r1 +23.5 mm; outward r0 +6.0 r1 -1.8
+
+```

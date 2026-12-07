@@ -1,0 +1,18 @@
+OUTPUT of code run 37 of at most 150:
+```
+hold orig (drift, osc, high): {'train': array([0.955, 0.988, 1.428]), 'target': array([0.963, 1.079, 0.907])}
+hold out*0.7 (drift, osc, high): {'train': array([0.962, 0.824, 0.974]), 'target': array([0.97 , 0.974, 0.804])}
+hold out*0.5 (drift, osc, high): {'train': array([0.973, 0.702, 0.687]), 'target': array([0.981, 0.88 , 0.717])}
+hold vel*0.5,out*0.7 (drift, osc, high): {'train': array([0.955, 0.871, 0.884]), 'target': array([0.966, 0.998, 0.788])}
+hold out*2 (drift, osc, high): {'train': array([1.002, 1.403, 3.013]), 'target': array([0.989, 1.326, 1.15 ])}
+approach orig (drift, osc, high): {'train': array([0.991, 0.828, 1.107]), 'target': array([0.993, 1.048, 0.828])}
+approach out*0.7 (drift, osc, high): {'train': array([0.993, 0.782, 0.746]), 'target': array([0.995, 0.962, 0.732])}
+approach out*0.5 (drift, osc, high): {'train': array([0.995, 0.728, 0.524]), 'target': array([0.996, 0.894, 0.651])}
+approach vel*0.5,out*0.7 (drift, osc, high): {'train': array([0.991, 0.776, 0.631]), 'target': array([0.994, 0.972, 0.703])}
+approach out*2 (drift, osc, high): {'train': array([0.987, 1.005, 2.232]), 'target': array([0.991, 1.27 , 1.052])}
+frac |pre|>1 [0.014 0.299 0.163 0.192 0.236 0.061 0.21 ]
+frac |pre|>1.43 [0.001 0.247 0.063 0.078 0.085 0.024 0.049]
+frac |pre|>2 [0.    0.183 0.007 0.004 0.006 0.    0.002]
+approach: frac |pre|>2 per joint [0.    0.641 0.005 0.015 0.    0.    0.   ] median |pre| j1,j3 [2.2  1.11]
+
+```

@@ -1,0 +1,19 @@
+OUTPUT of code run 59 of at most 150:
+```
+episode 6 stall (cube z 26.3 mm): drive vs height shift
+  shift mm       -30    -25    -20    -15    -10     -5     +0     +5    +10    +15    +20    +25    +30    +35    +40    +45
+  original    -0.002 -0.011 -0.016 -0.011 +0.007 +0.033 +0.054 +0.054 +0.036 -0.006 -0.066 -0.140 -0.217 -0.292 -0.364 -0.417
+  G1          +0.086 +0.085 +0.091 +0.111 +0.141 +0.169 +0.184 +0.171 +0.143 +0.099 +0.038 -0.040 -0.132 -0.233 -0.324 -0.384
+  original : stable equilibrium shift: target load  +nan mm -> cube z   nan mm | with feed-forward +11.9 ->  38.2 mm
+  G1       : stable equilibrium shift: target load +18.4 mm -> cube z  44.6 mm | with feed-forward +21.1 ->  47.4 mm
+train hold: equilibrium shift original -0.17 mm, G1 +0.03 mm, G1 + feed-forward +1.80 mm, original + feed-forward +1.60 mm
+target hold: equilibrium shift original +0.52 mm, G1 +0.64 mm, G1 + feed-forward +2.35 mm, original + feed-forward +2.24 mm
+
+training rollouts, mean |d arm action| under G1 by time window: {'0-76': 0.0003, '76-85': 0.0023, '85-95': 0.0129, '95-105': 0.0259, '105-120': 0.029, '120-200': 0.0177, '200-500': 0.0097}
+a7 sign flips by window: {'0-76': 0.0, '76-85': 0.0011, '85-95': 0.003, '95-105': 0.004, '105-120': 0.006, '120-200': 0.0022, '200-500': 0.0028}
+episodes with any step in t=80-130 where mean |d arm a| > 0.25: [16, 18, 37]
+  train ep 16: steps 100..114 (n=6), at t=100: gy  +7.6 mid  -9.3 g2c z -12.4 cube z 28.0 tilt 34.7 | a1 +0.52->+0.22 a2 +0.73->-0.13 | first lift t=194, success 1
+  train ep 18: steps 97..105 (n=4), at t=97: gy  +8.4 mid -10.4 g2c z -18.2 cube z 26.7 tilt 26.4 | a1 +0.18->-0.10 a2 -0.02->-1.00 | first lift t=196, success 1
+  train ep 37: steps 113..129 (n=6), at t=113: gy  +5.3 mid  -8.2 g2c z -14.6 cube z 49.7 tilt 29.5 | a1 +0.07->-0.14 a2 +0.99->+0.17 | first lift t=107, success 0
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of code run 47 of at most 150:
+```
+train x realised = 0.168*commanded + -0.00025  corr 0.960
+train y realised = 0.027*commanded + 0.00005  corr 0.411
+train z realised = 0.160*commanded + -0.00009  corr 0.962
+target x realised = 0.162*commanded + -0.00019  corr 0.946
+target y realised = 0.015*commanded + 0.00006  corr 0.351
+target z realised = 0.156*commanded + -0.00013  corr 0.953
+train cmd dx (mm/step) per mm of g2c (x,y,z), const(mm): [0.253 0.223 0.345] 26.795
+train cmd dy (mm/step) per mm of g2c (x,y,z), const(mm): [0.044 0.2   0.071] 2.798
+train cmd dz (mm/step) per mm of g2c (x,y,z), const(mm): [0.151 0.118 0.172] -5.415
+target cmd dx (mm/step) per mm of g2c (x,y,z), const(mm): [0.234 0.208 0.322] 24.941
+target cmd dy (mm/step) per mm of g2c (x,y,z), const(mm): [0.013 0.184 0.034] 1.122
+target cmd dz (mm/step) per mm of g2c (x,y,z), const(mm): [0.142 0.107 0.16 ] -6.375
+
+```

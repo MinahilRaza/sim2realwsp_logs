@@ -1,0 +1,14 @@
+OUTPUT of code run 101 of at most 150:
+```
+orig    r0: stalled cases n= 41 (9 episodes) | first shoulder cmd median +1.00 | press 0.98 hover 0.00 retreat+return 0.02 stays up 0.00 | of returns: clean 1.00, sd med +12.9 mm, back after 3 steps, rise 5 mm | overall clean re-touch 0.02
+orig    r1: stalled cases n= 49 (7 episodes) | first shoulder cmd median +1.00 | press 1.00 hover 0.00 retreat+return 0.00 stays up 0.00 | no returns | overall clean re-touch 0.00
+B only  r0: stalled cases n= 41 (9 episodes) | first shoulder cmd median +0.66 | press 0.88 hover 0.00 retreat+return 0.12 stays up 0.00 | of returns: clean 0.40, sd med -3.5 mm, back after 35 steps, rise 40 mm | overall clean re-touch 0.05
+B only  r1: stalled cases n= 49 (7 episodes) | first shoulder cmd median +0.95 | press 0.98 hover 0.00 retreat+return 0.02 stays up 0.00 | of returns: clean 0.00, sd med -0.3 mm, back after 12 steps, rise 7 mm | overall clean re-touch 0.00
+A only  r0: stalled cases n= 41 (9 episodes) | first shoulder cmd median +0.41 | press 0.73 hover 0.00 retreat+return 0.27 stays up 0.00 | of returns: clean 0.55, sd med +6.6 mm, back after 11 steps, rise 6 mm | overall clean re-touch 0.15
+A only  r1: stalled cases n= 49 (7 episodes) | first shoulder cmd median +0.75 | press 0.94 hover 0.00 retreat+return 0.06 stays up 0.00 | of returns: clean 0.33, sd med +0.1 mm, back after 12 steps, rise 9 mm | overall clean re-touch 0.02
+best_1  r0: stalled cases n= 41 (9 episodes) | first shoulder cmd median +0.10 | press 0.59 hover 0.00 retreat+return 0.41 stays up 0.00 | of returns: clean 0.76, sd med +17.1 mm, back after 29 steps, rise 12 mm | overall clean re-touch 0.32
+best_1  r1: stalled cases n= 49 (7 episodes) | first shoulder cmd median +0.19 | press 0.96 hover 0.00 retreat+return 0.04 stays up 0.00 | of returns: clean 0.00, sd med -2.3 mm, back after 16 steps, rise 12 mm | overall clean re-touch 0.00
+best_2  r0: stalled cases n= 41 (9 episodes) | first shoulder cmd median +0.10 | press 0.59 hover 0.00 retreat+return 0.41 stays up 0.00 | of returns: clean 0.82, sd med +17.0 mm, back after 30 steps, rise 13 mm | overall clean re-touch 0.34
+best_2  r1: stalled cases n= 49 (7 episodes) | first shoulder cmd median +0.43 | press 0.98 hover 0.00 retreat+return 0.02 stays up 0.00 | of returns: clean 0.00, sd med -0.5 mm, back after 17 steps, rise 17 mm | overall clean re-touch 0.00
+
+```

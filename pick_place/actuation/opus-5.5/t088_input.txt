@@ -1,0 +1,6 @@
+OUTPUT of code run 87 of at most 150:
+```
+{'tg d2': ('tuple', (2, 'tg')), 'tg d1': ('tuple', (1, 'tg')), 'tg d3': ('tuple', (3, 'tg')), 'mid d2': ('tuple', (2, 'tg')), 'train': ('tuple', (0, 'tr'))}
+best_1 tg d2 {'good': 42, 'high': 53, 'offset': 5, 'none': 0} 115.5 time 0.4
+
+```

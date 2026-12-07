@@ -1,0 +1,9 @@
+OUTPUT of code run 52 of at most 150:
+```
+delta -0.5: open lead steps median 4 p10 2 p90 26 | close delay median 2 p90 14 | episodes with neg steps during hold 10/77, total 252, min hold pre -5.01
+delta -1.0: open lead steps median 6 p10 3 p90 38 | close delay median 5 p90 18 | episodes with neg steps during hold 12/77, total 303, min hold pre -5.51
+delta -1.5: open lead steps median 8 p10 5 p90 41 | close delay median 8 p90 19 | episodes with neg steps during hold 17/77, total 371, min hold pre -6.01
+delta -2.0: open lead steps median 12 p10 7 p90 49 | close delay median 9 p90 21 | episodes with neg steps during hold 23/77, total 449, min hold pre -6.51
+delta -2.5: open lead steps median 15 p10 9 p90 55 | close delay median 10 p90 21 | episodes with neg steps during hold 45/77, total 578, min hold pre -7.01
+
+```

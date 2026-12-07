@@ -1,0 +1,10 @@
+OUTPUT of code run 79 of at most 150:
+```
+train eps with mean h1[248]<0.3 in turn/pull: [(9, np.float64(-0.97)), (34, np.float64(-0.91)), (49, np.float64(-0.85)), (78, np.float64(-0.92))]
+ ep9 success=False n=34 t range 34-67 hq 0.05..0.09 hinge max -0.00 dist med 0.047 h1[248] med -0.98
+ ep34 success=False n=11 t range 46-56 hq 0.05..0.06 hinge max -0.00 dist med 0.046 h1[248] med -0.96
+ ep49 success=False n=29 t range 44-72 hq 0.05..0.09 hinge max -0.00 dist med 0.046 h1[248] med -0.96
+ ep78 success=False n=18 t range 47-64 hq 0.05..0.07 hinge max -0.00 dist med 0.045 h1[248] med -0.96
+frac train turn/pull states with h1[248]<0: 0.117  target: 0.08
+
+```

@@ -1,0 +1,42 @@
+OUTPUT of code run 58 of at most 150:
+```
+def crossing_stats(D, n, tip_x):
+    rows = []
+    for i in range(n):
+        f1, f2, xdir, A = finger_tracks(D, i); o = D['obs'][i]
+        # first time finger-1 inner face is behind the lever front face (y > -0.010) while within lever height (|z| < 0.03)
+        m = (f1[:, 1] > -0.010) & (np.abs(f1[:, 2]) < 0.035)
+        if not m.any(): rows.append(dict(ep=i, t=np.nan)); continue
+        t = int(np.argmax(m))
+        rows.append(dict(ep=i, t=t, succ=int(D['success'][i]), f1x=f1[t, 0] * 1000, f1y=f1[t, 1] * 1000, f1z=f1[t, 2] * 1000, f1x_minus_tip=(f1[t, 0] - tip_x) * 1000,
+                         f1_halfwidth_x=abs(xdir[t, 0]) * 10.5, gap=(o[t, 60] - o[t, 61]) * 1000, q=o[t, 13],
+                         f1x_later=f1[min(t + 15, 499), 0] * 1000, f1y_later=f1[min(t + 15, 499), 1] * 1000))
+    return pd.DataFrame(rows)
+
+----
+Traceback (most recent call last):
+  File "/opt/sandbox_venv/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 3816, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 172, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 180, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 671, in pandas._libs.index.StringObjectEngine._check_type
+KeyError: 0
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-50>", line 2, in <module>
+    print(type(cs_tr), (list(cs_tr.keys())[:10] if isinstance(cs_tr, dict) else (len(cs_tr), cs_tr[0] if len(cs_tr) else None)))
+                                                                                             ~~~~~^^^
+  File "/opt/sandbox_venv/lib/python3.13/site-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/opt/sandbox_venv/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 3823, in get_loc
+    raise KeyError(key) from err
+KeyError: 0
+
+```

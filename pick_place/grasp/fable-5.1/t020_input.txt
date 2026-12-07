@@ -1,0 +1,25 @@
+OUTPUT of code run 19 of at most 150:
+```
+joint 1
+   |a| in [0,0.1): n= 7616  median v/a = 0.118   median |v| = 0.006
+   |a| in [0.1,0.3): n= 4211  median v/a = 0.134   median |v| = 0.020
+   |a| in [0.3,0.6): n=  492  median v/a = 0.147   median |v| = 0.058
+   |a| in [0.6,0.99): n=  736  median v/a = 0.145   median |v| = 0.110
+   |a| in [0.99,1.01): n=14084  median v/a = 0.158   median |v| = 0.158
+joint 3
+   |a| in [0,0.1): n= 6331  median v/a = 0.113   median |v| = 0.007
+   |a| in [0.1,0.3): n= 4176  median v/a = 0.126   median |v| = 0.017
+   |a| in [0.3,0.6): n=  620  median v/a = 0.148   median |v| = 0.057
+   |a| in [0.6,0.99): n=  947  median v/a = 0.147   median |v| = 0.116
+   |a| in [0.99,1.01): n= 9589  median v/a = 0.156   median |v| = 0.156
+joint 5
+   |a| in [0,0.1): n=   97  median v/a = 0.030   median |v| = 0.007
+   |a| in [0.1,0.3): n=  159  median v/a = 0.110   median |v| = 0.028
+   |a| in [0.3,0.6): n=  456  median v/a = 0.031   median |v| = 0.039
+   |a| in [0.6,0.99): n=  530  median v/a = 0.142   median |v| = 0.121
+   |a| in [0.99,1.01): n=10684  median v/a = 0.149   median |v| = 0.149
+joint 0: median dv/da = 0.061, corr 1.00
+joint 2: median dv/da = 0.061, corr 1.00
+joint 4: median dv/da = 0.060, corr 1.00
+
+```

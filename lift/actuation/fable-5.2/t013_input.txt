@@ -1,0 +1,32 @@
+OUTPUT of code run 12 of at most 150:
+```
+Pathway scaling in the linear loop model (target plant, delay 2). Columns: median radius, fraction unstable, period
+scaling                      | target states            | train states            
+none                         | 1.052  0.91   11.2       | 1.034  0.84   11.7
+position x0.5                | 1.000  0.37    7.7       | 1.000  0.12    9.3
+position x0                  | 1.000  0.16    7.1       | 1.000  0.02    7.0
+velocity x0.5                | 1.025  0.78   15.2       | 1.001  0.47   15.1
+velocity x0                  | 1.036  0.88   16.0       | 1.020  0.88   16.8
+acceleration x0.5            | 1.047  0.87    9.9       | 1.020  0.73   10.6
+acceleration x0              | 1.050  0.83    9.8       | 1.017  0.80   10.6
+vel+acc x0.5                 | 1.007  0.64   12.1       | 1.000  0.31   14.2
+vel+acc x0                   | 1.052  0.86   14.3       | 1.038  0.95   14.8
+position x2                  | 1.175  1.00    9.7       | 1.156  1.00   10.4
+velocity x2                  | 1.199  1.00    7.6       | 1.153  1.00    7.9
+acceleration x2              | 1.099  1.00   12.5       | 1.073  1.00   12.9
+
+target states: median own-joint gains (clip applied: saturated joints show 0)
+  d a_j / d q_j   (per rad)    : [ -63.     0.  -110.6    0.   -48.1  -34.2  -67.7]
+  d a_j / d v_j   (per rad/s)  : [ -3.    0.  -12.    0.   -7.5  -2.3  -5.6]
+  d a_j / d acc_j (per rad/s^2): [-0.05  0.   -0.05  0.    0.29 -0.34  0.2 ]
+
+train states: median own-joint gains (clip applied: saturated joints show 0)
+  d a_j / d q_j   (per rad)    : [-55.7   0.  -98.2   0.  -43.7 -31.  -59.4]
+  d a_j / d v_j   (per rad/s)  : [ -2.6   0.  -10.3   0.   -6.2  -2.7  -4.8]
+  d a_j / d acc_j (per rad/s^2): [-0.04  0.   -0.04  0.    0.31 -0.33  0.21]
+
+no-delay velocity-loop chatter bound k_v < -(1+d_v)/d_a: train plant -16.8, target plant -34.9
+gripper output: d a7 / d v_j  : [-1.5  -0.61 -6.04  0.63  1.47  3.38 -1.98]
+gripper output: d a7 / d acc_j: [-0.058 -0.056 -0.242 -0.452  0.     0.163  0.196]
+
+```

@@ -1,0 +1,6 @@
+OUTPUT of code run 11 of at most 150:
+```
+arm 0 params [ 0.    -0.56   0.912  1.571  0.203] err mm mean/max 0.062 0.441
+arm 1 params [-0.     0.56   0.912 -1.571  0.203] err mm mean/max 0.053 0.341
+
+```

@@ -1,0 +1,30 @@
+OUTPUT of code run 17 of at most 150:
+```
+fwd check vs recorded (target ep3, first 50): 1.5517698127228892 2.9567182480150223e-08
+<class 'dict'> ['obs_mean', 'obs_var', 'epsilon', 'clip_obs']
+window sizes 4700 850
+a7 mean in window: train 0.113 target 0.094 ; frac>0: 0.71 0.70
+offset -10..+0: a7 train +0.057 target +0.111
+offset +0..+10: a7 train +0.028 target +0.004
+offset +10..+20: a7 train +0.083 target +0.076
+offset +20..+30: a7 train +0.170 target +0.132
+offset +30..+40: a7 train +0.226 target +0.146
+                field  max |dmean|/std  dim   dmean
+0            door_pos           1.1670    2 -0.0001
+1          handle_pos           0.3994    0  0.0043
+2          hinge_qpos           0.1053    0 -0.0097
+3     door_to_eef_pos           0.3425    2  0.0026
+4   handle_to_eef_pos           1.0858    1 -0.0065
+5         handle_qpos           0.0533    0 -0.0040
+6           joint_pos           0.4606    6  0.0026
+7       joint_pos_cos           0.4621    6 -0.0018
+8       joint_pos_sin           0.4589    6  0.0018
+9           joint_vel           0.2565    6  0.0027
+10          joint_acc           0.0818    1 -0.0139
+11            eef_pos           0.3957    0  0.0043
+12           eef_quat           0.3833    2 -0.0054
+13      eef_quat_site           0.4481    2 -0.0052
+14       gripper_qpos           1.2292    0  0.0062
+15       gripper_qvel           0.4169    0  0.0044
+
+```

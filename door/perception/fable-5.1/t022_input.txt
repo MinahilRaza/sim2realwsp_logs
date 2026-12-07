@@ -1,0 +1,12 @@
+OUTPUT of code run 21 of at most 150:
+```
+noise std per axis (m): [0.0029 0.0029 0.003 ]
+normality (Shapiro p) per axis: [np.float32(0.445), np.float32(0.832), np.float32(0.368)]  kurtosis: [ 0.21 -0.15  0.17]
+mean lag-1 autocorrelation: -0.008
+axis correlation matrix:
+ [[ 1.   -0.05  0.04]
+ [-0.05  1.   -0.  ]
+ [ 0.04 -0.    1.  ]]
+notes written
+
+```

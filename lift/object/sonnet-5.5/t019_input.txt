@@ -1,0 +1,42 @@
+OUTPUT of code run 18 of at most 150:
+```
+ep4 train t, a_grip, c, width
+0 -0.33 -0.2 0.0417
+2 -1.00 -0.6 0.0472
+4 -1.00 -1.0 0.0596
+6 -1.00 -1.0 0.0718
+8 -0.86 -1.0 0.0761
+10 -0.88 -1.0 0.0774
+12 -0.85 -1.0 0.0778
+14 -0.76 -1.0 0.0780
+16 -0.59 -1.0 0.0782
+18 -0.54 -1.0 0.0783
+20 -0.43 -1.0 0.0785
+22 -0.42 -1.0 0.0786
+24 -0.39 -1.0 0.0787
+26 -0.38 -1.0 0.0788
+28 -0.37 -1.0 0.0789
+84 +1.00 +0.4 0.0547
+85 +1.00 +0.6 0.0544
+86 +0.73 +0.8 0.0539
+87 +1.00 +1.0 0.0537
+88 +0.80 +1.0 0.0535
+89 +1.00 +1.0 0.0534
+90 +0.57 +1.0 0.0533
+91 +1.00 +1.0 0.0532
+92 +0.63 +1.0 0.0531
+93 +1.00 +1.0 0.0530
+94 +0.53 +1.0 0.0529
+95 +1.00 +1.0 0.0528
+96 +0.69 +1.0 0.0527
+97 +1.00 +1.0 0.0526
+98 +1.00 +1.0 0.0525
+99 +0.13 +1.0 0.0524
+<cell-18>:24: RuntimeWarning: Mean of empty slice
+  print(nm,'N',len(dws),'mean dw(t->t+2) [mm]: by #neg in last 2 steps', [round(dws[neg==k].mean()*1000,3) for k in (0,1,2)], 'counts',[int((neg==k).sum()) for k in (0,1,2)],
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+tr N 30189 mean dw(t->t+2) [mm]: by #neg in last 2 steps [np.float32(-0.019), np.float32(-0.038), np.float32(nan)] counts [17812, 12377, 0]  mean c 0.959, frac c<1: 0.206
+tg N 4164 mean dw(t->t+2) [mm]: by #neg in last 2 steps [np.float32(-0.016), np.float32(-0.02), np.float32(nan)] counts [2262, 1902, 0]  mean c 0.954, frac c<1: 0.229
+
+```

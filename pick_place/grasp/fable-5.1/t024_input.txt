@@ -1,0 +1,15 @@
+OUTPUT of code run 23 of at most 150:
+```
+edited tensors: ['W0', 'W2', 'b0', 'b2']
+W0 max|cur-built| 0.0  max|cur-orig| 1.5825
+b0 max|cur-built| 0.0  max|cur-orig| 0.401
+W1 max|cur-built| 0.0  max|cur-orig| 0.0
+b1 max|cur-built| 0.0  max|cur-orig| 0.0
+W2 max|cur-built| 0.0  max|cur-orig| 0.184
+b2 max|cur-built| 0.0  max|cur-orig| 0.2751
+gripper identical on dilated obs (non-clipped): 4.652784743042204e-07
+arm = clip(s*pre) on dilated obs (non-clipped): 1.5597305099215863e-07
+['b0.npy', 'W0.npy', 'b2.npy', 'W2.npy']
+notes written
+
+```

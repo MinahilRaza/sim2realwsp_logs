@@ -1,0 +1,16 @@
+OUTPUT of code run 39 of at most 150:
+```
+tr hq 0.05 n_ep 20  setpoint median 0.0340  actual finger 0.0343
+tr hq 0.20 n_ep 19  setpoint median 0.0300  actual finger 0.0363
+tr hq 0.40 n_ep 19  setpoint median 0.0280  actual finger 0.0346
+tr hq 0.60 n_ep 19  setpoint median 0.0265  actual finger 0.0333
+tr hq 0.80 n_ep 18  setpoint median 0.0213  actual finger 0.0311
+tr hq 1.00 n_ep 18  setpoint median 0.0160  actual finger 0.0296
+tg hq 0.05 n_ep 20  setpoint median 0.0290  actual finger 0.0288
+tg hq 0.20 n_ep 20  setpoint median 0.0232  actual finger 0.0241
+tg hq 0.40 n_ep 20  setpoint median 0.0185  actual finger 0.0187
+tg hq 0.60 n_ep 20  setpoint median 0.0140  actual finger 0.0156
+tg hq 0.80 n_ep 17  setpoint median 0.0115  actual finger 0.0130
+tg hq 1.00 n_ep  7  setpoint median 0.0080  actual finger 0.0126
+
+```

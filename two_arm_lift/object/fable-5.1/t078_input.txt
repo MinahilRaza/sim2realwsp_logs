@@ -1,0 +1,9 @@
+OUTPUT of code run 77 of at most 150:
+```
+saved; max diff 0.0
+base state arm1: rel_up -20.4 mm, zdot est -0.00 mm/step, pot z 0.884 -> gate 1.00
+  rel_up=-35mm -> gate +1.00 |  rel_up=-20mm -> gate +1.00 |  rel_up=-10mm -> gate -0.13 |  rel_up=+0mm -> gate -1.00 |  rel_up=+5mm -> gate -1.00 |  rel_up=+10mm -> gate -1.00 |  rel_up=+20mm -> gate -1.00 |  rel_up=+30mm -> gate -1.00 |
+  zdot=-3.0 -> gate -1.00 |  zdot=-1.5 -> gate -1.00 |  zdot=-0.8 -> gate -0.99 |  zdot=-0.4 -> gate +0.99 |  zdot=+0.0 -> gate +1.00 |  zdot=+0.4 -> gate +0.99 |  zdot=+0.8 -> gate -0.99 |  zdot=+1.5 -> gate -1.00 |  zdot=+3.0 -> gate -1.00 |
+  pot z=0.870 -> gate +1.00 |  pot z=0.884 -> gate +1.00 |  pot z=0.900 -> gate +1.00 |  pot z=0.915 -> gate +1.00 |  pot z=0.925 -> gate -1.00 |  pot z=0.950 -> gate -1.00 |  pot z=1.000 -> gate -1.00 |
+
+```

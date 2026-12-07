@@ -1,0 +1,14 @@
+OUTPUT of code run 88 of at most 150:
+```
+frozen steps by ep: {6: 0, 16: 310, 18: 193}
+recorded action at frozen steps: arm mean |a| 0.07426481  a7 mean 0.586709
+n normal lift episodes 83  mean lift arm action [-0.144 -0.639 -0.186 -0.006 -0.022  0.002 -0.087]  |lv| 0.68638355
+original obs                 arm|a| 0.074  proj on lift dir -0.154  cos -0.83  a7 mean +0.59
+cube_quat upright            arm|a| 0.201  proj on lift dir +0.112  cos +0.19  a7 mean +0.48
+joint_acc=0                  arm|a| 0.074  proj on lift dir -0.154  cos -0.83  a7 mean +0.59
+joint_vel=0                  arm|a| 0.075  proj on lift dir -0.157  cos -0.83  a7 mean +0.59
+gripper_qvel=0               arm|a| 0.073  proj on lift dir -0.142  cos -0.78  a7 mean +0.58
+acc=vel=0                    arm|a| 0.075  proj on lift dir -0.157  cos -0.83  a7 mean +0.59
+gripper_to_cube at frozen steps (mean, cm): [ 0.757  0.985 -1.728]
+
+```

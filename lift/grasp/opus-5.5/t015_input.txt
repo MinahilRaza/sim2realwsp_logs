@@ -1,0 +1,15 @@
+OUTPUT of code run 14 of at most 150:
+```
+peak cz              train(succ,n=91) mean 0.8673 sd 0.0051 min 0.8568 | target(succ,n=17) mean 0.8658 sd 0.0048 min 0.8577
+final cz             train(succ,n=91) mean 0.8635 sd 0.0059 min 0.8502 | target(succ,n=17) mean 0.8578 sd 0.0069 min 0.8431
+min cz t>=200        train(succ,n=91) mean 0.8590 sd 0.0096 min 0.8178 | target(succ,n=17) mean 0.8497 sd 0.0158 min 0.8178
+dcz over last300     train(succ,n=91) mean -0.0003 sd 0.0049 min -0.0262 | target(succ,n=17) mean 0.0007 sd 0.0117 min -0.0086
+d(ez-cz) last300     train(succ,n=91) mean 0.0015 sd 0.0032 min -0.0027 | target(succ,n=17) mean -0.0002 sd 0.0109 min -0.0395
+mean ez t>=200       train(succ,n=91) mean 0.8638 sd 0.0047 min 0.8512 | target(succ,n=17) mean 0.8626 sd 0.0055 min 0.8509
+target final cz sorted [0.82   0.8212 0.8274 0.8431 0.8442 0.8503 0.8533 0.8536 0.855  0.8575
+ 0.8576 0.8593 0.8611 0.8613 0.8623 0.8625 0.8643 0.8644 0.8651 0.8678]
+train final cz (first 20) sorted [0.8204 0.8539 0.8544 0.8563 0.8571 0.8607 0.8631 0.8637 0.8646 0.865
+ 0.8653 0.8658 0.8658 0.8661 0.8665 0.8668 0.8674 0.8683 0.8683 0.8691]
+train final cz 100: fraction in (0.84,0.85) 0.0  target 0.1
+
+```

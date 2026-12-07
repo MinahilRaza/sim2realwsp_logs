@@ -1,0 +1,40 @@
+OUTPUT of code run 46 of at most 150:
+```
+check lev_tr == loc_tr: 1.0350721449549427
+TRAIN hand x (along lever, mm rel site) during early turn: success mean -8.0 sd 7.3 min -20.5 max 12.3 | pctl 5/50/95 [-18.2  -9.5   3.9]
+TRAIN failures: x,y,z mm: [[nan, nan, nan], [29.3, -20.3, -10.6], [nan, nan, nan], [nan, nan, nan], [nan, nan, nan], [nan, nan, nan]]  qmax: [0.09 0.78 0.06 0.09 0.04 0.07]
+TRAIN success y (normal) mean -11.3 sd 3.2, z mean -7.3 sd 1.1
+TARGET per episode: ep, success, x,y,z (mm) early turn, qmax, matched train x
+  ep 0 suc=0 x=  -9.1 y= -16.6 z= -14.1 qmax=1.56 hinge_end=0.16 | train x= -10.8 y=  -8.4 z=  -6.4 suc=1
+  ep 1 suc=1 x= -21.7 y= -17.4 z= -15.3 qmax=1.57 hinge_end=0.40 | train x= -18.2 y=  -6.5 z=  -5.1 suc=1
+  ep 2 suc=0 x=   6.7 y= -32.4 z= -17.9 qmax=0.92 hinge_end=-0.00 | train x=  10.5 y= -18.1 z=  -9.1 suc=1
+  ep 3 suc=0 x=  -8.5 y= -19.7 z= -15.3 qmax=1.08 hinge_end=0.00 | train x= -14.1 y=  -9.3 z=  -6.9 suc=1
+  ep 4 suc=0 x=   4.5 y= -29.4 z= -17.4 qmax=1.05 hinge_end=-0.00 | train x=  -0.7 y= -12.7 z=  -7.6 suc=1
+  ep 5 suc=0 x=  10.0 y= -29.2 z= -18.6 qmax=0.96 hinge_end=-0.00 | train x=   2.4 y= -15.3 z=  -8.5 suc=1
+  ep 6 suc=0 x=  -1.9 y= -30.6 z= -16.7 qmax=0.80 hinge_end=0.02 | train x=  -7.2 y= -12.6 z=  -7.6 suc=1
+  ep 7 suc=0 x=  -6.0 y= -19.2 z= -14.4 qmax=1.44 hinge_end=0.19 | train x=  -6.5 y=  -9.9 z=  -7.0 suc=1
+  ep 8 suc=0 x=   1.9 y= -35.3 z= -19.1 qmax=0.79 hinge_end=-0.00 | train x=  -8.5 y= -11.0 z=  -7.4 suc=1
+  ep 9 suc=0 x=   7.2 y= -30.7 z= -18.3 qmax=0.91 hinge_end=0.00 | train x=   nan y=   nan z=   nan suc=0
+  ep10 suc=0 x=  -8.7 y= -24.3 z= -16.2 qmax=0.92 hinge_end=0.02 | train x= -13.7 y=  -8.4 z=  -6.3 suc=1
+  ep11 suc=0 x=   8.3 y= -28.0 z= -16.4 qmax=0.96 hinge_end=-0.00 | train x=  29.3 y= -20.3 z= -10.6 suc=0
+  ep12 suc=0 x=   4.1 y= -30.0 z= -18.1 qmax=1.03 hinge_end=-0.00 | train x=   2.9 y= -13.1 z=  -7.7 suc=1
+  ep13 suc=0 x=   3.6 y= -27.7 z= -15.7 qmax=0.88 hinge_end=-0.00 | train x=  -1.3 y= -15.7 z=  -8.6 suc=1
+  ep14 suc=0 x=   8.2 y= -34.1 z= -18.8 qmax=0.90 hinge_end=-0.00 | train x=  -3.2 y= -16.0 z=  -8.8 suc=1
+  ep15 suc=0 x=   0.1 y= -29.1 z= -16.5 qmax=0.92 hinge_end=-0.00 | train x=  -4.4 y= -11.8 z=  -7.5 suc=1
+  ep16 suc=0 x=  -6.7 y= -21.8 z= -15.7 qmax=0.98 hinge_end=0.02 | train x= -15.0 y=  -8.7 z=  -6.3 suc=1
+  ep17 suc=0 x=   0.6 y= -31.4 z= -17.0 qmax=0.75 hinge_end=-0.00 | train x= -10.4 y= -13.5 z=  -8.2 suc=1
+  ep18 suc=0 x=  -5.6 y= -26.8 z= -16.5 qmax=0.92 hinge_end=0.02 | train x=  -5.5 y= -10.6 z=  -7.0 suc=1
+  ep19 suc=1 x=  -7.9 y= -18.7 z= -14.6 qmax=1.57 hinge_end=0.40 | train x= -10.2 y=  -9.3 z=  -6.8 suc=1
+turn 0.2<q<0.8       n= 3877 mean|a| per joint [0.74 0.98 0.47 0.73 0.18 0.56 0.17] frac |a|>0.95 [0.18 0.9  0.05 0.39 0.   0.07 0.  ] grip +0.05
+turn 0.8<q<1.3       n=  177 mean|a| per joint [0.75 0.99 0.67 0.78 0.18 0.49 0.2 ] frac |a|>0.95 [0.21 0.93 0.08 0.42 0.   0.03 0.  ] grip +0.05
+<cell-38>:29: RuntimeWarning: Mean of empty slice
+  print(f"{k_:20s} n={mk.sum():5d} mean|a| per joint {np.round(np.abs(a_[:, :7]).mean(0), 2)} frac |a|>0.95 {np.round((np.abs(a_[:, :7]) > 0.95).mean(0), 2)} grip {a_[:, 7].mean():+.2f}")
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+q>1.3, hinge<0.05    n=    0 mean|a| per joint [nan nan nan nan nan nan nan] frac |a|>0.95 [nan nan nan nan nan nan nan] grip +nan
+pull 0.05<h<0.3      n= 4676 mean|a| per joint [0.74 0.5  0.79 0.87 0.3  0.35 0.12] frac |a|>0.95 [0.23 0.28 0.37 0.58 0.   0.   0.  ] grip +0.05
+hold h>0.3           n=29257 mean|a| per joint [0.17 0.08 0.7  0.91 0.34 0.22 0.08] frac |a|>0.95 [0.   0.   0.03 0.28 0.   0.   0.  ] grip +0.55
+
+```

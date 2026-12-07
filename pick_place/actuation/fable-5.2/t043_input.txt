@@ -1,0 +1,32 @@
+OUTPUT of code run 42 of at most 150:
+```
+d>0.08 target             n= 1962 close share original 0.269 edited 0.066 | episodes with any close cmd original 1.00 edited 0.85 | recorded min finger opening (median over eps) 0.0432 m
+d>0.08 training(all 100)  n= 5901 close share original 0.133 edited 0.026 | episodes with any close cmd original 0.98 edited 0.55 | recorded min finger opening (median over eps) 0.0666 m
+d>0.12 target             n= 1337 close share original 0.246 edited 0.025 | episodes with any close cmd original 1.00 edited 0.55 | recorded min finger opening (median over eps) 0.0498 m
+d>0.12 training(all 100)  n= 3929 close share original 0.080 edited 0.003 | episodes with any close cmd original 0.74 edited 0.08 | recorded min finger opening (median over eps) 0.0669 m
+d>0.20 target             n=  491 close share original 0.403 edited 0.055 | episodes with any close cmd original 0.94 edited 0.47 | recorded min finger opening (median over eps) 0.0498 m
+d>0.20 training(all 100)  n= 1251 close share original 0.170 edited 0.000 | episodes with any close cmd original 0.67 edited 0.00 | recorded min finger opening (median over eps) 0.0669 m
+ep | target ok | train ok | far-approach steps | close share orig -> edited | min finger opening target (train, same steps)
+ 0 | 1 | 1 |  64 | 0.30 -> 0.00 | 0.0498 (0.0417)
+ 1 | 0 | 1 |  94 | 0.19 -> 0.00 | 0.0529 (0.0417)
+ 2 | 0 | 1 |  30 | 0.30 -> 0.00 | 0.0373 (0.0417)
+ 3 | 1 | 1 |  90 | 0.26 -> 0.04 | 0.0497 (0.0417)
+ 4 | 1 | 1 |  95 | 0.19 -> 0.00 | 0.0490 (0.0417)
+ 5 | 0 | 0 |  78 | 0.13 -> 0.01 | 0.0508 (0.0417)
+ 6 | 1 | 1 |  69 | 0.23 -> 0.00 | 0.0432 (0.0417)
+ 7 | 1 | 1 |  52 | 0.19 -> 0.00 | 0.0335 (0.0417)
+ 8 | 1 | 1 |  37 | 0.27 -> 0.05 | 0.0498 (0.0417)
+ 9 | 0 | 1 |  52 | 0.27 -> 0.00 | 0.0529 (0.0417)
+10 | 0 | 1 |  49 | 0.31 -> 0.04 | 0.0373 (0.0417)
+11 | 1 | 1 |  92 | 0.16 -> 0.00 | 0.0498 (0.0417)
+12 | 1 | 1 |  53 | 0.11 -> 0.00 | 0.0392 (0.0417)
+13 | 0 | 1 |  89 | 0.34 -> 0.06 | 0.0497 (0.0417)
+14 | 1 | 1 |  90 | 0.24 -> 0.03 | 0.0505 (0.0393)
+15 | 1 | 1 |  52 | 0.19 -> 0.04 | 0.0529 (0.0417)
+16 | 0 | 1 |  44 | 0.43 -> 0.02 | 0.0497 (0.0417)
+17 | 1 | 1 |  87 | 0.29 -> 0.03 | 0.0529 (0.0417)
+18 | 0 | 1 |  69 | 0.39 -> 0.12 | 0.0497 (0.0417)
+19 | 0 | 0 |  51 | 0.25 -> 0.06 | 0.0529 (0.0417)
+notes updated
+
+```

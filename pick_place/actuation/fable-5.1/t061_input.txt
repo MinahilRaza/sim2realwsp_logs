@@ -1,0 +1,20 @@
+OUTPUT of code run 60 of at most 150:
+```
+===== orig
+tgt ep15 t58 pre7 +2.28 vs trn ep15 t49 pre7 +0.22 | swap effects: joint_v:-3.03 gripper:-0.67 gripper:-0.87
+tgt ep15 t56 pre7 +1.48 vs trn ep15 t52 pre7 +0.23 | swap effects: joint_v:-0.73 gripper:-0.83
+tgt ep10 t62 pre7 +3.77 vs trn ep10 t43 pre7 +0.76 | swap effects: milk_to:+0.26 joint_v:-1.46 joint_a:-0.99 gripper:-0.32
+tgt ep10 t60 pre7 +1.64 vs trn ep10 t46 pre7 -0.11 | swap effects: joint_a:-1.13
+===== vel1.39
+tgt ep15 t58 pre7 +1.45 vs trn ep15 t49 pre7 -0.69 | swap effects: joint_v:-3.57 gripper:-0.55 gripper:-0.48
+tgt ep15 t56 pre7 +0.62 vs trn ep15 t52 pre7 -0.36 | swap effects: joint_v:-1.33 gripper:-1.22
+tgt ep10 t62 pre7 +2.94 vs trn ep10 t43 pre7 -0.07 | swap effects: joint_v:-1.64 joint_a:-0.75
+tgt ep10 t60 pre7 +0.88 vs trn ep10 t46 pre7 -1.28 | swap effects: joint_v:-0.48 joint_a:-1.16 gripper:-0.38
+tgt joint_vel [0.081 0.113 0.051 0.092 0.071 0.065 0.103]
+trn joint_vel [-0.     0.158  0.1    0.109 -0.053  0.087  0.145]
+tgt joint_acc [ 0.35 -0.06 -0.47  0.18  0.38 -0.   -0.05]
+trn joint_acc [-0.57 -0.17  0.34  0.73 -0.48  0.76 -0.04]
+acc norm std [1.04 0.46 0.9  0.52 0.7  0.74 0.78]
+tgt gripper qpos/qvel [ 0.0377 -0.0374 -0.0058  0.0051]  trn [ 0.0328 -0.0323 -0.0405  0.0395]
+
+```

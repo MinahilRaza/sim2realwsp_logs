@@ -1,0 +1,49 @@
+OUTPUT of code run 55 of at most 150:
+```
+
+TRAINING (100 episodes): gripper by phase (mean over steps): a7 pre-clip mean / frac(a7>0) / finger1 / finger2 / finger gap
+  approach (handle<0.03, d>0.03)   n=  6915  a7 -0.081  frac>0 0.45  f1 0.0176  f2 -0.0178  gap 0.0353
+  turn 0.1-0.6                     n=  3297  a7 +0.038  frac>0 0.50  f1 0.0359  f2 -0.0295  gap 0.0654
+  turn 0.6-1.0                     n=  3217  a7 +0.009  frac>0 0.47  f1 0.0328  f2 -0.0265  gap 0.0593
+  turn 1.0-1.2                     n=  1132  a7 +0.031  frac>0 0.54  f1 0.0297  f2 -0.0205  gap 0.0502
+  opening (hinge 0.1-0.3)          n=  3774  a7 +0.058  frac>0 0.64  f1 0.0256  f2 -0.0143  gap 0.0399
+  open (hinge>0.3)                 n= 29257  a7 +0.551  frac>0 1.00  f1 0.0244  f2 -0.0071  gap 0.0315
+
+TARGET successes: gripper by phase (mean over steps): a7 pre-clip mean / frac(a7>0) / finger1 / finger2 / finger gap
+  approach (handle<0.03, d>0.03)   n=   818  a7 -0.044  frac>0 0.50  f1 0.0130  f2 -0.0130  gap 0.0260
+  turn 0.1-0.6                     n=   533  a7 -0.021  frac>0 0.50  f1 0.0341  f2 -0.0264  gap 0.0605
+  turn 0.6-1.0                     n=   543  a7 +0.018  frac>0 0.51  f1 0.0311  f2 -0.0249  gap 0.0561
+  turn 1.0-1.2                     n=   250  a7 +0.027  frac>0 0.50  f1 0.0305  f2 -0.0228  gap 0.0533
+  opening (hinge 0.1-0.3)          n=   547  a7 +0.100  frac>0 0.61  f1 0.0270  f2 -0.0201  gap 0.0472
+  open (hinge>0.3)                 n=  2413  a7 +0.668  frac>0 1.00  f1 0.0228  f2 -0.0123  gap 0.0351
+
+TARGET target-specific failures: gripper by phase (mean over steps): a7 pre-clip mean / frac(a7>0) / finger1 / finger2 / finger gap
+  approach (handle<0.03, d>0.03)   n=   481  a7 +0.003  frac>0 0.53  f1 0.0133  f2 -0.0134  gap 0.0267
+  turn 0.1-0.6                     n=   377  a7 +0.002  frac>0 0.50  f1 0.0353  f2 -0.0282  gap 0.0635
+  turn 0.6-1.0                     n=   472  a7 +0.033  frac>0 0.51  f1 0.0341  f2 -0.0255  gap 0.0596
+  turn 1.0-1.2                     n=  2012  a7 -0.106  frac>0 0.36  f1 0.0400  f2 -0.0354  gap 0.0754
+  opening (hinge 0.1-0.3)          --
+  open (hinge>0.3)                 --
+
+TARGET failures: time course after q1 passes 0.75 (mean over the 7): steps since, q1, a7 (recorded), finger1, finger2, a1 recorded
+  +  0: q1 0.753  a7 -0.052  f1 0.0365  f2 -0.0267  a1 +0.892  handle 1.007
+  + 10: q1 0.802  a7 +0.017  f1 0.0383  f2 -0.0294  a1 +0.785  handle 1.047
+  + 20: q1 0.847  a7 +0.051  f1 0.0401  f2 -0.0316  a1 +0.607  handle 1.074
+  + 30: q1 0.884  a7 -0.054  f1 0.0403  f2 -0.0342  a1 +0.460  handle 1.085
+  + 40: q1 0.916  a7 -0.043  f1 0.0402  f2 -0.0349  a1 +0.347  handle 1.088
+  + 60: q1 0.969  a7 -0.056  f1 0.0402  f2 -0.0345  a1 +0.188  handle 1.089
+  + 80: q1 1.010  a7 -0.099  f1 0.0402  f2 -0.0355  a1 +0.068  handle 1.089
+  +120: q1 1.068  a7 -0.125  f1 0.0402  f2 -0.0359  a1 -0.065  handle 1.090
+  +200: q1 1.128  a7 -0.136  f1 0.0402  f2 -0.0361  a1 -0.181  handle 1.091
+
+finger gap change per step vs command 2 steps earlier (target):
+  a7 in (-1.01,-0.50]  n= 2053  mean gap change +1.338 mm/step  median +0.912
+  a7 in (-0.50,-0.20]  n=  924  mean gap change +1.384 mm/step  median +0.913
+  a7 in (-0.20,-0.05]  n=  980  mean gap change +0.890 mm/step  median +0.003
+  a7 in (-0.05,+0.00]  n=  263  mean gap change +1.064 mm/step  median +0.295
+  a7 in (+0.00,+0.05]  n=  274  mean gap change -1.465 mm/step  median -1.683
+  a7 in (+0.05,+0.20]  n=  773  mean gap change -0.926 mm/step  median -0.057
+  a7 in (+0.20,+0.50]  n= 1507  mean gap change -0.916 mm/step  median -0.073
+  a7 in (+0.50,+1.01]  n= 3086  mean gap change -0.711 mm/step  median -0.041
+
+```

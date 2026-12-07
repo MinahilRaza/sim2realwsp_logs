@@ -1,0 +1,20 @@
+OUTPUT of code run 20 of at most 150:
+```
+total projection reach -0.93 turn 1.78 pull 1.29 (b2 proj -0.01)
+thr 0.0 n units 68  proj in reach -1.20 turn 1.55 pull 2.03
+thr 0.01 n units 42  proj in reach -0.93 turn 1.35 pull 1.74
+thr 0.02 n units 27  proj in reach -0.67 turn 1.09 pull 1.27
+sel thr0.0 n68 s2.0  per-ep L1 TG turn: mean 1.04 (orig 1.90) max 1.37 | frac eps improved 0.95 | TR cos reach 0.914 turn 0.951 pull 0.894 | dTR reach 0.204
+      TG turn mean [ 0.96  0.93  0.87  0.85 -0.15  0.69 -0.08]  TG pull mean [ 0.32  0.11  0.36  0.38 -0.12  0.19 -0.11]  TR pull orig [ 0.5   0.23  0.76  0.88 -0.3   0.32  0.07]
+sel thr0.0 n68 s3.0  per-ep L1 TG turn: mean 1.57 (orig 1.90) max 1.81 | frac eps improved 0.70 | TR cos reach 0.847 turn 0.914 pull 0.839 | dTR reach 0.303
+      TG turn mean [ 0.99  0.98  0.98  0.96 -0.23  0.86 -0.16]  TG pull mean [ 0.37  0.21  0.38  0.43 -0.12  0.29 -0.18]  TR pull orig [ 0.5   0.23  0.76  0.88 -0.3   0.32  0.07]
+sel thr0.0 n68 s4.0  per-ep L1 TG turn: mean 1.86 (orig 1.90) max 2.05 | frac eps improved 0.50 | TR cos reach 0.794 turn 0.889 pull 0.831 | dTR reach 0.367
+      TG turn mean [ 1.    0.99  0.99  0.98 -0.31  0.94 -0.23]  TG pull mean [ 0.38  0.27  0.36  0.45 -0.12  0.34 -0.25]  TR pull orig [ 0.5   0.23  0.76  0.88 -0.3   0.32  0.07]
+sel thr0.01 n42 s2.0 per-ep L1 TG turn: mean 1.04 (orig 1.90) max 1.46 | frac eps improved 0.90 | TR cos reach 0.926 turn 0.950 pull 0.910 | dTR reach 0.190
+      TG turn mean [ 0.91  0.92  0.81  0.85 -0.22  0.69 -0.12]  TG pull mean [ 0.27  0.13  0.32  0.37 -0.16  0.2  -0.12]  TR pull orig [ 0.5   0.23  0.76  0.88 -0.3   0.32  0.07]
+sel thr0.01 n42 s3.0 per-ep L1 TG turn: mean 1.75 (orig 1.90) max 2.06 | frac eps improved 0.60 | TR cos reach 0.861 turn 0.908 pull 0.835 | dTR reach 0.291
+      TG turn mean [ 0.99  0.98  0.97  0.96 -0.37  0.86 -0.25]  TG pull mean [ 0.33  0.25  0.34  0.42 -0.19  0.31 -0.2 ]  TR pull orig [ 0.5   0.23  0.76  0.88 -0.3   0.32  0.07]
+sel thr0.01 n42 s4.0 per-ep L1 TG turn: mean 2.16 (orig 1.90) max 2.45 | frac eps improved 0.30 | TR cos reach 0.810 turn 0.878 pull 0.825 | dTR reach 0.355
+      TG turn mean [ 1.    0.99  0.99  0.98 -0.52  0.95 -0.37]  TG pull mean [ 0.34  0.32  0.33  0.44 -0.22  0.37 -0.29]  TR pull orig [ 0.5   0.23  0.76  0.88 -0.3   0.32  0.07]
+
+```

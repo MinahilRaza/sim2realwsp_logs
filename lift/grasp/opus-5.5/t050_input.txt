@@ -1,0 +1,18 @@
+OUTPUT of code run 49 of at most 150:
+```
+tg ep0 fall@149: tilt [np.float32(1.2), np.float32(1.3), np.float32(1.4), np.float32(1.4), np.float32(1.4), np.float32(1.4), np.float32(1.4), np.float32(2.3)]
+      hxy(mm) [np.float32(12.6), np.float32(12.6), np.float32(12.6), np.float32(12.6), np.float32(12.6), np.float32(12.7), np.float32(12.7), np.float32(13.7)]  eef rot/step [np.float32(0.1), np.float32(0.1), np.float32(0.14), np.float32(0.0), np.float32(0.0), np.float32(0.07), np.float32(0.07), np.float32(0.22)]
+tg ep8 fall@119: tilt [np.float32(8.3), np.float32(8.5), np.float32(8.9), np.float32(9.0), np.float32(9.0), np.float32(9.0), np.float32(8.9), np.float32(8.5)]
+      hxy(mm) [np.float32(16.9), np.float32(16.9), np.float32(16.9), np.float32(16.9), np.float32(16.9), np.float32(16.9), np.float32(16.9), np.float32(18.6)]  eef rot/step [np.float32(0.26), np.float32(0.29), np.float32(0.17), np.float32(0.13), np.float32(0.18), np.float32(0.17), np.float32(0.15), np.float32(0.25)]
+tr ep8 fall@459: tilt [np.float32(10.6), np.float32(10.9), np.float32(11.6), np.float32(13.6), np.float32(15.8), np.float32(18.4), np.float32(21.9), np.float32(29.9)]
+      hxy(mm) [np.float32(31.1), np.float32(31.2), np.float32(31.4), np.float32(31.8), np.float32(32.2), np.float32(32.6), np.float32(33.0), np.float32(33.7)]  eef rot/step [np.float32(0.0), np.float32(0.0), np.float32(0.0), np.float32(0.04), np.float32(0.04), np.float32(0.04), np.float32(0.04), np.float32(0.08)]
+tr ep15 fall@301: tilt [np.float32(10.4), np.float32(11.7), np.float32(13.6), np.float32(15.6), np.float32(17.7), np.float32(20.0), np.float32(22.7), np.float32(30.9)]
+      hxy(mm) [np.float32(30.5), np.float32(30.6), np.float32(30.7), np.float32(30.8), np.float32(30.8), np.float32(30.8), np.float32(30.8), np.float32(30.6)]  eef rot/step [np.float32(0.1), np.float32(0.07), np.float32(0.09), np.float32(0.06), np.float32(0.11), np.float32(0.0), np.float32(0.09), np.float32(0.07)]
+tr ep37 fall@163: tilt [np.float32(35.8), np.float32(36.1), np.float32(36.3), np.float32(36.6), np.float32(36.9), np.float32(37.3), np.float32(37.7), np.float32(40.0)]
+      hxy(mm) [np.float32(6.3), np.float32(6.3), np.float32(6.3), np.float32(6.4), np.float32(6.4), np.float32(6.5), np.float32(6.5), np.float32(6.9)]  eef rot/step [np.float32(0.06), np.float32(0.09), np.float32(0.09), np.float32(0.08), np.float32(0.12), np.float32(0.0), np.float32(0.0), np.float32(0.2)]
+tr ep84 fall@137: tilt [np.float32(22.0), np.float32(22.2), np.float32(22.2), np.float32(22.2), np.float32(22.2), np.float32(22.2), np.float32(22.3), np.float32(22.5)]
+      hxy(mm) [np.float32(8.2), np.float32(8.1), np.float32(8.3), np.float32(8.6), np.float32(9.0), np.float32(9.1), np.float32(9.3), np.float32(9.5)]  eef rot/step [np.float32(0.21), np.float32(0.14), np.float32(0.08), np.float32(0.12), np.float32(0.16), np.float32(0.19), np.float32(0.11), np.float32(0.12)]
+train stable-hold median tilt deg: q10 2.8 med 3.5 q90 9.6 ; hxy mm q10 1.7 med 10.3 q90 21.4
+target stable-hold median tilt deg: q10 2.5 med 4.4 q90 8.3 ; hxy mm q10 2.7 med 12.3 q90 16.5
+
+```

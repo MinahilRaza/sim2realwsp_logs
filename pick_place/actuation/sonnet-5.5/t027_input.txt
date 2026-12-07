@@ -1,0 +1,11 @@
+OUTPUT of code run 24 of at most 150:
+```
+target states d a7/d width [per m]: mean 99.9  median 99.0  IQR [ 72.9 119.4] | d a7/d closing-speed [per m/s]: mean -3.3  median -4.8  IQR [-15.9   4.7]
+train states  d a7/d width [per m]: mean 73.6  median 69.2  IQR [59.  88.6] | d a7/d closing-speed [per m/s]: mean 1.4  median -0.0  IQR [-8.   6.6]
+width change per step vs a7 lag 0   train [-0.001  -0.4849]  target [0.0007 0.1641]
+width change per step vs a7 lag 1   train [-0.0001 -0.0433]  target [-0.0006 -0.1375]
+width change per step vs a7 lag 2   train [-0.0008 -0.4132]  target [-0.0026 -0.5777]
+width change per step vs a7 lag 3   train [0.0002 0.0949]  target [-0.003  -0.6661]
+width change per step vs a7 lag 4   train [-0.0007 -0.3405]  target [-0.0022 -0.4845]
+
+```

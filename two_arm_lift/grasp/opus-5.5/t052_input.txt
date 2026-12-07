@@ -1,0 +1,15 @@
+OUTPUT of code run 50 of at most 150:
+```
+gap<0.04: train gripper 7 steps, target gripper 12 steps, extra 5; target rate x0.8: 8, x1.2: 4
+gap<0.03: train gripper 8 steps, target gripper 15 steps, extra 7; target rate x0.8: 9, x1.2: 5
+gap<0.025: train gripper 9 steps, target gripper 16 steps, extra 7; target rate x0.8: 10, x1.2: 5
+slope over last 3 steps before onset: median 0.160, p25/p75 0.102/0.198
+slope over last 5 steps before onset: median 0.126, p25/p75 0.086/0.164
+slope over last 8 steps before onset: median 0.113, p25/p75 0.082/0.134
+median aligned pa7 profile (t=-12..0): [-0.92 -0.9  -0.79 -0.76 -0.67 -0.59 -0.49 -0.4  -0.31 -0.24 -0.05 -0.15  0.2 ]
+lead 4 steps -> bias = -profile[-4] = 0.31
+lead 5 steps -> bias = -profile[-5] = 0.40
+lead 6 steps -> bias = -profile[-6] = 0.49
+lead 7 steps -> bias = -profile[-7] = 0.59
+
+```

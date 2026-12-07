@@ -1,0 +1,26 @@
+OUTPUT of code run 60 of at most 150:
+```
+def model_rollout_pj(Wx, o_start, P0, P1, n=15):
+    o_ = o_start.astype(float).copy(); traj=[o_.copy()]
+    Cs = {0: [coeffs(*P0[j]) for j in range(7)], 1: [coeffs(*P1[j]) for j in range(7)]}; KD = {0: P0[:,1], 1: P1[:,1]}; KP = {0: P0[:,0], 1: P1[:,0]}
+    for t in range(n):
+        a = act(Wx, o_[None])[0]
+        for r in (0,1):
+            R_ = ROB[r]; q = o_[R_['q']]; v = o_[R_['v']]; u = 0.05*a[R_['ao']:R_['ao']+7]
+            q2 = np.array([q[j] + Cs[r][j][0]*u[j] + Cs[r][j][1]*v[j] for j in range(7)]); v2 = np.array([Cs[r][j][2]*u[j] + Cs[r][j][3]*v[j] for j in range(7)])
+            acc = KP[r]*(q + u - q2) - KD[r]*v2
+            o_ = recompute(o_, r, q2, v2, acc)
+        traj.append(o_.copy())
+    return np.array(traj)
+
+P0 type <class 'numpy.ndarray'> (7, 2)
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 39, in <module>
+    v = eval(compile(last, _fname, "eval"), G)
+  File "<prelude>", line 163, in _eval
+  File "<cell-60>", line 3, in <module>
+    print('P1 type', type(P1), np.shape(P1) if not isinstance(P1, dict) else list(P1.keys())[:10])
+                          ^^
+NameError: name 'P1' is not defined
+
+```

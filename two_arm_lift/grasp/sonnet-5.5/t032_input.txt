@@ -1,0 +1,10 @@
+OUTPUT of code run 31 of at most 150:
+```
+train orig lag: median -5.0 p10/p90 [-11.2   0. ] frac<=-4 0.71 n 79
+target o lags by seed {1: np.int64(0), 2: np.int64(-4), 3: np.int64(-11), 4: np.int64(-6), 5: np.int64(-8), 6: np.int64(-1), 7: np.int64(-6), 8: np.int64(-2), 9: np.int64(-11), 11: np.int64(-18), 53: np.int64(-2), 56: np.int64(-13), 65: np.int64(-19), 68: np.int64(-6), 72: np.int64(-16), 73: np.int64(-12), 79: np.int64(-8)}  median -8.0 frac<=-4 0.76
+target A lags by seed {1: np.int64(0), 2: np.int64(-4), 3: np.int64(-9), 4: np.int64(-6), 5: np.int64(-2), 6: np.int64(2), 7: np.int64(0), 8: np.int64(-2), 9: np.int64(-6), 11: np.int64(-16), 53: np.int64(-1), 56: np.int64(-5), 65: np.int64(-16), 68: np.int64(-6), 72: np.int64(-15), 73: np.int64(-3), 79: np.int64(-8)}  median -5.0 frac<=-4 0.59
+target F lags by seed {1: np.int64(0), 2: np.int64(-4), 3: np.int64(-9), 4: np.int64(-6), 5: np.int64(-2), 6: np.int64(1), 7: np.int64(-3), 8: np.int64(0), 9: np.int64(-3), 11: np.int64(-16), 53: np.int64(-2), 56: np.int64(-5), 65: np.int64(-16), 68: np.int64(-6), 72: np.int64(-15), 73: np.int64(-3), 79: np.int64(-8)}  median -4.0 frac<=-4 0.53
+train A median lag -5.0 frac<=-4 0.69
+train F median lag -5.0 frac<=-4 0.68
+
+```

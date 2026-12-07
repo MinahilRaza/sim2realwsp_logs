@@ -1,0 +1,15 @@
+OUTPUT of code run 98 of at most 150:
+```
+r0: built vs ideal corr 0.979 mean|diff| 0.0098 frac|diff|>0.3 0.0079 on-frac ideal 0.094 built 0.088
+r1: built vs ideal corr 0.996 mean|diff| 0.0021 frac|diff|>0.3 0.0012 on-frac ideal 0.052 built 0.051
+t<80: WG2 vs WV+ideal: rms 0.0842 p99 0.269 mean bias j2 r0/r1 -0.001/-0.002
+t>=100: WG2 vs WV+ideal: rms 0.0591 p99 0.191 mean bias j2 r0/r1 0.004/-0.004
+train r0 grasped&gate-on: steps 626 episodes [32, 53, 68, 73, 92, 99] lifted at those steps frac 1.0 their success [True, True, False, True, True, True]
+TRAIN hold: up mm/step E1 [23.79 17.38] E1+ideal band [24.44 17.38] WG2 [24.28 17.73]
+TARGET hold: up mm/step E1 [26.42 15.89] E1+ideal band [26.42 15.89] WG2 [25.45 15.99]
+TG WG2 built              | r0 P(wedge) 0.192 wall<2.5 0.51 zone 0.75 @t23 | r1 P(wedge) 0.098 wall<2.5 0.06 zone 0.70 @t26 | P(no wedge both) 0.728
+TG WG2 built              | r0 cross  -3.0 ok(>-2.5) 0.28 grasp-pose reached 0.59 at t~24 t60 [-4.7 -3.6  4.6] | r1 cross  -3.1 ok(>-2.5) 0.39 grasp-pose reached 0.63 at t~28 t60 [-2.7 -5.3  2.9] 
+TR WG2 built              | r0 P(wedge) 0.093 wall<2.5 0.03 zone 0.67 @t30 | r1 P(wedge) 0.077 wall<2.5 0.00 zone 0.68 @t32 | P(no wedge both) 0.837
+TR WG2 built              | r0 cross  -0.1 ok(>-2.5) 0.91 grasp-pose reached 0.68 at t~33 t60 [-3.7 -3.9  5.5] | r1 cross  -1.0 ok(>-2.5) 0.81 grasp-pose reached 0.57 at t~31 t60 [-1.9 -4.2  3.4] 
+
+```

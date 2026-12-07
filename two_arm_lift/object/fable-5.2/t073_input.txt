@@ -1,0 +1,22 @@
+OUTPUT of code run 72 of at most 150:
+```
+TARGET starts under B, steps 3-10 (before any touchdown): early shoulder pre-clip / projection by yaw bin
+  yaw [-61,-40) n=18: r0 +3.13  r1 +1.10  phi 1.08
+  yaw [-40,-20) n=16: r0 +3.23  r1 +1.39  phi 1.13
+  yaw [-20,+0) n=18: r0 +3.05  r1 +1.59  phi 1.11
+  yaw [+0,+20) n=14: r0 +2.77  r1 +2.20  phi 1.06
+  yaw [+20,+40) n=18: r0 +2.32  r1 +2.39  phi 0.87
+  yaw [+40,+61) n=16: r0 +1.92  r1 +2.39  phi 0.73
+robot1 gamma from negative-yaw target starts: 1.220 (all starts: 1.681); robot0 gamma from all target starts: 2.640 (recorded 20 seeds: 2.908)
+final (g0_all, g1_neg) (2.64,1.22) | TARGET: clean 0.74/0.72 both 0.50; entered 0.82/0.86 both 0.70; t_enter med 34/24; not down 0.00/0.00 | TRAIN: clean 0.78/0.89 both 0.70; entered 0.77/0.97 both 0.75; t_enter med 40/31; not down 0.00/0.00
+      TARGET entered by yaw: [-61,-40) r0 0.83 r1 1.00 | [-40,-20) r0 0.81 r1 0.81 | [-20,+0) r0 0.94 r1 1.00 | [+0,+20) r0 0.71 r1 1.00 | [+20,+40) r0 0.61 r1 0.89 | [+40,+61) r0 1.00 r1 0.44
+g0=2.5                 (2.50,1.22) | TARGET: clean 0.62/0.70 both 0.42; entered 0.84/0.83 both 0.71; t_enter med 31/23; not down 0.00/0.00 | TRAIN: clean 0.75/0.89 both 0.69; entered 0.79/0.97 both 0.77; t_enter med 37/31; not down 0.00/0.00
+      TARGET entered by yaw: [-61,-40) r0 0.89 r1 0.94 | [-40,-20) r0 0.75 r1 0.81 | [-20,+0) r0 0.94 r1 1.00 | [+0,+20) r0 0.86 r1 1.00 | [+20,+40) r0 0.67 r1 0.89 | [+40,+61) r0 0.94 r1 0.31
+g0=3.3                 (3.30,1.22) | TARGET: clean 0.81/0.79 both 0.62; entered 0.82/0.91 both 0.73; t_enter med 48/27; not down 0.03/0.00 | TRAIN: clean 0.63/0.87 both 0.53; entered 0.71/0.99 both 0.70; t_enter med 59/34; not down 0.01/0.00
+      TARGET entered by yaw: [-61,-40) r0 0.78 r1 1.00 | [-40,-20) r0 0.69 r1 1.00 | [-20,+0) r0 0.83 r1 1.00 | [+0,+20) r0 0.79 r1 1.00 | [+20,+40) r0 0.83 r1 0.94 | [+40,+61) r0 1.00 r1 0.50
+g0 x0.85,g1 x0.85      (2.24,1.04) | TARGET: clean 0.47/0.69 both 0.31; entered 0.74/0.82 both 0.59; t_enter med 30/22; not down 0.00/0.00 | TRAIN: clean 0.75/0.87 both 0.68; entered 0.82/0.96 both 0.79; t_enter med 33/30; not down 0.00/0.00
+      TARGET entered by yaw: [-61,-40) r0 0.83 r1 0.89 | [-40,-20) r0 0.62 r1 0.94 | [-20,+0) r0 0.83 r1 0.94 | [+0,+20) r0 0.86 r1 1.00 | [+20,+40) r0 0.44 r1 0.89 | [+40,+61) r0 0.88 r1 0.25
+g0 x1.15,g1 x1.15      (3.04,1.40) | TARGET: clean 0.83/0.76 both 0.63; entered 0.88/0.91 both 0.79; t_enter med 41/29; not down 0.00/0.00 | TRAIN: clean 0.75/0.88 both 0.65; entered 0.77/0.98 both 0.75; t_enter med 48/33; not down 0.00/0.00
+      TARGET entered by yaw: [-61,-40) r0 1.00 r1 1.00 | [-40,-20) r0 0.88 r1 1.00 | [-20,+0) r0 0.83 r1 1.00 | [+0,+20) r0 0.79 r1 1.00 | [+20,+40) r0 0.78 r1 0.94 | [+40,+61) r0 1.00 r1 0.50
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of code run 17 of at most 150:
+```
+m2e max |x| 6.97
+milk max |x| 1.97
+quat max |x| 5.03
+none BIAS     : pre arm 0.095 grip 0.070 | hold arm 0.048 grip 0.013 | post arm 0.064 grip 0.010
+none BIAS+NOISE: pre arm 0.096 grip 0.072 | hold arm 0.049 grip 0.014 | post arm 0.065 grip 0.011
+none CLEAN(train env): pre arm 0.000 grip 0.000 | hold arm 0.000 grip 0.000 | post arm 0.000 grip 0.000
+A BIAS     : pre arm 0.021 grip 0.030 | hold arm 0.013 grip 0.006 | post arm 0.031 grip 0.014
+A BIAS+NOISE: pre arm 0.028 grip 0.037 | hold arm 0.017 grip 0.008 | post arm 0.033 grip 0.014
+A CLEAN(train env): pre arm 0.086 grip 0.080 | hold arm 0.049 grip 0.015 | post arm 0.045 grip 0.011
+B BIAS     : pre arm 0.004 grip 0.004 | hold arm 0.002 grip 0.002 | post arm 0.004 grip 0.001
+B BIAS+NOISE: pre arm 0.018 grip 0.021 | hold arm 0.010 grip 0.005 | post arm 0.013 grip 0.004
+B CLEAN(train env): pre arm 0.095 grip 0.073 | hold arm 0.051 grip 0.013 | post arm 0.060 grip 0.012
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of code run 54 of at most 150:
+```
+TARGET, original n 139 | recorded true rel (gripper frame) mean [-0.012   0.0252  0.0981] std [0.0368 0.0214 0.0212]
+   hand lowered -0 cm:  rel_y +0.045 -> cmd v_y +26.3 (v_z +11.8) | rel_y +0.035 -> cmd v_y +17.0 (v_z +11.8) | rel_y +0.025 -> cmd v_y  +6.9 (v_z +12.0) | rel_y +0.015 -> cmd v_y  -3.6 (v_z +12.2) | rel_y +0.005 -> cmd v_y -13.1 (v_z +12.6) |
+   hand lowered 2 cm:  rel_y +0.041 -> cmd v_y +23.1 (v_z +11.4) | rel_y +0.031 -> cmd v_y +14.4 (v_z +11.5) | rel_y +0.021 -> cmd v_y  +4.9 (v_z +11.7) | rel_y +0.011 -> cmd v_y  -4.5 (v_z +11.9) | rel_y +0.001 -> cmd v_y -13.1 (v_z +12.3) |
+   hand lowered 4 cm:  rel_y +0.037 -> cmd v_y +20.0 (v_z +11.0) | rel_y +0.027 -> cmd v_y +11.8 (v_z +11.2) | rel_y +0.017 -> cmd v_y  +3.1 (v_z +11.4) | rel_y +0.007 -> cmd v_y  -5.3 (v_z +11.7) | rel_y -0.003 -> cmd v_y -12.8 (v_z +12.1) |
+TRAIN, original n 600 | recorded true rel (gripper frame) mean [-0.0029  0.0294  0.0974] std [0.0328 0.0186 0.0197]
+   hand lowered -0 cm:  rel_y +0.049 -> cmd v_y +28.3 (v_z +11.7) | rel_y +0.039 -> cmd v_y +17.6 (v_z +11.7) | rel_y +0.029 -> cmd v_y  +6.4 (v_z +11.8) | rel_y +0.019 -> cmd v_y  -4.8 (v_z +12.0) | rel_y +0.009 -> cmd v_y -15.2 (v_z +12.3) |
+   hand lowered 2 cm:  rel_y +0.046 -> cmd v_y +25.5 (v_z +11.6) | rel_y +0.036 -> cmd v_y +15.1 (v_z +11.6) | rel_y +0.026 -> cmd v_y  +4.5 (v_z +11.7) | rel_y +0.016 -> cmd v_y  -5.7 (v_z +11.9) | rel_y +0.006 -> cmd v_y -15.1 (v_z +12.3) |
+   hand lowered 4 cm:  rel_y +0.043 -> cmd v_y +23.4 (v_z +11.4) | rel_y +0.033 -> cmd v_y +13.4 (v_z +11.4) | rel_y +0.023 -> cmd v_y  +3.5 (v_z +11.6) | rel_y +0.013 -> cmd v_y  -5.7 (v_z +11.9) | rel_y +0.003 -> cmd v_y -14.3 (v_z +12.2) |
+TARGET, edited n 139 | recorded true rel (gripper frame) mean [-0.012   0.0252  0.0981] std [0.0368 0.0214 0.0212]
+   hand lowered -0 cm:  rel_y +0.045 -> cmd v_y +26.2 (v_z +11.8) | rel_y +0.035 -> cmd v_y +16.9 (v_z +11.8) | rel_y +0.025 -> cmd v_y  +6.6 (v_z +12.0) | rel_y +0.015 -> cmd v_y  -3.9 (v_z +12.2) | rel_y +0.005 -> cmd v_y -13.6 (v_z +12.6) |
+   hand lowered 2 cm:  rel_y +0.041 -> cmd v_y +23.0 (v_z +11.4) | rel_y +0.031 -> cmd v_y +14.2 (v_z +11.5) | rel_y +0.021 -> cmd v_y  +4.6 (v_z +11.7) | rel_y +0.011 -> cmd v_y  -4.9 (v_z +11.9) | rel_y +0.001 -> cmd v_y -13.7 (v_z +12.3) |
+   hand lowered 4 cm:  rel_y +0.037 -> cmd v_y +20.0 (v_z +11.1) | rel_y +0.027 -> cmd v_y +11.6 (v_z +11.2) | rel_y +0.017 -> cmd v_y  +2.7 (v_z +11.4) | rel_y +0.007 -> cmd v_y  -5.9 (v_z +11.7) | rel_y -0.003 -> cmd v_y -13.5 (v_z +12.1) |
+
+```

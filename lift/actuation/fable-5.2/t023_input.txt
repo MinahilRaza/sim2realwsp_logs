@@ -1,0 +1,17 @@
+OUTPUT of code run 22 of at most 150:
+```
+measured per-step amplitude growth of joint-2 velocity oscillation during target descents (n=20): median 1.016, 25..75%: 1.011..1.037
+measured period in the second half of the descent: median 9.6 steps (25..75%: 9.2..12.9)
+model, original policy, target response: radius of the dominant oscillatory mode  reach/target median 0.999  descent/target median 1.052 (period about 11)
+training descents: slow-band joint-2 velocity amplitude, second half / first half of the reach: median 0.73
+target descents  : slow-band joint-2 velocity amplitude, second half / first half of the reach: median 1.35
+
+finite-difference step (in units of input sd): fraction of states with a growing oscillatory mode under the target response, original -> saved edit
+  h=0.005 : descent/target 0.91 -> 0.00 | hold/target 0.73 -> 0.01 | hold/train 0.74 -> 0.00
+  h=0.020 : descent/target 0.91 -> 0.00 | hold/target 0.73 -> 0.01 | hold/train 0.74 -> 0.00
+  h=0.050 : descent/target 0.91 -> 0.00 | hold/target 0.73 -> 0.01 | hold/train 0.74 -> 0.00
+  h=0.100 : descent/target 0.91 -> 0.00 | hold/target 0.73 -> 0.01 | hold/train 0.74 -> 0.00
+  h=0.200 : descent/target 0.91 -> 0.00 | hold/target 0.73 -> 0.01 | hold/train 0.74 -> 0.00
+notes updated; edited tensors: ['W2', 'b2']
+
+```

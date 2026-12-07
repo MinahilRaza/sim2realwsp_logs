@@ -1,0 +1,18 @@
+OUTPUT of code run 15 of at most 150:
+```
+n train 89 n target 13
+train hold width: min 0.0205 median 0.0416 max 0.0603
+train eef z hold vs width: slope -0.270 (m/m), corr -0.287; eef z mean 0.8638
+train cube z hold vs width slope -0.245 corr -0.217
+train eef x vs width slope 0.826, eef y vs width slope 0.015
+target hold width: min 0.0487 median 0.0501 max 0.0700
+target eef z hold vs width: slope -0.693 (m/m), corr -0.769; eef z mean 0.8556
+target cube z hold vs width slope -0.389 corr -0.525
+target eef x vs width slope 0.924, eef y vs width slope -0.081
+width [0.038,0.044): train n=76 eefz=0.864 cz=0.8638 | target n=0 eefz=None cz=None
+width [0.044,0.050): train n=5 eefz=0.8624 cz=0.8593 | target n=6 eefz=0.8571 cz=0.8561
+width [0.050,0.056): train n=2 eefz=0.8656 cz=0.8603 | target n=4 eefz=0.8603 cz=0.853
+width [0.056,0.062): train n=3 eefz=0.8569 cz=0.8584 | target n=1 eefz=0.8496 cz=0.8518
+width [0.062,0.075): train n=0 eefz=None cz=None | target n=2 eefz=0.8446 cz=0.8484
+
+```

@@ -1,0 +1,6 @@
+OUTPUT of code run 7 of at most 150:
+```
+robot 0 params [ 1.5709e+00  1.0000e-04 -5.6000e-01  9.1200e-01  9.6500e-02] rms err [0.0001 0.     0.0001] max 0.0004
+robot 1 params [-1.5707 -0.      0.56    0.9119  0.0964] rms err [0. 0. 0.] max 0.0003
+
+```

@@ -1,0 +1,26 @@
+OUTPUT of code run 39 of at most 150:
+```
+n units in G 85  lift effect covered (sum eff_lift over G / total) 1.80  joint3 effect covered 0.34
+train orig   late-closing L0 mean -0.04 frac>0 0.43
+train A      late-closing L0 mean -0.20 frac>0 0.42
+train Asel   late-closing L0 mean -0.42 frac>0 0.38
+target orig  late-closing L0 mean +0.46 frac>0 0.66
+target A     late-closing L0 mean -0.03 frac>0 0.45
+target Asel  late-closing L0 mean -0.37 frac>0 0.34
+train Asel - orig joint displacement 0-25 mean [-0.034  0.    -0.071  0.022 -0.025 -0.001  0.017]
+target Asel - orig joint displacement 0-25 mean [-0.045  0.001 -0.081  0.026 -0.029  0.     0.038]
+target shift-failure windows pos (orig 1.90, A 0.78): 0.58
+train                n  r0_mean  r0_p95  r1_mean  a7flip
+phase                                             
+approach    4573    0.123   0.507    0.079   0.009
+grasp_low   4423    0.122   0.493    0.071   0.010
+held_high  35884    0.009   0.034    0.006   0.000
+lifting     5120    0.033   0.108    0.022   0.003
+target               n  r0_mean  r0_p95  r1_mean  a7flip
+phase                                            
+approach   1795    0.116   0.425    0.071   0.011
+grasp_low  1692    0.142   0.629    0.084   0.008
+held_high  5131    0.013   0.039    0.008   0.000
+lifting    1382    0.067   0.501    0.032   0.009
+
+```

@@ -1,0 +1,6 @@
+OUTPUT of code run 35 of at most 150:
+```
+ctrl {'train': (0.0049, 0.0206, 0.0272, 0.0501), 'target': (0.0059, 0.0344, 0.0525, 0.099), 'target-with-train-plant': (0.0088, 0.0187, 0.0319, 0.0767)} (eef err m at steps 5,10,15; max joint err rad at 15)
+fd {'train': (0.0039, 0.0202, 0.028, 0.0478), 'target': (0.0039, 0.0319, 0.0501, 0.0966), 'target-with-train-plant': (0.0074, 0.0193, 0.032, 0.0767)} (eef err m at steps 5,10,15; max joint err rad at 15)
+
+```

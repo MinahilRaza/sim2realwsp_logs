@@ -1,0 +1,9 @@
+OUTPUT of code run 32 of at most 150:
+```
+top vz sensitivities (mm/step per +0.25sd):
+[('milk_to_eef_pos[0]', np.float64(4.77)), ('milk_to_eef_pos[2]', np.float64(2.24)), ('joint_vel[1]', np.float64(1.73)), ('milk_pos[0]', np.float64(1.55)), ('milk_to_eef_pos[1]', np.float64(1.15)), ('milk_pos[1]', np.float64(-1.1)), ('gripper_qvel[0]', np.float64(0.82)), ('milk_pos[2]', np.float64(-0.8)), ('joint_pos[2]', np.float64(-0.77)), ('joint_acc[1]', np.float64(0.76)), ('joint_acc[0]', np.float64(0.72)), ('joint_pos[3]', np.float64(-0.72)), ('joint_vel[2]', np.float64(0.63)), ('joint_pos_cos[0]', np.float64(-0.62))]
+top grip sensitivities (per +0.25sd):
+[('joint_vel[1]', np.float64(-0.166)), ('milk_to_eef_pos[2]', np.float64(-0.139)), ('milk_to_eef_pos[0]', np.float64(-0.116)), ('gripper_qpos[1]', np.float64(-0.104)), ('gripper_qpos[0]', np.float64(0.095)), ('joint_vel[6]', np.float64(-0.084)), ('joint_acc[1]', np.float64(-0.084)), ('milk_pos[2]', np.float64(0.083)), ('joint_acc[2]', np.float64(0.074)), ('milk_to_eef_quat[3]', np.float64(-0.071)), ('joint_vel[4]', np.float64(0.071)), ('milk_pos[0]', np.float64(-0.058)), ('joint_vel[3]', np.float64(-0.055)), ('joint_vel[0]', np.float64(0.054))]
+sd of milk_to_eef [0.06304219 0.04521732 0.08393487] eef z sd 0.09764990735510475
+
+```

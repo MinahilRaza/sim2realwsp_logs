@@ -1,0 +1,13 @@
+OUTPUT of code run 57 of at most 150:
+```
+B units 40  |gamma| mean 3.10 max 5.38
+stalled frames mean clipped a j0..j6:  orig [ 0.43 -0.22  1.    1.   -0.52  0.68 -0.23] 
+   A(gain) [ 0.75 -0.39  1.    1.   -0.72  0.98 -0.34] 
+   B(gate) [ 0.68  1.    1.    1.   -0.62  0.65 -0.21] 
+   A+B    [ 0.99  1.    1.    1.   -0.86  0.98 -0.31]
+critical frames: j1 orig 0.77 A 0.95 B 1.00 A+B 1.00
+TARGET all       B: mean|da| by phase 0.279, 0.198, 0.160, 0.032  | max over frames 0.57
+TARGET succ eps  B: mean|da| by phase 0.283, 0.143, 0.098, 0.032  | max over frames 0.57
+TRAIN all        B: mean|da| by phase 0.297, 0.229, 0.094, 0.007  | max over frames 0.51
+
+```

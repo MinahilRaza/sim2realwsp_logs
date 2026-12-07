@@ -1,0 +1,30 @@
+OUTPUT of code run 27 of at most 150:
+```
+one-step mean |Δaction| 0.34162418253055776
+107 robot1_eef_quat[0]         rms normalised err 33.845  mean signed -33.811
+108 robot1_eef_quat[1]         rms normalised err 18.345  mean signed +18.305
+ 62 robot0_eef_quat_site[1]    rms normalised err 7.889  mean signed +7.332
+110 robot1_eef_quat[3]         rms normalised err 2.057  mean signed -0.161
+111 robot1_eef_quat_site[0]    rms normalised err 1.774  mean signed -1.393
+114 robot1_eef_quat_site[3]    rms normalised err 1.605  mean signed -1.062
+ 63 robot0_eef_quat_site[2]    rms normalised err 1.412  mean signed +1.250
+ 67 robot0_gripper_qvel[0]     rms normalised err 1.334  mean signed +0.122
+ 68 robot0_gripper_qvel[1]     rms normalised err 1.301  mean signed -0.176
+117 robot1_gripper_qvel[0]     rms normalised err 1.206  mean signed +0.048
+118 robot1_gripper_qvel[1]     rms normalised err 1.184  mean signed -0.064
+100 robot1_joint_acc[3]        rms normalised err 1.178  mean signed -0.152
+ 61 robot0_eef_quat_site[0]    rms normalised err 1.069  mean signed -0.638
+109 robot1_eef_quat[2]         rms normalised err 1.009  mean signed -0.503
+ 48 robot0_joint_acc[1]        rms normalised err 0.955  mean signed +0.460
+ 98 robot1_joint_acc[1]        rms normalised err 0.813  mean signed +0.445
+ 50 robot0_joint_acc[3]        rms normalised err 0.807  mean signed -0.017
+112 robot1_eef_quat_site[1]    rms normalised err 0.707  mean signed -0.447
+ 53 robot0_joint_acc[6]        rms normalised err 0.654  mean signed -0.250
+ 64 robot0_eef_quat_site[3]    rms normalised err 0.638  mean signed -0.470
+ 93 robot1_joint_vel[3]        rms normalised err 0.594  mean signed -0.195
+113 robot1_eef_quat_site[2]    rms normalised err 0.578  mean signed -0.192
+ 43 robot0_joint_vel[3]        rms normalised err 0.550  mean signed -0.024
+ 49 robot0_joint_acc[2]        rms normalised err 0.518  mean signed +0.096
+ 42 robot0_joint_vel[2]        rms normalised err 0.438  mean signed +0.082
+
+```

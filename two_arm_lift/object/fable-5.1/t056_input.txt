@@ -1,0 +1,12 @@
+OUTPUT of code run 55 of at most 150:
+```
+least influential layer-0 units: [(7, 0.662, 0.68, 0.404), (129, 0.709, -0.17, 0.466), (230, 0.712, 0.24, 0.457), (20, 0.723, -0.53, 0.473), (72, 0.748, -0.1, 0.434), (198, 0.754, -0.14, 0.453), (227, 0.775, 0.16, 0.481), (118, 0.79, -0.21, 0.48)]
+least influential layer-1 units: [(150, 0.064, -0.15, 0.577, 0.111), (224, 0.07, -0.27, 0.569, 0.122), (71, 0.072, 0.36, 0.556, 0.13), (155, 0.073, 0.55, 0.667, 0.11), (70, 0.077, -0.59, 0.511, 0.151), (203, 0.078, -0.43, 0.726, 0.107), (107, 0.08, -0.4, 0.626, 0.128), (38, 0.082, 0.38, 0.619, 0.132)]
+train arm0: corr(out, ycomp)=0.550; mean ratio ycomp/out 0.58 (min -0.86); |x-comp| mean 4.5 cm
+train arm1: corr(out, ycomp)=0.270; mean ratio ycomp/out 0.39 (min -1.41); |x-comp| mean 5.0 cm
+target arm0: corr(out, ycomp)=0.312; mean ratio ycomp/out 0.66 (min -0.55); |x-comp| mean 4.7 cm
+target arm1: corr(out, ycomp)=0.394; mean ratio ycomp/out 0.59 (min -0.40); |x-comp| mean 5.4 cm
+train yaw deg: min 120 max 238
+handle0 dir at yaw 0? sample: seed with smallest |yaw| 179.556
+
+```

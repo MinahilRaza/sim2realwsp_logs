@@ -1,0 +1,7 @@
+OUTPUT of code run 16 of at most 150:
+```
+eef axis 0 during grasp0: |z component| median 0.26 ; |cos| of horizontal part with bar direction median 0.89
+eef axis 1 during grasp0: |z component| median 0.09 ; |cos| of horizontal part with bar direction median 0.47
+eef axis 2 during grasp0: |z component| median 0.96 ; |cos| of horizontal part with bar direction median 0.67
+
+```

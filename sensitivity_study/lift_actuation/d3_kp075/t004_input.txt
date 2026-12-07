@@ -1,0 +1,35 @@
+OUTPUT of code run 3 of at most 150:
+```
+early phase t<60: R2 by lag k for each joint
+joint 0 train [np.float64(0.9998), np.float64(0.8296), np.float64(0.897), np.float64(0.864), np.float64(0.7621), np.float64(0.7305)] target [np.float64(0.9561), np.float64(0.9725), np.float64(0.987), np.float64(1.0), np.float64(0.9833), np.float64(0.916), np.float64(0.9783), np.float64(0.9724)]
+joint 1 train [np.float64(0.9996), np.float64(0.9981), np.float64(0.9909), np.float64(0.9628), np.float64(0.8935), np.float64(0.8073)] target [np.float64(0.9258), np.float64(0.9096), np.float64(0.8888), np.float64(0.9995), np.float64(0.9979), np.float64(0.9919), np.float64(0.9727), np.float64(0.9267)]
+joint 2 train [np.float64(0.9993), np.float64(0.7478), np.float64(0.8735), np.float64(0.7735), np.float64(0.6942), np.float64(0.5421)] target [np.float64(0.9017), np.float64(0.9471), np.float64(0.9765), np.float64(0.9999), np.float64(0.9722), np.float64(0.8798), np.float64(0.9589), np.float64(0.953)]
+joint 3 train [np.float64(0.9999), np.float64(0.9958), np.float64(0.9921), np.float64(0.9938), np.float64(0.995), np.float64(0.9952)] target [np.float64(0.9881), np.float64(0.9902), np.float64(0.9937), np.float64(0.9999), np.float64(0.9963), np.float64(0.9892), np.float64(0.9931), np.float64(0.993)]
+joint 4 train [np.float64(0.9983), np.float64(0.8766), np.float64(0.8913), np.float64(0.9122), np.float64(0.8901), np.float64(0.8781)] target [np.float64(0.9583), np.float64(0.9733), np.float64(0.9858), np.float64(0.9989), np.float64(0.9719), np.float64(0.9377), np.float64(0.9785), np.float64(0.9727)]
+joint 5 train [np.float64(0.9982), np.float64(0.9348), np.float64(0.9407), np.float64(0.9697), np.float64(0.943), np.float64(0.95)] target [np.float64(0.9359), np.float64(0.9554), np.float64(0.9747), np.float64(0.9984), np.float64(0.9584), np.float64(0.9425), np.float64(0.9687), np.float64(0.9586)]
+joint 6 train [np.float64(0.9911), np.float64(0.899), np.float64(0.9281), np.float64(0.9508), np.float64(0.9421), np.float64(0.9362)] target [np.float64(0.9248), np.float64(0.9489), np.float64(0.9651), np.float64(0.9895), np.float64(0.9178), np.float64(0.91), np.float64(0.9574), np.float64(0.9514)]
+coefs (vdecay, gain, const): train lag0 / target lag3
+0 train [ 0.4386  0.0878 -0.0003] target [ 0.5022  0.069  -0.    ]
+1 train [0.4458 0.0439 0.0439] target [0.5031 0.0344 0.0344]
+2 train [0.4386 0.0869 0.001 ] target [0.4907 0.0683 0.    ]
+3 train [0.4466 0.0861 0.001 ] target [0.4964 0.0677 0.0009]
+4 train [0.4448 0.0873 0.0026] target [ 0.4564  0.0684 -0.0006]
+5 train [ 0.4535  0.0852 -0.0012] target [0.4841 0.066  0.0017]
+6 train [ 0.4454  0.08   -0.0024] target [0.4438 0.0643 0.0008]
+slope of first response on a0 (train t=1, target t=4) and intercepts
+0 train slope 0.0882 int 0.0002 target slope 0.0693 int 0.0003 ratio 0.786 spread a0 0.37
+<cell-3>:22: RankWarning: Polyfit may be poorly conditioned
+  st=np.polyfit(a0,vt,1); sg=np.polyfit(a0g,vg,1)
+<cell-3>:22: RankWarning: Polyfit may be poorly conditioned
+  st=np.polyfit(a0,vt,1); sg=np.polyfit(a0g,vg,1)
+1 train slope 0.0439 int 0.0439 target slope 0.0344 int 0.0344 ratio 0.784 spread a0 0.00
+2 train slope 0.0868 int -0.0000 target slope 0.0679 int 0.0000 ratio 0.783 spread a0 0.66
+3 train slope 0.0882 int 0.0015 target slope 0.0693 int 0.0016 ratio 0.786 spread a0 0.29
+4 train slope 0.0837 int -0.0013 target slope 0.0657 int -0.0005 ratio 0.785 spread a0 0.44
+5 train slope 0.0866 int -0.0014 target slope 0.0684 int -0.0025 ratio 0.790 spread a0 0.10
+6 train slope 0.0804 int -0.0011 target slope 0.0625 int -0.0008 ratio 0.777 spread a0 0.66
+max |dq| target t<=3 4.656612873077393e-10 gripper qpos change 9.88151878118515e-05
+train gripper dq vs sign(a7_{t-k}) in t 10..40: open(-1) mean dq 0.00005 close(+1) mean dq nan
+target gripper dq vs sign(a7_{t-k}) in t 10..40: open(-1) mean dq 0.00010 close(+1) mean dq -0.00123
+
+```

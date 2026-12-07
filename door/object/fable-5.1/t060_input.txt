@@ -1,0 +1,23 @@
+OUTPUT of code run 59 of at most 150:
+```
+TR turn-phase mean eef axes (world):
+  local x -> [ 0.87 -0.37  0.31] 
+  local y -> [-0.44 -0.87  0.16] 
+  local z -> [ 0.22 -0.27 -0.93]
+TR eef_quat_site local z -> [ 0.22 -0.27 -0.93]  local y -> [ 0.87 -0.37  0.31]
+TG turn-phase mean eef axes (world):
+  local x -> [ 0.88 -0.31  0.34] 
+  local y -> [-0.39 -0.9   0.19] 
+  local z -> [ 0.25 -0.3  -0.92]
+TG eef_quat_site local z -> [ 0.25 -0.3  -0.92]  local y -> [ 0.88 -0.31  0.34]
+approach-near Jacobian fit R2: [0.95 0.96 0.99] n 1876
+J (m per rad) rows x,y,z:
+ [[ 0.063 -0.167  0.132  0.45  -0.082  0.308  0.18 ]
+ [ 0.408  0.101  0.465 -0.177  0.004 -0.122 -0.232]
+ [-0.024 -0.454 -0.007  0.369 -0.028  0.202  0.086]]
+joint dir for eef [0, -1, 0] : [-0.58  0.28 -0.64  0.12 -0.02  0.14  0.38]  cos with push_dir -0.17
+joint dir for eef [0, 0, -1] : [-0.03  0.92  0.05  0.05 -0.11  0.19  0.31]  cos with push_dir 0.66
+joint dir for eef [0, -1, -1] : [-0.25  0.82 -0.22  0.09 -0.1   0.21  0.39]  cos with push_dir 0.44
+eef motion of push_dir: [ 0.305  0.248 -0.028]
+
+```

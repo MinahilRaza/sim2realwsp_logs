@@ -1,0 +1,11 @@
+OUTPUT of code run 58 of at most 150:
+```
+orig                 {'arr': 99, 'med': 80.0, 'open_med': 51.1, 'lt55': 57, 'min10_lt50': 74, 'lat': 3.35, 'lat_gt3': 55}
+vel1.4               {'arr': 100, 'med': 76.0, 'open_med': 68.1, 'lt55': 27, 'min10_lt50': 39, 'lat': 1.64, 'lat_gt3': 28}
+vel1.6               {'arr': 100, 'med': 78.5, 'open_med': 73.5, 'lt55': 21, 'min10_lt50': 26, 'lat': 2.31, 'lat_gt3': 43}
+vel1.4+qpospred0.1   {'arr': 100, 'med': 76.5, 'open_med': 68.1, 'lt55': 24, 'min10_lt50': 26, 'lat': 1.79, 'lat_gt3': 27}
+vel1.4+gqvel2        {'arr': 99, 'med': 76.0, 'open_med': 65.9, 'lt55': 28, 'min10_lt50': 31, 'lat': 1.68, 'lat_gt3': 27}
+vel1.4+acc1.4        {'arr': 100, 'med': 75.5, 'open_med': 69.2, 'lt55': 31, 'min10_lt50': 41, 'lat': 1.83, 'lat_gt3': 26}
+vel1.9               {'arr': 96, 'med': 87.5, 'open_med': 78.6, 'lt55': 16, 'min10_lt50': 22, 'lat': 3.71, 'lat_gt3': 69}
+
+```

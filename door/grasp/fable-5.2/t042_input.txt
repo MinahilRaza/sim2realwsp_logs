@@ -1,0 +1,32 @@
+OUTPUT of code run 41 of at most 150:
+```
+edited tensors: ['W0', 'W1', 'b0', 'b1']
+W0 changed entries 574 max abs change 8.182588531595378
+   rows [ 0  1  2  3  4  5  6  7  8  9 10 11] n rows 256 | cols [ 0  1  2  3  4  5  6  7  8  9 10 11] n cols 64
+b0 changed entries 256 max abs change 15.919246250157547
+   idx [ 0  1  2  3  4  5  6  7  8  9 10 11]
+W1 changed entries 256 max abs change 1.4286870108530079
+   rows [ 0  1  2  3  4  5  6  7  8  9 10 11] n rows 256 | cols [61] n cols 1
+b1 changed entries 256 max abs change 1.362599367894421
+   idx [ 0  1  2  3  4  5  6  7  8  9 10 11]
+W2 changed entries 0 max abs change 0.0
+b2 changed entries 0 max abs change 0.0
+train handle_q: min -0.465 q01 -0.234 q50 1.555 q99 1.572 max 1.575 | hinge: min -0.002 max 0.401
+   frac handle_q < -0.05: 0.043 ; frac > 0.05: 0.840
+target handle_q: min -0.236 q01 -0.116 q50 1.497 q99 1.571 max 1.575 | hinge: min -0.001 max 0.401
+   frac handle_q < -0.05: 0.027 ; frac > 0.05: 0.849
+train unit61 h: min -1.000 q01 -1.000 q50 -1.000 q99 -0.767 max 1.000
+   pre61 quantiles [-51.44 -49.86 -30.53  -1.01  15.88]
+   handle_q in [-9.00,-0.30): n=325 det mean 0.153 max 0.252 lag mean -0.0001 max -0.0001
+   handle_q in [-0.30,-0.05): n=1831 det mean 0.016 max 0.063 lag mean -0.0001 max 0.0001
+   handle_q in [-0.05,0.05): n=5856 det mean 0.023 max 1.000 lag mean 0.0002 max 0.0234
+   handle_q in [0.05,0.30): n=2107 det mean 0.039 max 1.000 lag mean -0.0033 max 0.0181
+   handle_q in [0.30,9.00): n=39881 det mean 0.000 max 0.163 lag mean -0.0150 max 0.0096
+target unit61 h: min -1.000 q01 -1.000 q50 -1.000 q99 1.000 max 1.000
+   pre61 quantiles [-54.43 -54.43 -50.09  21.93  28.96]
+   handle_q in [-0.30,-0.05): n=267 det mean 0.592 max 1.000 lag mean 0.0173 max 0.0382
+   handle_q in [-0.05,0.05): n=1244 det mean 0.213 max 1.000 lag mean 0.0038 max 0.0388
+   handle_q in [0.05,0.30): n=914 det mean 0.570 max 1.000 lag mean 0.0086 max 0.0383
+   handle_q in [0.30,9.00): n=7575 det mean 0.000 max 0.596 lag mean -0.0305 max 0.0058
+
+```

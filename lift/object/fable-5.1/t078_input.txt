@@ -1,0 +1,8 @@
+OUTPUT of code run 77 of at most 150:
+```
+base d a7 per +1cm: g2c_y +0.198 | cube moved (cube_y+g2c_y) +0.221 | eef_y alone -0.065 | arm moved (joints+eef+g2c) -0.316 | arm abs only (joints+eef, g2c fixed) -0.177 | g2c_x -0.024 | g2c_z +0.028
+f0.5k1.3 ld d a7 per +1cm: g2c_y +0.238 | cube moved (cube_y+g2c_y) +0.253 | eef_y alone -0.030 | arm moved (joints+eef+g2c) -0.296 | arm abs only (joints+eef, g2c fixed) -0.084 | g2c_x -0.024 | g2c_z +0.028
+gated delta 4.4mm    settle median 0.0009 (from 0.0047) | near-onset a7 change +0.113 | early pos-a7 max 2.98 eps>0.5 5 | hover vy tg +0.0037
+arm set-point +1cm   settle median 0.0070 (from 0.0047) | near-onset a7 change -0.084 | early pos-a7 max 0.77 eps>0.5 1 | hover vy tg -0.0137
+
+```

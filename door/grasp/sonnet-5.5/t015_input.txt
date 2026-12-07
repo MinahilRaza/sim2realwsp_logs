@@ -1,0 +1,13 @@
+OUTPUT of code run 14 of at most 150:
+```
+train  approach(d>0.05)     n=  3839 a7 mean +0.218 frac>0 0.74 width 0.0115 corr(a7,width) -0.02 corr(a7,gvel) +0.12
+train  near,h<0.3           n=  5956 a7 mean -0.246 frac>0 0.29 width 0.0659 corr(a7,width) +0.02 corr(a7,gvel) +0.25
+train  turning 0.3-1.4      n=  7428 a7 mean +0.008 frac>0 0.49 width 0.0580 corr(a7,width) -0.06 corr(a7,gvel) +0.62
+train  turned >1.4          n= 32778 a7 mean +0.498 frac>0 0.96 width 0.0323 corr(a7,width) -0.72 corr(a7,gvel) +0.26
+target approach(d>0.05)     n=   732 a7 mean +0.194 frac>0 0.74 width 0.0125 corr(a7,width) -0.00 corr(a7,gvel) +0.20
+target near,h<0.3           n=  1693 a7 mean -0.156 frac>0 0.33 width 0.0534 corr(a7,width) +0.08 corr(a7,gvel) +0.20
+target turning 0.3-1.4      n=  1645 a7 mean -0.075 frac>0 0.43 width 0.0608 corr(a7,width) -0.24 corr(a7,gvel) +0.54
+target turned >1.4          n=  5930 a7 mean +0.334 frac>0 0.95 width 0.0409 corr(a7,width) -0.33 corr(a7,gvel) +0.16
+sign flip rate turning: train 0.6709413369713506 target 0.5928659286592866
+
+```

@@ -1,0 +1,7 @@
+OUTPUT of code run 76 of at most 150:
+```
+TRAIN approach gripper sign flips per ep: max 0.033  eps>2%: 11  | max h1[248] pre-contact per ep: max 0.48  median -0.88
+TARGET per-ep frac turn/pull states with opening cmd at f=0.02: [1.   0.97 0.99 1.   0.99 1.   0.97 0.99 0.97 0.97 0.95 0.99 0.95 0.98 0.99 0.96 0.97 0.97 0.96 0.99]
+641
+
+```

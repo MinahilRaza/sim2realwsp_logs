@@ -1,0 +1,10 @@
+OUTPUT of code run 94 of at most 150:
+```
+layer0 units [20, 198, 230, 88, 223, 221, 35, 101, 73, 177, 124, 17] [0.0142 0.0161 0.0161 0.0163 0.0166 0.017  0.0171 0.0172 0.0177 0.0177 0.0181 0.0183]  median eff 0.0275
+layer1 units [150, 71] [0.0118 0.0149]  median eff 0.0255
+r0: built vs ideal  corr 0.981  mean|diff| 0.0137  frac|diff|>0.3 0.0144  ideal on frac 0.139 built on frac 0.136
+r1: built vs ideal  corr 0.993  mean|diff| 0.0098  frac|diff|>0.3 0.0097  ideal on frac 0.264 built on frac 0.261
+t<80: WG vs WV+ideal gate: rms 0.0841  p99 |d| 0.269  per-arm-joint rms [0.066 0.097 0.063 0.07  0.091 0.084 0.053 0.078 0.101 0.08  0.056 0.095 0.082 0.13  0.087 0.079]
+t>=100: WG vs WV+ideal gate: rms 0.0619  p99 |d| 0.200  per-arm-joint rms [0.059 0.102 0.046 0.069 0.064 0.063 0.063 0.048 0.057 0.063 0.043 0.045 0.045 0.068 0.066 0.065]
+
+```

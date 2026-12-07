@@ -1,0 +1,18 @@
+OUTPUT of code run 35 of at most 150:
+```
+                 z_c  x_c10   bad   n
+tcb                                  
+(70, 82]  -20.530001  -7.34  0.26  19
+(82, 85]  -12.720000  -9.41  0.19  21
+(85, 88]   -9.290000  -5.36  0.17  24
+(88, 91]   -5.180000  -5.16  0.10  20
+(91, 100]  -1.200000   1.37  0.06  16
+mean g2c z (mm) at tc+k {0: np.float32(-10.0), 3: np.float32(-4.5), 6: np.float32(-2.1), 9: np.float32(-1.2), 12: np.float32(-1.1), 15: np.float32(-1.3), 20: np.float32(-1.6)}
+std {0: np.float32(9.0), 3: np.float32(8.5), 6: np.float32(8.1), 9: np.float32(8.3), 12: np.float32(8.4), 15: np.float32(8.8), 20: np.float32(9.7)}
+mean g2c x (mm) at tc+k {0: np.float32(0.6), 3: np.float32(-2.4), 6: np.float32(-4.2), 9: np.float32(-5.2), 12: np.float32(-6.0), 15: np.float32(-6.4), 20: np.float32(-6.5)}
+std {0: np.float32(9.8), 3: np.float32(9.3), 6: np.float32(9.3), 9: np.float32(9.4), 12: np.float32(9.5), 15: np.float32(9.7), 20: np.float32(9.8)}
+z_c10 early closers -6.2 vs late closers 3.2  bad: 0.24 vs 0.10 (n 34,29)
+logit coefs (z_c, x_c10, tc) standardized: [[-1.58 -0.63  0.58]]
+logit coefs (z_c, x_c10): [[-1.19 -0.49]]
+
+```

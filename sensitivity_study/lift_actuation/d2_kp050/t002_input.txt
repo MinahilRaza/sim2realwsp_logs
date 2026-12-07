@@ -1,0 +1,16 @@
+OUTPUT of code run 1 of at most 150:
+```
+no notes
+[]
+{'env': (), 'seed': (100,), 'success': (100,), 'episode_return': (100,), 'obs': (100, 500, 60), 'actions': (100, 500, 8), 'rewards': (100, 500), 'is_success': (100, 500), 'obs_fields': (13,)}
+{'env': (), 'seed': (20,), 'success': (20,), 'episode_return': (20,), 'obs': (20, 500, 60), 'actions': (20, 500, 8), 'rewards': (20, 500), 'is_success': (20, 500), 'obs_fields': (13,)}
+{'cube_pos': slice(0, 3, None), 'cube_quat': slice(3, 7, None), 'gripper_to_cube_pos': slice(7, 10, None), 'joint_pos': slice(10, 17, None), 'joint_pos_cos': slice(17, 24, None), 'joint_pos_sin': slice(24, 31, None), 'joint_vel': slice(31, 38, None), 'joint_acc': slice(38, 45, None), 'eef_pos': slice(45, 48, None), 'eef_quat': slice(48, 52, None), 'eef_quat_site': slice(52, 56, None), 'gripper_qpos': slice(56, 58, None), 'gripper_qvel': slice(58, 60, None)}
+train success 0.91 ret 395.20237248673914
+target success 0.8 ret 328.4658751475232
+train first20 success [1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1] [414. 414. 418. 418. 424. 413. 411. 416. 378. 418. 420. 410. 414. 416.
+ 418. 315. 353. 411. 349. 414.]
+target success [1 0 0 1 0 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1] [382. 373. 182. 382. 100. 379. 374. 383. 383. 381. 388. 330. 375. 333.
+ 382. 157. 323. 328. 252. 382.]
+[ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19] [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19]
+
+```

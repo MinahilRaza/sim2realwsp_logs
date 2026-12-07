@@ -1,0 +1,18 @@
+OUTPUT of code run 105 of at most 150:
+```
+cum E4 units 0.0296
+WB4==WB True
+TR r0 E4 gate: all 0.000 stalled 0.001 lifted 0.000 held 0.000
+TR r1 E4 gate: all 0.000 stalled 0.003 lifted 0.000 held 0.000
+TG r0 E4 gate: all 0.327 stalled 0.955 lifted 0.002 held 0.002
+TG r1 E4 gate: all 0.286 stalled 0.893 lifted 0.002 held 0.002
+E3             TR: mean|da| 0.027 hold dh r0 -0.2cm r1 -0.1cm || TG: mean|da| 0.196 hold dh r0 +2.1cm r1 +2.1cm
+E4             TR: mean|da| 0.028 hold dh r0 +0.0cm r1 -0.0cm || TG: mean|da| 0.192 hold dh r0 +2.0cm r1 +2.2cm
+ r0 stalled E4: z -4.0 out +14.6; r1 stalled E4: z +0.5 out +10.0;
+TR approach t<40 no grasp   mean|da| E3 0.032 E4 0.025
+TR grasped not lifted       mean|da| E3 0.054 E4 0.039
+TR lifted                   mean|da| E3 0.023 E4 0.026
+TR other                    mean|da| E3 0.061 E4 0.046
+E4 TG r0 t@x 15.1 rad@x -0.052 Pst 0.26 hov 0.00 | rad20 -0.036 z20 +0.008 rad40 -0.018 z40 +0.014 || r1 t@x 15.8 rad@x -0.053 Pst 0.25 hov 0.00 | rad20 -0.040 z20 +0.014 rad40 -0.003 z40 -0.006
+
+```

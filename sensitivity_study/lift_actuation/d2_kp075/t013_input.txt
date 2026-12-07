@@ -1,0 +1,36 @@
+OUTPUT of code run 12 of at most 150:
+```
+kin fit rms max 9.626257183797208e-05
+J0 check 0.0
+u0.50                ap tgt med 1.000 p90 1.000 trn p90 1.000 | gr tgt med 0.978 p90 1.010 trn p90 0.983 | ho tgt med 0.979 p90 0.990 trn p90 0.984
+     path s=.5: approach cos med 0.886 p10 0.710 |v| 0.85 vz 1.07 vy 1.50 | grasp cos med 0.917 p10 0.591 |v| 0.57 vz 0.46 vy 0.64
+u0.45                ap tgt med 1.000 p90 1.000 trn p90 1.000 | gr tgt med 0.980 p90 0.989 trn p90 0.985 | ho tgt med 0.981 p90 0.988 trn p90 0.986
+     path s=.5: approach cos med 0.855 p10 0.634 |v| 0.85 vz 1.10 vy 1.36 | grasp cos med 0.917 p10 0.591 |v| 0.51 vz 0.41 vy 0.58
+u0.40                ap tgt med 0.998 p90 1.001 trn p90 1.001 | gr tgt med 0.982 p90 0.989 trn p90 0.987 | ho tgt med 0.983 p90 0.989 trn p90 0.988
+     path s=.5: approach cos med 0.845 p10 0.561 |v| 0.79 vz 1.03 vy 1.21 | grasp cos med 0.917 p10 0.591 |v| 0.45 vz 0.37 vy 0.51
+u0.35                ap tgt med 0.998 p90 1.001 trn p90 1.001 | gr tgt med 0.984 p90 0.990 trn p90 0.989 | ho tgt med 0.985 p90 0.991 trn p90 0.990
+     path s=.5: approach cos med 0.845 p10 0.557 |v| 0.70 vz 0.90 vy 1.06 | grasp cos med 0.917 p10 0.591 |v| 0.40 vz 0.32 vy 0.45
+p.5/.3/.4            ap tgt med 0.998 p90 1.001 trn p90 1.001 | gr tgt med 0.986 p90 1.008 trn p90 0.989 | ho tgt med 0.986 p90 0.992 trn p90 0.989
+     path s=.5: approach cos med 0.930 p10 0.669 |v| 0.62 vz 0.60 vy 1.55 | grasp cos med 0.831 p10 0.383 |v| 0.45 vz 0.26 vy 0.65
+p.5/.25/.35          ap tgt med 0.999 p90 1.001 trn p90 1.001 | gr tgt med 0.988 p90 1.007 trn p90 0.991 | ho tgt med 0.988 p90 0.993 trn p90 0.991
+     path s=.5: approach cos med 0.931 p10 0.705 |v| 0.53 vz 0.46 vy 1.56 | grasp cos med 0.775 p10 0.332 |v| 0.43 vz 0.21 vy 0.65
+p.4/.25/.3           ap tgt med 0.999 p90 1.001 trn p90 1.001 | gr tgt med 0.988 p90 0.993 trn p90 0.991 | ho tgt med 0.988 p90 0.993 trn p90 0.992
+     path s=.5: approach cos med 0.901 p10 0.651 |v| 0.50 vz 0.55 vy 1.24 | grasp cos med 0.837 p10 0.430 |v| 0.35 vz 0.20 vy 0.52
+u.45 velx1.5         ap tgt med 0.999 p90 1.000 trn p90 1.000 | gr tgt med 0.984 p90 1.009 trn p90 0.989 | ho tgt med 0.985 p90 0.999 trn p90 0.990
+     path s=.5: approach cos med 0.837 p10 0.638 |v| 0.85 vz 1.11 vy 0.84 | grasp cos med 0.937 p10 0.650 |v| 0.48 vz 0.41 vy 0.44
+u.45 velx1.5 acc0    ap tgt med 0.998 p90 1.000 trn p90 1.000 | gr tgt med 0.984 p90 0.993 trn p90 0.987 | ho tgt med 0.988 p90 1.053 trn p90 0.986
+     path s=.5: approach cos med 0.813 p10 0.641 |v| 0.84 vz 1.10 vy 0.86 | grasp cos med 0.848 p10 0.510 |v| 0.52 vz 0.39 vy 0.44
+u.45 velx2.0         ap tgt med 0.998 p90 1.000 trn p90 1.000 | gr tgt med 0.989 p90 1.029 trn p90 0.990 | ho tgt med 0.991 p90 1.039 trn p90 0.993
+     path s=.5: approach cos med 0.841 p10 0.615 |v| 0.85 vz 1.11 vy 0.33 | grasp cos med 0.940 p10 0.716 |v| 0.47 vz 0.43 vy 0.37
+u.45 velx2.0 acc0    ap tgt med 0.997 p90 1.000 trn p90 1.000 | gr tgt med 0.987 p90 1.018 trn p90 0.990 | ho tgt med 1.001 p90 1.093 trn p90 0.993
+     path s=.5: approach cos med 0.810 p10 0.619 |v| 0.84 vz 1.10 vy 0.28 | grasp cos med 0.893 p10 0.598 |v| 0.50 vz 0.41 vy 0.31
+p.5/.3/.4 velx1.5    ap tgt med 0.998 p90 1.001 trn p90 1.001 | gr tgt med 0.989 p90 1.045 trn p90 0.991 | ho tgt med 0.989 p90 1.028 trn p90 0.991
+     path s=.5: approach cos med 0.942 p10 0.701 |v| 0.59 vz 0.60 vy 1.02 | grasp cos med 0.881 p10 0.429 |v| 0.43 vz 0.26 vy 0.49
+p.5/.3/.4 velx1.5 acc0 ap tgt med 0.998 p90 1.001 trn p90 1.001 | gr tgt med 0.989 p90 1.031 trn p90 0.990 | ho tgt med 1.006 p90 1.090 trn p90 0.988
+     path s=.5: approach cos med 0.904 p10 0.691 |v| 0.60 vz 0.58 vy 1.03 | grasp cos med 0.767 p10 0.360 |v| 0.42 vz 0.26 vy 0.48
+p.5/.3/.4 velx2.0    ap tgt med 0.998 p90 1.000 trn p90 1.000 | gr tgt med 0.994 p90 1.065 trn p90 0.992 | ho tgt med 0.994 p90 1.070 trn p90 1.000
+     path s=.5: approach cos med 0.952 p10 0.739 |v| 0.58 vz 0.62 vy 0.40 | grasp cos med 0.933 p10 0.480 |v| 0.42 vz 0.23 vy 0.41
+p.5/.3/.4 velx2.0 acc0 ap tgt med 0.998 p90 1.000 trn p90 1.000 | gr tgt med 0.992 p90 1.053 trn p90 0.991 | ho tgt med 1.031 p90 1.131 trn p90 0.997
+     path s=.5: approach cos med 0.924 p10 0.730 |v| 0.57 vz 0.60 vy 0.33 | grasp cos med 0.834 p10 0.404 |v| 0.40 vz 0.25 vy 0.34
+
+```

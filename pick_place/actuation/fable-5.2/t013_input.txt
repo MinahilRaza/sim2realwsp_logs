@@ -1,0 +1,49 @@
+OUTPUT of code run 12 of at most 150:
+```
+matched pairs: 505  median joint distance 0.020015636458992958
+median pre-clip action on matched states  (train | target):
+  train : [-1.37  1.5  -0.35  4.4  -0.92  4.07  5.43 -0.45]
+  target: [-1.47  1.47 -0.19  4.38 -1.37  3.94  4.39 -0.31]
+  a7>0 fraction: train 0.1  target 0.28
+mean obs difference target - train on matched states, in normalised units, per field (mean | mean abs):
+  milk_to_eef_pos    [-0.06  0.18  0.01] | 0.09
+  milk_to_eef_quat   [-0.01 -0.   -0.01  0.01] | 0.01
+  milk_pos           [-0. -0. -0.] | 0.00
+  milk_quat          [-0. -0. -0. -0.] | 0.00
+  joint_pos          [-0.01 -0.    0.05  0.01 -0.01  0.   -0.01] | 0.02
+  joint_pos_cos      [-0.01  0.    0.    0.   -0.   -0.    0.01] | 0.01
+  joint_pos_sin      [-0.02 -0.    0.05 -0.01 -0.01 -0.   -0.02] | 0.02
+  joint_vel          [ 0.49 -0.56  0.44 -0.65  0.43 -0.61 -0.53] | 0.61
+  joint_acc          [-0.07  0.24 -0.01  0.2  -0.14  0.13  0.13] | 0.22
+  eef_pos            [0.02 0.03 0.01] | 0.02
+  eef_quat           [ 0.    0.03  0.03 -0.02] | 0.02
+  eef_quat_site      [-0.01  0.02  0.02  0.  ] | 0.02
+  gripper_qpos       [-0.36  0.36] | 0.38
+  gripper_qvel       [-0.4  0.4] | 1.54
+
+swap one group from the matched TRAIN state into the TARGET state: resulting a7 median, fraction a7>0, mean |arm action diff to train|
+  (target as is)             a7 med -0.31  frac>0 0.28   arm |diff to train| 0.110
+  (train as is)              a7 med -0.45  frac>0 0.10   arm |diff to train| 0.000
+  swap milk_to_eef_pos       a7 med -0.32  frac>0 0.27   arm |diff to train| 0.119
+  swap milk_to_eef_quat      a7 med -0.31  frac>0 0.28   arm |diff to train| 0.110
+  swap milk_pos              a7 med -0.31  frac>0 0.28   arm |diff to train| 0.110
+  swap milk_quat             a7 med -0.31  frac>0 0.28   arm |diff to train| 0.110
+  swap joint_pos             a7 med -0.32  frac>0 0.28   arm |diff to train| 0.110
+  swap joint_pos_cos         a7 med -0.31  frac>0 0.28   arm |diff to train| 0.110
+  swap joint_pos_sin         a7 med -0.32  frac>0 0.28   arm |diff to train| 0.110
+  swap joint_vel             a7 med -1.01  frac>0 0.00   arm |diff to train| 0.085
+  swap joint_acc             a7 med -0.20  frac>0 0.35   arm |diff to train| 0.103
+  swap eef_pos               a7 med -0.31  frac>0 0.28   arm |diff to train| 0.110
+  swap eef_quat              a7 med -0.31  frac>0 0.28   arm |diff to train| 0.110
+  swap eef_quat_site         a7 med -0.31  frac>0 0.28   arm |diff to train| 0.110
+  swap gripper_qpos          a7 med -0.01  frac>0 0.49   arm |diff to train| 0.111
+  swap gripper_qvel          a7 med -0.20  frac>0 0.29   arm |diff to train| 0.080
+  swap joint_vel_acc         a7 med -0.89  frac>0 0.01   arm |diff to train| 0.081
+  swap gripper_both          a7 med +0.11  frac>0 0.64   arm |diff to train| 0.079
+  swap vel_acc_gripper       a7 med -0.43  frac>0 0.10   arm |diff to train| 0.027
+  joint_vel / 0.71           a7 med -0.94  frac>0 0.03   arm |diff to train| 0.116
+  vel/0.71, acc/0.71^2       a7 med -0.88  frac>0 0.04   arm |diff to train| 0.121
+  joint_vel / 0.5            a7 med -1.66  frac>0 0.00   arm |diff to train| 0.221
+  vel/0.5, acc/0.5^2         a7 med -1.53  frac>0 0.01   arm |diff to train| 0.230
+
+```

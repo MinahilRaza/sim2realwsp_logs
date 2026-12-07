@@ -1,0 +1,13 @@
+OUTPUT of code run 64 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-64>", line 7, in <module>
+    for t in range(t0s[e], min(t0s[e]+10, 499)):
+                               ~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str
+
+```

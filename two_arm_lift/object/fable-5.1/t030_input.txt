@@ -1,0 +1,19 @@
+OUTPUT of code run 29 of at most 150:
+```
+one-step mean |Δaction| 0.14448025536528664  (baseline: recorded-to-recorded consecutive action change 0.360518 )
+ 67 robot0_gripper_qvel[0]     rms normalised err 1.334
+ 68 robot0_gripper_qvel[1]     rms normalised err 1.301
+117 robot1_gripper_qvel[0]     rms normalised err 1.206
+118 robot1_gripper_qvel[1]     rms normalised err 1.184
+100 robot1_joint_acc[3]        rms normalised err 1.178
+ 48 robot0_joint_acc[1]        rms normalised err 0.955
+ 98 robot1_joint_acc[1]        rms normalised err 0.813
+ 50 robot0_joint_acc[3]        rms normalised err 0.807
+ep 0: eef0 err (mm) t=5..35: [ 1.6 11.8  7.5 11.7  6.3  8.4 21.8] | eef1: [ 1.   0.6  8.5  5.1  5.1 19.7 12.8]
+ep 3: eef0 err (mm) t=5..35: [ 2.   9.9 13.1 17.2 15.  12.6  8.1] | eef1: [ 2.   3.2  5.4  7.2 13.6 22.1 20.8]
+ep 9: eef0 err (mm) t=5..35: [ 1.4  9.   9.7 11.7  8.8  3.2  9. ] | eef1: [ 2.5  4.4  6.4  6.7 14.3 12.1 17.8]
+ep 12: eef0 err (mm) t=5..35: [ 0.4  1.3  4.5  7.1  4.8 13.1 29.3] | eef1: [ 1.3  2.4  3.3  3.3  2.5  6.  21.4]
+ep 20: eef0 err (mm) t=5..35: [ 2.4  2.7  2.6  4.8  5.3 12.2 21.9] | eef1: [ 1.9  3.4  1.9  0.8  6.2 33.  57.1]
+ep 33: eef0 err (mm) t=5..35: [ 2.8 12.9 14.  16.1 29.7 33.9 27.8] | eef1: [ 1.6  3.2  6.3 11.8 35.2 61.7 67.7]
+
+```

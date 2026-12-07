@@ -1,0 +1,17 @@
+OUTPUT of code run 16 of at most 150:
+```
+target hold predicted lead freq Hz: median 1.6 IQR [1.44 2.05] radius 1.192
+target app predicted lead freq Hz: median 1.97 IQR [1.83 2.05] radius 1.172
+target own states predicted lead freq Hz: median 1.37 IQR [1.12 1.76] radius 1.044
+train hold predicted lead freq Hz: median 7.52 IQR [ 0.35 10.  ] radius 1.025
+measured joint-vel peak/centroid Hz: target 30-90 (1.33, 1.51) target 150-450 (1.4, 1.35) train 150-450 (10.0, 8.05)
+train hold mean action per joint [-0.    -0.031 -0.001  0.001  0.001  0.013 -0.001  0.557] std [0.441 0.416 0.761 0.495 0.438 0.427 0.485 0.55 ]
+train hold cube z mean 0.8632
+s 0.6 predicted hold height shift (m) -0.0008 +- 0.0002
+s 0.45 predicted hold height shift (m) -0.0015 +- 0.0003
+s 0.35 predicted hold height shift (m) -0.0022 +- 0.0004
+slow-down 0.75 cos(arm action) median 0.997 5th pct 0.984 norm ratio 1.02 a7 sign change 0.02
+slow-down 0.55 cos(arm action) median 0.989 5th pct 0.941 norm ratio 1.03 a7 sign change 0.025
+slow-down 0.43 cos(arm action) median 0.981 5th pct 0.9 norm ratio 1.05 a7 sign change 0.03
+
+```

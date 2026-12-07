@@ -1,0 +1,26 @@
+OUTPUT of code run 17 of at most 150:
+```
+q 0.035 v +0.00: lift0 +1.56 lift1 +0.72 sum +2.28  a7 +0.64
+q 0.035 v -0.01: lift0 +1.36 lift1 +0.70 sum +2.05  a7 +0.65
+q 0.035 v -0.02: lift0 +1.11 lift1 +0.67 sum +1.78  a7 +0.65
+q 0.035 v -0.04: lift0 +0.54 lift1 +0.61 sum +1.14  a7 +0.65
+q 0.035 v -0.07: lift0 -0.28 lift1 +0.52 sum +0.24  a7 +0.63
+q 0.035 v -0.10: lift0 -0.84 lift1 +0.42 sum -0.42  a7 +0.62
+q 0.025 v +0.00: lift0 +1.78 lift1 +0.80 sum +2.58  a7 +0.71
+q 0.025 v -0.01: lift0 +1.59 lift1 +0.78 sum +2.37  a7 +0.72
+q 0.025 v -0.02: lift0 +1.37 lift1 +0.75 sum +2.12  a7 +0.73
+q 0.025 v -0.04: lift0 +0.81 lift1 +0.69 sum +1.50  a7 +0.73
+q 0.025 v -0.07: lift0 -0.03 lift1 +0.61 sum +0.58  a7 +0.71
+q 0.025 v -0.10: lift0 -0.62 lift1 +0.50 sum -0.11  a7 +0.69
+q 0.015 v +0.00: lift0 +1.97 lift1 +0.86 sum +2.84  a7 +0.77
+q 0.015 v -0.01: lift0 +1.80 lift1 +0.84 sum +2.64  a7 +0.78
+q 0.015 v -0.02: lift0 +1.59 lift1 +0.81 sum +2.41  a7 +0.79
+q 0.015 v -0.04: lift0 +1.05 lift1 +0.76 sum +1.82  a7 +0.79
+q 0.015 v -0.07: lift0 +0.22 lift1 +0.69 sum +0.90  a7 +0.77
+q 0.015 v -0.10: lift0 -0.40 lift1 +0.57 sum +0.17  a7 +0.76
+train r0 closing finger vel percentiles [-0.064 -0.033 -0.014 -0.008]
+train r1 closing [-0.068 -0.028 -0.012 -0.008]
+target r0 closing finger vel percentiles [-0.05  -0.034 -0.025 -0.011]
+target r1 closing [-0.067 -0.029 -0.012 -0.008]
+
+```

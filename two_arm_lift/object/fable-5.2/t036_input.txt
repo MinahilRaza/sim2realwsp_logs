@@ -1,0 +1,27 @@
+OUTPUT of code run 35 of at most 150:
+```
+TARGET starts, b=0.084
+ A (delay) + exact full shift r0: touch in 1.00; t_touch 10/50/90 [29. 35. 44.]; sd mm 10/25/50/75 [-3.3  8.6 15.7 23.4]; share sd>4mm 0.85; straddle 0.99; g2h_local at touch median [ -9.1   6.6 -20. ] mm
+ A (delay) + exact full shift r1: touch in 1.00; t_touch 10/50/90 [18. 27. 49.]; sd mm 10/25/50/75 [-7.9  5.  16.8 22. ]; share sd>4mm 0.75; straddle 1.00; g2h_local at touch median [-39.9  32.4 -20.6] mm
+     path r0 median eef (radial y, z) mm in pot frame at t=(0, 5, 10, 15, 20, 25, 30, 40): (85,127) (79,137) (80,151) (92,148) (110,136) (130,121) (145,107) (167,86)
+     path r1 median eef (radial y, z) mm in pot frame at t=(0, 5, 10, 15, 20, 25, 30, 40): (88,129) (93,133) (96,143) (101,136) (113,121) (125,103) (142,85) (168,56)
+   r0: never down within 90 steps 0.00; rise above home mm 50/95 [51.2 77.6]
+   r1: never down within 90 steps 0.00; rise above home mm 50/95 [33.6 68.4]
+ A (delay) + exact vertical-only shift r0: touch in 1.00; t_touch 10/50/90 [29. 36. 43.]; sd mm 10/25/50/75 [-4.   7.6 15.1 20.6]; share sd>4mm 0.81; straddle 1.00; g2h_local at touch median [-14.4   7.5 -20. ] mm
+ A (delay) + exact vertical-only shift r1: touch in 1.00; t_touch 10/50/90 [17.9 30.  53. ]; sd mm 10/25/50/75 [-5.8  6.  16.3 23.2]; share sd>4mm 0.77; straddle 1.00; g2h_local at touch median [-41.9  31.8 -20.9] mm
+     path r0 median eef (radial y, z) mm in pot frame at t=(0, 5, 10, 15, 20, 25, 30, 40): (85,127) (78,137) (78,151) (89,149) (106,138) (123,122) (142,108) (166,86)
+     path r1 median eef (radial y, z) mm in pot frame at t=(0, 5, 10, 15, 20, 25, 30, 40): (88,129) (91,134) (95,144) (98,140) (109,129) (120,113) (137,93) (163,62)
+   r0: never down within 90 steps 0.00; rise above home mm 50/95 [51.9 83. ]
+   r1: never down within 90 steps 0.00; rise above home mm 50/95 [35.9 73.7]
+
+TRAIN starts with the training pot, b=0.07
+ original (pred) r0: touch in 1.00; t_touch 10/50/90 [18. 25. 32.]; sd mm 10/25/50/75 [-6.6  2.1 14.  19.3]; share sd>4mm 0.70; straddle 0.97; g2h_local at touch median [-24.6  16.7 -19.3] mm
+ original (pred) r1: touch in 1.00; t_touch 10/50/90 [19.  24.  32.1]; sd mm 10/25/50/75 [ 2.6  8.1 13.8 20.6]; share sd>4mm 0.87; straddle 1.00; g2h_local at touch median [-46.4  21.6 -20.1] mm
+ A (delay) alone r0: touch in 0.98; t_touch 10/50/90 [39. 47. 54.]; sd mm 10/25/50/75 [-6.4  2.1 12.  20. ]; share sd>4mm 0.69; straddle 1.00; g2h_local at touch median [-25.6   1.7 -20. ] mm
+ A (delay) alone r1: touch in 1.00; t_touch 10/50/90 [27.  37.  56.1]; sd mm 10/25/50/75 [ 5.3  7.5 12.8 16.4]; share sd>4mm 0.93; straddle 1.00; g2h_local at touch median [-45.3  20.4 -20.9] mm
+     path r0 median eef (radial y, z) mm in pot frame at t=(0, 5, 10, 15, 20, 25, 30, 40, 50): (85,141) (77,154) (73,166) (82,163) (93,156) (105,145) (115,129) (138,99) (156,74)
+     path r1 median eef (radial y, z) mm in pot frame at t=(0, 5, 10, 15, 20, 25, 30, 40, 50): (88,143) (90,146) (88,158) (85,155) (90,142) (100,125) (117,106) (147,72) (162,46)
+   r0: never down within 90 steps 0.02; rise above home mm 50/95 [33.3 57.7]
+   r1: never down within 90 steps 0.00; rise above home mm 50/95 [18.1 64.4]
+
+```

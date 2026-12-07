@@ -1,0 +1,24 @@
+OUTPUT of code run 44 of at most 150:
+```
+(0, 19, np.float32(0.0), np.float32(0.115), [('joint_acc', 2.69351), ('joint_vel', 0.22514), ('handle_qpos', 0.00921), ('joint_pos', 0.00415)])
+(1, 61, np.float32(0.0), np.float32(0.015), [('joint_acc', 0.04435), ('joint_vel', 0.00291), ('handle_qpos', 0.00138), ('handle_to_eef_pos', 0.00013)])
+(2, 43, np.float32(0.0), np.float32(0.039), [('joint_acc', 3.73524), ('joint_vel', 0.04387), ('handle_qpos', 0.00167), ('gripper_qvel', 0.0004)])
+(3, 24, np.float32(0.0), np.float32(0.099), [('joint_acc', 0.32887), ('joint_vel', 0.01881), ('handle_qpos', 0.00687), ('handle_to_eef_pos', 0.00089)])
+(4, 51, np.float32(0.0), np.float32(0.025), [('joint_acc', 0.1881), ('joint_vel', 0.01148), ('handle_qpos', 0.00865), ('handle_pos', 0.00106)])
+(5, 18, np.float32(0.0), np.float32(0.112), [('joint_acc', 10.1598), ('joint_vel', 0.10571), ('gripper_qvel', 0.00425), ('hinge_qpos', 0.00085)])
+(6, 35, np.float32(0.0), np.float32(0.045), [('joint_acc', 0.33284), ('joint_vel', 0.02055), ('handle_qpos', 0.00533), ('gripper_qvel', 0.00298)])
+(7, 17, np.float32(0.0), np.float32(0.109), [('joint_acc', 1.36628), ('joint_vel', 0.08713), ('handle_qpos', 0.00143), ('hinge_qpos', 0.00095)])
+(8, 19, np.float32(0.0), np.float32(0.111), [('joint_acc', 3.40975), ('joint_vel', 0.20003), ('handle_qpos', 0.00411), ('gripper_qvel', 0.00392)])
+(9, 30, np.float32(0.0), np.float32(0.046), [('joint_acc', 0.99313), ('gripper_qvel', 0.07347), ('joint_vel', 0.02899), ('handle_qpos', 0.0132)])
+(10, 43, np.float32(0.0), np.float32(0.026), [('joint_acc', 5.39008), ('joint_vel', 0.02813), ('gripper_qvel', 0.0039), ('handle_qpos', 0.00101)])
+(11, 34, np.float32(0.0), np.float32(0.046), [('joint_acc', 0.3272), ('gripper_qvel', 0.03128), ('joint_vel', 0.02448), ('handle_qpos', 0.0071)])
+(12, 48, np.float32(0.0), np.float32(0.03), [('joint_acc', 2.72509), ('joint_vel', 0.05467), ('handle_qpos', 0.00293), ('joint_pos', 0.00063)])
+(13, 44, np.float32(0.0), np.float32(0.041), [('joint_acc', 1.45017), ('joint_vel', 0.022), ('handle_qpos', 0.01302), ('handle_pos', 0.00155)])
+(14, 48, np.float32(0.0), np.float32(0.04), [('joint_acc', 0.26241), ('joint_vel', 0.04079), ('handle_qpos', 0.01107), ('joint_pos', 0.00142)])
+(15, 44, np.float32(0.0), np.float32(0.032), [('joint_acc', 2.97732), ('joint_vel', 0.0061), ('handle_qpos', 0.00482), ('handle_pos', 0.00053)])
+(16, 37, np.float32(0.0), np.float32(0.043), [('joint_acc', 2.90472), ('gripper_qvel', 0.02076), ('joint_vel', 0.00806), ('hinge_qpos', 0.00011)])
+(17, 20, np.float32(0.0), np.float32(0.116), [('joint_acc', 0.89783), ('joint_vel', 0.25592), ('handle_qpos', 0.01398), ('joint_pos', 0.00722)])
+(18, 20, np.float32(0.0), np.float32(0.105), [('joint_acc', 0.67298), ('joint_vel', 0.04216), ('handle_qpos', 0.00593), ('hinge_qpos', 0.00079)])
+(19, 21, np.float32(0.0), np.float32(0.11), [('joint_acc', 0.88935), ('joint_vel', 0.2047), ('joint_pos', 0.00494), ('joint_pos_sin', 0.00489)])
+
+```

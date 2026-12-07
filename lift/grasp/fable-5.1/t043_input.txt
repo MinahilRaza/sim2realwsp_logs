@@ -1,0 +1,28 @@
+OUTPUT of code run 42 of at most 150:
+```
+cube quat w range -0.9994835 0.9999916 |x|,|y| max 0.0
+q7 at t85: mean 0.822 std 0.008; eef xangle mean 0.071 std 0.011 ; site xangle mean 1.636 std 0.012
+q7 range over all train steps 0.7317561 0.8565427  cols 16 norm mean/std 0.8119726409938958 0.02163022571903975
+slope dpsi/dq7: -0.3503038325406165 corr -0.25637792907487533
+0 relyaw(xaxis) 44.5  old 44.5
+8 relyaw(xaxis) 44.2  old 44.2
+15 relyaw(xaxis) 35.6  old 35.6
+16 relyaw(xaxis) -40.8  old -40.8
+18 relyaw(xaxis) -41.4  old -41.4
+3 relyaw(xaxis) -35.8  old -35.8
+10 relyaw(xaxis) 39.0  old 39.0
+6 relyaw(xaxis) -21.0  old -21.0
+t=30 delta=-40: mean|da| arm 0.792  da6 0.898  da7 1.229  sign-flip frac a7 1.00
+t=30 delta=-20: mean|da| arm 0.755  da6 0.898  da7 1.249  sign-flip frac a7 1.00
+t=30 delta=+20: mean|da| arm 0.642  da6 -1.102  da7 -0.214  sign-flip frac a7 0.00
+t=30 delta=+40: mean|da| arm 0.673  da6 -1.102  da7 -0.165  sign-flip frac a7 0.00
+t=60 delta=-40: mean|da| arm 0.851  da6 1.014  da7 1.466  sign-flip frac a7 1.00
+t=60 delta=-20: mean|da| arm 0.819  da6 1.014  da7 1.460  sign-flip frac a7 1.00
+t=60 delta=+20: mean|da| arm 0.714  da6 -0.986  da7 0.129  sign-flip frac a7 0.00
+t=60 delta=+40: mean|da| arm 0.772  da6 -0.986  da7 0.232  sign-flip frac a7 0.00
+t=80 delta=-40: mean|da| arm 0.912  da6 1.062  da7 1.140  sign-flip frac a7 0.87
+t=80 delta=-20: mean|da| arm 0.884  da6 1.062  da7 1.116  sign-flip frac a7 0.87
+t=80 delta=+20: mean|da| arm 0.786  da6 -0.938  da7 -0.150  sign-flip frac a7 0.13
+t=80 delta=+40: mean|da| arm 0.867  da6 -0.938  da7 0.048  sign-flip frac a7 0.10
+
+```

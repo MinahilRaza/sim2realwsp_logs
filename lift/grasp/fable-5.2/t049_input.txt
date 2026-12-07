@@ -1,0 +1,17 @@
+OUTPUT of code run 48 of at most 150:
+```
+normalisation of cube_quat x,y,z,w: mean [0.005 0.005 0.621 0.013] sd [0.092 0.089 0.327 0.7  ] clip 10.0
+normalisation of cube z, g2c z, eef z: mean [ 0.839 -0.022  0.861] sd [0.028 0.049 0.049]
+target ep1 t=120-160: cube z  50.4, tilt  4.2 deg, g2c z -16.3 | tilt x1.0: eq shift  -16.0 mm (drive at 0: -0.279) | tilt x0.5: eq shift  -15.9 mm (drive at 0: -0.278) | tilt x0.0: eq shift  -15.8 mm (drive at 0: -0.277)
+target ep1 t=440-499: cube z  44.3, tilt 15.5 deg, g2c z -20.3 | tilt x1.0: eq shift   +nan mm (drive at 0: -0.552) | tilt x0.5: eq shift   +nan mm (drive at 0: -0.537) | tilt x0.0: eq shift   +nan mm (drive at 0: -0.528)
+target ep2 t=120-160: cube z  46.4, tilt  1.1 deg, g2c z  -9.9 | tilt x1.0: eq shift   +3.7 mm (drive at 0: +0.151) | tilt x0.5: eq shift   +3.7 mm (drive at 0: +0.152) | tilt x0.0: eq shift   +3.8 mm (drive at 0: +0.154)
+target ep2 t=440-499: cube z  44.1, tilt 11.0 deg, g2c z -13.3 | tilt x1.0: eq shift  +19.1 mm (drive at 0: +0.635) | tilt x0.5: eq shift  +19.0 mm (drive at 0: +0.639) | tilt x0.0: eq shift  +18.8 mm (drive at 0: +0.640)
+target ep9 t=440-499: cube z  50.9, tilt  9.4 deg, g2c z  -7.5 | tilt x1.0: eq shift   -0.8 mm (drive at 0: +0.040) | tilt x0.5: eq shift   +0.3 mm (drive at 0: +0.065) | tilt x0.0: eq shift   +1.2 mm (drive at 0: +0.090)
+train  ep1 t=440-499: cube z  52.6, tilt  4.8 deg, g2c z -17.9 | tilt x1.0: eq shift  -11.7 mm (drive at 0: -0.311) | tilt x0.5: eq shift  -11.5 mm (drive at 0: -0.310) | tilt x0.0: eq shift  -11.4 mm (drive at 0: -0.308)
+  late ep1 with none           : equilibrium shift   +nan mm, drive at recorded height -0.552
+  late ep1 with tilt->early    : equilibrium shift   +nan mm, drive at recorded height -0.516
+  late ep1 with g2c->early     : equilibrium shift   +nan mm, drive at recorded height -0.517
+  late ep1 with opening->early : equilibrium shift   +nan mm, drive at recorded height -0.532
+  late ep1 with vel/acc->0     : equilibrium shift   -5.6 mm, drive at recorded height -0.156
+
+```

@@ -1,0 +1,7 @@
+OUTPUT of code run 29 of at most 150:
+```
+dy=0.0: median open-cmd step 113 ; approach arm action mean|da| 0.000, gripper sign flips in approach 0.000, in carry 0
+dy=0.06: median open-cmd step 112 ; approach arm action mean|da| 0.020, gripper sign flips in approach 0.000, in carry 0
+dy=0.12: median open-cmd step 111 ; approach arm action mean|da| 0.039, gripper sign flips in approach 0.001, in carry 1
+
+```

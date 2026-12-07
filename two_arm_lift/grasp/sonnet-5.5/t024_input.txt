@@ -1,0 +1,20 @@
+OUTPUT of code run 23 of at most 150:
+```
+recorded target actions vs train actions: 0.1186 0.0392 0.1132 0.0588
+k 1.0: steps (1, 8) r0arm 0.0964 a7 0.0385 r1arm 0.0809 a15 0.0179
+k 1.0: steps (1, 16) r0arm 0.1186 a7 0.0392 r1arm 0.1132 a15 0.0588
+k 1.0: steps (16, 30) r0arm 0.2618 a7 0.1457 r1arm 0.3289 a15 0.1581
+k 1.5: steps (1, 8) r0arm 0.0799 a7 0.0344 r1arm 0.0719 a15 0.0189
+k 1.5: steps (1, 16) r0arm 0.1313 a7 0.0396 r1arm 0.1226 a15 0.0649
+k 1.5: steps (16, 30) r0arm 0.2600 a7 0.1456 r1arm 0.3277 a15 0.1582
+k 1.8: steps (1, 8) r0arm 0.0795 a7 0.0327 r1arm 0.0723 a15 0.0192
+k 1.8: steps (1, 16) r0arm 0.1434 a7 0.0404 r1arm 0.1315 a15 0.0690
+k 1.8: steps (16, 30) r0arm 0.2594 a7 0.1456 r1arm 0.3271 a15 0.1580
+k 2.2: steps (1, 8) r0arm 0.0961 a7 0.0319 r1arm 0.0801 a15 0.0187
+k 2.2: steps (1, 16) r0arm 0.1668 a7 0.0413 r1arm 0.1460 a15 0.0736
+k 2.2: steps (16, 30) r0arm 0.2589 a7 0.1452 r1arm 0.3270 a15 0.1573
+k 2.6: steps (1, 8) r0arm 0.1231 a7 0.0324 r1arm 0.0936 a15 0.0183
+k 2.6: steps (1, 16) r0arm 0.1931 a7 0.0421 r1arm 0.1625 a15 0.0770
+k 2.6: steps (16, 30) r0arm 0.2588 a7 0.1449 r1arm 0.3275 a15 0.1566
+
+```

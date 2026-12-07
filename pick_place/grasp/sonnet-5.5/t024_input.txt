@@ -1,0 +1,10 @@
+OUTPUT of code run 23 of at most 150:
+```
+pre0 std median 1.63
+gap 0.03 m top h0 units [(203, 1.49), (68, 1.38), (227, -1.34), (212, 1.2), (102, -1.18), (60, -1.16), (156, -1.15), (24, -1.14)]
+gapvel 0.04 m/s top h0 units [(234, -1.22), (56, -1.19), (199, -1.0), (93, 0.97), (103, -0.85), (187, -0.84), (140, -0.8), (15, 0.79)]
+gap total push on lift direction (pre1 units, + = more lift) for +step: 2.24  top [(192, 8.78), (49, 7.07), (60, 6.27), (206, -6.07), (35, 5.82), (172, 5.79), (160, 5.49), (203, -4.6)]
+vel total push on lift direction (pre1 units, + = more lift) for +step: -51.27  top [(56, -6.1), (160, -4.98), (168, -4.95), (11, -4.82), (71, 4.11), (239, -3.64), (119, -3.54), (51, 3.46)]
+lift direction norm^2 for reference: change between pre and post along liftvec of pre1 188.79
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of code run 58 of at most 150:
+```
+def plant_mismatch(Wx, d):
+    o = d['obs'].reshape(-1,119); a_orig = act(W, o)[:, 0:7]; a_new = act(Wx, o)[:, 0:7]; v = o[:, 40:47]
+    dq_star = TR[0]*0.05*a_orig + TR[1]*v; v_star = TR[2]*0.05*a_orig + TR[3]*v
+    dq_new = TG[0]*0.05*a_new + TG[1]*v; v_new = TG[2]*0.05*a_new + TG[3]*v
+    return np.sqrt(((dq_new-dq_star)/T)**2).mean(), np.sqrt(((v_new-v_star)**2).mean())
+
+orig             train v-mis 0.0147 target v-mis 0.0202 | train qv8 tgt 0.744 trn 0.000 | target qv8 tgt 0.738 trn 0.000 | tgt mean|dA| r0arm 0.000 grip0 0.000 r1 0.000
+C s0.87 (gain)   train v-mis 0.0127 target v-mis 0.0182 | train qv8 tgt 0.660 trn 0.156 | target qv8 tgt 0.646 trn 0.143 | tgt mean|dA| r0arm 0.045 grip0 0.000 r1 0.000
+C s0.50 (gain)   train v-mis 0.0207 target v-mis 0.0236 | train qv8 tgt 0.682 trn 0.512 | target qv8 tgt 0.696 trn 0.509 | tgt mean|dA| r0arm 0.228 grip0 0.000 r1 0.000
+B vel-in x1.5    train v-mis 0.0159 target v-mis 0.0220 | train qv8 tgt 1.176 trn 0.435 | target qv8 tgt 0.997 trn 0.385 | tgt mean|dA| r0arm 0.082 grip0 0.060 r1 0.078
+A s.87 K2        train v-mis 0.0110 target v-mis 0.0132 | train qv8 tgt 0.550 trn 0.417 | target qv8 tgt 0.491 trn 0.401 | tgt mean|dA| r0arm 0.111 grip0 0.035 r1 0.045
+A s1 K2          train v-mis 0.0134 target v-mis 0.0159 | train qv8 tgt 0.640 trn 0.385 | target qv8 tgt 0.547 trn 0.355 | tgt mean|dA| r0arm 0.092 grip0 0.035 r1 0.045
+
+```

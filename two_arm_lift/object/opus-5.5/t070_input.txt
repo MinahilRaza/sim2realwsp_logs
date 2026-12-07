@@ -1,0 +1,17 @@
+OUTPUT of code run 69 of at most 150:
+```
+r0 h0 best |corr| with rel_out: [(77, np.float64(-0.746)), (252, np.float64(0.71)), (185, np.float64(0.708)), (74, np.float64(0.689))]
+r0 h0 best |corr| with rel_up: [(14, np.float64(-0.791)), (221, np.float64(-0.745)), (252, np.float64(-0.742)), (181, np.float64(-0.736))]
+r0 h1 best |corr| with rel_out: [(43, np.float64(-0.707)), (149, np.float64(0.683)), (39, np.float64(-0.665)), (114, np.float64(0.646))]
+r0 h1 best |corr| with rel_up: [(149, np.float64(-0.744)), (64, np.float64(0.733)), (39, np.float64(0.701)), (111, np.float64(-0.666))]
+r1 h0 best |corr| with rel_out: [(185, np.float64(0.785)), (23, np.float64(0.772)), (130, np.float64(0.769)), (125, np.float64(-0.759))]
+r1 h0 best |corr| with rel_up: [(14, np.float64(-0.815)), (174, np.float64(0.794)), (181, np.float64(-0.779)), (186, np.float64(0.743))]
+r1 h1 best |corr| with rel_out: [(43, np.float64(-0.736)), (21, np.float64(0.734)), (139, np.float64(0.725)), (179, np.float64(0.674))]
+r1 h1 best |corr| with rel_up: [(182, np.float64(-0.747)), (48, np.float64(0.746)), (2, np.float64(-0.732)), (190, np.float64(0.725))]
+h0 units with std<0.02: []  min std 0.397
+h1 units with std<0.02: []  min std 0.4786
+h0 lowest-std units [(7, np.float64(0.397), np.float64(0.69)), (72, np.float64(0.4303), np.float64(-0.118)), (198, np.float64(0.4562), np.float64(-0.16)), (20, np.float64(0.4569), np.float64(-0.557)), (230, np.float64(0.4597), np.float64(0.257)), (129, np.float64(0.4748), np.float64(-0.158))]
+h1 lowest-std units [(151, np.float64(0.4786), np.float64(0.711)), (76, np.float64(0.5286), np.float64(0.146)), (70, np.float64(0.5315), np.float64(-0.564)), (19, np.float64(0.5472), np.float64(-0.454)), (225, np.float64(0.5523), np.float64(-0.612)), (214, np.float64(0.5593), np.float64(0.47))]
+TRAIN r0 start rel_up (cm): wedge eps mean 7.89  others 8.08  start rel_out wedge/others -8.82 -7.02
+
+```

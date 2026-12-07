@@ -1,0 +1,18 @@
+OUTPUT of code run 5 of at most 150:
+```
+train cmd 1 n 19 dw/step median -0.00490  p10 -0.00821 p90 -0.00296
+   |a| in 0.9 1.01 n 17 median dw -0.00494
+train cmd -1 n 335 dw/step median 0.00458  p10 0.00154 p90 0.00714
+   |a| in 0 0.5 n 131 median dw 0.00458
+   |a| in 0.5 0.9 n 84 median dw 0.00442
+   |a| in 0.9 1.01 n 120 median dw 0.00473
+target cmd 1 n 155 dw/step median -0.00233  p10 -0.00246 p90 -0.00148
+   |a| in 0 0.5 n 18 median dw -0.00231
+   |a| in 0.5 0.9 n 21 median dw -0.00231
+   |a| in 0.9 1.01 n 116 median dw -0.00233
+target cmd -1 n 466 dw/step median 0.00238  p10 -0.00021 p90 0.00240
+   |a| in 0 0.5 n 98 median dw 0.00239
+   |a| in 0.5 0.9 n 63 median dw 0.00239
+   |a| in 0.9 1.01 n 305 median dw 0.00185
+
+```

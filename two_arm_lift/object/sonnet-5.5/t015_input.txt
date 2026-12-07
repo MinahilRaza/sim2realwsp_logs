@@ -1,0 +1,9 @@
+OUTPUT of code run 14 of at most 150:
+```
+target succ cmd z mm mean 17.2 |a| mean 0.537 sat frac 0.247
+train matched cmd z mm mean 13.6 |a| mean 0.533 sat frac 0.258
+train all succ cmd z mm mean 19.5 |a| mean 0.516 sat frac 0.253
+target succ r0 mean a [ 0.21 -0.18  0.55  0.67 -0.09  0.29  0.04] r1 [ 0.17 -0.34  0.47  0.12 -0.15  0.62 -0.52]
+train matched r0 mean a [ 0.11 -0.09  0.39  0.56 -0.07  0.27  0.05] r1 [ 0.13 -0.09  0.36  0.27 -0.1   0.52 -0.45]
+
+```

@@ -1,0 +1,8 @@
+HYPOTHESIS: the target cube is ~20% larger (half side 2.4-2.5 cm); the gripper's learned approach/grasp geometry (lateral offset tolerance and the finger opening it expects when holding) no longer matches, producing both top-collisions (ep 2) and another failure mode in eps 10 and 15 that I still need to characterise.
+
+The survey shows a mixed picture: target ep 2 fails via the predicted collision (offset + cube half-extent = 4.7 cm > 4 cm half-opening, gripper closed 0.9 cm above the cube top), but eps 6, 16, 18 have equally large "need" values and still succeeded (closing while 0.8 cm above the top, so they must have re-grasped), while eps 10 and 15 fail despite good alignment (offset ≤0.5 cm, eef 1.1-1.5 cm below the cube top at closing) — so there is a second failure mode. Training failures mostly have small offsets too, so the training policy already has some grasp-retention problem independent of collisions. I will now trace target episodes 10 and 15 (and training twins) through the grasp and lift phase — finger opening, cube height, eef height, gripper command — to see whether the cube slips out (opening grows), whether the policy reopens the gripper (a7 flips negative while holding), or whether it never lifts because the fingers stop at ~5 cm instead of the ~4.5 cm it learned. If a7 turns negative while the cube is held, the policy's own "holding" recognition is the culprit (it reads gripper_qpos and interprets the wider finger spacing as "not grasped").
+
+```python
+print('=== TARGET ep 10 ==='); trace(otg, atg, rtg, 10, list(range(76,130,3))+list(range(130,500,40)))
+print('=== TRAIN ep 10 ==='); trace(otr, atr, rtr, 10, list(range(76,130,3)))
+```

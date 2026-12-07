@@ -1,0 +1,47 @@
+OUTPUT of code run 91 of at most 150:
+```
+check C3 rebuild equals saved: 0.0
+=== 20 recorded TARGET episodes (model from first close command) ===
+orig                   n= 20 released 0.95 | release depth cm p10 -5.81 med -3.94 p90 0.86 | descent at release mm/step med 2.4 | steps to release med 6 p90 80
+      touch at half-gap 33 mm: steps med 4 | depth p10 -4.35 med -2.83 p90 1.75 | frac <1.75: 0.84 | frac >3.3 (palm first): 0.11 | no touch 0.05
+      touch at half-gap 27 mm: steps med 6 | depth p10 -2.80 med -0.79 p90 4.10 | frac <1.75: 0.74 | frac >3.3 (palm first): 0.16 | no touch 0.05
+      touch at half-gap 21 mm: steps med 22 | depth p10 0.90 med 4.93 p90 8.07 | frac <1.75: 0.16 | frac >3.3 (palm first): 0.63 | no touch 0.05
+C3 d0=.011             n= 20 released 0.70 | release depth cm p10 1.63 med 1.78 p90 1.96 | descent at release mm/step med 2.9 | steps to release med 24 p90 34
+      touch at half-gap 33 mm: steps med 4 | depth p10 3.01 med 3.34 p90 3.80 | frac <1.75: 0.00 | frac >3.3 (palm first): 0.57 | no touch 0.00
+      touch at half-gap 27 mm: steps med 6 | depth p10 3.83 med 4.31 p90 4.96 | frac <1.75: 0.00 | frac >3.3 (palm first): 1.00 | no touch 0.00
+      touch at half-gap 21 mm: steps med 8 | depth p10 4.52 med 5.24 p90 6.09 | frac <1.75: 0.00 | frac >3.3 (palm first): 1.00 | no touch 0.00
+d0=.008                n= 20 released 0.70 | release depth cm p10 1.36 med 1.46 p90 1.53 | descent at release mm/step med 2.9 | steps to release med 23 p90 33
+      touch at half-gap 33 mm: steps med 4 | depth p10 2.77 med 3.03 p90 3.33 | frac <1.75: 0.00 | frac >3.3 (palm first): 0.14 | no touch 0.00
+      touch at half-gap 27 mm: steps med 6 | depth p10 3.59 med 4.07 p90 4.52 | frac <1.75: 0.00 | frac >3.3 (palm first): 1.00 | no touch 0.00
+      touch at half-gap 21 mm: steps med 8 | depth p10 4.20 med 4.88 p90 6.29 | frac <1.75: 0.00 | frac >3.3 (palm first): 1.00 | no touch 0.00
+d0=.005                n= 20 released 0.70 | release depth cm p10 1.01 med 1.17 p90 1.31 | descent at release mm/step med 2.9 | steps to release med 22 p90 32
+      touch at half-gap 33 mm: steps med 4 | depth p10 2.41 med 2.60 p90 2.90 | frac <1.75: 0.00 | frac >3.3 (palm first): 0.00 | no touch 0.00
+      touch at half-gap 27 mm: steps med 6 | depth p10 3.26 med 3.60 p90 4.06 | frac <1.75: 0.00 | frac >3.3 (palm first): 0.86 | no touch 0.00
+      touch at half-gap 21 mm: steps med 8 | depth p10 3.72 med 4.56 p90 5.73 | frac <1.75: 0.00 | frac >3.3 (palm first): 1.00 | no touch 0.00
+d0=.002                n= 20 released 0.75 | release depth cm p10 0.76 med 0.90 p90 1.05 | descent at release mm/step med 2.9 | steps to release med 22 p90 32
+      touch at half-gap 33 mm: steps med 4 | depth p10 2.16 med 2.32 p90 2.81 | frac <1.75: 0.07 | frac >3.3 (palm first): 0.00 | no touch 0.00
+      touch at half-gap 27 mm: steps med 6 | depth p10 2.96 med 3.28 p90 3.97 | frac <1.75: 0.07 | frac >3.3 (palm first): 0.40 | no touch 0.00
+      touch at half-gap 21 mm: steps med 8 | depth p10 3.56 med 4.29 p90 5.63 | frac <1.75: 0.00 | frac >3.3 (palm first): 0.93 | no touch 0.07
+=== 100 TRAIN initial states with the carton shrunk to the target size ===
+orig                   n=100 released 0.97 | release depth cm p10 -6.10 med -2.97 p90 4.37 | descent at release mm/step med 2.5 | steps to release med 28 p90 76
+      touch at half-gap 33 mm: steps med 4 | depth p10 -4.86 med -1.87 p90 4.64 | frac <1.75: 0.81 | frac >3.3 (palm first): 0.12 | no touch 0.01
+      touch at half-gap 27 mm: steps med 6 | depth p10 -2.82 med 0.41 p90 5.39 | frac <1.75: 0.67 | frac >3.3 (palm first): 0.20 | no touch 0.05
+      touch at half-gap 21 mm: steps med 22 | depth p10 2.30 med 5.31 p90 7.92 | frac <1.75: 0.06 | frac >3.3 (palm first): 0.68 | no touch 0.12
+C3 d0=.011             n=100 released 0.61 | release depth cm p10 1.58 med 1.72 p90 1.91 | descent at release mm/step med 3.1 | steps to release med 33 p90 49
+      touch at half-gap 33 mm: steps med 4 | depth p10 2.99 med 3.32 p90 3.73 | frac <1.75: 0.00 | frac >3.3 (palm first): 0.54 | no touch 0.00
+      touch at half-gap 27 mm: steps med 6 | depth p10 3.78 med 4.39 p90 4.75 | frac <1.75: 0.00 | frac >3.3 (palm first): 0.93 | no touch 0.02
+      touch at half-gap 21 mm: steps med 8 | depth p10 3.85 med 5.15 p90 5.85 | frac <1.75: 0.00 | frac >3.3 (palm first): 0.93 | no touch 0.02
+d0=.008                n=100 released 0.64 | release depth cm p10 1.30 med 1.45 p90 1.64 | descent at release mm/step med 3.1 | steps to release med 32 p90 57
+      touch at half-gap 33 mm: steps med 4 | depth p10 2.67 med 3.09 p90 3.44 | frac <1.75: 0.05 | frac >3.3 (palm first): 0.19 | no touch 0.00
+      touch at half-gap 27 mm: steps med 6 | depth p10 3.64 med 4.20 p90 4.63 | frac <1.75: 0.03 | frac >3.3 (palm first): 0.89 | no touch 0.03
+      touch at half-gap 21 mm: steps med 8 | depth p10 4.10 med 4.85 p90 6.27 | frac <1.75: 0.02 | frac >3.3 (palm first): 0.91 | no touch 0.05
+d0=.005                n=100 released 0.65 | release depth cm p10 1.04 med 1.19 p90 1.41 | descent at release mm/step med 3.1 | steps to release med 31 p90 55
+      touch at half-gap 33 mm: steps med 4 | depth p10 2.36 med 2.75 p90 3.09 | frac <1.75: 0.05 | frac >3.3 (palm first): 0.02 | no touch 0.00
+      touch at half-gap 27 mm: steps med 6 | depth p10 3.04 med 3.81 p90 4.32 | frac <1.75: 0.05 | frac >3.3 (palm first): 0.83 | no touch 0.00
+      touch at half-gap 21 mm: steps med 8 | depth p10 3.50 med 4.79 p90 6.26 | frac <1.75: 0.02 | frac >3.3 (palm first): 0.86 | no touch 0.05
+d0=.002                n=100 released 0.67 | release depth cm p10 0.71 med 0.88 p90 1.11 | descent at release mm/step med 3.1 | steps to release med 30 p90 58
+      touch at half-gap 33 mm: steps med 4 | depth p10 2.16 med 2.52 p90 2.82 | frac <1.75: 0.04 | frac >3.3 (palm first): 0.03 | no touch 0.00
+      touch at half-gap 27 mm: steps med 6 | depth p10 2.89 med 3.58 p90 3.98 | frac <1.75: 0.04 | frac >3.3 (palm first): 0.69 | no touch 0.00
+      touch at half-gap 21 mm: steps med 8 | depth p10 3.20 med 4.48 p90 6.67 | frac <1.75: 0.01 | frac >3.3 (palm first): 0.82 | no touch 0.04
+
+```

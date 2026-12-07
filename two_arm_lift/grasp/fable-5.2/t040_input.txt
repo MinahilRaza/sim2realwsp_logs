@@ -1,0 +1,18 @@
+OUTPUT of code run 39 of at most 150:
+```
+hand z-axis vertical component (should be ~ -1 if fingers point down): -0.99  |finger axis . bar| mean 0.59
+finger-travel signal contribution to command (mm/step), mean +- std:
+  d_handx     -12.2 +- 12.2   mean|.|  14.8
+  d_handy     -20.9 +- 18.0   mean|.|  22.4
+  d_handz     +26.2 +-  8.7   mean|.|  26.2
+  d_bar       +17.1 +- 18.0   mean|.|  19.3
+  d_radial    -13.5 +- 15.0   mean|.|  16.8
+  d_z         -26.8 +-  9.0   mean|.|  26.8
+actual hand displacement during training closing (mm), mean +- std:
+  disp_bar          +10.6 +- 10.3   mean|.|  10.9
+  disp_radial        +2.0 +- 10.1   mean|.|   8.2
+  disp_fingeraxis    -8.4 +- 11.0   mean|.|  10.8
+  disp_handx         -4.9 +- 10.3   mean|.|   8.6
+corr(d_bar, bar_x) -0.3
+
+```

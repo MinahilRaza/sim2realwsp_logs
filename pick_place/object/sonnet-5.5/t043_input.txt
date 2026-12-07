@@ -1,0 +1,93 @@
+OUTPUT of code run 42 of at most 150:
+```
+['policy_forward', 'post', 'pre0', 'pre1', 'pred', 'predg', 'preout', 'q', 'q_all', 'r', 'rel', 'rel0', 'res', 'rng', 'row', 'rows', 'rx', 'ry', 'rz', 's', 's0', 's1', 's_cl_tr', 's_gate', 's_on_tg', 's_on_tr', 's_tg', 's_tr', 'save_edit', 'sd', 'seeds', 'sep1', 'sep2', 'sg', 'shift_carton', 'sl', 'sol', 'st', 'stats', 'steps', 'stg_', 'stop_step', 'str_', 'subst_dp', 'substitution', 'substitution_pre', 'sval', 'sweep_at_close', 't', 't0', 't1', 'tg', 'tilt', 'tilt_series', 'tipped', 'top_on', 'top_st', 'tp', 'tr', 'traj', 'traj2', 'ts', 'ts_', 'tt', 'ttg', 'ttr', 'u', 'v', 'var', 'w', 'which', 'window', 'x_', 'y', 'z0tg', 'z0tr', 'zax']
+===== build_P
+def build_P(Wbase, dz=-0.019):
+    Wn = {k: np.array(val, dtype=np.float64).copy() for k,val in Wbase.items()}
+    sdv = np.sqrt(NORM['obs_var']+NORM['epsilon'])
+    # mean gripper orientation at grasp-approach states (train)
+    Rm = Rr.from_quat(Wt_tr[:,O['eef_quat']]).as_matrix().mean(0)
+    drel = Rm.T @ np.array([0,0,dz])
+    dx = np.zeros(64); dx[O['milk_pos'].start+2] = dz; dx[O['milk_to_eef_pos']] = drel
+    Wn['b0'] = Wn['b0'] + Wn['W0'] @ (dx/sdv)
+    return Wn, drel
+
+===== build_gateA
+def build_gateA(Wbase, u=88, v=82, s0=-0.01, beta=400.0, a_rel=0.5, K=3.5):
+    Wn = {k: np.array(val, dtype=np.float64).copy() for k,val in Wbase.items()}
+    mean, sdv = NORM['obs_mean'], np.sqrt(NORM['obs_var']+NORM['epsilon'])
+    iez = O['eef_pos'].start+2; imz = O['milk_pos'].start+2
+    # fold unit u's average outgoing contribution into b1, and unit v's into b2
+    Wn['b1'] = Wn['b1'] + Wn['W1'][:,u]*m0[u]
+    Wn['b2'] = Wn['b2'] + Wn['W2'][:,v]*m1[v]
+    # layer-0 gate unit: pre = beta*(ez - 2 mz + 0.80 - s0)
+    Wn['W0'][u,:] = 0.0
+    Wn['W0'][u,iez] = beta*sdv[iez]
+    Wn['W0'][u,imz] = -2*beta*sdv[imz]
+    Wn['b0'][u] = beta*(mean[iez] - 2*mean[imz] + 0.80 - s0)
+    # remove u's outgoing weights, wire to v only
+    Wn['W1'][:,u] = 0.0
+    Wn['W1'][v,:] = 0.0
+    Wn['W1'][v,u] = a_rel
+    Wn['b1'][v] = a_rel
+    Wn['W2'][:,v] = 0.0
+    Wn['W2'][7,v] = -K/np.tanh(2*a_rel)
+    return Wn
+
+===== build_gate2
+def build_gate2(Wbase, cond, u1=88, u2=222, v=82, K=3.5, A=3.0, beta=400.0, s0=-0.01, beta_y=50.0, y0=0.0, fw0=0.06, beta_f=300.0):
+    Wn = {k: np.array(val, dtype=np.float64).copy() for k,val in Wbase.items()}
+    mean, sdv = NORM['obs_mean'], np.sqrt(NORM['obs_var']+NORM['epsilon'])
+    iez = O['eef_pos'].start+2; imz = O['milk_pos'].start+2; imy = O['milk_pos'].start+1
+    ig0 = O['gripper_qpos'].start; ig1 = ig0+1
+    for u in (u1,u2):
+        Wn['b1'] = Wn['b1'] + Wn['W1'][:,u]*m0[u]
+    Wn['b2'] = Wn['b2'] + Wn['W2'][:,v]*m1[v]
+    # unit u1: condition 1 (positive = 'gate on')
+    Wn['W0'][u1,:] = 0.0
+    if cond=='height':   # s - s0 = ez - 2mz + 0.80 - s0
+        Wn['W0'][u1,iez] = beta*sdv[iez]; Wn['W0'][u1,imz] = -2*beta*sdv[imz]
+        Wn['b0'][u1] = beta*(mean[iez] - 2*mean[imz] + 0.80 - s0)
+    elif cond=='open':   # finger width - fw0 = q0 - q1 - fw0
+        Wn['W0'][u1,ig0] = beta_f*sdv[ig0]; Wn['W0'][u1,ig1] = -beta_f*sdv[ig1]
+        Wn['b0'][u1] = beta_f*(mean[ig0] - mean[ig1] - fw0)
+    # unit u2: carton y (positive = carton beyond y0, i.e. not in start bin)
+    Wn['W0'][u2,:] = 0.0
+    Wn['W0'][u2,imy] = beta_y*sdv[imy]; Wn['b0'][u2] = beta_y*(mean[imy]-y0)
+    Wn['W1'][:,u1] = 0.0; Wn['W1'][:,u2] = 0.0
+    Wn['W1'][v,:] = 0.0; Wn['W1'][v,u1] = A; Wn['W1'][v,u2] = -A; Wn['b1'][v] = -A
+    Wn['W2'][:,v] = 0.0; Wn['W2'][7,v] = -K/2; Wn['b2'][7] += -K/2
+    return Wn
+
+===== flips_report
+def flips_report(Wt_out, label):
+    g_new = Wt_out
+    for name,ob,ph,sg,off,E in [('train',otr,tr['phases'],str_,0,100),('target',otg,tg['phases'],stg_,ntr,20)]:
+        go = gO[off:off+E*500].reshape(E,500); gn = g_new[off:off+E*500].reshape(E,500)
+        flip = (go>0)&(gn<=0); flip2=(go<=0)&(gn>0)
+        anyph = ph.any(-1)
+        grasp_or_later = np.zeros_like(flip)
+        for e in range(E):
+            fs = ph[e,:,1].argmax() if ph[e,:,1].any() else 500
+            grasp_or_later[e,fs:] = True
+        print(f'{label} {name}: close->open flips {flip.sum()} ({flip.mean()*100:.2f}% of steps); open->close {flip2.sum()}; flips while grasp/lift/carry phase {(flip & (ph[:,:,1]|ph[:,:,2]|ph[:,:,3])).sum()}; flips with s<-0.02: {(flip & (sg<-0.02)).sum()}; flips in steps<30: {flip[:,:30].sum()}')
+    return
+
+===== gate_terms
+def gate_terms(Wt, X):
+    _,_,h0_,_,h1_,o_ = policy_forward(Wt, X); return h0_[:,88], h1_[:,82], o_
+
+===== intended
+def intended(obs, W=W):
+    a = policy_act(W, obs)
+    q = obs[:,O['joint_pos']]
+    dp = fk_pos(q+0.05*np.clip(a[:,:7],-1,1)) - fk_pos(q)
+    return a, dp
+
+===== first_close
+def first_close(a):
+    idx = np.argmax(a[:,7]>0)
+    return idx if (a[:,7]>0).any() else -1
+
+
+```

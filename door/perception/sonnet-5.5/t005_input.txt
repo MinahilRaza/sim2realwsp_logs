@@ -1,0 +1,14 @@
+OUTPUT of code run 4 of at most 150:
+```
+train std over first 8 steps (within ep) of handle-door: [0.e+00 0.e+00 1.e-05]
+target std over first 8 steps (within ep) of handle-door: [0.00281 0.00274 0.00245]
+first handle motion step train [22 67 50 49 58 48 48 35 50 34 52 53 54 50 54 51 46 23 46 55]
+target [49 69 47 97 59 37 38 35 38 34 47 38 47 41 56 47 81 23 39 41]
+handle_to_eef at contact train mean/std [ 0.0112 -0.0298  0.0117] [0.0146 0.0288 0.0041]
+handle_to_eef at contact target mean/std [ 0.0165 -0.0352  0.0048] [0.0166 0.0219 0.0062]
+implied yaw range -0.092 0.146
+offset in door frame mean/std [ 0.0099 -0.0008 -0.0001] [0.0029 0.0037 0.0032]
+corr with yaw [np.float64(-0.02), np.float64(-0.06), np.float64(0.2)]
+corr of world offset with train door_pos (x,y) [np.float64(-0.03), np.float64(-0.06), np.float64(0.03), np.float64(-0.07)]
+
+```

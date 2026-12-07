@@ -1,0 +1,30 @@
+OUTPUT of code run 25 of at most 150:
+```
+offset r_y before contact vs cube_y (train):
+  cube_y in [-0.03, -0.02): train n=14 r_y mean -0.0046 (sd 0.0017) ratio r/cube_y +0.18 | target n=3 r_y mean -0.0039 | train collisions 0
+  cube_y in [-0.02, -0.01): train n=16 r_y mean -0.0004 (sd 0.0018) ratio r/cube_y +0.03 | target n=5 r_y mean +0.0000 | train collisions 0
+  cube_y in [-0.01, +0.00): train n=18 r_y mean +0.0009 (sd 0.0025) ratio r/cube_y -0.15 | target n=1 r_y mean +0.0025 | train collisions 0
+  cube_y in [+0.00, +0.01): train n=19 r_y mean +0.0032 (sd 0.0024) ratio r/cube_y +0.59 | target n=6 r_y mean +0.0050 | train collisions 0
+  cube_y in [+0.01, +0.02): train n=18 r_y mean +0.0083 (sd 0.0040) ratio r/cube_y +0.53 | target n=2 r_y mean +0.0114 | train collisions 4
+  cube_y in [+0.02, +0.03): train n=15 r_y mean +0.0144 (sd 0.0021) ratio r/cube_y +0.57 | target n=3 r_y mean +0.0152 | train collisions 6
+
+offset r_x before contact vs cube_x (train): slope 0.465 intercept -0.0028
+
+time course (train): mean eef_y and g2c_y per group; a0, a2
+  t= 0 | cube_y<-1.5cm: eef_y -0.0007 g2c_y -0.0211 a0 -0.65 a2 -0.90 | |cube_y|<0.5cm: eef_y +0.0100 g2c_y -0.0084 a0 -0.85 a2 -0.77 | cube_y>+1.5cm: eef_y -0.0042 g2c_y +0.0256 a0 -0.08 a2 +0.13 
+  t= 1 | cube_y<-1.5cm: eef_y -0.0024 g2c_y -0.0194 a0 -0.51 a2 -0.95 | |cube_y|<0.5cm: eef_y +0.0081 g2c_y -0.0065 a0 -0.77 a2 -0.83 | cube_y>+1.5cm: eef_y -0.0041 g2c_y +0.0255 a0 -0.15 a2 -0.08 
+  t= 2 | cube_y<-1.5cm: eef_y -0.0062 g2c_y -0.0156 a0 -0.51 a2 -0.69 | |cube_y|<0.5cm: eef_y +0.0040 g2c_y -0.0024 a0 -0.58 a2 -0.54 | cube_y>+1.5cm: eef_y -0.0040 g2c_y +0.0254 a0 -0.11 a2 +0.06 
+  t= 3 | cube_y<-1.5cm: eef_y -0.0105 g2c_y -0.0114 a0 -0.34 a2 -0.61 | |cube_y|<0.5cm: eef_y -0.0005 g2c_y +0.0021 a0 -0.35 a2 -0.51 | cube_y>+1.5cm: eef_y -0.0041 g2c_y +0.0255 a0 -0.00 a2 +0.03 
+  t= 5 | cube_y<-1.5cm: eef_y -0.0177 g2c_y -0.0042 a0 -0.13 a2 -0.45 | |cube_y|<0.5cm: eef_y -0.0073 g2c_y +0.0089 a0 -0.16 a2 -0.28 | cube_y>+1.5cm: eef_y -0.0037 g2c_y +0.0251 a0 -0.03 a2 -0.08 
+  t= 8 | cube_y<-1.5cm: eef_y -0.0235 g2c_y +0.0017 a0 -0.01 a2 -0.14 | |cube_y|<0.5cm: eef_y -0.0122 g2c_y +0.0138 a0 -0.02 a2 -0.02 | cube_y>+1.5cm: eef_y -0.0034 g2c_y +0.0248 a0 +0.12 a2 +0.06 
+  t=12 | cube_y<-1.5cm: eef_y -0.0239 g2c_y +0.0020 a0 +0.17 a2 -0.08 | |cube_y|<0.5cm: eef_y -0.0115 g2c_y +0.0131 a0 +0.14 a2 -0.01 | cube_y>+1.5cm: eef_y +0.0002 g2c_y +0.0212 a0 +0.17 a2 +0.02 
+  t=20 | cube_y<-1.5cm: eef_y -0.0220 g2c_y +0.0002 a0 +0.06 a2 -0.11 | |cube_y|<0.5cm: eef_y -0.0099 g2c_y +0.0115 a0 -0.06 a2 -0.11 | cube_y>+1.5cm: eef_y +0.0014 g2c_y +0.0200 a0 -0.09 a2 -0.12 
+  t=40 | cube_y<-1.5cm: eef_y -0.0216 g2c_y -0.0003 a0 +0.07 a2 -0.08 | |cube_y|<0.5cm: eef_y -0.0102 g2c_y +0.0118 a0 +0.09 a2 -0.04 | cube_y>+1.5cm: eef_y +0.0013 g2c_y +0.0201 a0 +0.08 a2 -0.05 
+  t=60 | cube_y<-1.5cm: eef_y -0.0192 g2c_y -0.0027 a0 -0.03 a2 -0.14 | |cube_y|<0.5cm: eef_y -0.0065 g2c_y +0.0081 a0 +0.08 a2 -0.04 | cube_y>+1.5cm: eef_y +0.0048 g2c_y +0.0166 a0 +0.07 a2 -0.04 
+  t=75 | cube_y<-1.5cm: eef_y -0.0189 g2c_y -0.0030 a0 +0.16 a2 +0.09 | |cube_y|<0.5cm: eef_y -0.0048 g2c_y +0.0064 a0 +0.04 a2 -0.04 | cube_y>+1.5cm: eef_y +0.0072 g2c_y +0.0142 a0 +0.06 a2 -0.01 
+group sizes: {'cube_y<-1.5cm': 22, '|cube_y|<0.5cm': 15, 'cube_y>+1.5cm': 28}  mean cube_y: {'cube_y<-1.5cm': -0.0219, '|cube_y|<0.5cm': 0.0016, 'cube_y>+1.5cm': 0.0214}
+  cube_y<-1.5cm    mid-reach: baseline c_y +0.011 | d c_y/d g2c_y  +45.0 per m | d c_y/d hand_y  -86.0 per m | implied tracking fraction of a cube displacement 0.58
+  |cube_y|<0.5cm   mid-reach: baseline c_y +0.012 | d c_y/d g2c_y  +45.5 per m | d c_y/d hand_y  -87.8 per m | implied tracking fraction of a cube displacement 0.59
+  cube_y>+1.5cm    mid-reach: baseline c_y +0.010 | d c_y/d g2c_y  +42.0 per m | d c_y/d hand_y  -79.2 per m | implied tracking fraction of a cube displacement 0.61
+
+```

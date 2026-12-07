@@ -1,0 +1,44 @@
+OUTPUT of code run 90 of at most 150:
+```
+def cf_obs(O, disp):
+    O2 = O.copy()
+    q2 = ik_displace(O[:, 14:21], disp)
+    O2[:, 14:21] = q2; O2[:, 21:28] = np.cos(q2); O2[:, 28:35] = np.sin(q2)
+    E2 = fk_full(q2)[0]
+    O2[:, 49:52] = E2; O2[:, 10:13] = O[:, 3:6] - E2; O2[:, 7:10] = O[:, 0:3] - E2
+    return O2
+
+-----
+def base_clearance(D, eps_list, shifts, R_CYL=0.025, y_lo=-0.025, y_hi=0.10):
+    # clearance (m) of hand points to the handle-base cylinder (axis: x=-0.125,z=0 in handle frame) after shifting the hand by -s along the lever
+    rec = []
+    for i in eps_list:
+        o = D['obs'][i]; ts = np.where((o[:, 13] > 0.02) | (np.linalg.norm(o[:, 10:13], axis=1) < 0.06))[0]
+        if len(ts) == 0: continue
+        H = hand_pts_handle_frame(D, i, ts)
+        row = {'q': o[ts, 13], 'h': o[ts, 6], 'ep': np.full(len(ts), i), 't': ts}
+        for part in ['palm', 'f1', 'f2']:
+            P = H[part]
+            for s in shifts:
+                rad = np.sqrt((P[..., 0] - s + 0.125) ** 2 + P[..., 2] ** 2) - R_CYL
+                iny = (P[..., 1] > y_lo) & (P[..., 1] < y_hi)
+                rad = np.where(iny, rad, np.inf)
+                row[(part, s)] = rad.min(axis=1)
+        rec.append(row)
+    out = {k: np.concatenate([r[k] for r in rec]) for k in rec[0]}
+    return out
+
+-----
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-82>", line 13, in <module>
+    W_V4 = build_affine(G_V4, L4, c4, np.zeros(64))
+  File "<cell-82>", line 6, in build_affine
+    Wn = Wd['W0'] / sig[None, :]
+                    ~~~^^^^^^^^^
+TypeError: string indices must be integers, not 'tuple'
+
+```

@@ -1,0 +1,10 @@
+OUTPUT of code run 70 of at most 150:
+```
+TR unit235 by segment: approach: mean -0.80 p90 -0.19 | closing: mean -0.88 p90 -0.89 | hold: mean +0.20 p90 +1.00 | release: mean +0.88 p90 +1.00 | after: mean +0.98 p90 +1.00
+TG unit235 by segment: approach: mean -0.84 p90 -0.54 | closing: mean -0.98 p90 -1.00 | hold: mean +0.01 p90 +1.00 | release: mean +0.99 p90 +1.00 | after: mean +0.97 p90 +1.00
+E1+R235 TR: open lead median 3 p10 1 p90 8 max 58 | new spurious holds-open 1/67 | close shift median 0 p10 -2 p90 10
+E1+R235 TG: open lead median 5 p10 2 p90 18 max 18 | new spurious holds-open 0/10 | close shift median 0 p10 -0 p90 0
+carton y at open cmd: orig median 0.105 p10 0.053 ; E1+R235 median 0.040 p10 0.001 min -0.040
+opens below y=-0.02: [(26, 342, 431, array([ 0.052, -0.038,  0.881], dtype=float32)), (46, 120, 130, array([ 0.151, -0.04 ,  0.953], dtype=float32))]
+
+```

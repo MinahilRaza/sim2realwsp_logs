@@ -1,0 +1,21 @@
+OUTPUT of code run 71 of at most 150:
+```
+vertical drive: saved edit | (E1+F2 weights) on obs with gy->gy+midpoint only (should equal saved) | same plus fingers symmetrised
+  train hold              : +0.055 | +0.059 | +0.064   a7 mean +0.53 -> +0.52 | mean |d arm a| vs saved 0.010 | finger asym mean -0.4 mm sd 0.7
+  target hold             : +0.103 | +0.107 | +0.107   a7 mean +0.51 -> +0.50 | mean |d arm a| vs saved 0.026 | finger asym mean +0.0 mm sd 2.9
+  ep6 stall               : +0.221 | +0.224 | +0.344   a7 mean +0.39 -> +0.41 | mean |d arm a| vs saved 0.122 | finger asym mean -10.1 mm sd 0.4
+  ep16 jam                : +0.261 | +0.261 | +0.457   a7 mean +0.50 -> +0.49 | mean |d arm a| vs saved 0.161 | finger asym mean -11.3 mm sd 0.6
+  ep18 jam                : -0.015 | -0.013 | +0.114   a7 mean +0.29 -> +0.29 | mean |d arm a| vs saved 0.111 | finger asym mean -9.3 mm sd 3.8
+  closing/lift t=85-104   : +0.123 | +0.124 | +0.129   a7 mean +0.51 -> +0.51 | mean |d arm a| vs saved 0.014 | finger asym mean -0.5 mm sd 1.6
+  frozen (8 eps)          : +0.092 | +0.094 | +0.095   a7 mean +0.06 -> +0.05 | mean |d arm a| vs saved 0.006 | finger asym mean -0.1 mm sd 0.0
+
+stall drive vs height shift (mm): [-30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30, 35, 40, 45]
+   saved           [0.095, 0.097, 0.107, 0.132, 0.169, 0.203, 0.222, 0.209, 0.18, 0.139, 0.077, -0.0, -0.093, -0.199, -0.294, -0.36]
+   + symmetrised   [0.205, 0.218, 0.241, 0.278, 0.318, 0.34, 0.341, 0.318, 0.287, 0.253, 0.206, 0.142, 0.049, -0.068, -0.181, -0.268]
+   settles at: saved 47.5 mm, with symmetrised fingers 55.8 mm
+   training holds with imposed finger midpoint -10 mm (cube still between fingers), saved edit: d drive -0.123, d a7 +0.020, mean |d arm a| 0.116
+   training holds with imposed finger midpoint -5 mm (cube still between fingers), saved edit: d drive -0.061, d a7 +0.012, mean |d arm a| 0.058
+   training holds with imposed finger midpoint +5 mm (cube still between fingers), saved edit: d drive +0.060, d a7 -0.015, mean |d arm a| 0.058
+   training holds with imposed finger midpoint +10 mm (cube still between fingers), saved edit: d drive +0.119, d a7 -0.033, mean |d arm a| 0.116
+
+```

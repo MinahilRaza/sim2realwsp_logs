@@ -1,0 +1,10 @@
+OUTPUT of code run 14 of at most 150:
+```
+train dt est 0.050532293
+target dt est 0.050333265
+train d0 (array([43.7419, 13.7849]), np.float64(0.06943179058582229))
+target d 1 (array([13.8652,  5.5133]), np.float64(0.25499015121603963))
+target d 2 (array([24.3042,  9.9846]), np.float64(0.11842347383633296))
+target d 3 (array([18.0638,  8.1749]), np.float64(0.4124728592915967))
+
+```

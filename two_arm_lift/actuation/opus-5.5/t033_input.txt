@@ -1,0 +1,12 @@
+OUTPUT of code run 32 of at most 150:
+```
+train grip a[7]: flips 0.0065; |orig| at flips: median 0.038 p90 0.092; share of all steps with |orig|<0.3: 0.085
+train grip a[15]: flips 0.0137; |orig| at flips: median 0.023 p90 0.065; share of all steps with |orig|<0.3: 0.212
+train first-close step shift A-orig robot0: share 0: 0.72, |shift|<=2: 0.88; robot1: share 0: 0.70, |shift|<=2: 0.88
+   gripper command distribution orig: share |a|>0.9: 0.180
+target grip a[7]: flips 0.0107; |orig| at flips: median 0.036 p90 0.084; share of all steps with |orig|<0.3: 0.189
+target grip a[15]: flips 0.0184; |orig| at flips: median 0.026 p90 0.084; share of all steps with |orig|<0.3: 0.340
+target first-close step shift A-orig robot0: share 0: 0.75, |shift|<=2: 1.00; robot1: share 0: 0.60, |shift|<=2: 0.90
+   gripper command distribution orig: share |a|>0.9: 0.195
+
+```

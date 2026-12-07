@@ -1,0 +1,43 @@
+OUTPUT of code run 15 of at most 150:
+```
+train 0 raw j1 1.97 j3 -0.96 (p10 1.57 -1.49) a7 -0.57 z eef-cube 0.180 xy 0.108
+train 5 raw j1 1.94 j3 -0.42 (p10 1.79 -0.79) a7 -1.41 z eef-cube 0.173 xy 0.118
+train 10 raw j1 2.50 j3 0.22 (p10 2.12 -0.10) a7 -0.91 z eef-cube 0.156 xy 0.127
+train 20 raw j1 2.48 j3 1.04 (p10 2.21 0.90) a7 -0.56 z eef-cube 0.139 xy 0.113
+train 30 raw j1 2.47 j3 1.20 (p10 2.17 0.97) a7 -0.58 z eef-cube 0.125 xy 0.090
+train 40 raw j1 2.41 j3 1.35 (p10 2.15 0.98) a7 -0.67 z eef-cube 0.108 xy 0.069
+train 50 raw j1 2.36 j3 1.44 (p10 2.13 0.97) a7 -0.77 z eef-cube 0.090 xy 0.052
+train 60 raw j1 2.23 j3 1.47 (p10 1.96 0.95) a7 -0.77 z eef-cube 0.069 xy 0.035
+train 70 raw j1 1.96 j3 1.40 (p10 1.65 0.92) a7 -0.62 z eef-cube 0.047 xy 0.022
+train 76 raw j1 1.71 j3 1.31 (p10 1.41 0.86) a7 -0.50 z eef-cube 0.033 xy 0.016
+train 80 raw j1 1.54 j3 1.27 (p10 1.25 0.77) a7 -0.35 z eef-cube 0.025 xy 0.014
+train 84 raw j1 1.27 j3 1.12 (p10 0.90 0.41) a7 -0.13 z eef-cube 0.016 xy 0.012
+train 88 raw j1 0.94 j3 0.89 (p10 0.08 0.10) a7 0.23 z eef-cube 0.007 xy 0.012
+train 92 raw j1 0.37 j3 0.45 (p10 -0.99 -0.21) a7 0.70 z eef-cube 0.002 xy 0.011
+train 96 raw j1 -0.71 j3 0.05 (p10 -1.27 -0.50) a7 0.87 z eef-cube -0.000 xy 0.011
+train 100 raw j1 -0.91 j3 -0.38 (p10 -1.25 -0.75) a7 0.79 z eef-cube -0.001 xy 0.009
+train 105 raw j1 -0.77 j3 -0.73 (p10 -1.17 -0.92) a7 0.66 z eef-cube -0.000 xy 0.009
+target 0 raw j1 1.93 j3 -0.94 (p10 1.72 -1.52) a7 -0.52 z eef-cube 0.181 xy 0.102
+target 5 raw j1 1.85 j3 -0.42 (p10 1.65 -0.80) a7 -1.27 z eef-cube 0.181 xy 0.111
+target 10 raw j1 2.34 j3 0.21 (p10 1.86 -0.21) a7 -1.15 z eef-cube 0.159 xy 0.131
+target 20 raw j1 1.98 j3 1.04 (p10 1.64 0.81) a7 -0.55 z eef-cube 0.133 xy 0.123
+target 30 raw j1 2.10 j3 1.19 (p10 1.70 0.82) a7 -0.49 z eef-cube 0.118 xy 0.098
+target 40 raw j1 2.63 j3 1.35 (p10 2.14 1.06) a7 -0.65 z eef-cube 0.098 xy 0.076
+target 50 raw j1 1.73 j3 1.26 (p10 1.46 0.92) a7 -0.46 z eef-cube 0.076 xy 0.059
+target 60 raw j1 1.64 j3 1.50 (p10 1.21 0.99) a7 -0.79 z eef-cube 0.051 xy 0.043
+target 70 raw j1 1.46 j3 0.85 (p10 0.86 0.55) a7 -0.87 z eef-cube 0.027 xy 0.027
+target 76 raw j1 1.13 j3 1.30 (p10 0.39 0.76) a7 0.11 z eef-cube 0.014 xy 0.026
+target 80 raw j1 1.17 j3 0.83 (p10 0.60 0.10) a7 0.07 z eef-cube 0.010 xy 0.020
+target 84 raw j1 -0.04 j3 0.71 (p10 -0.52 0.10) a7 0.19 z eef-cube 0.004 xy 0.017
+target 88 raw j1 -0.37 j3 0.73 (p10 -0.93 -0.37) a7 0.66 z eef-cube 0.003 xy 0.015
+target 92 raw j1 -0.61 j3 0.09 (p10 -1.25 -0.45) a7 0.83 z eef-cube 0.006 xy 0.010
+target 96 raw j1 -0.78 j3 -0.26 (p10 -1.24 -0.63) a7 0.41 z eef-cube 0.009 xy 0.011
+target 100 raw j1 -0.76 j3 -0.50 (p10 -1.06 -0.87) a7 0.59 z eef-cube 0.011 xy 0.013
+target 105 raw j1 -0.79 j3 -0.59 (p10 -1.29 -0.93) a7 0.18 z eef-cube 0.011 xy 0.015
+pre cart cmd (mm/step at 8.7e-3 rad/step) smoothed [ 1.2867  0.0109 -2.4576] still [ 3.1573  1.3401 -1.2231] a7 still pcts [-1.1925 -0.9044 -0.4392]
+grasp cart cmd (mm/step at 8.7e-3 rad/step) smoothed [ 2.0858 -0.7652  1.0745] still [ 4.2043 -2.1551  3.3605] a7 still pcts [-0.4775 -0.2652  0.0509]
+lift cart cmd (mm/step at 8.7e-3 rad/step) smoothed [-0.0114 -1.0201  2.0822] still [-0.8892 -1.761   1.4122] a7 still pcts [-0.1876  0.1949  0.8525]
+hold cart cmd (mm/step at 8.7e-3 rad/step) smoothed [-0.3399 -0.4058 -0.4243] still [-0.5181 -0.4001 -0.5566] a7 still pcts [-0.3074  0.6016  0.9477]
+equilibrium: residual |a| median 0.11641326658890395 max 0.49008521874382793  z cube at eq pcts 0/10/50/90/100 [0.8479 0.8498 0.861  0.8682 0.8814] recorded z [0.8494 0.8616 0.8728]  dq moved 0.010849916452905168 a7 at eq [0.5316 0.5736 0.9033]
+
+```

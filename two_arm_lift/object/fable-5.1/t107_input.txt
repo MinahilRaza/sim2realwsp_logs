@@ -1,0 +1,17 @@
+OUTPUT of code run 106 of at most 150:
+```
+saved == W4: True
+h envs; target failures press harder (8.2N vs 4.8N normal)
+  because contact happens earlier in the descent profile. Exact wedging mechanism not resolvable from data; float removes the normal force either way.
+- Grasps in training land on any loop member (bar 55%, corner, side post 24%); wrist yawed ~45deg to handle; so sliding onto any member suffices.
+- Flaw in cand2: gate ON at t=0 in 5/20 target arms (home pose 3.1-6.5cm above higher handle, arm still) -> flips policy's j1=+1 to -1 for 1-3 steps. Never in train (5.7-10cm).
+- Long static stalls: policy gripper output drifts, fingers half-close (qpos 0.015-0.029 after ~80 static steps); seed 9 arm0 closes fully at t=321.
+## Candidate 3/4 'float + gripper-open' -- CURRENT BEST (/work/best_4, saved run 105)
+cand2 + units Q0=177 (arm0, cols 65/66), Q1=101 (arm1, cols 115/116): +1 when mean finger opening (q_f1-q_f2)/2 > 0.025 (Kq=1000, 2mm width). Gates read 6 units, b1=-5G.
+Params exactly as cand2: K=400 band(-0.038,-0.010), Kv=200 vthr=0.012 (0.6mm/step), Kp=300 lift 0.92, G=4, d0=(j1 -4.5, j5 +1.2), d1=(j1 -2.5, j5 +0.8).
+Checks: all 21 target stall onsets covered (gate 0.49-1.0, same as cand2); t=0 bursts gone (Q=-1 at t=0 all eps); early t<10 on-steps = genuine onsets only.
+Train: grasped/hold on-frac 0.0000/0.0008; pre-grasp on-frac in grasping arms 6.1%/7.2% (median 8 steps, at natural contact pause); hold mean|da| 0.033 bias<=0.03; approach mean|da| 0.041.
+best_3 = same with single-finger Q (col 65/115) -- superseded.
+
+
+```

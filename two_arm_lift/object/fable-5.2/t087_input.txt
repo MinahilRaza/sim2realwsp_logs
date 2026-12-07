@@ -1,0 +1,99 @@
+OUTPUT of code run 86 of at most 150:
+```
+===== build_B (1224 chars) =====
+def build_B(W, scale=1.0, db=DB):
+    """Component B: size-proportional vertical re-reading. x' = x + s(x) * S with s = ((h0z+h1z)/2 - pot_z - 0.06)/0.014.
+    Implemented as W0' = W0 + (W0 S_n) a^T, b0' = b0 + (W0 S_n) s0. Only W0 columns 2, 9, 12 and b0 change."""
+    S = np.zeros(119)
+    S[2] = -db; S[9] = -2 * db; S[12] = -2 * db                     # pot centre z, handle z (training-pot values for the same handle clearance)
+    for r in (0, 1):
+        S[F[f'robot{r}_eef_pos']][2] = 0                            # (placeholder, set below with explicit index)
+    S[56] = -2 * db; S[106] = -2 * db                               # gripper heights
+    for r in (0, 1):
+        jp = F[f'robot{r}_joint_pos']; jc = F[f'robot{r}_joint_pos_cos']; js = F[f'robot{r}_joint_pos_sin']
+        S[jp] = DQ_REF[r]; S[jc] = -np.sin(QREF[r]) * DQ_REF[r]; S[js] = np.cos(QREF[r]) * DQ_REF[r]
+    S = S * scale
+    Sn = S / sd
+    a = np.zeros(119); a[9] = 0.5 * sd[9] / db; a[12] = 0.5 * sd[12] / db; a[2] = -sd[2] / db
+    s0 = (0.5 * mu[9] + 0.5 * mu[12] - mu[2] - 0.06) / db
+    v = W['W0'] @ Sn
+    Wn = {k: x.copy() for k, x in W.items()}
+    Wn['W0'] = W['W0'] + np.outer(v, a); Wn['b0'] = W['b0'] + v * s0
+    return Wn, S
+
+===== build_B_var (654 chars) =====
+def build_B_var(W, dq):
+    S = np.zeros(119); S[2] = -DB; S[9] = -2 * DB; S[12] = -2 * DB; S[56] = -2 * DB; S[106] = -2 * DB
+    for r in (0, 1):
+        jp = F[f'robot{r}_joint_pos']; jc = F[f'robot{r}_joint_pos_cos']; js_ = F[f'robot{r}_joint_pos_sin']
+        S[jp] = dq[r]; S[jc] = -np.sin(QREF[r]) * dq[r]; S[js_] = np.cos(QREF[r]) * dq[r]
+    Sn = S / sd; a = np.zeros(119); a[9] = 0.5 * sd[9] / DB; a[12] = 0.5 * sd[12] / DB; a[2] = -sd[2] / DB
+    s0 = (0.5 * mu[9] + 0.5 * mu[12] - mu[2] - 0.06) / DB; v = W['W0'] @ Sn
+    Wn = {k: x.copy() for k, x in W.items()}; Wn['W0'] = W['W0'] + np.outer(v, a); Wn['b0'] = W['b0'] + v * s0
+    return Wn
+
+===== virt_stretch (1319 chars) =====
+def virt_stretch(obs, lam, z_ref, db=DB, radial=True):
+    """exact virtual observation with vertical stretch of the gripper height above its handle:
+    rel' = z_ref + lam*(rel - z_ref), handles lowered by 2db, radial shift of db toward the pot centre (optional)"""
+    o = obs.copy()
+    h0 = obs[..., F['handle0_xpos']]; h1 = obs[..., F['handle1_xpos']]; c = obs[..., F['pot_pos']]
+    u = (h0 - h1) / np.linalg.norm(h0 - h1, axis=-1, keepdims=True); ez = np.array([0, 0, 1.0])
+    axis = ((h0 + h1) / 2 - c); axis = axis / np.linalg.norm(axis, axis=-1, keepdims=True)
+    rad = db if radial else 0.0
+    o[..., F['pot_pos']] = c + db * axis - 2 * db * ez
+    hv = {0: h0 - rad * u - 2 * db * ez, 1: h1 + rad * u - 2 * db * ez}
+    for r in (0, 1):
+        o[..., F[f'handle{r}_xpos']] = hv[r]
+        g = obs[..., F[f'gripper{r}_to_handle{r}']].copy()
+        rel = -g[..., 2]; g[..., 2] = -(z_ref + lam * (rel - z_ref))
+        e_new = hv[r] - g
+        D = e_new - obs[..., F[f'robot{r}_eef_pos']]
+        qn = ik_shift(obs[..., F[f'robot{r}_joint_pos']], r, D)
+        o[..., F[f'robot{r}_joint_pos']] = qn; o[..., F[f'robot{r}_joint_pos_cos']] = np.cos(qn); o[..., F[f'robot{r}_joint_pos_sin']] = np.sin(qn)
+        o[..., F[f'robot{r}_eef_pos']] = e_new; o[..., F[f'gripper{r}_to_handle{r}']] = g
+    return o
+
+===== stretch_params (99 chars) =====
+def stretch_params(z_ref):
+    lam = (Z_HOME_REL_TR - z_ref) / (Z_HOME_REL_TG - z_ref); return lam
+
+===== virt_fn (54 chars) =====
+virt_fn = lambda o: policy_act(W_orig, virt_exact(o))
+
+===== free_rollout_freeze (1806 chars) =====
+def free_rollout_freeze(act_fn, obs0, n_steps, b, freeze=True):
+    """free_rollout, but each arm is frozen at the posture where its lower fingertip first reaches bar-top height (stand-in for grasp or stall)"""
+    pot19 = obs0[:, :19].copy(); st = {}; gs = {}; N = len(obs0)
+    frozen = {0: np.zeros(N, bool), 1: np.zeros(N, bool)}
+    for r in (0, 1):
+        g = obs0[:, 65 + 50*r].astype(float).copy(); gv = obs0[:, 67 + 50*r].astype(float).copy()
+        gs[r] = (np.zeros(N), g, gv)
+        st[r] = (obs0[:, F[f'robot{r}_joint_pos']].astype(float).copy(), obs0[:, F[f'robot{r}_joint_vel']].astype(float).copy(), obs0[:, F[f'robot{r}_joint_acc']].astype(float).copy(),
+                 np.stack([g, -g, gv, -gv], 1), obs0[:, F[f'robot{r}_eef_quat']].astype(float).copy())
+    O, A = [], []
+    for t in range(n_steps + 1):
+        o = build_obs(pot19, st); a = np.clip(act_fn(o), -1, 1); O.append(o); A.append(a)
+        for r in (0, 1):
+            if freeze:
+                loc, _ = tips_local(o, r, tip=TIP); frozen[r] |= (loc[..., 2].min(-1) <= b + 0.0005)
+            q, v, ac, g4, qe = st[r]; d = 0.05 * a[:, 8*r:8*r+7]; c = RESP[r]
+            s, g, gv = gs[r]; s = np.clip(s + GRIP['speed'] * np.sign(a[:, 8*r+7]), -1, 1); tgt = 0.02 * (1 - s)
+            cp, cv = GRIP['coefs'][r][0], GRIP['coefs'][r][1]
+            g2 = np.clip(cp[0] * g + cp[1] * gv + cp[2] * tgt + cp[3], 0.0, 0.0405); gv2 = cv[0] * g + cv[1] * gv + cv[2] * tgt + cv[3]
+            gs[r] = (s, g2, gv2)
+            fz = frozen[r][:, None]
+            qn = np.where(fz, q, q + c[:, 0] * d + c[:, 1] * v); vn = np.where(fz, 0.0, c[:, 2] * v + c[:, 3] * d); an = np.where(fz, 0.0, c[:, 4] * v + c[:, 5] * d)
+            st[r] = (qn, vn, an, np.stack([g2, -g2, gv2, -gv2], 1), qe)
+    return np.stack(O, 1), np.stack(A, 1)
+
+===== virtual_const (434 chars) =====
+def virtual_const(X, dq0, dq1, sc=1.0):
+    o = X.copy().astype(float); o[:, 2] -= 0.014 * sc; o[:, 9] -= 0.028 * sc; o[:, 12] -= 0.028 * sc; o[:, 56] -= 0.028 * sc; o[:, 106] -= 0.028 * sc
+    for r, dq in ((0, dq0), (1, dq1)):
+        q = o[:, F[f'robot{r}_joint_pos']] + sc * dq
+        o[:, F[f'robot{r}_joint_pos']] = q; o[:, F[f'robot{r}_joint_pos_cos']] = np.cos(q); o[:, F[f'robot{r}_joint_pos_sin']] = np.sin(q)
+    return o
+
+
+```

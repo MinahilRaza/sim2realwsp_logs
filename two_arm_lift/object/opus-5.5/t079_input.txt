@@ -1,0 +1,16 @@
+OUTPUT of code run 78 of at most 150:
+```
+robot0 nominal(hold) q [ 0.155  0.291  0.015 -2.418  0.231  3.135  1.3  ]  dq246 (rad) [0.     0.0747 0.     0.0086 0.     0.0672 0.    ]
+    hold             shift (mm) median [  2.9  -0.4 -28.2]  p5 [  1.   -2.2 -31.4] p95 [  3.8   0.8 -26.6]  rot deg median 0.80 max 1.16
+    approach t15-35  shift (mm) median [ -1.6  -5.3 -23.5]  p5 [ -2.4  -7.2 -25.3] p95 [ -0.3  -3.4 -21.9]  rot deg median 0.53 max 1.03
+    start t0         shift (mm) median [  0.   -1.  -23.9]  p5 [ -0.5  -1.9 -24.6] p95 [  0.6  -0.3 -23.4]  rot deg median 0.10 max 0.49
+    TARGET all t<120 shift (mm) median [ -0.2  -4.1 -24. ]  p5 [ -1.8  -5.8 -27.1] p95 [  1.    0.1 -21.5]  rot deg median 0.34 max 1.00
+    TARGET hold      shift (mm) median [  3.4  -0.2 -27.1]  p5 [  2.3  -1.8 -30.3] p95 [  4.2   0.5 -26.2]  rot deg median 0.92 max 1.16
+robot1 nominal(hold) q [-0.01  -0.228  0.213 -2.988 -0.024  2.721  0.634]  dq246 (rad) [ 0.      0.1239  0.     -0.0001  0.      0.1222  0.    ]
+    hold             shift (mm) median [  5.9   0.9 -27.3]  p5 [  3.8  -1.6 -52.4] p95 [  8.5   3.8 -24.7]  rot deg median 1.66 max 2.76
+    approach t15-35  shift (mm) median [  2.9  14.4 -43.5]  p5 [  1.6  10.8 -47.1] p95 [  4.   17.8 -39.8]  rot deg median 0.92 max 1.84
+    start t0         shift (mm) median [ -0.    8.2 -42.6]  p5 [ -1.2   6.5 -43.8] p95 [  1.2   9.8 -41.1]  rot deg median 0.18 max 0.57
+    TARGET all t<120 shift (mm) median [  2.3  11.6 -42.3]  p5 [ -0.1   3.3 -48.1] p95 [  4.3  15.1 -33.9]  rot deg median 0.67 max 2.17
+    TARGET hold      shift (mm) median [  5.6   0.7 -27.5]  p5 [  2.5  -3.2 -33.6] p95 [  7.8   3.  -24.7]  rot deg median 1.48 max 2.17
+
+```

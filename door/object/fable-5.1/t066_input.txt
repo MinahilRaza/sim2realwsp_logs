@@ -1,0 +1,14 @@
+OUTPUT of code run 65 of at most 150:
+```
+edited: ['W2', 'b2']
+r states (0.1-0.2) -> p(a7<0) only 0.66. Rejected.
+- H4 (CURRENT BEST, run 64): W2[7,79]+=0.8, W2[7,65]+=0.3, b2[7]-=1.1. a7 unchanged far (>10cm) and when door open;
+  near handle door closed: target p(a7<0) 0.87-0.93 (was 0.45-0.50), train 0.95-0.98. Arm outputs untouched.
+  Predicted: fingers reopen in ~10-15 steps, lever stays caged, push restored to ~1.0 (original arm pathway with open fingers).
+  Copy in /work/best_1.
+
+## Open questions / next
+- Complementary edit for forward drift (eef pushed toward robot)? Policy reacts to dy perturbation -0.01 with eef motion toward door & up (weak).
+
+
+```

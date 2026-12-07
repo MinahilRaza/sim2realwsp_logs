@@ -1,0 +1,10 @@
+OUTPUT of code run 38 of at most 150:
+```
+n states gate>0.5 in approach-set: 72 of 4700  episodes: [ 0 22 38 86]
+ep 0: steps 95-95 (n=1) first_close=82 succ=True | at 95: sep 0.075 d 0.010 eefz 0.812 cz 0.820 ga +0.54
+ep 22: steps 101-102 (n=2) first_close=84 succ=False | at 101: sep 0.077 d 0.013 eefz 0.816 cz 0.820 ga +1.00
+ep 38: steps 100-101 (n=2) first_close=87 succ=False | at 100: sep 0.077 d 0.005 eefz 0.817 cz 0.820 ga +1.00
+ep 86: steps 283-499 (n=67) first_close=81 succ=False | at 283: sep 0.076 d 0.083 eefz 0.898 cz 0.821 ga -0.43
+target n 6 episodes [ 5 16] [(np.int64(5), np.int64(113), np.int64(116)), (np.int64(16), np.int64(153), np.int64(259))]
+
+```

@@ -1,0 +1,15 @@
+OUTPUT of code run 24 of at most 150:
+```
+ep 2: handle 1.0907 -> 1.0940, hinge 0.0435 -> 0.0443; std of handle over segment 0.00101; command std a0 0.083 a1 0.145 a4 0.046 a5 0.108 a6 0.022 a7 0.284
+ep 4: handle 1.0895 -> 1.0926, hinge 0.0433 -> 0.0441; std of handle over segment 0.00095; command std a0 0.067 a1 0.135 a4 0.039 a5 0.085 a6 0.018 a7 0.248
+ep 5: handle 1.0289 -> 1.0288, hinge 0.0349 -> 0.0351; std of handle over segment 0.00004; command std a0 0.070 a1 0.125 a4 0.039 a5 0.087 a6 0.017 a7 0.264
+ep 12: handle 1.0941 -> 1.0978, hinge 0.0441 -> 0.0450; std of handle over segment 0.00112; command std a0 0.080 a1 0.145 a4 0.048 a5 0.103 a6 0.021 a7 0.301
+ep 13: handle 1.1301 -> 1.1344, hinge 0.0514 -> 0.0528; std of handle over segment 0.00133; command std a0 0.122 a1 0.166 a4 0.054 a5 0.128 a6 0.048 a7 0.396
+ep 14: handle 1.0358 -> 1.0363, hinge 0.0357 -> 0.0359; std of handle over segment 0.00011; command std a0 0.055 a1 0.115 a4 0.027 a5 0.064 a6 0.015 a7 0.174
+ep 15: handle 1.1563 -> 1.1608, hinge 0.0589 -> 0.0611; std of handle over segment 0.00140; command std a0 0.095 a1 0.164 a4 0.046 a5 0.125 a6 0.037 a7 0.325
+window  4 steps: d(handle) per unit command over the window for a0,a1,a4,a5,a6: [-0.001  0.    -0.001  0.     0.   ] (R2 0.77); d(hinge): [ 0. -0. -0. -0. -0.] (R2 0.26); command std [0.06  0.111 0.028 0.061 0.019], d(handle) std 0.00008
+window  8 steps: d(handle) per unit command over the window for a0,a1,a4,a5,a6: [-0.001  0.001 -0.     0.    -0.002] (R2 0.13); d(hinge): [ 0. -0. -0. -0.  0.] (R2 0.06); command std [0.04  0.09  0.014 0.019 0.014], d(handle) std 0.00007
+window 16 steps: d(handle) per unit command over the window for a0,a1,a4,a5,a6: [-0.001  0.001 -0.001  0.    -0.004] (R2 0.08); d(hinge): [ 0.001 -0.    -0.    -0.     0.001] (R2 0.05); command std [0.038 0.084 0.013 0.017 0.013], d(handle) std 0.00014
+late turn (handle 0.85-1.08), all target eps: handle rate per step vs mean commands a0..a6: [ 0.003  0.003  0.002  0.004  0.015 -0.     0.006] R2 0.88 n=385 mean rate 0.0052
+
+```

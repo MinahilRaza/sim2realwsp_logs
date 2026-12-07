@@ -1,0 +1,11 @@
+OUTPUT of code run 7 of at most 150:
+```
+gripper action stats train: -1.0 0.3151351  gripper_qpos range -0.040021643 0.040525258
+ep0: train t=22 eef-door [ 0.0801  0.2069 -0.0372] handle-door(true) [ 0.0587  0.0953 -0.0182] | target t=49 eef-door [ 0.0443  0.1376 -0.0383] handle-door(obs,smoothed) [ 0.0677  0.0963 -0.0322] hq_target_max 1.57
+ep1: train t=67 eef-door [ 0.073   0.1068 -0.0391] handle-door(true) [ 0.0501  0.1    -0.0326] | target t=69 eef-door [ 0.0807  0.1075 -0.0386] handle-door(obs,smoothed) [ 0.0607  0.0984 -0.0332] hq_target_max 1.57
+ep5: train t=48 eef-door [ 0.0533  0.1088 -0.0449] handle-door(true) [ 0.0729  0.0848 -0.0317] | target t=37 eef-door [ 0.0595  0.1278 -0.0326] handle-door(obs,smoothed) [ 0.0848  0.0838 -0.0328] hq_target_max 0.15
+ep7: train t=35 eef-door [ 0.0396  0.1315 -0.0322] handle-door(true) [ 0.0619  0.0932 -0.0313] | target t=35 eef-door [ 0.0509  0.1327 -0.0297] handle-door(obs,smoothed) [ 0.0709  0.0938 -0.0311] hq_target_max 0.14
+ep9: train t=34 eef-door [ 0.0623  0.1306 -0.0433] handle-door(true) [ 0.0714  0.0861 -0.0317] | target t=34 eef-door [ 0.0662  0.1297 -0.0427] handle-door(obs,smoothed) [ 0.0832  0.0877 -0.0304] hq_target_max 0.18
+ep19: train t=55 eef-door [ 0.0437  0.1074 -0.0425] handle-door(true) [ 0.0588  0.0952 -0.0318] | target t=41 eef-door [ 0.0456  0.1353 -0.0316] handle-door(obs,smoothed) [ 0.0668  0.0948 -0.03  ] hq_target_max 0.10
+
+```

@@ -1,0 +1,12 @@
+OUTPUT of code run 13 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-13>", line 21, in <module>
+    A = np.concatenate([Tf[:,:3,2], np.tile(np.eye(3),(len(Q),1,1)).reshape(len(Q),3,3).transpose(0,1,2)],axis=2)  # (N,3,4)
+numpy.exceptions.AxisError: axis 2 is out of bounds for array of dimension 2
+
+```

@@ -1,0 +1,18 @@
+OUTPUT of code run 20 of at most 150:
+```
+milk_to_eef_pos lag-1 err: median 0.00028, 95pct 0.00911, argmax t=95, first 3 err [0.00164 0.0031  0.00335]
+obs[0,0:7] [0. 0. 0. 0. 0. 0. 0.]  obs[1,0:3] [0.17445134 0.20365344 0.12834437]
+eef_quat component sign fracs >0: x 1.00 y 0.38 z 1.00 w 0.15
+eef_quat sample [[ 0.999 -0.02   0.038  0.003]
+ [ 0.937 -0.242  0.248 -0.046]
+ [ 0.986 -0.045  0.119 -0.111]
+ [ 0.98  -0.041  0.153 -0.118]
+ [ 0.977 -0.037  0.173 -0.117]]
+w sign flips per ep (first 10) [0 0 0 0 0 0 0 0 0 0]
+einv*m max err 0.0088 median 0.0003
+m*einv max err 1.3578 median 1.22031
+minv*e max err 0.4774 median 0.38369
+e*minv max err 1.3578 median 1.22031
+milk_to_eef_quat w>0 frac 1.0
+
+```

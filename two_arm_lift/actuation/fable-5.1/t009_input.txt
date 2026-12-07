@@ -1,0 +1,23 @@
+OUTPUT of code run 8 of at most 150:
+```
+robot0 train zeta=1.0: rms q err 0.00079  rms v err 0.0278  per-joint v err [0.0107 0.022  0.043  0.0531 0.011  0.0331 0.0216]
+robot0 train zeta=0.7: rms q err 0.00096  rms v err 0.0348  per-joint v err [0.0174 0.031  0.0472 0.0617 0.0168 0.0384 0.0309]
+robot0 train zeta=0.5: rms q err 0.00112  rms v err 0.0416  per-joint v err [0.0243 0.04   0.0511 0.0685 0.0227 0.0439 0.0404]
+robot0 train zeta=0.4: rms q err 0.00121  rms v err 0.0455  per-joint v err [0.0282 0.0453 0.0534 0.0723 0.0261 0.0473 0.046 ]
+robot0 target zeta=1.0: rms q err 0.00102  rms v err 0.0362  per-joint v err [0.0216 0.0449 0.0469 0.046  0.018  0.0463 0.0296]
+robot0 target zeta=0.7: rms q err 0.00095  rms v err 0.0345  per-joint v err [0.0114 0.0409 0.0473 0.0509 0.0167 0.0426 0.0319]
+robot0 target zeta=0.5: rms q err 0.00101  rms v err 0.0375  per-joint v err [0.011  0.0445 0.0495 0.0557 0.0199 0.0427 0.039 ]
+robot0 target zeta=0.4: rms q err 0.00108  rms v err 0.0405  per-joint v err [0.0146 0.0487 0.0513 0.0585 0.0227 0.0439 0.044 ]
+robot1 train zeta=1.0: rms q err 0.00086  rms v err 0.0305  per-joint v err [0.0112 0.0195 0.0424 0.0523 0.0141 0.0343 0.0397]
+robot1 train zeta=0.7: rms q err 0.00098  rms v err 0.0357  per-joint v err [0.0139 0.0314 0.0484 0.0579 0.0166 0.0364 0.0453]
+robot1 train zeta=0.5: rms q err 0.00110  rms v err 0.0409  per-joint v err [0.0172 0.0434 0.0538 0.0631 0.0192 0.0393 0.0507]
+robot1 train zeta=0.4: rms q err 0.00117  rms v err 0.0441  per-joint v err [0.0192 0.0504 0.0569 0.0662 0.0208 0.0412 0.0538]
+robot1 target zeta=1.0: rms q err 0.00072  rms v err 0.0253  per-joint v err [0.0087 0.0269 0.0347 0.0398 0.0107 0.0253 0.0312]
+robot1 target zeta=0.7: rms q err 0.00083  rms v err 0.0304  per-joint v err [0.0127 0.0358 0.0401 0.0453 0.0142 0.0273 0.0373]
+robot1 target zeta=0.5: rms q err 0.00097  rms v err 0.0361  per-joint v err [0.0175 0.0459 0.0457 0.0511 0.0178 0.0309 0.0434]
+robot1 target zeta=0.4: rms q err 0.00105  rms v err 0.0396  per-joint v err [0.0204 0.0521 0.0492 0.0546 0.02   0.0334 0.0472]
+fraction |preclip|>1 per action: [0.37 0.15 0.49 0.42 0.08 0.28 0.16 0.21 0.15 0.21 0.64 0.59 0.14 0.4  0.28 0.06]
+median |preclip| per action: [0.63 0.27 1.   0.87 0.22 0.54 0.29 0.66 0.3  0.28 1.28 1.27 0.27 0.67 0.58 0.45]
+joint-vel norm std robot0: [0.054 0.05  0.046 0.034 0.045 0.048 0.051]
+
+```

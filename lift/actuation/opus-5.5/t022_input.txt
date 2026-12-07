@@ -1,0 +1,19 @@
+OUTPUT of code run 21 of at most 150:
+```
+n pairs 455 mean a7(train state) - a7(target state) at same height: -0.037
+                     tg<-tr swap: d a7  tr<-tg swap: d a7
+cube_pos                         0.009             -0.015
+cube_quat                        0.019             -0.014
+gripper_to_cube_pos             -0.005              0.003
+joint_pos                       -0.016              0.020
+joint_pos_cos                    0.004             -0.005
+joint_pos_sin                   -0.012              0.016
+joint_vel                       -0.027              0.047
+joint_acc                        0.082             -0.082
+eef_pos                          0.002             -0.005
+eef_quat                        -0.050              0.058
+eef_quat_site                   -0.038              0.043
+gripper_qpos                     0.001             -0.001
+gripper_qvel                     0.008             -0.013
+
+```

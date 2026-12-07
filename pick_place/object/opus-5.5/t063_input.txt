@@ -1,0 +1,20 @@
+OUTPUT of code run 62 of at most 150:
+```
+F1 grip shift -0.3 | TARGET              cross rate 1.00 depth median +0.0208 p10 -0.0125 p90 +0.0517 | frac depth>=1.5cm 0.58 | frac above top 0.25 | median step 80
+F1 grip shift -0.3 | TRAIN               cross rate 1.00 depth median +0.0473 p10 +0.0174 p90 +0.0822 | frac depth>=1.5cm 0.92 | frac above top 0.00 | median step 77
+F1 grip shift -0.6 | TARGET              cross rate 1.00 depth median +0.0285 p10 -0.0127 p90 +0.0604 | frac depth>=1.5cm 0.67 | frac above top 0.22 | median step 85
+F1 grip shift -0.6 | TRAIN               cross rate 1.00 depth median +0.0512 p10 +0.0213 p90 +0.0944 | frac depth>=1.5cm 0.92 | frac above top 0.04 | median step 80
+F1 grip shift -1.0 | TARGET              cross rate 1.00 depth median +0.0481 p10 -0.0084 p90 +0.0882 | frac depth>=1.5cm 0.80 | frac above top 0.13 | median step 91
+F1 grip shift -1.0 | TRAIN               cross rate 1.00 depth median +0.0777 p10 +0.0289 p90 +0.1104 | frac depth>=1.5cm 0.95 | frac above top 0.04 | median step 86
+F1 grip shift -1.5 | TARGET              cross rate 0.97 depth median +0.0703 p10 +0.0315 p90 +0.1110 | frac depth>=1.5cm 0.89 | frac above top 0.07 | median step 94
+F1 grip shift -1.5 | TRAIN               cross rate 0.97 depth median +0.0976 p10 +0.0238 p90 +0.1370 | frac depth>=1.5cm 0.87 | frac above top 0.08 | median step 92
+F2 remap dzh 0.036 | TARGET              cross rate 1.00 depth median +0.0272 p10 -0.0011 p90 +0.0625 | frac depth>=1.5cm 0.64 | frac above top 0.11 | median step 84
+F2 remap dzh 0.036 | TRAIN               cross rate 1.00 depth median +0.0614 p10 +0.0216 p90 +0.0947 | frac depth>=1.5cm 0.94 | frac above top 0.00 | median step 83
+F2 remap dzh 0.07 | TARGET               cross rate 1.00 depth median +0.0479 p10 +0.0102 p90 +0.0821 | frac depth>=1.5cm 0.87 | frac above top 0.04 | median step 93
+F2 remap dzh 0.07 | TRAIN                cross rate 1.00 depth median +0.0715 p10 +0.0371 p90 +0.1076 | frac depth>=1.5cm 0.98 | frac above top 0.00 | median step 90
+F3 milk perceived -1.9cm | TARGET        cross rate 1.00 depth median +0.0107 p10 -0.0155 p90 +0.0450 | frac depth>=1.5cm 0.43 | frac above top 0.33 | median step 77
+F3 milk perceived -1.9cm | TRAIN         cross rate 1.00 depth median +0.0402 p10 +0.0137 p90 +0.0716 | frac depth>=1.5cm 0.88 | frac above top 0.00 | median step 76
+F3x milk perceived -4cm | TARGET         cross rate 1.00 depth median +0.0257 p10 -0.0113 p90 +0.0600 | frac depth>=1.5cm 0.63 | frac above top 0.20 | median step 82
+F3x milk perceived -4cm | TRAIN          cross rate 1.00 depth median +0.0476 p10 +0.0208 p90 +0.0798 | frac depth>=1.5cm 0.93 | frac above top 0.01 | median step 78
+
+```

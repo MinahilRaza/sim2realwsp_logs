@@ -1,0 +1,7 @@
+OUTPUT of code run 67 of at most 150:
+```
+edited == build_A(): {'W0': True, 'b0': True, 'W1': True, 'b1': True, 'W2': True, 'b2': True}
+edited == best_1  : {'W0': True, 'b0': True, 'W1': True, 'b1': True, 'W2': True, 'b2': True}
+edited tensors: ['W0', 'W1', 'W2', 'b0', 'b1', 'b2']
+
+```

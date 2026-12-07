@@ -1,0 +1,18 @@
+OUTPUT of code run 4 of at most 150:
+```
+0 mean [ 0.0145  0.0151 -0.0029] std [0.0033 0.0025 0.0026]
+1 mean [ 0.0152  0.0148 -0.0046] std [0.0026 0.0025 0.0026]
+2 mean [ 0.0146  0.0152 -0.0036] std [0.0031 0.0027 0.003 ]
+3 mean [ 0.0148  0.0152 -0.0043] std [0.0036 0.0032 0.0031]
+4 mean [ 0.015   0.0152 -0.0045] std [0.0028 0.0031 0.0032]
+5 mean [ 0.0144  0.015  -0.0051] std [0.0028 0.0027 0.0025]
+overall mean [ 0.0149  0.015  -0.0042] std [0.0031 0.003  0.0029]
+per-episode mean spread [0.0005 0.0005 0.0005]
+lag 1 autocorr [np.float64(-0.072), np.float64(-0.067), np.float64(0.014)]
+lag 2 autocorr [np.float64(-0.034), np.float64(-0.01), np.float64(0.021)]
+lag 5 autocorr [np.float64(0.02), np.float64(-0.003), np.float64(-0.015)]
+milk_to_eef residual (world frame) mean [ 0.0117  0.0181 -0.0047] std [0.0032 0.0046 0.003 ]
+corr milk_pos noise(t) vs m2e noise(t+1): [np.float64(-0.062), np.float64(-0.067), np.float64(0.103)]
+corr milk_pos noise(t+1) vs m2e noise(t+1): [np.float64(0.951), np.float64(0.605), np.float64(0.943)]
+
+```

@@ -1,0 +1,128 @@
+TASK. You are given the weights of a robot control policy: a small MLP trained with PPO to open a latched door with a Franka Panda arm (turn the handle, then pull the door open). In its training environment it opens the door in about 19 of 20 episodes. It was then run in a TARGET environment, where it did not behave as expected. Find out why, and repair the policy by EDITING ITS WEIGHTS DIRECTLY: work out what goes wrong inside the network in the target environment and fix it with targeted changes you can justify.
+
+WHAT YOU KNOW ABOUT THE TARGET ENVIRONMENT. Nothing beyond the recorded rollouts: it is the same task with the same robot, the same observations and the same actions. Use the data to figure out the difference in the environment and the reason for policy failures.
+
+HOW IT WILL BE MEASURED. After you finish, your edited policy runs 200 unseen episodes in the target environment; its success rate there is the score. It also runs 200 unseen episodes in the training environment; that result is reported, not required. Only weight values can change (same tensor names and shapes).
+
+AIM FOR A ROBUST FIX. The target episodes can start from other initial states (door placement and rotation, arm noise) than the 20 you have. A fix that works across the situations the task can produce, and that would keep working if conditions varied somewhat, is better than one tuned to the recorded episodes (e.g. thresholds or set points matched to a few cases). Prefer fixes that address the cause over fixes that patch individual failure cases.
+
+THE TASK AND THE ROBOT (training environment; MuJoCo via robosuite 1.5.2, "Door" task).
+- A 7-joint Franka Panda arm with a parallel two-finger gripper stands at a table (world frame, metres). In front of it is a hinged door in a fixed frame: a wooden door leaf (0.44 m wide, 0.58 m high, 4 cm thick) with a lever handle. The door is locked by a latch: the handle must first be turned (rotated about its own axis) to pull the latch out of the frame; only then can the door swing open about its vertical hinge. The hinge opens from 0 to at most 0.4 rad.
+- Per episode the door assembly is placed at a random position (x within 2 cm, y within 2 cm) and rotated about the vertical axis by a random angle of up to 0.25 rad. The arm starts in a fixed home pose with small random joint noise.
+- Control at 20 Hz, 500 steps per episode (25 s), no early termination.
+- SUCCESS: at the last step of the episode the door is open by more than 0.3 rad (hinge_qpos > 0.3).
+
+REWARD (the shaped robosuite Door reward the policy was trained on with PPO; computed after each step, in [0, 1]).
+- If the door is open (hinge_qpos > 0.3 rad): r = 1.
+- Otherwise: r = reach + turn, with reach = 0.25 * (1 - tanh(10 * d)), d = distance (m) from the gripper's grip site (eef_pos) to the handle, i.e. the norm of handle_to_eef_pos; and turn = min(0.25, 0.25 * |handle_qpos| / (pi / 2)), i.e. up to 0.25 for turning the handle by 90 degrees.
+- Episode return = sum of the 500 per-step rewards (maximum 500). PPO used discount 0.99.
+
+ACTION (8 values, each clipped to [-1, 1]).
+- a[0:7]: joint position targets, target_i = current joint position_i + 0.05 * a[i] rad. A joint-space impedance controller (kp 50, critically damped, with gravity compensation) produces the joint torques that track these targets.
+- a[7]: gripper, +1 close, -1 open.
+
+OBSERVATION (64 values, raw units; the names and slices are in OBS_FIELDS and in the obs_fields array of each data file).
+0-2 door_pos (m, door leaf body) | 3-5 handle_pos (m) | 6 hinge_qpos (door opening angle, rad) | 7-9 door_to_eef_pos (m, door_pos - eef_pos) | 10-12 handle_to_eef_pos (m, handle_pos - eef_pos) | 13 handle_qpos (handle turning angle, rad) | 14-20 joint_pos (rad) | 21-27 joint_pos_cos | 28-34 joint_pos_sin | 35-41 joint_vel (rad/s) | 42-48 joint_acc (rad/s^2) | 49-51 eef_pos (m) | 52-55 eef_quat | 56-59 eef_quat_site | 60-61 gripper_qpos (finger joint positions, m) | 62-63 gripper_qvel (m/s).
+
+THE POLICY (deterministic PPO actor, file /data/policy.npz).
+x = clip((obs - obs_mean) / sqrt(obs_var + epsilon), -clip_obs, clip_obs)   (observation normalisation, fixed)
+h0 = tanh(W0 x + b0) (256) ; h1 = tanh(W1 h0 + b1) (256) ; action = clip(W2 h1 + b2, -1, 1)
+Shapes: W0 (256, 64), b0 (256), W1 (256, 256), b1 (256), W2 (8, 256), b2 (8). Editable: W0, b0, W1, b1, W2, b2. obs_mean, obs_var, epsilon, clip_obs are read-only (edits of W0 and b0 can act on the normalised inputs). The architecture is fixed; only values can change.
+
+DATA (read-only in /data; .npz files with obs [E, 500, 64] = observation before each action, actions [E, 500, 8] = action executed, rewards [E, 500], is_success [E, 500] = door open by more than 0.3 rad after the step, success [E] = episode success (last step), episode_return [E], seed [E], obs_fields).
+- /data/rollout_labels.csv: one label per rollout: file, episode index, seed, label (success / failure) and episode_return. The same values are in the success and episode_return arrays of each .npz file.
+- /data/train_rollouts.npz: 100 rollouts of the policy in the TRAINING environment.
+- /data/target_rollouts.npz: 20 rollouts of the same policy in the TARGET environment. Target episode i starts from the same initial state (door placement and rotation, arm noise) as training episode i, for i = 0..19.
+
+
+WHAT COUNTS. Edits that come from understanding the network: identify the components responsible (units, directions, input or output pathways) and change them with evidence. Prefer edits that make the policy's own computation account for the changed environment, for example what it reads from its inputs, what it anticipates, or how strongly it acts. Overrides that bypass the learned behaviour (e.g. hand-designed gated controllers written into repurposed units) are a fallback; say which kind of edit you used and why. Rescaling selected rows, columns or units for a physical reason is allowed. Refused by save_edit: editing the observation normalisation, and any edit that only multiplies a whole tensor by a constant.
+
+WHAT YOU HAVE.
+1. A persistent Python kernel (no internet, no GPU, no simulator): variables survive between code blocks. /data is read-only, /work is your read-write folder. Available: numpy, scipy (including scipy.optimize, for models of the data only; see RULES), pandas, matplotlib (save figures to /work), scikit-learn, torch (as an array library; gradients are disabled). Defined in advance: NAMES, SHAPES, OBS_FIELDS (name -> slice of the 64 observation values), NORM (normalisation constants), load(name) (your current edit if any, else the original), load_original(name), save_edit(name, array), drop_edit(name), edited(), current_weights(), normalize(obs), policy_forward(W, obs) -> (x, pre0, h0, pre1, h1, out), policy_act(W, obs). Your edits live in /work/edited and are what gets submitted. To run code, reply with exactly one block that starts with ```python. If its last line is an expression, its value is shown. One run may take up to 300 seconds and 16 GB; output is cut at 10000 characters. You may run code up to 150 times.
+2. A rollout tool: none. There is no simulator: you cannot run new episodes in either environment. Everything you know about the target environment is in /data/target_rollouts.npz.
+
+HOW TO WORK.
+1. Diagnose first: compare how the policy behaves in the target rollouts with the training rollouts (matched episodes start from the same initial state). Find out what is different and why the policy fails, before you edit.
+2. Localize causally: correlation is not enough. Check with counterfactual forward passes on recorded observations that changing a component changes the action the way you predict, and try several strengths.
+3. Test edits offline: Since you cannot run the policy in the target environment, use the data to infer what an edit should achieve and check it. The training rollouts show which action the policy intends in each situation; the target rollouts show how actions play out in the target environment. Before you save an edit, state the offline check that should show it works (for example, which recorded situations should produce which actions, and why), and report the result.
+4. Compare alternatives: comparing at least two fundamentally different fixes, with numbers for both environments, is preferred, to make sure the solution you submit is robust and not just the first one that seemed to work.
+5. Check robustness: test every candidate edit on all recorded situations (all target episodes and the training rollouts, which cover many more initial states), see in which phases of the task the actions change, and check that the fix does not rely on details of only a few episodes.
+6. Measure honestly: success over n episodes has a standard error of about 50/sqrt(n) percentage points. You cannot measure success yourself; predict the effect of edits with forward passes on recorded observations and say how confident you are.
+7. Keep /work/notes.md up to date (findings with numbers, edits tried and their measured or predicted effect, the current best edit). It is shown to you again when the conversation is restarted. Keep copies of good edits (e.g. copy /work/edited to /work/best_1/).
+
+FORMAT OF EVERY REPLY.
+Line 1: HYPOTHESIS: <one sentence: your current best explanation of why the policy does not behave as expected in the target environment, naming the specific cause or causes; or "HYPOTHESIS: unknown" if you have none yet>
+Then, in plain English (3-8 sentences): what the last result showed, what you conclude, what you will do now and why, and what outcome would confirm or refute your hypothesis.
+Then exactly one code block (```python, or ```rollout if you have a rollout budget). Replies without the HYPOTHESIS line or without an explanation are sent back unrun.
+
+RULES. The data is for gaining insight and identifying fixes; the weights are then set by edits you compute from those insights. Not allowed: (a) automatic differentiation through the policy network (autograd, backpropagation), optimizers or any training of its weights, fitting its weights to data by least squares or any other optimization method (e.g. least squares on a layer, behaviour cloning, minimizing a loss over weight values), and automated search over weights (no loop that scores many candidate weight sets and keeps the best); (b) physics simulators or simulation libraries; (c) internet. Allowed: Remembered values may be used, but treat them as assumptions, not facts: the real system may differ, so check them against the data before relying on them, and say where you used them. CODE: run all code through the ```python blocks of your replies; do not hide code in strings (exec, eval), in files you import, or in subprocesses. Use fixed random seeds. Every block is logged, every optimizer call and every saved edit is recorded, and the audit re-runs all your blocks in order to check that they reproduce your submitted edit exactly.
+
+HOW THE SESSION RUNS. It ends when you reply with FINAL ANSWER, or when all 150 code runs are used (at most 250 turns). When you finish, the tensors in /work/edited are submitted. Your last reply has no code block: the HYPOTHESIS line, then FINAL ANSWER, followed by five labelled parts: DIAGNOSIS (what is different in the target environment and why the policy fails there), EVIDENCE (the numbers that support it), FIX (what you changed in the weights, which kind of edit it is, why, and which alternatives you compared), EXPECTED (the effect you expect in the target environment, and how robust the fix is), CODE (the numbers of the code runs that computed and saved the submitted edit).
+
+
+THIS IS A CONTINUATION. Earlier conversation was closed to keep the context short. Used so far: 40 of 150 code runs, rollouts {'training': 0, 'target': 0}. Current edit (/work/edited): none. Files in /work: ['edited', 'notes.md'].
+YOUR NOTEBOOK (/work/notes.md, last 8,000 characters):
+```
+# Notes (door policy repair)
+## Findings so far (runs 1-7)
+- train success 94/100, target 2/20 (eps 1 and 19 succeed). Target failures: handle only reaches ~0.75-1.08 rad then springs back; hinge stays <0.04.
+- Matched episodes are bit-identical until first hand/handle contact (t0 = 17..61) -> arm dynamics, controller and sensors unchanged.
+- Door/handle kinematics identical (site-door offset 0.1118, handle site circle radius 0.125, hinge arc) in both envs.
+- In ALL 20 matched episodes training has a hand-handle contact at t0 and target has none at the same pose (handle shows only free drift).
+- During turning: train eef in handle frame y ~ -0.011 (door normal), fingers asymmetric (lever between fingers, finger hooks behind lever); target eef y ~ -0.02..-0.05, fingers symmetric and closing (nothing between fingers), eef z ~0.006-0.03 lower.
+- Frame: latch frame x = lever direction (site at +0.125 from axis), y = door normal (handle sticks out along -y, toward robot), z up. PHI0 = atan2(-0.10,-0.05); hinge sign +1.
+- eef_quat (obs 52:56, xyzw) frame: z = approach (points down), y = finger slide axis (~door normal).
+- Run 8 timed out (python loops too slow).
+
+## Geometry diagnosis (runs 9-13)
+- Hand model (palm box x+-0.0316,y+-0.102,z 0.035..0.066; fingers) validated on train: no penetration of nominal lever before contact in 100 eps.
+- Voxel carving in handle frame: target hand sweeps 100% of nominal lever cross-section for x > -15 mm (rel. to handle site), transition at -18..-21 mm; train carves <15%.
+  => TARGET LEVER IS SHORTER: tip ~20 mm before the handle site (nominal tip is +25 mm beyond it): ~45 mm shorter (0.105 vs 0.15 m). handle_pos site unchanged (0.125 from axis).
+- Policy aims palm at site (eef x in handle frame -13..+30 mm) -> in target only catches lever tip, slides off at q~0.8-1.0, handle springs back.
+- Idea for fix: input-side edit so network sees a virtual handle site shifted ~45 mm toward the latch axis along the lever:
+  V = S - lam*(S - P), P = D + R(psi)*(-0.175,-0.10,-0.025), lam = 0.045/0.125 = 0.36; z-part exact linear, xy needs linearised door yaw.
+
+## Network-side analysis (runs 15-35)
+- Policy reproduces recorded actions to 3e-8. Panda FK from remembered DH params validated exactly (base (-0.56,0,0.912), tool z 0.204, eef frame = link7*Rz(-45deg)).
+- Counterfactual tool cf_obs(O, disp): hand displaced with IK, all obs consistent. Original policy servoes hand along lever (restoring slope -0.3..-0.7 /step).
+- Target dose-response: handle max angle correlates with along-lever hand pos (r=-0.77) and normal pos (r=0.88). Target ep1 (hand at x=-22mm, fingers astride) succeeds.
+- Train: door-side finger passes AROUND the lever tip in 100% of successes (finger centre 10-25 mm beyond tip at crossing), then hooks behind last 1-2 cm. Target: finger 48-63 mm beyond short tip -> nothing to hook.
+- Clamped finger separation target ep1 = 34.7 mm (like train) -> lever thickness along normal probably unchanged; top ~8 mm lower; length -45 mm.
+- EDIT FAMILY (input side, rank-3 update of W0 + b0): obs' = obs + G (L obs + c0); edited net == orig net on obs' (checked 2e-8).
+  shift Delta = kappa*LAM*[(D-S) + c_est], LAM=0.36; z part exact; c_est = R(psi)p0 estimate.
+  * w=0 fixed yaw: shift err up to 9 mm (yaw) -> near-approach attractor shift varies -37/-44/-56 mm over yaw terciles (bad).
+  * L4 (yaw estimate dpsi=[(S-D).ub - a_hat(q) - F*hinge]/0.10): err approach<=3mm, turn<=4.5, pull<=7.2, hold<=8; bad only for q<-0.1 (failed states).
+  injection G: T1 (handle_pos+h2e) residual 15-20 mm/step, gripper bias +0.5; T2 (h2e+d2e-eef) similar; T6c (T2 + joint_pos/cos/sin via composite inverse Jacobian) residual 6-8 mm/step, gripper bias ~0.1-0.2. Floor with exact joints: 3 mm/step.
+  => network uses joint angles as position code; consistent virtual hand needs joints too.
+- Equivariance test = at hand displaced -45mm along lever (consistent obs), edited policy should command same twist/gripper as original at undisplaced state; s* = along-lever attractor shift.
+
+```
+Continue from here.
+
+Last result:
+OUTPUT of code run 40 of at most 150:
+```
+quat round trip error 5.960464477539063e-08
+  near approach yaw[-0.13,-0.04) V1 : hand moved along  -43.7 [sd 0.5] normal   1.7 up   7.4 mm | cmd mismatch rms  4.2 (along  +0.4 normal  -0.3 up  -2.7) mm/step | a7 diff -0.01 (abs 0.03) | joint-action rms 0.134
+  near approach yaw[-0.13,-0.04) V2 : hand moved along  -44.5 [sd 0.7] normal  -4.1 up  -0.8 mm | cmd mismatch rms  4.0 (along  -0.6 normal  +1.0 up  +0.6) mm/step | a7 diff +0.02 (abs 0.02) | joint-action rms 0.146
+  near approach yaw[-0.13,-0.04) LS : hand moved along  -44.1 [sd 0.7] normal  -6.0 up   2.6 mm | cmd mismatch rms  7.2 (along  -0.8 normal  -1.8 up  +1.4) mm/step | a7 diff +0.08 (abs 0.08) | joint-action rms 0.491
+  near approach yaw[-0.04,+0.04) V1 : hand moved along  -43.2 [sd 0.3] normal   2.4 up   7.1 mm | cmd mismatch rms  4.0 (along  +0.2 normal  -0.3 up  -2.4) mm/step | a7 diff -0.02 (abs 0.03) | joint-action rms 0.133
+  near approach yaw[-0.04,+0.04) V2 : hand moved along  -44.5 [sd 0.6] normal  -2.9 up  -0.6 mm | cmd mismatch rms  3.9 (along  -0.6 normal  +1.1 up  +0.2) mm/step | a7 diff +0.01 (abs 0.01) | joint-action rms 0.099
+  near approach yaw[-0.04,+0.04) LS : hand moved along  -44.2 [sd 0.6] normal  -4.7 up   2.7 mm | cmd mismatch rms  6.9 (along  -1.1 normal  -1.8 up  +0.8) mm/step | a7 diff +0.06 (abs 0.07) | joint-action rms 0.439
+  near approach yaw[+0.04,+0.13) V1 : hand moved along  -42.8 [sd 0.3] normal   2.6 up   6.6 mm | cmd mismatch rms  3.7 (along  -0.0 normal  +0.1 up  -2.2) mm/step | a7 diff -0.04 (abs 0.04) | joint-action rms 0.127
+  near approach yaw[+0.04,+0.13) V2 : hand moved along  -44.6 [sd 0.5] normal  -2.1 up  -0.2 mm | cmd mismatch rms  3.9 (along  -0.6 normal  +1.4 up  +0.2) mm/step | a7 diff -0.00 (abs 0.01) | joint-action rms 0.068
+  near approach yaw[+0.04,+0.13) LS : hand moved along  -44.4 [sd 0.5] normal  -3.8 up   2.7 mm | cmd mismatch rms  6.8 (along  -1.7 normal  -1.5 up  +1.2) mm/step | a7 diff +0.04 (abs 0.05) | joint-action rms 0.417
+  turn (0.1<q<1.4,h<0.05)        V1 : hand moved along  -38.3 [sd 1.8] normal  -4.9 up   0.2 mm | cmd mismatch rms  3.8 (along  -2.4 normal  -0.9 up  +0.0) mm/step | a7 diff -0.09 (abs 0.09) | joint-action rms 0.156
+  turn (0.1<q<1.4,h<0.05)        V2 : hand moved along  -34.3 [sd 2.8] normal  -8.6 up  -3.0 mm | cmd mismatch rms  5.9 (along  -3.4 normal  -1.4 up  +0.5) mm/step | a7 diff -0.10 (abs 0.10) | joint-action rms 0.319
+  turn (0.1<q<1.4,h<0.05)        LS : hand moved along  -41.3 [sd 1.4] normal  -5.5 up   0.8 mm | cmd mismatch rms 14.0 (along  -3.1 normal -11.9 up  -1.9) mm/step | a7 diff +0.06 (abs 0.08) | joint-action rms 0.905
+  pull (0.05<h<0.3)              V1 : hand moved along  -44.3 [sd 2.8] normal  -0.3 up  -1.3 mm | cmd mismatch rms  4.0 (along  -3.1 normal  +1.1 up  -1.3) mm/step | a7 diff +0.00 (abs 0.03) | joint-action rms 0.072
+  pull (0.05<h<0.3)              V2 : hand moved along  -41.1 [sd 3.1] normal  -1.3 up   2.9 mm | cmd mismatch rms  5.6 (along  -4.1 normal  +0.7 up  -2.7) mm/step | a7 diff -0.06 (abs 0.06) | joint-action rms 0.160
+  pull (0.05<h<0.3)              LS : hand moved along  -43.0 [sd 1.9] normal   1.7 up   0.4 mm | cmd mismatch rms  6.2 (along  -3.0 normal  -1.9 up  -3.1) mm/step | a7 diff +0.03 (abs 0.03) | joint-action rms 0.331
+  hold (h>0.3)                   V1 : hand moved along  -41.4 [sd 2.6] normal  -1.6 up  -2.5 mm | cmd mismatch rms  3.6 (along  -2.8 normal  +1.3 up  -0.8) mm/step | a7 diff -0.02 (abs 0.04) | joint-action rms 0.075
+  hold (h>0.3)                   V2 : hand moved along  -39.0 [sd 2.5] normal  -2.8 up   2.3 mm | cmd mismatch rms  4.9 (along  -3.8 normal  +1.7 up  -2.4) mm/step | a7 diff -0.07 (abs 0.07) | joint-action rms 0.111
+  hold (h>0.3)                   LS : hand moved along  -39.4 [sd 0.9] normal   0.2 up   0.2 mm | cmd mismatch rms  4.7 (along  -3.0 normal  -0.9 up  -3.1) mm/step | a7 diff +0.00 (abs 0.02) | joint-action rms 0.194
+  reach (d>0.10)                 V1 : hand moved along  -41.9 [sd 2.1] normal -10.9 up   3.4 mm | cmd mismatch rms  5.4 (along  -1.1 normal  +4.7 up  +1.5) mm/step | a7 diff -0.01 (abs 0.03) | joint-action rms 0.086
+  reach (d>0.10)                 V2 : hand moved along  -41.3 [sd 3.3] normal -17.2 up  -4.6 mm | cmd mismatch rms  6.5 (along  -2.8 normal  +5.0 up  +2.5) mm/step | a7 diff -0.04 (abs 0.05) | joint-action rms 0.081
+  reach (d>0.10)                 LS : hand moved along  -40.6 [sd 2.9] normal -17.3 up  -1.8 mm | cmd mismatch rms  5.6 (along  -2.0 normal  +4.4 up  +2.1) mm/step | a7 diff -0.03 (abs 0.05) | joint-action rms 0.163
+
+```

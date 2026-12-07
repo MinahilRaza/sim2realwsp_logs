@@ -1,0 +1,28 @@
+OUTPUT of code run 99 of at most 150:
+```
+TRAIN  D      pre-contact        n   7163 | close frac orig 0.168 new 0.070 | sign flips: close->open 0.098 open->close 0.000 | arm |d action| mean 0.0112 p95 0.055
+TRAIN  D      hold near floor    n   1733 | close frac orig 0.901 new 0.857 | sign flips: close->open 0.044 open->close 0.000 | arm |d action| mean 0.0195 p95 0.103
+TRAIN  D      hold lifted        n   3369 | close frac orig 0.878 new 0.863 | sign flips: close->open 0.016 open->close 0.000 | arm |d action| mean 0.0099 p95 0.058
+TRAIN  D      placed, hand free  n  31772 | close frac orig 0.486 new 0.314 | sign flips: close->open 0.172 open->close 0.000 | arm |d action| mean 0.0094 p95 0.038
+TRAIN  D      other              n   5963 | close frac orig 0.523 new 0.387 | sign flips: close->open 0.136 open->close 0.000 | arm |d action| mean 0.0213 p95 0.110
+TARGET D      pre-contact        n   1859 | close frac orig 0.160 new 0.063 | sign flips: close->open 0.097 open->close 0.000 | arm |d action| mean 0.0112 p95 0.054
+TARGET D      hold near floor    n    524 | close frac orig 0.880 new 0.859 | sign flips: close->open 0.021 open->close 0.000 | arm |d action| mean 0.0235 p95 0.119
+TARGET D      hold lifted        n    510 | close frac orig 0.904 new 0.892 | sign flips: close->open 0.012 open->close 0.000 | arm |d action| mean 0.0122 p95 0.066
+TARGET D      placed, hand free  n   3483 | close frac orig 0.470 new 0.409 | sign flips: close->open 0.061 open->close 0.000 | arm |d action| mean 0.0093 p95 0.037
+TARGET D      other              n   3624 | close frac orig 0.553 new 0.253 | sign flips: close->open 0.302 open->close 0.002 | arm |d action| mean 0.0227 p95 0.111
+TRAIN  C3     pre-contact        n   7163 | close frac orig 0.168 new 0.018 | sign flips: close->open 0.150 open->close 0.000 | arm |d action| mean 0.0073 p95 0.039
+TRAIN  C3     hold near floor    n   1733 | close frac orig 0.901 new 0.877 | sign flips: close->open 0.029 open->close 0.005 | arm |d action| mean 0.0178 p95 0.112
+TRAIN  C3     hold lifted        n   3369 | close frac orig 0.878 new 0.881 | sign flips: close->open 0.000 open->close 0.002 | arm |d action| mean 0.0054 p95 0.030
+TRAIN  C3     placed, hand free  n  31772 | close frac orig 0.486 new 0.000 | sign flips: close->open 0.486 open->close 0.000 | arm |d action| mean 0.0052 p95 0.021
+TRAIN  C3     other              n   5963 | close frac orig 0.523 new 0.365 | sign flips: close->open 0.161 open->close 0.003 | arm |d action| mean 0.0178 p95 0.100
+TARGET C3     pre-contact        n   1859 | close frac orig 0.160 new 0.014 | sign flips: close->open 0.146 open->close 0.000 | arm |d action| mean 0.0080 p95 0.040
+TARGET C3     hold near floor    n    524 | close frac orig 0.880 new 0.865 | sign flips: close->open 0.017 open->close 0.002 | arm |d action| mean 0.0206 p95 0.124
+TARGET C3     hold lifted        n    510 | close frac orig 0.904 new 0.908 | sign flips: close->open 0.000 open->close 0.004 | arm |d action| mean 0.0077 p95 0.040
+TARGET C3     placed, hand free  n   3483 | close frac orig 0.470 new 0.000 | sign flips: close->open 0.470 open->close 0.000 | arm |d action| mean 0.0056 p95 0.025
+TARGET C3     other              n   3624 | close frac orig 0.553 new 0.248 | sign flips: close->open 0.309 open->close 0.004 | arm |d action| mean 0.0195 p95 0.106
+hold near floor flipped states in target: n 11 | depth cm p10 0.28 med 0.69 p90 3.77 | half-gap med 20.7 | episodes (seed:count): {5: 2, 15: 6, 37: 3}
+hold lifted flipped states in target: n 6 | depth cm p10 13.44 med 15.01 p90 16.02 | half-gap med 21.3 | episodes (seed:count): {2: 1, 3: 2, 8: 1, 10: 1, 11: 1}
+max |h0[229]-tanh(250 s)| 2.41e-14 | max |h0[75]-tanh(500(f_safe-f))| 9.99e-16 | max |h1[190]-tanh(2(u_a+u_b-1))| 0.00e+00
+normalised inputs used: max |x| for obs 9, 51, 60, 61: [1.96, 2.48, 2.3, 2.37] (clip 10)
+
+```

@@ -1,0 +1,12 @@
+OUTPUT of code run 112 of at most 150:
+```
+E6:
+   r0: [1.0-2.0] n465 gate 1.00 z -34->-12 [2.0-2.5] n33 gate 0.87 z -32->-2 [2.5-3.0] n197 gate 0.64 z -36->-9 [3.0-3.5] n69 gate 0.04 z -24->-17 [3.5-4.5] n0
+   r1: [1.0-2.0] n10 gate 0.81 z -20->-14 [2.0-2.5] n4 [2.5-3.0] n2 [3.0-3.5] n0 [3.5-4.5] n0
+r0: stuck mean gate E6 0.43 (E4 0.56); stalled cmd E6 z -8.2 out +20.4
+r1: stuck mean gate E6 0.87 (E4 0.88); stalled cmd E6 z +1.8 out +9.2
+TR gate max E6: [0.002, 0.002]
+E6             TR: mean|da| 0.027 hold dh r0 +0.0cm r1 -0.0cm || TG: mean|da| 0.187 hold dh r0 +2.0cm r1 +2.2cm
+E6 TG r0 t@x 12.6 rad@x -0.060 Pst 0.30 hov 0.00 | rad20 -0.038 z20 +0.008 rad40 -0.022 z40 +0.009 || r1 t@x 15.7 rad@x -0.055 Pst 0.28 hov 0.00 | rad20 -0.043 z20 +0.014 rad40 -0.006 z40 -0.012
+
+```

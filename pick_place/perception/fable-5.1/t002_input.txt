@@ -1,0 +1,26 @@
+OUTPUT of code run 1 of at most 150:
+```
+False
+['edited']
+['W0', 'b0', 'W1', 'b1', 'W2', 'b2'] {'W0': (256, 64), 'b0': (256,), 'W1': (256, 256), 'b1': (256,), 'W2': (8, 256), 'b2': (8,)}
+{'milk_to_eef_pos': slice(0, 3, None), 'milk_to_eef_quat': slice(3, 7, None), 'milk_pos': slice(7, 10, None), 'milk_quat': slice(10, 14, None), 'joint_pos': slice(14, 21, None), 'joint_pos_cos': slice(21, 28, None), 'joint_pos_sin': slice(28, 35, None), 'joint_vel': slice(35, 42, None), 'joint_acc': slice(42, 49, None), 'eef_pos': slice(49, 52, None), 'eef_quat': slice(52, 56, None), 'eef_quat_site': slice(56, 60, None), 'gripper_qpos': slice(60, 62, None), 'gripper_qvel': slice(62, 64, None)}
+{'obs_mean': (64,), 'obs_var': (64,), 'epsilon': (), 'clip_obs': ()}
+['env', 'seed', 'success', 'episode_return', 'obs', 'actions', 'rewards', 'is_success', 'obs_fields', 'phases', 'phase_names', 'phase_first_step']
+(100, 500, 64) (20, 500, 64)
+['reach' 'grasp' 'lift' 'carry' 'place' 'back_off'] ['reach' 'grasp' 'lift' 'carry' 'place' 'back_off']
+                 file  episode  seed    label  ... lift carry place back_off
+0  train_rollouts.npz        0     0  success  ...  100   124   133      133
+1  train_rollouts.npz        1     1  success  ...  139    no   171      171
+2  train_rollouts.npz        2     2  success  ...   65    88   106      106
+3  train_rollouts.npz        3     3  success  ...  152   174   189      189
+4  train_rollouts.npz        4     4  success  ...  150   170   181      181
+
+[5 rows x 11 columns]
+file                 label  
+target_rollouts.npz  success    10
+                     failure    10
+train_rollouts.npz   success    86
+                     failure    14
+Name: count, dtype: int64
+
+```

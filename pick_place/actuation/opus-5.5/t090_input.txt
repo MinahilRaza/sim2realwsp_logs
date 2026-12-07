@@ -1,0 +1,47 @@
+OUTPUT of code run 89 of at most 150:
+```
+def add_open_offset(Wd, delta_mm):
+    W_ = {k: v.copy() for k, v in Wd.items()}
+    d = delta_mm / 2000.0  # per finger (m)
+    W_['b0'] = W_['b0'] + W_['W0'][:, 60] * (-d) / sdv[60] + W_['W0'][:, 61] * (+d) / sdv[61]
+    return W_
+
+rebuild==saved: True
+GOOD
+                    tg d2  tg d1  tg d3  mid d2  train
+vel1.4+QP (best_1)     42     72     43      52     25
+vel1.3+QP              30     66     31      50     45
+vel1.5+QP              46     75     44      36     22
+vel1.4+QP.05           38     66     36      47     33
+vel1.4+QP.15           43     71     43      53     26
+vel1.4 acc1.3+QP       43     72     41      50     30
+vel1.4 acc1.7+QP       46     76     39      49     29
+HIGH
+                    tg d2  tg d1  tg d3  mid d2  train
+vel1.4+QP (best_1)     53     18     54      23      1
+vel1.3+QP              64     24     63      37      2
+vel1.5+QP              48     15     51      22      1
+vel1.4+QP.05           59     27     60      30      2
+vel1.4+QP.15           52     19     52      24      1
+vel1.4 acc1.3+QP       53     16     52      29      1
+vel1.4 acc1.7+QP       52     18     56      26      3
+OFFSET
+                    tg d2  tg d1  tg d3  mid d2  train
+vel1.4+QP (best_1)      5      9      3      24     34
+vel1.3+QP               5     10      6      13     25
+vel1.5+QP               6     10      5      37     30
+vel1.4+QP.05            3      7      4      22     27
+vel1.4+QP.15            5      9      5      22     29
+vel1.4 acc1.3+QP        4     11      7      21     32
+vel1.4 acc1.7+QP        2      5      5      24     29
+NONE
+                    tg d2  tg d1  tg d3  mid d2  train
+vel1.4+QP (best_1)      0      1      0       1     40
+vel1.3+QP               1      0      0       0     28
+vel1.5+QP               0      0      0       5     47
+vel1.4+QP.05            0      0      0       1     38
+vel1.4+QP.15            0      1      0       1     44
+vel1.4 acc1.3+QP        0      1      0       0     37
+vel1.4 acc1.7+QP        0      1      0       1     39
+
+```

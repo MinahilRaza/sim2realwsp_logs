@@ -1,0 +1,18 @@
+OUTPUT of code run 48 of at most 150:
+```
+turning states train 6874 target 6745
+NN key dist median 0.119
+recompute check max err 0.0
+turn-strength: target 0.403  NN-train 1.462
+handle_to_eef      swapped -> strength 0.660
+door_to_eef        swapped -> strength 0.507
+rel both           swapped -> strength 0.740
+gripper            swapped -> strength 0.868
+vel/acc            swapped -> strength 0.467
+handle_qpos        swapped -> strength 0.418
+eef_pos            swapped -> strength 0.443
+eef quats          swapped -> strength 0.506
+joint pos/cos/sin  swapped -> strength 0.497
+reverse: train NN with target rel+gripper -> 0.896
+
+```

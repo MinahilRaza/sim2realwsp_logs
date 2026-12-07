@@ -1,0 +1,20 @@
+OUTPUT of code run 25 of at most 150:
+```
+n states 45
+dz base 7.8  closing -7.9
+top units by dz effect when patched to closing value:
+103 dz eff -1.05 mean|dh0| 0.76 W0 qvel cols [-0.52  0.23] pre0 base mean 0.11 closing 1.81
+140 dz eff -0.87 mean|dh0| 0.98 W0 qvel cols [-0.44  0.26] pre0 base mean -0.83 closing 0.77
+234 dz eff -0.76 mean|dh0| 1.20 W0 qvel cols [-0.27  0.79] pre0 base mean -0.41 closing 2.04
+133 dz eff -0.72 mean|dh0| 0.64 W0 qvel cols [ 0.14 -0.27] pre0 base mean 0.40 closing -0.54
+4 dz eff -0.70 mean|dh0| 0.56 W0 qvel cols [ 0.28 -0.28] pre0 base mean -0.45 closing -1.73
+181 dz eff -0.68 mean|dh0| 0.37 W0 qvel cols [-0.29  0.02] pre0 base mean 0.05 closing 0.74
+54 dz eff -0.67 mean|dh0| 0.54 W0 qvel cols [ 0.36 -0.  ] pre0 base mean 0.22 closing -0.59
+58 dz eff -0.63 mean|dh0| 0.55 W0 qvel cols [-0.26  0.18] pre0 base mean 0.03 closing 1.05
+34 dz eff -0.61 mean|dh0| 0.88 W0 qvel cols [ 0.34 -0.27] pre0 base mean 0.47 closing -0.92
+84 dz eff -0.60 mean|dh0| 0.45 W0 qvel cols [-0.22  0.16] pre0 base mean 0.48 closing 1.35
+96 dz eff -0.58 mean|dh0| 0.76 W0 qvel cols [ 0.01 -0.57] pre0 base mean 0.19 closing -1.16
+194 dz eff -0.54 mean|dh0| 0.32 W0 qvel cols [ 0.09 -0.17] pre0 base mean 0.75 closing 0.15
+sum of individual effects -14.0  n units with |dh0|>0.02: 250
+
+```

@@ -1,0 +1,6 @@
+OUTPUT of code run 14 of at most 150:
+```
+L 0.0965 base [-0.5   -0.1    0.912] max err 0.00054 rms 8.4e-05
+target max err 0.00042
+
+```

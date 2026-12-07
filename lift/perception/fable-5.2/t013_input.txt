@@ -1,0 +1,18 @@
+OUTPUT of code run 12 of at most 150:
+```
+train[0:20] lifted   mean |eef step| x,y,z [mm]: [0.356 0.39  0.305]   rms 2nd difference x,y,z [mm]: [0.401 0.694 0.302]
+train(100) lifted    mean |eef step| x,y,z [mm]: [0.351 0.404 0.306]   rms 2nd difference x,y,z [mm]: [0.413 0.729 0.302]
+target lifted        mean |eef step| x,y,z [mm]: [0.432 0.617 0.41 ]   rms 2nd difference x,y,z [mm]: [0.443 0.938 0.351]
+train[0:20] steps 40-95  mean |eef step| x,y,z [mm]: [1.437 0.299 2.057]   rms 2nd difference [mm]: [0.177 0.381 0.231]
+target steps 40-95       mean |eef step| x,y,z [mm]: [1.427 0.529 2.045]   rms 2nd difference [mm]: [0.199 0.751 0.188]
+
+per-episode sd of eef position while lifted [mm] x,y,z: train[0:20] [7.3  1.64 3.33] | train(100) [6.69 1.56 3.14] | target [8.32 2.09 3.79]
+train(100)  joint_vel rms [0.028 0.036 0.046 0.039 0.032 0.029 0.032]
+target      joint_vel rms [0.026 0.04  0.047 0.044 0.036 0.03  0.034]
+
+edit A minus original on recorded target observations:
+  reach   n= 1256  commanded eef d(x,y,z) change [-1.39  0.9  -0.74] mm/step ; a7 change +0.046 ; a7<0 fraction 0.996 -> 0.990
+  near    n= 2229  commanded eef d(x,y,z) change [-2.54  0.34 -1.29] mm/step ; a7 change +0.081 ; a7<0 fraction 0.432 -> 0.384
+  lifted  n= 6515  commanded eef d(x,y,z) change [-2.67  0.77 -1.29] mm/step ; a7 change +0.050 ; a7<0 fraction 0.185 -> 0.157
+
+```

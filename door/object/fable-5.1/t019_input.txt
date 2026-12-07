@@ -1,0 +1,20 @@
+OUTPUT of code run 18 of at most 150:
+```
+a[3] early turn: target [0.08 0.47 1.   0.43 1.   0.8  1.   0.72 0.51 0.23] train-matched [0.7  0.7  0.7  0.7  1.   0.88 0.88 0.88 0.85 1.  ]
+[('joint_acc', np.float64(-0.164)), ('gripper_qpos', np.float64(-0.154)), ('handle_to_eef_pos', np.float64(0.148)), ('gripper_qvel', np.float64(-0.146)), ('joint_vel', np.float64(0.128)), ('door_to_eef_pos', np.float64(0.056)), ('eef_pos', np.float64(0.036)), ('joint_pos_cos', np.float64(0.01))]
+TRAIN at-handle states:
+  obs[13] handle_qpos +0.2: mean d action [0.017 0.041 0.008 0.04  0.048]  (outs 1,2,3,5,7)
+  obs[13] handle_qpos +-0.2: mean d action [-0.022 -0.042 -0.009 -0.042 -0.048]  (outs 1,2,3,5,7)
+  obs[12] handle_to_eef_pos +-0.02: mean d action [ 0.038 -0.005 -0.074 -0.028  0.067]  (outs 1,2,3,5,7)
+  obs[11] handle_to_eef_pos +-0.02: mean d action [-0.021 -0.008 -0.006 -0.014  0.015]  (outs 1,2,3,5,7)
+  obs[60] gripper_qpos +-0.01: mean d action [-0.007 -0.039 -0.047 -0.075 -0.02 ]  (outs 1,2,3,5,7)
+  obs[61] gripper_qpos +0.01: mean d action [ 0.031 -0.078 -0.448 -0.191 -0.327]  (outs 1,2,3,5,7)
+TARGET at-handle states:
+  obs[13] handle_qpos +0.2: mean d action [0.053 0.051 0.026 0.05  0.052]  (outs 1,2,3,5,7)
+  obs[13] handle_qpos +-0.2: mean d action [-0.063 -0.053 -0.027 -0.052 -0.053]  (outs 1,2,3,5,7)
+  obs[12] handle_to_eef_pos +-0.02: mean d action [ 0.12   0.01  -0.106 -0.021  0.074]  (outs 1,2,3,5,7)
+  obs[11] handle_to_eef_pos +-0.02: mean d action [-0.059 -0.013 -0.014 -0.021  0.022]  (outs 1,2,3,5,7)
+  obs[60] gripper_qpos +-0.01: mean d action [-0.037 -0.053 -0.086 -0.1   -0.023]  (outs 1,2,3,5,7)
+  obs[61] gripper_qpos +0.01: mean d action [ 0.084 -0.103 -0.618 -0.213 -0.355]  (outs 1,2,3,5,7)
+
+```

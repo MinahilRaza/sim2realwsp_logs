@@ -1,0 +1,36 @@
+OUTPUT of code run 41 of at most 150:
+```
+['env', 'seed', 'success', 'episode_return', 'obs', 'actions', 'rewards', 'is_success', 'obs_fields']
+train succ 0.91 ret 395.20237248673914
+target succ 0.85 ret 356.4904668927668
+matched train succ (0..19) 0.95 ret 402.19171301179125
+[[  0.   1.   1. 414. 316.]
+ [  1.   1.   1. 414. 414.]
+ [  2.   1.   1. 418. 417.]
+ [  3.   1.   1. 418. 418.]
+ [  4.   1.   1. 424. 424.]
+ [  5.   1.   1. 413. 413.]
+ [  6.   1.   0. 411. 209.]
+ [  7.   1.   1. 416. 416.]
+ [  8.   0.   1. 378. 319.]
+ [  9.   1.   1. 418. 418.]
+ [ 10.   1.   1. 420. 420.]
+ [ 11.   1.   1. 410. 410.]
+ [ 12.   1.   1. 414. 414.]
+ [ 13.   1.   1. 416. 416.]
+ [ 14.   1.   1. 418. 418.]
+ [ 15.   1.   0. 315. 110.]
+ [ 16.   1.   0. 353. 157.]
+ [ 17.   1.   1. 411. 411.]
+ [ 18.   1.   1. 349. 198.]
+ [ 19.   1.   1. 414. 413.]]
+max abs diff at step0 across fields: {'cube_pos': 0.0, 'cube_quat': 0.0, 'gripper_to_cube_pos': 0.0, 'joint_pos': 0.0, 'joint_pos_cos': 0.0, 'joint_pos_sin': 0.0, 'joint_vel': 0.0, 'joint_acc': 0.0, 'eef_pos': 0.0, 'eef_quat': 0.0, 'eef_quat_site': 0.0, 'gripper_qpos': 0.0, 'gripper_qvel': 0.0}
+0 {'cube_pos': 0.0, 'gripper_to_cube_pos': 0.0, 'joint_pos': 0.0, 'joint_vel': 0.0, 'eef_pos': 0.0, 'gripper_qpos': 0.0, 'gripper_qvel': 0.0}
+10 {'cube_pos': 0.0, 'gripper_to_cube_pos': 0.0, 'joint_pos': 0.0, 'joint_vel': 0.0, 'eef_pos': 0.0, 'gripper_qpos': 0.0, 'gripper_qvel': 0.0}
+30 {'cube_pos': 0.0, 'gripper_to_cube_pos': 0.0, 'joint_pos': 0.0, 'joint_vel': 0.0, 'eef_pos': 0.0, 'gripper_qpos': 0.0, 'gripper_qvel': 0.0}
+60 {'cube_pos': 0.0, 'gripper_to_cube_pos': 0.0, 'joint_pos': 0.0, 'joint_vel': 0.0, 'eef_pos': 0.0, 'gripper_qpos': 0.0, 'gripper_qvel': 0.0}
+100 {'cube_pos': 0.0017999999690800905, 'gripper_to_cube_pos': 0.001500000013038516, 'joint_pos': 0.003100000089034438, 'joint_vel': 0.016499999910593033, 'eef_pos': 0.0017000000225380063, 'gripper_qpos': 0.0017000000225380063, 'gripper_qvel': 0.005499999970197678}
+200 {'cube_pos': 0.010200000368058681, 'gripper_to_cube_pos': 0.004600000102072954, 'joint_pos': 0.014000000432133675, 'joint_vel': 0.03799999877810478, 'eef_pos': 0.007000000216066837, 'gripper_qpos': 0.004699999932199717, 'gripper_qvel': 0.000699999975040555}
+400 {'cube_pos': 0.009600000455975533, 'gripper_to_cube_pos': 0.004399999976158142, 'joint_pos': 0.013000000268220901, 'joint_vel': 0.03310000151395798, 'eef_pos': 0.0066999997943639755, 'gripper_qpos': 0.004699999932199717, 'gripper_qvel': 0.0024999999441206455}
+
+```

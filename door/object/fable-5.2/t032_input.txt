@@ -1,0 +1,17 @@
+OUTPUT of code run 31 of at most 150:
+```
+near approach, by yaw tercile: s* (mm) and residual (mm/step)
+  yaw [-0.130,-0.045): exact joints+exact shift s*  -45.0 res  3.2 | exact joints+linear shift s*  -36.1 res  7.8 | composite joints+exact shift s*  -42.5 res  6.3
+       exact dq mean (sigma units): [-0.06 -0.33 -0.15 -1.74 -1.14  0.12  0.85] 
+       composite dq mean         : [ 0.09 -0.25 -0.24 -1.75 -0.59  0.2   0.03] 
+       mean joint config          : [-0.19  0.03 -0.25 -2.66  0.09  2.92  0.78]
+  yaw [-0.045,+0.045): exact joints+exact shift s*  -45.3 res  3.3 | exact joints+linear shift s*  -44.2 res  4.2 | composite joints+exact shift s*  -45.0 res  5.7
+       exact dq mean (sigma units): [-0.09 -0.32 -0.16 -1.68 -1.01  0.12  0.15] 
+       composite dq mean         : [ 0.03 -0.25 -0.21 -1.71 -0.53  0.2  -0.46] 
+       mean joint config          : [-0.19  0.02 -0.26 -2.67  0.09  2.92  0.78]
+  yaw [+0.045,+0.130): exact joints+exact shift s*  -45.6 res  3.4 | exact joints+linear shift s*  -55.0 res  6.8 | composite joints+exact shift s*  -47.6 res  5.1
+       exact dq mean (sigma units): [-0.13 -0.31 -0.18 -1.61 -0.83  0.11 -0.71] 
+       composite dq mean         : [-0.04 -0.24 -0.17 -1.66 -0.47  0.2  -0.99] 
+       mean joint config          : [-0.21  0.01 -0.26 -2.69  0.09  2.93  0.78]
+
+```

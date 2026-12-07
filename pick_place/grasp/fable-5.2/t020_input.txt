@@ -1,0 +1,47 @@
+OUTPUT of code run 19 of at most 150:
+```
+
+A1 pre-close states (n=1032): mean change of pre-clip outputs when opening 80->60 mm: [-0.26  0.27 -0.16 -0.19 -0.18 -0.1  -0.84 -1.03]  std of a7 change 0.41
+   80->45 mm: [-0.45  0.43 -0.27 -0.34 -0.35 -0.36 -1.67 -1.76]
+   units most sensitive to opening (mean dh, std dh, W2[7,u], contribution to a7 change):
+     unit  51: dh -0.535 +- 0.475   w7 +0.068   contrib -0.036
+     unit 255: dh +0.523 +- 0.543   w7 -0.062   contrib -0.032
+     unit 206: dh -0.485 +- 0.602   w7 +0.183   contrib -0.089
+     unit 218: dh -0.467 +- 0.575   w7 +0.065   contrib -0.030
+     unit   9: dh +0.464 +- 0.536   w7 -0.101   contrib -0.047
+     unit  54: dh -0.435 +- 0.608   w7 +0.070   contrib -0.030
+     unit  37: dh -0.428 +- 0.470   w7 +0.073   contrib -0.031
+     unit 134: dh +0.389 +- 0.373   w7 -0.121   contrib -0.047
+     unit  56: dh -0.369 +- 0.554   w7 +0.198   contrib -0.073
+     unit  95: dh -0.362 +- 0.511   w7 +0.108   contrib -0.039
+     unit 112: dh -0.355 +- 0.521   w7 +0.138   contrib -0.049
+     unit 148: dh -0.353 +- 0.427   w7 +0.045   contrib -0.016
+     unit  65: dh -0.322 +- 0.520   w7 +0.042   contrib -0.014
+     unit  35: dh +0.312 +- 0.382   w7 -0.115   contrib -0.036
+   sum of all contributions to a7 change: -1.03
+
+A0/A-mid approach states (n=1544): mean change of pre-clip outputs when opening 80->60 mm: [-0.2   0.29 -0.18 -0.2  -0.13 -0.19 -0.67 -0.94]  std of a7 change 0.36
+   80->45 mm: [-0.32  0.46 -0.28 -0.32 -0.28 -0.57 -1.28 -1.54]
+   units most sensitive to opening (mean dh, std dh, W2[7,u], contribution to a7 change):
+     unit 206: dh -0.692 +- 0.639   w7 +0.183   contrib -0.127
+     unit   9: dh +0.567 +- 0.551   w7 -0.101   contrib -0.057
+     unit 112: dh -0.463 +- 0.580   w7 +0.138   contrib -0.064
+     unit 230: dh +0.449 +- 0.502   w7 -0.047   contrib -0.021
+     unit  56: dh -0.435 +- 0.576   w7 +0.198   contrib -0.086
+     unit 171: dh -0.410 +- 0.482   w7 +0.043   contrib -0.017
+     unit 170: dh -0.389 +- 0.426   w7 +0.055   contrib -0.021
+     unit 241: dh -0.373 +- 0.382   w7 +0.094   contrib -0.035
+     unit  51: dh -0.364 +- 0.442   w7 +0.068   contrib -0.025
+     unit 254: dh +0.361 +- 0.428   w7 -0.024   contrib -0.009
+     unit  65: dh -0.342 +- 0.525   w7 +0.042   contrib -0.014
+     unit 205: dh +0.340 +- 0.432   w7 -0.060   contrib -0.020
+     unit 219: dh -0.340 +- 0.342   w7 +0.000   contrib -0.000
+     unit  50: dh +0.319 +- 0.331   w7 +0.096   contrib +0.031
+   sum of all contributions to a7 change: -0.936
+carry-progress feature ~ milk y only     : R^2 = 0.508  coefs [4.7  0.38]
+carry-progress feature ~ milk z only     : R^2 = 0.680  coefs [ 15.   -14.25]
+carry-progress feature ~ milk x only     : R^2 = 0.043  coefs [-3.35  0.28]
+carry-progress feature ~ milk x,y,z      : R^2 = 0.723  coefs [ -2.37   1.46  11.8  -10.79]
+carry-progress feature ~ milk + eef xyz  : R^2 = 0.736  coefs [  0.74  -4.11   7.01  -2.82   5.68   4.9  -11.16]
+
+```

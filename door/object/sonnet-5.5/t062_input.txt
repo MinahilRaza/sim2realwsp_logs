@@ -1,0 +1,20 @@
+OUTPUT of code run 42 of at most 150:
+```
+edited(): ['W2', 'b2']
+W0: shape (256, 64) dtype float64 finite True identical_to_original True
+b0: shape (256,) dtype float64 finite True identical_to_original True
+W1: shape (256, 256) dtype float64 finite True identical_to_original True
+b1: shape (256,) dtype float64 finite True identical_to_original True
+W2: shape (8, 256) dtype float64 finite True identical_to_original False
+b2: shape (8,) dtype float64 finite True identical_to_original False
+max |closed-form - network| over 2000 obs: 4.8985566269976744e-08
+rank-1 update: delta W2 rows 0-6 = 0.08 * u (x) v_unit; |u|=1.40 |v_unit|=1.00; row 7 (gripper) delta norm = 0.0e+00
+           S_turn  S_pull_hinge_lt0p3  absa_reach
+env                                              
+TG orig     0.320               0.347       0.486
+TG edited   0.954               1.021       0.509
+TR orig     1.000               1.112       0.565
+TR edited   1.411               1.470       0.565
+notes updated
+
+```

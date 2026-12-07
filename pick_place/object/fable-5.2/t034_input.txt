@@ -1,0 +1,18 @@
+OUTPUT of code run 33 of at most 150:
+```
+dtypes {'W0': dtype('float64'), 'b0': dtype('float64'), 'W1': dtype('float64'), 'b1': dtype('float64'), 'W2': dtype('float64'), 'b2': dtype('float64')}
+saved W0 changed entries: 64
+saved b0 changed entries: 1
+saved W1 changed entries: 511
+saved b1 changed entries: 256
+saved W2 changed entries: 8
+saved b2 changed entries: 8
+edited tensors: ['W0', 'W1', 'W2', 'b0', 'b1', 'b2']
+TARGET carton saved-edit close frac vs height {0.09: np.float64(0.0), 0.08: np.float64(0.0), 0.07: np.float64(0.0), 0.06: np.float64(0.0), 0.055: np.float64(0.0), 0.05: np.float64(0.0), 0.045: np.float64(0.02), 0.04: np.float64(0.46), 0.035: np.float64(0.69), 0.03: np.float64(0.73), 0.02: np.float64(0.75)}
+TRAIN carton saved-edit close frac vs height {0.09: np.float64(0.0), 0.08: np.float64(0.0), 0.07: np.float64(0.0), 0.06: np.float64(0.06), 0.055: np.float64(0.52), 0.05: np.float64(0.64), 0.045: np.float64(0.66), 0.04: np.float64(0.67), 0.035: np.float64(0.69), 0.03: np.float64(0.7), 0.02: np.float64(0.74)}
+seed, success, start height of final closing, close steps orig, close steps edited:
+[(0, 1, 0.04, 7, 6), (1, 0, 0.079, 8, 0), (2, 1, 0.032, 2, 2), (3, 1, 0.038, 1, 1), (4, 0, 0.053, 0, 0), (5, 0, 0.054, 6, 0), (6, 1, 0.037, 8, 8), (7, 1, 0.034, 1, 1), (8, 1, 0.029, 7, 7), (9, 1, 0.045, 10, 8), (10, 1, 0.043, 2, 1), (11, 1, 0.033, 6, 6), (12, 1, 0.038, 3, 3), (15, 0, 0.061, 6, 0), (24, 0, 0.052, 10, 3), (25, 0, 0.061, 5, 0), (35, 0, 0.07, 7, 0), (37, 0, 0.051, 2, 0), (39, 0, 0.064, 5, 0), (40, 0, 0.063, 7, 0)]
+copied to /work/best_1: ['b0.npy', 'W0.npy', 'b2.npy', 'b1.npy', 'W1.npy', 'W2.npy']
+notes written
+
+```

@@ -1,0 +1,20 @@
+OUTPUT of code run 15 of at most 150:
+```
+0 a7 -0.15 c_before -1.0 c_after -1.0 q56 0.0208 q57 -0.0208
+1 a7 -0.36 c_before -1.0 c_after -1.0 q56 0.0216 q57 -0.0216
+2 a7 -0.93 c_before -1.0 c_after -1.0 q56 0.0235 q57 -0.0236
+3 a7 -1.0 c_before -1.0 c_after -1.0 q56 0.0264 q57 -0.0265
+10 a7 -1.0 c_before -1.0 c_after -1.0 q56 0.0387 q57 -0.0387
+50 a7 -0.36 c_before -1.0 c_after -1.0 q56 0.0398 q57 -0.0398
+84 a7 -0.02 c_before -1.0 c_after -1.0 q56 0.0399 q57 -0.04
+85 a7 0.05 c_before -1.0 c_after -0.8 q56 0.0399 q57 -0.04
+86 a7 0.32 c_before -0.8 c_after -0.6 q56 0.0389 q57 -0.039
+87 a7 0.11 c_before -0.6 c_after -0.4 q56 0.0367 q57 -0.0367
+88 a7 0.89 c_before -0.4 c_after -0.2 q56 0.0337 q57 -0.0337
+89 a7 1.0 c_before -0.2 c_after 0.0 q56 0.0303 q57 -0.0303
+90 a7 1.0 c_before 0.0 c_after 0.2 q56 0.0266 q57 -0.0266
+train all: frac a7<0 0.204, mean a7 0.550, std 0.531, mean c 0.959, min c 0.804
+target   : frac a7<0 0.195, mean a7 0.551, std 0.538, mean c 0.961, min c 0.800
+matched first20 train:  [0.194 0.558 0.516 0.961 0.8  ]
+
+```

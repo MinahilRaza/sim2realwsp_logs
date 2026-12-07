@@ -1,0 +1,35 @@
+OUTPUT of code run 25 of at most 150:
+```
+TARGET plant, delay 2 (linearised free-arm loop)
+original                       approach: vel-mode: med 0.94 p90 1.00 >=1: 0.12 | pos-mode: med 0.86 p90 0.93 >=1: 0.00 | chatter: med 0.80 p90 0.87 | unsat 5.8
+                               turn    : vel-mode: med 0.96 p90 1.04 >=1: 0.28 | pos-mode: med 0.90 p90 0.98 >=1: 0.07 | chatter: med 0.78 p90 0.88 | unsat 4.8
+P1: rows 0,1,2,3,5 x5/3        approach: vel-mode: med 0.97 p90 1.02 >=1: 0.30 | pos-mode: med 0.89 p90 1.00 >=1: 0.12 | chatter: med 0.88 p90 0.95 | unsat 4.7
+                               turn    : vel-mode: med 0.96 p90 1.08 >=1: 0.29 | pos-mode: med 0.72 p90 1.05 >=1: 0.15 | chatter: med 0.76 p90 0.91 | unsat 3.2
+P1 + wrist vel (j4,j6) x0.6    approach: vel-mode: med 0.94 p90 1.00 >=1: 0.12 | pos-mode: med 0.92 p90 1.00 >=1: 0.14 | chatter: med 0.86 p90 0.93 | unsat 4.7
+                               turn    : vel-mode: med 0.89 p90 1.00 >=1: 0.12 | pos-mode: med 0.88 p90 1.04 >=1: 0.21 | chatter: med 0.72 p90 0.91 | unsat 3.2
+P1 + wrist vel (j4,j6) x0.48   approach: vel-mode: med 0.94 p90 1.00 >=1: 0.11 | pos-mode: med 0.93 p90 1.01 >=1: 0.14 | chatter: med 0.85 p90 0.93 | unsat 4.7
+                               turn    : vel-mode: med 0.87 p90 1.00 >=1: 0.11 | pos-mode: med 0.91 p90 1.04 >=1: 0.21 | chatter: med 0.72 p90 0.91 | unsat 3.2
+P1 + all vel x0.6              approach: vel-mode: med 0.88 p90 0.95 >=1: 0.00 | pos-mode: med 0.91 p90 0.98 >=1: 0.07 | chatter: med 0.83 p90 0.93 | unsat 4.3
+                               turn    : vel-mode: med 0.89 p90 0.99 >=1: 0.07 | pos-mode: med 0.89 p90 1.01 >=1: 0.17 | chatter: med 0.73 p90 0.84 | unsat 3.0
+wrist vel (j4,j6) x0.6 only    approach: vel-mode: med 0.86 p90 0.90 >=1: 0.00 | pos-mode: med 0.89 p90 0.94 >=1: 0.00 | chatter: med 0.78 p90 0.83 | unsat 5.8
+                               turn    : vel-mode: med 0.89 p90 0.97 >=1: 0.03 | pos-mode: med 0.92 p90 1.00 >=1: 0.08 | chatter: med 0.76 p90 0.86 | unsat 4.8
+
+Shift of the mean pre-clip arm command caused by the velocity-reading change alone (edited minus original), a0..a6
+  wrist vel (j4,j6) x0.6   train reach   n= 4916 mean shift [-0.04 -0.03 -0.07 -0.06  0.11  0.01 -0.03]  rms [0.06 0.05 0.09 0.09 0.14 0.03 0.1 ]
+  wrist vel (j4,j6) x0.6   train turn    n= 5452 mean shift [ 0.    0.01 -0.   -0.    0.01  0.   -0.  ]  rms [0.02 0.02 0.03 0.03 0.05 0.01 0.03]
+  wrist vel (j4,j6) x0.6   train pull    n= 3774 mean shift [-0.   -0.    0.01  0.01  0.01  0.    0.01]  rms [0.01 0.01 0.02 0.02 0.03 0.01 0.02]
+  wrist vel (j4,j6) x0.6   train hold    n=29257 mean shift [-0.  0. -0.  0.  0. -0.  0.]  rms [0. 0. 0. 0. 0. 0. 0.]
+  wrist vel (j4,j6) x0.6   target reach  n= 1442 mean shift [-0.03 -0.02 -0.05 -0.03  0.07  0.   -0.01]  rms [0.05 0.04 0.08 0.07 0.11 0.03 0.08]
+  wrist vel (j4,j6) x0.6   target turn   n= 1652 mean shift [0.01 0.02 0.01 0.01 0.01 0.01 0.  ]  rms [0.05 0.05 0.05 0.06 0.12 0.02 0.04]
+  wrist vel (j4,j6) x0.6   target pull   n=  547 mean shift [-0.   -0.    0.01  0.    0.   -0.    0.01]  rms [0.01 0.01 0.02 0.02 0.03 0.01 0.03]
+  wrist vel (j4,j6) x0.6   target hold   n= 2413 mean shift [-0. -0. -0.  0.  0. -0.  0.]  rms [0.   0.   0.   0.   0.   0.   0.01]
+  all vel x0.6             train reach   n= 4916 mean shift [-0.11 -0.01 -0.18 -0.26  0.08 -0.05 -0.04]  rms [0.17 0.07 0.21 0.31 0.14 0.09 0.11]
+  all vel x0.6             train turn    n= 5452 mean shift [ 0.28  0.09 -0.14 -0.1  -0.22  0.19  0.  ]  rms [0.31 0.12 0.19 0.15 0.25 0.21 0.06]
+  all vel x0.6             train pull    n= 3774 mean shift [ 0.12 -0.02  0.01 -0.11 -0.07  0.16  0.04]  rms [0.16 0.05 0.06 0.15 0.1  0.17 0.06]
+  all vel x0.6             train hold    n=29257 mean shift [ 0.   -0.   -0.   -0.01 -0.    0.01  0.  ]  rms [0.02 0.01 0.01 0.03 0.01 0.03 0.01]
+  all vel x0.6             target reach  n= 1442 mean shift [-0.06 -0.01 -0.13 -0.19  0.04 -0.03 -0.01]  rms [0.14 0.06 0.16 0.24 0.14 0.07 0.1 ]
+  all vel x0.6             target turn   n= 1652 mean shift [ 0.22  0.06 -0.09 -0.07 -0.19  0.15 -0.  ]  rms [0.25 0.09 0.16 0.16 0.25 0.16 0.06]
+  all vel x0.6             target pull   n=  547 mean shift [ 0.03 -0.03 -0.03 -0.09 -0.06  0.1   0.04]  rms [0.06 0.05 0.05 0.11 0.08 0.12 0.05]
+  all vel x0.6             target hold   n= 2413 mean shift [-0.01 -0.01 -0.01 -0.01  0.01  0.01  0.  ]  rms [0.02 0.02 0.02 0.03 0.01 0.02 0.01]
+
+```

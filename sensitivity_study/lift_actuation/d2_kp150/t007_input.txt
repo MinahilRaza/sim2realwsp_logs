@@ -1,0 +1,34 @@
+OUTPUT of code run 6 of at most 150:
+```
+{'obs_mean': (60,), 'obs_var': (60,), 'epsilon': (), 'clip_obs': ()}
+g2c vs cube-eef 5.21540641784668e-08 vs eef-cube 0.21003521978855133
+train tau 0.1
+  cube_pos             no-pred 0.052  v-pred 0.052
+  cube_quat            no-pred 0.055  v-pred 0.055
+  gripper_to_cube_pos  no-pred 0.067  v-pred 0.067
+  joint_pos            no-pred 0.062  v-pred 0.107
+  joint_pos_cos        no-pred 0.058  v-pred 0.091
+  joint_pos_sin        no-pred 0.062  v-pred 0.108
+  joint_vel            no-pred 0.717  v-pred 0.717
+  joint_acc            no-pred 0.916  v-pred 0.916
+  eef_pos              no-pred 0.064  v-pred 0.064
+  eef_quat             no-pred 0.088  v-pred 0.088
+  eef_quat_site        no-pred 0.068  v-pred 0.068
+  gripper_qpos         no-pred 0.145  v-pred 0.145
+  gripper_qvel         no-pred 0.502  v-pred 0.502
+target tau 0.1
+  cube_pos             no-pred 0.220  v-pred 0.220
+  cube_quat            no-pred 0.118  v-pred 0.118
+  gripper_to_cube_pos  no-pred 0.359  v-pred 0.359
+  joint_pos            no-pred 0.297  v-pred 0.255
+  joint_pos_cos        no-pred 0.269  v-pred 0.221
+  joint_pos_sin        no-pred 0.297  v-pred 0.255
+  joint_vel            no-pred 2.628  v-pred 2.628
+  joint_acc            no-pred 1.673  v-pred 1.673
+  eef_pos              no-pred 0.325  v-pred 0.325
+  eef_quat             no-pred 0.430  v-pred 0.430
+  eef_quat_site        no-pred 0.246  v-pred 0.246
+  gripper_qpos         no-pred 0.216  v-pred 0.216
+  gripper_qvel         no-pred 1.093  v-pred 1.093
+
+```

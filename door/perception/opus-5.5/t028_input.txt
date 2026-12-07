@@ -1,0 +1,17 @@
+OUTPUT of code run 27 of at most 150:
+```
+FixA @target with residual bias -3 mm: predicted success 0.977, clearance 5% 0.018
+FixA @target with residual bias -2 mm: predicted success 0.970, clearance 5% 0.017
+FixA @target with residual bias +0 mm: predicted success 0.951, clearance 5% 0.015
+FixA @target with residual bias +2 mm: predicted success 0.923, clearance 5% 0.013
+FixA @target with residual bias +3 mm: predicted success 0.904, clearance 5% 0.012
+W0 unchanged
+b0 changed
+W1 unchanged
+b1 unchanged
+W2 unchanged
+b2 unchanged
+b0 equals Fix A formula: True  max|Δb0| 0.237
+notes saved
+
+```

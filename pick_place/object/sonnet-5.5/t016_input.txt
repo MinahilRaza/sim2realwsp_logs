@@ -1,0 +1,17 @@
+OUTPUT of code run 15 of at most 150:
+```
+(1182, 64) (4551, 64)
+abs -0.03 mean d(dp) mm [ 0.34 -0.64  0.56] mean d(grip) -0.064 mean |d a| 0.027
+abs -0.019 mean d(dp) mm [ 0.21 -0.44  0.36] mean d(grip) -0.043 mean |d a| 0.017
+abs -0.01 mean d(dp) mm [ 0.11 -0.24  0.19] mean d(grip) -0.023 mean |d a| 0.009
+abs 0.019 mean d(dp) mm [-0.18  0.54 -0.36] mean d(grip) 0.051 mean |d a| 0.017
+rel -0.03 mean d(dp) mm [-1.61 -3.78 -0.49] mean d(grip) -0.022 mean |d a| 0.032
+rel -0.019 mean d(dp) mm [-0.99 -2.37 -0.3 ] mean d(grip) -0.015 mean |d a| 0.02
+rel -0.01 mean d(dp) mm [-0.51 -1.24 -0.15] mean d(grip) -0.009 mean |d a| 0.011
+rel 0.019 mean d(dp) mm [0.91 2.25 0.27] mean d(grip) 0.02 mean |d a| 0.02
+both -0.03 mean d(dp) mm [-1.21 -4.28  0.1 ] mean d(grip) -0.08 mean |d a| 0.041
+both -0.019 mean d(dp) mm [-0.76 -2.75  0.06] mean d(grip) -0.054 mean |d a| 0.027
+both -0.01 mean d(dp) mm [-0.4  -1.46  0.04] mean d(grip) -0.031 mean |d a| 0.014
+both 0.019 mean d(dp) mm [ 0.75  2.84 -0.07] mean d(grip) 0.076 mean |d a| 0.027
+
+```

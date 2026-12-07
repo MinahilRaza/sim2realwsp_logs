@@ -1,0 +1,9 @@
+OUTPUT of code run 98 of at most 150:
+```
+TARGET: >2cm above: n 430 close-cmd orig 0.38 edit 0.40 | 0-2 above: n 94 close-cmd orig 0.55 edit 0.50 | 0-2 below: n 81 close-cmd orig 0.69 edit 0.63 | 2-4 below: n 22 close-cmd orig 0.82 edit 0.82 | >4 below: n 20 close-cmd orig 0.55 edit 0.55
+TRAIN : >2cm above: n 1010 close-cmd orig 0.27 edit 0.32 | 0-2 above: n 682 close-cmd orig 0.40 edit 0.41 | 0-2 below: n 587 close-cmd orig 0.50 edit 0.46 | 2-4 below: n 246 close-cmd orig 0.76 edit 0.74 | >4 below: n 136 close-cmd orig 0.61 edit 0.57
+edited: ['W0', 'b0']
+saved == W_sel: True | untouched W1..b2 equal orig: True
+['b0.npy', 'W0.npy']
+
+```

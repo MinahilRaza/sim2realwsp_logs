@@ -1,0 +1,17 @@
+OUTPUT of code run 107 of at most 150:
+```
+TRAIN states at reversal .. reversal+2 (n=84 episodes): lift command = a1<0 and a3<0
+                                    a1    a3  a1_neg  a3_neg    a7
+variant                                                           
+orig                             -2.08 -0.88    1.00    0.79  4.74
+joint_vel from descent            2.27  1.64    0.00    0.06 -0.07
+joint_acc from descent           -2.16 -0.99    0.98    0.78  4.89
+joint_vel+acc from descent        2.08  1.51    0.01    0.15 -0.17
+gripper open and still           -2.20 -0.28    1.00    0.61  5.77
+gripper velocity zero            -2.14 -0.69    1.00    0.73  4.85
+carton-relative pos from descent -2.08 -0.89    1.00    0.77  4.73
+arm pose from descent            -2.10 -0.82    1.00    0.75  4.77
+arm pre-activations in the last 30 approach steps: share |pre|>1 per joint [0.34 0.94 0.19 0.74 0.56 0.5  0.99] ; median |pre| per joint [0.74 2.14 0.42 2.36 1.19 1.11 7.36]
+train: first place step median 118, p90 171 ; x3.1 -> median 365, p90 531 ; share of placed episodes that would exceed 500 steps at 3.1x: 0.16
+
+```

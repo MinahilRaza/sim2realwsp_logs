@@ -1,0 +1,14 @@
+OUTPUT of code run 63 of at most 150:
+```
+TRAIN stalls (100 eps):
+Empty DataFrame
+Columns: [ep, t0, t1, len, uz, uz_noacc, g2cz, tilt, relyaw, end]
+Index: []
+TARGET stalls (20 eps):
+   ep   t0   t1  len     uz  uz_noacc   g2cz    tilt     relyaw       end
+0   6  127  466  339  2.656     1.402 -0.012   1.641  18.884001  released
+1  16   94  463  369 -2.163    -2.574 -0.013  26.723  41.759998    lifted
+2  18   88  350  262 -7.567    -7.987 -0.024  20.774  42.126999  released
+stall steps per episode: train 0.0  target 48.5
+
+```

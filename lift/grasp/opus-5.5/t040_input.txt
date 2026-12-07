@@ -1,0 +1,21 @@
+OUTPUT of code run 39 of at most 150:
+```
+train ep57: orig a7 +1.00 neg 0.00 uz -0.0 | xy zeroed a7 +0.26 neg 0.00 uz +2.2
+train ep65: orig a7 +1.00 neg 0.00 uz -0.1 | xy zeroed a7 +0.27 neg 0.00 uz +3.2
+train ep89: orig a7 +1.00 neg 0.00 uz +0.0 | xy zeroed a7 +0.45 neg 0.00 uz +8.8
+target ep15: orig a7 +0.54 neg 0.00 uz +0.1 | xy zeroed a7 -0.67 neg 1.00 uz +12.6
+target ep16: orig a7 +0.77 neg 0.00 uz -3.2 | xy zeroed a7 +0.55 neg 0.00 uz +2.3
+  train reach far                  mean|da| arm 0.107 a7 0.085 | sign flips a7 0.011
+  train open near cube             mean|da| arm 0.009 a7 0.008 | sign flips a7 0.010
+  train closing, cube on table     mean|da| arm 0.017 a7 0.010 | sign flips a7 0.003
+  train lifted held                mean|da| arm 0.037 a7 0.047 | sign flips a7 0.032
+  train low held 0.823-0.84        mean|da| arm 0.053 a7 0.051 | sign flips a7 0.012
+  train closed empty               mean|da| arm 0.405 a7 0.474 | sign flips a7 0.042
+  target reach far                  mean|da| arm 0.126 a7 0.238 | sign flips a7 0.193
+  target open near cube             mean|da| arm 0.007 a7 0.006 | sign flips a7 0.026
+  target closing, cube on table     mean|da| arm 0.013 a7 0.011 | sign flips a7 0.000
+  target lifted held                mean|da| arm 0.042 a7 0.045 | sign flips a7 0.038
+  target low held 0.823-0.84        mean|da| arm 0.091 a7 0.108 | sign flips a7 0.009
+  target closed empty               mean|da| arm 0.471 a7 0.915 | sign flips a7 0.747
+
+```

@@ -1,0 +1,30 @@
+OUTPUT of code run 53 of at most 150:
+```
+train episodes with a close: 100 / 100
+  rel  -60: mean dC (x,y,z) mm/step [-0.008  0.251 -0.009]  max|dCz| 0.16
+  rel  -40: mean dC (x,y,z) mm/step [-0.006  0.312 -0.008]  max|dCz| 0.08
+  rel  -20: mean dC (x,y,z) mm/step [-0.029  0.525 -0.02 ]  max|dCz| 0.28
+  rel  -10: mean dC (x,y,z) mm/step [-0.099  0.665 -0.063]  max|dCz| 0.31
+  rel   -5: mean dC (x,y,z) mm/step [-0.235  0.796 -0.151]  max|dCz| 0.82
+  rel   +0: mean dC (x,y,z) mm/step [-0.269  0.813 -0.185]  max|dCz| 2.10
+  rel   +5: mean dC (x,y,z) mm/step [3.133 0.52  3.116]  max|dCz| 4.93
+  rel  +10: mean dC (x,y,z) mm/step [2.651 0.842 2.333]  max|dCz| 5.58
+  rel  +20: mean dC (x,y,z) mm/step [4.265 0.599 4.757]  max|dCz| 5.81
+  rel  +40: mean dC (x,y,z) mm/step [4.375 0.981 4.772]  max|dCz| 5.60
+  rel  +80: mean dC (x,y,z) mm/step [4.252 0.878 4.59 ]  max|dCz| 5.57
+  max |dC| before close-5 over episodes (x,y,z): [1.907 1.415 1.201]  95th pct of per-episode max: [1.817 1.184 1.145]
+target episodes with a close: 20 / 20
+  rel  -60: mean dC (x,y,z) mm/step [-0.042  0.256 -0.026]  max|dCz| 0.31
+  rel  -40: mean dC (x,y,z) mm/step [-0.016  0.243 -0.012]  max|dCz| 0.07
+  rel  -20: mean dC (x,y,z) mm/step [-0.017  0.433 -0.013]  max|dCz| 0.13
+  rel  -10: mean dC (x,y,z) mm/step [-0.068  0.586 -0.043]  max|dCz| 0.34
+  rel   -5: mean dC (x,y,z) mm/step [-0.182  0.794 -0.147]  max|dCz| 1.08
+  rel   +0: mean dC (x,y,z) mm/step [-0.079  0.714  0.006]  max|dCz| 4.07
+  rel   +5: mean dC (x,y,z) mm/step [2.854 0.572 2.902]  max|dCz| 5.42
+  rel  +10: mean dC (x,y,z) mm/step [2.866 0.843 2.788]  max|dCz| 5.16
+  rel  +20: mean dC (x,y,z) mm/step [3.825 0.667 3.983]  max|dCz| 5.84
+  rel  +40: mean dC (x,y,z) mm/step [3.476 0.748 3.777]  max|dCz| 5.33
+  rel  +80: mean dC (x,y,z) mm/step [4.147 0.973 4.383]  max|dCz| 5.26
+  max |dC| before close-5 over episodes (x,y,z): [1.811 1.276 1.19 ]  95th pct of per-episode max: [1.801 1.048 1.141]
+
+```

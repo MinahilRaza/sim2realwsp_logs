@@ -1,0 +1,13 @@
+OUTPUT of code run 23 of at most 150:
+```
+identity remap max action diff: 1.3322676295501878e-15
+ config                  slow arm  slow a7  a7 sign | osc arm/a7 | target-plant loop radius: mean, median, frac>1
+ orig                   0.000    0.000   1.000  | 0.440/0.486 | 1.03 1.04 0.60
+ avgv                   0.046    0.042   0.968  | 0.414/0.471 | 1.01 1.00 0.51
+ avgv, acc x0.5         0.137    0.228   0.807  | 0.350/0.326 | 0.96 0.94 0.30
+ avgv, acc x0.3         0.182    0.314   0.788  | 0.307/0.266 | 0.95 0.94 0.30
+ avgv, acc x0           0.241    0.402   0.774  | 0.246/0.210 | 0.95 0.94 0.30
+ acc x0.3               0.119    0.222   0.807  | 0.376/0.329 | 0.96 0.95 0.30
+ avgv, v x0.7, acc x.3  0.226    0.445   0.684  | 0.295/0.225 | 0.93 0.91 0.24
+
+```

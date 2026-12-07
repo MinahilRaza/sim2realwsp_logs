@@ -1,0 +1,52 @@
+[The harness was restarted: the Python kernel is new and its variables are lost; files in /work are kept.]
+
+OUTPUT of code run 2 of at most 150:
+```
+seed 0: train succ True ret 432 | target succ True ret 424 | obs0 maxdiff 0.0104
+seed 1: train succ True ret 412 | target succ True ret 418 | obs0 maxdiff 0.0110
+seed 2: train succ True ret 430 | target succ True ret 442 | obs0 maxdiff 0.0106
+seed 3: train succ True ret 452 | target succ True ret 449 | obs0 maxdiff 0.0161
+seed 4: train succ True ret 414 | target succ True ret 418 | obs0 maxdiff 0.0080
+seed 5: train succ True ret 404 | target succ False ret 77 | obs0 maxdiff 0.0076
+seed 6: train succ True ret 424 | target succ True ret 425 | obs0 maxdiff 0.0132
+seed 7: train succ True ret 446 | target succ False ret 60 | obs0 maxdiff 0.0100
+seed 8: train succ True ret 448 | target succ True ret 438 | obs0 maxdiff 0.0048
+seed 9: train succ True ret 444 | target succ True ret 450 | obs0 maxdiff 0.0076
+seed 10: train succ True ret 444 | target succ True ret 441 | obs0 maxdiff 0.0067
+seed 11: train succ False ret 323 | target succ False ret 93 | obs0 maxdiff 0.0101
+seed 12: train succ True ret 415 | target succ False ret 114 | obs0 maxdiff 0.0100
+seed 13: train succ True ret 447 | target succ True ret 438 | obs0 maxdiff 0.0155
+seed 28: train succ True ret 163 | target succ False ret 114 | obs0 maxdiff 0.0064
+seed 30: train succ False ret 337 | target succ False ret 294 | obs0 maxdiff 0.0147
+seed 33: train succ False ret 122 | target succ False ret 90 | obs0 maxdiff 0.0112
+seed 36: train succ False ret 248 | target succ False ret 174 | obs0 maxdiff 0.0067
+seed 37: train succ True ret 448 | target succ False ret 132 | obs0 maxdiff 0.0127
+seed 43: train succ True ret 446 | target succ False ret 124 | obs0 maxdiff 0.0107
+pot_pos slice(0, 3, None)
+pot_quat slice(3, 7, None)
+handle0_xpos slice(7, 10, None)
+handle1_xpos slice(10, 13, None)
+gripper0_to_handle0 slice(13, 16, None)
+gripper1_to_handle1 slice(16, 19, None)
+robot0_joint_pos slice(19, 26, None)
+robot0_joint_pos_cos slice(26, 33, None)
+robot0_joint_pos_sin slice(33, 40, None)
+robot0_joint_vel slice(40, 47, None)
+robot0_joint_acc slice(47, 54, None)
+robot0_eef_pos slice(54, 57, None)
+robot0_eef_quat slice(57, 61, None)
+robot0_eef_quat_site slice(61, 65, None)
+robot0_gripper_qpos slice(65, 67, None)
+robot0_gripper_qvel slice(67, 69, None)
+robot1_joint_pos slice(69, 76, None)
+robot1_joint_pos_cos slice(76, 83, None)
+robot1_joint_pos_sin slice(83, 90, None)
+robot1_joint_vel slice(90, 97, None)
+robot1_joint_acc slice(97, 104, None)
+robot1_eef_pos slice(104, 107, None)
+robot1_eef_quat slice(107, 111, None)
+robot1_eef_quat_site slice(111, 115, None)
+robot1_gripper_qpos slice(115, 117, None)
+robot1_gripper_qvel slice(117, 119, None)
+
+```

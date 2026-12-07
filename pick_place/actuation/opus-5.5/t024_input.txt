@@ -1,0 +1,8 @@
+OUTPUT of code run 23 of at most 150:
+```
+d 0 train (array([0.935, 0.611, 0.065]), np.float64(0.764))  target (array([0.933, 0.674, 0.068]), np.float64(0.833))
+d 1 train (array([0.987, 0.785, 0.012]), np.float64(0.674))  target (array([0.912, 0.56 , 0.09 ]), np.float64(0.849))
+d 2 train (array([0.993, 0.814, 0.005]), np.float64(0.672))  target (array([0.889, 0.461, 0.113]), np.float64(0.823))
+d 3 train (array([ 1.004,  0.825, -0.006]), np.float64(0.672))  target (array([0.987, 0.803, 0.01 ]), np.float64(0.694))
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 68 of at most 150:
+```
+orig       target {'good': 3, 'high': 72, 'offset': 24, 'none': 1}  median good-closure step 131
+orig       train  {'good': 77, 'high': 4, 'offset': 13, 'none': 6}  median good-closure step 75
+vel1.4     target {'good': 34, 'high': 62, 'offset': 4, 'none': 0}  median good-closure step 130
+vel1.4     train  {'good': 30, 'high': 5, 'offset': 32, 'none': 33}  median good-closure step 84
+vel1.4+QP  target {'good': 42, 'high': 53, 'offset': 5, 'none': 0}  median good-closure step 116
+vel1.4+QP  train  {'good': 25, 'high': 1, 'offset': 34, 'none': 40}  median good-closure step 89
+vel1.6     target {'good': 40, 'high': 46, 'offset': 14, 'none': 0}  median good-closure step 108
+vel1.6     train  {'good': 15, 'high': 2, 'offset': 34, 'none': 49}  median good-closure step 88
+vel1.9     target {'good': 28, 'high': 21, 'offset': 41, 'none': 10}  median good-closure step 108
+vel1.9     train  {'good': 3, 'high': 0, 'offset': 28, 'none': 69}  median good-closure step 111
+
+```

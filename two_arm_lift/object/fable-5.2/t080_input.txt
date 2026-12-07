@@ -1,0 +1,29 @@
+OUTPUT of code run 79 of at most 150:
+```
+TRAIN  robot0 grasping alone, n windows 1082: mean intended dz over 10 steps -> change in tilt (deg) and own-handle height (mm) over those 10 steps
+     intended [-50,+0) n= 899: d tilt median -0.00 p90 +0.48 | d handle z median -0.0 p90 +1.5 | tilt at start median 0.1
+     intended [+0,+5) n=  67: d tilt median +0.48 p90 +1.49 | d handle z median +2.7 p90 +6.9 | tilt at start median 1.0
+     intended [+5,+10) n=  35: d tilt median +0.26 p90 +1.32 | d handle z median +3.3 p90 +6.4 | tilt at start median 4.9
+     intended [+10,+15) n=  22: d tilt median +1.29 p90 +2.49 | d handle z median +4.7 p90 +11.0 | tilt at start median 9.8
+     intended [+15,+20) n=  21: d tilt median +1.87 p90 +3.22 | d handle z median +6.2 p90 +13.3 | tilt at start median 2.4
+     intended [+20,+60) n=  38: d tilt median +1.53 p90 +6.72 | d handle z median +20.0 p90 +25.9 | tilt at start median 0.5
+TRAIN  robot1 grasping alone, n windows 1671: mean intended dz over 10 steps -> change in tilt (deg) and own-handle height (mm) over those 10 steps
+     intended [-50,+0) n=1017: d tilt median -0.05 p90 +1.05 | d handle z median -0.1 p90 +4.0 | tilt at start median 6.7
+     intended [+0,+5) n= 385: d tilt median -0.00 p90 +0.83 | d handle z median +0.1 p90 +6.1 | tilt at start median 4.9
+     intended [+5,+10) n= 227: d tilt median +0.55 p90 +2.90 | d handle z median +2.7 p90 +9.9 | tilt at start median 5.4
+     intended [+10,+15) n=  38: d tilt median +1.13 p90 +3.09 | d handle z median +6.8 p90 +11.7 | tilt at start median 2.6
+TARGET robot0 grasping alone, n windows 5: mean intended dz over 10 steps -> change in tilt (deg) and own-handle height (mm) over those 10 steps
+TARGET robot1 grasping alone, n windows 1261: mean intended dz over 10 steps -> change in tilt (deg) and own-handle height (mm) over those 10 steps
+     intended [-50,+0) n= 873: d tilt median -0.01 p90 +0.17 | d handle z median -0.0 p90 +0.8 | tilt at start median 0.6
+     intended [+0,+5) n= 138: d tilt median +0.05 p90 +0.29 | d handle z median +0.3 p90 +1.4 | tilt at start median 5.6
+     intended [+5,+10) n= 119: d tilt median +0.29 p90 +1.23 | d handle z median +1.2 p90 +5.3 | tilt at start median 3.0
+     intended [+10,+15) n=  96: d tilt median +0.57 p90 +2.26 | d handle z median +2.6 p90 +10.1 | tilt at start median 2.6
+     intended [+15,+20) n=  32: d tilt median +2.11 p90 +2.66 | d handle z median +8.4 p90 +11.4 | tilt at start median 2.7
+TARGET robot0 lone-grasp states (n=24) orig : intended dz pct 10/25/50/75/90 [-4.2 -2.9 12.5 18.9 29.1]; share > 15: 0.42, > 20: 0.21
+TARGET robot0 lone-grasp states (n=24) B    : intended dz pct 10/25/50/75/90 [ 0.7  5.3 11.1 17.9 23.1]; share > 15: 0.33, > 20: 0.21
+TARGET robot0 lone-grasp states (n=24) FINAL: intended dz pct 10/25/50/75/90 [ 3.5  7.  12.6 23.2 25.7]; share > 15: 0.46, > 20: 0.29
+TARGET robot1 lone-grasp states (n=1636) orig : intended dz pct 10/25/50/75/90 [-28.1 -18.6  -4.5   7.4  14.6]; share > 15: 0.09, > 20: 0.05
+TARGET robot1 lone-grasp states (n=1636) B    : intended dz pct 10/25/50/75/90 [-8.8 -2.3  7.2 15.2 23.4]; share > 15: 0.25, > 20: 0.14
+TARGET robot1 lone-grasp states (n=1636) FINAL: intended dz pct 10/25/50/75/90 [-1.4  3.5  8.8 16.4 24.6]; share > 15: 0.29, > 20: 0.17
+
+```

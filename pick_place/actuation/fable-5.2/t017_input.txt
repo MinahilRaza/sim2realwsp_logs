@@ -1,0 +1,15 @@
+OUTPUT of code run 16 of at most 150:
+```
+TRAIN: closing begins (finger<0.0375): n 93  median step 58.0
+  carton in gripper frame at that step: median [-0.05  0.01  0.08]  10-90%: [-0.06 -0.    0.05] [-0.03  0.02  0.1 ]
+  hand height above carton centre: median 0.092 [0.06 0.12]
+
+TARGET episodes: first sustained (2 steps) close command along the recorded approach, and carton in gripper frame (x,y,z) there
+  orig           median step    12  median geometry [0.13 0.12 0.15]  | per-ep steps [13 11 13 12 15  8  8 11 15 12 14 16 12 12  8  8 12 14 13  8]
+  orig_open      median step     8  median geometry [0.13 0.13 0.15]  | per-ep steps [8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8]
+  v71_open       median step     8  median geometry [0.13 0.11 0.15]  | per-ep steps [ 8  8 41  8  8  8  9  8  8 10 50  8 70  8  8 56  8  8  8  8]
+  v71_a50_open   median step     8  median geometry [0.13 0.12 0.15]  | per-ep steps [ 8  8 41  8  8  8  9  8  8 10 50  8 13  8  8 55  8  8  8  8]
+   per-episode z in gripper frame at first close cmd (v71_open): [0.14 0.16 0.1  0.17 0.17 0.15 0.18 0.13 0.12 0.14 0.12 0.18 0.09 0.17 0.18 0.11 0.14 0.17 0.14 0.15]
+  TRAIN orig_open: median step    28  median geometry [-0.03  0.01  0.11]  10-90% z [0.07 0.17]
+
+```

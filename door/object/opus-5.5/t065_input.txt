@@ -1,0 +1,9 @@
+OUTPUT of code run 64 of at most 150:
+```
+shift +0.0: TARGET turn set point finger median 0.0190 (pct25 0.0100) strength 0.287 | TRAIN turn set point 0.0260 strength 1.260
+shift -0.2: TARGET turn set point finger median 0.0240 (pct25 0.0140) strength 0.466 | TRAIN turn set point 0.0300 strength 1.401
+shift -0.4: TARGET turn set point finger median 0.0300 (pct25 0.0200) strength 0.612 | TRAIN turn set point 0.0340 strength 1.522
+shift -0.6: TARGET turn set point finger median 0.0350 (pct25 0.0240) strength 0.729 | TRAIN turn set point 0.0380 strength 1.614
+actual target turning strength 0.408 train 1.507
+
+```

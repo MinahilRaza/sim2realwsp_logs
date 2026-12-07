@@ -1,0 +1,6 @@
+OUTPUT of code run 38 of at most 150:
+```
+edited: ['W0', 'b0']  max diff saved vs obs-substitution 7.771561172376096e-16
+notes saved
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 79 of at most 150:
+```
+                   x_out  x_side  x_up  y_out  y_side  y_up  z_up
+arm quat                                                         
+0   eef_quat        0.58    0.69  0.11   0.69    0.58 -0.02 -0.99
+    eef_quat_site   0.69    0.58  0.02   0.58    0.69  0.11 -0.99
+1   eef_quat        0.73    0.57 -0.02   0.57    0.74 -0.03 -1.00
+    eef_quat_site   0.57    0.74  0.03   0.73    0.57 -0.02 -1.00
+finger qpos at first grasp: pct 10/50/90 [0.0135 0.019  0.0245]
+arm0 handle-eef at first grasp (mm): out pct10/50/90 [-12.  -2.  22.], side [-8. 23. 52.], up [-5.  5. 17.]
+arm1 handle-eef at first grasp (mm): out pct10/50/90 [-9.  7. 38.], side [-4. 42. 49.], up [ 0. 12. 17.]
+
+```

@@ -1,0 +1,35 @@
+OUTPUT of code run 10 of at most 150:
+```
+TRAIN finger step change vs previous+current command bins (free motion):
+   a7 in (-1.01,-0.99] same sign as previous: mean dfinger +2.579 mm  n=340
+   a7 in (-0.99,-0.50] same sign as previous: mean dfinger +1.899 mm  n=325
+   a7 in (-0.50,-0.10] same sign as previous: mean dfinger +1.868 mm  n=310
+   a7 in (-0.10,+0.10] same sign as previous: mean dfinger +0.625 mm  n=124
+   a7 in (+0.10,+0.50] same sign as previous: mean dfinger -1.480 mm  n=213
+   a7 in (+0.50,+0.99] same sign as previous: mean dfinger -1.400 mm  n=205
+   a7 in (+0.99,+1.01] same sign as previous: mean dfinger -0.679 mm  n=1338
+
+approach window steps 5-60: gripper cmd sign flips  train 6.5  target 10.8
+   fraction of steps with a7>0: train 0.12  target 0.30
+counterfactual on TARGET obs: replace one input group by its 9-step moving average
+group              a7 flips  frac(a7>0)  hf-std a7   hf-std arm(0-6)
+(none)                10.8       0.30     0.406     0.264
+milk_to_eef_pos       10.8       0.30     0.406     0.264
+milk_to_eef_quat      10.7       0.30     0.405     0.264
+milk_pos              10.8       0.30     0.406     0.264
+milk_quat             10.8       0.30     0.406     0.264
+joint_pos             10.8       0.30     0.406     0.264
+joint_pos_cos         10.8       0.30     0.406     0.264
+joint_pos_sin         10.8       0.30     0.406     0.264
+joint_vel              9.3       0.29     0.375     0.213
+joint_acc              9.4       0.29     0.381     0.249
+eef_pos               10.8       0.30     0.406     0.264
+eef_quat              10.8       0.30     0.406     0.264
+eef_quat_site         10.8       0.30     0.406     0.264
+gripper_qpos          12.3       0.26     0.392     0.262
+gripper_qvel           9.8       0.33     0.275     0.151
+grip_pos_and_vel      10.4       0.25     0.233     0.152
+joint_vel_and_acc      7.5       0.27     0.355     0.201
+all_vel_acc            6.3       0.31     0.201     0.084
+
+```

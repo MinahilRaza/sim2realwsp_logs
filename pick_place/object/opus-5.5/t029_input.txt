@@ -1,0 +1,12 @@
+OUTPUT of code run 28 of at most 150:
+```
+TRAIN recorded commit step med 66 depth med -0.0257 | model step med 82 depth med -0.0457 | paired depth err med -0.0222 MAD 0.0222, step err med 10.0
+TARGET recorded commit step med 86 depth med -0.0022 | model step med 96 depth med -0.0062 | paired depth err med -0.0070 MAD 0.0093, step err med 5.5
+recorded TRAIN commit depth (all 100): [-0.032  -0.0288 -0.0247 -0.0176 -0.0107]
+TARGET Delta 0.000 model commit step med 96, depth pct10/25/50/75/90 [-0.1194 -0.04   -0.0062  0.0186  0.0295]
+TARGET Delta 0.030 model commit step med 105, depth pct10/25/50/75/90 [-0.1009 -0.078  -0.0427 -0.0097  0.0101]
+TARGET Delta 0.037 model commit step med 108, depth pct10/25/50/75/90 [-0.1835 -0.1189 -0.0507 -0.0097  0.009 ]
+TARGET Delta 0.045 model commit step med 111, depth pct10/25/50/75/90 [-0.1846 -0.0871 -0.0492 -0.0189  0.0063]
+TARGET Delta 0.055 model commit step med 111, depth pct10/25/50/75/90 [-0.1626 -0.0864 -0.0477 -0.0257  0.0023]
+
+```

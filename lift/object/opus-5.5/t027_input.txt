@@ -1,0 +1,14 @@
+OUTPUT of code run 26 of at most 150:
+```
+<cell-26>:4: RankWarning: Polyfit may be poorly conditioned
+  b=np.polyfit(z,Lc,1); return b, Lc.mean(), z.mean(), cz.mean(), (cz-z).mean()
+train: slope 0.02 /m  meanL 0.0275  mean eef_z 0.8632 cube_z 0.8626
+target: slope -1.70 /m  meanL 0.0913  mean eef_z 0.8545 cube_z 0.8511
+train orig (load=Ltrain)               predicted eef_z eq 0.8700
+target orig (load=Ltarget)             predicted eef_z eq 0.8545
+target E1 (load=Ltarget, +0.0656)      predicted eef_z eq 0.8930
+train E1 (load=Ltrain,+0.0672)         predicted eef_z eq -3.3681
+predicted target E1 cube z ~ 0.8896219404341801  (recorded target mean 0.8511, train 0.8626)
+feedback gain k (per cm) target 0.0170 train -0.0002  predicted rise 3.85 cm
+
+```

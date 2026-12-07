@@ -1,0 +1,17 @@
+OUTPUT of code run 15 of at most 150:
+```
+RMS action change (edited - recorded) over target, per phase:
+ep5 t_open=51: a7 orig mean -0.09 edit +0.12 | a0 orig +0.00 edit -0.13 | a3 orig +0.30 edit +0.02 | a6 orig -0.32 edit -0.23
+ep7 t_open=54: a7 orig mean -0.10 edit +0.12 | a0 orig -0.13 edit -0.23 | a3 orig +0.18 edit -0.11 | a6 orig -0.28 edit -0.19
+ep9 t_open=328: a7 orig mean -0.12 edit +0.07 | a0 orig -0.30 edit -0.37 | a3 orig -0.06 edit -0.37 | a6 orig -0.14 edit -0.04
+ep11 t_open=50: a7 orig mean -0.19 edit +0.07 | a0 orig +0.01 edit -0.11 | a3 orig +0.30 edit +0.00 | a6 orig -0.33 edit -0.23
+ep19 t_open=54: a7 orig mean -0.03 edit +0.18 | a0 orig -0.12 edit -0.22 | a3 orig +0.23 edit -0.05 | a6 orig -0.30 edit -0.20
+ep0 t_open=60: a7 orig mean -0.03 edit +0.16 | a0 orig -0.21 edit -0.30 | a3 orig +0.25 edit -0.02 | a6 orig -0.25 edit -0.16
+ep8 t_open=53: a7 orig mean -0.06 edit +0.13 | a0 orig -0.26 edit -0.33 | a3 orig +0.30 edit -0.00 | a6 orig -0.27 edit -0.17
+ep16 t_open=49: a7 orig mean -0.14 edit +0.08 | a0 orig -0.19 edit -0.26 | a3 orig +0.39 edit +0.11 | a6 orig -0.32 edit -0.23
+training reference (12 steps before opening): a7 mean -0.26  a0 mean -0.14
+successful fast target eps: RMS change t<40 [0.052 0.017 0.011 0.164 0.027 0.023 0.069 0.163]
+                           RMS change turning (t_turn..t_open) [0.054 0.023 0.025 0.155 0.044 0.042 0.062 0.156]
+                           RMS change after open [0.018 0.023 0.011 0.072 0.032 0.049 0.053 0.095]
+
+```

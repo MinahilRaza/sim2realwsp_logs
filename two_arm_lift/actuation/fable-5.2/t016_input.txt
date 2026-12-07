@@ -1,0 +1,28 @@
+OUTPUT of code run 15 of at most 150:
+```
+vertical gap bin (cm) | TARGET states: n, joint1 speed, original cmd, edited cmd, predicted next speed orig -> edited | TRAIN states: n, joint1 speed, cmd, raw
+[ -8.0, -5.0) |   89  v 0.284  a_orig +1.00  a_edit +1.00  v_next 0.282 -> 0.282 |   870  v 0.159  a +1.00  raw +3.35
+[ -5.0, -4.0) |   41  v 0.291  a_orig +1.00  a_edit +1.00  v_next 0.287 -> 0.287 |   354  v 0.159  a +1.00  raw +3.31
+[ -4.0, -3.0) |   44  v 0.292  a_orig +1.00  a_edit +1.00  v_next 0.287 -> 0.287 |   330  v 0.159  a +1.00  raw +2.90
+[ -3.0, -2.5) |   27  v 0.293  a_orig +1.00  a_edit +1.00  v_next 0.288 -> 0.288 |   169  v 0.159  a +1.00  raw +2.41
+[ -2.5, -2.0) |   53  v 0.118  a_orig +1.00  a_edit +1.00  v_next 0.177 -> 0.177 |   430  v 0.036  a +0.76  raw +0.76
+[ -2.0, -1.5) |   56  v 0.060  a_orig +1.00  a_edit +1.00  v_next 0.130 -> 0.125 |   344  v 0.046  a +1.00  raw +1.24
+[ -1.5, -1.0) |   17  v 0.293  a_orig +1.00  a_edit +1.00  v_next 0.288 -> 0.287 |   153  v 0.159  a +1.00  raw +1.85
+[ -1.0, -0.5) |   17  v 0.283  a_orig +1.00  a_edit +1.00  v_next 0.281 -> 0.271 |   175  v 0.145  a +1.00  raw +1.38
+[ -0.5,  0.0) |   21  v 0.261  a_orig +1.00  a_edit +1.00  v_next 0.267 -> 0.261 |   205  v 0.126  a +1.00  raw +1.30
+[  0.0,  0.5) |   25  v 0.194  a_orig +1.00  a_edit +0.80  v_next 0.225 -> 0.209 |   268  v 0.075  a +0.68  raw +0.68
+[  0.5,  1.5) |   49  v 0.167  a_orig +1.00  a_edit +0.74  v_next 0.196 -> 0.171 |   431  v 0.028  a -0.03  raw -0.03
+empirical grip-site descent per rad of joint 1 during the reach: -29.2 cm/rad
+training env, original     final gap 0.97 cm, furthest gap 0.97 cm, steps until |v|<0.02: 33, gap trace every 3 steps: [-5.77 -5.08 -4.39 -3.7  -3.02 -2.33 -1.65 -0.97 -0.28]
+target env, original       final gap 1.30 cm, furthest gap 1.49 cm, steps until |v|<0.02: 21, gap trace every 3 steps: [-5.59 -4.35 -3.11 -1.89 -0.68  0.54  1.29  1.47  1.49]
+target env, edited law     final gap 0.96 cm, furthest gap 0.98 cm, steps until |v|<0.02: 22, gap trace every 3 steps: [-5.59 -4.35 -3.11 -1.94 -1.07 -0.05  0.66  0.92  0.98]
+target env, gain 0.556     final gap 1.09 cm, furthest gap 1.18 cm, steps until |v|<0.02: 22, gap trace every 3 steps: [-5.59 -4.35 -3.11 -1.92 -0.96  0.06  0.81  1.11  1.18]
+no edit                        target dynamics mismatch: unsat 0.0109 (train states) 0.0161 (target states), sat overspeed +0.0176 | training dynamics: speed change rms unsat 0.0000, DC speed factor 1.00 | change of gripper and robot1 actions rms 0.000
+A: gain 0.556 on robot0 rows   target dynamics mismatch: unsat 0.0163 (train states) 0.0193 (target states), sat overspeed -0.0026 | training dynamics: speed change rms unsat 0.0186, DC speed factor 0.56 | change of gripper and robot1 actions rms 0.000
+B: velocity inputs x 1.82      target dynamics mismatch: unsat 0.0180 (train states) 0.0246 (target states), sat overspeed +0.0150 | training dynamics: speed change rms unsat 0.0156, DC speed factor nan | change of gripper and robot1 actions rms 0.144
+C: damping path + 0.856        target dynamics mismatch: unsat 0.0062 (train states) 0.0070 (target states), sat overspeed +0.0119 | training dynamics: speed change rms unsat 0.0111, DC speed factor 0.66 | change of gripper and robot1 actions rms 0.055
+reach 0-25         mean |change| robot0 arm 0.152, robot0 gripper 0.038, robot1 arm 0.059, robot1 gripper 0.028
+grasp/lift 25-80   mean |change| robot0 arm 0.109, robot0 gripper 0.037, robot1 arm 0.042, robot1 gripper 0.061
+hold 150+          mean |change| robot0 arm 0.066, robot0 gripper 0.019, robot1 arm 0.031, robot1 gripper 0.038
+
+```
