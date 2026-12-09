@@ -1,0 +1,15 @@
+OUTPUT of code run 18 of at most 150:
+```
+Static fixed point of the ORIGINAL policy vs training hold state (last 50 steps)
+  0 goal [1.25 0.   0.85] tgt_b [1.268 0.067 0.327] | recorded |e| 0.075 e [ 0.056  0.018 -0.046] | fixed point |e| 0.073 e [ 0.055  0.018 -0.045] | max|q-q_rec| 0.006 resid 8.9e-16
+  1 goal [1.   0.2  0.55] tgt_b [1.038 0.24  0.031] | recorded |e| 0.039 e [ 0.003  0.019 -0.033] | fixed point |e| 0.038 e [ 0.003  0.019 -0.033] | max|q-q_rec| 0.007 resid 4.4e-10
+  2 goal [ 0.8  -0.2   0.75] tgt_b [ 0.845 -0.164  0.231] | recorded |e| 0.044 e [ 0.012  0.007 -0.042] | fixed point |e| 0.044 e [ 0.012  0.006 -0.042] | max|q-q_rec| 0.005 resid 1.8e-10
+  3 goal [ 0.6  -0.5   0.55] tgt_b [ 0.609 -0.499  0.032] | recorded |e| 0.049 e [ 0.01  -0.002 -0.047] | fixed point |e| 0.048 e [ 0.009 -0.003 -0.047] | max|q-q_rec| 0.002 resid 4.4e-16
+  4 goal [ 0.39 -0.21  1.38] tgt_b [ 0.422 -0.229  0.86 ] | recorded |e| 0.041 e [-0.005  0.032  0.025] | fixed point |e| 0.040 e [-0.005  0.031  0.024] | max|q-q_rec| 0.003 resid 2.2e-10
+  5 goal [ 0.15 -0.08  1.53] tgt_b [ 0.151 -0.081  1.011] | recorded |e| 0.044 e [0.005 0.034 0.028] | fixed point |e| 0.043 e [0.006 0.033 0.027] | max|q-q_rec| 0.005 resid 1.2e-09
+  8 goal [ 1.   -0.33  0.41] tgt_b [ 1.042 -0.341 -0.109] | recorded |e| 0.034 e [ 0.008  0.011 -0.031] | fixed point |e| 0.033 e [ 0.007  0.011 -0.031] | max|q-q_rec| 0.020 resid 8.9e-10
+  9 goal [0.1  0.07 1.06] tgt_b [0.121 0.057 0.535] | recorded |e| 0.030 e [0.014 0.026 0.004] | fixed point |e| 0.030 e [0.015 0.025 0.004] | max|q-q_rec| 0.007 resid 8.9e-16
+ 10 goal [ 0.4  -0.37  0.23] tgt_b [ 0.438 -0.338 -0.289] | recorded |e| 0.015 e [-0.01   0.012 -0.002] | fixed point |e| 0.028 e [ 0.004  0.014 -0.024] | max|q-q_rec| 0.056 resid 4.4e-16
+ 11 goal [ 1.06 -0.25  0.56] tgt_b [ 1.098 -0.227  0.041] | recorded |e| 0.044 e [ 0.014  0.003 -0.042] | fixed point |e| 0.043 e [ 0.013  0.002 -0.041] | max|q-q_rec| 0.016 resid 3.3e-10
+
+```

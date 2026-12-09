@@ -1,0 +1,8 @@
+OUTPUT of code run 51 of at most 150:
+```
+SAME criterion (near & moving): train pct 10/50/90 [0.063 0.097 0.115]  n 22616   frac F>5 among them 0.59
+                                target pct 10/50/90 [-0.004  0.06   0.108]  n 9520
+train {'+x': (7103, np.float32(0.093)), '-x': (8383, np.float32(0.098)), '+y': (3140, np.float32(0.102)), '-y': (3990, np.float32(0.098))}
+target {'+x': (3917, np.float32(0.064)), '-x': (1369, np.float32(0.06)), '+y': (2467, np.float32(0.062)), '-y': (1767, np.float32(0.042))}
+
+```

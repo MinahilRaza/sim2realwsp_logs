@@ -1,0 +1,47 @@
+OUTPUT of code run 42 of at most 150:
+```
+F2 (velocity frame-average x0.5 + body routing 0.8): robot-side loop, 100 goals, varied conditions
+  nominal                  success  99/100 | dist p50 0.015 p90 0.023 | oscillating   0 | dist>0.05   1 | latched  88
+  dead x2                  success  99/100 | dist p50 0.015 p90 0.021 | oscillating   0 | dist>0.05   1 | latched  87
+  dead +0.06 s             success  99/100 | dist p50 0.015 p90 0.021 | oscillating   0 | dist>0.05   1 | latched  87
+  send every 3             success  99/100 | dist p50 0.014 p90 0.023 | oscillating   0 | dist>0.05   1 | latched  88
+  send every 8             success  99/100 | dist p50 0.015 p90 0.023 | oscillating   0 | dist>0.05   1 | latched  88
+  traj 0.1 s               success  99/100 | dist p50 0.014 p90 0.022 | oscillating   0 | dist>0.05   1 | latched  88
+  traj 0.35 s              success  99/100 | dist p50 0.015 p90 0.022 | oscillating   0 | dist>0.05   1 | latched  87
+  look-ahead 0             success  99/100 | dist p50 0.015 p90 0.022 | oscillating   0 | dist>0.05   1 | latched  87
+  look-ahead 0.35          success  99/100 | dist p50 0.014 p90 0.022 | oscillating   0 | dist>0.05   1 | latched  88
+  loop 30 ms               success  99/100 | dist p50 0.014 p90 0.023 | oscillating   0 | dist>0.05   1 | latched  87
+  noise train              success  99/100 | dist p50 0.014 p90 0.023 | oscillating   0 | dist>0.05   1 | latched  81
+  noise 3x                 success  99/100 | dist p50 0.012 p90 0.025 | oscillating   0 | dist>0.05   1 | latched  63
+  play sh1 0.012           success  99/100 | dist p50 0.015 p90 0.028 | oscillating   0 | dist>0.05   1 | latched  79
+  play all 0.01            success  99/100 | dist p50 0.016 p90 0.029 | oscillating   0 | dist>0.05   1 | latched  74
+  gate off                 success  99/100 | dist p50 0.012 p90 0.025 | oscillating   0 | dist>0.05   1 | latched   0
+  gate off+noise+dead x2   success  99/100 | dist p50 0.012 p90 0.025 | oscillating   0 | dist>0.05   1 | latched   0
+  f1x open 0.3 rad         success  17/100 | dist p50 0.062 p90 0.078 | oscillating   0 | dist>0.05  83 | latched   0
+  shuffled start poses     success  99/100 (original policy: 10) | dist p50 0.014 | oscillating 0 | dist>0.05 1
+  failing goals in shuffled test: [(38, [-0.18, 0.29, 1.27], 0.232)]
+time 25 s
+
+F2 from the recorded initial states of all 20 target rollouts (arm in motion), single-rollout loop, ideal shoulder / sh1 play: last 1 s of 8 s
+  rollout  0 goal 0: d 0.025 v 0.00 OK  | d 0.029 v 0.00 OK 
+  rollout  1 goal 1: d 0.017 v 0.00 OKH | d 0.021 v 0.00 OK 
+  rollout  2 goal 2: d 0.010 v 0.00 OKH | d 0.010 v 0.00 OKH
+  rollout  3 goal 3: d 0.009 v 0.00 OKH | d 0.008 v 0.00 OKH
+  rollout  4 goal 0: d 0.032 v 0.00 OK  | d 0.035 v 0.00 OK 
+  rollout  5 goal 1: d 0.017 v 0.00 OKH | d 0.021 v 0.00 OK 
+  rollout  6 goal 2: d 0.011 v 0.00 OKH | d 0.013 v 0.00 OKH
+  rollout  7 goal 3: d 0.009 v 0.00 OKH | d 0.008 v 0.00 OKH
+  rollout  8 goal 0: d 0.024 v 0.00 OK  | d 0.028 v 0.00 OK 
+  rollout  9 goal 1: d 0.017 v 0.00 OKH | d 0.020 v 0.00 OKH
+  rollout 10 goal 2: d 0.010 v 0.00 OKH | d 0.010 v 0.00 OKH
+  rollout 11 goal 3: d 0.009 v 0.00 OKH | d 0.009 v 0.00 OKH
+  rollout 12 goal 0: d 0.028 v 0.00 OK  | d 0.032 v 0.00 OK 
+  rollout 13 goal 1: d 0.017 v 0.00 OKH | d 0.019 v 0.00 OKH
+  rollout 14 goal 2: d 0.010 v 0.00 OKH | d 0.012 v 0.00 OKH
+  rollout 15 goal 3: d 0.008 v 0.00 OKH | d 0.008 v 0.00 OKH
+  rollout 16 goal 0: d 0.036 v 0.00 OK  | d 0.039 v 0.00 OK 
+  rollout 17 goal 1: d 0.017 v 0.00 OKH | d 0.021 v 0.00 OK 
+  rollout 18 goal 2: d 0.010 v 0.00 OKH | d 0.011 v 0.00 OKH
+  rollout 19 goal 3: d 0.011 v 0.00 OKH | d 0.008 v 0.00 OKH
+
+```

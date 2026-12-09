@@ -1,0 +1,12 @@
+OUTPUT of code run 27 of at most 150:
+```
+box tilt deg pct 50/90/99  train [ 6.   7.8 93.9]  target [4.9 6.4 8.5]
+train frac tilt>60 (fallen) 0.064  frac tilt 5-60 0.732  target frac tilt>5 0.4612
+train near_box tilt pct 50/90 [6.1 7.3]  target near [4.9 6.5]
+per-rollout fraction of train rollouts where box ever tilts > 60deg: 0.04
+ee_to_box z (near_box) train [0.096 0.127 0.154]  target [0.065 0.102 0.117]
+ee_to_box z +0.030: mean|d| [0.001 0.    0.001 0.    0.    0.001 0.001 0.   ]  mean d [-0.    -0.    -0.001  0.     0.     0.    -0.001 -0.   ]
+ee_to_box z +0.074: mean|d| [0.002 0.001 0.003 0.001 0.    0.001 0.003 0.   ]  mean d [-0.    -0.    -0.003  0.     0.     0.001 -0.002 -0.   ]
+ee_to_box z +0.100: mean|d| [0.003 0.001 0.004 0.001 0.    0.002 0.004 0.   ]  mean d [-0.    -0.001 -0.004  0.     0.     0.001 -0.002 -0.   ]
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of code run 49 of at most 150:
+```
+err x1.0: arm one-step response per 1 cm goal shift (TRAIN hold) x: 0.62 y: 0.58 z: 0.66   | target (orig arm+body): x 0.76 y 0.75 z 0.85
+err x1.25: arm one-step response per 1 cm goal shift (TRAIN hold) x: 0.75 y: 0.70 z: 0.76   | target (orig arm+body): x 0.76 y 0.75 z 0.85
+err x1.35: arm one-step response per 1 cm goal shift (TRAIN hold) x: 0.80 y: 0.74 z: 0.80   | target (orig arm+body): x 0.76 y 0.75 z 0.85
+A: robot-goal equilibria (cm) g0: 7.36 g1: 3.07 g2: 4.40 g3: 5.37  | train rollouts 0-3: 6.93 3.80 4.32 4.70
+A+err1.25: robot-goal equilibria (cm) g0: 6.91 g1: 2.70 g2: 3.84 g3: 4.67  | train rollouts 0-3: 6.44 3.35 3.75 4.08
+
+```

@@ -1,0 +1,477 @@
+OUTPUT of code run 4 of at most 150:
+```
+=== train_env_code/env_config.py ===
+# VERBATIM EXCERPTS of the training environment's config (actions, observations, timing, actuator randomization).
+# The training rollouts in /data used it with: arm delay fixed at 0.04 s (delay_range=(0.04, 0.04)), body commands
+# overridden to the nominal pose (pitch 0, roll 0, height 0.52 m), random pushes off, the arm-delay curriculum off.
+
+ARM_RESET_POSE = {
+    "arm_sh0": 0.0, "arm_sh1": -2.7, "arm_el0": 2.6,
+    "arm_el1": 0.0, "arm_wr0": 0.0, "arm_wr1": 0.0,
+}
+
+
+OBS_CLIP = (-100.0, 100.0)
+
+
+ARM_DELAY_END = 0.20
+
+
+def _imu_noise(std: float, bias_std: float) -> NoiseModelWithAdditiveBiasCfg:
+    return NoiseModelWithAdditiveBiasCfg(
+        noise_cfg=GaussianNoiseCfg(mean=0.0, std=std, operation="add"),
+        bias_noise_cfg=GaussianNoiseCfg(mean=0.0, std=bias_std, operation="abs"),
+    )
+
+
+class ActionsCfg:
+    arm_joint_pos = tp_mdp.ArmJointTargetActionCfg(
+        asset_name="robot",
+        max_speed_range=(1.2, 1.2),
+
+        trajectory_mode="accel_limited",
+        velocity_target_scale=0.0,
+        max_target_acceleration=8.0,
+        target_tracking_time_constant=0.10,
+        near_target_speed_limit=False,
+        near_target_speed=0.05,
+        near_target_radius=0.03,
+        far_target_radius=0.10,
+        delay_range=(0.0, ARM_DELAY_END),
+        gravity_compensation=True,
+        reset_joint_positions=ARM_RESET_POSE,
+    )
+    body_pose = tp_mdp.StancePolicyActionCfg(
+        asset_name="robot",
+        policy_path=STANCE_POLICY_PATH,
+        pitch_range=(-0.18, 0.18),
+        roll_range=(-0.20, 0.20),
+        height_range=(0.35, 0.52),
+        nominal_height=0.52,
+        height_mapping="full_range",
+        response_delay_range=(0.0, 0.15),
+        response_tau_range=(0.1, 0.5),
+    )
+
+
+class ObservationsCfg:
+
+    @configclass
+    class PolicyCfg(ObsGroup):
+
+        base_lin_vel = ObsTerm(func=mdp.base_lin_vel, noise=_imu_noise(0.05, 0.005), clip=OBS_CLIP)
+        base_ang_vel = ObsTerm(func=mdp.base_ang_vel, noise=_imu_noise(0.05, 0.005), clip=OBS_CLIP)
+        projected_gravity = ObsTerm(func=mdp.projected_gravity, noise=_imu_noise(0.02, 0.002), clip=OBS_CLIP)
+        body_pose = ObsTerm(func=tp_mdp.body_pose_obs, noise=Unoise(n_min=-0.01, n_max=0.01), clip=OBS_CLIP)
+
+        arm_kinematics = ObsTerm(
+            func=tp_mdp.ArmEncoderKinematicsObs,
+            params={
+                "command_name": "ee_target",
+                "joint_pos_noise": 0.005,
+                "joint_vel_noise": 0.05,
+                "target_noise": 0.0,
+                "error_scale": 5.0,
+                "fk_tolerance": 0.005,
+                "history_length": 6,
+            },
+            clip=OBS_CLIP,
+        )
+        actions = ObsTerm(func=tp_mdp.ActionHistoryObs, params={"history_length": 10}, clip=OBS_CLIP)
+
+        def __post_init__(self):
+            self.enable_corruption = True
+            self.concatenate_terms = True
+
+    @configclass
+    class CriticCfg(ObsGroup):
+        base_lin_vel = ObsTerm(func=mdp.base_lin_vel, clip=OBS_CLIP)
+        base_ang_vel = ObsTerm(func=mdp.base_ang_vel, clip=OBS_CLIP)
+        projected_gravity = ObsTerm(func=mdp.projected_gravity, clip=OBS_CLIP)
+        joint_pos = ObsTerm(
+            func=mdp.joint_pos_rel, params={"asset_cfg": SceneEntityCfg("robot", joint_names=LEG_JOINTS)},
+            clip=OBS_CLIP,
+        )
+        joint_vel = ObsTerm(
+            func=mdp.joint_vel_rel, params={"asset_cfg": SceneEntityCfg("robot", joint_names=LEG_JOINTS)},
+            clip=OBS_CLIP,
+        )
+        arm_joint_pos = ObsTerm(
+            func=mdp.joint_pos_rel, params={"asset_cfg": SceneEntityCfg("robot", joint_names=ARM_JOINTS)},
+            clip=OBS_CLIP,
+        )
+        arm_joint_vel = ObsTerm(
+            func=mdp.joint_vel_rel, params={"asset_cfg": SceneEntityCfg("robot", joint_names=ARM_JOINTS)},
+            clip=OBS_CLIP,
+        )
+        target_pos_b = ObsTerm(func=mdp.generated_commands, params={"command_name": "ee_target"}, clip=OBS_CLIP)
+        actions = ObsTerm(func=mdp.last_action, clip=OBS_CLIP)
+        ee_error = ObsTerm(func=tp_mdp.ee_error_b, params={"command_name": "ee_target"}, scale=5.0, clip=OBS_CLIP)
+        ee_velocity = ObsTerm(func=tp_mdp.ee_velocity_b, params={"command_name": "ee_target"}, clip=OBS_CLIP)
+        body_pose_filtered = ObsTerm(func=tp_mdp.body_pose_filtered, params={"action_name": "body_pose"}, clip=OBS_CLIP)
+        base_height = ObsTerm(func=tp_mdp.base_height_obs, clip=OBS_CLIP)
+
+        def __post_init__(self):
+            self.enable_corruption = False
+            self.concatenate_terms = True
+
+    policy: PolicyCfg = PolicyCfg()
+    critic: CriticCfg = CriticCfg()
+
+
+class EventCfg:
+
+    physics_material = EventTerm(
+        func=mdp.randomize_rigid_body_material,
+        mode="startup",
+        params={
+            "asset_cfg": SceneEntityCfg("robot", body_names=".*"),
+            "static_friction_range": (0.3, 1.0),
+            "dynamic_friction_range": (0.3, 0.8),
+            "restitution_range": (0.0, 0.0),
+            "num_buckets": 64,
+        },
+    )
+    body_mass = EventTerm(
+        func=mdp.randomize_rigid_body_mass,
+        mode="startup",
+        params={
+            "asset_cfg": SceneEntityCfg("robot", body_names="body"),
+            "mass_distribution_params": (0.9, 1.1),
+            "operation": "scale",
+        },
+    )
+    body_com = EventTerm(
+        func=mdp.randomize_rigid_body_com,
+        mode="startup",
+        params={
+            "asset_cfg": SceneEntityCfg("robot", body_names="body"),
+            "com_range": {"x": (-0.05, 0.05), "y": (-0.05, 0.05), "z": (-0.05, 0.05)},
+        },
+    )
+    link_masses = EventTerm(
+        func=mdp.randomize_rigid_body_mass,
+        mode="startup",
+        params={
+            "asset_cfg": SceneEntityCfg(
+                "robot",
+                body_names=[".*_hip", ".*_upper_leg", ".*_lower_leg", "arm_link_(sh0|sh1|el0|el1|wr0|fngr)"],
+            ),
+            "mass_distribution_params": (0.9, 1.1),
+            "operation": "scale",
+        },
+    )
+
+    gripper_payload = EventTerm(
+        func=mdp.randomize_rigid_body_mass,
+        mode="reset",
+        params={
+            "asset_cfg": SceneEntityCfg("robot", body_names="arm_link_wr1"),
+            "mass_distribution_params": (0.0, 1.0),
+            "operation": "add",
+        },
+    )
+    leg_actuator_gains = EventTerm(
+        func=mdp.randomize_actuator_gains,
+        mode="reset",
+        params={
+            "asset_cfg": SceneEntityCfg("robot", joint_names=LEG_JOINTS),
+            "stiffness_distribution_params": (0.9, 1.1),
+            "damping_distribution_params": (0.9, 1.1),
+            "operation": "scale",
+            "distribution": "uniform",
+        },
+    )
+    arm_actuator_gains = EventTerm(
+        func=mdp.randomize_actuator_gains,
+        mode="reset",
+        params={
+            "asset_cfg": SceneEntityCfg("robot", joint_names=["arm_(sh0|sh1|el0|el1|wr0|wr1)"]),
+            "stiffness_distribution_params": (0.8, 1.2),
+            "damping_distribution_params": (1.0, 1.0),
+            "operation": "scale",
+            "distribution": "uniform",
+        },
+    )
+    reset_base = EventTerm(
+        func=mdp.reset_root_state_uniform,
+        mode="reset",
+        params={
+            "asset_cfg": SceneEntityCfg("robot"),
+            "pose_range": {"x": (-0.2, 0.2), "y": (-0.2, 0.2), "yaw": (-3.14, 3.14)},
+            "velocity_range": {
+                "x": (-0.2, 0.2), "y": (-0.2, 0.2), "z": (-0.2, 0.2),
+                "roll": (-0.2, 0.2), "pitch": (-0.2, 0.2), "yaw": (-0.2, 0.2),
+            },
+        },
+    )
+    reset_legs = EventTerm(
+        func=tp_mdp.reset_joints_masked,
+        mode="reset",
+        params={
+            "position_range": (-0.2, 0.2),
+            "velocity_range": (-2.5, 2.5),
+            "asset_cfg": SceneEntityCfg("robot", joint_names=LEG_JOINTS),
+        },
+    )
+    reset_arm = EventTerm(
+        func=tp_mdp.reset_joints_to_default,
+        mode="reset",
+        params={"asset_cfg": SceneEntityCfg("robot", joint_names=ARM_JOINTS), "joint_positions": ARM_RESET_POSE},
+    )
+
+    push_robot = EventTerm(
+        func=mdp.push_by_setting_velocity,
+        mode="interval",
+        interval_range_s=(10.0, 15.0),
+        params={
+            "asset_cfg": SceneEntityCfg("robot"),
+            "velocity_range": {"x": (-0.3, 0.3), "y": (-0.3, 0.3), "yaw": (-0.3, 0.3)},
+        },
+    )
+
+
+class SpotArmPoseReachEnvCfg(LocomotionVelocityRoughEnvCfg):
+    observations: ObservationsCfg = ObservationsCfg()
+    actions: ActionsCfg = ActionsCfg()
+    commands: CommandsCfg = CommandsCfg()
+    rewards: RewardsCfg = RewardsCfg()
+    terminations: TerminationsCfg = TerminationsCfg()
+    events: EventCfg = EventCfg()
+    curriculum: CurriculumCfg = CurriculumCfg()
+
+    viewer = ViewerCfg(eye=(10.5, 10.5, 0.3), origin_type="world", env_index=0, asset_name="robot")
+
+    def __post_init__(self):
+        super().__post_init__()
+        self.decimation = 10
+        self.episode_length_s = 17.0
+        self.sim.dt = 0.002
+        self.sim.render_interval = self.decimation
+
+        mat = self.sim.physics_material
+        mat.static_friction = 1.0
+        mat.dynamic_friction = 1.0
+        mat.friction_combine_mode = "multiply"
+        mat.restitution_combine_mode = "multiply"
+        mat.compliant_contact_stiffness = 0.0
+        mat.compliant_contact_damping = 0.0
+
+        self.scene.robot = SPOT_ARM_CFG.replace(prim_path="{ENV_REGEX_NS}/Robot")
+        self.scene.robot.spawn.usd_path = ROBOT_USD_PATH
+        collision_override = os.environ.get("SPOT_ARM_SELF_COLLISIONS", "on")
+        if collision_override not in ("on", "off"):
+            raise ValueError("SPOT_ARM_SELF_COLLISIONS must be exactly 'on' or 'off' (default: on)")
+        if self.scene.robot.spawn.articulation_props is None:
+            raise ValueError("Cannot configure self collisions: robot spawn articulation_props is missing")
+        self.scene.robot.spawn.articulation_props.enabled_self_collisions = collision_override == "on"
+        self.scene.contact_forces.update_period = self.sim.dt
+        self.scene.height_scanner = None
+
+        self.scene.terrain = TerrainImporterCfg(
+            prim_path="/World/ground",
+            terrain_type="plane",
+            collision_group=-1,
+            physics_material=sim_utils.RigidBodyMaterialCfg(
+                friction_combine_mode="multiply",
+                restitution_combine_mode="multiply",
+                static_friction=1.0,
+                dynamic_friction=1.0,
+                compliant_contact_stiffness=0.0,
+                compliant_contact_damping=0.0,
+            ),
+            debug_vis=False,
+        )
+
+        control_mode = os.environ.get("SPOT_ARM_CONTROL_MODE", "accel_no_vel_ff")
+        tp_mdp.configure_arm_control(self.actions.arm_joint_pos, control_mode)
+        history = int(os.environ.get("SPOT_ARM_STATE_HISTORY", "6"))
+        if not 1 <= history <= 50:
+            raise ValueError("SPOT_ARM_STATE_HISTORY must be an integer in [1, 50]")
+        self.observations.policy.arm_kinematics.params["history_length"] = history
+        cap = os.environ.get("SPOT_ARM_NEAR_SPEED_LIMIT", "off")
+        if cap not in ("on", "off"):
+            raise ValueError("SPOT_ARM_NEAR_SPEED_LIMIT must be 'on' or 'off'")
+        self.actions.arm_joint_pos.near_target_speed_limit = cap == "on"
+        self.actions.arm_joint_pos.near_target_speed = float(os.environ.get("SPOT_ARM_NEAR_SPEED", "0.05"))
+        arm = self.actions.arm_joint_pos
+        print(
+            f"[arm-control-config] mode={control_mode}, trajectory={arm.trajectory_mode}, "
+            f"velocity_target_scale={arm.velocity_target_scale}, "
+            f"max_target_acceleration={arm.max_target_acceleration} rad/s^2, "
+            f"near_target_speed_limit={arm.near_target_speed_limit}, "
+            f"action_delay_range(initial buffer cfg)={arm.delay_range} s"
+        )
+
+        tp_mdp.configure_global_smooth(self)
+
+        r = self.rewards
+        r.arm_goal_lead = None
+        r.arm_reference_gap = None
+        r.arm_goal_curvature = RewTerm(
+            func=tp_mdp.ArmGoalCurvaturePenalty,
+            weight=-0.15,
+            params={
+                "action_name": "arm_joint_pos",
+                "command_name": "ee_target",
+                "deadband_rad": 0.01,
+                "scale_rad": 0.10,
+            },
+        )
+        r.arm_reference_motion = RewTerm(
+            func=tp_mdp.arm_reference_motion_penalty,
+            weight=-0.50,
+            params={
+                "action_name": "arm_joint_pos",
+                "command_name": "ee_target",
+                "full_radius": 0.03,
+                "zero_radius": 0.08,
+                "velocity_scale": 0.50,
+            },
+        )
+        r.ee_settle_velocity.weight = -2.0
+        r.ee_precise_still.weight = 15.0
+        r.ee_precise_still.params["vel_std"] = 0.25
+        r.ee_hold.weight = 20.0
+
+        names = (
+            "arm_goal_curvature", "arm_reference_motion",
+            "ee_settle_velocity", "ee_precise_still", "ee_hold",
+        )
+        profile = tp_mdp.smooth_finetune_reward_metadata(self)
+        profile.update({
+            "name": "reversal_settle_finetune",
+            "version": 4,
+            "changed_terms": {
+                name: {
+                    "weight": float(getattr(r, name).weight),
+                    "params": dict(getattr(r, name).params),
+                } for name in names
+            },
+            "ppo_and_optimizer": "fine-tune from model_10000 with arm delay curriculum 0.1->0.2 s",
+        })
+        profile["weights"].update({
+            name: float(getattr(r, name).weight) for name in names
+        })
+        self.global_smooth_metadata["reward_profile"] = profile
+        self.global_smooth_metadata["arm_damping_randomization_scale"] = [1.0, 1.0]
+        self.global_smooth_metadata["retained"] = (
+            "500Hz reference, action mapping, observations, target coverage, "
+            "tracking/progress/success criteria, delays and gravity feed-forward"
+        )
+        print("[reversal-settle-config]", profile)
+        print("[reversal-settle-config] six-axis Kd=4; damping scale=(1,1)")
+        print(f"[arm-delay-curriculum] upper bound {ARM_DELAY_START} -> {ARM_DELAY_END} s over "
+              f"{ARM_DELAY_RAMP_ITERS} iterations; global target prob fixed at {GLOBAL_PROB}; obs clip={OBS_CLIP}")
+
+=== train_env_code/robot_and_actuators_cfg.py ===
+import os
+
+import isaaclab.sim as sim_utils
+from isaaclab.actuators import DelayedPDActuatorCfg, RemotizedPDActuatorCfg
+from isaaclab.assets.articulation import ArticulationCfg
+
+from isaaclab_assets.robots.spot import joint_parameter_lookup
+
+
+SPOT_ARM_USD = "/opt/IsaacRL/Robot_Model/spot_description/usd/spot_arm_rai.usd"
+
+SPOT_ARM_CFG = ArticulationCfg(
+    spawn=sim_utils.UsdFileCfg(
+        usd_path=SPOT_ARM_USD,
+        activate_contact_sensors=True,
+        rigid_props=sim_utils.RigidBodyPropertiesCfg(
+            disable_gravity=False,
+            retain_accelerations=False,
+            linear_damping=0.0,
+            angular_damping=0.0,
+            max_linear_velocity=1000.0,
+            max_angular_velocity=1000.0,
+            max_depenetration_velocity=1.0,
+        ),
+        articulation_props=sim_utils.ArticulationRootPropertiesCfg(
+            enabled_self_collisions=False,
+            solver_position_iteration_count=4,
+            solver_velocity_iteration_count=0,
+        ),
+    ),
+    init_state=ArticulationCfg.InitialStateCfg(
+        pos=(0.0, 0.0, 0.58),
+        joint_pos={
+            "front_left_hip_x": 0.1021,
+            "front_right_hip_x": -0.0983,
+            "rear_left_hip_x": 0.0909,
+            "rear_right_hip_x": -0.0863,
+            "front_left_hip_y": 0.7263,
+            "front_right_hip_y": 0.7346,
+            "rear_left_hip_y": 0.7912,
+            "rear_right_hip_y": 0.7756,
+            "front_left_knee": -1.5137,
+            "front_right_knee": -1.5239,
+            "rear_left_knee": -1.5307,
+            "rear_right_knee": -1.5221,
+            
+            "arm_sh0": 0.0,
+            "arm_sh1": -3.14,
+            "arm_el0": 3.06,
+            "arm_el1": 0.0,
+            "arm_wr0": 0.0,
+            "arm_wr1": 0.0,
+            "arm_f1x": 0.0,
+        },
+        joint_vel={".*": 0.0},
+    ),
+    actuators={
+        "spot_hip": DelayedPDActuatorCfg(
+            joint_names_expr=[".*_hip_[xy]"],
+            effort_limit=45.0,
+            stiffness=100.0,
+            damping=2.5,
+            armature=0.05,
+            min_delay=0,
+            max_delay=4,
+        ),
+        "spot_knee": RemotizedPDActuatorCfg(
+            joint_names_expr=[".*_knee"],
+            joint_parameter_lookup=joint_parameter_lookup,
+            effort_limit=None,
+            stiffness=100.0,
+            damping=2.5,
+            armature=0.05,
+            min_delay=0,
+            max_delay=4,
+        ),
+
+
+        "spot_arm_sh0": DelayedPDActuatorCfg(
+            joint_names_expr=["arm_sh0"], effort_limit=90.9,
+            stiffness=200.0, damping=12.0, armature=0.01, min_delay=0, max_delay=3,
+        ),
+        "spot_arm_sh1": DelayedPDActuatorCfg(
+            joint_names_expr=["arm_sh1"], effort_limit=181.8,
+            stiffness=200.0, damping=12.0, armature=0.01, min_delay=0, max_delay=3,
+        ),
+        "spot_arm_el0": DelayedPDActuatorCfg(
+            joint_names_expr=["arm_el0"], effort_limit=90.9,
+            stiffness=200.0, damping=12.0, armature=0.01, min_delay=0, max_delay=3,
+        ),
+        "spot_arm_el1": DelayedPDActuatorCfg(
+            joint_names_expr=["arm_el1"], effort_limit=30.3,
+            stiffness=150.0, damping=6.0, armature=0.01, min_delay=0, max_delay=3,
+        ),
+        "spot_arm_wr0": DelayedPDActuatorCfg(
+            joint_names_expr=["arm_wr0"], effort_limit=30.3,
+            stiffness=150.0, damping=6.0, armature=0.01, min_delay=0, max_delay=3,
+        ),
+        "spot_arm_wr1": DelayedPDActuatorCfg(
+            joint_names_expr=["arm_wr1"], effort_limit=30.3,
+            stiffness=150.0, damping=6.0, armature=0.01, min_delay=0, max_delay=3,
+        ),
+        "spot_arm_f1x": DelayedPDActuatorCfg(
+            joint_names_expr=["arm_f1x"], effort_limit=15.32,
+            stiffness=16.0, damping=0.32, armature=0.001, min_delay=0, max_delay=3,
+        ),
+    },
+)
+
+```

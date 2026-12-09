@@ -1,0 +1,15 @@
+OUTPUT of code run 50 of at most 150:
+```
+      env             candidate  dev_from_intent_gt10deg  speed_vs_intent  vy_wz_signflip
+0  target              original                    0.548            0.553           0.000
+1  target      FixA s=0.5 +comp                    0.000            0.500           0.000
+2  target         s=0.5 no comp                    0.515            0.478           0.070
+3  target          s=0.35 +comp                    0.037            0.472           0.000
+4  target  anticipation (input)                    0.552            0.556           0.008
+5   train              original                    0.000            1.000           0.000
+6   train      FixA s=0.5 +comp                    0.687            0.840           0.000
+7   train         s=0.5 no comp                    0.878            0.743           0.038
+8   train          s=0.35 +comp                    0.841            0.753           0.000
+9   train  anticipation (input)                    0.034            1.004           0.009
+
+```

@@ -1,0 +1,10 @@
+OUTPUT of code run 43 of at most 150:
+```
+n 94 | err norm mean 0.031; radial (goal minus tip, + = tip short) mean +0.011 std 0.009; up-perp -0.008 std 0.023; lateral +0.006 std 0.015
+body actions at hold mean [ 0.26 -0.32 -0.18] std [0.89 0.71 1.34]
+corr(body pitch, radial err) -0.15, (up err) -0.81, (lat err) +0.36, (|err|) +0.15
+corr(body roll, radial err) -0.18, (up err) -0.37, (lat err) -0.17, (|err|) -0.06
+corr(body height, radial err) -0.06, (up err) +0.71, (lat err) -0.54, (|err|) -0.22
+corr(|err|, shoulder-goal dist) +0.38, (|err|, goal z) +0.02
+
+```

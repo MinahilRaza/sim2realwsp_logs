@@ -1,0 +1,10 @@
+OUTPUT of code run 66 of at most 150:
+```
+disk == rebuild (bitwise): True | edited ['W0', 'b0'] | finite True | shapes ok True
+FINAL from disk              TG20 20/20 by goal [5, 5, 5, 5] late d 0.023 v 0.0 | TG-diverse  98/100 d 0.026 v 0.001 | TRAIN  98/100 v 0.006
+new-goal chains: target-surr 150 /150, train-surr 150 /150
+reset pose target-surr 101 / 104
+random pose+vel target-surr 101 / 104
+86
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of code run 43 of at most 150:
+```
+original   TGdiv settle med 7.65s p90 8.00 n=9 vmax med 2.19 | train settle med 1.86s p90 3.51 n=95 | clearance body: min -0.085/-0.088 n<0.02: 7/8 ground min 0.11/0.21
+D          TGdiv settle med 2.05s p90 3.76 n=96 vmax med 1.53 | train settle med 1.80s p90 3.28 n=95 | clearance body: min -0.069/-0.070 n<0.02: 8/7 ground min 0.20/0.21
+D+err1.3   TGdiv settle med 1.91s p90 3.76 n=96 vmax med 1.56 | train settle med 1.79s p90 3.28 n=96 | clearance body: min -0.050/-0.050 n<0.02: 8/7 ground min 0.20/0.20
+D+err1.5   TGdiv settle med 1.83s p90 3.95 n=97 vmax med 1.56 | train settle med 1.82s p90 3.62 n=99 | clearance body: min -0.040/-0.059 n<0.02: 9/8 ground min 0.15/0.12
+D+err2.0   TGdiv settle med 1.71s p90 3.34 n=87 vmax med 1.70 | train settle med 2.03s p90 3.48 n=88 | clearance body: min -0.078/-0.090 n<0.02: 10/12 ground min 0.06/0.02
+recorded clearance min -0.06614875656749564 n<0.02 7 | contact rollouts [(66, -0.066, 83)]
+err2.0 far-failing (train): 11 late v [0.64 1.28 0.97 0.08 2.31 1.17 0.99 0.02] late d [0.64 1.12 0.63 1.31 0.89 0.98 0.92 1.05]
+
+```

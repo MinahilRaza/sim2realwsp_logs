@@ -1,0 +1,15 @@
+OUTPUT of code run 41 of at most 150:
+```
+training-side model, ORIGINAL (no noise): success 95, settle time median 1.82 s, p90 3.10 s
+candidate                  | training-side: succ, settle p50/p90 (s), max tip-path deviation from original during first 3 s p50/p90/max (m) | robot-side: succ ideal/play, settle p50/p90 (s)
+F0 scale 0 + route         |  99  1.92/3.18  dist-profile dev 0.071/0.167/0.380 |  99/ 99  2.08/3.54
+F1 scale 0.1 + route       |  99  1.92/3.17  dist-profile dev 0.061/0.136/0.343 |  99/ 99  2.01/3.47
+F2 average x0.5 + route    |  99  1.72/2.77  dist-profile dev 0.043/0.068/0.122 |  99/ 99  1.86/3.04
+F3 average x0.25 + route   |  99  1.82/3.05  dist-profile dev 0.052/0.110/0.280 |  99/ 99  1.94/3.36
+F4 average x1 + route      |  99  1.68/2.64  dist-profile dev 0.034/0.059/0.095 |  99/ 99  1.70/2.74
+time 17 s
+routing strength -0.8: static hold error p50 0.064 p90 0.095  <0.05: 25
+routing strength +0.0: static hold error p50 0.034 p90 0.044  <0.05: 94
+routing strength +0.8: static hold error p50 0.011 p90 0.027  <0.05: 98
+
+```

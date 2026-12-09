@@ -1,0 +1,10 @@
+OUTPUT of code run 32 of at most 150:
+```
+kv=0.8 TRAIN: n=2776 commanded-tip shift along goal dir mean -0.13 cm (p10 -0.84, p90 +0.55); lateral mean 0.67 cm
+kv=0.8 TARGET: n=1488 commanded-tip shift along goal dir mean +0.23 cm (p10 -1.77, p90 +2.44); lateral mean 1.43 cm
+kv=0.6 TRAIN: n=2776 commanded-tip shift along goal dir mean -0.31 cm (p10 -1.72, p90 +0.96); lateral mean 1.29 cm
+kv=0.6 TARGET: n=1488 commanded-tip shift along goal dir mean +0.40 cm (p10 -2.20, p90 +3.34); lateral mean 1.86 cm
+kv=0.5 TRAIN: n=2776 commanded-tip shift along goal dir mean -0.43 cm (p10 -2.21, p90 +1.15); lateral mean 1.59 cm
+kv=0.5 TARGET: n=1488 commanded-tip shift along goal dir mean +0.47 cm (p10 -2.54, p90 +3.88); lateral mean 2.12 cm
+
+```

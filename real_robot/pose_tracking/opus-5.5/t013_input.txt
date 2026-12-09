@@ -1,0 +1,37 @@
+OUTPUT of code run 12 of at most 150:
+```
+(409, 410)
+['t', 'err', 'arm_sh1', 'arm_el0', 'raw_0', 'raw_1', 'raw_2', 'raw_3', 'raw_4', 'raw_5', 'raw_6', 'raw_7', 'raw_8', 'ref_0', 'ref_1', 'ref_2', 'ref_3', 'ref_4', 'ref_5', 'body_pitch_des', 'body_roll_des', 'body_height_des', 'meas_height', 'body_pitch_sent', 'body_roll_sent', 'body_height_sent', 'step', 'loop_t', 'goal_index', 'run_index', 'rl_active', 'policy_ran', 'manual_arm_motion', 'is_down', 'goal_anchor[0]', 'goal_anchor[1]', 'goal_anchor[2]', 'dist_tip_goal', 'tip_to_goal_b[0]', 'tip_to_goal_b[1]', 'tip_to_goal_b[2]', 'dist_body_goal_xy', 'policy_error', 'current_target_b[0]', 'current_target_b[1]', 'current_target_b[2]', 'goal_anchor_xy_odom[0]', 'goal_anchor_xy_odom[1]', 'goal_anchor_yaw', 'goal_odom_xy_height[0]', 'goal_odom_xy_height[1]', 'goal_odom_xy_height[2]', 'tip_b[0]', 'tip_b[1]', 'tip_b[2]', 'position[0]', 'position[1]', 'position[2]', 'quat_wxyz[0]', 'quat_wxyz[1]', 'quat_wxyz[2]', 'quat_wxyz[3]', 'lin_vel_b[0]', 'lin_vel_b[1]', 'lin_vel_b[2]', 'ang_vel_b[0]', 'ang_vel_b[1]', 'ang_vel_b[2]', 'leg_q[0]', 'leg_q[1]', 'leg_q[2]', 'leg_q[3]', 'leg_q[4]', 'leg_q[5]', 'leg_q[6]', 'leg_q[7]', 'leg_q[8]', 'leg_q[9]', 'leg_q[10]', 'leg_q[11]', 'leg_qd[0]', 'leg_qd[1]', 'leg_qd[2]', 'leg_qd[3]', 'leg_qd[4]', 'leg_qd[5]', 'leg_qd[6]', 'leg_qd[7]', 'leg_qd[8]', 'leg_qd[9]', 'leg_qd[10]', 'leg_qd[11]', 'arm_q[0]', 'arm_q[1]', 'arm_q[2]', 'arm_q[3]', 'arm_q[4]', 'arm_q[5]', 'arm_q[6]', 'arm_qd[0]', 'arm_qd[1]', 'arm_qd[2]', 'arm_qd[3]', 'arm_qd[4]', 'arm_qd[5]', 'arm_qd[6]', 'policy_arm_des[0]', 'policy_arm_des[1]', 'policy_arm_des[2]', 'policy_arm_des[3]', 'policy_arm_des[4]', 'policy_arm_des[5]', 'arm_ref_target[0]', 'arm_ref_target[1]', 'arm_ref_target[2]', 'arm_ref_target[3]', 'arm_ref_target[4]', 'arm_ref_target[5]', 'arm_ref_q[0]', 'arm_ref_q[1]', 'arm_ref_q[2]', 'arm_ref_q[3]', 'arm_ref_q[4]', 'arm_ref_q[5]', 'arm_ref_v[0]', 'arm_ref_v[1]', 'arm_ref_v[2]', 'arm_ref_v[3]', 'arm_ref_v[4]', 'arm_ref_v[5]', 'arm_ref_desired[0]', 'arm_ref_desired[1]', 'arm_ref_desired[2]', 'arm_ref_desired[3]', 'arm_ref_desired[4]', 'arm_ref_desired[5]', 'arm_ref_goal[0]', 'arm_ref_goal[1]', 'arm_ref_goal[2]', 'arm_ref_goal[3]', 'arm_ref_goal[4]', 'arm_ref_goal[5]', 'hold_held', 'hold_action[0]', 'hold_action[1]', 'hold_action[2]', 'hold_action[3]', 'hold_action[4]', 'hold_action[5]', 'hold_action[6]', 'hold_action[7]', 'hold_action[8]', 'sent_arm_t', 'sent_arm_duration', 'sent_arm[0]', 'sent_arm[1]', 'sent_arm[2]', 'sent_arm[3]', 'sent_arm[4]', 'sent_arm[5]', 'onnx.session.calls', 'onnx.session.out.actions[0]', 'onnx.session.out.actions[1]', 'onnx.session.out.actions[2]', 'onnx.session.out.actions[3]', 'onnx.session.out.actions[4]', 'onnx.session.out.actions[5]', 'onnx.session.out.actions[6]', 'onnx.session.out.actions[7]', 'onnx.session.out.actions[8]']
+    step             t        loop_t    sent_arm_t  sent_arm_duration  hold_held  dist_tip_goal
+0   2330  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.450954
+1   2331  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.450355
+2   2332  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.447834
+3   2333  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.443453
+4   2334  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.433563
+5   2335  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.423685
+6   2336  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.405375
+7   2337  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.389737
+8   2338  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.376301
+9   2339  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.361238
+10  2340  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.349321
+11  2341  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.334588
+12  2342  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.326320
+13  2343  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.316977
+14  2344  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.307224
+15  2345  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.295172
+16  2346  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.276951
+17  2347  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.264145
+18  2348  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.249084
+19  2349  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.234685
+20  2350  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.224120
+21  2351  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.210503
+22  2352  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.203968
+23  2353  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.196949
+24  2354  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.188715
+25  2355  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.181104
+26  2356  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.168501
+27  2357  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.159594
+28  2358  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.149306
+29  2359  1.796136e+09  1.796136e+09  1.796136e+09                0.2          0       0.139198
+
+```

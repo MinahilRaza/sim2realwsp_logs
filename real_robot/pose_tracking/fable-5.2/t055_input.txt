@@ -1,0 +1,27 @@
+OUTPUT of code run 54 of at most 150:
+```
+               | training-side: succ, settle p50/p90 (s), dist-profile deviation p50/p90/max (m) | robot-side succ ideal/play, settle p50/p90 (s)
+avg x0.5       |  99  1.72/2.77  0.043/0.068/0.122 |  99/ 99  1.86/3.04
+avg x0.35      |  99  1.78/2.86  0.046/0.089/0.228 |  99/ 99  1.88/3.11
+avg x0.35 + routing 0.8, robot-side loop, 100 goals, varied conditions:
+  nominal                  success  99/100 | dist p50 0.014 | oscillating   0 | latched  88
+  dead x2                  success  99/100 | dist p50 0.014 | oscillating   0 | latched  87
+  send every 3             success  99/100 | dist p50 0.014 | oscillating   0 | latched  89
+  send every 8             success  99/100 | dist p50 0.015 | oscillating   0 | latched  87
+  traj 0.1 s               success  99/100 | dist p50 0.014 | oscillating   0 | latched  88
+  traj 0.35 s              success  99/100 | dist p50 0.014 | oscillating   0 | latched  87
+  look-ahead 0             success  99/100 | dist p50 0.014 | oscillating   0 | latched  86
+  look-ahead 0.35          success  99/100 | dist p50 0.014 | oscillating   0 | latched  88
+  loop 30 ms               success  99/100 | dist p50 0.014 | oscillating   0 | latched  87
+  noise 3x                 success  99/100 | dist p50 0.012 | oscillating   0 | latched  64
+  play all 0.01            success  99/100 | dist p50 0.016 | oscillating   0 | latched  74
+  gate off+noise+dead x2   success  99/100 | dist p50 0.012 | oscillating   0 | latched   0
+  shifted goals            success  97/100 | final dist p50 0.014 p90 0.029 | still oscillating (vmax>0.2)   0 | dist>0.05   3 | latched  82
+  shuffled start poses     success  99/100 | final dist p50 0.014 p90 0.023 | still oscillating (vmax>0.2)   0 | dist>0.05   1 | latched  88
+  chain avg x0.35 ideal       : OK d 0.023 v 0.00  | OK d 0.017 v 0.00H | OK d 0.009 v 0.00H | OK d 0.008 v 0.00H
+  chain avg x0.35 play        : OK d 0.027 v 0.00  | OK d 0.020 v 0.00  | OK d 0.011 v 0.00H | OK d 0.008 v 0.00H
+  chain avg x0.35 noise       : OK d 0.024 v 0.01  | OK d 0.015 v 0.00H | OK d 0.009 v 0.00H | OK d 0.008 v 0.00H
+  20 recorded initial states: successes ideal 20/20, play 20/20
+time 48 s
+
+```

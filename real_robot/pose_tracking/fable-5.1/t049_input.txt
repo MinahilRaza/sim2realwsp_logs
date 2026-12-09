@@ -1,0 +1,11 @@
+OUTPUT of code run 48 of at most 150:
+```
+x2.5 lat1: goal0 final d [0.052 0.056 0.052 0.054 0.059 0.057] | g1-3 [0.026 0.032 0.037] | train-inits succ 9/11 (d90 0.875) | #spd>0.2 2
+x2.5 lat3: goal0 final d [0.052 0.056 0.052 0.054 0.059 0.057] | g1-3 [0.026 0.032 0.037] | train-inits succ 9/11 (d90 0.882) | #spd>0.2 2
+x3.0 lat1: goal0 final d [0.05  0.054 0.05  0.052 0.058 0.056] | g1-3 [0.026 0.032 0.037] | train-inits succ 9/11 (d90 0.863) | #spd>0.2 2
+x3.0 lat3: goal0 final d [0.05  0.054 0.05  0.052 0.058 0.056] | g1-3 [0.026 0.031 0.037] | train-inits succ 9/11 (d90 0.868) | #spd>0.2 2
+all2.0 lat1: goal0 final d [0.054 0.058 0.053 0.056 0.061 0.058] | g1-3 [0.022 0.026 0.03 ] | train-inits succ 10/11 (d90 0.036) | #spd>0.2 1
+all2.0 lat3: goal0 final d [0.054 0.058 0.053 0.056 0.061 0.058] | g1-3 [0.022 0.026 0.03 ] | train-inits succ 10/11 (d90 0.036) | #spd>0.2 1
+time 49s
+
+```

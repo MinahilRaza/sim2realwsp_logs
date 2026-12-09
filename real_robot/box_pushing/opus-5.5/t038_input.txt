@@ -1,0 +1,7 @@
+OUTPUT of code run 37 of at most 150:
+```
+deg per m translation: train pct 25/50/75/90 [ 59. 103. 144. 163.]  n 1843
+                       target pct 25/50/75/90 [ 71. 138. 185. 252.]  n 1011
+box speed in those windows: train median 0.134  target median 0.111
+
+```

@@ -1,0 +1,10 @@
+OUTPUT of code run 44 of at most 150:
+```
+train n events 172  near-goal 112
+   sign -1: n=75  e_start median 64.9  e_release pct 10/50/90 [-38.5  20.7  93.6]   dur median 3.3 s
+   sign +1: n=37  e_start median 74.0  e_release pct 10/50/90 [ 32.3  74.  148.7]   dur median 2.1 s
+target n events 140  near-goal 98
+   sign -1: n=57  e_start median 9.6  e_release pct 10/50/90 [-57.5  -3.5  75.8]   dur median 6.9 s
+   sign +1: n=41  e_start median -12.8  e_release pct 10/50/90 [-39.5  -4.6  57.6]   dur median 4.0 s
+
+```

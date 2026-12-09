@@ -1,0 +1,386 @@
+OUTPUT of code run 6 of at most 150:
+```
+    f"{fk_tolerance:.6f} m. Check the loaded USD, joint frames and tip_offset; "
+                    "do not train with inconsistent FK observations."
+                )
+            self._validated = True
+
+        new_target = term.command_counter != self._last_counter
+        refill = self._fresh | new_target
+        if step != self._last_global_step:
+            ids = self._all_env_ids
+        else:
+            update = refill | (self._last_step != step)
+            ids = torch.nonzero(update, as_tuple=False).flatten()
+        if ids.numel() == 0:
+            return self._history.flatten(start_dim=1)
+
+        q = data.joint_pos[ids][:, self.joint_ids]
+        qdot = data.joint_vel[ids][:, self.joint_ids]
+        root_quat_w = data.root_quat_w[ids]
+        root_pos_w = data.root_pos_w[ids]
+        target_b = quat_apply_inverse(root_quat_w, term.target_w[ids] - root_pos_w)
+        if env.cfg.observations.policy.enable_corruption:
+            q = q + torch.empty_like(q).uniform_(-joint_pos_noise, joint_pos_noise)
+            qdot = qdot + torch.empty_like(qdot).uniform_(-joint_vel_noise, joint_vel_noise)
+            target_b = target_b + torch.empty_like(target_b).uniform_(-target_noise, target_noise)
+        tip_b, jacobian = self.fk(q[:, self.fk_order], tip_offset=term.cfg.tip_offset)
+        tip_relative_velocity_b = torch.matmul(jacobian, qdot[:, self.fk_order].unsqueeze(-1)).squeeze(-1)
+
+        omega_w = data.body_com_ang_vel_w[ids, self.body_id]
+        base_velocity_w = data.body_com_lin_vel_w[ids, self.body_id] + torch.cross(
+            omega_w, root_pos_w - data.body_com_pos_w[ids, self.body_id], dim=-1,
+        )
+        base_velocity_b = quat_apply_inverse(root_quat_w, base_velocity_w)
+        omega_b = quat_apply_inverse(root_quat_w, omega_w)
+        tip_velocity_b = base_velocity_b + torch.cross(omega_b, tip_b, dim=-1) + tip_relative_velocity_b
+        frame = torch.cat((
+            q - data.default_joint_pos[ids][:, self.joint_ids],
+            qdot - data.default_joint_vel[ids][:, self.joint_ids],
+            target_b, (target_b - tip_b) * error_scale, tip_velocity_b,
+        ), dim=-1)
+        rolled = torch.roll(self._history[ids], shifts=-1, dims=1)
+        rolled[:, -1] = frame
+        self._history[ids] = torch.where(
+            refill[ids, None, None], frame[:, None, :].expand_as(rolled), rolled,
+        )
+        self._fresh[ids] = False
+        self._last_step[ids] = step
+        self._last_counter[ids] = term.command_counter[ids]
+        self._last_global_step = step
+        return self._history.flatten(start_dim=1)
+
+
+ARM_FK_JOINT_NAMES = (
+    "arm_sh0", "arm_sh1", "arm_el0", "arm_el1",
+    "arm_wr0", "arm_wr1", "arm_f1x",
+)
+
+
+_JOINT_ORIGINS = (
+    (0.292, 0.0, 0.188),
+    (0.0, 0.0, 0.0),
+    (0.3385, 0.0, 0.0),
+    (0.40330, 0.0, 0.0750),
+    (0.0, 0.0, 0.0),
+    (0.0, 0.0, 0.0),
+    (0.11745, 0.0, 0.014820),
+)
+
+
+_AXIS_INDICES = (2, 1, 1, 0, 1, 0, 1)
+
+
+def _axis_rotation(angle: torch.Tensor, axis: int) -> torch.Tensor:
+
+    c, s = torch.cos(angle), torch.sin(angle)
+    z, o = torch.zeros_like(angle), torch.ones_like(angle)
+    if axis == 0:
+        entries = (o, z, z, z, c, -s, z, s, c)
+    elif axis == 1:
+        entries = (c, z, s, z, o, z, -s, z, c)
+    else:
+        entries = (c, -s, z, s, c, z, z, z, o)
+    return torch.stack(entries, dim=-1).reshape(*angle.shape, 3, 3)
+
+
+def arm_fingertip_kinematics(
+    q: torch.Tensor,
+    tip_offset: Sequence[float] = (0.104684, 0.0, -0.053345),
+) -> tuple[torch.Tensor, torch.Tensor]:
+    if q.ndim < 1 or q.shape[-1] != len(ARM_FK_JOINT_NAMES):
+        raise ValueError(f"q must have shape (..., 7), got {tuple(q.shape)}")
+    if not q.is_floating_point():
+        raise TypeError("q must be a floating-point tensor of joint angles")
+    if len(tip_offset) != 3:
+        raise ValueError("tip_offset must have three coordinates")
+
+    rotation = torch.eye(3, dtype=q.dtype, device=q.device).expand(*q.shape[:-1], 3, 3)
+    position = q.new_zeros((*q.shape[:-1], 3))
+    origins = q.new_tensor(_JOINT_ORIGINS)
+    joint_positions, joint_axes = [], []
+    for index, axis in enumerate(_AXIS_INDICES):
+        position = position + (rotation @ origins[index].unsqueeze(-1)).squeeze(-1)
+        joint_positions.append(position)
+        joint_axes.append(rotation[..., :, axis])
+        rotation = rotation @ _axis_rotation(q[..., index], axis)
+
+    position = position + (rotation @ q.new_tensor(tip_offset).unsqueeze(-1)).squeeze(-1)
+    joint_positions = torch.stack(joint_positions, dim=-2)
+    joint_axes = torch.stack(joint_axes, dim=-2)
+    jacobian = torch.linalg.cross(
+        joint_axes, position.unsqueeze(-2) - joint_positions, dim=-1
+    ).transpose(-1, -2)
+    return position, jacobian
+
+
+def configure_arm_control(action_cfg, mode: str):
+    modes = {
+        "legacy": ("legacy", 1.0),
+        "no_vel_ff": ("legacy", 0.0),
+        "accel_limited": ("accel_limited", 1.0),
+        "accel_no_vel_ff": ("accel_limited", 0.0),
+    }
+    if mode not in modes:
+        raise ValueError(f"Unknown arm control mode {mode!r}; choose one of {tuple(modes)}")
+    action_cfg.trajectory_mode, action_cfg.velocity_target_scale = modes[mode]
+    return action_cfg
+
+
+def _consume_phase(q, v, remaining, duration, acceleration):
+    used = torch.minimum(remaining, duration)
+    next_q = q + v * used + 0.5 * acceleration * used * used
+    next_v = v + acceleration * used
+    return next_q, next_v, (remaining - used).clamp_min(0.0)
+
+
+def advance_reference(q, v, goal, requested_speed, max_speed, max_acceleration, dt):
+    A = _like(max_acceleration, q)
+    hard_speed = _like(max_speed, q)
+    cap = torch.minimum(_like(requested_speed, q), hard_speed).clamp_min(0.0)
+    tick = _like(dt, q)
+    one = torch.ones_like(q)
+    zero = torch.zeros_like(q)
+
+    sign_v = torch.sign(v)
+    prefix_duration = (v.abs() - cap).clamp_min(0.0) / A
+    prefix_acceleration = -sign_v * A
+    after_prefix_q = q + (v * prefix_duration - 0.5 * sign_v * A * prefix_duration * prefix_duration)
+    after_prefix_v = torch.where(v.abs() > cap, sign_v * cap, v)
+
+    stopping_point = after_prefix_q + after_prefix_v * after_prefix_v.abs() / (2.0 * A)
+    difference = goal - stopping_point
+    fallback = torch.where(after_prefix_v != 0.0, torch.sign(after_prefix_v),
+                           torch.where(goal >= after_prefix_q, one, -one))
+    direction = torch.where(difference > 0.0, one, torch.where(difference < 0.0, -one, fallback))
+    distance = direction * (goal - after_prefix_q)
+    initial_speed = direction * after_prefix_v
+    peak = (A * distance + 0.5 * initial_speed * initial_speed).clamp_min(0.0).sqrt()
+    positive_cap = cap > 0.0
+    phase_peak = torch.minimum(peak, cap)
+    accel_duration = torch.where(positive_cap, (phase_peak - initial_speed) / A, zero).clamp_min(0.0)
+    brake_duration = torch.where(positive_cap, phase_peak / A, zero).clamp_min(0.0)
+    accel_distance = (cap * cap - initial_speed * initial_speed) / (2.0 * A)
+    brake_distance = cap * cap / (2.0 * A)
+    safe_cap = torch.where(positive_cap, cap, one)
+    coast_duration = torch.where(positive_cap & (peak > cap),
+                                 (distance - accel_distance - brake_distance) / safe_cap,
+                                 zero).clamp_min(0.0)
+
+    remaining = one * tick
+    next_q, next_v, remaining = _consume_phase(q, v, remaining, prefix_duration, prefix_acceleration)
+    next_q, next_v, remaining = _consume_phase(next_q, next_v, remaining, accel_duration, direction * A)
+    next_q, next_v, remaining = _consume_phase(next_q, next_v, remaining, coast_duration, zero)
+    next_q, next_v, remaining = _consume_phase(next_q, next_v, remaining, brake_duration, -direction * A)
+    finished = tick >= prefix_duration + accel_duration + coast_duration + brake_duration
+    terminal_q = torch.where(positive_cap, goal, after_prefix_q)
+    return torch.where(finished, terminal_q, next_q), torch.where(finished, zero, next_v)
+
+
+PHYSICS_DT = 0.002
+
+
+POLICY_DT = 0.02
+
+
+class ContinuousArmJointTargetAction(ArmJointTargetAction):
+
+    def __init__(self, cfg, env):
+        self._global_smooth_ready = False
+        _validate_timing(env.cfg, env.step_dt)
+        if (cfg.trajectory_mode != "accel_limited" or cfg.velocity_target_scale != 0.0
+                or cfg.near_target_speed_limit is not False):
+            raise ValueError("Global smooth action requires accel_limited, zero velocity feed-forward and near cap OFF")
+        if not math.isfinite(float(cfg.action_filter)) or not 0. <= cfg.action_filter <= 1.:
+            raise ValueError("action_filter must be finite and in [0, 1]")
+        super().__init__(cfg, env)
+        self._reference_lower = self._target_lower.to(dtype=torch.float64)
+        self._reference_upper = self._target_upper.to(dtype=torch.float64)
+        self._reference_q = self.target.to(dtype=torch.float64).clone()
+        self._reference_v = torch.zeros_like(self._reference_q)
+        self._reference_goal = self._reference_q.clone()
+        self._policy_reference_start = self._reference_q.clone()
+        self._reference_max_speed = self.max_speed.to(dtype=torch.float64).unsqueeze(-1).clone()
+        self._fixed_reference_speed = (float(cfg.max_speed_range[0])
+                                      if cfg.max_speed_range[0] == cfg.max_speed_range[1] else None)
+        if self._fixed_reference_speed is not None:
+            self._reference_max_speed.fill_(self._fixed_reference_speed)
+        self._reference_acceleration = torch.as_tensor(
+            cfg.max_target_acceleration, dtype=torch.float64, device=self.device)
+        self._reference_dt = torch.as_tensor(PHYSICS_DT, dtype=torch.float64, device=self.device)
+        self.motion_jitter_ema = torch.zeros_like(self.target)
+        self.motion_jitter_fresh = torch.ones(self.num_envs, dtype=torch.bool, device=self.device)
+        self.motion_jitter_sum = torch.zeros(self.num_envs, dtype=self.target.dtype, device=self.device)
+        self.motion_jitter_count = torch.zeros(self.num_envs, dtype=torch.long, device=self.device)
+        self.motion_speed_sum = torch.zeros_like(self.motion_jitter_sum)
+        self._jitter_decay = math.exp(-PHYSICS_DT / JITTER_TAU_S)
+        self._global_smooth_ready = True
+        self.arm_control_metadata.update({
+            "global_smooth_version": GLOBAL_SMOOTH_VERSION,
+            "reference_rate_hz": 500, "policy_rate_hz": 50,
+            "reference_dtype": "float64", "physics_dt_s": PHYSICS_DT,
+            "reference_sampling": "emit current q(t)/v(t), exact integration for next physics sample",
+            "velocity_target_scale": 0.0, "near_target_speed_limit": False,
+            "distance_source": "none: no end-effector-distance speed gate",
+            "joint_goal_braking": "exact event-split constant-acceleration joint-goal planning",
+            "reference_velocity_definition": "(reference interval endpoint - interval start) / 0.02 s",
+            "reference_hard_bounds_scope": "reference only; actual joint acceleration and jerk are not bounded",
+            "physical_jitter_reward": {
+                "name": "arm_motion_jitter_physics", "scope": "all six arm axes throughout the motion",
+                "sample_rate_hz": 500, "ema_tau_s": JITTER_TAU_S,
+                "velocity_scale_rad_s": JITTER_VELOCITY_SCALE, "weight": JITTER_REWARD_WEIGHT,
+                "reduction": "mean six-axis squared velocity residual, then mean physics samples",
+            },
+        })
+        self._audit_reference()
+        print("[global-smooth-action] " + json.dumps(self.arm_control_metadata, sort_keys=True), flush=True)
+
+    def _audit_reference(self):
+        validate_reference_state(
+            self._reference_q, self._reference_v, self._reference_lower, self._reference_upper,
+            self._reference_max_speed, self._reference_acceleration,
+        )
+
+    def _advance_acceleration_limited(self, delayed, dt):
+        if not bool(torch.isfinite(delayed).all()):
+            raise ValueError("Filtered delayed arm goal is not finite")
+        goal = delayed.to(dtype=torch.float64)
+        self._reference_goal.copy_(torch.maximum(torch.minimum(goal, self._reference_upper), self._reference_lower))
+        self.near_target_braking.zero_()
+
+    def process_actions(self, actions):
+        self._audit_reference()
+        if not bool(torch.isfinite(actions).all()):
+            raise ValueError("Arm policy actions must be finite")
+        self._policy_reference_start.copy_(self._reference_q)
+        self.motion_jitter_sum.zero_()
+        self.motion_speed_sum.zero_()
+        self.motion_jitter_count.zero_()
+        super().process_actions(actions)
+
+    def apply_actions(self):
+        self.target.copy_(self._reference_q)
+        self.vel_target.copy_(self._reference_v)
+        super().apply_actions()
+
+        measured_qd = self.robot.data.joint_vel[:, self.joint_ids]
+        self.motion_jitter_ema.copy_(torch.where(
+            self.motion_jitter_fresh.unsqueeze(-1), measured_qd, self.motion_jitter_ema))
+        self.motion_jitter_ema.mul_(self._jitter_decay).add_(measured_qd, alpha=1.0-self._jitter_decay)
+        self.motion_jitter_fresh.zero_()
+        residual = (measured_qd - self.motion_jitter_ema) / JITTER_VELOCITY_SCALE
+        self.motion_jitter_sum.add_(residual.square().mean(dim=-1))
+        self.motion_jitter_count.add_(1)
+        self.motion_speed_sum.add_(measured_qd.square().sum(dim=-1))
+
+        tracking_cap = torch.minimum(
+            self._reference_max_speed,
+            (self._reference_goal - self._reference_q).abs() / self.cfg.target_tracking_time_constant,
+        )
+        q_next, v_next = advance_reference(
+            self._reference_q, self._reference_v, self._reference_goal, tracking_cap,
+            self._reference_max_speed, self._reference_acceleration, self._reference_dt,
+        )
+        self._reference_q.copy_(q_next)
+        self._reference_v.copy_(v_next)
+        self.target.copy_(self._reference_q)
+        self.vel_target.copy_(self._reference_v)
+        self.reference_velocity.copy_((self._reference_q - self._policy_reference_start) / POLICY_DT)
+        self.speed_limit_active.copy_(tracking_cap < self._reference_max_speed)
+        self.near_target_braking.zero_()
+
+    def reset(self, env_ids=None):
+        if not hasattr(self, "_raw"):
+            return
+        super().reset(env_ids)
+        if not getattr(self, "_global_smooth_ready", False):
+            return
+        ids = slice(None) if env_ids is None else env_ids
+        pose = self.reset_pose[ids].to(dtype=torch.float64)
+        self._reference_q[ids] = pose
+        self._reference_v[ids] = 0.0
+        self._reference_goal[ids] = pose
+        self._policy_reference_start[ids] = pose
+        if self._fixed_reference_speed is None:
+            self._reference_max_speed[ids] = self.max_speed[ids].to(dtype=torch.float64).unsqueeze(-1)
+        else:
+            self._reference_max_speed[ids] = self._fixed_reference_speed
+        self.motion_jitter_ema[ids] = 0.0
+        self.motion_jitter_fresh[ids] = True
+        self.motion_jitter_sum[ids] = 0.0
+        self.motion_jitter_count[ids] = 0
+        self.motion_speed_sum[ids] = 0.0
+
+
+def _set_six_axis_damping(robot_cfg):
+    covered = set()
+    configured = {}
+    for group_name, actuator_cfg in robot_cfg.actuators.items():
+        expressions = actuator_cfg.joint_names_expr
+        expressions = [expressions] if isinstance(expressions, str) else expressions
+        matches = [name for name in _ROBOT_JOINTS if any(re.fullmatch(pattern, name) for pattern in expressions)]
+        selected = [name for name in matches if name in ARM_JOINTS]
+        if not selected:
+            continue
+        if covered.intersection(selected):
+            raise ValueError("An arm joint is configured by multiple actuator groups")
+        if set(matches).issubset(ARM_JOINTS):
+            actuator_cfg.damping = 4.0
+        else:
+            previous = actuator_cfg.damping
+            damping = {}
+            for name in matches:
+                if name in ARM_JOINTS:
+                    damping[name] = 4.0
+                elif isinstance(previous, dict):
+                    values = [value for pattern, value in previous.items() if re.fullmatch(pattern, name)]
+                    if len(values) != 1:
+                        raise ValueError(f"Cannot uniquely preserve damping for {name} in {group_name}")
+                    damping[name] = values[0]
+                else:
+                    damping[name] = previous
+            actuator_cfg.damping = damping
+        covered.update(selected)
+        configured[group_name] = selected
+    if covered != set(ARM_JOINTS):
+        raise ValueError(f"Cannot configure all six arm damping values; missing {sorted(set(ARM_JOINTS)-covered)}")
+    return configured
+
+
+def configure_global_smooth(env_cfg):
+    _validate_timing(env_cfg)
+    action = env_cfg.actions.arm_joint_pos
+    action.class_type = ContinuousArmJointTargetAction
+    action.trajectory_mode = "accel_limited"
+    action.velocity_target_scale = 0.0
+    action.max_target_acceleration = 8.0
+    action.max_speed_range = (1.2, 1.2)
+    action.target_tracking_time_constant = 0.10
+    action.action_filter = 0.5
+    action.near_target_speed_limit = False
+    groups = _set_six_axis_damping(env_cfg.scene.robot)
+    for name in ("ee_near_target_speed", "arm_reference_motion", "arm_reference_gap"):
+        setattr(env_cfg.rewards, name, None)
+    env_cfg.rewards.wrist_jitter = RewardTermCfg(
+        func=arm_motion_jitter_physics, weight=JITTER_REWARD_WEIGHT,
+        params={"action_name": "arm_joint_pos"},
+    )
+    metadata = {
+        "version": GLOBAL_SMOOTH_VERSION, "reference_rate_hz": 500, "policy_rate_hz": 50,
+        "max_reference_speed_rad_s": 1.2, "max_reference_acceleration_rad_s2": 8.0,
+        "target_tracking_time_constant_s": 0.10, "action_filter": 0.5,
+        "velocity_feedforward": 0.0, "near_target_speed_limit": False,
+        "baseline_arm_damping_Nm_s_rad": 4.0, "arm_actuator_groups": groups,
+        "jitter_reward": {"term": "wrist_jitter", "function": "arm_motion_jitter_physics",
+                          "weight": JITTER_REWARD_WEIGHT, "ema_tau_s": JITTER_TAU_S,
+                          "velocity_scale_rad_s": JITTER_VELOCITY_SCALE,
+                          "scope": "six axes, all physics samples, no distance gate"},
+        "retained": "policy observations/tracking/progress/hold/success, command and actuator delays, gravity FF and gain randomization",
+        "reward_profile": smooth_finetune_reward_metadata(env_cfg),
+    }
+    env_cfg.global_smooth_metadata = metadata
+    print("[global-smooth-config] " + json.dumps(metadata, sort_keys=True), flush=True)
+    return env_cfg
+
+
+```

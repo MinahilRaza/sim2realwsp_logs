@@ -1,0 +1,14 @@
+OUTPUT of code run 39 of at most 150:
+```
+TRAIN
+  max-joint |dtheta| (rad) mean/p90 by phase: {'far': (np.float64(0.0968), np.float64(0.214), 9985), 'near_moving': (np.float64(0.0266), np.float64(0.0548), 6509), 'near_calm': (np.float64(0.0189), np.float64(0.042), 23189)}
+  near_calm commanded-tip shift (cm) mean/p90/max [0.53 0.95 2.22]
+  body output |da| mean [0.019 0.026 0.026]
+TARGET
+  max-joint |dtheta| (rad) mean/p90 by phase: {'far': (np.float64(0.0559), np.float64(0.1591), 3391), 'near_moving': (np.float64(0.1443), np.float64(0.2703), 3614), 'near_calm': (np.float64(0.1352), np.float64(0.1934), 29)}
+  near_calm commanded-tip shift (cm) mean/p90/max [3.54 5.55 7.21]
+  body output |da| mean [0.052 0.042 0.067]
+TARGET hold: mean |theta - static intent| (rad) orig [0.029 0.021 0.05  0.09  0.092 0.234]  edited [0.011 0.01  0.026 0.046 0.048 0.112]  ratio [0.39 0.45 0.51 0.51 0.52 0.48]
+TRAIN  hold: mean |theta - static intent| (rad) orig [0.007 0.007 0.008 0.013 0.009 0.029]  edited [0.003 0.003 0.004 0.006 0.004 0.014]  ratio [0.45 0.49 0.49 0.47 0.48 0.48]
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of code run 43 of at most 150:
+```
+lag (steps) of mocap behind [linvel_x, odom_x, linvel_y, odom_y, angvel_z]:
+[[ 2 18  2  2  2  2  0  2  2  5  2  2  2  0  2  2]
+ [ 2 18  2  2  2  2  1  2  2  5  2  2  2  0  2  2]
+ [ 2  2  2  1  2  2  2  1  2  2  2  2  2  1  2  2]
+ [ 2  2  2  2  2  2  2  2  2  3  2  2  2  1  2  2]
+ [ 8 19  0  2  3  4  0  2  6  1 13  1  3  6  1  9]]
+median [2. 2. 2. 2. 3.]
+
+```

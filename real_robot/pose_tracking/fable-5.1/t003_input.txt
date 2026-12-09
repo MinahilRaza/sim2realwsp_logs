@@ -1,0 +1,597 @@
+OUTPUT of code run 2 of at most 150:
+```
+{"editable": ["W0", "b0", "W1", "b1", "W2", "b2", "W3", "b3"], "blocked_imports": ["torch.optim", "jax", "tensorflow", "mujoco", "isaaclab", "isaacsim", "omni", "pybullet", "gymnasium", "gym", "pinocchio", "roboticstoolbox", "ikpy", "onnxruntime"], "refuse_whole_tensor_scaling": true}
+
+==== robot_checks/README.md ====
+# arm_latency.csv (step test on the robot, before the recorded runs)
+The robot stood with the arm in its reset pose. Small position steps (about 0.08 rad, alternating sign) were sent to one wrist
+joint (arm0.wr0) as a single-point joint trajectory with the duration given in `duration` (0.1 s or 0.2 s), through the same
+SDK command the controller uses. The joint position was polled as fast as possible afterwards.
+Columns: duration (trajectory duration, s), repeat (index of the step), t_rel_s (time since the command was sent, s),
+step_fraction (fraction of the step completed by the joint, 0 = start, 1 = target).
+
+
+==== config.py ====
+import os
+from pathlib import Path
+
+dir_path = str(Path(__file__).resolve().parent)
+
+policy_folder_path = dir_path + "/policy_spot_arm_pose_reach.onnx"
+
+Kp_stand_up_and_down = 50.
+Kd_stand_up_and_down = 5.
+
+Kp_arm = 100.
+Kd_arm = 3.0
+
+==== spot_arm_pose_reach_policy_wrapper.py ====
+import atexit
+import json
+import os
+import time
+from collections import deque
+from pathlib import Path
+
+import numpy as np
+
+import config
+
+
+ARM_JOINT_ORDER = [
+    "arm_sh0", "arm_sh1", "arm_el0", "arm_el1", "arm_wr0", "arm_wr1", "arm_f1x",
+]
+
+ARM_FK_ORDER = [
+    "arm_sh0", "arm_sh1", "arm_el0", "arm_el1", "arm_wr0", "arm_wr1", "arm_f1x",
+]
+
+ARM_DEFAULT_QPOS = np.array(
+    [0.0, -3.14, 3.06, 0.0, 0.0, 0.0, 0.0], dtype=np.float32
+)
+
+LEG_SPEC_PATH = Path(__file__).resolve().parent / "leg_obs_spec.json"
+
+
+def _load_spec():
+    if LEG_SPEC_PATH.exists():
+        return json.loads(LEG_SPEC_PATH.read_text())
+    return None
+
+
+ARM_SOFT_LIMITS_LOWER = np.array(
+    [-2.618, -3.142, 0.0, -2.793, -1.833, -2.880], dtype=np.float32
+)
+ARM_SOFT_LIMITS_UPPER = np.array(
+    [ 3.142,  0.524, 3.142, 2.793,  1.833,  2.880], dtype=np.float32
+)
+
+BODY_PITCH_RANGE  = (-0.18, 0.18)
+BODY_ROLL_RANGE   = (-0.20, 0.20)
+BODY_HEIGHT_RANGE = (0.35, 0.52)
+BODY_NOMINAL_HEIGHT = 0.52
+
+OBS_DIM = 240
+ACT_DIM = 9
+OBS_CLIP = 100.0
+ACTION_CLIP = 3.0
+ARM_KINEMATICS_FRAME_DIM = 23
+ARM_KINEMATICS_HISTORY = 6
+ACTION_HISTORY = 10
+
+
+ARM_REF_ACTION_FILTER = 0.5
+ARM_REF_MAX_SPEED = 1.2
+ARM_REF_MAX_ACCEL = 8.0
+ARM_REF_TRACKING_TAU = 0.10
+ARM_REF_SUBSTEPS = 10
+
+GRAVITY_VEC_W = np.array([0.0, 0.0, -1.0], dtype=np.float32)
+
+ARM_FK_TIP_OFFSET = np.array([0.104684, 0.0, -0.053345], dtype=np.float64)
+
+ARM_FK_JOINT_ORIGINS = np.array([
+    (0.292, 0.0, 0.188),
+    (0.0, 0.0, 0.0),
+    (0.3385, 0.0, 0.0),
+    (0.40330, 0.0, 0.0750),
+    (0.0, 0.0, 0.0),
+    (0.0, 0.0, 0.0),
+    (0.11745, 0.0, 0.014820),
+], dtype=np.float64)
+
+ARM_FK_AXIS_INDICES = (2, 1, 1, 0, 1, 0, 1)
+
+
+def quat_rotate_inverse_wxyz(q_wxyz, v):
+    w, x, y, z = q_wxyz
+    qvec = np.array([x, y, z], dtype=np.float64)
+    v = np.asarray(v, dtype=np.float64)
+    a = v * (2.0 * w * w - 1.0)
+    b = np.cross(qvec, v) * (2.0 * w)
+    c = qvec * (qvec @ v) * 2.0
+    return (a - b + c).astype(np.float32)
+
+
+def _axis_rotation(angle, axis):
+    c, s = np.cos(angle), np.sin(angle)
+    if axis == 0:
+        return np.array([[1, 0, 0], [0, c, -s], [0, s, c]], dtype=np.float64)
+    elif axis == 1:
+        return np.array([[c, 0, s], [0, 1, 0], [-s, 0, c]], dtype=np.float64)
+    else:
+        return np.array([[c, -s, 0], [s, c, 0], [0, 0, 1]], dtype=np.float64)
+
+
+def arm_fingertip_kinematics(q7, tip_offset=ARM_FK_TIP_OFFSET):
+    q7 = np.asarray(q7, dtype=np.float64).reshape(-1)
+    assert q7.shape[0] == 7
+
+    R = np.eye(3)
+    p = np.zeros(3)
+    joint_positions = []
+    joint_axes = []
+    for i, axis in enumerate(ARM_FK_AXIS_INDICES):
+        p = p + R @ ARM_FK_JOINT_ORIGINS[i]
+        joint_positions.append(p.copy())
+        joint_axes.append(R[:, axis].copy())
+        R = R @ _axis_rotation(q7[i], axis)
+    p = p + R @ tip_offset
+
+    joint_positions = np.stack(joint_positions, axis=0)
+    joint_axes = np.stack(joint_axes, axis=0)
+
+    J = np.zeros((3, 7), dtype=np.float64)
+    for i in range(7):
+        J[:, i] = np.cross(joint_axes[i], p - joint_positions[i])
+
+    return p.astype(np.float32), J.astype(np.float32)
+
+
+def _consume_phase(q, v, remaining, duration, acceleration):
+    used = np.minimum(remaining, duration)
+    next_q = q + v * used + 0.5 * acceleration * used * used
+    next_v = v + acceleration * used
+    return next_q, next_v, np.maximum(remaining - used, 0.0)
+
+
+def advance_reference(q, v, goal, requested_speed, max_speed, max_acceleration, dt):
+    A = float(max_acceleration)
+    cap = np.maximum(np.minimum(requested_speed, max_speed), 0.0)
+    one = np.ones_like(q)
+    zero = np.zeros_like(q)
+
+    sign_v = np.sign(v)
+    prefix_duration = np.maximum(np.abs(v) - cap, 0.0) / A
+    prefix_acceleration = -sign_v * A
+    after_prefix_q = q + (v * prefix_duration - 0.5 * sign_v * A * prefix_duration * prefix_duration)
+    after_prefix_v = np.where(np.abs(v) > cap, sign_v * cap, v)
+
+    stopping_point = after_prefix_q + after_prefix_v * np.abs(after_prefix_v) / (2.0 * A)
+    difference = goal - stopping_point
+    fallback = np.where(after_prefix_v != 0.0, np.sign(after_prefix_v),
+                        np.where(goal >= after_prefix_q, one, -one))
+    direction = np.where(difference > 0.0, one, np.where(difference < 0.0, -one, fallback))
+    distance = direction * (goal - after_prefix_q)
+    initial_speed = direction * after_prefix_v
+    peak = np.sqrt(np.maximum(A * distance + 0.5 * initial_speed * initial_speed, 0.0))
+    positive_cap = cap > 0.0
+    phase_peak = np.minimum(peak, cap)
+    accel_duration = np.maximum(np.where(positive_cap, (phase_peak - initial_speed) / A, zero), 0.0)
+    brake_duration = np.maximum(np.where(positive_cap, phase_peak / A, zero), 0.0)
+    accel_distance = (cap * cap - initial_speed * initial_speed) / (2.0 * A)
+    brake_distance = cap * cap / (2.0 * A)
+    safe_cap = np.where(positive_cap, cap, one)
+    coast_duration = np.maximum(
+        np.where(positive_cap & (peak > cap), (distance - accel_distance - brake_distance) / safe_cap, zero), 0.0)
+
+    remaining = one * dt
+    next_q, next_v, remaining = _consume_phase(q, v, remaining, prefix_duration, prefix_acceleration)
+    next_q, next_v, remaining = _consume_phase(next_q, next_v, remaining, accel_duration, direction * A)
+    next_q, next_v, remaining = _consume_phase(next_q, next_v, remaining, coast_duration, zero)
+    next_q, next_v, remaining = _consume_phase(next_q, next_v, remaining, brake_duration, -direction * A)
+    finished = dt >= prefix_duration + accel_duration + coast_duration + brake_duration
+    terminal_q = np.where(positive_cap, goal, after_prefix_q)
+    return np.where(finished, terminal_q, next_q), np.where(finished, zero, next_v)
+
+
+class ArmReferenceGenerator:
+
+    def __init__(self, lower, upper, max_speed=ARM_REF_MAX_SPEED, max_accel=ARM_REF_MAX_ACCEL,
+                 tracking_tau=ARM_REF_TRACKING_TAU, action_filter=ARM_REF_ACTION_FILTER,
+                 dt=0.02, substeps=ARM_REF_SUBSTEPS):
+        self.lower = np.asarray(lower, dtype=np.float64)
+        self.upper = np.asarray(upper, dtype=np.float64)
+        self.max_speed = float(max_speed)
+        self.max_accel = float(max_accel)
+        self.tau = float(tracking_tau)
+        self.b = float(action_filter)
+        self.dt = float(dt)
+        self.substeps = int(substeps)
+        self.sub_dt = self.dt / self.substeps
+        self.reset(0.5 * (self.lower + self.upper))
+
+    def reset(self, q0):
+        q0 = np.clip(np.asarray(q0, dtype=np.float64).reshape(6), self.lower, self.upper)
+        self.q = q0.copy()
+        self.v = np.zeros(6)
+        self.desired = q0.copy()
+        self.goal = q0.copy()
+
+    def _advance(self, q, v, goal, seconds):
+        n = max(1, int(round(seconds / self.sub_dt)))
+        for _ in range(n):
+            cap = np.minimum(self.max_speed, np.abs(goal - q) / self.tau)
+            q, v = advance_reference(q, v, goal, cap, self.max_speed, self.max_accel, self.sub_dt)
+        return q, v
+
+    def step(self, raw_desired):
+        """每个策略步调用一次；返回这一步结束时的参考位置。"""
+        raw_desired = np.asarray(raw_desired, dtype=np.float64).reshape(6)
+        self.desired = self.b * self.desired + (1.0 - self.b) * raw_desired
+        self.goal = np.clip(self.desired, self.lower, self.upper)
+        self.q, self.v = self._advance(self.q, self.v, self.goal, self.dt)
+        return self.q.copy()
+
+    def predict(self, seconds):
+        """假设目标不再变化，预测 seconds 秒之后的参考位置（用来补偿 SDK 轨迹的执行滞后）。"""
+        q, _ = self._advance(self.q.copy(), self.v.copy(), self.goal, seconds)
+        return q
+
+
+class HoldGate:
+
+    def __init__(self, enabled=False, enter_radius=0.02, exit_radius=0.04,
+                 enter_ref_vel=1.0, enter_time=0.4, dt=0.02):
+        if not (0.0 < enter_radius < exit_radius):
+            raise ValueError("Require 0 < hold enter_radius < exit_radius")
+        if enter_ref_vel <= 0 or enter_time <= 0 or dt <= 0:
+            raise ValueError("hold enter_ref_vel, enter_time and dt must be positive")
+        self.enabled = bool(enabled)
+        self.enter_radius, self.exit_radius = float(enter_radius), float(exit_radius)
+        self.enter_ref_vel = float(enter_ref_vel)
+        self.enter_steps = max(1, int(round(enter_time / dt)))
+        self.enter_time = float(enter_time)
+        self.reset()
+
+    def reset(self):
+        self.held = False
+        self.count = 0
+        self.held_action = None
+        self.window_sum = None
+        self.counter = None
+
+    def describe(self):
+        if not self.enabled:
+            return "hold gate=off"
+        return (f"hold gate=ON(enter<{self.enter_radius}m & ref_vel<{self.enter_ref_vel}rad/s for {self.enter_time}s, "
+                f"exit>{self.exit_radius}m)")
+
+    def apply(self, action, dist, ref_vel_max, target_counter, active):
+        if not self.enabled or not active:
+            self.held, self.count = False, 0
+            return action
+        if target_counter != self.counter:
+            self.counter = target_counter
+            self.held, self.count = False, 0
+        if self.held:
+            if dist > self.exit_radius:
+                self.held, self.count = False, 0
+            else:
+                return self.held_action.copy()
+        calm = dist < self.enter_radius and ref_vel_max < self.enter_ref_vel
+        a = np.clip(action, -1.0, 1.0)
+        if calm:
+            self.count += 1
+            self.window_sum = a.copy() if (self.window_sum is None or self.count == 1) else self.window_sum + a
+        else:
+            self.count, self.window_sum = 0, None
+        if self.count >= self.enter_steps:
+            self.held = True
+            self.held_action = (self.window_sum / self.count).astype(action.dtype)
+            self.count, self.window_sum = 0, None
+            return self.held_action.copy()
+        return action
+
+
+class SpotArmPoseReachPolicyWrapper:
+    def __init__(self, onnx_path, dt=0.02):
+        import onnxruntime as ort
+        self.session = ort.InferenceSession(onnx_path)
+        self.input_name = self.session.get_inputs()[0].name
+
+        in_shape = self.session.get_inputs()[0].shape
+        out_shape = self.session.get_outputs()[0].shape
+        print(f"[policy] onnx in={in_shape} out={out_shape}")
+        if isinstance(in_shape[-1], int) and in_shape[-1] != OBS_DIM:
+            print(f"[policy][WARN] onnx input {in_shape[-1]} != expected {OBS_DIM}")
+        if isinstance(out_shape[-1], int) and out_shape[-1] != ACT_DIM:
+            print(f"[policy][WARN] onnx output {out_shape[-1]} != expected {ACT_DIM}")
+
+        self.dt = float(dt)
+
+        spec = _load_spec()
+
+        print("[policy] 240-d actor: 无腿观测（腿角/腿速度不进入策略）")
+
+        # [FIX] 手臂：动作映射 center/half、观测默认角 —— 优先用训练实际值
+        urdf_center = 0.5 * (ARM_SOFT_LIMITS_LOWER + ARM_SOFT_LIMITS_UPPER)
+        urdf_half = 0.5 * (ARM_SOFT_LIMITS_UPPER - ARM_SOFT_LIMITS_LOWER)
+        if spec is not None and "arm_center" in spec and "arm_half" in spec:
+            names = spec.get("arm_action_joint_names", [])
+            if names and names != ARM_JOINT_ORDER[:6]:
+                raise ValueError(f"训练里手臂动作关节顺序 {names} 与 wrapper 的 {ARM_JOINT_ORDER[:6]} 不一致")
+            self.arm_center = np.asarray(spec["arm_center"], dtype=np.float32)
+            self.arm_half = np.asarray(spec["arm_half"], dtype=np.float32)
+            d = max(float(np.max(np.abs(self.arm_center - urdf_center))),
+                    float(np.max(np.abs(self.arm_half - urdf_half))))
+            print(f"[policy] arm action mapping from spec; max |spec - URDF limits| = {d:.4f} rad"
+                  + ("  <-- 与 URDF 限位不同，已使用训练值" if d > 1e-3 else ""))
+        else:
+            self.arm_center, self.arm_half = urdf_center, urdf_half
+            print("[policy][WARN] 手臂动作映射使用 URDF 限位（未经训练侧验证）；请用 dump_leg_obs.py 导出 spec。")
+        if spec is not None and "arm_default_q_obs_order" in spec:
+            if spec.get("arm_obs_joint_names") != ARM_FK_ORDER:
+                raise ValueError(f"训练里手臂观测关节顺序 {spec.get('arm_obs_joint_names')} 与 {ARM_FK_ORDER} 不一致")
+            self.default_arm_qpos_7 = np.asarray(spec["arm_default_q_obs_order"], dtype=np.float32)
+            d = float(np.max(np.abs(self.default_arm_qpos_7 - ARM_DEFAULT_QPOS)))
+            print(f"[policy] arm default qpos from spec; max |spec - hardcoded| = {d:.4f} rad")
+        else:
+            self.default_arm_qpos_7 = ARM_DEFAULT_QPOS.copy()
+
+        self.body_pitch_lo, self.body_pitch_hi = BODY_PITCH_RANGE
+        self.body_roll_lo, self.body_roll_hi = BODY_ROLL_RANGE
+        self.body_height_lo, self.body_height_hi = BODY_HEIGHT_RANGE
+        self.body_nominal_height = BODY_NOMINAL_HEIGHT
+
+        if spec is not None and "body_cmd_lo" in spec:
+            lo, hi = np.asarray(spec["body_cmd_lo"], dtype=np.float64), np.asarray(spec["body_cmd_hi"], dtype=np.float64)
+            mine_lo = np.array([self.body_pitch_lo, self.body_roll_lo, self.body_height_lo])
+            mine_hi = np.array([self.body_pitch_hi, self.body_roll_hi, self.body_height_hi])
+            if np.max(np.abs(lo - mine_lo)) > 1e-3 or np.max(np.abs(hi - mine_hi)) > 1e-3:
+                print("[policy][WARN] leg_obs_spec.json 的机身指令范围与本文件不同（旧 spec 的高度下限是 0.30）："
+                      f"spec lo={np.round(lo, 3).tolist()} hi={np.round(hi, 3).tolist()}；"
+                      f"使用本文件的 lo={np.round(mine_lo, 3).tolist()} hi={np.round(mine_hi, 3).tolist()}")
+        print(f"[policy] body command ranges: pitch=({self.body_pitch_lo},{self.body_pitch_hi}) "
+              f"roll=({self.body_roll_lo},{self.body_roll_hi}) height=({self.body_height_lo},{self.body_height_hi})")
+
+        self.prev_raw_action = np.zeros(ACT_DIM, dtype=np.float32)
+        self.action_history = deque(
+            [np.zeros(ACT_DIM, dtype=np.float32)] * ACTION_HISTORY,
+            maxlen=ACTION_HISTORY,
+        )
+        self.arm_kinematics_history = deque(
+            [np.zeros(ARM_KINEMATICS_FRAME_DIM, dtype=np.float32)] * ARM_KINEMATICS_HISTORY,
+            maxlen=ARM_KINEMATICS_HISTORY,
+        )
+        self._refill_arm_hist = True
+
+        self.arm_ref = ArmReferenceGenerator(
+            self.arm_center - self.arm_half, self.arm_center + self.arm_half, dt=self.dt)
+        self._arm_ref_ready = False
+        self._arm_ref_q0 = None
+        self.arm_ref_target = None
+
+        self.default_qpos = self.default_arm_qpos_7[:6].copy()
+
+        self.goal_anchor = np.array([0.8, 0.0, 0.4], dtype=np.float32)
+        self.current_target = self.goal_anchor.copy()
+
+        self.Kp_arm = config.Kp_arm
+        self.Kd_arm = config.Kd_arm
+
+        self._last_call_t = None
+        self._period_ema = None
+        self._n_calls = 0
+        self._last_rate_warn = -10 ** 9
+
+        self._obs_log_path = os.environ.get("SPOT_OBS_LOG", "")
+        self._tip_dist = 1.0
+        self._goal_counter = 0
+        self.hold = HoldGate(
+            enabled=os.environ.get("SPOT_HOLD_GATE", "1") != "0",
+            enter_radius=float(os.environ.get("SPOT_HOLD_ENTER_RADIUS", "0.02")),
+            exit_radius=float(os.environ.get("SPOT_HOLD_EXIT_RADIUS", "0.04")),
+            enter_ref_vel=float(os.environ.get("SPOT_HOLD_ENTER_VEL", "1.0")),
+            enter_time=float(os.environ.get("SPOT_HOLD_ENTER_TIME", "0.4")),
+            dt=dt)
+        print("[policy] " + self.hold.describe())
+        self._obs_log_t, self._obs_log_obs, self._obs_log_raw = [], [], []
+        if self._obs_log_path:
+            atexit.register(self.save_obs_log)
+            print(f"[policy] observation logging ON -> {self._obs_log_path}")
+
+    def set_goal_point(self, xyz):
+        self.goal_anchor = np.asarray(xyz, dtype=np.float32).copy()
+        self.current_target = self.goal_anchor.copy()
+        self._refill_arm_hist = True  # [FIX] 新目标：训练里历史会被当前帧重新填满
+        self._goal_counter += 1
+        self.hold.reset()
+        print("[wrapper] goal (anchor frame, world-fixed) set to", self.goal_anchor)
+
+    def reset(self, initial_joint_target=None):
+        self.prev_raw_action = np.zeros(ACT_DIM, dtype=np.float32)
+        for _ in range(len(self.action_history)):
+            self.action_history.append(np.zeros(ACT_DIM, dtype=np.float32))
+        for _ in range(len(self.arm_kinematics_history)):
+            self.arm_kinematics_history.append(
+                np.zeros(ARM_KINEMATICS_FRAME_DIM, dtype=np.float32)
+            )
+        self._refill_arm_hist = True
+
+        self._arm_ref_ready = False
+        self._arm_ref_q0 = (None if initial_joint_target is None
+                            else np.asarray(initial_joint_target, dtype=np.float64).reshape(-1)[:6])
+        self.arm_ref_target = None
+        self._last_call_t = None
+        self._period_ema = None
+        self._n_calls = 0
+        if hasattr(self, "hold"):
+            self.hold.reset()
+        print("[wrapper] internal history reset")
+
+    def arm_ref_predict(self, seconds):
+        if not self._arm_ref_ready:
+            return None
+        return self.arm_ref.predict(seconds).astype(np.float32)
+
+    def build_observation(
+        self,
+        base_quat_wxyz,
+        base_lin_vel_b,
+        base_ang_vel_b,
+        base_height,
+        leg_joints_pos_12,
+        leg_joints_vel_12,
+        arm_joints_pos_7,
+        arm_joints_vel_7,
+        ee_target_b,
+        twist_command,
+    ):
+        proj_g = quat_rotate_inverse_wxyz(base_quat_wxyz, GRAVITY_VEC_W)
+
+        g = proj_g
+        pitch = np.arctan2(g[0], np.linalg.norm(g[1:]))
+        roll = np.arctan2(-g[1], -g[2])
+        body_pose_obs = np.array([pitch, roll, base_height], dtype=np.float32)
+
+        arm_q_rel = np.asarray(arm_joints_pos_7, dtype=np.float32) - self.default_arm_qpos_7
+        arm_qd_rel = np.asarray(arm_joints_vel_7, dtype=np.float32)
+
+        if ARM_JOINT_ORDER != ARM_FK_ORDER:
+            idx = [ARM_JOINT_ORDER.index(n) for n in ARM_FK_ORDER]
+            q_for_fk = np.asarray(arm_joints_pos_7, dtype=np.float32)[idx]
+            qd_for_fk = np.asarray(arm_joints_vel_7, dtype=np.float32)[idx]
+        else:
+            q_for_fk = np.asarray(arm_joints_pos_7, dtype=np.float32)
+            qd_for_fk = np.asarray(arm_joints_vel_7, dtype=np.float32)
+
+        tip_b, J = arm_fingertip_kinematics(q_for_fk)
+        self._tip_dist = float(np.linalg.norm(np.asarray(ee_target_b, dtype=np.float32) - tip_b))
+        err_b = (np.asarray(ee_target_b, dtype=np.float32) - tip_b) * 5.0
+
+        tip_vel_rel_b = J @ qd_for_fk
+        base_lin_vel_b_ = np.asarray(base_lin_vel_b, dtype=np.float32)
+        base_ang_vel_b_ = np.asarray(base_ang_vel_b, dtype=np.float32)
+        tip_vel_b = base_lin_vel_b_ + np.cross(base_ang_vel_b_, tip_b) + tip_vel_rel_b
+
+        arm_frame = np.concatenate([
+            arm_q_rel,
+            arm_qd_rel,
+            np.asarray(ee_target_b, dtype=np.float32),
+            err_b,
+            tip_vel_b,
+        ]).astype(np.float32)
+
+        if self._refill_arm_hist:
+            for _ in range(ARM_KINEMATICS_HISTORY):
+                self.arm_kinematics_history.append(arm_frame.copy())
+            self._refill_arm_hist = False
+        else:
+            self.arm_kinematics_history.append(arm_frame)
+        arm_hist = np.concatenate(list(self.arm_kinematics_history), axis=0)
+
+        self.action_history.append(self.prev_raw_action.copy())
+        act_hist = np.concatenate(list(self.action_history), axis=0)
+
+        obs = np.concatenate([
+            np.asarray(base_lin_vel_b, dtype=np.float32),
+            np.asarray(base_ang_vel_b, dtype=np.float32),
+            proj_g,
+            body_pose_obs,
+            arm_hist,
+            act_hist,
+        ]).astype(np.float32)
+
+        assert obs.shape[0] == OBS_DIM, f"obs dim {obs.shape[0]} != {OBS_DIM}"
+        obs = np.clip(obs, -OBS_CLIP, OBS_CLIP).astype(np.float32)
+        return obs
+
+    def infer(self, obs):
+        x = obs.reshape(1, -1).astype(np.float32)
+        raw = self.session.run(None, {self.input_name: x})[0][0]
+        return np.asarray(raw, dtype=np.float32)
+
+    def raw_action_to_joint_target(self, raw_action_9):
+        a = np.clip(np.asarray(raw_action_9, dtype=np.float32), -1.0, 1.0)
+
+        arm_des = self.arm_center + a[0:6] * self.arm_half
+
+        pitch_a, roll_a, height_a = a[6], a[7], a[8]
+        pitch_des = pitch_a * (self.body_pitch_hi if pitch_a > 0 else -self.body_pitch_lo)
+        roll_des  = roll_a  * (self.body_roll_hi  if roll_a  > 0 else -self.body_roll_lo)
+        height_des = self.body_height_lo + 0.5 * (height_a + 1.0) * (
+            self.body_height_hi - self.body_height_lo
+        )
+        body_pose_des = np.array([pitch_des, roll_des, height_des], dtype=np.float32)
+
+        return arm_des, body_pose_des
+
+    def _check_call_rate(self):
+        now = time.monotonic()
+        self._n_calls += 1
+        if self._last_call_t is not None:
+            p = now - self._last_call_t
+            self._period_ema = p if self._period_ema is None else 0.95 * self._period_ema + 0.05 * p
+            if (self._n_calls >= 50 and abs(self._period_ema - self.dt) > 0.25 * self.dt
+                    and self._n_calls - self._last_rate_warn >= 500):
+                self._last_rate_warn = self._n_calls
+                print(f"[policy][WARN] compute_control 平均周期 {self._period_ema * 1000:.1f} ms，"
+                      f"与设计的 {self.dt * 1000:.1f} ms (50 Hz) 相差超过 25%：观测历史和参考轨迹的时间尺度会和训练不一致。")
+        self._last_call_t = now
+
+    def save_obs_log(self, path=None):
+        path = path or self._obs_log_path
+        if not path or not self._obs_log_obs:
+            return
+        np.savez(path, t=np.asarray(self._obs_log_t, dtype=np.float64),
+                 obs=np.stack(self._obs_log_obs), raw_action=np.stack(self._obs_log_raw))
+        print(f"[policy] saved {len(self._obs_log_obs)} observation rows -> {path}")
+
+    def compute_control(
+        self,
+        base_quat_wxyz,
+        base_lin_vel_b,
+        base_ang_vel_b,
+        base_height,
+        leg_joints_pos_12,
+        leg_joints_vel_12,
+        arm_joints_pos_7,
+        arm_joints_vel_7,
+        twist_command=None,
+    ):
+        self._check_call_rate()
+        if not self._arm_ref_ready:
+            q0 = (self._arm_ref_q0 if self._arm_ref_q0 is not None
+                  else np.asarray(arm_joints_pos_7, dtype=np.float64).reshape(-1)[:6])
+            self.arm_ref.reset(q0)
+            self._arm_ref_ready = True
+        obs = self.build_observation(
+            base_quat_wxyz=base_quat_wxyz,
+            base_lin_vel_b=base_lin_vel_b,
+            base_ang_vel_b=base_ang_vel_b,
+            base_height=base_height,
+            leg_joints_pos_12=leg_joints_pos_12,
+            leg_joints_vel_12=leg_joints_vel_12,
+            arm_joints_pos_7=arm_joints_pos_7,
+            arm_joints_vel_7=arm_joints_vel_7,
+            ee_target_b=self.current_target,
+            twist_command=twist_command if twist_command is not None else np.zeros(3),
+        )
+        raw_action = np.clip(self.infer(obs), -ACTION_CLIP, ACTION_CLIP)
+        self.prev_raw_action = raw_action.copy()
+        if self._obs_log_path:
+            self._obs_log_t.append(time.time())
+            self._obs_log_obs.append(obs.copy())
+            self._obs_log_raw.append(raw_action.copy())
+        was_held = self.hold.held
+        applied = self.hold.apply(raw_action, self._tip_dist, float(np.max(np.abs(self.arm_ref.v))),
+                                  self._goal_counter, True)
+        if self.hold.held != was_held:
+            print(f"[hold] {'LATCHED' if self.hold.held else 'RELEASED'} at fingertip error "
+                  f"{self._tip_dist * 1000:.1f} mm")
+        arm_des, body_pose_des = self.raw_action_to_joint_target(applied)
+        self.arm_ref_target = self.arm_ref.step(arm_des).astype(np.float32)
+        return arm_des, body_pose_des, raw_action
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 64 of at most 150:
+```
+disk == rebuild: False | changed tensors ['W0', 'b0']
+W0 rel change norm 0.542
+b0 rel change norm 0.587
+original                       target-surr newchain  12/150 four-goal chain by goal [0, 0, 0, 0]/8 library 2/100 | train-surr newchain 122/150
+1 velocity (lowpass + x0.5)    target-surr newchain 134/150 four-goal chain by goal [0, 8, 8, 8]/8 library 96/100 | train-surr newchain 126/150
+2 + err gain 1.3               target-surr newchain 145/150 four-goal chain by goal [0, 8, 8, 8]/8 library 96/100 | train-surr newchain 140/150
+3 + aim pitch 0.03             target-surr newchain 150/150 four-goal chain by goal [8, 8, 8, 8]/8 library 96/100 | train-surr newchain 149/150
+4 + reach stretch (saved)      target-surr newchain 150/150 four-goal chain by goal [8, 8, 8, 8]/8 library 98/100 | train-surr newchain 150/150
+saved without velocity part    target-surr newchain  27/150 four-goal chain by goal [0, 0, 1, 0]/8 library 9/100 | train-surr newchain 147/150
+1675
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of code run 37 of at most 150:
+```
+TR 0 body act_hist:=0.0: |cmd tip - goal| orig 0.077 -> 0.086; actual tip dist 0.075
+TR 0 body act_hist:=-1.0: |cmd tip - goal| orig 0.077 -> 0.088; actual tip dist 0.075
+TG 0 body act_hist:=0.0: |cmd tip - goal| orig 0.078 -> 0.088; actual tip dist 0.068
+TG 0 body act_hist:=-1.0: |cmd tip - goal| orig 0.078 -> 0.092; actual tip dist 0.068
+TG 4 body act_hist:=0.0: |cmd tip - goal| orig 0.089 -> 0.097; actual tip dist 0.075
+TG 4 body act_hist:=-1.0: |cmd tip - goal| orig 0.089 -> 0.098; actual tip dist 0.075
+f1x q offset -0.009 rad: mean |dtheta| per joint (rad) [0.0011 0.0005 0.0022 0.0012 0.0025 0.0021]
+
+```

@@ -1,0 +1,530 @@
+OUTPUT of code run 3 of at most 150:
+```
+#!/usr/bin/env python3
+import os
+import sys
+import time
+import argparse
+import threading
+import logging
+import csv
+import json
+import math
+import queue
+import builtins
+from pathlib import Path
+
+import numpy as np
+from scipy.spatial.transform import Rotation as R
+
+import bosdyn.client
+import bosdyn.client.util
+from bosdyn.api import geometry_pb2
+from bosdyn.api import trajectory_pb2
+from bosdyn.api.spot import robot_command_pb2 as spot_command_pb2
+import bosdyn.api.power_pb2 as PowerServiceProto
+import bosdyn.api.robot_state_pb2 as rs_proto
+from bosdyn.client import ResponseError, RpcError, create_standard_sdk
+from bosdyn.client.lease import LeaseClient, LeaseKeepAlive
+from bosdyn.client.power import PowerClient
+from bosdyn.client.robot_command import RobotCommandBuilder, RobotCommandClient
+from bosdyn.client.robot_state import RobotStateClient
+from bosdyn.client.frame_helpers import (
+    get_odom_tform_body,
+    get_a_tform_b,
+    BODY_FRAME_NAME,
+)
+
+dir_path = Path(__file__).resolve().parent
+sys.path.append(str(dir_path))
+sys.path.append(str(dir_path / ".."))
+
+from spot_arm_pose_reach_policy_wrapper import (
+    SpotArmPoseReachPolicyWrapper,
+    quat_rotate_inverse_wxyz,
+    arm_fingertip_kinematics,
+    ARM_FK_TIP_OFFSET,
+)
+from console import Console
+import config
+
+ARM_JOINT_NAMES_6 = ["arm0.sh0", "arm0.sh1", "arm0.el0", "arm0.el1", "arm0.wr0", "arm0.wr1"]
+ARM_GRIPPER_NAME = "arm0.f1x"
+
+LEG_JOINT_NAMES = [
+    "fl.hx", "fl.hy", "fl.kn",
+    "fr.hx", "fr.hy", "fr.kn",
+    "hl.hx", "hl.hy", "hl.kn",
+    "hr.hx", "hr.hy", "hr.kn",
+]
+
+GPE_FRAME_NAME = "gpe"
+
+ANG_VEL_IN_ODOM_FRAME = True
+
+TARGET_STAND_HEIGHT = 0.52
+POLICY_FREQ = 50.0
+PUBLISH_FREQ = 10.0
+
+ARM_CMD_DURATION = 0.2
+
+ARM_RESET_POSE = np.array([0.0, -2.7, 2.6, 0.0, 0.0, 0.0], dtype=np.float32)
+DEFAULT_HOSTNAME = "<robot-ip>"
+
+BODY_HEIGHT_FLOOR = 0.35
+BODY_MODES = {
+    "frozen": None,
+    "quarter": (0.25, 0.25, BODY_HEIGHT_FLOOR),
+    "half": (0.5, 0.5, BODY_HEIGHT_FLOOR),
+    "full": (1.0, 1.0, BODY_HEIGHT_FLOOR),
+}
+
+
+def limit_body_pose(body_des, mode, nominal_height):
+    spec = BODY_MODES[mode]
+    if spec is None:
+        return np.array([0.0, 0.0, nominal_height], dtype=np.float32)
+    pf, rf, hmin = spec
+    out = np.asarray(body_des, dtype=np.float32).copy()
+    out[0] *= pf
+    out[1] *= rf
+    out[2] = max(float(out[2]), hmin)
+    return out
+
+
+def extract_joint_map(joint_states):
+    out = {}
+    for j in joint_states:
+        out[j.name] = (float(j.position.value), float(j.velocity.value))
+    return out
+
+
+def read_gpe_base_height(transforms):
+    try:
+        t = get_a_tform_b(transforms, GPE_FRAME_NAME, BODY_FRAME_NAME)
+        return float(t.position.z)
+    except Exception:
+        return float('nan')
+
+
+def extract_body_pose(state):
+    transforms = state.kinematic_state.transforms_snapshot
+    odom_tform_body = get_odom_tform_body(transforms)
+
+    pos = np.array([
+        odom_tform_body.position.x,
+        odom_tform_body.position.y,
+        odom_tform_body.position.z,
+    ], dtype=np.float32)
+
+    q = odom_tform_body.rotation
+    quat_wxyz = np.array([q.w, q.x, q.y, q.z], dtype=np.float32)
+
+    lin_w = np.zeros(3, dtype=np.float32)
+    ang_b = np.zeros(3, dtype=np.float32)
+    try:
+        v = state.kinematic_state.velocity_of_body_in_odom
+        lin_w = np.array([v.linear.x, v.linear.y, v.linear.z], dtype=np.float32)
+        ang = np.array([v.angular.x, v.angular.y, v.angular.z], dtype=np.float32)
+        ang_b = quat_rotate_inverse_wxyz(quat_wxyz, ang) if ANG_VEL_IN_ODOM_FRAME else ang
+    except Exception:
+        pass
+
+    base_h = read_gpe_base_height(transforms)
+    return pos, quat_wxyz, lin_w, ang_b, base_h
+
+
+def goal_in_body_frame(goal_anchor, anchor_xy, anchor_yaw, pos_odom, quat_wxyz, base_height_gpe):
+    rz_inv = R.from_euler("z", -float(anchor_yaw))
+    rel = np.array([pos_odom[0] - anchor_xy[0], pos_odom[1] - anchor_xy[1], 0.0], dtype=np.float64)
+    p = rz_inv.apply(rel)
+    p[2] = float(base_height_gpe)
+    q = np.asarray(quat_wxyz, dtype=np.float64)
+    body_in_anchor = rz_inv * R.from_quat([q[1], q[2], q[3], q[0]])
+    return body_in_anchor.inv().apply(np.asarray(goal_anchor, dtype=np.float64) - p).astype(np.float32)
+
+
+def build_arm_joint_command(arm_pos_6, duration=0.2):
+    return RobotCommandBuilder.arm_joint_move_helper(
+        joint_positions=[list(arm_pos_6)],
+        times=[float(duration)],
+    )
+
+
+def build_body_pose_command(pitch, roll, height_offset):
+    quat = R.from_euler("yx", [float(pitch), float(roll)]).as_quat()
+    rot = geometry_pb2.Quaternion(
+        x=float(quat[0]), y=float(quat[1]), z=float(quat[2]), w=float(quat[3])
+    )
+    pos = geometry_pb2.Vec3(x=0.0, y=0.0, z=float(height_offset))
+    pose = geometry_pb2.SE3Pose(position=pos, rotation=rot)
+
+    point = trajectory_pb2.SE3TrajectoryPoint(pose=pose)
+    traj = trajectory_pb2.SE3Trajectory(points=[point])
+    body_control = spot_command_pb2.BodyControlParams(base_offset_rt_footprint=traj)
+    mobility_params = spot_command_pb2.MobilityParams(body_control=body_control)
+
+    return RobotCommandBuilder.synchro_stand_command(params=mobility_params)
+
+
+class TerminalCapture:
+    def __init__(self):
+        self.lock = threading.Lock()
+        self.chunks = []
+        self.originals = []
+        for stream in (sys.stdout, sys.stderr):
+            original = stream.write
+            self.originals.append((stream, original))
+            stream.write = self._wrap(original)
+        self.original_input = builtins.input
+        builtins.input = self._input
+
+    def _wrap(self, original):
+        def write(text):
+            n = original(text)
+            self.add(text)
+            return n
+        return write
+
+    def _input(self, *args):
+        line = self.original_input(*args)
+        self.add(f"[input] {line}\n")
+        return line
+
+    def add(self, text):
+        with self.lock:
+            self.chunks.append(text)
+
+    def pop(self):
+        with self.lock:
+            text, self.chunks = "".join(self.chunks), []
+        return text.strip("\n")
+
+    def close(self):
+        for stream, original in self.originals:
+            stream.write = original
+        builtins.input = self.original_input
+
+
+class SessionProbe:
+    def __init__(self, session, name):
+        self.session, self.name = session, name
+        self.inputs = [(i.name, self._size(i.shape)) for i in session.get_inputs()]
+        self.outputs = [(o.name, self._size(o.shape)) for o in session.get_outputs()]
+        self.last = None
+        self.calls = 0
+
+    @staticmethod
+    def _size(shape):
+        return int(np.prod([d if isinstance(d, int) and d > 0 else 1 for d in shape]))
+
+    def run(self, output_names, input_feed, *args, **kwargs):
+        feed = {k: np.array(v, copy=True) for k, v in input_feed.items()}
+        result = self.session.run(output_names, input_feed, *args, **kwargs)
+        names = list(output_names) if output_names else [n for n, _ in self.outputs]
+        self.last = (feed, {n: np.array(v, copy=True) for n, v in zip(names, result)})
+        self.calls += 1
+        return result
+
+    def __getattr__(self, name):
+        return getattr(self.session, name)
+
+    def fields(self, fresh):
+        out = [(f"{self.name}.calls", self.calls)]
+        for slot, (tag, spec) in enumerate((("in", self.inputs), ("out", self.outputs))):
+            data = self.last[slot] if fresh and self.last is not None else {}
+            for n, size in spec:
+                out += flat_fields(f"{self.name}.{tag}.{n}", data.get(n), size)
+        return out
+
+
+def attach_probes(root, name="onnx"):
+    try:
+        import onnxruntime as ort
+    except ImportError:
+        return []
+    probes = []
+    seen = set()
+
+    def walk(obj, path, depth):
+        if id(obj) in seen or depth > 3:
+            return
+        seen.add(id(obj))
+        if isinstance(obj, dict):
+            items, assign = list(obj.items()), obj.__setitem__
+        elif isinstance(obj, list):
+            items, assign = list(enumerate(obj)), obj.__setitem__
+        elif hasattr(obj, "__dict__"):
+            items, assign = list(vars(obj).items()), lambda k, v, o=obj: setattr(o, k, v)
+        else:
+            return
+        for key, value in items:
+            if isinstance(value, ort.InferenceSession):
+                probe = SessionProbe(value, f"{path}.{key}")
+                assign(key, probe)
+                probes.append(probe)
+            else:
+                walk(value, f"{path}.{key}", depth + 1)
+
+    walk(root, name, 0)
+    return probes
+
+
+def flat_fields(name, value, size):
+    arr = [] if value is None else np.ravel(value).tolist()
+    arr = (arr + [""] * size)[:size]
+    if size == 1:
+        return [(name, arr[0])]
+    return [(f"{name}[{i}]", v) for i, v in enumerate(arr)]
+
+
+def to_plain(value):
+    if isinstance(value, (bool, int, float, str, type(None))):
+        return value
+    if isinstance(value, np.generic):
+        return value.item()
+    if isinstance(value, np.ndarray) and value.size <= 512:
+        return value.tolist()
+    if isinstance(value, (list, tuple)) and len(value) <= 512:
+        return [to_plain(v) for v in value]
+    if isinstance(value, dict) and len(value) <= 128:
+        return {str(k): to_plain(v) for k, v in value.items()}
+    return f"<{type(value).__name__}>"
+
+
+def state_json(obj):
+    try:
+        return json.dumps({k: to_plain(v) for k, v in list(vars(obj).items())
+                           if k != "controller" and not k.startswith("_obs_log_")}, ensure_ascii=False)
+    except Exception as e:
+        return f"<unavailable: {e}>"
+
+
+class GoalCsvRecorder:
+    def __init__(self, directory="."):
+        self.directory = Path(directory)
+        self.stamp = time.strftime("%Y%m%d_%H%M%S") + f"_{int(time.time() * 1000) % 1000:03d}"
+        self.index = 0
+        self.key = None
+        self.files = []
+        self.last_t = None
+        self.queue = queue.Queue()
+        self.thread = threading.Thread(target=self._worker, daemon=True)
+        self.thread.start()
+
+    def write(self, goal_key, goal, policy_fields, loco_fields):
+        self.queue.put((goal_key, np.array(goal, dtype=np.float64), policy_fields, loco_fields))
+
+    def _worker(self):
+        while True:
+            item = self.queue.get()
+            if item is None:
+                break
+            try:
+                self._handle(*item)
+            except Exception as e:
+                print(f"[log] write failed: {e}")
+        self._close_files()
+
+    def _handle(self, goal_key, goal, policy_fields, loco_fields):
+        if goal_key is not None and goal_key != self.key:
+            self._open(goal_key, goal)
+        for entry, fields in zip(self.files, (policy_fields, loco_fields)):
+            if fields is None:
+                continue
+            if entry["header"] is None:
+                entry["header"] = [k for k, _ in fields]
+                entry["writer"].writerow(entry["header"])
+            row = dict(fields)
+            entry["writer"].writerow([row.get(k, "") for k in entry["header"]])
+            entry["file"].flush()
+
+    def _open(self, goal_key, goal):
+        self._close_files()
+        self.key = goal_key
+        self.index += 1
+        suffix = f"{self.stamp}_{self.index:02d}_goal_x{goal[0]:+.3f}_y{goal[1]:+.3f}_z{goal[2]:+.3f}"
+        for prefix in ("policy_debug", "locomotion_debug"):
+            path = self.directory / f"{prefix}_{suffix}.csv"
+            f = open(path, "x", newline="", encoding="utf-8")
+            self.files.append({"file": f, "writer": csv.writer(f), "header": None})
+            print(f"[log] writing {path}")
+
+    def _close_files(self):
+        for entry in self.files:
+            entry["file"].close()
+        self.files = []
+
+    def close(self, text=""):
+        if text:
+            self.queue.put((None, np.zeros(3), [("t", time.time()), ("terminal", text)], None))
+        self.queue.put(None)
+        self.thread.join(timeout=10.0)
+
+
+class SpotSDKController:
+    def __init__(self, hostname, target_height=0.52, body_mode="frozen", terminal=None):
+        self.terminal = terminal
+        self.sent_arm = {}
+        self.sent_body = {}
+        self.goal_lock = threading.RLock()
+        print(f"[init] connecting to {hostname}")
+        self.body_mode = body_mode
+        self.sdk = create_standard_sdk("SpotArmController")
+        self.robot = self.sdk.create_robot(hostname)
+
+        bosdyn.client.util.authenticate(self.robot)
+        self.robot.start_time_sync()
+
+        self.lease_client = self.robot.ensure_client(LeaseClient.default_service_name)
+        self.lease_keepalive = None
+
+        self.power_client = self.robot.ensure_client(PowerClient.default_service_name)
+        self.state_client = self.robot.ensure_client(RobotStateClient.default_service_name)
+        self.cmd_client = self.robot.ensure_client(RobotCommandClient.default_service_name)
+
+        print("acquiring lease")
+        self.lease_keepalive = LeaseKeepAlive(
+            self.lease_client, must_acquire=True, return_at_exit=True)
+
+        print("[e-stop] NOT registering an endpoint; run estop_nogui.py separately, SPACE to trigger")
+
+        self.target_height = float(target_height)
+        self.running = True
+
+        self.arm_joints_position = np.zeros(6, dtype=np.float32)
+        self.arm_joints_velocity = np.zeros(6, dtype=np.float32)
+        self.gripper_joint_position = 0.0
+        self.gripper_joint_velocity = 0.0
+        self.legs_joints_position = np.zeros(12, dtype=np.float32)
+        self.legs_joints_velocity = np.zeros(12, dtype=np.float32)
+
+        self.position = np.zeros(3, dtype=np.float32)
+        self.orientation = np.zeros(4, dtype=np.float32)
+        self.linear_velocity = np.zeros(3, dtype=np.float32)
+        self.angular_velocity = np.zeros(3, dtype=np.float32)
+        self.base_height_gpe = 0.0
+        self.position_z0 = None
+        self.default_stand_h_gpe = None
+
+        self.desired_joint_pos_arm = ARM_RESET_POSE.copy()
+        self.desired_body_pose = np.array(
+            [0.0, 0.0, TARGET_STAND_HEIGHT], dtype=np.float32)
+
+        self.manual_arm_motion_active = False
+        self.goal_anchor_xy = None
+        self.goal_anchor_yaw = 0.0
+
+        self.policy_wrapper = SpotArmPoseReachPolicyWrapper(
+            config.policy_folder_path, dt=1.0 / POLICY_FREQ)
+        self._lock_goal_setter()
+        self.probes = attach_probes(self.policy_wrapper)
+        if self.probes:
+            print(f"[log] recording ONNX sessions: {[p.name for p in self.probes]}")
+        else:
+            print("[log] no onnxruntime.InferenceSession found; ONNX input/output columns are not recorded")
+
+        self.recorder = GoalCsvRecorder()
+
+        self._send_n = 0
+        self._send_time_ema = None
+        self._rl_prev = False
+        self._segment = 0
+        self._segment_goal_count = None
+        self._notpowered_reported = False
+
+        self.console = Console(controller=self)
+        threading.Thread(
+            target=self.console.interactive_command_line, daemon=True).start()
+
+    def _lock_goal_setter(self):
+        original = self.policy_wrapper.set_goal_point
+
+        def set_goal_point(xyz):
+            goal = np.asarray(xyz, dtype=np.float32)
+            if goal.shape != (3,) or not np.all(np.isfinite(goal)):
+                print(f"[goal] rejected, need 3 finite numbers: {xyz}")
+                return
+            with self.goal_lock:
+                original(goal)
+
+        self.policy_wrapper.set_goal_point = set_goal_point
+
+    def _goal_snapshot(self):
+        with self.goal_lock:
+            goal = np.array(self.policy_wrapper.goal_anchor, dtype=np.float64)
+            counter = getattr(self.policy_wrapper, "_goal_counter", 0)
+        return (counter, tuple(goal.tolist())), goal
+
+    def read_state(self):
+        state = self.state_client.get_robot_state()
+        joint_map = extract_joint_map(state.kinematic_state.joint_states)
+
+        for i, name in enumerate(ARM_JOINT_NAMES_6):
+            if name in joint_map:
+                self.arm_joints_position[i] = joint_map[name][0]
+                self.arm_joints_velocity[i] = joint_map[name][1]
+
+        if ARM_GRIPPER_NAME in joint_map:
+            self.gripper_joint_position = joint_map[ARM_GRIPPER_NAME][0]
+            self.gripper_joint_velocity = joint_map[ARM_GRIPPER_NAME][1]
+
+        for i, name in enumerate(LEG_JOINT_NAMES):
+            if name in joint_map:
+                self.legs_joints_position[i] = joint_map[name][0]
+                self.legs_joints_velocity[i] = joint_map[name][1]
+
+        pos, quat, lin_w, ang_b, base_h = extract_body_pose(state)
+        self.position = pos
+        self.orientation = quat
+        self.linear_velocity = lin_w
+        self.angular_velocity = ang_b
+        self.base_height_gpe = base_h
+
+    def _send_command(self, desc, cmd, end_time_secs=None):
+        t0 = time.time()
+        try:
+            self.cmd_client.robot_command(command=cmd, end_time_secs=end_time_secs)
+        except (ResponseError, RpcError) as err:
+            print(f"[cmd] {desc} failed: {err}")
+            if "NotPoweredOn" in str(err) or "NotPoweredOn" in type(err).__name__:
+                if self.console.isRLActivated:
+                    self.console.isRLActivated = False
+                    print("[cmd] robot is NOT powered on -> RL policy turned OFF")
+                self._notpowered_reported = True
+        finally:
+            dt = time.time() - t0
+            self._send_n += 1
+            self._send_time_ema = dt if self._send_time_ema is None else 0.97 * self._send_time_ema + 0.03 * dt
+    def _wait_for_power(self, on=True, timeout=20.0):
+        target = rs_proto.PowerState.STATE_ON if on else rs_proto.PowerState.STATE_OFF
+        deadline = time.time() + timeout
+        while time.time() < deadline:
+            state = self.state_client.get_robot_state()
+            if state.power_state.motor_power_state == target:
+                return
+            time.sleep(0.5)
+        raise TimeoutError("power wait failed")
+
+    def _send_arm_trajectory(self, arm_pos_6, duration=0.15):
+        self.sent_arm = {"t": time.time(), "pos": np.array(arm_pos_6, dtype=np.float64), "duration": duration}
+        cmd = build_arm_joint_command(arm_pos_6, duration=duration)
+        self._send_command("arm_joint", cmd,
+                           end_time_secs=time.time() + duration + 1.0)
+
+    def _send_body_pose(self, pitch, roll, height_offset, duration=0.2):
+        self.sent_body = {"t": time.time(), "pose": np.array([pitch, roll, height_offset], dtype=np.float64), "duration": duration}
+        cmd = build_body_pose_command(pitch, roll, height_offset)
+        self._send_command("body_pose", cmd, end_time_secs=time.time() + duration)
+
+    def _smooth_arm_move(self, target_6, duration=5.0, rate_hz=30.0):
+        start = self.arm_joints_position.copy()
+        target = np.asarray(target_6, dtype=np.float32)
+        self.manual_arm_motion_active = True
+        try:
+            t0 = time.time()
+            dt = 1.0 / rate_hz
+            while True:
+         
+
+```

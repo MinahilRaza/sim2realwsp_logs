@@ -1,0 +1,44 @@
+OUTPUT of code run 15 of at most 150:
+```
+target r0: f1x q mean -0.0064 std 0.0023; f1x qd std 0.038 step-diff 0.053; mean tip speed 0.09; corr(|qd6|, tipspd)=0.12
+   f1x qd sample: [-0.001 -0.005  0.012 -0.019 -0.005 -0.018 -0.019 -0.     0.008 -0.015
+  0.03   0.007 -0.004 -0.008 -0.001]
+target r4: f1x q mean -0.0066 std 0.0024; f1x qd std 0.049 step-diff 0.071; mean tip speed 0.10; corr(|qd6|, tipspd)=0.26
+   f1x qd sample: [ 0.031  0.001 -0.006  0.01   0.021  0.011 -0.01   0.008 -0.005  0.019
+ -0.043  0.009 -0.018 -0.019 -0.01 ]
+target r1: f1x q mean -0.0111 std 0.0046; f1x qd std 0.253 step-diff 0.355; mean tip speed 0.30; corr(|qd6|, tipspd)=0.05
+   f1x qd sample: [-0.099 -0.001 -0.343  0.368  0.067  0.134  0.164 -0.119  0.12  -0.106
+ -0.068 -0.07  -0.17  -0.046  0.035]
+target r2: f1x q mean -0.0144 std 0.0033; f1x qd std 0.207 step-diff 0.303; mean tip speed 0.28; corr(|qd6|, tipspd)=0.16
+   f1x qd sample: [ 0.17  -0.063 -0.018 -0.041 -0.001 -0.05   0.03  -0.021  0.024  0.073
+  0.409 -0.24  -0.057  0.246 -0.193]
+
+Top channels by |sensitivity|*target step-std (sum over 6 arm outputs):
+hist5_tip_vel[2]       sens 0.823  tgt step-std 0.125 inj_T 0.1025 | trn step-std 0.038 inj_R 0.0309
+hist5_arm_qd[5]        sens 0.136  tgt step-std 0.514 inj_T 0.0698 | trn step-std 0.091 inj_R 0.0124
+hist1_arm_qd[6]        sens 0.159  tgt step-std 0.278 inj_T 0.0441 | trn step-std 0.041 inj_R 0.0066
+hist4_arm_qd[6]        sens 0.154  tgt step-std 0.280 inj_T 0.0432 | trn step-std 0.042 inj_R 0.0064
+hist5_arm_qd[6]        sens 0.152  tgt step-std 0.280 inj_T 0.0425 | trn step-std 0.042 inj_R 0.0063
+hist3_arm_qd[5]        sens 0.073  tgt step-std 0.512 inj_T 0.0373 | trn step-std 0.091 inj_R 0.0066
+hist2_arm_qd[5]        sens 0.068  tgt step-std 0.511 inj_T 0.0347 | trn step-std 0.091 inj_R 0.0062
+hist2_arm_qd[6]        sens 0.099  tgt step-std 0.279 inj_T 0.0277 | trn step-std 0.041 inj_R 0.0041
+hist4_arm_qd[5]        sens 0.052  tgt step-std 0.513 inj_T 0.0267 | trn step-std 0.091 inj_R 0.0047
+hist2_tip_vel[2]       sens 0.214  tgt step-std 0.124 inj_T 0.0265 | trn step-std 0.037 inj_R 0.0080
+hist4_arm_qd[4]        sens 0.091  tgt step-std 0.286 inj_T 0.0261 | trn step-std 0.063 inj_R 0.0057
+hist1_arm_qd[5]        sens 0.050  tgt step-std 0.510 inj_T 0.0254 | trn step-std 0.091 inj_R 0.0045
+hist0_arm_qd[5]        sens 0.047  tgt step-std 0.510 inj_T 0.0242 | trn step-std 0.091 inj_R 0.0043
+hist0_arm_qd[6]        sens 0.086  tgt step-std 0.278 inj_T 0.0239 | trn step-std 0.041 inj_R 0.0035
+hist5_arm_qd[2]        sens 0.139  tgt step-std 0.171 inj_T 0.0237 | trn step-std 0.057 inj_R 0.0079
+hist3_tip_vel[2]       sens 0.186  tgt step-std 0.124 inj_T 0.0231 | trn step-std 0.037 inj_R 0.0070
+hist5_tip_vel[0]       sens 0.229  tgt step-std 0.084 inj_T 0.0192 | trn step-std 0.029 inj_R 0.0066
+hist5_arm_qd[4]        sens 0.067  tgt step-std 0.287 inj_T 0.0192 | trn step-std 0.063 inj_R 0.0042
+hist3_arm_qd[3]        sens 0.059  tgt step-std 0.319 inj_T 0.0188 | trn step-std 0.066 inj_R 0.0039
+act_hist9[5]           sens 0.228  tgt step-std 0.078 inj_T 0.0179 | trn step-std 0.029 inj_R 0.0067
+hist2_arm_qd[4]        sens 0.062  tgt step-std 0.285 inj_T 0.0178 | trn step-std 0.063 inj_R 0.0039
+hist3_arm_qd[4]        sens 0.061  tgt step-std 0.286 inj_T 0.0174 | trn step-std 0.063 inj_R 0.0038
+hist5_arm_qd[3]        sens 0.053  tgt step-std 0.320 inj_T 0.0171 | trn step-std 0.066 inj_R 0.0035
+hist4_arm_qd[3]        sens 0.053  tgt step-std 0.319 inj_T 0.0168 | trn step-std 0.066 inj_R 0.0035
+hist5_tip_vel[1]       sens 0.253  tgt step-std 0.066 inj_T 0.0168 | trn step-std 0.033 inj_R 0.0084
+total inj target 1.326, training 0.504
+
+```

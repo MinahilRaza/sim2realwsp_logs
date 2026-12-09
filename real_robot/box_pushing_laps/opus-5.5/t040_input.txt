@@ -1,0 +1,8 @@
+OUTPUT of code run 39 of at most 150:
+```
+s=1.0: angle vs intended >10deg 0.584 | change vs current >10deg 0.000 | mean |cmd| [0.092 0.131 0.137] | near-goal(cm<0.15) mean|cmd| [0.089 0.112 0.14 ] | frac any comp unsaturated 0.76
+s=0.5: angle vs intended >10deg 0.000 | change vs current >10deg 0.584 | mean |cmd| [0.064 0.123 0.121] | near-goal(cm<0.15) mean|cmd| [0.053 0.094 0.131] | frac any comp unsaturated 0.92
+s=0.35: angle vs intended >10deg 0.036 | change vs current >10deg 0.757 | mean |cmd| [0.05  0.118 0.112] | near-goal(cm<0.15) mean|cmd| [0.037 0.085 0.125] | frac any comp unsaturated 0.97
+s=0.25: angle vs intended >10deg 0.589 | change vs current >10deg 0.852 | mean |cmd| [0.038 0.113 0.101] | near-goal(cm<0.15) mean|cmd| [0.027 0.076 0.118] | frac any comp unsaturated 0.99
+
+```

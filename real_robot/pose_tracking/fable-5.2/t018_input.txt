@@ -1,0 +1,41 @@
+OUTPUT of code run 17 of at most 150:
+```
+base obs[0:12], hold phase (last 100 steps), mean over rollouts
+target mean [ 0.001  0.    -0.001  0.001  0.006  0.002  0.006  0.002 -1.     0.006 -0.002  0.519] 
+      std  [0.01  0.013 0.01  0.035 0.047 0.106 0.002 0.002 0.    0.002 0.002 0.   ]  f1x_rel -0.0122
+<cell-2>:14: RuntimeWarning: Mean of empty slice
+  m = np.mean([D['obs'][k, min(L[k],400)-100:min(L[k],400), :12].mean(0) for k in range(len(L))], axis=0)
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:178: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:208: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+<cell-2>:16: RuntimeWarning: Mean of empty slice
+  f = np.mean([D['obs'][k, min(L[k],400)-100:min(L[k],400), b5+6].mean() for k in range(len(L))])
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+train mean [nan nan nan nan nan nan nan nan nan nan nan nan] 
+      std  [nan nan nan nan nan nan nan nan nan nan nan nan]  f1x_rel nan
+
+Body entries of action history -> nominal (0,0,+1). Open loop on recorded hold obs (last 100 steps).
+env  k  goal | err = goal - tip (m) | recorded body cmd in history | commanded-tip shift (m) | |goal - commanded tip| before -> after
+train    0 [1.25 0.   0.85] | [ 0.056  0.018 -0.046] | [ 1.62  0.26 -0.58] | [-0.001 -0.018  0.001] | 0.077 -> 0.084
+train    1 [1.   0.2  0.55] | [ 0.003  0.019 -0.034] | [ 1.59 -0.43 -2.25] | [-0.001  0.014  0.005] | 0.042 -> 0.041
+train    2 [ 0.8  -0.2   0.75] | [ 0.011  0.007 -0.042] | [ 1.36  0.15 -1.3 ] | [-0.003 -0.002 -0.001] | 0.045 -> 0.046
+train    3 [ 0.6  -0.5   0.55] | [ 0.009 -0.002 -0.047] | [ 1.41  0.7  -1.09] | [-0.003  0.002  0.004] | 0.049 -> 0.054
+train    4 [ 0.39 -0.21  1.38] | [-0.005  0.032  0.025] | [-0.84 -0.45  1.29] | [ 0.011  0.012 -0.004] | 0.041 -> 0.040
+train    5 [ 0.15 -0.08  1.53] | [0.005 0.034 0.028] | [-0.92 -1.05  1.35] | [ 0.014 -0.002 -0.011] | 0.045 -> 0.054
+train    8 [ 1.   -0.33  0.41] | [ 0.007  0.011 -0.032] | [ 1.66  0.47 -1.37] | [-0.004 -0.011  0.01 ] | 0.037 -> 0.050
+train    9 [0.1  0.07 1.06] | [0.014 0.026 0.004] | [-0.01 -1.16  0.76] | [ 0.    -0.021  0.001] | 0.030 -> 0.050
+train   93 [ 1.17 -0.    0.61] | [ 0.025  0.013 -0.043] | [ 1.7   0.17 -1.44] | [ 0.    -0.008  0.012] | 0.054 -> 0.065
+target   0 [1.25 0.   0.85] | [ 0.055  0.007 -0.042] | [ 1.6   0.41 -0.41] | [-0.002 -0.021 -0.001] | 0.072 -> 0.078
+target   1 [1.   0.2  0.55] | [ 0.002  0.023 -0.03 ] | [ 1.55 -0.41 -2.05] | [0.005 0.01  0.015] | 0.076 -> 0.072
+target   2 [ 0.8  -0.2   0.75] | [ 0.009  0.005 -0.041] | [ 1.27  0.24 -0.76] | [-0.005  0.003  0.004] | 0.079 -> 0.084
+target   4 [1.25 0.   0.85] | [ 0.055  0.007 -0.046] | [ 1.61  0.41 -0.42] | [-0.002 -0.021 -0.001] | 0.074 -> 0.080
+target   5 [1.   0.2  0.55] | [-0.001  0.023 -0.029] | [ 1.52 -0.41 -1.88] | [0.008 0.011 0.02 ] | 0.101 -> 0.094
+target   6 [ 0.8  -0.2   0.75] | [ 0.009  0.004 -0.04 ] | [ 1.27  0.27 -0.72] | [-0.005  0.002  0.004] | 0.079 -> 0.083
+
+```

@@ -1,0 +1,17 @@
+OUTPUT of code run 38 of at most 150:
+```
+counterfactual at final observations: err5 scaled by k -> arm action change and fingertip shift along error
+target r0 g0 |err|=0.069: k=1.5: along-err +0.000 (|dtip| 0.001) da_wr0 -0.005 da_wr1 -0.037 | k=2.0: along-err -0.000 (|dtip| 0.002) da_wr0 -0.010 da_wr1 -0.073 | k=3.0: along-err -0.003 (|dtip| 0.008) da_wr0 -0.021 da_wr1 -0.148 | q x0.9: along-err -0.015
+target r4 g0 |err|=0.075: k=1.5: along-err +0.001 (|dtip| 0.001) da_wr0 -0.005 da_wr1 -0.039 | k=2.0: along-err +0.001 (|dtip| 0.003) da_wr0 -0.011 da_wr1 -0.078 | k=3.0: along-err -0.002 (|dtip| 0.009) da_wr0 -0.023 da_wr1 -0.157 | q x0.9: along-err -0.015
+target r1 g1 |err|=0.037: k=1.5: along-err +0.005 (|dtip| 0.006) da_wr0 +0.001 da_wr1 -0.012 | k=2.0: along-err +0.010 (|dtip| 0.012) da_wr0 +0.001 da_wr1 -0.025 | k=3.0: along-err +0.020 (|dtip| 0.023) da_wr0 +0.000 da_wr1 -0.050 | q x0.9: along-err -0.029
+target r2 g2 |err|=0.042: k=1.5: along-err +0.006 (|dtip| 0.006) da_wr0 -0.004 da_wr1 -0.016 | k=2.0: along-err +0.011 (|dtip| 0.012) da_wr0 -0.010 da_wr1 -0.031 | k=3.0: along-err +0.023 (|dtip| 0.023) da_wr0 -0.022 da_wr1 -0.059 | q x0.9: along-err -0.014
+target r3 g3 |err|=0.048: k=1.5: along-err +0.004 (|dtip| 0.005) da_wr0 -0.006 da_wr1 -0.012 | k=2.0: along-err +0.009 (|dtip| 0.009) da_wr0 -0.013 da_wr1 -0.024 | k=3.0: along-err +0.017 (|dtip| 0.017) da_wr0 -0.028 da_wr1 -0.046 | q x0.9: along-err -0.028
+train r0 g0 |err|=0.075: k=1.5: along-err +0.001 (|dtip| 0.001) da_wr0 -0.004 da_wr1 -0.040 | k=2.0: along-err +0.002 (|dtip| 0.002) da_wr0 -0.009 da_wr1 -0.080 | k=3.0: along-err -0.000 (|dtip| 0.003) da_wr0 -0.020 da_wr1 -0.163 | q x0.9: along-err -0.014
+train r1 g1 |err|=0.039: k=1.5: along-err +0.006 (|dtip| 0.007) da_wr0 -0.000 da_wr1 -0.015 | k=2.0: along-err +0.012 (|dtip| 0.014) da_wr0 -0.002 da_wr1 -0.029 | k=3.0: along-err +0.023 (|dtip| 0.027) da_wr0 -0.006 da_wr1 -0.057 | q x0.9: along-err -0.034
+train r2 g2 |err|=0.044: k=1.5: along-err +0.007 (|dtip| 0.007) da_wr0 -0.007 da_wr1 -0.016 | k=2.0: along-err +0.013 (|dtip| 0.013) da_wr0 -0.014 da_wr1 -0.032 | k=3.0: along-err +0.026 (|dtip| 0.026) da_wr0 -0.030 da_wr1 -0.061 | q x0.9: along-err -0.017
+train r3 g3 |err|=0.049: k=1.5: along-err +0.005 (|dtip| 0.005) da_wr0 -0.006 da_wr1 -0.014 | k=2.0: along-err +0.010 (|dtip| 0.010) da_wr0 -0.013 da_wr1 -0.027 | k=3.0: along-err +0.020 (|dtip| 0.020) da_wr0 -0.026 da_wr1 -0.052 | q x0.9: along-err -0.025
+train r16 g-1 |err|=0.045: k=1.5: along-err +0.006 (|dtip| 0.006) da_wr0 -0.009 da_wr1 -0.018 | k=2.0: along-err +0.012 (|dtip| 0.012) da_wr0 -0.018 da_wr1 -0.036 | k=3.0: along-err +0.022 (|dtip| 0.023) da_wr0 -0.035 da_wr1 -0.069 | q x0.9: along-err -0.016
+train r28 g-1 |err|=0.041: k=1.5: along-err +0.006 (|dtip| 0.008) da_wr0 +0.002 da_wr1 -0.010 | k=2.0: along-err +0.013 (|dtip| 0.016) da_wr0 +0.003 da_wr1 -0.020 | k=3.0: along-err +0.025 (|dtip| 0.031) da_wr0 +0.003 da_wr1 -0.040 | q x0.9: along-err -0.051
+train r40 g-1 |err|=0.046: k=1.5: along-err +0.005 (|dtip| 0.007) da_wr0 +0.003 da_wr1 -0.018 | k=2.0: along-err +0.009 (|dtip| 0.013) da_wr0 +0.005 da_wr1 -0.037 | k=3.0: along-err +0.018 (|dtip| 0.025) da_wr0 +0.007 da_wr1 -0.075 | q x0.9: along-err -0.011
+
+```

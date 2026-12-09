@@ -1,0 +1,32 @@
+OUTPUT of code run 10 of at most 150:
+```
+TR  0 g 0 L 400 dmin 0.069@ 259 near0   -1
+TR  1 g 1 L 400 dmin 0.031@ 116 near0   57 | after near: hold frac 1.00 d mean 0.039 max 0.049 v mean 0.042 max 0.102 | last100: d 0.039/0.045 v 0.044/0.102
+TR  2 g 2 L 400 dmin 0.038@ 198 near0   43 | after near: hold frac 0.76 d mean 0.047 max 0.063 v mean 0.040 max 0.167 | last100: d 0.044/0.049 v 0.038/0.081
+TR  3 g 3 L 400 dmin 0.027@  54 near0   41 | after near: hold frac 0.67 d mean 0.048 max 0.055 v mean 0.038 max 0.205 | last100: d 0.049/0.052 v 0.033/0.073
+TR  4 g-1 L 400 dmin 0.015@  47 near0   32 | after near: hold frac 0.98 d mean 0.039 max 0.049 v mean 0.043 max 0.324 | last100: d 0.040/0.046 v 0.033/0.075
+TR  5 g-1 L 400 dmin 0.037@ 225 near0  142 | after near: hold frac 0.97 d mean 0.044 max 0.056 v mean 0.030 max 0.084 | last100: d 0.044/0.051 v 0.030/0.075
+TR  6 g-1 L 400 dmin 0.030@ 122 near0   78 | after near: hold frac 0.97 d mean 0.043 max 0.052 v mean 0.040 max 0.151 | last100: d 0.045/0.050 v 0.037/0.088
+TR  7 g-1 L 400 dmin 0.039@ 276 near0  116 | after near: hold frac 0.98 d mean 0.045 max 0.052 v mean 0.033 max 0.227 | last100: d 0.045/0.051 v 0.026/0.058
+TG  0 g 0 L 915 dmin 0.064@ 851 near0   -1
+TG  1 g 1 L 409 dmin 0.021@ 130 near0   54 | after near: hold frac 0.30 d mean 0.039 max 0.064 v mean 0.280 max 0.750 | last100: d 0.038/0.055 v 0.254/0.690
+TG  2 g 2 L 405 dmin 0.012@  49 near0   37 | after near: hold frac 0.23 d mean 0.046 max 0.079 v mean 0.245 max 0.750 | last100: d 0.043/0.071 v 0.282/0.750
+TG  3 g 3 L 150 dmin 0.028@  55 near0   42 | after near: hold frac 0.27 d mean 0.045 max 0.059 v mean 0.220 max 0.391 | last100: d 0.045/0.059 v 0.218/0.391
+TG  4 g 0 L 686 dmin 0.067@ 272 near0   -1
+TG  5 g 1 L 470 dmin 0.012@  95 near0   52 | after near: hold frac 0.16 d mean 0.038 max 0.085 v mean 0.325 max 1.023 | last100: d 0.040/0.085 v 0.338/1.023
+TG  6 g 2 L 418 dmin 0.020@  48 near0   39 | after near: hold frac 0.20 d mean 0.047 max 0.077 v mean 0.257 max 0.818 | last100: d 0.043/0.073 v 0.291/0.818
+TG  7 g 3 L 128 dmin 0.037@  54 near0   42 | after near: hold frac 0.12 d mean 0.050 max 0.059 v mean 0.255 max 0.410 | last100: d 0.054/0.120 v 0.262/0.508
+TG  8 g 0 L 284 dmin 0.066@ 189 near0   -1
+TG  9 g 1 L 337 dmin 0.018@ 107 near0   61 | after near: hold frac 0.18 d mean 0.038 max 0.067 v mean 0.337 max 0.850 | last100: d 0.037/0.067 v 0.374/0.850
+TG 10 g 2 L 378 dmin 0.019@  50 near0   38 | after near: hold frac 0.21 d mean 0.046 max 0.078 v mean 0.274 max 0.710 | last100: d 0.046/0.071 v 0.309/0.631
+TG 11 g 3 L 138 dmin 0.038@ 113 near0   41 | after near: hold frac 0.01 d mean 0.056 max 0.074 v mean 0.330 max 0.586 | last100: d 0.056/0.074 v 0.328/0.586
+TG 12 g 0 L 285 dmin 0.064@ 211 near0   -1
+TG 13 g 1 L 382 dmin 0.016@  97 near0   54 | after near: hold frac 0.12 d mean 0.038 max 0.070 v mean 0.355 max 0.810 | last100: d 0.041/0.070 v 0.374/0.788
+TG 14 g 2 L 285 dmin 0.019@  52 near0   39 | after near: hold frac 0.23 d mean 0.048 max 0.083 v mean 0.251 max 0.634 | last100: d 0.044/0.069 v 0.287/0.634
+TG 15 g 3 L 184 dmin 0.041@ 127 near0   43 | after near: hold frac 0.23 d mean 0.051 max 0.064 v mean 0.206 max 0.320 | last100: d 0.052/0.064 v 0.214/0.320
+TG 16 g 0 L 233 dmin 0.075@ 227 near0   -1
+TG 17 g 1 L 368 dmin 0.017@ 126 near0   59 | after near: hold frac 0.23 d mean 0.036 max 0.081 v mean 0.308 max 0.947 | last100: d 0.039/0.081 v 0.342/0.947
+TG 18 g 2 L 408 dmin 0.018@  49 near0   37 | after near: hold frac 0.16 d mean 0.048 max 0.076 v mean 0.265 max 0.814 | last100: d 0.048/0.070 v 0.279/0.632
+TG 19 g 3 L 171 dmin 0.037@  99 near0   42 | after near: hold frac 0.29 d mean 0.048 max 0.069 v mean 0.223 max 0.379 | last100: d 0.050/0.069 v 0.228/0.379
+
+```

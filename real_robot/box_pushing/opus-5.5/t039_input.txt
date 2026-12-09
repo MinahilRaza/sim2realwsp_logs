@@ -1,0 +1,13 @@
+OUTPUT of code run 38 of at most 150:
+```
+train success within 20 s: all100 0.39   matched16 0.31
+train success within 30 s: all100 0.49   matched16 0.38
+train success within 40 s: all100 0.56   matched16 0.44
+train success within 60 s: all100 0.72   matched16 0.69
+matched16 train success times [ nan  nan 13.5 32.3 59.7 19.5  nan  8.9  9.  49.5  nan 52.4  nan 48.5
+ 25.7  3.9]
+target success times [ 83.2  64.9  73.4  82.6  29.2 294.7 111.6  20.2 419.5   nan  65.3 162.7
+ 224.4  87.7  20.7  60.8]
+train (successful): median time to near 4.0, to moving 3.1, to at_goal 16.4, to success 18.9 s
+
+```

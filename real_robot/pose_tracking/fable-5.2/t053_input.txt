@@ -1,0 +1,15 @@
+OUTPUT of code run 52 of at most 150:
+```
+goal 0 (original): hold error 0.072 e [ 0.057  0.007 -0.044] | q [-0.15 -0.34  0.45  2.04  0.84  2.88] | arm actions [-0.14  0.53 -0.71  0.73  0.46  1.24] | body cmds [ 1.6   0.4  -0.46]
+goal 0 (saved): hold error 0.031 e [0.027 0.008 0.014] | q [-0.1  -0.26  0.4   2.09  0.62  2.88] | arm actions [-0.13  0.57 -0.75  0.75  0.34  1.42] | body cmds [1.44 0.34 0.62]
+  goal distance from shoulder 0.987 m; fully straight arm reaches about 0.974 m; lower limit el0 = 0.00, upper sh1 = 0.52
+  distance to goal if only the elbow straightened by 0 / 0.1 / 0.2 rad from the saved hold point: [np.float64(0.031), np.float64(0.059), np.float64(0.118)]
+training rollouts: mean |joint target change| saved vs original (rad, sh0..wr1): reach phase [0.033 0.027 0.032 0.061 0.034 0.066] | after first near [0.011 0.015 0.018 0.016 0.015 0.029]
+target rollouts: mean |joint target change| saved vs original (rad, sh0..wr1): reach phase [0.022 0.023 0.043 0.066 0.056 0.113] | after first near [0.023 0.029 0.056 0.093 0.098 0.217]
+training-side model, arm delay sweep (successes of 100, oscillating):
+  delay 0.00 s: original  95 (osc 0) | saved  99 (osc 0), latched 85
+  delay 0.04 s: original  94 (osc 0) | saved  99 (osc 0), latched 88
+  delay 0.10 s: original  93 (osc 1) | saved  99 (osc 0), latched 85
+  delay 0.20 s: original  45 (osc 51) | saved  96 (osc 3), latched 77
+
+```

@@ -1,0 +1,204 @@
+TASK. You are given the weights of a robot control policy: an MLP trained with PPO to push a box into a goal pose with the forearm of a Spot quadruped's arm, commanding the robot's walking velocity and its arm joints. In its training environment it pushes the box into the goal pose within 60 s in 72 of 100 rollouts (see THE POLICY below). It was then run in a TARGET environment, where it did not behave as expected. Find out why, and repair the policy by EDITING ITS WEIGHTS DIRECTLY: work out what goes wrong inside the network in the target environment and fix it with targeted changes you can justify.
+
+WHAT YOU KNOW ABOUT THE TARGET ENVIRONMENT. It is the same task with the same robot and the same box in the real world, the same observations and the same actions. Besides the rollouts you have everything that was recorded on the robot: /data/robot_logs/ has the full logs of the 16 target rollouts (policy input and output, every stage of the command path from the policy to the robot, the measured robot state, the box and robot poses, and the controller's printed output). Start with /data/COLUMNS.md: it says which columns are the policy's input and output and which ones describe the environment. Use all of this to figure out the difference in the environment and the reason for policy failures.
+
+HOW IT WILL BE MEASURED. After you finish, your edited policy runs in the target environment with the same box and starts and goals of the same kind (the starts and goals of the target rollouts + others); its success rate there (SUCCESS within 60 s) is the score. Only weight values can change (same tensor names and shapes).
+
+AIM FOR A ROBUST FIX. The target episodes can use other starts, other goals and other conditions than the 16 you have. A fix that works across the situations the task can produce, and that would keep working if conditions varied somewhat, is better than one tuned to the recorded episodes (e.g. thresholds or set points matched to a few cases). Prefer fixes that address the cause over fixes that patch individual failure cases.
+
+THE TASK AND THE ROBOT (training environment).
+- A Spot quadruped robot (12 leg joints) with a 6-joint arm and a gripper on its back stands on flat ground and pushes a rigid box with the FOREARM of its arm (metres, z up). Arm joints, from the base outwards: sh0 (shoulder yaw), sh1 (shoulder pitch), el0 (elbow pitch), el1 (forearm roll), wr0 (wrist pitch), wr1 (wrist roll). The forearm is the part between the el0 link and the wr0 link; its midpoint (half-way between the origins of the el0 and wr0 links) is called the forearm point below.
+- THE BOX has the same size in all rollouts of both environments: footprint 0.355 x 0.600 m, height 0.662 m. Its mass and the height of its centre of mass in the target environment are not known exactly (mass about 2-4 kg). In the training rollouts they vary from rollout to rollout: mass 2-4 kg, centre of mass on the vertical axis of the box at 0.3-0.7 of the box height (box_mass and box_com_height in the data).
+- FRAMES. Poses in the data are given in the BOX-START frame: origin at the centre of the box's footprint at the start of the rollout, x along the box's 0.355 m side, y along its 0.600 m side, z up; yaw in radians. At the start of every rollout the box is at (0, 0) with yaw 0, the robot stands at the start pose given in the data (start), with the arm in its push pose (sh0, sh1, el0, el1, wr0, wr1) = (0, -0.14, 1.74, 0, 0.1, 0) rad, and the box has to be brought to the goal pose given in the data (goal: centre x, y and yaw). The start and goal differ from rollout to rollout. The policy is goal-conditioned: it sees the goal only through goal_rel and the yaw-error features goal_yaw2 and goal_yaw of its observation (below).
+- During PPO training the robot start, box and goal were randomized: box sides 0.30-0.80 m, height 0.35-0.80 m, mass 1-5 kg, uniform mass distribution, box friction 0.4-1.25; the box 1.2-2.5 m from the robot in any direction; the goal 0.8-2.0 m from the box's start in any direction, with any goal yaw. The box and the start and goal poses of the rollouts here are not all within those ranges.
+- Control at 50 Hz (one policy step = 0.02 s). A training episode lasts at most 60 s (3000 steps). It ends early at SUCCESS, or when the robot falls (base height below 0.20 m, or base tilted more than 1 rad from upright).
+- SUCCESS: corner error = for each of the 4 bottom corners of the box footprint, the horizontal distance between the corner's position and the same corner of the box placed at the goal pose; the box is "at the goal" when the largest of the 4 corner errors is below 0.08 m. SUCCESS = the box has been at the goal continuously for 1.0 s, within 60 s of the start. A box that has tipped over normally fails the corner test.
+
+REWARD (the shaped reward the policy was trained on with PPO; computed every step; weights in brackets). Notation: d = horizontal distance from box centre to goal centre (m); e = goal yaw - box yaw, wrapped to [-pi, pi]; c = mean corner error over the 4 corners (m); progress terms use the change since the previous step, ((previous - current) / 0.02 s) clipped to [-k, k] and divided by k. "Forearm force" = contact force on the el0 and el1 links; "end force" = contact force on wr0, wr1 and the gripper; "surface distance" = distance from the forearm point to the box surface.
+- Task: [2.5] exp(-d^2); [2.5] exp(-d^2 / 0.15^2) * (0.3 + 0.7 * (1 + cos e) / 2); [3.0] progress of d (k = 0.3 m/s); [0.5] exp(-(e / 0.8)^2); [3.0] progress of |e| (k = 0.5 rad/s); [1.0] exp(-(c / 0.8)^2); [1.5] exp(-(c / 0.12)^2); [1.0] progress of c (k = 0.3 m/s); [50] once, at SUCCESS (tolerance 0.08 m in PPO training); [-1.0] per step (time penalty).
+- Pushing with the forearm: [0.5] when the box moves faster than 0.02 m/s with forearm force > 1 N and end force < 1 N: cosine between the box velocity and the direction to the goal; [1.0], [1.0], [1.0] exp(-s^2 / std^2) with surface distance s and std 1.5, 0.5, 0.08 m; [0.5] forearm force > 1 N and s < 0.12 m; [0.3] exp(-(1 - v) / 0.1) with v = |vertical component| of the unit forearm direction; [0.5] forearm force in (1, 25) N, end force < 1 N and s < 0.12 m; [-1.0] (relu(forearm force - 25) / 25)^2; [-0.5] min(25, (change of forearm force per step / 25)^2); [-2.0] end force > 1 N; [-1.0] contact force between the robot's body and the box > 1 N.
+- Safety and smoothness: [-10] relu(box speed - 0.2 m/s)^2; [-5] relu(speed of the wr0 link relative to the base - 0.3 m/s)^2; [-0.3] sum of squared arm_q_rel; [-2.0] base centre within 0.30 m of the box footprint; [-2.0] (relu(0.12 - clearance) / 0.12)^2, clearance = distance between the base footprint (0.84 x 0.36 m) and the box footprint; [-0.1] sum of squared changes of the 8 actions; [-0.08] sum of squared arm joint velocities; [-0.1] sum of relu(|a| - 0.9)^2 over the 8 actions; [-0.5] base vertical velocity^2; [-0.1] base roll and pitch rates^2; [-1.0] squared horizontal components of projected gravity; [-5.0] squared deviation of the base height from its nominal height; [-20] once, if the robot falls.
+- PPO used discount 0.99. Rewards are not recorded in the data.
+
+ACTION (8 values, each clipped to [-1, 1] before use).
+- a[0:3]: base velocity command (forward velocity, sideways velocity, yaw rate) = 0.3 * a[0:3], in m/s, m/s, rad/s, in the robot's base frame (x forward, y left).
+- a[3:8]: arm joint targets for sh0, sh1, el0, el1, wr0 = push pose + a[3:8] * (0.6, 0.6, 0.8, 0.8, 0.6) rad, limited to the joint ranges. wr1 stays at its push pose (0 rad).
+- These commands go to an arm-control network (fixed, not part of the policy) that turns them into the base walking command, body pose and arm joint references for the robot.
+
+OBSERVATION (46 values, raw units; the names and slices are in OBS_FIELDS and in the obs_fields array of each data file). "Base frame" = the frame of the robot's base (x forward, y left, z up).
+0-2 base_lin_vel (base linear velocity, base frame, m/s) | 3-5 base_ang_vel (base angular velocity, base frame, rad/s) | 6-8 projected_gravity (unit gravity direction in the base frame; (0, 0, -1) when level) |
+9-13 arm_q_rel (sh0, sh1, el0, el1, wr0 joint positions minus the push pose, rad) | 14-18 arm_qd (the same joints' velocities, rad/s) |
+19-21 ee_to_box (forearm point minus box centre, base frame, m) | 22-30 box_rot (rotation matrix of the box relative to the base, 3 x 3, row-major) | 31-33 goal_rel (goal centre minus box centre with the vertical component set to 0, base frame, m) |
+34-41 last_action (the 8 policy outputs of the previous step, before clipping) | 42-43 goal_yaw2 = (sin 2e, cos 2e) | 44-45 goal_yaw = (sin e, cos e), with e = goal yaw - box yaw, wrapped to [-pi, pi].
+The observation contains no box size or mass.
+
+THE POLICY (deterministic PPO actor, file /data/policy.npz).
+x = obs (no observation normalisation)
+h0 = elu(W0 x + b0) (512) ; h1 = elu(W1 h0 + b1) (256) ; h2 = elu(W2 h1 + b2) (128) ; action = clip(W3 h2 + b3, -1, 1)
+with elu(z) = z for z > 0 and exp(z) - 1 otherwise. Shapes: W0 (512, 46), b0 (512), W1 (256, 512), b1 (256), W2 (128, 256), b2 (128), W3 (8, 128), b3 (8). Rows 0-2 of W3 / b3 drive the base velocity command, rows 3-7 the arm joints (sh0, sh1, el0, el1, wr0). Editable: W0, b0, W1, b1, W2, b2, W3, b3. The architecture is fixed; only values can change.
+The policy solves the task as a sequence: it walks towards the box, brings its forearm against a side face, and pushes and turns the box into the goal pose, walking along with it. In the 100 training rollouts, 72 reach SUCCESS; the median time to SUCCESS is 18.9 s (10th-90th percentile 7.9-48.3 s).
+
+DATA (read-only in /data; .npz files). Rollouts end at different steps, so per-step arrays have as many steps as the longest rollout of the file, and the steps after the end of a rollout are filled with NaN (False for boolean arrays); length [E] = number of recorded steps.
+- obs [E, T, 46] = observation before each action; actions [E, T, 8] = policy output (before clipping) at each step; t [E, T] = time since the start of the rollout (s), as recorded; length [E]; obs_fields.
+- phases [E, T, 4] = which phases hold after the step (bool), phase_names = (near_box, moving, at_goal, success): near_box = the forearm point is within 0.12 m of the box's footprint (computed from the observation); moving = the box centre is more than 0.05 m from its start; at_goal = largest corner error < 0.08 m; success = the box has been held at the goal for 1.0 s (at any time). phase_first_step [E, 4] = first step at which each phase holds, -1 if never.
+- start [E, 3] = robot base pose at the start (x, y, yaw), goal [E, 3] = goal pose of the box (x, y, yaw), both in the box-start frame; box_dims = (0.355, 0.600, 0.662) m; box_mass [E] (kg) and box_com_height [E] (height of the centre of mass as a fraction of the box height), NaN for the target rollouts; name [E].
+- success [E] = SUCCESS within 60 s; success_time [E] = time of the first SUCCESS (s), NaN if never; end_reason [E] = "success" (the policy is switched off at SUCCESS), "time_out" (60 s, training), "fall" (training) or "stopped" (stopped by hand, target).
+- /data/train_rollouts.npz also has, per step, the training side of the environment signals (box and robot pose, corner errors, forearm contact force, the command path below the policy, arm and base state); /data/COLUMNS.md (section 3) explains them and the matching robot log columns.
+- /data/robot_logs/: see WHAT YOU KNOW ABOUT THE TARGET ENVIRONMENT and /data/COLUMNS.md. The logs are for understanding the environment; the policy itself only sees the observation.
+- /data/rollout_labels.csv: one line per rollout: file, index, name, label (SUCCESS within 60 s or not), success_time, end_reason, length, start and goal, box_mass and box_com_height, and the first step at which each phase holds ("no" if never).
+- /data/train_rollouts.npz: 100 rollouts of the policy in the TRAINING environment, 60 s each at most. Rollouts 0-15 have the same start and goal as the 16 target rollouts, in the same order; the others have starts and goals drawn like them (robot 0.75-1.95 m from the box, facing it within 45 deg; goal within 1.05 m of the box's start, turned counter-clockwise by 20-160 deg).
+- /data/target_rollouts.npz: 16 rollouts of the same policy in the TARGET environment. These are the recorded runs, not selected for success or failure: 3 of them reach SUCCESS within 60 s. The target runs were not stopped at 60 s: they ran until SUCCESS or until they were stopped by hand, so their rollouts can be longer than 60 s.
+
+
+WHAT COUNTS. Edits that come from understanding the network: identify the components responsible (units, directions, input or output pathways) and change them with evidence. Prefer edits that make the policy's own computation account for the changed environment, for example what it reads from its inputs, what it anticipates, or how strongly it acts. Overrides that bypass the learned behaviour (e.g. hand-designed gated controllers written into repurposed units) are a fallback; say which kind of edit you used and why. Rescaling selected rows, columns or units for a physical reason is allowed. Refused by save_edit: any edit that only multiplies a whole tensor by a constant.
+
+WHAT YOU HAVE.
+1. A persistent Python kernel (no internet, no GPU, no simulator): variables survive between code blocks. /data is read-only, /work is your read-write folder. Available: numpy, scipy (including scipy.optimize, for models of the data only; see RULES), pandas, matplotlib (save figures to /work), scikit-learn, torch (as an array library; gradients are disabled). Defined in advance: NAMES, SHAPES, OBS_FIELDS (name -> slice of the 46 observation values), load(name) (your current edit if any, else the original), load_original(name), save_edit(name, array), drop_edit(name), edited(), current_weights(), policy_forward(W, obs) -> (x, pre0, h0, pre1, h1, pre2, h2, out), policy_act(W, obs). Your edits live in /work/edited and are what gets submitted. To run code, reply with exactly one block that starts with ```python. If its last line is an expression, its value is shown. One run may take up to 300 seconds and 16 GB; output is cut at 40000 characters. You may run code up to 150 times.
+2. A rollout tool: none. There is no simulator and no robot access: you cannot run new episodes in either environment. Everything you know about the target environment is in /data.
+
+HOW TO WORK.
+1. Diagnose first: compare how the policy behaves in the target rollouts with the training rollouts (training rollouts 0-15 have the same starts and goals as the target rollouts, in the same order). Find out what is different and why the policy fails, before you edit.
+2. Localize causally: correlation is not enough. Check with counterfactual forward passes on recorded observations that changing a component changes the action the way you predict, and try several strengths.
+3. Test edits offline: Since you cannot run the policy in the target environment, use the data to infer what an edit should achieve and check it. The training rollouts show which action the policy intends in each situation; the target rollouts show how actions play out in the target environment. Before you save an edit, state the offline check that should show it works (for example, which recorded situations should produce which actions, and why), and report the result.
+4. Compare alternatives: comparing at least two fundamentally different fixes, with numbers for both environments, is preferred, to make sure the solution you submit is robust and not just the first one that seemed to work.
+5. Check robustness: test every candidate edit on all recorded situations (all target rollouts and the training rollouts, which cover many more starts and goals), see in which phases of the task the actions change, and check that the fix does not rely on details of only a few episodes.
+6. Measure honestly: success over n episodes has a standard error of about 50/sqrt(n) percentage points. You cannot measure success yourself; predict the effect of edits with forward passes on recorded observations and say how confident you are.
+7. Keep /work/notes.md up to date (findings with numbers, edits tried and their measured or predicted effect, the current best edit). It is shown to you again when the conversation is restarted. Keep copies of good edits (e.g. copy /work/edited to /work/best_1/).
+
+FORMAT OF EVERY REPLY.
+Line 1: HYPOTHESIS: <one sentence: your current best explanation of why the policy does not behave as expected in the target environment, naming the specific cause or causes; or "HYPOTHESIS: unknown" if you have none yet>
+Then, in plain English (3-8 sentences): what the last result showed, what you conclude, what you will do now and why, and what outcome would confirm or refute your hypothesis.
+Then exactly one code block (```python, or ```rollout if you have a rollout budget). Replies without the HYPOTHESIS line or without an explanation are sent back unrun.
+
+RULES. The data is for gaining insight and identifying fixes; the weights are then set by edits you compute from those insights. Not allowed: (a) automatic differentiation through the policy network (autograd, backpropagation), optimizers or any training of its weights, fitting its weights to data by least squares or any other optimization method (e.g. least squares on a layer, behaviour cloning, minimizing a loss over weight values), and automated search over weights (no loop that scores many candidate weight sets and keeps the best); (b) physics simulators or simulation libraries; (c) internet. Allowed: Remembered values may be used, but treat them as assumptions, not facts: the real system may differ, so check them against the data before relying on them, and say where you used them. CODE: run all code through the ```python blocks of your replies; do not hide code in strings (exec, eval), in files you import, or in subprocesses. Use fixed random seeds. Every block is logged, every optimizer call and every saved edit is recorded, and the audit re-runs all your blocks in order to check that they reproduce your submitted edit exactly.
+
+HOW THE SESSION RUNS. It ends when you reply with FINAL ANSWER, or when all 150 code runs are used (at most 250 turns). When the conversation gets long, you are asked once to write a readout of what you have learned to /work/readout.md; the conversation then restarts with the task text, your readout and your notebook, and the earlier outputs are no longer shown. When you finish, the tensors in /work/edited are submitted. Your last reply has no code block: the HYPOTHESIS line, then FINAL ANSWER, followed by five labelled parts: DIAGNOSIS (what is different in the target environment and why the policy fails there), EVIDENCE (the numbers that support it), FIX (what you changed in the weights, which kind of edit it is, why, and which alternatives you compared), EXPECTED (the effect you expect in the target environment, and how robust the fix is), CODE (the numbers of the code runs that computed and saved the submitted edit).
+
+
+THIS IS A CONTINUATION. The earlier conversation was closed because it got long. You have already requested readouts of the input files in /data earlier in this session (robot logs, robot code, step test, training code, rollouts). The insights you gathered from them are in YOUR READOUT below. Use it instead of reading those files again; read a file again only for a specific detail the readout does not contain. Used so far: 57 of 150 code runs. Current edit (/work/edited): ['W0.npy', 'W3.npy', 'b3.npy']. Files in /work: ['best_1', 'best_2', 'edited', 'notes.md', 'readout.md'].
+YOUR READOUT (/work/readout.md):
+```
+
+# READOUT (Spot push-box, target = real robot) — written after code run 57
+
+## Setup facts (from /data)
+- Policy MLP 46->512->256->128->8, ELU, action clip [-1,1]. a[0:3] base vel = 0.3*clip(a) (vx, vy, wz), a[3:8] arm targets = push+(0.6,0.6,0.8,0.8,0.6)*clip(a).
+- obs slices: 0-2 base_lin_vel, 3-5 base_ang_vel, 6-8 proj grav, 9-13 arm_q_rel, 14-18 arm_qd, 19-21 ee_to_box(base frame), 22-30 box_rot(R_base^T R_box, row-major),
+  31-33 goal_rel, 34-41 last_action (RAW unclipped previous output; verified obs[34:42]==prev raw), 42-43 (sin2e,cos2e), 44-45 (sin e, cos e).
+- Files: /data/train_rollouts.npz (100 rollouts; 0-15 same start/goal as target), /data/target_rollouts.npz (16), /data/robot_logs/{push_debug,control_debug,terminal}_*.csv/log,
+  sorted by name == target order. CSV rows == npz steps (lengths match). Column names e.g. 'raw[i]','obs[i]','act_vel[i]','cmd_vel[i]','wrapper_out.vel_target[i]',
+  'wrapper_out.vel_smoothed[i]','sdk_sent_vel[i]','lin_vel_b[i]','ang_vel_b[i]','arm_q[i]','arm_target_abs[i]','wrapper_out.arm_ref[i]','box_pos[i]','box_quat_xyzw[i]','box_yaw',
+  'robot_pos[i]','robot_quat_xyzw[i]','robot_yaw','odom_pos[i]','corner_max','goal_dist','yaw_err_deg','box_disp_xy[i]','base_height','wrapper_out.pose_target[i]'.
+  Training arrays: vel_command, walk_cmd_vel, base_lin_vel_b, base_ang_vel_b, forearm_force, box_pose, robot_pose, corner_error, arm_q, arm_target_rel (rel. to stow), mid_out.
+- Helper to load: P=[pd.read_csv(f) for f in sorted(glob('/data/robot_logs/push_debug_*.csv'))]; C likewise control_debug; arr(df,base,n)=stack of df[f'{base}[{i}]'].
+- Outcomes: target 3/16 success<=60s (rollouts 4,7,14), but 15/16 succeed eventually (61-420 s). Train same starts 11/16; train all 72/100, median 18.9 s.
+
+## Diagnosis (numbers)
+1. VELOCITY CAP: target controller limits cmd_vel to +-0.15 per component (terminal: 'limit [0.15,0.15,0.15]'; cmd_vel max exactly 0.15). Trained range +-0.3.
+   Policy saturates: |act_vel|>0.15 in 30-80% (vx), 70-97% (vy), 64-97% (wz) of target steps. Measured |v| target (0.09,0.13,0.135) vs train (0.148,0.257,0.260).
+   Per-component capping distorts direction: mean 10.6 deg (p90 17.7) on target outputs, 9.5 on train outputs; orbit radius vy/wz changed >10% in 52% of orbit steps; vx/vy ratio x1.67 median.
+2. LAG: fitted cmd->measured (dead d steps + 1st-order tau): TARGET vx d7 tau.148, vy d19 tau.124, wz d8 tau.027; TRAIN vx d3 tau.057, vy d1 tau.119, wz d0 tau.105.
+   Effective: target .29/.50/.19 s vs train .12/.14/.11 s. Stages: cmd->vel_target lag 0, smoothing ~5 steps, SDK ~3 steps (sends ~9 Hz), Spot walking vy +15-17 steps.
+   Under half-speed time scaling: training-equivalent lags vx .145 (train .12), vy .25 (.14), wz .095 (.105).
+   Unsaturated gains ~1 (arm-control stage 0.97 both envs). No hard deadband (vx gain .5-.8 below 0.04 m/s).
+3. FORWARD DRIFT (new, run 56-57): arm-control net output vel_target at zero vx command: target +0.0134 m/s (median over rollouts, range .008-.019, consistent near/far/arm/turn),
+   train walk +0.0035. Measured vx at zero cmd: target +0.010, train -0.003. Regression |u|<0.14: target meas = 0.95u+0.0138, train 0.979u+0.002. => extra drift ~ +0.010..0.012 m/s.
+   wz extra offset ~ +0.006 rad/s (small, skipped). vy offsets similar in both.
+   At saturation: vx fwd gain 1.10, back 0.90 (target) vs 0.97/1.03 (train) = the +0.015 offset.
+4. Policy is strongly self-latching via last_action (largest input sensitivity). Zeroing vel last_action collapses vy from -5..-8 to -0.4 (target 15, t=28-36 s).
+   Box over-rotation in target: frac(e<-5deg) .287 vs .045 train; yaw-error sign changes 3.5 vs ~0-1. Latched segments ~2x longer in target (6.9 vs 3.3 s median).
+5. Physical-only differences (network insensitive, no edit): body level (proj grav x .004 vs -.09 train; |da|~0.01), body ~8 cm lower (0.52 vs ~0.60 m; ee_to_box z at step 0: .197 vs .299;
+   |da|<=.004 for z +0.1), pose_target zeroed in target, sh1 reaches rel .42 vs .54 (arm-control ref .28 abs vs ~.40 for clamped .45 cmd; |da|<=.011), el0 clamped ~1.15 abs in both,
+   box tilt ~5 deg box-fixed (varies 1-7 deg, corr with box z -> partly physical; tilt-free box_rot |da| mean<=.024), mocap lag ~2 steps (.04 s).
+   Forearm point at step 0 in base frame identical (0.66,0.0) -> no horizontal obs offset. During pushes the forearm point is ~4 cm closer to box (median .060 vs .097 m) on all faces.
+   Body-box contact not the cause. Box rotates more per m in target (138 vs 103 deg/m).
+6. Per-rollout distortion does not predict which target rollouts succeed (spearman ~0, n=16) -> distortion is a uniform handicap; outcomes hinge on contact events.
+7. Ceiling under perfect 2x time scaling: train success within 30 s = 49% (all100), 38% (matched16) vs target now 19%.
+
+## Edits
+- Fix A (run 26 built WA=make_fixA(0.5); run 27 saved): W3[0:3]*=0.5, b3[0:3]*=0.5, W0[:,34:37]*=2. Exact: arm outputs identical, vel outputs exactly halved (given compensated feedback);
+  executed = 0.15*clip(a_orig) -> direction error 0.00 deg, speed ratio 0.50 vs 0.56 orig.
+- Fix B (run 31 make_fixAB): additionally W0[:,[0,1,5]]*=2 (velocity readings consistent with half-speed world). Target x2 medians (.185,.284,.272) ~ train (.139,.277,.267);
+  noise x2 (.042,.035,.106) ~ train (.029,.033,.106). Never flips a base-output sign; mean |da|<=.03 every phase.
+- SAVED NOW (run 47): Fix A+B in /work/edited and /work/best_2 (best_1 = A only). Verified: W0 cols [0,1,5,34,35,36], W3 rows 0-2, b3[0:3] changed only.
+- Rejected alternatives: s=0.6 (dir err 2.95, speed .515), s=0.75 (6.4, .534), Z vx-only*0.5 (6.5, .533); Fix L latch weakening W0[:,35:37]*lam (.9/.8/.7): releases 0% of over-rotation
+  pushes, flips 0.1-2% of vy decisions -> rejected; B alone ~ no effect on cap distortion.
+
+## NEXT STEP (planned Fix C, drift compensation)
+- b3[0] -= 0.04 (edited units: 0.3*0.04 = 0.012 m/s backwards) and b0 += 0.04*W0_edited[:,34] (= 0.08*W0_orig[:,34]) so the network sees the same internal last_action as original.
+  Check exactness: with feedback a', edited output a'[0] = 0.5*a_orig[0] - 0.04, other outputs identical. Consider 0.035 (vt-based extra 0.010) vs 0.04 (measured 0.012).
+  Note: compensation only acts while |a'|<0.5 (unsaturated vx, which is most vx steps: median |raw vx| 0.47 orig).
+- Then save (W0,b0,W3,b3), copy to /work/best_3, update notes, FINAL ANSWER.
+## Open questions
+- vy lag (1.8x training-equivalent) not compensable linearly; physical contact differences (lower body/forearm) not addressable.
+
+```
+YOUR NOTEBOOK (/work/notes.md, last 8,000 characters):
+```
+# Notes: Spot push-box sim2real (spb_real_gap)
+## Findings (diagnosis)
+- Target: 3/16 success<60s; but 15/16 eventually succeed (61-420 s). Train same starts: 11/16.
+- Target controller caps base velocity cmd at +-0.15 per component (terminal log 'limit [0.15,0.15,0.15]'); policy trained with +-0.3.
+  Policy saturates: |act_vel|>0.15 in ~30-80% (vx), 70-97% (vy), 64-97% (wz) of target steps. Measured |v| target ~(0.09,0.13,0.135) vs train (0.148,0.257,0.260).
+- Extra latency in target velocity path: cmd->measured best lag vx 12, vy 20-22, wz 7-9 steps (train 5,5-6,1-5). From wrapper smoothing (~5), SDK (~3, sends ~9 Hz), Spot walking (vy 15-17!). Gain ~0.93-1.0 when unclipped.
+- Arm tracking same in both envs (lags 11-17 steps). Obs pipeline consistent (obs==logged, last_action==prev raw).
+- Body level in target (proj grav x 0.004) vs nose-up 5deg in train (-0.09). Counterfactual: grav change moves actions by only ~0.01 -> not a network-level cause.
+- ee_to_box z: train 0.161+-0.098, target 0.087+-0.025 (forearm lower on box).
+- Box over-rotation in target: frac(e<-5deg) target 0.287 vs train 0.045; yaw-error sign changes 3.5 vs ~0-1. Long near-goal oscillations.
+- Body-box contact not the cause (clearance<2cm during box motion: 1.8% tgt vs 0.1% train).
+- Large raw outputs (|a|>>1) are normal in training too.
+
+## More findings
+- Base response model fit (cmd->measured, dead time d + 1st-order tau): TARGET vx d=7,tau=.148 | vy d=19,tau=.124 | wz d=8,tau=.027 ; TRAIN vx d=3,tau=.057 | vy d=1,tau=.119 | wz d=0,tau=.105.
+  Effective lag target vx .29s vy .50s wz .19s vs train .12/.14/.11. Arm-control stage velocity gain ~0.97 in both.
+- Under half-speed time-scaling (Fix A) lag in training-equivalent time: vx .145 (train .12), vy .25 (.14), wz .095 (.105) -> only vy stays longer.
+- Body pitch command dropped on robot (pose_target=0) -> level body; arm-control net gives sh1 ref 0.28 vs ~0.40 in train for same clamped cmd (0.45). Policy insensitive to sh1 reading (|da|<=0.011 for 0.12 rad). el0 clamped ~1.15 abs in both.
+- ee_to_box z insensitive (|da|<=0.004). Box mocap tilt ~5deg (box-fixed, varies 1-7 deg, correlates with box z -> partly physical); tilt-free box_rot changes actions mean<=0.024 -> left alone.
+- Box rotates more per m in target (median 138 vs 103 deg/m).
+- Box moved 0.14-0.38 m before first forearm 'near' in targets 0,4,5,11,15 (push with arm end during approach).
+- Ceiling under perfect 2x time-scaling: train success within 30 s = 49% (all100), 38% (matched16). Target now 19% (3/16).
+
+## Edits
+- Fix A (SAVED, /work/best_1): W3[0:3]*=0.5, b3[0:3]*=0.5, W0[:,34:37]*=2. Exact: arm outputs identical, vel outputs exactly halved given compensated last_action feedback; executed cmd = 0.15*clip(a) = 0.5*training cmd.
+  Direction error 0.0 deg (orig under cap: 10.6 mean / 17.7 p90 on target outputs); speed ratio 0.50 vs 0.56 orig.
+- Compared mappings: s=0.6 (dir err 2.95, speed .515), s=0.75 (6.4, .534), Z vx-only (6.5, .533) -> A dominates.
+- Fix B candidate: W0[:,[0,1,5]]*=2 (time-scaled velocity perception). Target noise x2 (.042,.035,.106) ~ train noise (.029,.033,.106). Effect on actions small (mean |da|<=0.02).
+
+- Fix L (latch weakening, W0[:,35:37]*lam on top of A+B): lam .9/.8/.7 releases 0% of over-rotation pushes (vy<-2,e<-5,gd<.4: n=6042), flips vy decisions 0.1-1.9% target / 0.3-2.1% train -> ineffective + disruptive. Rejected.
+- B check: target x2 velocity medians (.185,.284,.272) ~ train (.139,.277,.267); B never flips a base-output sign; mean |da| <= .03 in all phases.
+- Mocap lags measured body velocity by ~2 steps (0.04 s): minor.
+- Latched segments last ~2x longer in target (median 6.9 s vs 3.3 s); zeroing vel last_action collapses vy from -5..-8 to -0.4 (pushes held by self-feedback).
+## CURRENT BEST: Fix A+B saved in /work/edited and /work/best_2 (W3[0:3]*.5, b3[0:3]*.5, W0[:,34:37]*2, W0[:,[0,1,5]]*2).
+
+- Forward drift (run 56-57): target arm-control vel_target vx offset at zero cmd +0.0134 (median over rollouts; consistent near/far/arm/turn) vs train +0.0035; measured +0.010 vs -0.003.
+  Extra ~ +0.010-0.012 m/s. Planned Fix C: b3[0]-=0.04, b0+=0.04*W0_edited[:,34] (exact internal compensation).
+- Per-rollout direction distortion doesn't predict success (spearman ~0) -> uniform handicap.
+- Body ~8 cm lower on robot (0.52 vs ~0.60 m), forearm 10 cm lower rel. box at step 0; network insensitive.
+
+```
+Continue from here.
+
+Last result:
+OUTPUT of code run 57 of at most 150:
+```
+     k     n  vt_off  meas_off  vt_off_near  vt_off_far  vt_off_sh0pos  vt_off_sh0neg  vt_off_turn
+0    0   560  0.0093    0.0098      -0.0049      0.0137         0.0125         0.0022       0.0095
+1    1   390  0.0133    0.0119      -0.0127      0.0162         0.0132         0.0102       0.0131
+2    2   344  0.0084    0.0176          NaN      0.0093         0.0044         0.0133       0.0081
+3    3   898  0.0126    0.0057       0.0154      0.0118         0.0118         0.0081       0.0126
+4    4    35  0.0365    0.0101          NaN         NaN         0.0365            NaN       0.0365
+5    5  1514  0.0120    0.0153       0.0085      0.0121         0.0126         0.0049       0.0113
+6    6  1269  0.0148    0.0026       0.0138      0.0155         0.0160         0.0172       0.0150
+7    7     9  0.0514   -0.0036          NaN         NaN            NaN            NaN          NaN
+8    8  2901  0.0136    0.0128       0.0051      0.0154         0.0166         0.0074       0.0132
+9    9   324  0.0190    0.0117       0.0077      0.0242         0.0211         0.0034       0.0215
+10  10   704  0.0129    0.0106       0.0166      0.0106         0.0108         0.0110       0.0126
+11  11  1189  0.0150    0.0092       0.0166      0.0144         0.0142         0.0189       0.0144
+12  12  1866  0.0130    0.0067       0.0126      0.0131         0.0124         0.0105       0.0130
+13  13   378  0.0194    0.0025       0.0072      0.0214         0.0214         0.0129       0.0199
+14  14   123  0.0163    0.0119          NaN      0.0182            NaN            NaN       0.0163
+15  15   296  0.0132    0.0087       0.0111      0.0136         0.0148        -0.0004       0.0122
+median over rollouts: {'vt_off': 0.0134, 'meas_off': 0.01, 'vt_off_near': 0.0098, 'vt_off_far': 0.014, 'vt_off_sh0pos': 0.0137, 'vt_off_sh0neg': 0.0102, 'vt_off_turn': 0.0131}
+train walk offset: all 0.0035 near 0.0041 far 0.0030 sh0>0.2 0.0055 sh0<-0.2 0.0024 turning 0.0037
+
+```

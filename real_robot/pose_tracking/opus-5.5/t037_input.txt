@@ -1,0 +1,11 @@
+OUTPUT of code run 36 of at most 150:
+```
+A kv=1.0: min|1-lam| robot(osc) low0.56 mid0.77 high0.06 | robot(calm) low0.51 mid0.83 high0.08 | train low0.68 mid1.01 high0.15
+A kv=0.7: min|1-lam| robot(osc) low0.54 mid0.72 high0.20 | robot(calm) low0.54 mid0.83 high0.34 | train low0.70 mid0.97 high0.40
+A kv=0.6: min|1-lam| robot(osc) low0.54 mid0.72 high0.31 | robot(calm) low0.54 mid0.83 high0.44 | train low0.71 mid0.96 high0.48
+A kv=0.5: min|1-lam| robot(osc) low0.53 mid0.73 high0.41 | robot(calm) low0.55 mid0.85 high0.53 | train low0.72 mid0.96 high0.57
+A kv=0.4: min|1-lam| robot(osc) low0.52 mid0.76 high0.52 | robot(calm) low0.56 mid0.86 high0.62 | train low0.73 mid0.96 high0.65
+B beta=0.5: min|1-lam| robot(osc) low0.56 mid0.30 high0.15 | robot(calm) low0.54 mid0.54 high0.41 | train low0.69 mid0.75 high0.43
+B beta=0.7: min|1-lam| robot(osc) low0.57 mid0.38 high0.46 | robot(calm) low0.58 mid0.59 high0.61 | train low0.71 mid0.70 high0.64
+
+```

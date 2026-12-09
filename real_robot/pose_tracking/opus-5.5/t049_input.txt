@@ -1,0 +1,7 @@
+OUTPUT of code run 48 of at most 150:
+```
+orig: equilibrium dist (cm) median 3.24 p90 4.66 max 5.09; converged 1.00; observed hold median 3.32, corr(pred,obs) 0.83
+A: equilibrium dist (cm) median 3.24 p90 4.66 max 5.09; converged 1.00; observed hold median 3.32, corr(pred,obs) 0.83
+A+err1.25: equilibrium dist (cm) median 2.81 p90 4.10 max 4.58; converged 1.00; observed hold median 3.32, corr(pred,obs) 0.82
+
+```

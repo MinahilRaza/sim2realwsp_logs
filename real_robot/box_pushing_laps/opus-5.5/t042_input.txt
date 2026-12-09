@@ -1,0 +1,8 @@
+OUTPUT of code run 41 of at most 150:
+```
+target (np.float64(0.0), np.float64(0.0))
+train (np.float64(0.0), np.float64(0.0))
+edited: executed vs intended angle >10deg frac 0.0  max ratio dev 3.1193812365104545e-07
+['W0', 'W3', 'b3']
+
+```

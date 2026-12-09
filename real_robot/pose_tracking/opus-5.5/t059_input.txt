@@ -1,0 +1,11 @@
+OUTPUT of code run 58 of at most 150:
+```
+1Hz code-robot |G| 0.881 ph -76 | code-train |G| 0.834 ph -56 | ARX robot wr1 0.580 el0 0.985
+3Hz code-robot |G| 0.446 ph +143 | code-train |G| 0.414 ph -131 | ARX robot wr1 0.207 el0 0.541
+4Hz code-robot |G| 0.252 ph +74 | code-train |G| 0.302 ph -158 | ARX robot wr1 0.113 el0 0.216
+5Hz code-robot |G| 0.113 ph +6 | code-train |G| 0.228 ph +179 | ARX robot wr1 0.061 el0 0.104
+6Hz code-robot |G| 0.034 ph -63 | code-train |G| 0.178 ph +157 | ARX robot wr1 0.040 el0 0.110
+orig: code-based robot loop max|lam|@phase0 [low|mid|high] osc 0.52|0.00|1.62 calm 0.37|0.00|1.71 | code-based train loop 0.37|0.00|2.82
+C: code-based robot loop max|lam|@phase0 [low|mid|high] osc 0.42|0.00|0.88 calm 0.31|0.00|0.86 | code-based train loop 0.31|0.00|1.40
+
+```

@@ -1,0 +1,12 @@
+OUTPUT of code run 54 of at most 150:
+```
+K3 reach 0.9-0.93 n=24 succ 16 med|e| 0.047 radial med 0.027 mean e [ 0.015  0.003 -0.022] med e [ 0.018  0.005 -0.024]
+K3 reach 0.93-0.96 n=42 succ 22 med|e| 0.050 radial med 0.034 mean e [ 0.013  0.009 -0.022] med e [ 0.013  0.009 -0.022]
+K3 reach 0.96-0.99 n=34 succ  8 med|e| 0.059 radial med 0.043 mean e [ 0.018  0.015 -0.023] med e [ 0.017  0.024 -0.024]
+K3 four-goal error vectors [[0.047, 0.007, -0.027], [0.005, 0.011, -0.005], [0.01, 0.005, -0.021], [0.005, -0.002, -0.02]]
+K5 reach 0.9-0.93 n=24 succ 21 med|e| 0.044 radial med 0.026 mean e [ 0.015  0.002 -0.019] med e [ 0.016  0.004 -0.021]
+K5 reach 0.93-0.96 n=42 succ 26 med|e| 0.047 radial med 0.034 mean e [ 0.018 -0.074 -0.038] med e [ 0.016  0.008 -0.021]
+K5 reach 0.96-0.99 n=34 succ  8 med|e| 0.056 radial med 0.043 mean e [ 0.024 -0.093 -0.042] med e [ 0.019  0.023 -0.022]
+K5 four-goal error vectors [[0.045, 0.008, -0.025], [0.002, 0.009, -0.002], [0.009, 0.005, -0.018], [0.003, -0.001, -0.016]]
+
+```

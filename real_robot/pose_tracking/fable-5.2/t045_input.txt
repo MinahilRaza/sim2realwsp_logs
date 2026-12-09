@@ -1,0 +1,20 @@
+OUTPUT of code run 44 of at most 150:
+```
+Reduction of arm action swings on the recorded target oscillation (goals 1-3, 15 rollouts), action history from own outputs
+  average x0.5 + route (F2)      median reduction a0..a5 [1.7 2.4 2.7 2.8 4.1 4.3]  min [1.3 1.4 1.4 1.8 2.4 2.9]
+  average x0.35 + route          median reduction a0..a5 [1.7 2.3 2.7 2.8 4.2 4.3]  min [1.3 1.5 1.3 1.8 2.4 2.8]
+  average x0.25 + route (F3)     median reduction a0..a5 [1.7 2.4 2.7 2.8 4.2 4.3]  min [1.3 1.5 1.2 1.8 2.4 2.8]
+  average x0.1 + route           median reduction a0..a5 [1.7 2.3 2.7 2.8 4.2 4.2]  min [1.3 1.6 1.2 1.7 2.4 2.8]
+  scale 0.1 + route (F1)         median reduction a0..a5 [1.7 2.2 2.6 2.7 3.7 3.6]  min [1.3 1.6 1.2 1.8 2.3 2.7]
+  scale 0 + route (F0)           median reduction a0..a5 [1.7 2.2 2.7 2.8 4.1 4.1]  min [1.3 1.6 1.1 1.7 2.4 2.8]
+  average x1 + route (F4)        median reduction a0..a5 [1.7 2.  2.5 2.6 3.6 3.8]  min [1.3 1.2 1.4 1.6 2.4 2.7]
+time 1 s
+
+With the velocity pathway at 0 (F0): action std on the recorded oscillation when only one input group varies (mean of 5 rollouts)
+  only q       [0.002 0.003 0.005 0.006 0.006 0.004]
+  only err5    [0.002 0.002 0.002 0.004 0.005 0.004]
+  only target  [0. 0. 0. 0. 0. 0.]
+  only acth    [0.003 0.01  0.011 0.013 0.013 0.04 ]
+  only base    [0.001 0.001 0.001 0.001 0.002 0.003]
+
+```

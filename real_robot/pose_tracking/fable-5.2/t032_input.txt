@@ -1,0 +1,41 @@
+OUTPUT of code run 31 of at most 150:
+```
+Linearisation of the ORIGINAL policy at static hold points (finite differences)
+
+goal [1.   0.2  0.55] (train k=1), hold error 0.038
+  position loop: eig of d(target)/d(q) = [-0.16+0.j    0.42+0.47j  0.42-0.47j  0.45+0.19j  0.45-0.19j  0.28+0.j  ]  diag = [ 0.33  0.72 -0.1   0.45  0.15  0.3 ]
+  velocity gain d(target)/d(qd) [s], diag = [-0.023  0.172 -0.114  0.052  0.013 -0.07 ]  largest |entry| per row = [0.023 0.172 0.294 0.092 0.088 0.366]
+  action-history self gain (sum over 10 lags), diag a0..a5 = [-0.    0.18  0.33  0.03  0.17  0.06]  eig(A) max |.| = 0.72
+  direct (no action-history recursion): qd-only diag [ 0.075  0.116  0.063  0.085  0.052 -0.118]  tipv-part diag [-0.096 -0.071 -0.1   -0.033 -0.046  0.026]
+
+goal [ 0.8  -0.2   0.75] (train k=2), hold error 0.044
+  position loop: eig of d(target)/d(q) = [-0.24+0.j    0.55+0.1j   0.55-0.1j   0.18+0.15j  0.18-0.15j  0.26+0.j  ]  diag = [0.46 0.43 0.12 0.32 0.03 0.13]
+  velocity gain d(target)/d(qd) [s], diag = [-0.008  0.114 -0.057  0.046 -0.019 -0.056]  largest |entry| per row = [0.008 0.114 0.148 0.052 0.107 0.28 ]
+  action-history self gain (sum over 10 lags), diag a0..a5 = [-0.01  0.18  0.32  0.03  0.17  0.06]  eig(A) max |.| = 0.83
+  direct (no action-history recursion): qd-only diag [ 0.076  0.126  0.063  0.087  0.051 -0.115]  tipv-part diag [-0.09  -0.076 -0.072 -0.05  -0.065  0.021]
+
+goal [ 0.6  -0.5   0.55] (train k=3), hold error 0.048
+  position loop: eig of d(target)/d(q) = [ 0.62+0.j    0.24+0.28j  0.24-0.28j  0.37+0.j   -0.01+0.j    0.1 +0.j  ]  diag = [ 0.4   0.49 -0.02  0.43  0.11  0.15]
+  velocity gain d(target)/d(qd) [s], diag = [-0.024  0.123 -0.033  0.057  0.005 -0.068]  largest |entry| per row = [0.024 0.123 0.173 0.057 0.069 0.243]
+  action-history self gain (sum over 10 lags), diag a0..a5 = [-0.02  0.17  0.32  0.04  0.18  0.06]  eig(A) max |.| = 0.84
+  direct (no action-history recursion): qd-only diag [ 0.049  0.111  0.071  0.098  0.062 -0.111]  tipv-part diag [-0.09  -0.068 -0.077 -0.041 -0.054  0.017]
+
+goal [1.25 0.   0.85] (train k=0), hold error 0.073
+  position loop: eig of d(target)/d(q) = [0.63+0.28j 0.63-0.28j 0.38+0.11j 0.38-0.11j 0.13+0.04j 0.13-0.04j]  diag = [ 0.23  0.91 -0.1   0.49  0.44  0.32]
+  velocity gain d(target)/d(qd) [s], diag = [-0.059  0.154 -0.091  0.008  0.035 -0.105]  largest |entry| per row = [0.059 0.154 0.279 0.169 0.074 0.41 ]
+  action-history self gain (sum over 10 lags), diag a0..a5 = [-0.02  0.11  0.29  0.02  0.17  0.07]  eig(A) max |.| = 0.82
+  direct (no action-history recursion): qd-only diag [ 0.044  0.123  0.064  0.048  0.049 -0.125]  tipv-part diag [-0.098 -0.071 -0.112 -0.03  -0.019  0.021]
+
+goal [ 0.39 -0.21  1.38] (train k=4), hold error 0.040
+  position loop: eig of d(target)/d(q) = [-0.3 +0.07j -0.3 -0.07j  0.14+0.j    0.73+0.j    0.41+0.j    0.6 +0.j  ]  diag = [ 0.43  0.3   0.39  0.31 -0.16 -0.01]
+  velocity gain d(target)/d(qd) [s], diag = [ 0.021  0.128 -0.086  0.04  -0.022 -0.074]  largest |entry| per row = [0.033 0.128 0.182 0.042 0.071 0.452]
+  action-history self gain (sum over 10 lags), diag a0..a5 = [0.   0.14 0.3  0.07 0.19 0.05]  eig(A) max |.| = 0.75
+  direct (no action-history recursion): qd-only diag [ 0.076  0.122  0.079  0.086  0.062 -0.093]  tipv-part diag [-0.052 -0.09  -0.084 -0.057 -0.075 -0.003]
+
+goal [ 1.   -0.33  0.41] (train k=8), hold error 0.033
+  position loop: eig of d(target)/d(q) = [0.65+0.39j 0.65-0.39j 0.36+0.13j 0.36-0.13j 0.09+0.06j 0.09-0.06j]  diag = [0.29 0.77 0.05 0.49 0.35 0.27]
+  velocity gain d(target)/d(qd) [s], diag = [-0.07   0.2   -0.066  0.065  0.045 -0.084]  largest |entry| per row = [0.07  0.2   0.295 0.121 0.057 0.333]
+  action-history self gain (sum over 10 lags), diag a0..a5 = [-0.02  0.16  0.31  0.03  0.19  0.07]  eig(A) max |.| = 0.81
+  direct (no action-history recursion): qd-only diag [ 0.05   0.117  0.08   0.091  0.061 -0.12 ]  tipv-part diag [-0.124 -0.056 -0.095 -0.032 -0.028  0.021]
+
+```

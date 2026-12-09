@@ -1,0 +1,9 @@
+OUTPUT of code run 27 of at most 150:
+```
+train r0: real succ False | sim-surrogate succ=0 dmin=0.052 last d=0.079/0.096 spd=0.32/0.58 held=0 | real final d 0.075
+train r4: real succ True | sim-surrogate succ=0 dmin=0.014 last d=0.059/0.067 spd=0.16/0.26 held=0 | real final d 0.041
+train r8: real succ True | sim-surrogate succ=1 dmin=0.005 last d=0.029/0.029 spd=0.00/0.00 held=1 | real final d 0.035
+train r12: real succ True | sim-surrogate succ=1 dmin=0.008 last d=0.015/0.015 spd=0.00/0.00 held=1 | real final d 0.012
+sim-surrogate agrees with recorded training success in 8/25
+
+```

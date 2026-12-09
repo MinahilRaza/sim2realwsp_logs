@@ -1,0 +1,10 @@
+OUTPUT of code run 23 of at most 150:
+```
+target steps with all |cmd|>0.03: 0.722  frac spread>1.5: 0.779  median spread 2.0
+   orbit radius executed/intended: percentiles 10/25/50/75/90 [0.5  0.58 1.   1.   2.  ]  frac !=1 (>10%): 0.524
+   vx/vy ratio executed/intended pct 10/50/90 [1.   1.67 2.  ]
+train steps with all |cmd|>0.03: 0.842  frac spread>1.5: 0.762  median spread 2.0
+   orbit radius executed/intended: percentiles 10/25/50/75/90 [0.62 1.   1.   1.   1.65]  frac !=1 (>10%): 0.376
+   vx/vy ratio executed/intended pct 10/50/90 [0.89 1.67 2.  ]
+
+```

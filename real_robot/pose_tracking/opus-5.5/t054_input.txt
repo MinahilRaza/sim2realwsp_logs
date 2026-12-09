@@ -1,0 +1,7 @@
+OUTPUT of code run 53 of at most 150:
+```
+own-joint velocity extrapolation horizon dtheta_j/dqd_j (s), orig: [ 0.072  0.117  0.072  0.082  0.059 -0.099]
+tip-velocity extrapolation horizon (s) along x,y,z, orig: [-0.069 -0.083 -0.134]
+consistent joint-motion extrapolation horizon (s) per joint (commanded tip shift / tip velocity): [ 0.002 -0.006  0.031  0.007 -0.003 -0.22 ]
+
+```

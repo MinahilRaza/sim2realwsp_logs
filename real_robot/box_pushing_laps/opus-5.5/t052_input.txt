@@ -1,0 +1,8 @@
+OUTPUT of code run 51 of at most 150:
+```
+vx top h2 units [ 36  30  24  47 106 123] share of |contrib| [0.023 0.022 0.022 0.021 0.02  0.02 ]  these units arm share [0.48 0.53 0.55 0.52 0.61 0.48]
+vy top h2 units [61  7 36 47 44 25] share of |contrib| [0.051 0.035 0.034 0.032 0.03  0.026]  these units arm share [0.61 0.6  0.48 0.52 0.57 0.4 ]
+wz top h2 units [ 25 121  41  85  61  18] share of |contrib| [0.029 0.026 0.025 0.024 0.023 0.023]  these units arm share [0.4  0.51 0.48 0.37 0.61 0.63]
+fraction of h2 contribution to vel rows from units that also contribute >50% to arm rows: 0.734
+
+```

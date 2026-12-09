@@ -1,0 +1,9 @@
+OUTPUT of code run 49 of at most 150:
+```
+edited tensors: ['W0']
+train: mean |a_new - a_orig| far(d>0.3) 0.063, mid 0.022, near(d<0.1) 0.007; action std after step 150: orig [0.004 0.006 0.009 0.008 0.008 0.021] new [0.003 0.004 0.006 0.005 0.005 0.01 ]
+target: mean |a_new - a_orig| far(d>0.3) 0.059, mid 0.030, near(d<0.1) 0.032; action std after step 150: orig [0.013 0.02  0.037 0.038 0.047 0.106] new [0.004 0.016 0.009 0.017 0.013 0.037]
+target r1 steps 150+: per-joint action std orig [0.016 0.02  0.047 0.049 0.047 0.136]  new [0.004 0.02  0.01  0.022 0.014 0.042]  mean action orig [-0.1   0.45 -0.19  0.56  0.71  0.78]  new [-0.1   0.46 -0.19  0.56  0.72  0.77]
+204
+
+```

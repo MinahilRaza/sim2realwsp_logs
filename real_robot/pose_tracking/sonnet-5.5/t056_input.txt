@@ -1,0 +1,11 @@
+OUTPUT of code run 53 of at most 150:
+```
+orig                         | tg: new-chain  12/150 safe  12 medd 0.066 4g [0, 0, 0, 0] d [0.131 0.079 0.043 0.058] | trn: new-chain 122/150 safe 122 medd 0.036 4g [0, 8, 8, 2] d [0.07  0.035 0.044 0.049]
+K0 D                         | tg: new-chain 134/150 safe 134 medd 0.034 4g [0, 8, 8, 8] d [0.069 0.034 0.043 0.048] | trn: new-chain 126/150 safe 126 medd 0.036 4g [0, 8, 8, 6] d [0.071 0.035 0.044 0.049]
+K1 D+err1.3                  | tg: new-chain 145/150 safe 145 medd 0.028 4g [0, 8, 8, 8] d [0.063 0.029 0.037 0.041] | trn: new-chain 140/150 safe 140 medd 0.030 4g [0, 8, 8, 8] d [0.065 0.03  0.037 0.042]
+K2 +bodycomp0.07             | tg: new-chain 149/150 safe 149 medd 0.019 4g [0, 8, 8, 8] d [0.061 0.015 0.019 0.017] | trn: new-chain 146/150 safe 146 medd 0.019 4g [0, 8, 8, 8] d [0.062 0.014 0.019 0.019]
+K3 +vgoal-0.015              | tg: new-chain 150/150 safe 150 medd 0.018 4g [0, 8, 8, 8] d [0.053 0.013 0.022 0.02 ] | trn: new-chain 150/150 safe 150 medd 0.019 4g [0, 8, 8, 8] d [0.055 0.013 0.023 0.027]
+K4 D+err1.5+bodycomp0.07     | tg: new-chain 149/150 safe 149 medd 0.018 4g [0, 8, 8, 8] d [0.057 0.014 0.017 0.013] | trn: new-chain 148/150 safe 148 medd 0.018 4g [0, 8, 8, 8] d [0.058 0.013 0.017 0.015]
+K5 D+err1.5+vgoal-0.015      | tg: new-chain 150/150 safe 150 medd 0.017 4g [0, 8, 8, 8] d [0.05  0.012 0.019 0.016] | trn: new-chain 150/150 safe 150 medd 0.017 4g [0, 8, 8, 8] d [0.052 0.011 0.019 0.019]
+
+```

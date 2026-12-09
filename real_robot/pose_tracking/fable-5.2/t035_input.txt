@@ -1,0 +1,9 @@
+OUTPUT of code run 34 of at most 150:
+```
+training joint tracking lag tau (s) per joint: [0.025 0.025 0.026 0.029 0.03  0.029]
+training model, ORIGINAL policy: success 38/100 (recorded 94/100); agreement on per-rollout outcome 0.44; time 4 s
+final distance model vs recorded: corr 0.202, mean abs diff 0.0150 m; model p50 0.036 recorded p50 0.034
+model fails: [ 0  1  2  3  4  5  6  7  8 11 14 15 16 17 18 19 20 24 25 27 28 29 30 33 36 37 38 39 40 41 42 43 46 47 48 50 51 52 53 56 58 59 60 61 64 66 67 72 73 75 78 80 82 83 85 86 88 90 91 93 97 98]  recorded fails: [ 0 37 38 53 66 93]  model latch fraction 0.17 recorded 0.19
+first step with dist<0.05: model median 89.5  tail speed mean model 0.141  wr1 action std tail model 0.043
+
+```

@@ -1,0 +1,12 @@
+OUTPUT of code run 20 of at most 150:
+```
+el0: REF-driven best R2=0.9841 tau=0.03 d=1 | SENT-driven best R2=0.9936 tau=0.07 d=3
+el1: REF-driven best R2=0.9092 tau=0.03 d=0 | SENT-driven best R2=0.9799 tau=0.07 d=3
+wr0: REF-driven best R2=0.9025 tau=0.03 d=0 | SENT-driven best R2=0.9822 tau=0.1 d=2
+wr1: REF-driven best R2=0.9691 tau=0.03 d=0 | SENT-driven best R2=0.9933 tau=0.1 d=2
+TRAIN el0: REF-driven best R2=0.9989 tau=0.02 d=0
+TRAIN el1: REF-driven best R2=0.9998 tau=0.02 d=0
+TRAIN wr0: REF-driven best R2=0.9995 tau=0.02 d=0
+TRAIN wr1: REF-driven best R2=0.9998 tau=0.02 d=0
+
+```

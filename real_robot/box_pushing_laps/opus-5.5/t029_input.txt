@@ -1,0 +1,39 @@
+OUTPUT of code run 28 of at most 150:
+```
+       env   k  ye_sign_changes  laps_ccw  laps_cw  frac_cw succ
+0   target   0                3      1.06     0.87     0.45  NaN
+1   target   1                4      0.89     0.83     0.48  NaN
+2   target   2                1      0.87     0.88     0.50  NaN
+3   target   3                3      1.19     1.22     0.51  NaN
+4   target   4                0      0.45     0.13     0.22  NaN
+5   target   5                5      3.58     3.85     0.52  NaN
+6   target   6                3      1.35     1.26     0.48  NaN
+7   target   7                0      0.35     0.13     0.27  NaN
+8   target   8               11      4.82     6.04     0.56  NaN
+9   target   9                3      1.55     1.06     0.41  NaN
+10  target  10                4      0.63     0.93     0.60  NaN
+11  target  11                5      2.62     1.54     0.37  NaN
+12  target  12                7      1.67     3.84     0.70  NaN
+13  target  13                5      0.90     1.41     0.61  NaN
+14  target  14                0      0.36     0.13     0.27  NaN
+15  target  15                2      0.59     0.74     0.56  NaN
+      env   k  ye_sign_changes  laps_ccw  laps_cw  frac_cw   succ
+16  train   0                0      2.54     0.00     0.00  False
+17  train   1                1      0.90     1.36     0.60  False
+18  train   2                0      0.41     0.21     0.35   True
+19  train   3                1      1.14     0.28     0.20   True
+20  train   4                0      2.38     0.00     0.00   True
+21  train   5                0      0.41     0.44     0.52   True
+22  train   6                0      2.63     0.08     0.03  False
+23  train   7                1      0.26     0.14     0.34   True
+24  train   8                1      0.00     0.42     1.00   True
+25  train   9                0      1.88     0.06     0.03   True
+26  train  10                0      2.37     0.06     0.03  False
+27  train  11                0      1.97     0.07     0.04   True
+28  train  12                0      1.86     0.56     0.23  False
+29  train  13                0      1.81     0.03     0.02   True
+30  train  14                0      0.92     0.06     0.06   True
+31  train  15                0      0.04     0.11     0.75   True
+train success median {'k': 51.5, 'ye_sign_changes': 0.0, 'laps_ccw': 0.51, 'laps_cw': 0.15, 'frac_cw': 0.19}
+
+```

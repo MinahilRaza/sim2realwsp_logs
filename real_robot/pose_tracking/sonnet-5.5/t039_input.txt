@@ -1,0 +1,10 @@
+OUTPUT of code run 36 of at most 150:
+```
+tg f 4.2 |H| action target -> joint [0.109 0.054 0.184 0.179 0.179 0.181] 
+        phase deg [ 98.  92.  59.  65.  59. 149.]
+tr f 4.2 |H| action target -> joint [0.084 0.113 0.182 0.205 0.213 0.103] 
+        phase deg [103. -92. 112. 121. 135.  73.]
+tr f 5.0 |H| action target -> joint [0.12  0.073 0.196 0.153 0.148 0.072] 
+        phase deg [ 89.  -8.  93. 105. 112.  54.]
+
+```

@@ -1,0 +1,10 @@
+OUTPUT of code run 45 of at most 150:
+```
+lam 0.9 target sign flips vy 0.001 wz 0.002 | over-rot steps (vy<-2,e<-5): n=6042 release frac 0.000 ; mirror (vy>2,e>5): n=2793 release frac 0.000 | correct pushes (vy<-2,e>5): n=20174 released frac 0.000
+lam 0.9 train  sign flips vy 0.003 wz 0.000
+lam 0.8 target sign flips vy 0.008 wz 0.009 | over-rot steps (vy<-2,e<-5): n=6042 release frac 0.000 ; mirror (vy>2,e>5): n=2793 release frac 0.000 | correct pushes (vy<-2,e>5): n=20174 released frac 0.000
+lam 0.8 train  sign flips vy 0.012 wz 0.003
+lam 0.7 target sign flips vy 0.019 wz 0.016 | over-rot steps (vy<-2,e<-5): n=6042 release frac 0.000 ; mirror (vy>2,e>5): n=2793 release frac 0.000 | correct pushes (vy<-2,e>5): n=20174 released frac 0.000
+lam 0.7 train  sign flips vy 0.021 wz 0.007
+
+```

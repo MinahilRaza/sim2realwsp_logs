@@ -1,0 +1,29 @@
+OUTPUT of code run 35 of at most 150:
+```
+Internal loop of the body routing (original weights): change of body outputs per unit of their own routed value (kappa = 1)
+  goal k=0: pitch->pitch +0.08  roll->roll +0.05  pitch->roll -0.01  roll->pitch +0.01 | max arm target shift per unit command: pitch 0.023 rad, roll 0.023 rad
+  goal k=1: pitch->pitch +0.09  roll->roll +0.05  pitch->roll -0.01  roll->pitch +0.01 | max arm target shift per unit command: pitch 0.028 rad, roll 0.026 rad
+  goal k=2: pitch->pitch +0.10  roll->roll +0.05  pitch->roll -0.01  roll->pitch +0.00 | max arm target shift per unit command: pitch 0.030 rad, roll 0.029 rad
+  goal k=3: pitch->pitch +0.09  roll->roll +0.05  pitch->roll -0.02  roll->pitch +0.00 | max arm target shift per unit command: pitch 0.023 rad, roll 0.024 rad
+  goal k=4: pitch->pitch +0.11  roll->roll +0.07  pitch->roll -0.01  roll->pitch +0.00 | max arm target shift per unit command: pitch 0.033 rad, roll 0.024 rad
+  goal k=8: pitch->pitch +0.09  roll->roll +0.05  pitch->roll -0.02  roll->pitch +0.00 | max arm target shift per unit command: pitch 0.023 rad, roll 0.026 rad
+
+Pessimistic robot-side loop, 4 goals from recorded initial states (ideal shoulder / with sh1 play). Last 1 s of 8 s.
+original                 ideal | g0: d 0.181/0.276 v 3.48 --   g1: d 0.164/0.205 v 3.06 --   g2: d 0.205/0.234 v 2.93 --   g3: d 0.102/0.200 v 2.33 -- 
+original                 play  | g0: d 0.161/0.221 v 3.12 --   g1: d 0.108/0.171 v 2.62 --   g2: d 0.060/0.098 v 2.22 --   g3: d 0.051/0.060 v 0.69 -- 
+vel x0.1                 ideal | g0: d 0.069/0.069 v 0.00 --   g1: d 0.033/0.033 v 0.00 OK   g2: d 0.042/0.042 v 0.00 OK   g3: d 0.048/0.048 v 0.00 OK 
+vel x0.1                 play  | g0: d 0.079/0.079 v 0.00 --   g1: d 0.019/0.019 v 0.00 OKH  g2: d 0.033/0.033 v 0.00 OK   g3: d 0.057/0.057 v 0.00 -- 
+route 0.8 only           ideal | g0: d 0.181/0.261 v 3.27 --   g1: d 0.167/0.237 v 3.28 --   g2: d 0.222/0.253 v 2.85 --   g3: d 0.166/0.260 v 2.46 -- 
+route 0.8 only           play  | g0: d 0.126/0.173 v 3.15 --   g1: d 0.121/0.179 v 2.96 --   g2: d 0.079/0.100 v 2.29 --   g3: d 0.024/0.039 v 0.83 -- 
+vel x0.1 + route 0.65    ideal | g0: d 0.025/0.025 v 0.00 OK   g1: d 0.018/0.018 v 0.00 OKH  g2: d 0.012/0.012 v 0.00 OKH  g3: d 0.008/0.008 v 0.00 OKH
+vel x0.1 + route 0.65    play  | g0: d 0.035/0.035 v 0.00 OK   g1: d 0.016/0.016 v 0.00 OKH  g2: d 0.008/0.008 v 0.00 OKH  g3: d 0.011/0.011 v 0.00 OKH
+vel x0.1 + route 0.8     ideal | g0: d 0.024/0.024 v 0.00 OK   g1: d 0.016/0.016 v 0.00 OKH  g2: d 0.007/0.007 v 0.00 OKH  g3: d 0.014/0.014 v 0.00 OKH
+vel x0.1 + route 0.8     play  | g0: d 0.029/0.029 v 0.00 OK   g1: d 0.020/0.020 v 0.00 OKH  g2: d 0.006/0.006 v 0.00 OKH  g3: d 0.008/0.008 v 0.00 OKH
+vel x0.1 + route 1.0     ideal | g0: d 0.029/0.029 v 0.00 OK   g1: d 0.024/0.024 v 0.00 OK   g2: d 0.005/0.005 v 0.00 OKH  g3: d 0.010/0.010 v 0.00 OKH
+vel x0.1 + route 1.0     play  | g0: d 0.026/0.026 v 0.00 OK   g1: d 0.029/0.029 v 0.00 OK   g2: d 0.006/0.006 v 0.00 OKH  g3: d 0.017/0.017 v 0.00 OKH
+vel x0.25 + route 0.8    ideal | g0: d 0.051/0.084 v 2.00 --   g1: d 0.017/0.017 v 0.00 OKH  g2: d 0.008/0.008 v 0.00 OKH  g3: d 0.012/0.012 v 0.00 OKH
+vel x0.25 + route 0.8    play  | g0: d 0.028/0.028 v 0.00 OK   g1: d 0.020/0.020 v 0.00 OKH  g2: d 0.007/0.007 v 0.00 OKH  g3: d 0.008/0.008 v 0.00 OKH
+vel x0 + route 0.8       ideal | g0: d 0.024/0.024 v 0.00 OK   g1: d 0.016/0.016 v 0.00 OKH  g2: d 0.006/0.006 v 0.00 OKH  g3: d 0.015/0.015 v 0.00 OKH
+vel x0 + route 0.8       play  | g0: d 0.029/0.029 v 0.00 OK   g1: d 0.019/0.019 v 0.00 OKH  g2: d 0.006/0.006 v 0.00 OKH  g3: d 0.008/0.008 v 0.00 OKH
+
+```

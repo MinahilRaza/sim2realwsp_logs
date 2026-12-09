@@ -1,0 +1,12 @@
+OUTPUT of code run 47 of at most 150:
+```
+A TRAIN: n=2776 commanded-tip shift along goal dir mean -0.43 cm (p10 -2.21, p90 +1.15); lateral mean 1.59 cm
+A TARGET: n=1488 commanded-tip shift along goal dir mean +0.47 cm (p10 -2.54, p90 +3.88); lateral mean 2.12 cm
+   clipped arm action frac (d>0.06): TRAIN 0.064 TARGET 0.117  (orig TRAIN 0.065)
+   hold commanded tip-goal (cm): TRAIN 3.19; robot goals 1-3: 3.63 4.49 5.15
+A+err1.25 TRAIN: n=2776 commanded-tip shift along goal dir mean +0.73 cm (p10 -1.23, p90 +2.73); lateral mean 1.97 cm
+A+err1.25 TARGET: n=1488 commanded-tip shift along goal dir mean +1.08 cm (p10 -1.96, p90 +4.39); lateral mean 2.26 cm
+   clipped arm action frac (d>0.06): TRAIN 0.060 TARGET 0.114  (orig TRAIN 0.065)
+   hold commanded tip-goal (cm): TRAIN 2.96; robot goals 1-3: 3.39 4.22 4.93
+
+```

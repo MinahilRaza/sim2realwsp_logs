@@ -1,0 +1,275 @@
+OUTPUT of code run 16 of at most 150:
+```
+class _DelayLine:
+
+    def __init__(self, num_envs: int, dim: int, max_steps: int, device, init: torch.Tensor):
+        self.buf = init.expand(num_envs, max_steps + 1, dim).clone()
+        self.steps = torch.zeros(num_envs, dtype=torch.long, device=device)
+        self.max_steps = max_steps
+        self._ar = torch.arange(num_envs, device=device)
+
+    def push(self, x: torch.Tensor) -> torch.Tensor:
+        self.buf = torch.roll(self.buf, shifts=1, dims=1)
+        self.buf[:, 0] = x
+        return self.buf[self._ar, self.steps]
+
+    def reset(self, env_ids, value: torch.Tensor, steps: torch.Tensor):
+        self.buf[env_ids] = value.unsqueeze(1)
+        self.steps[env_ids] = steps.clamp(0, self.max_steps)
+
+
+class _ArmGravityFeedForward:
+
+    def __init__(self, robot, joint_ids):
+        from isaaclab.actuators import DelayedPDActuator, IdealPDActuator
+
+        self.robot, self.joint_ids = robot, list(joint_ids)
+        resolved_names = [robot.joint_names[index] for index in self.joint_ids]
+        if len(resolved_names) != 6 or set(resolved_names) != set(ARM_CONTROL_JOINTS):
+            raise ValueError("Gravity feed-forward requires exactly the six arm joints, excluding arm_f1x")
+        self.num_joints = len(robot.joint_names)
+        effort = robot.data.joint_effort_target
+        self.num_envs = effort.shape[0]
+        if effort.shape != (self.num_envs, self.num_joints):
+            raise ValueError("Unexpected articulation joint_effort_target shape")
+        if not bool(torch.isfinite(effort[:, self.joint_ids]).all()) or bool((effort[:, self.joint_ids] != 0).any()):
+            raise ValueError("Arm gravity feed-forward requires initially zero arm effort targets; refusing duplicate feed-forward")
+        if not isinstance(robot.is_fixed_base, bool):
+            raise ValueError("robot.is_fixed_base must be boolean for gravity-vector layout validation")
+        self.api_name = "get_gravity_compensation_forces"
+        self.get_forces = getattr(robot.root_physx_view, self.api_name, None)
+        if self.get_forces is None:
+            self.api_name = "get_generalized_gravity_forces"
+            self.get_forces = getattr(robot.root_physx_view, self.api_name, None)
+        if not callable(self.get_forces):
+            raise RuntimeError(f"PhysX raw Tensor API {self.api_name} is unavailable; gravity compensation cannot run")
+
+        self.offset = 6 if self.api_name == "get_gravity_compensation_forces" and not robot.is_fixed_base else 0
+        self.force_
+def _hold_params():
+    import os
+    env = os.environ
+    p = {
+        "enabled": env.get("SPOT_HOLD_GATE", "1") != "0",
+        "enter_radius": float(env.get("SPOT_HOLD_ENTER_RADIUS", "0.02")),
+        "exit_radius": float(env.get("SPOT_HOLD_EXIT_RADIUS", "0.04")),
+        "enter_vel": float(env.get("SPOT_HOLD_ENTER_VEL", "1.0")),
+        "enter_time": float(env.get("SPOT_HOLD_ENTER_TIME", "0.4")),
+        "arm_term": env.get("SPOT_HOLD_ARM_TERM", "arm_joint_pos"),
+    }
+    if not 0.0 < p["enter_radius"] < p["exit_radius"]:
+        raise ValueError("Require 0 < SPOT_HOLD_ENTER_RADIUS < SPOT_HOLD_EXIT_RADIUS")
+    if min(p["enter_vel"], p["enter_time"]) <= 0.0:
+        raise ValueError("SPOT_HOLD_ENTER_VEL and SPOT_HOLD_ENTER_TIME must be positive")
+    return p
+
+
+class ArmJointTargetAction(ActionTerm):
+    cfg: "ArmJointTargetActionCfg"
+
+    def __init__(self, cfg: "ArmJointTargetActionCfg", env):
+        super().__init__(cfg, env)
+        if cfg.trajectory_mode not in ("legacy", "accel_limited"):
+            raise ValueError("trajectory_mode must be 'legacy' or 'accel_limited'")
+        for name, value in (("velocity_target_scale", cfg.velocity_target_scale),
+                            ("max_target_acceleration", cfg.max_target_acceleration),
+                            ("target_tracking_time_constant", cfg.target_tracking_time_constant),
+                            ("step_dt", env.step_dt)):
+            if (isinstance(value, (bool, np.bool_)) or
+                    not
+def _hold_init(self, env):
+        p = _hold_params()
+        self.hold_p = p
+        self.hold_enabled = p["enabled"]
+        N, J, dev = self.num_envs, 6, self.device
+        self.hold_steps = max(1, int(round(p["enter_time"] / env.step_dt)))
+        self.hold_held = torch.zeros(N, dtype=torch.bool, device=dev)
+        self.hold_was = torch.zeros(N, dtype=torch.bool, device=dev)
+        self.hold_new = torch.zeros(N, dtype=torch.bool, device=dev)
+        self.hold_calm = torch.zeros(N, dtype=torch.bool, device=dev)
+        self.hold_count = torch.zeros(N, dtype=torch.long, device=dev)
+        self.hold_count_now = torch.zeros(N, dtype=torch.long, device=dev)
+        self.hold_counter = torch.full((N,), -1, dtype=torch.long, device=dev)
+        self.hold_sum = torch.zeros(N, J, device=dev)
+        self.hold_act = torch.zeros(N, J, device=dev)
+        self.hold_stamp = -1
+        if self.hold_enabled:
+            print("[hold-gate] ENABLED " + json.dumps(p, sort_keys=True), flush=True)
+
+    def _hold_reset(self, env_ids):
+        self.hold_held[env_ids] = False
+        self.hold_was[env_ids] = False
+        self.hold_new[env_ids] = False
+        self.hold_calm[env_ids] = False
+        self.hold_count[env_ids] = 0
+        self.hold_count_now[env_ids] = 0
+        self.hold_counter[env_ids] = -1
+        self.hold_sum[env_ids] = 0.0
+        self.hold_act[env_ids] = 0.0
+
+    def _hold_apply_arm(self, actions):
+        """Return the arm action that is actually used (frozen once the fingertip has settled)."""
+        if not self.hold_enabled:
+            return actions
+        p = self.hold_p
+        term = self._env.command_manager.get_term(self.cfg.near_target_command_name)
+        dist = torch.linalg.vector_norm(term.target_w - term.ee_pos_w(), dim=-1)
+        active = term._target_active
+        counter = term.command_counter.long()
+        ref_v = self._reference_v if hasattr(self, "_reference_v") else self.vel_target
+        vmax = ref_v.abs().amax(dim=-1).to(dist.dtype)
+        new_target = counter != self.hold_counter
+        self.hold_counter.copy_(counter)
+        held = self.hold_held & ~new_target & active
+        was = held & (dist <= p["exit_radius"])
+        calm = active & ~was & (dist < p["enter_radius"]) & (vmax < p["enter_vel"])
+        count = torch.where(calm, self.hold_count + 1, torch.zeros_like(self.hold_count))
+        a = actions.clamp(-1.0, 1.0)
+        s = torch.where(calm.unsqueeze(1), self.hold_sum + a, torch.zeros_like(a))
+        new = calm & (count >= self.hold_steps)
+        mean = s / count.clamp(min=1).unsqueeze(1).to(s.dtype)
+        out = torch.where(was.unsqueeze(1), self.hold_act, torch.where(new.unsqueeze(1), mean, actions))
+        self.hold_act = torch.where(new.unsqueeze(1), mean, self.hold_act)
+        self.hold_held = was | new
+        self.hold_count = torch.where(new, torch.zeros_like(count), count)
+        self.hold_sum = torch.where(new.unsqueeze(1), torch.zeros_like(s), s)
+        self.hold_was, self.hold_new, self.hold_calm, self.hold_count_now = was, new, calm, count
+        self.hold_stamp = int(self._env.common_step_counter)
+        return out
+
+    def _update_speed_limit(self):
+        self.effective_max_speed.copy_(self.max_speed)
+        self.speed_limit_error.zero_()
+        if not self.cfg.near_target_speed_limit:
+            return
+        term = self._env.command_manager.get_term(self.cfg.near_target_command_name)
+        distance = torch.linalg.vector_norm(term.target_w - term.ee_p
+class ContinuousArmJointTargetAction(ArmJointTargetAction):
+
+    def __init__(self, cfg, env):
+        self._global_smooth_ready = False
+        _validate_timing(env.cfg, env.step_dt)
+        if (cfg.trajectory_mode != "accel_limited" or cfg.velocity_target_scale != 0.0
+                or cfg.near_target_speed_limit is not False):
+            raise ValueError("Global smooth action requires accel_limited, zero velocity feed-forward and near cap OFF")
+        if not math.isfinite(float(cfg.action_filter)) or not 0. <= cfg.action_filter <= 1.:
+            raise ValueError("action_filter must be finite and in [0, 1]")
+        super().__init__(cfg, env)
+        self._reference_lower = self._target_lower.to(dtype=torch.float64)
+        self._reference_upper = self._target_upper.to(dtype=torch.float64)
+        self._reference_q = self.target.to(dtype=torch.float64).clone()
+        self._reference_v = torch.zeros_like(self._reference_q)
+        self._reference_goal = self._reference_q.clone()
+        self._policy_reference_start = self._reference_q.clone()
+        self._reference_max_speed = self.max_speed.to(dtype=torch.float64).unsqueeze(-1).clone()
+        self._fixed_reference_speed = (float(cfg.max_speed_range[0])
+                                      if cfg.max_speed_range[0] == cfg.max_speed_range[1] else None)
+        if self._fixed_reference_speed is not None:
+            self._reference_max_speed.fill_(self._fixed_reference_speed)
+        self._reference_acceleration = torch.as_tensor(
+            cfg.max_target_acceleration, dtype=torch.float64, device=self.device)
+        self._reference_dt = torch.as_tensor(PHYSICS_DT, dtype=torch.float64, device=self.device)
+        self.motion_jitter_ema = torch.zeros_like(self.target)
+        self.motion_jitter_fresh = torch.ones(self.num_envs, dtype=torch.bool, device=self.device)
+        self.motion_jitter_sum = torch.zeros(self.num_envs, dtype=self.target.dtype, device=self.device)
+        self.motion_jitter_count = torch.zeros(self.num_envs, dtype=torch.long, device=self.device)
+        self.motion_speed_sum = torch.zeros_like(self.motion_jitter_sum)
+        self._jitter_decay = math.exp(-PHYSICS_DT / JITTER_TAU_S)
+        self._global_smooth_ready = True
+        self.arm_control_metadata.update({
+            "global_smooth_version": GLOBAL_SMOOTH_VERSION,
+            "reference_rate_hz": 500, "policy_rate_hz": 50,
+            "reference_dtype": "float64", "physics_dt_s": PHYSICS_DT,
+            "reference_sampling": "emit current q(t)/v(t), exact integration for next physics sample",
+            "velocity_target_scale": 0.0, "near_target_speed_limit": False,
+            "distance_source": "none: no end-effector-distance speed gate",
+            "joint_goal_braking": "exact event-split constant-acceleration joint-goal planning",
+            "reference_velocity_definition": "(reference interval endpoint - interval start) / 0.02 s",
+            "reference_hard_bounds_scope": "reference only; actual join
+class ArmEncoderKinematicsObs(ManagerTermBase):
+
+    FRAME_DIM = 23
+
+    def __init__(self, cfg, env):
+        super().__init__(cfg, env)
+        self.history_length = cfg.params.get("history_length", 1)
+        if (isinstance(self.history_length, bool)
+                or not isinstance(self.history_length, int) or self.history_length < 1):
+            raise ValueError("history_length must be a positive integer")
+        self.fk = arm_fingertip_kinematics
+        self.robot = env.scene["robot"]
+        self.joint_ids, joint_names = self.robot.find_joints("arm_.*")
+        if len(joint_names) != 7 or set(joint_names) != set(ARM_FK_JOINT_NAMES):
+            raise ValueError("URDF FK requires exactly the six arm joints and arm_f1x")
+        self.fk_order = [joint_names.index(name) for name in ARM_FK_JOINT_NAMES]
+        self.body_id = self.robot.find_bodies("body")[0][0]
+        self._validated = False
+        self._history = self.robot.data.joint_pos.new_zeros(
+            env.num_envs, self.history_length, self.FRAME_DIM,
+        )
+        self._last_step = torch.full((env.num_envs,), -1, dtype=torch.long, device=env.device)
+        self._last_counter = torch.full_like(self._last_step, -1)
+        self._fresh = torch.ones(env.num_envs, dtype=torch.bool, device=env.device)
+        self._all_env_ids = torch.arange(env.num_envs, device=env.device)
+        self._last_global_step = None
+
+    def reset(self, env_ids=None):
+        ids = slice(None) if env_ids is None else env_ids
+        self._history[ids] = 0.0
+        self._last_step[ids] = -1
+        self._last_counter[ids] = -1
+        self._fresh[ids] = True
+
+    def __call__(
+        self, env, command_name: str = "ee_target", joint_pos_noise: float = 0.005,
+        joint_vel_noise: float = 0.05, target_noise: float = 0.0,
+        error_scale: float = 5.0, fk_tolerance: float = 0.005,
+        history_length: int = 1,
+    ) -> torch.Tensor:
+        if history_length != self.history_length:
+            raise ValueError("history_length must match its configured value")
+        if (not all(np.isfinite(value) for value in (
+                joint_pos_noise, joint_vel_noise, target_noise, error_scale, fk_tolerance))
+                or min(joint_pos_noise, joint_vel_noise, target_noise) < 0.0 or fk_tolerance <= 0.0):
+            raise ValueError("Noise bounds must be finite/nonnegative and FK tolerance finite/positive")
+        term = env.command_manager.get_term(command_name)
+        if term.cfg.ee_body_name != "arm_link_fngr":
+            raise ValueError("This URDF FK supports arm_link_fngr only")
+        data = self.robot.data
+        step = int(env.common_step_counter)
+
+        if not self._validated and step > 0:
+            clean_q = data.joint_pos[:, self.joint_ids]
+            clean_tip, _ = self.fk(clean_q[:, self.fk_order], tip_offset=term.cfg.tip_offset)
+            simulated_tip = quat_apply_inverse(data.root_quat_w, term.ee_pos_w() - data.root_pos_w)
+            mismatch = torch.linalg.vector_norm(clean_tip - simulated_tip, dim=-1).max().item()
+            if not np.isfinite(mismatch) or mismatch > fk_tolerance:
+                raise RuntimeError(
+                    f"URDF/loaded USD fingertip mismatch {mismatch:.6f} m exceeds "
+                    f"{fk_tolerance:.6f} m. Check the loaded USD, joint frames and tip_offset; "
+                    "do not train with inconsistent FK observations."
+                )
+            self._validated = True
+
+        new_target = term.command_counter != self._last_counter
+        refill = self._fresh | new_target
+        if step != self._last_global_step:
+            ids = self._all_env_ids
+        else:
+            update = refill | (self._last_step != step)
+            ids = torch.nonzero(update, as_tuple=False).flatten()
+        if ids.numel() == 0:
+            return self._history.flatten(start_dim=1)
+
+        q = data.joint_pos[ids][:, self.joint_ids]
+        qdot = data.joint_vel[ids][:, self.joint_ids]
+        root_quat_w = data.root_quat_w[ids]
+        root_pos_w = data.root_pos_w[ids]
+        target_b = quat_apply_inverse(root_quat_w, term.target_w[ids] - root_pos_w)
+        if env.cfg.observations.policy.enable_corruption:
+            q = q + torch.empty_like(q).uniform_(-joint_pos_noise, joint_pos_noise)
+            qdot = qdot + torch.empty_like(qdot).uniform_(-joint_vel_noise, joint_vel_noise)
+            target_b = target_b + torch.empty_like(target_b).uniform_(-target_noise, target_noise)
+        tip_b, jacobi
+
+```

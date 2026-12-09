@@ -1,0 +1,444 @@
+OUTPUT of code run 6 of at most 150:
+```
+# VERBATIM EXCERPTS of the training environment's MDP file (IsaacLab task Spot_Arm_Pose_Reach): action terms
+# (arm reference pipeline, body/stance action), observation terms and forward kinematics. Imports and the other
+# terms (rewards, goal sampling) are omitted. Not runnable on its own.
+
+FINGERTIP_OFFSET = (0.104684, 0.0, -0.053345)
+
+
+ARM_CONTROL_JOINTS = ("arm_sh0", "arm_sh1", "arm_el0", "arm_el1", "arm_wr0", "arm_wr1")
+
+
+ACTION_RECORD_CLIP = 3.0
+
+
+class _DelayLine:
+
+    def __init__(self, num_envs: int, dim: int, max_steps: int, device, init: torch.Tensor):
+        self.buf = init.expand(num_envs, max_steps + 1, dim).clone()
+        self.steps = torch.zeros(num_envs, dtype=torch.long, device=device)
+        self.max_steps = max_steps
+        self._ar = torch.arange(num_envs, device=device)
+
+    def push(self, x: torch.Tensor) -> torch.Tensor:
+        self.buf = torch.roll(self.buf, shifts=1, dims=1)
+        self.buf[:, 0] = x
+        return self.buf[self._ar, self.steps]
+
+    def reset(self, env_ids, value: torch.Tensor, steps: torch.Tensor):
+        self.buf[env_ids] = value.unsqueeze(1)
+        self.steps[env_ids] = steps.clamp(0, self.max_steps)
+
+
+class _ArmGravityFeedForward:
+
+    def __init__(self, robot, joint_ids):
+        from isaaclab.actuators import DelayedPDActuator, IdealPDActuator
+
+        self.robot, self.joint_ids = robot, list(joint_ids)
+        resolved_names = [robot.joint_names[index] for index in self.joint_ids]
+        if len(resolved_names) != 6 or set(resolved_names) != set(ARM_CONTROL_JOINTS):
+            raise ValueError("Gravity feed-forward requires exactly the six arm joints, excluding arm_f1x")
+        self.num_joints = len(robot.joint_names)
+        effort = robot.data.joint_effort_target
+        self.num_envs = effort.shape[0]
+        if effort.shape != (self.num_envs, self.num_joints):
+            raise ValueError("Unexpected articulation joint_effort_target shape")
+        if not bool(torch.isfinite(effort[:, self.joint_ids]).all()) or bool((effort[:, self.joint_ids] != 0).any()):
+            raise ValueError("Arm gravity feed-forward requires initially zero arm effort targets; refusing duplicate feed-forward")
+        if not isinstance(robot.is_fixed_base, bool):
+            raise ValueError("robot.is_fixed_base must be boolean for gravity-vector layout validation")
+        self.api_name = "get_gravity_compensation_forces"
+        self.get_forces = getattr(robot.root_physx_view, self.api_name, None)
+        if self.get_forces is None:
+            self.api_name = "get_generalized_gravity_forces"
+            self.get_forces = getattr(robot.root_physx_view, self.api_name, None)
+        if not callable(self.get_forces):
+            raise RuntimeError(f"PhysX raw Tensor API {self.api_name} is unavailable; gravity compensation cannot run")
+
+        self.offset = 6 if self.api_name == "get_gravity_compensation_forces" and not robot.is_fixed_base else 0
+        self.force_ids = [index + self.offset for index in self.joint_ids]
+        coverage = {index: 0 for index in self.joint_ids}
+        groups = []
+        for name, actuator in robot.actuators.items():
+            ids = actuator.joint_indices
+            if isinstance(ids, slice):
+                ids = list(range(self.num_joints))[ids]
+            elif isinstance(ids, torch.Tensor):
+                ids = ids.detach().cpu().tolist()
+            else:
+                ids = list(ids)
+            matches = [index for index in ids if index in coverage]
+            if not matches:
+                continue
+            if type(actuator) not in (IdealPDActuator, DelayedPDActuator):
+                raise TypeError(f"Arm actuator {name!r} must be exactly IdealPDActuator or DelayedPDActuator; got {type(actuator).__name__}")
+            for index in matches:
+                coverage[index] += 1
+            groups.append({"name": name, "type": type(actuator).__name__, "joint_indices": ids})
+        if any(count != 1 for count in coverage.values()):
+            raise ValueError(f"Each arm joint needs exactly one supported actuator; coverage={coverage}")
+        self.last_effort = torch.zeros_like(effort[:, self.joint_ids])
+        self.zeros = torch.zeros_like(self.last_effort)
+        self.metadata = {
+            "enabled": True, "version": ARM_GRAVITY_COMPENSATION_VERSION,
+            "api": "root_physx_view." + self.api_name, "legacy_raw_tensor_api": self.offset == 0 and self.api_name == "get_generalized_gravity_forces",
+            "force_vector_joint_offset": self.offset, "force_vector_shape": [self.num_envs, self.num_joints + self.offset],
+            "joint_names": resolved_names, "sign": 1, "actuators": groups,
+            "pipeline": "arm effort target -> original actuator effort delay -> PD addition -> original clipping",
+        }
+        print("[arm-gravity-comp] " + json.dumps(self.metadata), flush=True)
+
+    def apply(self):
+        forces = self.get_forces()
+        if not isinstance(forces, torch.Tensor):
+            raise TypeError("Expected the articulation's torch PhysX frontend; refusing implicit CPU/device conversion")
+        if forces.shape != (self.num_envs, self.num_joints + self.offset):
+            raise ValueError(f"{self.api_name} returned {tuple(forces.shape)}; expected {(self.num_envs, self.num_joints + self.offset)}")
+        if forces.device != self.last_effort.device:
+            raise ValueError("PhysX gravity forces and arm effort targets are on different devices")
+        current = self.robot.data.joint_effort_target[:, self.joint_ids]
+        expected = (current == self.last_effort).all(dim=1) | (current == 0).all(dim=1)
+        if not bool(torch.isfinite(forces).all()):
+            raise ValueError("Nonfinite PhysX gravity compensation force")
+        if not bool(expected.all()):
+            raise ValueError("Another controller changed an arm effort target; refusing duplicate/overwritten feed-forward")
+        arm_forces = forces[:, self.force_ids]
+        self.robot.set_joint_effort_target(arm_forces, joint_ids=self.joint_ids)
+        self.last_effort.copy_(arm_forces)
+
+    def reset(self, env_ids):
+        self.last_effort[env_ids] = 0.0
+        self.robot.set_joint_effort_target(self.zeros[env_ids], joint_ids=self.joint_ids, env_ids=env_ids)
+
+
+def _hold_params():
+    import os
+    env = os.environ
+    p = {
+        "enabled": env.get("SPOT_HOLD_GATE", "1") != "0",
+        "enter_radius": float(env.get("SPOT_HOLD_ENTER_RADIUS", "0.02")),
+        "exit_radius": float(env.get("SPOT_HOLD_EXIT_RADIUS", "0.04")),
+        "enter_vel": float(env.get("SPOT_HOLD_ENTER_VEL", "1.0")),
+        "enter_time": float(env.get("SPOT_HOLD_ENTER_TIME", "0.4")),
+        "arm_term": env.get("SPOT_HOLD_ARM_TERM", "arm_joint_pos"),
+    }
+    if not 0.0 < p["enter_radius"] < p["exit_radius"]:
+        raise ValueError("Require 0 < SPOT_HOLD_ENTER_RADIUS < SPOT_HOLD_EXIT_RADIUS")
+    if min(p["enter_vel"], p["enter_time"]) <= 0.0:
+        raise ValueError("SPOT_HOLD_ENTER_VEL and SPOT_HOLD_ENTER_TIME must be positive")
+    return p
+
+
+class ArmJointTargetAction(ActionTerm):
+    cfg: "ArmJointTargetActionCfg"
+
+    def __init__(self, cfg: "ArmJointTargetActionCfg", env):
+        super().__init__(cfg, env)
+        if cfg.trajectory_mode not in ("legacy", "accel_limited"):
+            raise ValueError("trajectory_mode must be 'legacy' or 'accel_limited'")
+        for name, value in (("velocity_target_scale", cfg.velocity_target_scale),
+                            ("max_target_acceleration", cfg.max_target_acceleration),
+                            ("target_tracking_time_constant", cfg.target_tracking_time_constant),
+                            ("step_dt", env.step_dt)):
+            if (isinstance(value, (bool, np.bool_)) or
+                    not isinstance(value, (int, float, np.integer, np.floating)) or not np.isfinite(value)):
+                raise ValueError(f"{name} must be a finite numeric scalar")
+        if not 0.0 <= cfg.velocity_target_scale <= 1.0:
+            raise ValueError("velocity_target_scale must be in [0, 1]")
+        if min(cfg.max_target_acceleration, cfg.target_tracking_time_constant, env.step_dt) <= 0.0:
+            raise ValueError("max_target_acceleration, target_tracking_time_constant and step_dt must be positive")
+        if not isinstance(cfg.near_target_speed_limit, bool):
+            raise ValueError("near_target_speed_limit must be boolean")
+        if cfg.near_target_speed_limit:
+            values = (cfg.near_target_speed, cfg.near_target_radius, cfg.far_target_radius,
+                      *cfg.max_speed_range)
+            if any(isinstance(v, (bool, np.bool_)) or not isinstance(v, (int, float, np.integer, np.floating))
+                   or not np.isfinite(v) for v in values):
+                raise ValueError("Speed cap values must be finite numeric scalars")
+            if not 0.0 < cfg.near_target_speed <= cfg.max_speed_range[0] <= cfg.max_speed_range[1]:
+                raise ValueError("Require 0 < near_target_speed <= max_speed_range[0] <= max_speed_range[1]")
+            if not 0.0 <= cfg.near_target_radius < cfg.far_target_radius:
+                raise ValueError("Require 0 <= near_target_radius < far_target_radius")
+            if not isinstance(cfg.near_target_command_name, str) or not cfg.near_target_command_name:
+                raise ValueError("near_target_command_name must be a nonempty command name")
+        self.robot = env.scene[cfg.asset_name]
+        self.joint_ids, _ = self.robot.find_joints(cfg.joint_names, preserve_order=True)
+        assert len(self.joint_ids) == 6, f"手臂动作应为 6 个关节，实际 {len(self.joint_ids)}"
+        J, N, dev = len(self.joint_ids), self.num_envs, self.device
+        lim = self.robot.data.soft_joint_pos_limits[0, self.joint_ids]
+        self.center = (lim[:, 0] + lim[:, 1]) / 2
+        self.half = (lim[:, 1] - lim[:, 0]) / 2
+        if not bool(torch.isfinite(self.half).all()) or bool((self.half <= 0).any()):
+            raise ValueError("Arm reference costs require finite positive soft-limit half spans")
+        self.default = self.robot.data.default_joint_pos[:, self.joint_ids].clone()
+        self.reset_pose = resolve_arm_reset_positions(
+            self.robot, self.joint_ids, getattr(cfg, "reset_joint_positions", None)
+        )
+        self._target_lower = self.robot.data.soft_joint_pos_limits[:, self.joint_ids, 0].clone()
+        self._target_upper = self.robot.data.soft_joint_pos_limits[:, self.joint_ids, 1].clone()
+        self._raw = torch.zeros(N, J, device=dev)
+        self.desired = self.reset_pose.clone()
+        self.target = self.reset_pose.clone()
+        self.reference_before_action = self.target.clone()
+        self.reference_velocity = torch.zeros(N, J, device=dev)
+        self.reference_goal_gap = torch.zeros(N, J, device=dev)
+        self.reference_terms_valid = torch.zeros(N, dtype=torch.bool, device=dev)
+        self.reference_command_counter = torch.full((N,), -1, dtype=torch.long, device=dev)
+        self.vel_target = torch.zeros(N, J, device=dev)
+        self.velocity_target_sent = torch.zeros(N, J, device=dev)
+        self.trajectory_roundoff_corrections = torch.zeros(N, dtype=torch.long, device=dev)
+        self.max_speed = torch.full((N,), cfg.max_speed_range[1], device=dev)
+        self.effective_max_speed = self.max_speed.clone()
+        self.speed_limit_active = torch.zeros(N, J, dtype=torch.bool, device=dev)
+        self.speed_limit_error = torch.zeros(N, device=dev)
+        self.near_target_braking = torch.zeros(N, J, dtype=torch.bool, device=dev)
+        dt = env.step_dt
+        self.delay = _DelayLine(N, J, int(round(cfg.delay_range[1] / dt)), dev, self.reset_pose[:, None, :])
+        self._hold_init(env)
+        if not isinstance(cfg.gravity_compensation, bool):
+            raise TypeError("ArmJointTargetActionCfg.gravity_compensation must be boolean")
+        self.gravity_compensation_enabled = cfg.gravity_compensation
+        self._gravity_ff = _ArmGravityFeedForward(self.robot, self.joint_ids) if cfg.gravity_compensation else None
+        self.gravity_compensation_metadata = self._gravity_ff.metadata if self._gravity_ff is not None else {
+            "enabled": False, "version": ARM_GRAVITY_COMPENSATION_VERSION,
+        }
+        self.arm_control_metadata = {
+            "trajectory_mode": cfg.trajectory_mode, "velocity_target_scale": float(cfg.velocity_target_scale),
+            "max_target_acceleration_rad_s2": float(cfg.max_target_acceleration),
+            "target_tracking_time_constant_s": float(cfg.target_tracking_time_constant),
+            "step_dt_s": float(dt), "version": 3,
+            "max_speed_range_rad_s": list(cfg.max_speed_range),
+            "near_target_speed_limit": cfg.near_target_speed_limit,
+            "near_target_speed_rad_s": float(cfg.near_target_speed),
+            "near_target_radius_m": float(cfg.near_target_radius),
+            "far_target_radius_m": float(cfg.far_target_radius),
+            "near_target_command_name": cfg.near_target_command_name,
+            "speed_cap_scope": "joint POSITION REFERENCE only, not actual qdot or world tip speed",
+            "distance_source": "clean simulation fingertip to unchanged world target, at action processing",
+            "near_target_cap_transition": (
+                "acceleration-bounded braking; reference speed can temporarily exceed a newly tightened cap"
+                if cfg.trajectory_mode == "accel_limited" else "instantaneous reference speed cap"
+            ),
+            "joint_goal_braking": (
+                "discrete stopping-distance speed request toward the filtered delayed joint goal"
+                if cfg.trajectory_mode == "accel_limited" else "disabled"
+            ),
+            "reference_diagnostics_version": 1,
+            "reference_gap_definition": "unclipped raw arm action minus pre-step reference normalized by soft-limit center/half-span",
+        }
+
+    @property
+    def action_dim(self) -> int:
+        return len(self.joint_ids)
+
+    @property
+    def raw_actions(self) -> torch.Tensor:
+        return self._raw
+
+    @property
+    def processed_actions(self) -> torch.Tensor:
+        return self.target
+
+    def process_actions(self, actions: torch.Tensor):
+        policy_actions = actions
+        actions = self._hold_apply_arm(actions)
+        dt = self._env.step_dt
+        self.reference_before_action.copy_(self.target)
+        self.reference_goal_gap.copy_(
+            actions - (self.reference_before_action - self.center) / self.half
+        )
+        self.reference_terms_valid.zero_()
+        manager = getattr(self._env, "command_manager", None)
+        if manager is not None:
+            source = manager.get_term(self.cfg.near_target_command_name)
+            counter = getattr(source, "command_counter", None)
+            if counter is not None:
+                self.reference_command_counter.copy_(counter)
+                self.reference_terms_valid.copy_(source._target_active)
+        self._raw[:] = policy_actions.clamp(-ACTION_RECORD_CLIP, ACTION_RECORD_CLIP)
+        raw_desired = self.center + actions.clamp(-1.0, 1.0) * self.half
+        b = self.cfg.action_filter
+        self.desired = b * self.desired + (1.0 - b) * raw_desired
+        delayed = self.delay.push(self.desired)
+        self._update_speed_limit()
+        if self.cfg.trajectory_mode == "legacy":
+            step_max = (self.effective_max_speed * dt).unsqueeze(1)
+            delta = delayed - self.target
+            self.speed_limit_active.copy_(delta.abs() > step_max)
+            step = delta.clamp(-step_max, step_max)
+            self.target = self.target + step
+            self.vel_target = step / dt
+            self.near_target_braking.zero_()
+        else:
+            self._advance_acceleration_limited(delayed, dt)
+        self.velocity_target_sent[:] = self.cfg.velocity_target_scale * self.vel_target
+        self.reference_velocity.copy_((self.target - self.reference_before_action) / dt)
+
+    def _hold_init(self, env):
+        p = _hold_params()
+        self.hold_p = p
+        self.hold_enabled = p["enabled"]
+        N, J, dev = self.num_envs, 6, self.device
+        self.hold_steps = max(1, int(round(p["enter_time"] / env.step_dt)))
+        self.hold_held = torch.zeros(N, dtype=torch.bool, device=dev)
+        self.hold_was = torch.zeros(N, dtype=torch.bool, device=dev)
+        self.hold_new = torch.zeros(N, dtype=torch.bool, device=dev)
+        self.hold_calm = torch.zeros(N, dtype=torch.bool, device=dev)
+        self.hold_count = torch.zeros(N, dtype=torch.long, device=dev)
+        self.hold_count_now = torch.zeros(N, dtype=torch.long, device=dev)
+        self.hold_counter = torch.full((N,), -1, dtype=torch.long, device=dev)
+        self.hold_sum = torch.zeros(N, J, device=dev)
+        self.hold_act = torch.zeros(N, J, device=dev)
+        self.hold_stamp = -1
+        if self.hold_enabled:
+            print("[hold-gate] ENABLED " + json.dumps(p, sort_keys=True), flush=True)
+
+    def _hold_reset(self, env_ids):
+        self.hold_held[env_ids] = False
+        self.hold_was[env_ids] = False
+        self.hold_new[env_ids] = False
+        self.hold_calm[env_ids] = False
+        self.hold_count[env_ids] = 0
+        self.hold_count_now[env_ids] = 0
+        self.hold_counter[env_ids] = -1
+        self.hold_sum[env_ids] = 0.0
+        self.hold_act[env_ids] = 0.0
+
+    def _hold_apply_arm(self, actions):
+        """Return the arm action that is actually used (frozen once the fingertip has settled)."""
+        if not self.hold_enabled:
+            return actions
+        p = self.hold_p
+        term = self._env.command_manager.get_term(self.cfg.near_target_command_name)
+        dist = torch.linalg.vector_norm(term.target_w - term.ee_pos_w(), dim=-1)
+        active = term._target_active
+        counter = term.command_counter.long()
+        ref_v = self._reference_v if hasattr(self, "_reference_v") else self.vel_target
+        vmax = ref_v.abs().amax(dim=-1).to(dist.dtype)
+        new_target = counter != self.hold_counter
+        self.hold_counter.copy_(counter)
+        held = self.hold_held & ~new_target & active
+        was = held & (dist <= p["exit_radius"])
+        calm = active & ~was & (dist < p["enter_radius"]) & (vmax < p["enter_vel"])
+        count = torch.where(calm, self.hold_count + 1, torch.zeros_like(self.hold_count))
+        a = actions.clamp(-1.0, 1.0)
+        s = torch.where(calm.unsqueeze(1), self.hold_sum + a, torch.zeros_like(a))
+        new = calm & (count >= self.hold_steps)
+        mean = s / count.clamp(min=1).unsqueeze(1).to(s.dtype)
+        out = torch.where(was.unsqueeze(1), self.hold_act, torch.where(new.unsqueeze(1), mean, actions))
+        self.hold_act = torch.where(new.unsqueeze(1), mean, self.hold_act)
+        self.hold_held = was | new
+        self.hold_count = torch.where(new, torch.zeros_like(count), count)
+        self.hold_sum = torch.where(new.unsqueeze(1), torch.zeros_like(s), s)
+        self.hold_was, self.hold_new, self.hold_calm, self.hold_count_now = was, new, calm, count
+        self.hold_stamp = int(self._env.common_step_counter)
+        return out
+
+    def _update_speed_limit(self):
+        self.effective_max_speed.copy_(self.max_speed)
+        self.speed_limit_error.zero_()
+        if not self.cfg.near_target_speed_limit:
+            return
+        term = self._env.command_manager.get_term(self.cfg.near_target_command_name)
+        distance = torch.linalg.vector_norm(term.target_w - term.ee_pos_w(), dim=-1)
+        self.speed_limit_error.copy_(distance)
+        u = ((distance - self.cfg.near_target_radius) /
+             (self.cfg.far_target_radius - self.cfg.near_target_radius)).clamp(0.0, 1.0)
+        blend = u * u * (3.0 - 2.0 * u)
+        cap = self.cfg.near_target_speed + (self.max_speed - self.cfg.near_target_speed) * blend
+        self.effective_max_speed.copy_(torch.where(term._target_active, cap, self.max_speed))
+
+    def _advance_acceleration_limited(self, delayed: torch.Tensor, dt: float):
+        acceleration = self.cfg.max_target_acceleration
+        h = acceleration * dt
+        speed = self.max_speed.unsqueeze(1)
+        previous_velocity = self.vel_target
+        error = delayed - self.target
+        tracking_velocity = error / self.cfg.target_tracking_time_constant
+
+        def safe_stop_cap(distance):
+            distance = distance.clamp(min=0.0)
+            steps = torch.floor((torch.sqrt(1.0 + 8.0 * distance / (acceleration * dt * dt)) - 1.0) * 0.5)
+            return distance / (dt * (steps + 1.0)) + h * steps * 0.5
+
+        goal_stop_speed = safe_stop_cap(error.abs())
+        requested_speed = self.effective_max_speed.unsqueeze(1)
+        uncapped_speed = torch.minimum(tracking_velocity.abs(), goal_stop_speed)
+        desired_speed = torch.minimum(uncapped_speed, requested_speed)
+        desired_velocity = torch.sign(error) * desired_speed
+
+        safe_lower = -safe_stop_cap(self.target - self._target_lower)
+        safe_upper = safe_stop_cap(self._target_upper - self.target)
+        lower = torch.maximum(torch.maximum(previous_velocity - h, -speed), safe_lower)
+        upper = torch.minimum(torch.minimum(previous_velocity + h, speed), safe_upper)
+        tolerance = 1.0e-4
+        if bool((lower > upper + tolerance).any()):
+            raise RuntimeError("Acceleration/speed/joint-bound constraints are infeasible; reset the arm reference state")
+        roundoff_conflict = lower > upper
+        midpoint = (lower + upper) * 0.5
+        midpoint = torch.maximum(torch.minimum(midpoint, safe_upper), safe_lower)
+        lower = torch.where(roundoff_conflict, midpoint, lower)
+        upper = torch.where(roundoff_conflict, midpoint, upper)
+        velocity = torch.maximum(torch.minimum(desired_velocity, upper), lower)
+        next_target = self.target + velocity * dt
+        bounded_target = torch.maximum(torch.minimum(next_target, self._target_upper), self._target_lower)
+        corrected = roundoff_conflict | (bounded_target != next_target)
+        next_target = bounded_target
+        realized_velocity = (next_target - self.target) / dt
+        if (not bool(torch.isfinite(realized_velocity).all()) or
+                bool((realized_velocity.abs() > speed + tolerance).any()) or
+                bool(((realized_velocity - previous_velocity).abs() > h + tolerance).any())):
+            raise RuntimeError("Arm reference exceeded acceleration/speed tolerance; check finite inputs and state")
+        self.target = next_target
+        self.vel_target = realized_velocity
+        if self.cfg.near_target_speed_limit:
+            self.near_target_braking.copy_(realized_velocity.abs() > requested_speed + tolerance)
+        else:
+            self.near_target_braking.zero_()
+        self.speed_limit_active.copy_(
+            (uncapped_speed > requested_speed) | self.near_target_braking
+        )
+        self.trajectory_roundoff_corrections += corrected.sum(dim=1)
+
+    def apply_actions(self):
+        self.robot.set_joint_position_target(self.target, joint_ids=self.joint_ids)
+        self.velocity_target_sent[:] = self.cfg.velocity_target_scale * self.vel_target
+        self.robot.set_joint_velocity_target(self.velocity_target_sent, joint_ids=self.joint_ids)
+        if self._gravity_ff is not None:
+            self._gravity_ff.apply()
+
+    def reset(self, env_ids=None):
+        if env_ids is None:
+            env_ids = torch.arange(self.num_envs, device=self.device)
+        n, dt = len(env_ids), self._env.step_dt
+        self._raw[env_ids] = 0.0
+        self._hold_reset(env_ids)
+        self.target[env_ids] = self.reset_pose[env_ids]
+        self.reference_before_action[env_ids] = self.reset_pose[env_ids]
+        self.reference_velocity[env_ids] = 0.0
+        self.reference_goal_gap[env_ids] = 0.0
+        self.reference_terms_valid[env_ids] = False
+        self.reference_command_counter[env_ids] = -1
+        self.desired[env_ids] = self.reset_pose[env_ids]
+        self.vel_target[env_ids] = 0.0
+        self.velocity_target_sent[env_ids] = 0.0
+        self.trajectory_roundoff_corrections[env_ids] = 0
+        self.max_speed[env_ids] = sample_uniform(*self.cfg.max_speed_range, (n,), device=self.device)
+        self.effective_max_speed[env_ids] = self.max_speed[env_ids]
+        self.speed_limit_active[env_ids] = False
+        self.speed_limit_error[env_ids] = 0.0
+        self.near_target_braking[env_ids] = False
+        delay = sample_uniform(*self.cfg.delay_range, (n,), device=self.device)
+        self.delay.reset(env_ids, self.reset_pose[env_ids], torch.round(delay / dt).long())
+        if self._gravity_ff is not None:
+            self._gravity_ff.reset(env_ids)
+
+
+class ArmJointTargetActionCfg(ActionTermCfg):
+    class_type: type = ArmJointTargetAction
+    joint_names: list[str] = ["arm_sh0", "arm_sh1", "arm_el0", "arm_el1", "arm_wr0", "arm_wr1"]
+    max_speed_range: tuple[float, float] = (1.0, 2.0)
+
+```

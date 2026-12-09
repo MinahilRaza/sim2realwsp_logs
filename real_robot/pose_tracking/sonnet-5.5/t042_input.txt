@@ -1,0 +1,13 @@
+OUTPUT of code run 39 of at most 150:
+```
+predict 0.03s                TG20  0/20 by goal [0, 0, 0, 0] late d 0.072 v 0.921 | TG-diverse   3/100 d 0.073 v 0.823 | TRAIN  95/100 v 0.029
+predict 0.06s                TG20  0/20 by goal [0, 0, 0, 0] late d 0.079 v 0.933 | TG-diverse   1/100 d 0.075 v 0.872 | TRAIN  95/100 v 0.030
+predict 0.10s                TG20  0/20 by goal [0, 0, 0, 0] late d 0.091 v 0.94 | TG-diverse   1/100 d 0.082 v 0.842 | TRAIN  92/100 v 0.034
+vel lowpass 6 frames         TG20 15/20 by goal [0, 5, 5, 5] late d 0.048 v 0.003 | TG-diverse  96/100 d 0.032 v 0.002 | TRAIN  95/100 v 0.010
+act-hist averaged            TG20  0/20 by goal [0, 0, 0, 0] late d 0.068 v 0.721 | TG-diverse   6/100 d 0.052 v 0.478 | TRAIN  95/100 v 0.028
+predict 0.06 + vel x0.5      TG20  6/20 by goal [0, 0, 5, 1] late d 0.051 v 0.203 | TG-diverse  67/100 d 0.033 v 0.067 | TRAIN  95/100 v 0.011
+only arm_qd x0               TG20  0/20 by goal [0, 0, 0, 0] late d 0.057 v 0.934 | TG-diverse  15/100 d 0.053 v 0.741 | TRAIN  92/100 v 0.046
+only tip_vel x0              TG20  2/20 by goal [0, 2, 0, 0] late d 0.047 v 0.136 | TG-diverse  52/100 d 0.032 v 0.123 | TRAIN  91/100 v 0.023
+vel x0.1                     TG20 15/20 by goal [0, 5, 5, 5] late d 0.048 v 0.002 | TG-diverse  96/100 d 0.030 v 0.001 | TRAIN  95/100 v 0.006
+
+```

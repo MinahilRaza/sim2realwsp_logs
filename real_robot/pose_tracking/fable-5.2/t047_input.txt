@@ -1,0 +1,15 @@
+OUTPUT of code run 46 of at most 150:
+```
+FAST-BAND reduction of arm action swings on the recorded target oscillation (15 rollouts, goals 1-3), own action history
+  average x1 + route (F4)        median reduction a0..a5 [1.9 2.3 3.  2.9 4.4 4.9]  min [1.3 1.3 2.4 2.1 2.7 3.3]
+  average x0.5 + route (F2)      median reduction a0..a5 [1.9 2.5 3.4 3.4 5.6 5.7]  min [1.3 1.5 2.6 2.5 2.7 3.3]
+  average x0.35 + route          median reduction a0..a5 [1.9 2.6 3.4 3.6 5.9 5.7]  min [1.3 1.5 2.5 2.6 2.6 3.3]
+  average x0.25 + route (F3)     median reduction a0..a5 [1.9 2.7 3.4 3.7 6.  5.5]  min [1.3 1.6 2.5 2.7 2.6 3.3]
+  average x0.1 + route           median reduction a0..a5 [1.8 2.7 3.4 3.8 5.9 5.4]  min [1.3 1.6 2.3 2.8 2.6 3.3]
+  scale 0.25 + route             median reduction a0..a5 [1.6 2.3 2.6 2.7 3.  2.9]  min [1.2 1.8 2.1 2.3 2.1 2.3]
+  scale 0.1 + route (F1)         median reduction a0..a5 [1.8 2.6 3.2 3.5 4.6 4.3]  min [1.3 1.7 2.2 2.7 2.5 3. ]
+  scale 0 + route (F0)           median reduction a0..a5 [1.8 2.6 3.4 3.8 5.8 5.2]  min [1.3 1.6 2.2 2.8 2.6 3.3]
+  route only                     median reduction a0..a5 [1.  1.1 1.  1.  1.  1. ]  min [1. 1. 1. 1. 1. 1.]
+training hold data (rollouts 1-11), fast-band action std: original [0.004 0.005 0.007 0.007 0.008 0.023]  F2 edited [0.002 0.002 0.003 0.003 0.003 0.008]
+
+```

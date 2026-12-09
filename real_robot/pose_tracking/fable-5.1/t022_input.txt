@@ -1,0 +1,35 @@
+OUTPUT of code run 21 of at most 150:
+```
+r1 g1
+  full: succ=0 dmin=0.065 last d=0.182/0.360 spd=2.98/5.86 held=0
+  nopred: succ=1 dmin=0.025 last d=0.034/0.039 spd=0.09/0.18 held=0
+  nodead: succ=1 dmin=0.011 last d=0.034/0.034 spd=0.00/0.01 held=0
+  refdriven: succ=1 dmin=0.030 last d=0.034/0.034 spd=0.00/0.00 held=0
+r2 g2
+  full: succ=0 dmin=0.040 last d=0.143/0.252 spd=2.18/4.59 held=0
+  nopred: succ=1 dmin=0.025 last d=0.042/0.043 spd=0.02/0.05 held=0
+  nodead: succ=1 dmin=0.028 last d=0.042/0.042 spd=0.00/0.00 held=0
+  refdriven: succ=1 dmin=0.019 last d=0.042/0.042 spd=0.00/0.00 held=0
+r3 g3
+  full: succ=0 dmin=0.022 last d=0.487/0.554 spd=2.85/5.07 held=0
+  nopred: succ=1 dmin=0.034 last d=0.048/0.048 spd=0.00/0.00 held=0
+  nodead: succ=1 dmin=0.019 last d=0.048/0.048 spd=0.00/0.00 held=0
+  refdriven: succ=1 dmin=0.041 last d=0.048/0.048 spd=0.00/0.00 held=0
+r5 g1
+  full: succ=0 dmin=0.065 last d=0.173/0.325 spd=2.48/5.40 held=0
+  nopred: succ=1 dmin=0.025 last d=0.035/0.039 spd=0.09/0.19 held=0
+  nodead: succ=1 dmin=0.013 last d=0.034/0.034 spd=0.00/0.01 held=0
+  refdriven: succ=1 dmin=0.030 last d=0.034/0.034 spd=0.00/0.00 held=0
+r6 g2
+  full: succ=0 dmin=0.052 last d=0.175/0.306 spd=2.18/4.80 held=0
+  nopred: succ=1 dmin=0.024 last d=0.042/0.043 spd=0.02/0.03 held=0
+  nodead: succ=1 dmin=0.027 last d=0.042/0.042 spd=0.00/0.00 held=0
+  refdriven: succ=1 dmin=0.019 last d=0.042/0.042 spd=0.00/0.00 held=0
+r7 g3
+  full: succ=0 dmin=0.018 last d=0.533/0.594 spd=2.92/5.22 held=0
+  nopred: succ=1 dmin=0.038 last d=0.048/0.048 spd=0.00/0.00 held=0
+  nodead: succ=1 dmin=0.017 last d=0.048/0.048 spd=0.00/0.00 held=0
+  refdriven: succ=1 dmin=0.043 last d=0.048/0.048 spd=0.00/0.00 held=0
+full model wr1 osc peak freq: 0.2 q std 0.24 act a5 std 0.703
+
+```

@@ -1,0 +1,388 @@
+OUTPUT of code run 4 of at most 150:
+```
+_pos_6, duration=0.15):
+        self.sent_arm = {"t": time.time(), "pos": np.array(arm_pos_6, dtype=np.float64), "duration": duration}
+        cmd = build_arm_joint_command(arm_pos_6, duration=duration)
+        self._send_command("arm_joint", cmd,
+                           end_time_secs=time.time() + duration + 1.0)
+
+    def _send_body_pose(self, pitch, roll, height_offset, duration=0.2):
+        self.sent_body = {"t": time.time(), "pose": np.array([pitch, roll, height_offset], dtype=np.float64), "duration": duration}
+        cmd = build_body_pose_command(pitch, roll, height_offset)
+        self._send_command("body_pose", cmd, end_time_secs=time.time() + duration)
+
+    def _smooth_arm_move(self, target_6, duration=5.0, rate_hz=30.0):
+        start = self.arm_joints_position.copy()
+        target = np.asarray(target_6, dtype=np.float32)
+        self.manual_arm_motion_active = True
+        try:
+            t0 = time.time()
+            dt = 1.0 / rate_hz
+            while True:
+                u = (time.time() - t0) / duration
+                if u >= 1.0:
+                    break
+                s = u * u * (3.0 - 2.0 * u)
+                pose = (1.0 - s) * start + s * target
+                self._send_arm_trajectory(pose, duration=dt * 1.5)
+                time.sleep(dt)
+            self._send_arm_trajectory(target, duration=0.3)
+        finally:
+            self.manual_arm_motion_active = False
+
+    def go_up(self):
+        print("[goUp] power on")
+        self.power_client.power_command(
+            PowerServiceProto.PowerCommandRequest.REQUEST_ON)
+        self._wait_for_power(on=True)
+
+        print("[goUp] stand")
+        self._send_command(
+            "stand",
+            RobotCommandBuilder.synchro_stand_command(),
+            end_time_secs=time.time() + 10.0,
+        )
+        time.sleep(3.0)
+
+        self.read_state()
+        default_h = float(self.base_height_gpe)
+        self.default_stand_h_gpe = default_h
+        self.position_z0 = float(self.position[2])
+        print(f"[goUp] default stand height (gpe) = {default_h:.4f} m")
+
+        offset = self.target_height - default_h
+        if abs(offset) > 0.005:
+            print(f"[goUp] adjust height by {offset:.4f} m (sending OFFSET)")
+            self._send_body_pose(0.0, 0.0, offset, duration=1.5)
+            time.sleep(2.0)
+
+        print("[goUp] arm to reset pose")
+        self._smooth_arm_move(ARM_RESET_POSE, duration=5.0)
+        time.sleep(0.5)
+
+        self.read_state()
+        print(f"[goUp] gripper angle arm0.f1x = {self.gripper_joint_position:+.4f} rad (训练默认 0.0)")
+        print(f"[goUp] arm joints = {np.round(self.arm_joints_position, 4).tolist()} "
+              f"(训练 reset 姿态 {ARM_RESET_POSE.tolist()})")
+
+        print("[goUp] done")
+        self.console.isDown = False
+
+    def go_down(self):
+        print("[goDown] stow arm")
+        self.console.isRLActivated = False
+        time.sleep(0.2)
+        self._send_command(
+            "stow",
+            RobotCommandBuilder.arm_stow_command(),
+            end_time_secs=time.time() + 5.0,
+        )
+        time.sleep(3.0)
+
+        print("[goDown] sit")
+        self._send_command(
+            "sit",
+            RobotCommandBuilder.synchro_sit_command(),
+            end_time_secs=time.time() + 10.0,
+        )
+        time.sleep(2.5)
+
+        print("[goDown] done")
+        self.console.isDown = True
+
+    def run(self):
+        print("[run] control loop started")
+        period = 1.0 / POLICY_FREQ
+        pub_every = max(1, int(round(POLICY_FREQ / PUBLISH_FREQ)))
+        counter = 0
+        t_next = time.time()
+        step = 0
+
+        while self.running:
+            try:
+                self.read_state()
+            except Exception as e:
+                print(f"[run] read_state failed: {e}")
+                time.sleep(period)
+                t_next = time.time()
+                continue
+
+            base_quat_wxyz = self.orientation
+            base_lin_vel_b = quat_rotate_inverse_wxyz(
+                base_quat_wxyz, self.linear_velocity)
+            base_ang_vel_b = self.angular_velocity
+
+            if np.isfinite(self.base_height_gpe):
+                base_height = float(self.base_height_gpe)
+            else:
+                base_height = TARGET_STAND_HEIGHT
+
+            arm7 = np.concatenate(
+                [self.arm_joints_position, [self.gripper_joint_position]])
+            armvel7 = np.concatenate(
+                [self.arm_joints_velocity, [self.gripper_joint_velocity]])
+
+            rl_on = bool(self.console.isRLActivated) and not self.manual_arm_motion_active
+            if rl_on and not self._rl_prev:
+                self.policy_wrapper.reset()
+                print("[run] RL activated: wrapper history/reference reset")
+                self.goal_anchor_xy = np.array(self.position[:2], dtype=np.float64)
+                qa = self.orientation
+                self.goal_anchor_yaw = float(R.from_quat([qa[1], qa[2], qa[3], qa[0]]).as_euler("zyx")[0])
+                print(f"[run] goal anchor: xy={np.round(self.goal_anchor_xy, 3).tolist()} "
+                      f"yaw={self.goal_anchor_yaw:+.3f} rad; goal(anchor frame, world-fixed)="
+                      f"{np.round(self.policy_wrapper.goal_anchor, 3).tolist()}")
+            rl_started = rl_on and not self._rl_prev
+            self._rl_prev = rl_on
+
+            policy_ran = False
+            policy_error = ""
+            arm_des = body_des = raw = err = tip_b = None
+            twist = np.zeros(3, dtype=np.float32)
+            loop_t = time.time()
+            goal_key, goal_used = self._goal_snapshot()
+
+            if rl_on:
+                try:
+                    goal_key, goal_used = self._goal_snapshot()
+                    if self.goal_anchor_xy is not None:
+                        self.policy_wrapper.current_target = goal_in_body_frame(
+                            goal_used, self.goal_anchor_xy, self.goal_anchor_yaw,
+                            self.position, base_quat_wxyz, base_height)
+                    arm_des, body_des, raw = self.policy_wrapper.compute_control(
+                        base_quat_wxyz=base_quat_wxyz,
+                        base_lin_vel_b=base_lin_vel_b,
+                        base_ang_vel_b=base_ang_vel_b,
+                        base_height=base_height,
+                        leg_joints_pos_12=self.legs_joints_position,
+                        leg_joints_vel_12=self.legs_joints_velocity,
+                        arm_joints_pos_7=arm7,
+                        arm_joints_vel_7=armvel7,
+                        twist_command=twist,
+                    )
+                    self.desired_joint_pos_arm = np.asarray(
+                        self.policy_wrapper.arm_ref_target, dtype=np.float32)
+                    self.desired_body_pose = limit_body_pose(body_des, self.body_mode, self.target_height)
+
+                    tip_b, _ = arm_fingertip_kinematics(arm7, ARM_FK_TIP_OFFSET)
+                    err = np.linalg.norm(tip_b - self.policy_wrapper.current_target)
+                    policy_ran = True
+
+                except Exception as e:
+                    policy_error = repr(e)
+                    print(f"[run] policy failed: {e}")
+
+            counter += 1
+            # 只有在 isDown == False 即上电完成时才发命令
+            if counter % pub_every == 0 and not self.console.isDown:
+                try:
+                    arm_cmd = self.desired_joint_pos_arm
+                    if rl_on:
+                        pred = self.policy_wrapper.arm_ref_predict(ARM_CMD_DURATION)
+                        if pred is not None:
+                            arm_cmd = pred
+                    self._send_arm_trajectory(arm_cmd, duration=ARM_CMD_DURATION)
+
+                    # body_des[2] 是绝对高度；转为相对偏移后再发
+                    body_h_abs = float(self.desired_body_pose[2])
+                    if self.default_stand_h_gpe is not None:
+                        body_h_off = body_h_abs - self.default_stand_h_gpe
+                    else:
+                        body_h_off = 0.0
+                    self._send_body_pose(
+                        self.desired_body_pose[0],
+                        self.desired_body_pose[1],
+                        body_h_off,
+                        duration=0.2,
+                    )
+                except Exception as e:
+                    print(f"[run] send failed: {e}")
+
+            if rl_started or (rl_on and goal_key[0] != self._segment_goal_count):
+                self._segment += 1
+                self._segment_goal_count = goal_key[0]
+
+            step += 1
+            try:
+                self._record(step, loop_t, goal_key, goal_used, rl_on, policy_ran, policy_error, twist,
+                             base_quat_wxyz, base_lin_vel_b, base_ang_vel_b, base_height, arm7, armvel7,
+                             arm_des, body_des, raw, err, tip_b)
+            except Exception as e:
+                print(f"[log] record failed: {e}")
+
+            t_next += period
+            sleep = t_next - time.time()
+            if sleep > 0:
+                time.sleep(sleep)
+            else:
+                t_next = time.time()
+
+    def _record(self, step, loop_t, goal_key, goal, rl_on, policy_ran, policy_error, twist,
+                quat, lin_b, ang_b, base_height, arm7, armvel7, arm_des, body_des, raw, err, tip_b):
+        w = self.policy_wrapper
+        now = time.time()
+        raw_flat = None if raw is None else np.ravel(raw)
+        goal_odom = None
+        if self.goal_anchor_xy is not None:
+            c, sn = math.cos(self.goal_anchor_yaw), math.sin(self.goal_anchor_yaw)
+            goal_odom = [self.goal_anchor_xy[0] + c * goal[0] - sn * goal[1],
+                         self.goal_anchor_xy[1] + sn * goal[0] + c * goal[1], goal[2]]
+
+        common = [("step", step), ("loop_t", loop_t), ("goal_index", goal_key[0]), ("run_index", self._segment),
+                  ("rl_active", int(rl_on)), ("policy_ran", int(policy_ran)),
+                  ("manual_arm_motion", int(self.manual_arm_motion_active)),
+                  ("is_down", int(bool(self.console.isDown)))]
+        common += flat_fields("goal_anchor", goal, 3)
+
+        dist_tip = delta_b = dist_body_xy = None
+        if goal_odom is not None:
+            goal_b = goal_in_body_frame(goal, self.goal_anchor_xy, self.goal_anchor_yaw,
+                                        self.position, quat, base_height)
+            tip_now, _ = arm_fingertip_kinematics(arm7, ARM_FK_TIP_OFFSET)
+            delta_b = goal_b - tip_now
+            dist_tip = float(np.linalg.norm(delta_b))
+            dist_body_xy = math.hypot(goal_odom[0] - self.position[0], goal_odom[1] - self.position[1])
+        common += [("dist_tip_goal", dist_tip)]
+        common += flat_fields("tip_to_goal_b", delta_b, 3)
+        common += [("dist_body_goal_xy", dist_body_xy)]
+
+        fields = [("t", now), ("err", err),
+                  ("arm_sh1", self.arm_joints_position[1]), ("arm_el0", self.arm_joints_position[2])]
+        for i in range(9):
+            fields += [(f"raw_{i}", "" if raw_flat is None else raw_flat[i])]
+        for i in range(6):
+            fields += [(f"ref_{i}", self.desired_joint_pos_arm[i] if policy_ran else "")]
+        for i, name in enumerate(("body_pitch_des", "body_roll_des", "body_height_des")):
+            fields += [(name, "" if body_des is None else body_des[i])]
+        fields += [("meas_height", base_height)]
+        for i, name in enumerate(("body_pitch_sent", "body_roll_sent", "body_height_sent")):
+            fields += [(name, self.desired_body_pose[i])]
+        fields += common
+        fields += [("policy_error", policy_error)]
+        fields += flat_fields("current_target_b", getattr(w, "current_target", None), 3)
+        fields += flat_fields("goal_anchor_xy_odom", self.goal_anchor_xy, 2)
+        fields += [("goal_anchor_yaw", self.goal_anchor_yaw if self.goal_anchor_xy is not None else "")]
+        fields += flat_fields("goal_odom_xy_height", goal_odom, 3)
+        fields += flat_fields("tip_b", tip_b, 3)
+        fields += flat_fields("position", self.position, 3)
+        fields += flat_fields("quat_wxyz", quat, 4)
+        fields += flat_fields("lin_vel_b", lin_b, 3)
+        fields += flat_fields("ang_vel_b", ang_b, 3)
+        fields += flat_fields("leg_q", self.legs_joints_position, 12)
+        fields += flat_fields("leg_qd", self.legs_joints_velocity, 12)
+        fields += flat_fields("arm_q", arm7, 7)
+        fields += flat_fields("arm_qd", armvel7, 7)
+        fields += flat_fields("policy_arm_des", arm_des, 6)
+        ref = getattr(w, "arm_ref", None)
+        fields += flat_fields("arm_ref_target", getattr(w, "arm_ref_target", None), 6)
+        for key in ("q", "v", "desired", "goal"):
+            fields += flat_fields(f"arm_ref_{key}", getattr(ref, key, None), 6)
+        hold = getattr(w, "hold", None)
+        fields += [("hold_held", "" if hold is None else int(hold.held))]
+        fields += flat_fields("hold_action", getattr(hold, "held_action", None), 9)
+        fields += [("sent_arm_t", self.sent_arm.get("t")), ("sent_arm_duration", self.sent_arm.get("duration"))]
+        fields += flat_fields("sent_arm", self.sent_arm.get("pos"), 6)
+        for probe in self.probes:
+            fields += probe.fields(policy_ran)
+        fields += [("wrapper_state", state_json(w)), ("console_state", state_json(self.console)),
+                   ("terminal", self.terminal.pop() if self.terminal else "")]
+
+        loco = [("t", now)] + common
+        loco += flat_fields("position", self.position, 3)
+        loco += flat_fields("quat_wxyz", quat, 4)
+        loco += flat_fields("lin_vel_odom", self.linear_velocity, 3)
+        loco += flat_fields("lin_vel_b", lin_b, 3)
+        loco += flat_fields("ang_vel_b", ang_b, 3)
+        loco += [("base_height_gpe", self.base_height_gpe), ("base_height_used", base_height),
+                 ("target_height", self.target_height), ("default_stand_h_gpe", self.default_stand_h_gpe),
+                 ("body_mode", self.body_mode)]
+        loco += flat_fields("leg_q", self.legs_joints_position, 12)
+        loco += flat_fields("leg_qd", self.legs_joints_velocity, 12)
+        loco += flat_fields("twist_command", twist, 3)
+        loco += flat_fields("policy_body_des", body_des, 3)
+        loco += flat_fields("desired_body", self.desired_body_pose, 3)
+        loco += [("sent_body_t", self.sent_body.get("t")), ("sent_body_duration", self.sent_body.get("duration"))]
+        loco += flat_fields("sent_body_pitch_roll_hoff", self.sent_body.get("pose"), 3)
+
+        self.recorder.write(self._segment, goal, fields, loco)
+
+    def shutdown(self):
+        self.running = False
+        print("[shutdown] stow arm and sit")
+
+        try:
+            self.policy_wrapper.save_obs_log()
+        except Exception:
+            pass
+
+        try:
+            self._send_command(
+                "stow",
+                RobotCommandBuilder.arm_stow_command(),
+                end_time_secs=time.time() + 5.0,
+            )
+            time.sleep(2.5)
+            self._send_command(
+                "sit",
+                RobotCommandBuilder.synchro_sit_command(),
+                end_time_secs=time.time() + 5.0,
+            )
+            time.sleep(2.0)
+        except Exception:
+            pass
+
+        if self.lease_keepalive:
+            try:
+                self.lease_keepalive.shutdown()
+            except Exception:
+                pass
+        print("[shutdown] complete")
+
+
+def main():
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+
+    parser = argparse.ArgumentParser()
+    bosdyn.client.util.add_base_arguments(parser)
+    parser.add_argument("--target-height", type=float, default=TARGET_STAND_HEIGHT)
+    parser.add_argument("--body-mode", choices=list(BODY_MODES), default="frozen",
+                        help="机身指令限制：frozen=策略只控制手臂（默认，第一次上机用）；quarter / half / full 逐步放开")
+    parser.add_argument("--ang-vel-frame", choices=["odom", "body"], default="odom",
+                        help="SDK 角速度的坐标系：odom=旋转到机体系（默认）；body=直接使用。以 check_ang_vel_frame.py 的结论为准")
+    parser.add_argument("--goal", type=float, nargs=3, default=None, metavar=("X", "Y", "Z"),
+                        help="目标点（世界系固定）：原点=激活 RL 时机身的 xy，x 轴=当时机身朝向，z=地面高度（米）。"
+                             "与 sim2sim 的 world 目标、训练里的目标定义一致。默认 0.8 0.0 0.4")
+    args = parser.parse_args()
+
+    global ANG_VEL_IN_ODOM_FRAME
+    ANG_VEL_IN_ODOM_FRAME = (args.ang_vel_frame == "odom")
+    print("=" * 60)
+    print(f"[config] body-mode      = {args.body_mode}  {BODY_MODES[args.body_mode]}")
+    print(f"[config] ang-vel-frame  = {args.ang_vel_frame}  (ANG_VEL_IN_ODOM_FRAME={ANG_VEL_IN_ODOM_FRAME})")
+    print(f"[config] target-height  = {args.target_height}")
+    print(f"[config] goal (anchor frame, world-fixed) = {args.goal if args.goal is not None else 'default 0.8 0.0 0.4'}")
+    print("=" * 60)
+
+    hostname = args.hostname or os.environ.get("SPOT_HOSTNAME", DEFAULT_HOSTNAME)
+
+    terminal = TerminalCapture()
+    ctrl = SpotSDKController(hostname, target_height=args.target_height, body_mode=args.body_mode,
+                             terminal=terminal)
+    if args.goal is not None:
+        ctrl.policy_wrapper.set_goal_point(args.goal)
+    try:
+        ctrl.run()
+    except KeyboardInterrupt:
+        print("\n[main] interrupted")
+    finally:
+        ctrl.shutdown()
+        print("[shutdown] CSV files saved")
+        ctrl.recorder.close(terminal.pop())
+        terminal.close()
+
+
+if __name__ == "__main__":
+    main()
+
+
+```

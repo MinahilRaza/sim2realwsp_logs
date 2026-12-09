@@ -1,0 +1,30 @@
+OUTPUT of code run 11 of at most 150:
+```
+target 0
+vx cv->vt (0, 0.956) vt->vs (6, 0.964) vs->sv (0, nan) sv->meas (0, nan) cv->meas (12, 0.945) gain meas/cv 0.97
+vy cv->vt (0, 0.962) vt->vs (5, 0.966) vs->sv (0, nan) sv->meas (0, nan) cv->meas (22, 0.958) gain meas/cv 1.02
+wz cv->vt (0, 0.96) vt->vs (5, 0.967) vs->sv (0, nan) sv->meas (0, nan) cv->meas (8, 0.933) gain meas/cv 0.93
+target 5
+vx cv->vt (0, 0.942) vt->vs (5, 0.949) vs->sv (3, 0.998) sv->meas (7, 0.902) cv->meas (12, 0.905) gain meas/cv 0.94
+vy cv->vt (0, 0.96) vt->vs (5, 0.969) vs->sv (3, 0.999) sv->meas (15, 0.872) cv->meas (20, 0.886) gain meas/cv 0.94
+wz cv->vt (0, 0.964) vt->vs (4, 0.971) vs->sv (3, 0.999) sv->meas (3, 0.93) cv->meas (7, 0.919) gain meas/cv 0.96
+target 8
+vx cv->vt (0, 0.925) vt->vs (5, 0.923) vs->sv (3, 0.997) sv->meas (8, 0.915) cv->meas (12, 0.915) gain meas/cv 0.93
+vy cv->vt (0, 0.95) vt->vs (5, 0.954) vs->sv (3, 0.998) sv->meas (17, 0.907) cv->meas (22, 0.912) gain meas/cv 0.97
+wz cv->vt (0, 0.949) vt->vs (4, 0.947) vs->sv (3, 0.998) sv->meas (3, 0.923) cv->meas (9, 0.911) gain meas/cv 0.91
+train 0
+vx vc->walk (2, 0.992) walk->meas (3, 0.937) vc->meas (5, 0.934)
+vy vc->walk (2, 0.984) walk->meas (4, 0.902) vc->meas (6, 0.89)
+wz vc->walk (3, 0.965) walk->meas (1, 0.578) vc->meas (5, 0.556)
+train 5
+vx vc->walk (2, 0.996) walk->meas (3, 0.981) vc->meas (5, 0.979)
+vy vc->walk (2, 0.996) walk->meas (3, 0.981) vc->meas (5, 0.975)
+wz vc->walk (3, 0.987) walk->meas (8, 0.866) vc->meas (0, 0.87)
+train 8
+vx vc->walk (2, 0.994) walk->meas (3, 0.973) vc->meas (6, 0.971)
+vy vc->walk (3, 0.986) walk->meas (3, 0.98) vc->meas (6, 0.964)
+wz vc->walk (3, 0.985) walk->meas (1, 0.83) vc->meas (1, 0.833)
+train q - target_abs mean [ 0.023 -0.073 -0.834  0.018  0.035] target [ 0.009 -0.173 -0.093  0.021  0.039]
+train arm_target_rel - tgt_abs (stow offset) [ 0.     3.13  -3.867 -0.     0.   ] [0.    0.    0.584 0.    0.   ]
+
+```

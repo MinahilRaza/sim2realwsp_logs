@@ -1,0 +1,10 @@
+OUTPUT of code run 32 of at most 150:
+```
+train r0 rec succ False | succ=0 dmin=0.052 last d=0.073/0.083 spd=0.28/0.48 held=0
+train r4 rec succ True | succ=0 dmin=0.017 last d=0.049/0.057 spd=0.15/0.24 held=0
+train r16 rec succ True | succ=0 dmin=0.019 last d=0.038/0.049 spd=0.19/0.32 held=0
+train r24 rec succ True | succ=1 dmin=0.031 last d=0.039/0.043 spd=0.08/0.13 held=0
+sim control (2nd-order joints, 2-step delay): agree 21/25, mean final speed 0.074
+with obs noise: agree 19/25, mean final speed 0.075
+
+```

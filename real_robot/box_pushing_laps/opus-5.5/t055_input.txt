@@ -1,0 +1,10 @@
+OUTPUT of code run 54 of at most 150:
+```
+6 x2; W3 rows 0-2 x0.5; b3[0:3] x0.5; nothing else. Exact verification on all target/train states.
+- Arm-control stage passes velocity with slope ~1, offset ~0.02 m/s (run 52) -> executed twist = 0.5 * intended training twist.
+- Expected: success >= current 15/16 (moderate confidence), laps lower than current median ~2 (fewer yaw overshoots/reversals);
+  not expected to reach training 0.72 because vy latency (~0.44 s) and box/floor differences remain.
+- Velocity outputs are distributed across many h2 units shared with arm (73%), so the output rows are the only clean place to rescale (run 51).
+
+
+```

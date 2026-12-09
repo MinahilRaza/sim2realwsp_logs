@@ -1,0 +1,37 @@
+OUTPUT of code run 25 of at most 150:
+```
+linear reconstruction R2 of action oscillation per joint: [0.86 0.95 0.96 0.99 0.96 1.  ]
+contribution std per group (joint el1=a3, wr0=a4, wr1=a5) and correlation with total
+h5_qd    a3 0.020 a4 0.025 a5 0.075  corr_w_total(a5) +0.10
+h5_tipv  a3 0.040 a4 0.021 a5 0.062  corr_w_total(a5) +0.46
+h3_qd    a3 0.011 a4 0.013 a5 0.049  corr_w_total(a5) +0.47
+h4_qd    a3 0.028 a4 0.014 a5 0.031  corr_w_total(a5) +0.06
+h0_qd    a3 0.003 a4 0.012 a5 0.029  corr_w_total(a5) +0.13
+h1_qd    a3 0.005 a4 0.019 a5 0.027  corr_w_total(a5) +0.63
+h2_qd    a3 0.004 a4 0.017 a5 0.025  corr_w_total(a5) +0.55
+act9     a3 0.003 a4 0.005 a5 0.020  corr_w_total(a5) +0.66
+h4_tipv  a3 0.004 a4 0.004 a5 0.012  corr_w_total(a5) +0.36
+h2_tipv  a3 0.009 a4 0.010 a5 0.010  corr_w_total(a5) +0.12
+h1_tipv  a3 0.004 a4 0.003 a5 0.010  corr_w_total(a5) +0.45
+act0     a3 0.001 a4 0.001 a5 0.008  corr_w_total(a5) +0.60
+act8     a3 0.004 a4 0.002 a5 0.007  corr_w_total(a5) -0.29
+act7     a3 0.003 a4 0.002 a5 0.007  corr_w_total(a5) +0.36
+h0_tipv  a3 0.002 a4 0.003 a5 0.005  corr_w_total(a5) -0.07
+act2     a3 0.001 a4 0.002 a5 0.004  corr_w_total(a5) +0.44
+act1     a3 0.001 a4 0.002 a5 0.004  corr_w_total(a5) +0.74
+act6     a3 0.002 a4 0.002 a5 0.004  corr_w_total(a5) +0.74
+h3_tipv  a3 0.010 a4 0.006 a5 0.003  corr_w_total(a5) -0.16
+base     a3 0.001 a4 0.001 a5 0.003  corr_w_total(a5) +0.04
+act5     a3 0.003 a4 0.003 a5 0.003  corr_w_total(a5) +0.73
+act3     a3 0.001 a4 0.002 a5 0.003  corr_w_total(a5) -0.08
+
+Aggregated by type: std of contribution to a5 and a3, and in-phase share (proj onto total)
+q     a5 std 0.004 share +0.01 | a3 std 0.006 share +0.05
+qd    a5 std 0.089 share +0.50 | a3 std 0.045 share +0.42
+err5  a5 std 0.003 share -0.00 | a3 std 0.004 share +0.00
+tipv  a5 std 0.077 share +0.28 | a3 std 0.047 share +0.41
+tgt   a5 std 0.000 share +0.00 | a3 std 0.000 share +0.00
+act   a5 std 0.033 share +0.22 | a3 std 0.010 share +0.12
+base  a5 std 0.003 share +0.00 | a3 std 0.001 share -0.01
+
+```

@@ -1,0 +1,34 @@
+OUTPUT of code run 28 of at most 150:
+```
+sh0
+  ws 0.000 | quiet(g0 late): R2 0.87 amp 1.04 | moving: R2 0.92 amp 0.96 | osc late: R2 0.89 amp 0.95
+  ws 0.002 | quiet(g0 late): R2 0.67 amp 1.12 | moving: R2 0.91 amp 0.97 | osc late: R2 0.85 amp 0.97
+  ws 0.004 | quiet(g0 late): R2 0.19 amp 1.29 | moving: R2 0.86 amp 0.98 | osc late: R2 0.73 amp 1.03
+  ws 0.008 | quiet(g0 late): R2 -0.18 amp 0.96 | moving: R2 0.77 amp 1.01 | osc late: R2 0.22 amp 1.24
+  ws 0.012 | quiet(g0 late): R2 -0.23 amp 0.55 | moving: R2 0.70 amp 1.01 | osc late: R2 -0.24 amp 1.24
+sh1
+  ws 0.000 | quiet(g0 late): R2 0.53 amp 1.15 | moving: R2 0.82 amp 1.01 | osc late: R2 0.58 amp 0.96
+  ws 0.002 | quiet(g0 late): R2 -0.52 amp 1.47 | moving: R2 0.81 amp 1.02 | osc late: R2 0.56 amp 0.98
+  ws 0.004 | quiet(g0 late): R2 -1.15 amp 1.38 | moving: R2 0.77 amp 1.03 | osc late: R2 0.45 amp 1.03
+  ws 0.008 | quiet(g0 late): R2 -0.19 amp 0.55 | moving: R2 0.67 amp 1.06 | osc late: R2 0.27 amp 1.10
+  ws 0.012 | quiet(g0 late): R2 -0.66 amp 0.90 | moving: R2 0.52 amp 1.11 | osc late: R2 0.00 amp 1.06
+el0
+  ws 0.000 | quiet(g0 late): R2 0.15 amp 1.57 | moving: R2 0.87 amp 0.95 | osc late: R2 0.83 amp 0.85
+  ws 0.002 | quiet(g0 late): R2 -0.18 amp 1.68 | moving: R2 0.87 amp 0.95 | osc late: R2 0.83 amp 0.85
+  ws 0.004 | quiet(g0 late): R2 -1.17 amp 1.94 | moving: R2 0.86 amp 0.95 | osc late: R2 0.83 amp 0.86
+  ws 0.008 | quiet(g0 late): R2 -0.93 amp 1.32 | moving: R2 0.84 amp 0.96 | osc late: R2 0.81 amp 0.86
+  ws 0.012 | quiet(g0 late): R2 -0.95 amp 1.14 | moving: R2 0.79 amp 0.98 | osc late: R2 0.77 amp 0.89
+el1
+  ws 0.000 | quiet(g0 late): R2 -6.03 amp 2.82 | moving: R2 0.88 amp 0.94 | osc late: R2 0.88 amp 0.94
+  ws 0.002 | quiet(g0 late): R2 -6.85 amp 2.97 | moving: R2 0.88 amp 0.94 | osc late: R2 0.88 amp 0.94
+  ws 0.004 | quiet(g0 late): R2 -8.75 amp 3.27 | moving: R2 0.88 amp 0.94 | osc late: R2 0.88 amp 0.94
+  ws 0.008 | quiet(g0 late): R2 -8.65 amp 3.30 | moving: R2 0.88 amp 0.94 | osc late: R2 0.88 amp 0.95
+  ws 0.012 | quiet(g0 late): R2 -1.96 amp 1.81 | moving: R2 0.87 amp 0.95 | osc late: R2 0.87 amp 0.95
+wr0
+  ws 0.000 | quiet(g0 late): R2 -1.16 amp 1.57 | moving: R2 0.88 amp 0.94 | osc late: R2 0.84 amp 0.94
+  ws 0.002 | quiet(g0 late): R2 -1.67 amp 1.72 | moving: R2 0.88 amp 0.94 | osc late: R2 0.84 amp 0.94
+  ws 0.004 | quiet(g0 late): R2 -1.79 amp 1.80 | moving: R2 0.88 amp 0.94 | osc late: R2 0.83 amp 0.94
+  ws 0.008 | quiet(g0 late): R2 -1.08 amp 1.47 | moving: R2 0.86 amp 0.94 | osc late: R2 0.81 amp 0.95
+  ws 0.012 | quiet(g0 late): R2 -1.18 amp 1.19 | moving: R2 0.85 amp 0.95 | osc late: R2 0.79 amp 0.97
+
+```

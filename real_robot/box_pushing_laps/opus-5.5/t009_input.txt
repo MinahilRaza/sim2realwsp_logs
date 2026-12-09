@@ -1,0 +1,36 @@
+OUTPUT of code run 8 of at most 150:
+```
+     k  send_rate  send_dt  vx_cv>vt  vx_vt>vs  vx_vs>sv  vx_sv>m  vx_svg  vy_cv>vt  vy_vt>vs  vy_vs>sv  vy_sv>m  vy_svg  wz_cv>vt  wz_vt>vs  wz_vs>sv  wz_sv>m  wz_svg
+0    0      0.200      NaN         0         6         3        7    1.02         0         5         3       16    1.04         0         5         3        3    1.01
+1    1      0.200    0.102         0         5         3        8    0.99         0         5         3       17    1.03         0         4         3        3    1.00
+2    2      0.200    0.102         0         4         3        7    0.95         0         5         3       20    0.95         0         5         3        3    1.01
+3    3      0.200    0.109         0         6         3       10    1.01         0         6         3       16    0.84         0         5         3        2    1.00
+4    4      0.201      NaN         0         5         3        9    1.00         0         6         3       18    0.89         0         5         3        3    1.00
+5    5      0.200    0.102         0         5         3        7    0.99         0         5         3       15    0.93         0         4         3        3    1.00
+6    6      0.200    0.102         0         4         3        8    0.99         0         5         3       14    0.78         0         4         3        3    1.01
+7    7      0.200    0.102         0         7         3       10    0.86         0         6         3       12    0.65         0         5         3        4    1.00
+8    8      0.200    0.102         0         5         3        8    0.98         0         5         3       17    0.97         0         4         3        3    1.01
+9    9      0.200    0.102         0         4         3        7    0.94         0         4         3       18    0.85         0         4         3        3    1.01
+10  10      0.201      NaN         0         5         3        5    0.98         0         5         3       19    1.01         0         4         3        3    1.01
+11  11      0.200    0.102         0         6         3        7    0.99         0         5         3       18    1.04         0         4         3        3    1.01
+12  12      0.200      NaN         0         5         3        7    0.99         0         5         3       18    1.03         0         5         3        3    1.00
+13  13      0.200    0.102         0         4         3        7    0.90         0         5         3       16    1.02         0         4         3        3    1.00
+14  14      0.200    0.102         0         6         3        8    0.99         0         6         3       14    0.87         0         5         3        3    1.00
+15  15      0.200    0.102         0         6         3        7    0.99         0         6         3       21    1.04         0         4         3        3    1.01
+/opt/python/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/opt/python/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+e           49.50
+vx_cv>wc     2.00
+vx_wc>m      3.00
+vx_g         1.00
+vy_cv>wc     3.00
+vy_wc>m      3.00
+vy_g         0.99
+wz_cv>wc     3.00
+wz_wc>m      1.00
+wz_g         0.92
+dtype: float64
+
+```

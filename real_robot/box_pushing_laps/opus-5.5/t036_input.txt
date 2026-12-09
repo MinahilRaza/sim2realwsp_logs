@@ -1,0 +1,18 @@
+OUTPUT of code run 35 of at most 150:
+```
+n crossings 64
+t=-2.0s  ye(pre>0)=-13.85  box yaw rate toward crossing dir= -3.55 deg/s  wz cmd same dir as pre-error=-0.06  near=0.44 |vy|=0.82
+t=-1.6s  ye(pre>0)=-15.24  box yaw rate toward crossing dir= -2.92 deg/s  wz cmd same dir as pre-error=-0.09  near=0.42 |vy|=0.83
+t=-1.2s  ye(pre>0)=-14.16  box yaw rate toward crossing dir= +3.97 deg/s  wz cmd same dir as pre-error=+0.00  near=0.44 |vy|=0.85
+t=-0.8s  ye(pre>0)=-12.69  box yaw rate toward crossing dir= +3.67 deg/s  wz cmd same dir as pre-error=+0.09  near=0.38 |vy|=0.84
+t=-0.4s  ye(pre>0)= -8.85  box yaw rate toward crossing dir= +9.93 deg/s  wz cmd same dir as pre-error=+0.16  near=0.52 |vy|=0.87
+t=+0.0s  ye(pre>0)= +2.93  box yaw rate toward crossing dir=+49.25 deg/s  wz cmd same dir as pre-error=+0.16  near=0.44 |vy|=0.86
+t=+0.4s  ye(pre>0)= +8.86  box yaw rate toward crossing dir=+11.19 deg/s  wz cmd same dir as pre-error=+0.25  near=0.44 |vy|=0.83
+t=+0.8s  ye(pre>0)=+11.67  box yaw rate toward crossing dir= +4.56 deg/s  wz cmd same dir as pre-error=+0.31  near=0.33 |vy|=0.90
+t=+1.2s  ye(pre>0)=+12.26  box yaw rate toward crossing dir= -0.65 deg/s  wz cmd same dir as pre-error=+0.28  near=0.27 |vy|=0.89
+t=+1.6s  ye(pre>0)=+12.18  box yaw rate toward crossing dir= +1.38 deg/s  wz cmd same dir as pre-error=+0.31  near=0.23 |vy|=0.83
+t=+2.0s  ye(pre>0)=+11.41  box yaw rate toward crossing dir= -1.66 deg/s  wz cmd same dir as pre-error=+0.31  near=0.27 |vy|=0.84
+t=+2.4s  ye(pre>0)=+10.61  box yaw rate toward crossing dir= +0.25 deg/s  wz cmd same dir as pre-error=+0.16  near=0.25 |vy|=0.85
+t=+2.8s  ye(pre>0)=+10.34  box yaw rate toward crossing dir= -1.44 deg/s  wz cmd same dir as pre-error=+0.16  near=0.19 |vy|=0.88
+
+```

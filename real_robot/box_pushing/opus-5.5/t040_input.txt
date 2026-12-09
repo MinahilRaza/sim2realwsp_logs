@@ -1,0 +1,16 @@
+OUTPUT of code run 39 of at most 150:
+```
+train outputs
+  orig(cap)  dir err mean  9.48 p90 15.66 | speed ratio mean 0.563 | orbit radius distortion |log| mean 0.185, frac>10% 0.38
+  A s=0.5    dir err mean  0.01 p90  0.02 | speed ratio mean 0.500 | orbit radius distortion |log| mean 0.000, frac>10% 0.00
+  s=0.6      dir err mean  2.95 p90  5.16 | speed ratio mean 0.519 | orbit radius distortion |log| mean 0.068, frac>10% 0.37
+  s=0.75     dir err mean  6.15 p90 10.61 | speed ratio mean 0.541 | orbit radius distortion |log| mean 0.131, frac>10% 0.37
+  Z vx*0.5   dir err mean  4.33 p90 14.29 | speed ratio mean 0.528 | orbit radius distortion |log| mean 0.185, frac>10% 0.38
+target outputs
+  orig(cap)  dir err mean 10.57 p90 17.69 | speed ratio mean 0.561 | orbit radius distortion |log| mean 0.313, frac>10% 0.52
+  A s=0.5    dir err mean  0.01 p90  0.02 | speed ratio mean 0.500 | orbit radius distortion |log| mean 0.000, frac>10% 0.00
+  s=0.6      dir err mean  2.95 p90  5.00 | speed ratio mean 0.515 | orbit radius distortion |log| mean 0.096, frac>10% 0.52
+  s=0.75     dir err mean  6.41 p90 10.70 | speed ratio mean 0.534 | orbit radius distortion |log| mean 0.200, frac>10% 0.52
+  Z vx*0.5   dir err mean  6.51 p90 16.59 | speed ratio mean 0.533 | orbit radius distortion |log| mean 0.313, frac>10% 0.52
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of code run 33 of at most 150:
+```
+orig   REAL: succ 0/12 mean final d 0.083 mean spd 0.99 max spd 3.00 | SIM: succ 9/13 (recorded 13) mean final d 0.031 mean spd 0.08
+A0.5   REAL: succ 8/12 mean final d 0.047 mean spd 0.30 max spd 2.20 | SIM: succ 13/13 (recorded 13) mean final d 0.027 mean spd 0.00
+A0.25  REAL: succ 12/12 mean final d 0.041 mean spd 0.00 max spd 0.00 | SIM: succ 13/13 (recorded 13) mean final d 0.026 mean spd 0.00
+B      REAL: succ 12/12 mean final d 0.041 mean spd 0.00 max spd 0.00 | SIM: succ 13/13 (recorded 13) mean final d 0.027 mean spd 0.00
+C0.5   REAL: succ 12/12 mean final d 0.041 mean spd 0.00 max spd 0.00 | SIM: succ 13/13 (recorded 13) mean final d 0.027 mean spd 0.00
+
+```

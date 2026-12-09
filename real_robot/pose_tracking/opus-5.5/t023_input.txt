@@ -1,0 +1,20 @@
+OUTPUT of code run 22 of at most 150:
+```
+TARGET: theta_des(row k) -> arm_q(row k+1)
+1 sh0:f4.28 g0.090 ph +112 sh1:f4.28 g0.048 ph +100 el0:f4.28 g0.176 ph  +77 el1:f4.28 g0.180 ph  +81 wr0:f4.28 g0.145 ph  +76 wr1:f4.81 g0.060 ph  +72
+2 sh0:f4.25 g0.379 ph  +96 sh1:f4.12 g0.025 ph  -79 el0:f4.25 g0.176 ph  +44 el1:f4.25 g0.171 ph  +85 wr0:f4.25 g0.224 ph  +72 wr1:f5.03 g0.054 ph  +62
+5 sh0:f4.18 g0.089 ph +111 sh1:f4.18 g0.059 ph +110 el0:f4.18 g0.197 ph  +84 el1:f4.18 g0.188 ph  +82 wr0:f4.18 g0.158 ph  +77 wr1:f4.97 g0.058 ph  +88
+6 sh0:f4.25 g0.250 ph  +42 sh1:f4.25 g0.034 ph +128 el0:f4.25 g0.193 ph  +71 el1:f4.25 g0.170 ph  +84 wr0:f4.25 g0.192 ph  +73 wr1:f4.87 g0.076 ph  +80
+9 sh0:f4.17 g0.110 ph +120 sh1:f4.17 g0.066 ph +109 el0:f4.17 g0.206 ph  +84 el1:f4.17 g0.192 ph  +86 wr0:f4.17 g0.170 ph  +75 wr1:f5.04 g0.057 ph  +93
+10 sh0:f4.20 g0.291 ph  +79 sh1:f4.20 g0.047 ph  +98 el0:f4.20 g0.159 ph  +63 el1:f4.20 g0.213 ph  +82 wr0:f4.20 g0.201 ph  +76 wr1:f4.89 g0.048 ph  +91
+13 sh0:f4.94 g0.111 ph  +87 sh1:f4.21 g0.087 ph +100 el0:f4.21 g0.181 ph  +82 el1:f4.21 g0.169 ph  +82 wr0:f4.21 g0.151 ph  +72 wr1:f4.94 g0.061 ph  +88
+17 sh0:f4.94 g0.106 ph +100 sh1:f4.17 g0.085 ph +100 el0:f4.17 g0.196 ph  +83 el1:f4.17 g0.188 ph  +77 wr0:f4.17 g0.150 ph  +75 wr1:f4.94 g0.071 ph  +90
+TRAIN: theta_des(step k) -> arm_q(end of step k)
+1 sh0:f4.80 g0.055 ph  +69 sh1:f4.35 g0.098 ph  -99 el0:f4.80 g0.217 ph +112 el1:f4.65 g0.154 ph +128 wr0:f4.80 g0.171 ph +153 wr1:f4.80 g0.101 ph  +87
+2 sh0:f5.76 g0.265 ph  +45 sh1:f4.61 g0.331 ph  -91 el0:f4.61 g0.052 ph +130 el1:f5.91 g0.148 ph -147 wr0:f4.61 g0.212 ph +145 wr1:f4.61 g0.057 ph +161
+3 sh0:f5.01 g0.483 ph  +19 sh1:f4.58 g0.351 ph  -95 el0:f4.73 g0.448 ph -119 el1:f4.73 g0.851 ph  +78 wr0:f4.73 g0.161 ph +133 wr1:f4.73 g0.111 ph +107
+4 sh0:f5.87 g0.455 ph  +25 sh1:f4.19 g0.652 ph  -17 el0:f5.31 g0.317 ph  +99 el1:f4.33 g0.613 ph  +60 wr0:f3.77 g0.827 ph  +10 wr1:f4.75 g67002922027137932348882944.000 ph  -43
+6 sh0:f5.77 g0.091 ph  -38 sh1:f4.81 g0.102 ph  -65 el0:f4.65 g0.107 ph  +46 el1:f4.81 g0.366 ph  -27 wr0:f4.81 g0.131 ph +135 wr1:f4.81 g0.060 ph  +97
+8 sh0:f4.80 g0.039 ph  +80 sh1:f5.17 g0.181 ph  -11 el0:f5.72 g0.270 ph  +51 el1:f3.51 g0.430 ph  -47 wr0:f4.98 g0.164 ph +139 wr1:f4.80 g0.100 ph  +53
+
+```

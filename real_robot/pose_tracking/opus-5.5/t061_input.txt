@@ -1,0 +1,7 @@
+OUTPUT of code run 60 of at most 150:
+```
+kv=0.4: code-based worst over 9 variants {'low': np.float64(0.6), 'mid': np.float64(1.11), 'high': np.float64(1.1)} | ARX worst {'low': np.float64(0.63), 'mid': np.float64(0.61), 'high': np.float64(0.69)}
+kv=0.35: code-based worst over 9 variants {'low': np.float64(0.6), 'mid': np.float64(0.99), 'high': np.float64(0.98)} | ARX worst {'low': np.float64(0.63), 'mid': np.float64(0.55), 'high': np.float64(0.61)}
+kv=0.3: code-based worst over 9 variants {'low': np.float64(0.61), 'mid': np.float64(0.86), 'high': np.float64(0.86)} | ARX worst {'low': np.float64(0.64), 'mid': np.float64(0.48), 'high': np.float64(0.53)}
+
+```

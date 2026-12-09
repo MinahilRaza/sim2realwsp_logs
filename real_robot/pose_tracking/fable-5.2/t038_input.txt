@@ -1,0 +1,39 @@
+OUTPUT of code run 37 of at most 150:
+```
+vel x0.1 + route 0.8
+  nominal            success  99/100 | dist p50 0.014 p90 0.021 | oscillating   0 | dist>0.05   1 | latched  87
+  dead x2            success  99/100 | dist p50 0.014 p90 0.021 | oscillating   0 | dist>0.05   1 | latched  88
+  dead +0.04 s       success  99/100 | dist p50 0.014 p90 0.021 | oscillating   0 | dist>0.05   1 | latched  87
+  send every 3       success  99/100 | dist p50 0.014 p90 0.021 | oscillating   0 | dist>0.05   1 | latched  87
+  send every 8       success  99/100 | dist p50 0.014 p90 0.021 | oscillating   0 | dist>0.05   1 | latched  88
+  traj 0.1 s         success  99/100 | dist p50 0.014 p90 0.021 | oscillating   0 | dist>0.05   1 | latched  89
+  traj 0.35 s        success  99/100 | dist p50 0.014 p90 0.023 | oscillating   0 | dist>0.05   1 | latched  87
+  look-ahead 0       success  99/100 | dist p50 0.014 p90 0.023 | oscillating   0 | dist>0.05   1 | latched  87
+  look-ahead 0.35    success  99/100 | dist p50 0.014 p90 0.021 | oscillating   0 | dist>0.05   1 | latched  87
+  loop 30 ms         success  99/100 | dist p50 0.014 p90 0.025 | oscillating   0 | dist>0.05   1 | latched  87
+  noise train        success  99/100 | dist p50 0.013 p90 0.023 | oscillating   0 | dist>0.05   1 | latched  77
+  noise 3x           success  99/100 | dist p50 0.011 p90 0.025 | oscillating   0 | dist>0.05   1 | latched  64
+  play sh1 0.03      success  94/100 | dist p50 0.023 p90 0.042 | oscillating   0 | dist>0.05   6 | latched  45
+  play all 0.01      success  99/100 | dist p50 0.016 p90 0.029 | oscillating   0 | dist>0.05   1 | latched  72
+  gate off           success  99/100 | dist p50 0.012 p90 0.026 | oscillating   0 | dist>0.05   1 | latched   0
+  gate off + noise   success  99/100 | dist p50 0.012 p90 0.025 | oscillating   0 | dist>0.05   1 | latched   0
+vel x0 + route 0.8
+  nominal            success  99/100 | dist p50 0.014 p90 0.021 | oscillating   0 | dist>0.05   1 | latched  87
+  dead x2            success  99/100 | dist p50 0.014 p90 0.022 | oscillating   0 | dist>0.05   1 | latched  87
+  dead +0.04 s       success  99/100 | dist p50 0.014 p90 0.021 | oscillating   0 | dist>0.05   1 | latched  88
+  send every 3       success  99/100 | dist p50 0.014 p90 0.021 | oscillating   0 | dist>0.05   1 | latched  87
+  send every 8       success  99/100 | dist p50 0.014 p90 0.020 | oscillating   0 | dist>0.05   1 | latched  89
+  traj 0.1 s         success  99/100 | dist p50 0.014 p90 0.021 | oscillating   0 | dist>0.05   1 | latched  88
+  traj 0.35 s        success  99/100 | dist p50 0.014 p90 0.023 | oscillating   0 | dist>0.05   1 | latched  85
+  look-ahead 0       success  99/100 | dist p50 0.014 p90 0.024 | oscillating   0 | dist>0.05   1 | latched  85
+  look-ahead 0.35    success  99/100 | dist p50 0.014 p90 0.021 | oscillating   0 | dist>0.05   1 | latched  88
+  loop 30 ms         success  99/100 | dist p50 0.014 p90 0.025 | oscillating   0 | dist>0.05   1 | latched  86
+  noise train        success  99/100 | dist p50 0.014 p90 0.025 | oscillating   0 | dist>0.05   1 | latched  78
+  noise 3x           success  99/100 | dist p50 0.011 p90 0.025 | oscillating   0 | dist>0.05   1 | latched  62
+  play sh1 0.03      success  94/100 | dist p50 0.024 p90 0.042 | oscillating   0 | dist>0.05   6 | latched  42
+  play all 0.01      success  99/100 | dist p50 0.016 p90 0.029 | oscillating   0 | dist>0.05   1 | latched  73
+  gate off           success  99/100 | dist p50 0.012 p90 0.025 | oscillating   0 | dist>0.05   1 | latched   0
+  gate off + noise   success  99/100 | dist p50 0.012 p90 0.025 | oscillating   0 | dist>0.05   1 | latched   0
+time 134 s
+
+```

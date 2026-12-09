@@ -1,0 +1,17 @@
+OUTPUT of code run 29 of at most 150:
+```
+shift k=0: max|clip(filtered_goal[t-k]) - reference_goal[t]| = 0.47456
+shift k=1: max|clip(filtered_goal[t-k]) - reference_goal[t]| = 0.31796
+shift k=2: max|clip(filtered_goal[t-k]) - reference_goal[t]| = 0.00000
+shift k=3: max|clip(filtered_goal[t-k]) - reference_goal[t]| = 0.17613
+shift k=4: max|clip(filtered_goal[t-k]) - reference_goal[t]| = 0.25100
+ref_q[t] vs arm_q[t+0]: rms 0.0139
+ref_q[t] vs arm_q[t+1]: rms 0.0077
+ref_q[t] vs arm_q[t+2]: rms 0.0082
+ref_q[t] vs arm_q[t+3]: rms 0.0148
+obs q[t] vs arm_q[t-1]: 0.004999876022338867  vs arm_q[t]: 0.03540223836898804
+ref gen replica vs recorded reference_q: max abs diff 1.569032677117832e-07
+pd_target vs reference_q max diff: 0.0024001598
+filter check: 0.00020000829992028457  alt (des[t-1]): 0.08751688150343284
+
+```

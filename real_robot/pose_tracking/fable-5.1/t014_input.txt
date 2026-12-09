@@ -1,0 +1,5 @@
+OUTPUT of code run 13 of at most 150:
+```
+[the kernel died (probably the memory limit): it was restarted and its variables are lost]
+
+```

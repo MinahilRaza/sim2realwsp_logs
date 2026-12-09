@@ -1,0 +1,8 @@
+OUTPUT of code run 9 of at most 150:
+```
+tr filt -> q ['sh0: lag 16 steps gain 0.33 R2 0.30', 'sh1: lag 8 steps gain 0.47 R2 0.35', 'el0: lag 15 steps gain 0.34 R2 0.32', 'el1: lag 12 steps gain 0.22 R2 0.20', 'wr0: lag 15 steps gain 0.26 R2 0.27', 'wr1: lag 17 steps gain 0.08 R2 0.11']
+tr ref -> q ['sh0: lag 2 steps gain 1.01 R2 0.97', 'sh1: lag 2 steps gain 1.02 R2 0.87', 'el0: lag 2 steps gain 0.98 R2 0.95', 'el1: lag 1 steps gain 0.99 R2 0.99', 'wr0: lag 1 steps gain 0.99 R2 0.99', 'wr1: lag 1 steps gain 0.97 R2 0.99']
+tg filt -> q ['sh0: lag 7 steps gain 0.13 R2 0.21', 'sh1: lag 8 steps gain 0.12 R2 0.16', 'el0: lag 8 steps gain 0.21 R2 0.42', 'el1: lag 8 steps gain 0.20 R2 0.53', 'wr0: lag 8 steps gain 0.22 R2 0.65', 'wr1: lag 7 steps gain 0.09 R2 0.36']
+tg ref -> q ['sh0: lag 4 steps gain 0.85 R2 0.55', 'sh1: lag 3 steps gain 0.67 R2 0.52', 'el0: lag 4 steps gain 0.97 R2 0.64', 'el1: lag 3 steps gain 1.13 R2 0.47', 'wr0: lag 4 steps gain 1.17 R2 0.47', 'wr1: lag 2 steps gain 1.37 R2 0.31']
+
+```

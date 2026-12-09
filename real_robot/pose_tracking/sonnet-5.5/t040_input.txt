@@ -1,0 +1,9 @@
+OUTPUT of code run 37 of at most 150:
+```
+original                     TG20  0/20 by goal [0, 0, 0, 0] late d 0.08 v 0.896 | TG-diverse   2/100 d 0.070 v 0.809 | TRAIN  93/100 v 0.031
+vel x0.75                    TG20  0/20 by goal [0, 0, 0, 0] late d 0.066 v 0.682 | TG-diverse  16/100 d 0.043 v 0.390 | TRAIN  95/100 v 0.018
+vel x0.5                     TG20 11/20 by goal [0, 1, 5, 5] late d 0.05 v 0.144 | TG-diverse  72/100 d 0.033 v 0.047 | TRAIN  95/100 v 0.011
+vel x0.25                    TG20 15/20 by goal [0, 5, 5, 5] late d 0.048 v 0.004 | TG-diverse  96/100 d 0.030 v 0.003 | TRAIN  95/100 v 0.007
+vel x0.0                     TG20 15/20 by goal [0, 5, 5, 5] late d 0.048 v 0.001 | TG-diverse  96/100 d 0.030 v 0.001 | TRAIN  95/100 v 0.007
+
+```

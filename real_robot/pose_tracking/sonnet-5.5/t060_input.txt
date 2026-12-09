@@ -1,0 +1,11 @@
+OUTPUT of code run 57 of at most 150:
+```
+no aim shift               lib 93/96 med 0.025 p95 0.039 | new200 172 med 0.032 | new150 143 med 0.030 | far100 20 med 0.060 gross 0 | 4g [0.065 0.03  0.036 0.042]
+const -1.5cm               lib 93/96 med 0.025 p95 0.048 | new200 188 med 0.020 | new150 150 med 0.019 | far100 46 med 0.051 gross 0 | 4g [0.055 0.013 0.022 0.02 ]
+const -2cm                 lib 84/96 med 0.027 p95 0.052 | new200 192 med 0.020 | new150 150 med 0.019 | far100 57 med 0.048 gross 0 | 4g [0.052 0.012 0.019 0.015]
+-0.02 * x_goal             lib 93/96 med 0.023 p95 0.043 | new200 190 med 0.020 | new150 149 med 0.018 | far100 55 med 0.049 gross 0 | 4g [0.05  0.012 0.021 0.03 ]
+-0.025 * x_goal            lib 93/96 med 0.023 p95 0.044 | new200 192 med 0.019 | new150 150 med 0.018 | far100 60 med 0.047 gross 0 | 4g [0.048 0.012 0.019 0.027]
+-0.03 * x_goal             lib 93/96 med 0.024 p95 0.045 | new200 193 med 0.019 | new150 150 med 0.018 | far100 66 med 0.045 gross 0 | 4g [0.046 0.014 0.018 0.018]
+-(0.005 + 0.015 x)         lib 93/96 med 0.024 p95 0.045 | new200 191 med 0.019 | new150 150 med 0.018 | far100 55 med 0.048 gross 0 | 4g [0.051 0.012 0.02  0.028]
+
+```

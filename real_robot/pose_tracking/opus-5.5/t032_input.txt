@@ -1,0 +1,12 @@
+OUTPUT of code run 31 of at most 150:
+```
+orig step-to-step action std TG [0.018 0.017 0.027 0.033 0.046 0.09 ]  TR [0.005 0.006 0.009 0.007 0.008 0.012]
+kv=1 kf1x=1: loop TG 1.13@4.9Hz (low 0.45) TR 0.86@5.7Hz | hold da-std ratio TG [1. 1. 1. 1. 1. 1.]  TR [1. 1. 1. 1. 1. 1.]
+kv=1 kf1x=0: loop TG 1.13@4.9Hz (low 0.45) TR 0.86@5.7Hz | hold da-std ratio TG [0.6  0.86 0.89 0.89 0.94 0.88]  TR [0.88 0.97 0.97 0.94 0.95 0.95]
+kv=0.8 kf1x=1: loop TG 0.92@4.9Hz (low 0.47) TR 0.69@5.7Hz | hold da-std ratio TG [0.95 0.9  0.88 0.88 0.86 0.89]  TR [0.89 0.85 0.85 0.87 0.87 0.89]
+kv=0.8 kf1x=0: loop TG 0.92@4.9Hz (low 0.47) TR 0.69@5.7Hz | hold da-std ratio TG [0.51 0.74 0.72 0.74 0.78 0.76]  TR [0.75 0.82 0.81 0.79 0.81 0.84]
+kv=0.7 kf1x=0: loop TG 0.81@4.9Hz (low 0.47) TR 0.60@5.7Hz | hold da-std ratio TG [0.47 0.68 0.64 0.67 0.7  0.7 ]  TR [0.69 0.74 0.73 0.72 0.74 0.79]
+kv=0.6 kf1x=0: loop TG 0.71@4.9Hz (low 0.47) TR 0.52@5.7Hz | hold da-std ratio TG [0.42 0.63 0.56 0.59 0.61 0.64]  TR [0.64 0.67 0.66 0.65 0.67 0.74]
+kv=0.5 kf1x=0: loop TG 0.60@4.9Hz (low 0.47) TR 0.43@5.7Hz | hold da-std ratio TG [0.38 0.57 0.48 0.52 0.53 0.58]  TR [0.59 0.61 0.59 0.59 0.61 0.69]
+
+```

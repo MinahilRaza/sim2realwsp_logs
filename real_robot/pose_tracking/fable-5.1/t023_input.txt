@@ -1,0 +1,16 @@
+OUTPUT of code run 22 of at most 150:
+```
+r1 g1 lat=1: succ=0 dmin=0.047 last d=0.128/0.191 spd=1.69/2.93 held=0 | wr1 q std 0.137 ref std 0.131 a5 std 0.629 peak f 0.20 Hz
+r1 g1 lat=2: succ=0 dmin=0.044 last d=0.105/0.176 spd=1.45/2.49 held=0 | wr1 q std 0.164 ref std 0.161 a5 std 0.560 peak f 0.20 Hz
+r1 g1 lat=3: succ=0 dmin=0.015 last d=0.083/0.142 spd=1.24/2.15 held=0 | wr1 q std 0.236 ref std 0.247 a5 std 0.491 peak f 0.20 Hz
+r2 g2 lat=1: succ=0 dmin=0.013 last d=0.042/0.053 spd=0.19/0.42 held=0 | wr1 q std 0.051 ref std 0.037 a5 std 0.132 peak f 0.20 Hz
+r2 g2 lat=2: succ=0 dmin=0.006 last d=0.108/0.164 spd=1.17/2.05 held=0 | wr1 q std 0.200 ref std 0.198 a5 std 0.446 peak f 0.20 Hz
+r2 g2 lat=3: succ=0 dmin=0.009 last d=0.109/0.176 spd=1.10/1.92 held=0 | wr1 q std 0.198 ref std 0.220 a5 std 0.385 peak f 0.20 Hz
+r3 g3 lat=1: succ=0 dmin=0.026 last d=0.046/0.066 spd=0.60/1.03 held=0 | wr1 q std 0.041 ref std 0.025 a5 std 0.269 peak f 5.00 Hz
+r3 g3 lat=2: succ=0 dmin=0.011 last d=0.053/0.072 spd=0.48/0.98 held=0 | wr1 q std 0.122 ref std 0.118 a5 std 0.198 peak f 0.20 Hz
+r3 g3 lat=3: succ=0 dmin=0.022 last d=0.047/0.071 spd=0.24/0.76 held=0 | wr1 q std 0.057 ref std 0.062 a5 std 0.152 peak f 0.40 Hz
+r5 g1 lat=1: succ=0 dmin=0.049 last d=0.114/0.141 spd=1.69/3.00 held=0 | wr1 q std 0.204 ref std 0.200 a5 std 0.621 peak f 0.20 Hz
+r5 g1 lat=2: succ=0 dmin=0.052 last d=0.136/0.216 spd=1.45/2.56 held=0 | wr1 q std 0.222 ref std 0.218 a5 std 0.579 peak f 0.20 Hz
+r5 g1 lat=3: succ=0 dmin=0.018 last d=0.119/0.185 spd=1.27/2.20 held=0 | wr1 q std 0.118 ref std 0.124 a5 std 0.505 peak f 0.20 Hz
+
+```

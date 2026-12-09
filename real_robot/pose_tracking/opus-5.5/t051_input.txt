@@ -1,0 +1,13 @@
+OUTPUT of code run 50 of at most 150:
+```
+TRAIN successes equilibrium (cm): A median 3.22 p90 4.70 max 5.09 frac>4.5cm 0.18 | C median 2.74 p90 3.96 max 4.40 frac>4.5cm 0.00; C closer in 0.99
+TRAIN failures [0, 37, 38, 53, 93] eq A [np.float64(6.93), np.float64(6.87), np.float64(23.54), np.float64(7.45), np.float64(4.77)] eq C [np.float64(6.28), np.float64(5.78), np.float64(24.65), np.float64(6.21), np.float64(4.17)]
+robot goals eq C: g0 6.75 g1 2.57 g2 3.65 g3 4.44 
+C TRAIN: n=2776 commanded-tip shift along goal dir mean +1.15 cm (p10 -1.03, p90 +3.51); lateral mean 2.20 cm
+C TARGET: n=1488 commanded-tip shift along goal dir mean +1.31 cm (p10 -1.78, p90 +4.67); lateral mean 2.34 cm
+clip frac TRAIN 0.059 TARGET 0.112
+C nominal robot loop [low|mid|high] osc [0.44|0.00|0.60] calm [0.32|0.00|0.47]
+C worst robot-loop |lam| at phase 0 over 9 plant variants: 0.84
+C training loop [low|mid|high] 0.07|0.00|0.43
+
+```

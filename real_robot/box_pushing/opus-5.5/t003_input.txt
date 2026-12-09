@@ -1,0 +1,42 @@
+OUTPUT of code run 2 of at most 150:
+```
+{"editable": ["W0", "b0", "W1", "b1", "W2", "b2", "W3", "b3"], "blocked_imports": ["torch.optim", "jax", "tensorflow", "mujoco", "isaaclab", "isaacsim", "omni", "pybullet", "gymnasium", "gym", "pinocchio", "roboticstoolbox", "ikpy", "onnxruntime"], "refuse_whole_tensor_scaling": true}
+['file', 'index', 'name', 'label', 'success_time', 'end_reason', 'length', 'start_x', 'start_y', 'start_yaw', 'goal_x', 'goal_y', 'goal_yaw', 'box_mass', 'box_com_height', 'near_box', 'moving', 'at_goal', 'success']
+                    file  index        name    label  success_time end_reason  length  start_x  start_y  start_yaw  goal_x  goal_y  goal_yaw  box_mass  box_com_height near_box moving at_goal success
+100  target_rollouts.npz      0  r174859_01  failure         83.21    success    4011   -1.441   -0.305      0.093  -0.031   0.538     2.085       NaN             NaN      515    235    3948    4010
+101  target_rollouts.npz      1  r174859_02  failure         64.91    success    3054   -0.136   -0.816      2.072   0.348  -0.096     2.094       NaN             NaN       44     42    2915    3053
+102  target_rollouts.npz      2  r174859_03  failure         73.41    success    3548    0.351   -1.124      1.925   0.392   0.081     1.571       NaN             NaN       97    137    1499    3547
+103  target_rollouts.npz      3  r174859_04  failure         82.56    success    3592    0.094   -1.184      1.599  -0.037  -1.019     2.095       NaN             NaN      466     29    3550    3591
+104  target_rollouts.npz      4  r181051_01  success         29.25    success    1419   -1.270   -1.446      1.577  -0.207   0.083     2.094       NaN             NaN      683    300    1371    1418
+105  target_rollouts.npz      5  r181051_02  failure        294.66    success   14102    0.751   -0.118      2.247   0.321   0.164     0.524       NaN             NaN      275    161    4127   14101
+106  target_rollouts.npz      6  r181051_03  failure        111.63    success    5386   -0.360   -0.821      1.883   0.670  -0.032     2.618       NaN             NaN       31     34    5340    5385
+107  target_rollouts.npz      7  r181051_04  success         20.21    success     972    0.136   -0.923      2.302  -0.126  -0.523     1.571       NaN             NaN      589    281     923     971
+108  target_rollouts.npz      8  r181051_05  failure        419.45    success   20177    1.139   -0.161      2.324   0.287   0.564     1.047       NaN             NaN      231    243    4626   20176
+109  target_rollouts.npz      9  r181051_06  failure           NaN    stopped    4946   -0.070   -0.953      2.022   0.138   0.176     2.618       NaN             NaN       21     38    2179      no
+110  target_rollouts.npz     10  r183202_01  failure         65.31    success    3144    0.934    0.329     -2.951  -0.000   0.000     2.094       NaN             NaN        0    224    3094    3143
+111  target_rollouts.npz     11  r183202_02  failure        162.72    success    7915   -0.670   -1.279      0.974   0.110   0.022     2.793       NaN             NaN      277    140    3179    7865
+112  target_rollouts.npz     12  r184104_01  failure        224.41    success   10849   -1.145    0.761     -1.326  -0.153   0.258     2.618       NaN             NaN      825    858    3872   10848
+113  target_rollouts.npz     13  r184104_02  failure         87.66    success    4241    0.075    0.833     -1.036  -0.000  -0.000     2.618       NaN             NaN       86    138    4033    4240
+114  target_rollouts.npz     14  r184104_03  success         20.71    success    1001   -0.167   -0.903      1.992   0.200   0.098     1.575       NaN             NaN       33     42     952    1000
+115  target_rollouts.npz     15  r184104_04  failure         60.82    success    2934    0.867   -0.316      2.265  -0.040   0.297     0.349       NaN             NaN      365    124    1226    2933
+                  file  index        name    label  success_time end_reason  length  start_x  start_y  start_yaw  goal_x  goal_y  goal_yaw  box_mass  box_com_height near_box moving at_goal success
+0   train_rollouts.npz      0  r174859_01  failure           NaN   time_out    2999   -1.441   -0.305      0.093  -0.031   0.538     2.086     2.121           0.541      140    158      no      no
+1   train_rollouts.npz      1  r174859_02  failure           NaN   time_out    2999   -0.136   -0.816      2.072   0.348  -0.096     2.094     3.022           0.687       16     30      no      no
+2   train_rollouts.npz      2  r174859_03  success         13.52    success     678    0.351   -1.124      1.925   0.392   0.081     1.571     3.071           0.431       82     91     627     676
+3   train_rollouts.npz      3  r174859_04  success         32.34    success    1619    0.094   -1.184      1.599  -0.037  -1.019     2.094     3.986           0.388      260    276     600    1617
+4   train_rollouts.npz      4  r181051_01  success         59.70    success    2987   -1.270   -1.446      1.576  -0.207   0.083     2.094     2.306           0.385      237    305    2936    2985
+5   train_rollouts.npz      5  r181051_02  success         19.54    success     979    0.751   -0.118      2.248   0.321   0.164     0.524     2.181           0.578       87    165     928     977
+6   train_rollouts.npz      6  r181051_03  failure           NaN   time_out    2999   -0.360   -0.821      1.883   0.670  -0.032     2.618     3.188           0.554       21     32      no      no
+7   train_rollouts.npz      7  r181051_04  success          8.88    success     446    0.136   -0.923      2.302  -0.126  -0.523     1.571     3.054           0.423      388    265     395     444
+8   train_rollouts.npz      8  r181051_05  success          9.00    success     452    1.139   -0.161      2.325   0.287   0.564     1.047     2.687           0.612      245    138     366     450
+9   train_rollouts.npz      9  r181051_06  success         49.48    success    2476   -0.070   -0.953      2.023   0.138   0.176     2.618     3.025           0.320       13     25    2425    2474
+10  train_rollouts.npz     10  r183202_01  failure           NaN   time_out    2999    0.934    0.329     -2.951  -0.000   0.000     2.094     3.878           0.473        0    823      no      no
+11  train_rollouts.npz     11  r183202_02  success         52.36    success    2620   -0.670   -1.279      0.974   0.110   0.022     2.793     3.191           0.314      138    201    2569    2618
+12  train_rollouts.npz     12  r184104_01  failure           NaN   time_out    2999   -1.145    0.761     -1.326  -0.153   0.258     2.618     3.098           0.621      649    505      no      no
+13  train_rollouts.npz     13  r184104_02  success         48.50    success    2427    0.075    0.833     -1.037  -0.000  -0.000     2.618     2.218           0.337       19     53    2376    2425
+14  train_rollouts.npz     14  r184104_03  success         25.70    success    1287   -0.167   -0.903      1.991   0.200   0.098     1.576     3.557           0.571       17     30    1236    1285
+15  train_rollouts.npz     15  r184104_04  success          3.94    success     199    0.867   -0.316      2.264  -0.040   0.297     0.349     2.629           0.477      168     99     148     197
+{'obs': (100, 2999, 46), 'actions': (100, 2999, 8), 't': (100, 2999), 'phases': (100, 2999, 4), 'box_pose': (100, 2999, 3), 'robot_pose': (100, 2999, 3), 'corner_error': (100, 2999, 4), 'forearm_force': (100, 2999, 1), 'vel_command': (100, 2999, 3), 'mid_out': (100, 2999, 12), 'walk_cmd_vel': (100, 2999, 3), 'arm_target_rel': (100, 2999, 6), 'arm_q': (100, 2999, 7), 'arm_qd': (100, 2999, 7), 'base_lin_vel_b': (100, 2999, 3), 'base_ang_vel_b': (100, 2999, 3), 'length': (100,), 'phase_first_step': (100, 4), 'phase_names': (4,), 'success': (100,), 'success_time': (100,), 'end_reason': (100,), 'name': (100,), 'goal': (100, 3), 'start': (100, 3), 'box_dims': (3,), 'obs_fields': (11,), 'box_mass': (100,), 'box_com_height': (100,)}
+{'obs': (16, 20177, 46), 'actions': (16, 20177, 8), 't': (16, 20177), 'phases': (16, 20177, 4), 'length': (16,), 'phase_first_step': (16, 4), 'phase_names': (4,), 'success': (16,), 'success_time': (16,), 'end_reason': (16,), 'name': (16,), 'goal': (16, 3), 'start': (16, 3), 'box_dims': (3,), 'obs_fields': (11,), 'box_mass': (16,), 'box_com_height': (16,)}
+
+```

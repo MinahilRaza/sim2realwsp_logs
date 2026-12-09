@@ -1,0 +1,7 @@
+OUTPUT of code run 35 of at most 150:
+```
+beta=0.3: robot loop (osc H) 1.00@4.7 low 0.45 | robot (calm H) 0.78 low 0.37 | train 0.73 low 0.00
+beta=0.5: robot loop (osc H) 0.86@4.0 low 0.45 | robot (calm H) 0.59 low 0.37 | train 0.58 low 0.00
+beta=0.7: robot loop (osc H) 0.64@3.7 low 0.46 | robot (calm H) 0.43 low 0.37 | train 0.36 low 0.00
+
+```

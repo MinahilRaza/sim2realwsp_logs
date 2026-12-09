@@ -1,0 +1,33 @@
+OUTPUT of code run 18 of at most 150:
+```
+base_lin_vel      x     near: TR mean +0.0001 std 0.0504 | TG mean +0.0008 std 0.0121 || all: TR -0.0002/0.0510 TG +0.0015/0.0112
+base_lin_vel      y     near: TR mean +0.0004 std 0.0502 | TG mean +0.0003 std 0.0111 || all: TR +0.0006/0.0508 TG +0.0011/0.0140
+base_lin_vel      z     near: TR mean +0.0003 std 0.0503 | TG mean -0.0008 std 0.0137 || all: TR +0.0005/0.0511 TG -0.0006/0.0119
+base_ang_vel      x     near: TR mean +0.0008 std 0.0520 | TG mean +0.0005 std 0.0334 || all: TR +0.0008/0.0543 TG +0.0008/0.0321
+base_ang_vel      y     near: TR mean -0.0000 std 0.0509 | TG mean +0.0069 std 0.0555 || all: TR -0.0000/0.0518 TG +0.0068/0.0481
+base_ang_vel      z     near: TR mean -0.0013 std 0.0507 | TG mean +0.0017 std 0.1042 || all: TR -0.0011/0.0549 TG +0.0014/0.0926
+projected_gravity x     near: TR mean -0.0018 std 0.0205 | TG mean +0.0057 std 0.0024 || all: TR -0.0018/0.0205 TG +0.0063/0.0025
+projected_gravity y     near: TR mean -0.0002 std 0.0206 | TG mean +0.0014 std 0.0034 || all: TR -0.0001/0.0206 TG +0.0024/0.0036
+projected_gravity z     near: TR mean -0.9999 std 0.0201 | TG mean -1.0000 std 0.0000 || all: TR -1.0000/0.0201 TG -1.0000/0.0000
+body_pose         p     near: TR mean -0.0018 std 0.0066 | TG mean +0.0057 std 0.0024 || all: TR -0.0018/0.0067 TG +0.0063/0.0025
+body_pose         r     near: TR mean -0.0002 std 0.0068 | TG mean -0.0014 std 0.0034 || all: TR -0.0003/0.0070 TG -0.0024/0.0036
+body_pose         h     near: TR mean +0.5185 std 0.0062 | TG mean +0.5192 std 0.0014 || all: TR +0.5185/0.0067 TG +0.5188/0.0017
+hist5_arm_q_rel   sh0   near: TR mean -0.7814 std 1.1840 | TG mean -0.5755 std 0.4844 || all: TR -0.7127/1.2065 TG -0.4262/0.4325
+hist5_arm_q_rel   sh1   near: TR mean +1.9968 std 0.6738 | TG mean +2.3522 std 0.3072 || all: TR +1.9684/0.6621 TG +2.5033/0.3175
+hist5_arm_q_rel   el0   near: TR mean -1.9391 std 0.5679 | TG mean -1.6479 std 0.1698 || all: TR -1.9126/0.5480 TG -1.9710/0.4635
+hist5_arm_q_rel   el1   near: TR mean +0.6800 std 0.9942 | TG mean +1.1567 std 0.3671 || all: TR +0.7028/0.9967 TG +1.4420/0.5130
+hist5_arm_q_rel   wr0   near: TR mean +1.4301 std 0.3206 | TG mean +1.4269 std 0.1335 || all: TR +1.4064/0.3294 TG +1.2167/0.3001
+hist5_arm_q_rel   wr1   near: TR mean +2.2685 std 0.6481 | TG mean +2.0984 std 0.2059 || all: TR +2.2324/0.6444 TG +2.3636/0.4018
+hist5_arm_q_rel   f1x   near: TR mean -0.0031 std 0.0035 | TG mean -0.0133 std 0.0041 || all: TR -0.0032/0.0035 TG -0.0111/0.0048
+hist5_arm_qd      sh0   near: TR mean -0.0009 std 0.0612 | TG mean -0.0174 std 0.2148 || all: TR -0.0055/0.4217 TG -0.0296/0.2477
+hist5_arm_qd      sh1   near: TR mean +0.0068 std 0.0649 | TG mean -0.0081 std 0.1169 || all: TR -0.0033/0.3633 TG -0.0071/0.2364
+hist5_arm_qd      el0   near: TR mean -0.0048 std 0.0833 | TG mean +0.0195 std 0.3470 || all: TR +0.0041/0.3307 TG -0.0131/0.3833
+hist5_arm_qd      el1   near: TR mean +0.0140 std 0.1344 | TG mean +0.0341 std 0.6313 || all: TR -0.0017/0.4564 TG -0.0148/0.5850
+hist5_arm_qd      wr0   near: TR mean +0.0019 std 0.0901 | TG mean -0.0014 std 0.5540 || all: TR +0.0019/0.3376 TG +0.0069/0.4987
+hist5_arm_qd      wr1   near: TR mean +0.0015 std 0.1944 | TG mean -0.0638 std 1.0524 || all: TR -0.0005/0.4463 TG +0.0157/0.8807
+hist5_arm_qd      f1x   near: TR mean +0.0004 std 0.0301 | TG mean +0.0055 std 0.2382 || all: TR +0.0003/0.0307 TG +0.0039/0.1992
+hist5_tip_vel     x     near: TR mean -0.0016 std 0.0240 | TG mean -0.0027 std 0.1605 || all: TR +0.0002/0.2163 TG -0.0060/0.1693
+hist5_tip_vel     y     near: TR mean +0.0005 std 0.0270 | TG mean +0.0006 std 0.1046 || all: TR -0.0024/0.2137 TG -0.0141/0.1614
+hist5_tip_vel     z     near: TR mean -0.0002 std 0.0284 | TG mean -0.0028 std 0.2527 || all: TR +0.0003/0.2056 TG -0.0005/0.2504
+
+```

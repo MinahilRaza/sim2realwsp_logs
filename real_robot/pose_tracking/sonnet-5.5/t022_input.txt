@@ -1,0 +1,27 @@
+OUTPUT of code run 19 of at most 150:
+```
+train surrogate success 65 recorded 94 agreement 0.69 1.0751941204071045
+target surrogate success 0 of 20
+0 0 rec late d 0.070 v 0.039 qd std [0.04 0.01 0.01 0.02 0.01 0.01] 
+     sim late d 0.203 v 2.187 qd std [1.26 1.4  1.27 0.9  1.14 1.14]
+1 1 rec late d 0.040 v 0.219 qd std [0.1  0.06 0.28 0.56 0.28 0.86] 
+     sim late d 0.170 v 1.879 qd std [1.37 1.47 1.23 1.07 1.21 1.26]
+2 2 rec late d 0.042 v 0.251 qd std [0.12 0.08 0.27 0.61 0.66 1.14] 
+     sim late d 0.103 v 1.551 qd std [0.87 1.57 1.28 1.27 0.95 1.28]
+3 3 rec late d 0.048 v 0.210 qd std [0.34 0.09 0.11 0.5  0.49 1.26] 
+     sim late d 0.124 v 1.392 qd std [0.41 1.41 1.25 1.26 0.92 1.28]
+4 0 rec late d 0.070 v 0.041 qd std [0.05 0.02 0.02 0.01 0.04 0.02] 
+     sim late d 0.236 v 2.286 qd std [1.33 1.43 1.3  0.95 0.88 1.01]
+5 1 rec late d 0.036 v 0.296 qd std [0.1  0.1  0.41 0.67 0.45 0.99] 
+     sim late d 0.167 v 2.076 qd std [1.5  1.49 1.26 1.02 1.09 1.18]
+6 2 rec late d 0.042 v 0.305 qd std [0.14 0.08 0.39 0.75 0.67 1.12] 
+     sim late d 0.097 v 1.582 qd std [0.83 1.65 1.28 1.29 0.9  1.27]
+7 3 rec late d 0.050 v 0.259 qd std [0.47 0.12 0.16 0.37 0.72 1.05] 
+     sim late d 0.120 v 1.348 qd std [0.36 1.34 1.13 1.25 0.75 1.27]
+train goal 0 sim late d 0.074 rec 0.075 sim v 0.224
+train goal 1 sim late d 0.039 rec 0.04 sim v 0.077
+train goal 2 sim late d 0.044 rec 0.044 sim v 0.055
+train goal 3 sim late d 0.047 rec 0.049 sim v 0.044
+late dist: corr nan mean abs diff nan nan 0.035346297552498254
+
+```

@@ -1,0 +1,17 @@
+OUTPUT of code run 39 of at most 150:
+```
+candidate                    | TRAINING-side model (fitted, reproduces 94/100)          | ROBOT-side model (pessimistic), ideal shoulder        | with sh1 play
+original                     | succ  94 d50 0.033 osc   0 far   6 latch  18 | succ   5 d50 0.154 osc  95 far  90 latch   3 | succ   6 d50 0.105 osc  93 far  87 latch   4
+A  vel x0.1                  | succ  95 d50 0.031 osc   0 far   5 latch  26 | succ  96 d50 0.030 osc   0 far   4 latch  26 | succ  82 d50 0.034 osc   0 far  18 latch  23
+A  vel x0.25                 | succ  95 d50 0.031 osc   0 far   5 latch  26 | succ  90 d50 0.030 osc   6 far   7 latch  25 | succ  82 d50 0.035 osc   0 far  18 latch  22
+A1 joint-vel only x0.1       | succ  95 d50 0.033 osc   0 far   5 latch  21 | succ   7 d50 0.115 osc  92 far  93 latch   5 | succ  16 d50 0.082 osc  82 far  84 latch   8
+A2 tip-vel only x0.1         | succ  94 d50 0.032 osc   1 far   6 latch  16 | succ  56 d50 0.032 osc  41 far  10 latch  11 | succ  53 d50 0.032 osc  40 far  15 latch  20
+C  vel frame-average         | succ  95 d50 0.033 osc   0 far   5 latch  17 | succ  96 d50 0.031 osc   0 far   4 latch  17 | succ  86 d50 0.034 osc   0 far  14 latch  18
+C2 frame-average x0.5        | succ  95 d50 0.033 osc   0 far   5 latch  19 | succ  96 d50 0.031 osc   0 far   4 latch  18 | succ  84 d50 0.034 osc   0 far  16 latch  20
+B  route 0.8 only            | succ  99 d50 0.014 osc   0 far   1 latch  85 | succ  10 d50 0.166 osc  90 far  85 latch  10 | succ  13 d50 0.100 osc  86 far  82 latch  12
+A+B vel x0.1 + route 0.8     | succ  99 d50 0.013 osc   0 far   1 latch  86 | succ  99 d50 0.014 osc   0 far   1 latch  87 | succ  99 d50 0.015 osc   0 far   1 latch  79
+A+B vel x0 + route 0.8       | succ  99 d50 0.013 osc   0 far   1 latch  86 | succ  99 d50 0.014 osc   0 far   1 latch  87 | succ  99 d50 0.015 osc   0 far   1 latch  80
+C2+B avg x0.5 + route 0.8    | succ  99 d50 0.014 osc   0 far   1 latch  88 | succ  99 d50 0.015 osc   0 far   1 latch  88 | succ  99 d50 0.015 osc   0 far   1 latch  79
+time 168 s
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of code run 16 of at most 150:
+```
+tip_vel std: [0.158 0.077 0.264]  body contribution std: [0.014 0.069 0.063]  joint contribution std: [0.156 0.098 0.305]
+ang_vel[0] peak 4.63 Hz std 0.019
+lin_vel[0] peak 4.63 Hz std 0.006
+ang_vel[1] peak 4.63 Hz std 0.052
+lin_vel[1] peak 4.63 Hz std 0.011
+ang_vel[2] peak 4.63 Hz std 0.072
+lin_vel[2] peak 4.63 Hz std 0.014
+coherence ang_vel[0] vs wr1 qd at ~4.7 Hz: 0.41
+coherence ang_vel[1] vs wr1 qd at ~4.7 Hz: 0.25
+coherence ang_vel[2] vs wr1 qd at ~4.7 Hz: 0.43
+train r1: tip_vel std [0.021 0.024 0.032]  body-part std [0.052 0.074 0.071]
+body position std during oscillation (m): [0.0005 0.0005 0.0006]  quat std: [0.0007 0.0012 0.001  0.0013]
+
+```

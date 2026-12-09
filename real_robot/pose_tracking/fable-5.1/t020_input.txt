@@ -1,0 +1,25 @@
+OUTPUT of code run 19 of at most 150:
+```
+Surrogate on target initial states, with target taus vs training taus:
+r0 g0 REAL: dmin 0.064 last50 d 0.069 spd 0.09 | SUR-tauT: succ False dmin 0.069 last d 0.069 spd 0.00 held False | SUR-tauR: succ False d 0.069 spd 0.00 held False
+r1 g1 REAL: dmin 0.021 last50 d 0.038 spd 0.28 | SUR-tauT: succ True dmin 0.029 last d 0.034 spd 0.00 held False | SUR-tauR: succ True d 0.034 spd 0.01 held False
+r2 g2 REAL: dmin 0.012 last50 d 0.043 spd 0.29 | SUR-tauT: succ True dmin 0.021 last d 0.042 spd 0.00 held False | SUR-tauR: succ True d 0.042 spd 0.01 held False
+r3 g3 REAL: dmin 0.028 last50 d 0.048 spd 0.20 | SUR-tauT: succ True dmin 0.042 last d 0.048 spd 0.00 held False | SUR-tauR: succ True d 0.048 spd 0.01 held False
+r4 g0 REAL: dmin 0.067 last50 d 0.075 spd 0.13 | SUR-tauT: succ False dmin 0.073 last d 0.073 spd 0.00 held False | SUR-tauR: succ False d 0.073 spd 0.00 held False
+r5 g1 REAL: dmin 0.012 last50 d 0.039 spd 0.30 | SUR-tauT: succ True dmin 0.029 last d 0.034 spd 0.00 held False | SUR-tauR: succ True d 0.034 spd 0.01 held False
+r6 g2 REAL: dmin 0.020 last50 d 0.041 spd 0.24 | SUR-tauT: succ True dmin 0.020 last d 0.042 spd 0.00 held False | SUR-tauR: succ True d 0.042 spd 0.01 held False
+r7 g3 REAL: dmin 0.037 last50 d 0.050 spd 0.24 | SUR-tauT: succ True dmin 0.042 last d 0.048 spd 0.00 held False | SUR-tauR: succ True d 0.048 spd 0.01 held False
+r8 g0 REAL: dmin 0.066 last50 d 0.079 spd 0.23 | SUR-tauT: succ False dmin 0.068 last d 0.068 spd 0.00 held False | SUR-tauR: succ False d 0.068 spd 0.00 held False
+r9 g1 REAL: dmin 0.018 last50 d 0.039 spd 0.37 | SUR-tauT: succ True dmin 0.028 last d 0.032 spd 0.00 held False | SUR-tauR: succ True d 0.032 spd 0.01 held False
+r10 g2 REAL: dmin 0.019 last50 d 0.044 spd 0.31 | SUR-tauT: succ True dmin 0.025 last d 0.043 spd 0.00 held False | SUR-tauR: succ True d 0.043 spd 0.01 held False
+r11 g3 REAL: dmin 0.038 last50 d 0.054 spd 0.28 | SUR-tauT: succ True dmin 0.042 last d 0.048 spd 0.00 held False | SUR-tauR: succ True d 0.048 spd 0.01 held False
+r12 g0 REAL: dmin 0.064 last50 d 0.074 spd 0.22 | SUR-tauT: succ False dmin 0.071 last d 0.071 spd 0.00 held False | SUR-tauR: succ False d 0.071 spd 0.00 held False
+r13 g1 REAL: dmin 0.016 last50 d 0.042 spd 0.40 | SUR-tauT: succ True dmin 0.029 last d 0.034 spd 0.00 held False | SUR-tauR: succ True d 0.034 spd 0.01 held False
+r14 g2 REAL: dmin 0.019 last50 d 0.041 spd 0.29 | SUR-tauT: succ True dmin 0.023 last d 0.043 spd 0.00 held False | SUR-tauR: succ True d 0.044 spd 0.01 held False
+r15 g3 REAL: dmin 0.041 last50 d 0.054 spd 0.25 | SUR-tauT: succ True dmin 0.042 last d 0.048 spd 0.00 held False | SUR-tauR: succ True d 0.048 spd 0.01 held False
+r16 g0 REAL: dmin 0.075 last50 d 0.080 spd 0.17 | SUR-tauT: succ False dmin 0.075 last d 0.075 spd 0.00 held False | SUR-tauR: succ False d 0.075 spd 0.00 held False
+r17 g1 REAL: dmin 0.017 last50 d 0.036 spd 0.33 | SUR-tauT: succ True dmin 0.030 last d 0.034 spd 0.00 held False | SUR-tauR: succ True d 0.034 spd 0.00 held False
+r18 g2 REAL: dmin 0.018 last50 d 0.050 spd 0.26 | SUR-tauT: succ True dmin 0.023 last d 0.043 spd 0.00 held False | SUR-tauR: succ True d 0.044 spd 0.01 held False
+r19 g3 REAL: dmin 0.037 last50 d 0.055 spd 0.25 | SUR-tauT: succ True dmin 0.041 last d 0.048 spd 0.00 held False | SUR-tauR: succ True d 0.048 spd 0.01 held False
+
+```

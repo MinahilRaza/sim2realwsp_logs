@@ -1,0 +1,16 @@
+OUTPUT of code run 10 of at most 150:
+```
+tip_vel[0] peak freq 4.63 Hz, std 0.158
+tip_vel[1] peak freq 4.63 Hz, std 0.077
+tip_vel[2] peak freq 4.63 Hz, std 0.264
+sh0 qd peak 4.63 Hz std 0.113; action a0 std 0.016
+sh1 qd peak 5.21 Hz std 0.099; action a1 std 0.020
+el0 qd peak 4.63 Hz std 0.368; action a2 std 0.047
+el1 qd peak 4.63 Hz std 0.665; action a3 std 0.049
+wr0 qd peak 4.63 Hz std 0.369; action a4 std 0.047
+wr1 qd peak 4.63 Hz std 0.986; action a5 std 0.136
+train r1 action std after step 150: [0.004 0.005 0.008 0.008 0.008 0.025] qd std: [0.021 0.026 0.041 0.072 0.068 0.182]
+target r1 body actions near goal mean: [ 1.54 -0.42 -1.99]  train r1: [ 1.59 -0.43 -2.24]
+target r0 (goal0) body actions mean after 300: [ 1.6   0.41 -0.41]  train r0: [ 1.62  0.26 -0.58]
+
+```

@@ -1,0 +1,18 @@
+OUTPUT of code run 12 of at most 150:
+```
+TARGET: lag of reported arm_qd relative to finite-difference of arm_q (k>0 = qd lags), corr, gain
+1 sh0:k=+0 c=0.99 g=0.89 sh1:k=+0 c=0.97 g=0.89 el0:k=+0 c=0.99 g=0.95 el1:k=+0 c=0.99 g=0.90 wr0:k=+0 c=0.99 g=0.90 wr1:k=+0 c=0.99 g=0.89
+2 sh0:k=+0 c=0.99 g=0.87 sh1:k=+0 c=0.99 g=0.88 el0:k=+0 c=0.99 g=0.94 el1:k=+0 c=0.99 g=0.88 wr0:k=+0 c=0.99 g=0.91 wr1:k=+0 c=0.99 g=0.89
+5 sh0:k=+0 c=0.98 g=0.87 sh1:k=+0 c=0.97 g=0.88 el0:k=+0 c=0.98 g=0.90 el1:k=+0 c=0.98 g=0.88 wr0:k=+0 c=0.98 g=0.85 wr1:k=+0 c=0.99 g=0.86
+9 sh0:k=+0 c=0.99 g=0.91 sh1:k=+0 c=0.97 g=0.90 el0:k=+0 c=0.99 g=0.94 el1:k=+0 c=0.98 g=0.88 wr0:k=+0 c=0.98 g=0.88 wr1:k=+0 c=0.99 g=0.88
+13 sh0:k=+0 c=0.98 g=0.87 sh1:k=+0 c=0.97 g=0.87 el0:k=+0 c=0.98 g=0.92 el1:k=+0 c=0.98 g=0.84 wr0:k=+0 c=0.98 g=0.86 wr1:k=+0 c=0.99 g=0.83
+
+TRAINING: obs arm_qd (noisy) vs finite diff of obs arm_q_rel; and sim arm_qd vs sim arm_q
+1 sh0:k=-1 c=0.37 g=0.20 sh1:k=+1 c=0.46 g=0.26 el0:k=+0 c=0.93 g=0.86 el1:k=+0 c=0.90 g=0.84 wr0:k=+0 c=0.94 g=0.91 wr1:k=+0 c=0.94 g=0.91
+2 sh0:k=+0 c=0.95 g=0.90 sh1:k=+0 c=0.94 g=0.90 el0:k=+0 c=0.80 g=0.68 el1:k=+0 c=0.95 g=0.91 wr0:k=+0 c=0.92 g=0.87 wr1:k=+0 c=0.97 g=0.96
+3 sh0:k=+1 c=0.88 g=0.80 sh1:k=-1 c=0.85 g=0.75 el0:k=+0 c=0.85 g=0.75 el1:k=+0 c=0.95 g=0.92 wr0:k=+0 c=0.81 g=0.68 wr1:k=+0 c=0.95 g=0.93
+10 sh0:k=+0 c=0.94 g=0.90 sh1:k=+1 c=0.78 g=0.64 el0:k=+0 c=0.88 g=0.80 el1:k=+0 c=0.96 g=0.93 wr0:k=+0 c=0.94 g=0.89 wr1:k=+0 c=0.95 g=0.91
+20 sh0:k=+0 c=0.98 g=0.97 sh1:k=+0 c=0.96 g=0.93 el0:k=+0 c=0.96 g=0.93 el1:k=+0 c=0.94 g=0.90 wr0:k=+0 c=0.97 g=0.95 wr1:k=+0 c=0.98 g=0.96
+obs q vs measured q max diff: 1.0490417468034252e-07
+
+```

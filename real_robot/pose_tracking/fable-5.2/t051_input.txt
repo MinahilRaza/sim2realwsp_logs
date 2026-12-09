@@ -1,0 +1,17 @@
+OUTPUT of code run 50 of at most 150:
+```
+hold point goal 1: first-layer units active (pre>0): 213 of 512
+wr1 output <- wr1 velocity: total per-frame gain [-0.086  0.054  0.09   0.129 -0.07  -0.235] (rad per rad/s or m/s)
+   differencing strength: top 10 units carry 9%, top 30 21%, top 100 51%; top units [510, 149, 174, 193, 12, 390, 318, 448]
+   after averaging these columns in the top-30 units only: per-frame gain [-0.061  0.033  0.053  0.073 -0.06  -0.156]
+el0 output <- tip velocity z: total per-frame gain [ 0.04  -0.034 -0.079 -0.075  0.009  0.33 ] (rad per rad/s or m/s)
+   differencing strength: top 10 units carry 15%, top 30 36%, top 100 64%; top units [316, 232, 298, 247, 306, 489, 402, 397]
+   after averaging these columns in the top-30 units only: per-frame gain [ 0.043  0.003 -0.019 -0.026  0.016  0.176]
+wr1 output <- tip velocity y: total per-frame gain [-0.059 -0.002  0.093  0.033 -0.055 -0.152] (rad per rad/s or m/s)
+   differencing strength: top 10 units carry 10%, top 30 22%, top 100 50%; top units [149, 255, 99, 470, 107, 31, 162, 446]
+   after averaging these columns in the top-30 units only: per-frame gain [-0.017  0.01   0.044 -0.003 -0.065 -0.109]
+arm joint target shift per rad of body pitch reading (sh0..wr1): [-0.036  0.09   0.113 -0.155 -0.135 -0.026]; top 10 units carry 11%, top 50 34%, top 150 66%
+arm joint target shift per rad of body roll reading (sh0..wr1): [-0.129 -0.011  0.043 -0.019 -0.016  0.095]; top 10 units carry 12%, top 50 35%, top 150 67%
+check against direct finite difference (pitch): [-0.036  0.09   0.113 -0.155 -0.135 -0.026]
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 11 of at most 150:
+```
+std over steps 150-L, per joint: action-des, filtered goal, ref_q, sent, q
+sh0: des 0.046 goal 0.030 ref 0.008 sent 0.017 q 0.010   mean(q-ref)=-0.001
+sh1: des 0.036 goal 0.026 ref 0.009 sent 0.026 q 0.009   mean(q-ref)=+0.001
+el0: des 0.074 goal 0.055 ref 0.014 sent 0.038 q 0.015   mean(q-ref)=-0.001
+el1: des 0.136 goal 0.099 ref 0.035 sent 0.087 q 0.034   mean(q-ref)=+0.003
+wr0: des 0.085 goal 0.064 ref 0.020 sent 0.049 q 0.019   mean(q-ref)=+0.001
+wr1: des 0.381 goal 0.277 ref 0.058 sent 0.127 q 0.067   mean(q-ref)=-0.003
+wr1: max corr(des[t], q[t+k]) at k=-10 steps, corr=0.32;  corr at k=0: 0.28
+el1: max corr(des[t], q[t+k]) at k=9 steps, corr=0.73;  corr at k=0: 0.56
+el0: max corr(des[t], q[t+k]) at k=-1 steps, corr=0.78;  corr at k=0: 0.52
+
+```

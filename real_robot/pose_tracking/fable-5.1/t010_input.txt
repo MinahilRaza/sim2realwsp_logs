@@ -1,0 +1,61 @@
+OUTPUT of code run 9 of at most 150:
+```
+                 file  index  goal_id  ...  length near holding
+0  train_rollouts.npz      0        0  ...     400   no      no
+1  train_rollouts.npz      1        1  ...     400   57      57
+2  train_rollouts.npz      2        2  ...     400   42      42
+
+[3 rows x 9 columns]
+                    file  index  goal_id  chain    label end_reason  length near holding
+100  target_rollouts.npz      0        0      0  failure    stopped     915   no      no
+101  target_rollouts.npz      1        1      0  failure    stopped     409   54      54
+102  target_rollouts.npz      2        2      0  failure    stopped     405   37      39
+103  target_rollouts.npz      3        3      0  failure    stopped     150   42      44
+104  target_rollouts.npz      4        0      1  failure    stopped     686   no      no
+105  target_rollouts.npz      5        1      1  failure    stopped     470   52      53
+106  target_rollouts.npz      6        2      1  failure    stopped     418   39      39
+107  target_rollouts.npz      7        3      1  failure    stopped     128   42      44
+108  target_rollouts.npz      8        0      2  failure    stopped     284   no      no
+109  target_rollouts.npz      9        1      2  failure    stopped     337   61      63
+110  target_rollouts.npz     10        2      2  failure    stopped     378   38      40
+111  target_rollouts.npz     11        3      2  failure    stopped     138   41      45
+112  target_rollouts.npz     12        0      3  failure    stopped     285   no      no
+113  target_rollouts.npz     13        1      3  failure    stopped     382   54      54
+114  target_rollouts.npz     14        2      3  failure    stopped     285   39      40
+115  target_rollouts.npz     15        3      3  failure    stopped     184   43      43
+116  target_rollouts.npz     16        0      4  failure    stopped     233   no      no
+117  target_rollouts.npz     17        1      4  failure    stopped     368   59      61
+118  target_rollouts.npz     18        2      4  failure    stopped     408   37      38
+119  target_rollouts.npz     19        3      4  failure    stopped     171   42      44
+
+r0 g0 L=915 d0=0.616 dmin=0.064@851 near_frac=0.00 final: d_mean=0.069 d_max=0.072 spd_max=0.18 spd_mean=0.09 hold_frac=0.00 |a| max=1.30
+r1 g1 L=409 d0=0.451 dmin=0.021@130 near_frac=0.75 final: d_mean=0.038 d_max=0.055 spd_max=0.69 spd_mean=0.28 hold_frac=0.00 |a| max=1.17
+r2 g2 L=405 d0=0.461 dmin=0.012@49 near_frac=0.58 final: d_mean=0.043 d_max=0.071 spd_max=0.75 spd_mean=0.29 hold_frac=0.00 |a| max=1.14
+r3 g3 L=150 d0=0.432 dmin=0.028@55 near_frac=0.49 final: d_mean=0.048 d_max=0.059 spd_max=0.34 spd_mean=0.20 hold_frac=0.00 |a| max=0.98
+r4 g0 L=686 d0=0.621 dmin=0.067@272 near_frac=0.00 final: d_mean=0.075 d_max=0.081 spd_max=0.23 spd_mean=0.13 hold_frac=0.00 |a| max=1.31
+r5 g1 L=470 d0=0.451 dmin=0.012@95 near_frac=0.77 final: d_mean=0.039 d_max=0.055 spd_max=0.57 spd_mean=0.30 hold_frac=0.00 |a| max=1.14
+r6 g2 L=418 d0=0.464 dmin=0.020@48 near_frac=0.57 final: d_mean=0.041 d_max=0.053 spd_max=0.47 spd_mean=0.24 hold_frac=0.00 |a| max=1.19
+r7 g3 L=128 d0=0.431 dmin=0.037@54 near_frac=0.35 final: d_mean=0.050 d_max=0.059 spd_max=0.38 spd_mean=0.24 hold_frac=0.00 |a| max=0.94
+r8 g0 L=284 d0=0.621 dmin=0.066@189 near_frac=0.00 final: d_mean=0.079 d_max=0.096 spd_max=0.41 spd_mean=0.23 hold_frac=0.00 |a| max=1.33
+r9 g1 L=337 d0=0.446 dmin=0.018@107 near_frac=0.71 final: d_mean=0.039 d_max=0.067 spd_max=0.69 spd_mean=0.37 hold_frac=0.00 |a| max=1.18
+r10 g2 L=378 d0=0.463 dmin=0.019@50 near_frac=0.56 final: d_mean=0.044 d_max=0.063 spd_max=0.63 spd_mean=0.31 hold_frac=0.00 |a| max=1.14
+r11 g3 L=138 d0=0.428 dmin=0.038@113 near_frac=0.17 final: d_mean=0.054 d_max=0.063 spd_max=0.39 spd_mean=0.28 hold_frac=0.00 |a| max=0.94
+r12 g0 L=285 d0=0.611 dmin=0.064@211 near_frac=0.00 final: d_mean=0.074 d_max=0.082 spd_max=0.41 spd_mean=0.22 hold_frac=0.00 |a| max=1.34
+r13 g1 L=382 d0=0.442 dmin=0.016@97 near_frac=0.71 final: d_mean=0.042 d_max=0.070 spd_max=0.79 spd_mean=0.40 hold_frac=0.00 |a| max=1.21
+r14 g2 L=285 d0=0.471 dmin=0.019@52 near_frac=0.48 final: d_mean=0.041 d_max=0.068 spd_max=0.63 spd_mean=0.29 hold_frac=0.00 |a| max=1.20
+r15 g3 L=184 d0=0.419 dmin=0.041@127 near_frac=0.35 final: d_mean=0.054 d_max=0.064 spd_max=0.32 spd_mean=0.25 hold_frac=0.00 |a| max=0.91
+r16 g0 L=233 d0=0.593 dmin=0.075@227 near_frac=0.00 final: d_mean=0.080 d_max=0.087 spd_max=0.30 spd_mean=0.17 hold_frac=0.00 |a| max=1.35
+r17 g1 L=368 d0=0.444 dmin=0.017@126 near_frac=0.77 final: d_mean=0.036 d_max=0.065 spd_max=0.78 spd_mean=0.33 hold_frac=0.00 |a| max=1.17
+r18 g2 L=408 d0=0.463 dmin=0.018@49 near_frac=0.50 final: d_mean=0.050 d_max=0.070 spd_max=0.59 spd_mean=0.26 hold_frac=0.00 |a| max=1.16
+r19 g3 L=171 d0=0.424 dmin=0.037@99 near_frac=0.52 final: d_mean=0.055 d_max=0.069 spd_max=0.38 spd_mean=0.25 hold_frac=0.00 |a| max=1.14
+
+Training rollouts 0-3 and some others
+r0 g0 succ=False d0=0.621 dmin=0.069@259 final d_mean=0.075 d_max=0.081 spd_max=0.09 hold_frac=0.00 first_near=[-1 -1]
+r1 g1 succ=True d0=0.450 dmin=0.031@116 final d_mean=0.040 d_max=0.045 spd_max=0.10 hold_frac=0.00 first_near=[57 57]
+r2 g2 succ=True d0=0.456 dmin=0.038@198 final d_mean=0.044 d_max=0.049 spd_max=0.08 hold_frac=0.00 first_near=[42 42]
+r3 g3 succ=True d0=0.423 dmin=0.027@54 final d_mean=0.049 d_max=0.052 spd_max=0.06 hold_frac=0.00 first_near=[40 41]
+r10 g-1 succ=True d0=0.758 dmin=0.011@80 final d_mean=0.015 d_max=0.020 spd_max=0.06 hold_frac=0.72 first_near=[61 64]
+r20 g-1 succ=True d0=1.243 dmin=0.023@169 final d_mean=0.030 d_max=0.033 spd_max=0.06 hold_frac=0.00 first_near=[100 109]
+r30 g-1 succ=True d0=0.856 dmin=0.041@256 final d_mean=0.047 d_max=0.053 spd_max=0.08 hold_frac=0.00 first_near=[200 200]
+
+```

@@ -1,0 +1,15 @@
+OUTPUT of code run 55 of at most 150:
+```
+orig           | far100: gross  0 succ  14/100 | new200: gross  0 succ 155/200 | new150: gross  0 succ 127/150 | lib gross 1 succ 95
+D              | far100: gross  0 succ  17/100 | new200: gross  0 succ 159/200 | new150: gross  0 succ 130/150 | lib gross 1 succ 95
+D+err1.15      | far100: gross  0 succ  18/100 | new200: gross  0 succ 164/200 | new150: gross  0 succ 139/150 | lib gross 1 succ 96
+D+err1.2       | far100: gross  0 succ  19/100 | new200: gross  0 succ 166/200 | new150: gross  0 succ 141/150 | lib gross 1 succ 96
+D+err1.3       | far100: gross  0 succ  20/100 | new200: gross  0 succ 172/200 | new150: gross  0 succ 143/150 | lib gross 1 succ 96
+D+err1.4       | far100: gross  1 succ  23/100 | new200: gross  0 succ 175/200 | new150: gross  0 succ 145/150 | lib gross 0 succ 97
+D+err1.5       | far100: gross  6 succ  22/100 | new200: gross  0 succ 176/200 | new150: gross  0 succ 149/150 | lib gross 0 succ 98
+K3 (1.3,vg)    | far100: gross  0 succ  46/100 | new200: gross  0 succ 188/200 | new150: gross  0 succ 150/150 | lib gross 1 succ 96
+(1.2,vg)       | far100: gross  0 succ  37/100 | new200: gross  0 succ 182/200 | new150: gross  0 succ 149/150 | lib gross 1 succ 93
+(1.0,vg)       | far100: gross  0 succ  29/100 | new200: gross  0 succ 176/200 | new150: gross  0 succ 146/150 | lib gross 1 succ 85
+K5 (1.5,vg)    | far100: gross  6 succ  55/100 | new200: gross  0 succ 192/200 | new150: gross  0 succ 150/150 | lib gross 0 succ 97
+
+```

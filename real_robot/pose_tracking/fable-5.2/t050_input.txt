@@ -1,0 +1,19 @@
+OUTPUT of code run 49 of at most 150:
+```
+Which feature of the robot command path destabilises the ORIGINAL policy? Robot-side loop, 100 goals: oscillating / success (ideal shoulder | sh1 play)
+  robot path (10 Hz, look-ahead 0.2, traj 0.2)   osc  95 succ   5 | osc  93 succ   6
+  send every step, rest unchanged                osc  19 succ  78 | osc   0 succ  87
+  no look-ahead, rest unchanged                  osc   0 succ  96 | osc   0 succ  85
+  send every step + no look-ahead                osc   0 succ  96 | osc   0 succ  85
+  send every step + no look-ahead + traj 0.04    osc  46 succ  49 | osc  16 succ  71
+  10 Hz, no look-ahead, traj 0.1                 osc  69 succ  29 | osc  25 succ  67
+  10 Hz, look-ahead 0.1, traj 0.1                osc  91 succ   7 | osc  89 succ   9
+time 16 s
+
+Predicted static hold error of the SAVED policy for the 20 recorded target rollouts (own recorded goal position, body obs and gripper reading):
+  goal 0: original [0.072 0.072 0.073 0.073 0.078] -> saved [0.031 0.031 0.032 0.033 0.041]
+  goal 1: original [0.032 0.032 0.032 0.032 0.033] -> saved [0.015 0.015 0.015 0.015 0.015]
+  goal 2: original [0.042 0.043 0.042 0.043 0.044] -> saved [0.008 0.008 0.008 0.008 0.008]
+  goal 3: original [0.048 0.049 0.049 0.049 0.049] -> saved [0.008 0.008 0.009 0.009 0.007]
+
+```

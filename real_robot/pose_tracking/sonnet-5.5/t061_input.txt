@@ -1,0 +1,10 @@
+OUTPUT of code run 58 of at most 150:
+```
+aim k=.025                 lib 93/96 med 0.023 p95 0.044 | new200 192 med 0.019 | new150 150 med 0.018 | far100 60 med 0.047 gross 0 | 4g [0.048 0.012 0.019 0.027]
++ x-stretch 0.02 about 0.8 lib 94/96 med 0.025 p95 0.044 | new200 193 med 0.019 | new150 150 med 0.018 | far100 65 med 0.044 gross 0 | 4g [0.042 0.013 0.019 0.029]
++ x-stretch 0.04 about 0.8 lib 93/96 med 0.028 p95 0.049 | new200 194 med 0.021 | new150 150 med 0.018 | far100 68 med 0.043 gross 0 | 4g [0.037 0.013 0.019 0.031]
+err1.2 aim .025            lib 93/96 med 0.025 p95 0.045 | new200 190 med 0.020 | new150 149 med 0.018 | far100 57 med 0.048 gross 0 | 4g [0.049 0.014 0.02  0.029]
+err1.25 aim .025           lib 93/96 med 0.024 p95 0.045 | new200 190 med 0.019 | new150 149 med 0.018 | far100 58 med 0.048 gross 0 | 4g [0.049 0.013 0.019 0.028]
+err1.35 aim .025           lib 93/96 med 0.022 p95 0.043 | new200 193 med 0.019 | new150 150 med 0.017 | far100 64 med 0.046 gross 0 | 4g [0.047 0.011 0.019 0.02 ]
+
+```

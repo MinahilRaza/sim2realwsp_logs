@@ -1,0 +1,5 @@
+OUTPUT of code run 9 of at most 150:
+```
+['base_lin_vel', 'base_ang_vel', 'projected_gravity', 'body_pose', 'hist0_arm_q_rel', 'hist0_arm_qd', 'hist0_target_b', 'hist0_err5', 'hist0_tip_vel', 'hist1_arm_q_rel', 'hist1_arm_qd', 'hist1_target_b', 'hist1_err5', 'hist1_tip_vel', 'hist2_arm_q_rel', 'hist2_arm_qd', 'hist2_target_b', 'hist2_err5', 'hist2_tip_vel', 'hist3_arm_q_rel', 'hist3_arm_qd', 'hist3_target_b', 'hist3_err5', 'hist3_tip_vel', 'hist4_arm_q_rel', 'hist4_arm_qd', 'hist4_target_b', 'hist4_err5', 'hist4_tip_vel', 'hist5_arm_q_rel', 'hist5_arm_qd', 'hist5_target_b', 'hist5_err5', 'hist5_tip_vel', 'act_hist0', 'act_hist1', 'act_hist2', 'act_hist3', 'act_hist4', 'act_hist5', 'act_hist6', 'act_hist7', 'act_hist8', 'act_hist9']
+
+```

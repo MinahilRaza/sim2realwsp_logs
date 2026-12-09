@@ -1,0 +1,10 @@
+OUTPUT of code run 31 of at most 150:
+```
+pitch 5.0 R02 med -0.087
+pitch -5.0 R02 med 0.087
+a yaw-only box_rot mean|da| [0.024 0.01  0.008 0.005 0.    0.017 0.024 0.002]  sign flip vy,wz [0.008 0.004]
+b +5deg base pitch mean|da| [0.028 0.017 0.011 0.007 0.    0.031 0.04  0.003]  sign flip vy,wz [0.02  0.005]
+c ee_z+0.06 mean|da| [0.002 0.001 0.002 0.001 0.    0.001 0.002 0.   ]  sign flip vy,wz [0.001 0.001]
+d all + gravity mean|da| [0.023 0.011 0.012 0.007 0.001 0.027 0.033 0.004]  sign flip vy,wz [0.011 0.006]
+
+```

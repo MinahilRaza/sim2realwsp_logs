@@ -1,0 +1,8 @@
+OUTPUT of code run 42 of at most 150:
+```
+distortion 0-5 deg: n=1118 near kept next 1s=0.899  P(kick next 1s)=0.233  d(rbd) med=-0.004
+distortion 5-15 deg: n=2660 near kept next 1s=0.850  P(kick next 1s)=0.356  d(rbd) med=+0.005
+distortion 15-90 deg: n=806 near kept next 1s=0.876  P(kick next 1s)=0.270  d(rbd) med=-0.002
+TRAIN baseline: near kept 0.829 P(kick) 0.181
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 61 of at most 150:
+```
+D far: |dtheta| mean [0.105 0.06  0.065 0.133 0.133 0.369] p90 [0.219 0.13  0.148 0.29  0.268 0.777] | cmd-tip change mean 10.3 cm p90 18.6 | near-limit frac 0.167
+D TRAIN: far states n=1296 angle between commanded displacements median 9.6 deg p90 21.9; length ratio median 1.027 p10 0.739 p90 1.310 | first step: angle median 6.5 ratio median 1.158
+D vs C time-averaged hold commanded-tip difference (cm): mean 0.007 max 0.023
+robot hold reactivity |theta - own static intent| (rad): orig [0.029 0.021 0.05  0.09  0.092 0.234]  C [0.011 0.01  0.026 0.045 0.049 0.112]  D [0.007 0.006 0.016 0.027 0.029 0.068]
+static equilibria D vs C max diff (cm) 0.000
+D vs orig, TRAIN
+  max-joint |dtheta| (rad) mean/p90 by phase: {'far': (np.float64(0.2586), np.float64(0.6342), 9985), 'near_moving': (np.float64(0.0414), np.float64(0.0821), 6509), 'near_calm': (np.float64(0.0296), np.float64(0.0646), 23189)}
+  near_calm commanded-tip shift (cm) mean/p90/max [0.78 1.41 3.34]
+  body output |da| mean [0.051 0.053 0.057]
+
+```

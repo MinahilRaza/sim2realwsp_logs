@@ -1,0 +1,8 @@
+OUTPUT of code run 56 of at most 150:
+```
+A: far |dtheta| mean per joint [0.049 0.029 0.024 0.081 0.041 0.086] p90 [0.124 0.066 0.057 0.195 0.101 0.221] | cmd-tip change mean 4.6 cm p90 9.8 | frac cmds within 0.05 rad of a limit 0.254
+C1.2: far |dtheta| mean per joint [0.066 0.039 0.041 0.086 0.08  0.213] p90 [0.138 0.084 0.092 0.189 0.166 0.459] | cmd-tip change mean 6.5 cm p90 12.0 | frac cmds within 0.05 rad of a limit 0.204
+C1.35: far |dtheta| mean per joint [0.09  0.051 0.059 0.113 0.116 0.334] p90 [0.192 0.11  0.138 0.235 0.242 0.713] | cmd-tip change mean 8.8 cm p90 15.9 | frac cmds within 0.05 rad of a limit 0.180
+orig: frac cmds within 0.05 rad of limit 0.278
+
+```

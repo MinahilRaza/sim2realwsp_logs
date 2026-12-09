@@ -1,0 +1,18 @@
+OUTPUT of code run 44 of at most 150:
+```
+velocity pathway gains |G| at 4.6 Hz / 1 Hz (sum of |.| over the 6 arm outputs), per input channel
+qd[0]: orig: 0.121/0.099  A0.25: 0.031/0.025  B: 0.058/0.097  C0.5: 0.029/0.049
+qd[1]: orig: 0.183/0.163  A0.25: 0.047/0.042  B: 0.095/0.161  C0.5: 0.048/0.081
+qd[2]: orig: 0.149/0.171  A0.25: 0.037/0.044  B: 0.100/0.170  C0.5: 0.050/0.085
+qd[3]: orig: 0.142/0.071  A0.25: 0.037/0.018  B: 0.037/0.063  C0.5: 0.019/0.031
+qd[4]: orig: 0.124/0.081  A0.25: 0.032/0.021  B: 0.049/0.083  C0.5: 0.025/0.042
+qd[5]: orig: 0.146/0.062  A0.25: 0.038/0.016  B: 0.036/0.060  C0.5: 0.018/0.030
+tip_vel[0]: orig: 0.297/0.284  A0.25: 0.078/0.076  B: 0.176/0.298  C0.5: 0.088/0.150
+tip_vel[1]: orig: 0.260/0.167  A0.25: 0.068/0.042  B: 0.091/0.153  C0.5: 0.045/0.077
+tip_vel[2]: orig: 0.902/0.561  A0.25: 0.235/0.145  B: 0.322/0.546  C0.5: 0.162/0.274
+orig     reach<0.05 in 81% of cases, median first-near step 71, median max dist after first near 0.100, mean|Δa| 0.0715
+A0.25    reach<0.05 in 90% of cases, median first-near step 79, median max dist after first near 0.049, mean|Δa| 0.0011
+B        reach<0.05 in 90% of cases, median first-near step 77, median max dist after first near 0.049, mean|Δa| 0.0012
+C0.5     reach<0.05 in 90% of cases, median first-near step 77, median max dist after first near 0.050, mean|Δa| 0.0011
+
+```

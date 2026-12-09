@@ -1,0 +1,8 @@
+OUTPUT of code run 42 of at most 150:
+```
+B lat3     target 15/20 (g1-3 15/15) train 23/25 | #max-spd>0.2: 0 | median final d train 0.033
+A0.25 lat3 target 15/20 (g1-3 15/15) train 22/25 | #max-spd>0.2: 0 | median final d train 0.029
+C0.5 lat3  target 15/20 (g1-3 15/15) train 23/25 | #max-spd>0.2: 0 | median final d train 0.033
+time 116s
+
+```

@@ -1,0 +1,10 @@
+OUTPUT of code run 46 of at most 150:
+```
+TRAIN hold goal shift 1cm x: arm cmd tip moves 0.62 cm, body-induced 0.14 cm -> body share 0.18  (median per-state share 0.15)
+TRAIN hold goal shift 1cm y: arm cmd tip moves 0.58 cm, body-induced 0.17 cm -> body share 0.23  (median per-state share 0.05)
+TRAIN hold goal shift 1cm z: arm cmd tip moves 0.66 cm, body-induced 0.19 cm -> body share 0.22  (median per-state share 0.18)
+ROBOT hold goal shift 1cm x: arm cmd tip moves 0.66 cm, body-induced 0.00 cm -> body share 0.00  (median per-state share 0.00)
+ROBOT hold goal shift 1cm y: arm cmd tip moves 0.60 cm, body-induced 0.06 cm -> body share 0.09  (median per-state share 0.08)
+ROBOT hold goal shift 1cm z: arm cmd tip moves 0.64 cm, body-induced 0.14 cm -> body share 0.18  (median per-state share 0.24)
+
+```

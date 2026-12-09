@@ -1,0 +1,7 @@
+OUTPUT of code run 40 of at most 150:
+```
+time-averaged commanded-tip shift over last 2 s (cm): mean 0.03 p90 0.05 max 0.08
+component toward goal (cm): mean +0.00 p10 -0.02 p90 +0.02
+orig commanded-tip-to-goal dist (cm) mean 3.52; edited 3.51
+
+```

@@ -1,0 +1,22 @@
+OUTPUT of code run 7 of at most 150:
+```
+20 (915, 410)
+['t', 'err', 'arm_sh1', 'arm_el0', 'raw_0', 'raw_1', 'raw_2', 'raw_3', 'raw_4', 'raw_5', 'raw_6', 'raw_7', 'raw_8', 'ref_0', 'ref_1', 'ref_2', 'ref_3', 'ref_4', 'ref_5', 'body_pitch_des', 'body_roll_des', 'body_height_des', 'meas_height', 'body_pitch_sent', 'body_roll_sent', 'body_height_sent', 'step', 'loop_t', 'goal_index', 'run_index', 'rl_active', 'policy_ran', 'manual_arm_motion', 'is_down', 'goal_anchor[0]', 'goal_anchor[1]', 'goal_anchor[2]', 'dist_tip_goal', 'tip_to_goal_b[0]', 'tip_to_goal_b[1]', 'tip_to_goal_b[2]', 'dist_body_goal_xy', 'policy_error', 'current_target_b[0]', 'current_target_b[1]', 'current_target_b[2]', 'goal_anchor_xy_odom[0]', 'goal_anchor_xy_odom[1]', 'goal_anchor_yaw', 'goal_odom_xy_height[0]', 'goal_odom_xy_height[1]', 'goal_odom_xy_height[2]', 'tip_b[0]', 'tip_b[1]', 'tip_b[2]', 'position[0]', 'position[1]', 'position[2]', 'quat_wxyz[0]', 'quat_wxyz[1]', 'quat_wxyz[2]', 'quat_wxyz[3]', 'lin_vel_b[0]', 'lin_vel_b[1]', 'lin_vel_b[2]', 'ang_vel_b[0]', 'ang_vel_b[1]', 'ang_vel_b[2]', 'leg_q[0]', 'leg_q[1]', 'leg_q[2]', 'leg_q[3]', 'leg_q[4]', 'leg_q[5]', 'leg_q[6]', 'leg_q[7]', 'leg_q[8]', 'leg_q[9]', 'leg_q[10]', 'leg_q[11]', 'leg_qd[0]', 'leg_qd[1]', 'leg_qd[2]', 'leg_qd[3]', 'leg_qd[4]', 'leg_qd[5]', 'leg_qd[6]', 'leg_qd[7]', 'leg_qd[8]', 'leg_qd[9]', 'leg_qd[10]', 'leg_qd[11]', 'arm_q[0]', 'arm_q[1]', 'arm_q[2]', 'arm_q[3]', 'arm_q[4]', 'arm_q[5]', 'arm_q[6]', 'arm_qd[0]', 'arm_qd[1]', 'arm_qd[2]', 'arm_qd[3]', 'arm_qd[4]', 'arm_qd[5]', 'arm_qd[6]', 'policy_arm_des[0]', 'policy_arm_des[1]', 'policy_arm_des[2]', 'policy_arm_des[3]', 'policy_arm_des[4]', 'policy_arm_des[5]', 'arm_ref_target[0]', 'arm_ref_target[1]', 'arm_ref_target[2]', 'arm_ref_target[3]', 'arm_ref_target[4]', 'arm_ref_target[5]', 'arm_ref_q[0]', 'arm_ref_q[1]', 'arm_ref_q[2]', 'arm_ref_q[3]', 'arm_ref_q[4]', 'arm_ref_q[5]', 'arm_ref_v[0]', 'arm_ref_v[1]', 'arm_ref_v[2]', 'arm_ref_v[3]', 'arm_ref_v[4]', 'arm_ref_v[5]', 'arm_ref_desired[0]', 'arm_ref_desired[1]', 'arm_ref_desired[2]', 'arm_ref_desired[3]', 'arm_ref_desired[4]', 'arm_ref_desired[5]', 'arm_ref_goal[0]', 'arm_ref_goal[1]', 'arm_ref_goal[2]', 'arm_ref_goal[3]', 'arm_ref_goal[4]', 'arm_ref_goal[5]', 'hold_held', 'hold_action[0]', 'hold_action[1]', 'hold_action[2]', 'hold_action[3]', 'hold_action[4]', 'hold_action[5]', 'hold_action[6]', 'hold_action[7]', 'hold_action[8]', 'sent_arm_t', 'sent_arm_duration', 'sent_arm[0]', 'sent_arm[1]', 'sent_arm[2]', 'sent_arm[3]', 'sent_arm[4]', 'sent_arm[5]']
+obs match: 4.440892098500626e-16
+    step             t  ...    sent_arm_t  sent_arm_duration
+0   1415  1.796136e+09  ...  1.796136e+09                0.2
+1   1416  1.796136e+09  ...  1.796136e+09                0.2
+2   1417  1.796136e+09  ...  1.796136e+09                0.2
+3   1418  1.796136e+09  ...  1.796136e+09                0.2
+4   1419  1.796136e+09  ...  1.796136e+09                0.2
+5   1420  1.796136e+09  ...  1.796136e+09                0.2
+6   1421  1.796136e+09  ...  1.796136e+09                0.2
+7   1422  1.796136e+09  ...  1.796136e+09                0.2
+8   1423  1.796136e+09  ...  1.796136e+09                0.2
+9   1424  1.796136e+09  ...  1.796136e+09                0.2
+10  1425  1.796136e+09  ...  1.796136e+09                0.2
+11  1426  1.796136e+09  ...  1.796136e+09                0.2
+
+[12 rows x 7 columns]
+
+```

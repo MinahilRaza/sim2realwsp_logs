@@ -1,0 +1,7 @@
+OUTPUT of code run 25 of at most 150:
+```
+vx TARGET d=7 steps tau=0.148s gain=1.06 mse=0.0024  | TRAIN d=3 tau=0.057s gain=0.97 mse=0.0012
+vy TARGET d=19 steps tau=0.124s gain=0.93 mse=0.0049  | TRAIN d=1 tau=0.119s gain=1.02 mse=0.0020
+wz TARGET d=8 steps tau=0.027s gain=0.98 mse=0.0045  | TRAIN d=0 tau=0.105s gain=0.94 mse=0.0132
+
+```

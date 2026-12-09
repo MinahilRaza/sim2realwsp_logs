@@ -1,0 +1,53 @@
+OUTPUT of code run 5 of at most 150:
+```
+train keys: ['obs', 'actions', 't', 'length', 'success', 'phases', 'phase_first_step', 'phase_names', 'goal', 'goal_id', 'chain', 'obs_fields', 'end_reason', 'filtered_goal', 'reference_goal', 'reference_q', 'reference_qd', 'pd_target', 'arm_q', 'arm_qd', 'hold_held']
+target keys: ['obs', 'actions', 't', 'length', 'success', 'phases', 'phase_first_step', 'phase_names', 'goal', 'goal_id', 'chain', 'obs_fields', 'end_reason']
+OBS_FIELDS: {'base_lin_vel': (0, 3), 'base_ang_vel': (3, 6), 'projected_gravity': (6, 9), 'body_pose': (9, 12), 'hist0_arm_q_rel': (12, 19), 'hist0_arm_qd': (19, 26), 'hist0_target_b': (26, 29), 'hist0_err5': (29, 32), 'hist0_tip_vel': (32, 35), 'hist1_arm_q_rel': (35, 42), 'hist1_arm_qd': (42, 49), 'hist1_target_b': (49, 52), 'hist1_err5': (52, 55), 'hist1_tip_vel': (55, 58), 'hist2_arm_q_rel': (58, 65), 'hist2_arm_qd': (65, 72), 'hist2_target_b': (72, 75), 'hist2_err5': (75, 78), 'hist2_tip_vel': (78, 81), 'hist3_arm_q_rel': (81, 88), 'hist3_arm_qd': (88, 95), 'hist3_target_b': (95, 98), 'hist3_err5': (98, 101), 'hist3_tip_vel': (101, 104), 'hist4_arm_q_rel': (104, 111), 'hist4_arm_qd': (111, 118), 'hist4_target_b': (118, 121), 'hist4_err5': (121, 124), 'hist4_tip_vel': (124, 127), 'hist5_arm_q_rel': (127, 134), 'hist5_arm_qd': (134, 141), 'hist5_target_b': (141, 144), 'hist5_err5': (144, 147), 'hist5_tip_vel': (147, 150), 'act_hist0': (150, 159), 'act_hist1': (159, 168), 'act_hist2': (168, 177), 'act_hist3': (177, 186), 'act_hist4': (186, 195), 'act_hist5': (195, 204), 'act_hist6': (204, 213), 'act_hist7': (213, 222), 'act_hist8': (222, 231), 'act_hist9': (231, 240)}
+train len: [400 400 400 400 400 400 400 400 400 400 400 400 400 400 400 400 400 400
+ 400 400 400 400 400 400 400 400 400 400 400 400 400 400 400 400 400 400
+ 400 400 400 400 400 400 400 400 400 400 400 400 400 400 400 400 400 400
+ 400 400 400 400 400 400 400 400 400 400 400 400  83 400 400 400 400 400
+ 400 400 400 400 400 400 400 400 400 400 400 400 400 400 400 400 400 400
+ 400 400 400 400 400 400 400 400 400 400] 
+success: 94 end_reason: (array(['contact', 'time_out'], dtype='<U8'), array([ 1, 99]))
+target len: [915 409 405 150 686 470 418 128 284 337 378 138 285 382 285 184 233 368
+ 408 171] 
+success: 0 [0 1 2 3 0 1 2 3 0 1 2 3 0 1 2 3 0 1 2 3] [0 0 0 0 1 1 1 1 2 2 2 2 3 3 3 3 4 4 4 4]
+target t diffs (median, max) per rollout:
+0 0 915 dur=19.89s med_dt=20.1ms p95=40.8ms max=59.5ms
+1 1 409 dur=8.91s med_dt=20.0ms p95=41.0ms max=74.8ms
+2 2 405 dur=8.83s med_dt=20.1ms p95=41.2ms max=51.9ms
+3 3 150 dur=3.24s med_dt=19.6ms p95=40.5ms max=45.1ms
+4 0 686 dur=14.87s med_dt=20.1ms p95=40.8ms max=56.4ms
+5 1 470 dur=10.41s med_dt=19.9ms p95=42.7ms max=54.1ms
+6 2 418 dur=9.08s med_dt=19.9ms p95=41.0ms max=61.7ms
+7 3 128 dur=2.74s med_dt=20.1ms p95=39.9ms max=42.3ms
+8 0 284 dur=6.19s med_dt=19.8ms p95=41.6ms max=54.0ms
+9 1 337 dur=7.36s med_dt=20.1ms p95=41.9ms max=56.0ms
+10 2 378 dur=8.24s med_dt=20.0ms p95=41.3ms max=60.6ms
+11 3 138 dur=3.04s med_dt=19.9ms p95=43.0ms max=62.9ms
+12 0 285 dur=6.25s med_dt=19.9ms p95=43.1ms max=47.8ms
+13 1 382 dur=8.58s med_dt=20.0ms p95=45.0ms max=55.8ms
+14 2 285 dur=6.25s med_dt=20.1ms p95=42.6ms max=49.2ms
+15 3 184 dur=3.96s med_dt=20.1ms p95=40.8ms max=43.7ms
+16 0 233 dur=5.07s med_dt=20.0ms p95=41.5ms max=48.7ms
+17 1 368 dur=8.10s med_dt=20.0ms p95=41.6ms max=77.7ms
+18 2 408 dur=8.94s med_dt=20.1ms p95=42.5ms max=60.3ms
+19 3 171 dur=3.72s med_dt=19.8ms p95=42.6ms max=45.8ms
+   duration  repeat   t_rel_s  step_fraction
+0       0.1       0  0.018346       0.000092
+1       0.1       0  0.026719       0.007739
+2       0.1       0  0.032273       0.016640
+3       0.1       0  0.048988       0.068801
+4       0.1       0  0.056746       0.272418
+          duration       repeat      t_rel_s  step_fraction
+count  1622.000000  1622.000000  1622.000000    1622.000000
+mean      0.147411     2.548089     0.601967       0.919750
+std       0.049948     1.723973     0.342661       0.222630
+min       0.100000     0.000000     0.012556      -0.000207
+25%       0.100000     1.000000     0.308549       0.983529
+50%       0.100000     3.000000     0.595718       0.986153
+75%       0.200000     4.000000     0.900195       0.994583
+max       0.200000     5.000000     1.199395       1.010829
+
+```

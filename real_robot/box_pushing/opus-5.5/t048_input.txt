@@ -1,0 +1,16 @@
+OUTPUT of code run 47 of at most 150:
+```
+W0 changed entries 3072 of 23552
+b0 changed entries 0 of 512
+W1 changed entries 0 of 131072
+b1 changed entries 0 of 256
+W2 changed entries 0 of 32768
+b2 changed entries 0 of 128
+W3 changed entries 384 of 1024
+b3 changed entries 3 of 8
+W0 changed columns [ 0  1  5 34 35 36]
+W3 changed rows [0 1 2]
+saved == WAB on target obs: 0.0
+720
+
+```

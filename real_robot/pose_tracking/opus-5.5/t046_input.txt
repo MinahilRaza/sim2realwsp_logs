@@ -1,0 +1,7 @@
+OUTPUT of code run 45 of at most 150:
+```
+err x1.3 (on top of A): TRAIN cmd tip-goal 2.91 cm (A alone 3.19), frac improved 0.98; TG g1 3.35 TG g2 4.17 TG g3 4.89 | robot loop cross [low|mid|high] osc [0.45|0.00|0.60] calm [0.33|0.00|0.47]
+err x1.5 (on top of A): TRAIN cmd tip-goal 2.73 cm (A alone 3.19), frac improved 0.99; TG g1 3.17 TG g2 3.95 TG g3 4.71 | robot loop cross [low|mid|high] osc [0.44|0.00|0.60] calm [0.30|0.00|0.47]
+err x2.0 (on top of A): TRAIN cmd tip-goal 2.34 cm (A alone 3.19), frac improved 0.99; TG g1 2.79 TG g2 3.44 TG g3 4.29 | robot loop cross [low|mid|high] osc [0.40|0.00|0.60] calm [0.24|0.00|0.46]
+
+```

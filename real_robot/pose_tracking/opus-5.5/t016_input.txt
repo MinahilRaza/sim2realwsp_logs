@@ -1,0 +1,26 @@
+OUTPUT of code run 15 of at most 150:
+```
+TRAIN (arm_q end of step k vs reference_q end of step k)
+1 lag steps 1 rms@0 0.0067 rms@best 0.0030 hold_held frac 0.00
+2 lag steps 1 rms@0 0.0108 rms@best 0.0063 hold_held frac 0.00
+3 lag steps 1 rms@0 0.0076 rms@best 0.0040 hold_held frac 0.00
+4 lag steps 1 rms@0 0.0055 rms@best 0.0024 hold_held frac 0.00
+5 lag steps 1 rms@0 0.0139 rms@best 0.0077 hold_held frac 0.00
+6 lag steps 1 rms@0 0.0159 rms@best 0.0131 hold_held frac 0.00
+7 lag steps 1 rms@0 0.0145 rms@best 0.0088 hold_held frac 0.00
+8 lag steps 1 rms@0 0.0160 rms@best 0.0094 hold_held frac 0.00
+9 lag steps 1 rms@0 0.0137 rms@best 0.0065 hold_held frac 0.00
+10 lag steps 2 rms@0 0.0098 rms@best 0.0046 hold_held frac 0.72
+TARGET (arm_q of row k+1 = end of step k, vs arm_ref_q row k)
+1 lag steps 2 rms@0 0.0265 rms@best 0.0245
+2 lag steps 1 rms@0 0.0295 rms@best 0.0288
+5 lag steps 2 rms@0 0.0296 rms@best 0.0258
+6 lag steps 1 rms@0 0.0287 rms@best 0.0279
+9 lag steps 2 rms@0 0.0272 rms@best 0.0245
+10 lag steps 1 rms@0 0.0305 rms@best 0.0292
+13 lag steps 2 rms@0 0.0296 rms@best 0.0281
+14 lag steps 1 rms@0 0.0313 rms@best 0.0301
+17 lag steps 2 rms@0 0.0284 rms@best 0.0252
+18 lag steps 2 rms@0 0.0306 rms@best 0.0290
+
+```

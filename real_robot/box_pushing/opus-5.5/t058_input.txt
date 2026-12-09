@@ -1,0 +1,25 @@
+OUTPUT of code run 57 of at most 150:
+```
+     k     n  vt_off  meas_off  vt_off_near  vt_off_far  vt_off_sh0pos  vt_off_sh0neg  vt_off_turn
+0    0   560  0.0093    0.0098      -0.0049      0.0137         0.0125         0.0022       0.0095
+1    1   390  0.0133    0.0119      -0.0127      0.0162         0.0132         0.0102       0.0131
+2    2   344  0.0084    0.0176          NaN      0.0093         0.0044         0.0133       0.0081
+3    3   898  0.0126    0.0057       0.0154      0.0118         0.0118         0.0081       0.0126
+4    4    35  0.0365    0.0101          NaN         NaN         0.0365            NaN       0.0365
+5    5  1514  0.0120    0.0153       0.0085      0.0121         0.0126         0.0049       0.0113
+6    6  1269  0.0148    0.0026       0.0138      0.0155         0.0160         0.0172       0.0150
+7    7     9  0.0514   -0.0036          NaN         NaN            NaN            NaN          NaN
+8    8  2901  0.0136    0.0128       0.0051      0.0154         0.0166         0.0074       0.0132
+9    9   324  0.0190    0.0117       0.0077      0.0242         0.0211         0.0034       0.0215
+10  10   704  0.0129    0.0106       0.0166      0.0106         0.0108         0.0110       0.0126
+11  11  1189  0.0150    0.0092       0.0166      0.0144         0.0142         0.0189       0.0144
+12  12  1866  0.0130    0.0067       0.0126      0.0131         0.0124         0.0105       0.0130
+13  13   378  0.0194    0.0025       0.0072      0.0214         0.0214         0.0129       0.0199
+14  14   123  0.0163    0.0119          NaN      0.0182            NaN            NaN       0.0163
+15  15   296  0.0132    0.0087       0.0111      0.0136         0.0148        -0.0004       0.0122
+median over rollouts: {'vt_off': 0.0134, 'meas_off': 0.01, 'vt_off_near': 0.0098, 'vt_off_far': 0.014, 'vt_off_sh0pos': 0.0137, 'vt_off_sh0neg': 0.0102, 'vt_off_turn': 0.0131}
+train walk offset: all 0.0035 near 0.0041 far 0.0030 sh0>0.2 0.0055 sh0<-0.2 0.0024 turning 0.0037
+
+```
+
+THE CONVERSATION IS GETTING LONG: after your next reply it will be closed and a new one started (task text, your readout and your notebook; earlier outputs are not kept). Before that, write what you have learned so far to /work/readout.md: everything you derived from reading /data (the robot logs, the robot code, the step test, the training code, the rollouts), with the facts and numbers you rely on, the column meanings and code details you use, what you have tested and the results, and your open questions. Write it so that you will not need to read those files again. Also bring /work/notes.md up to date. Reply with the HYPOTHESIS line, a short explanation and exactly one ```python block that writes these files. This code run does not count against your budget.

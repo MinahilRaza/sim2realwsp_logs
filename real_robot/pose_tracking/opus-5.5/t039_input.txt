@@ -1,0 +1,8 @@
+OUTPUT of code run 38 of at most 150:
+```
+['W0']
+max |W0 diff| outside velocity cols: 0.0
+col ratio checks: [0.5] 0.0 [0.5]
+['W0.npy']
+
+```

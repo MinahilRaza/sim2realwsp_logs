@@ -1,0 +1,21 @@
+OUTPUT of code run 26 of at most 150:
+```
+ 0 pre-contact n=510 bspd med=0.0309 p90=0.1320 | tilt med=5.90 p99=6.98 max=8.11 | box z med=0.353 | slide 1s after contact med=0.027
+ 1 pre-contact n=39 bspd med=0.0018 p90=0.2200 | tilt med=4.45 p99=8.57 max=12.02 | box z med=0.346 | slide 1s after contact med=0.062
+ 2 pre-contact n=92 bspd med=0.0076 p90=0.3679 | tilt med=4.82 p99=7.84 max=9.17 | box z med=0.351 | slide 1s after contact med=0.018
+ 3 pre-contact n=461 bspd med=0.0014 p90=0.0206 | tilt med=5.62 p99=7.41 max=10.63 | box z med=0.351 | slide 1s after contact med=0.008
+ 4 pre-contact n=678 bspd med=0.0022 p90=0.1084 | tilt med=5.02 p99=7.51 max=8.79 | box z med=0.352 | slide 1s after contact med=0.012
+ 5 pre-contact n=270 bspd med=0.0016 p90=0.2018 | tilt med=4.95 p99=8.67 max=9.98 | box z med=0.349 | slide 1s after contact med=0.021
+ 6 pre-contact n=26 bspd med=0.0888 p90=0.2234 | tilt med=4.33 p99=7.38 max=9.45 | box z med=0.342 | slide 1s after contact med=0.014
+ 7 pre-contact n=584 bspd med=0.0032 p90=0.1728 | tilt med=4.36 p99=5.21 max=5.73 | box z med=0.339 | slide 1s after contact med=0.163
+ 8 pre-contact n=226 bspd med=0.0032 p90=0.0063 | tilt med=5.02 p99=8.32 max=9.85 | box z med=0.344 | slide 1s after contact med=0.009
+ 9 pre-contact n=16 bspd med=0.0009 p90=0.0020 | tilt med=4.28 p99=6.43 max=12.48 | box z med=0.337 | slide 1s after contact med=0.006
+10 pre-contact n=1 bspd med=0.0006 p90=0.0006 | tilt med=4.76 p99=6.38 max=8.11 | box z med=0.346 | slide 1s after contact med=0.031
+11 pre-contact n=272 bspd med=0.0060 p90=0.0787 | tilt med=4.44 p99=6.39 max=8.53 | box z med=0.341 | slide 1s after contact med=0.014
+12 pre-contact n=820 bspd med=0.0008 p90=0.0016 | tilt med=4.42 p99=7.25 max=37.56 | box z med=0.351 | slide 1s after contact med=0.005
+13 pre-contact n=81 bspd med=0.0010 p90=0.0021 | tilt med=4.16 p99=6.46 max=20.65 | box z med=0.349 | slide 1s after contact med=0.029
+14 pre-contact n=28 bspd med=0.0014 p90=0.0127 | tilt med=5.50 p99=7.24 max=8.20 | box z med=0.351 | slide 1s after contact med=0.054
+15 pre-contact n=360 bspd med=0.0090 p90=0.2383 | tilt med=5.82 p99=7.66 max=9.63 | box z med=0.351 | slide 1s after contact med=0.009
+TRAIN slide 1s after contact median 0.002058144 p90 0.08261654
+
+```

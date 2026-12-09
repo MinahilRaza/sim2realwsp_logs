@@ -1,0 +1,10 @@
+OUTPUT of code run 39 of at most 150:
+```
+batched FK max diff: 4.141451404038321e-08 2.0893162533397458e-08
+batch time for 3 rollouts: 1.9s
+r1: single final d 0.128 spd 1.69 | batch final d 0.128 spd 1.69
+r2: single final d 0.042 spd 0.19 | batch final d 0.042 spd 0.19
+r3: single final d 0.046 spd 0.60 | batch final d 0.046 spd 0.60
+batch time for 50 rollouts: 39.9s  succ 5
+
+```

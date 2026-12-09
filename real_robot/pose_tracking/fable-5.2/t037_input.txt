@@ -1,0 +1,17 @@
+OUTPUT of code run 36 of at most 150:
+```
+timing for 4 rollouts 1.2 s
+Robot-side loop (pessimistic), 100 training goals from their recorded start poses (arm at rest), 8 s
+original                   ideal success   5/100 | final dist p50 0.154 p90 0.314 | still oscillating (vmax>0.2)  95 | dist>0.05  90 | latched   3
+original                   play  success   6/100 | final dist p50 0.105 p90 0.277 | still oscillating (vmax>0.2)  93 | dist>0.05  87 | latched   4
+vel x0.1                   ideal success  96/100 | final dist p50 0.030 p90 0.047 | still oscillating (vmax>0.2)   0 | dist>0.05   4 | latched  26
+vel x0.1                   play  success  82/100 | final dist p50 0.034 p90 0.060 | still oscillating (vmax>0.2)   0 | dist>0.05  18 | latched  23
+vel x0.1 + route 0.8       ideal success  99/100 | final dist p50 0.014 p90 0.021 | still oscillating (vmax>0.2)   0 | dist>0.05   1 | latched  87
+vel x0.1 + route 0.8       play  success  99/100 | final dist p50 0.015 p90 0.028 | still oscillating (vmax>0.2)   0 | dist>0.05   1 | latched  79
+vel x0 + route 0.8         ideal success  99/100 | final dist p50 0.014 p90 0.021 | still oscillating (vmax>0.2)   0 | dist>0.05   1 | latched  87
+vel x0 + route 0.8         play  success  99/100 | final dist p50 0.015 p90 0.029 | still oscillating (vmax>0.2)   0 | dist>0.05   1 | latched  80
+vel x0.25 + route 0.8      ideal success  96/100 | final dist p50 0.014 p90 0.025 | still oscillating (vmax>0.2)   3 | dist>0.05   3 | latched  86
+vel x0.25 + route 0.8      play  success  99/100 | final dist p50 0.015 p90 0.029 | still oscillating (vmax>0.2)   0 | dist>0.05   1 | latched  79
+total time 46 s
+
+```

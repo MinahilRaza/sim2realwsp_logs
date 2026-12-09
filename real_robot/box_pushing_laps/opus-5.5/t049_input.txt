@@ -1,0 +1,9 @@
+OUTPUT of code run 48 of at most 150:
+```
+                         n  A_dirchange  A_speed_ratio  A_arm_maxdiff  noComp_vs_A_dirchange  noComp_signflip_vywz
+phase                                                                                                             
+approach              4538        0.373          0.931            0.0                  0.448                 0.027
+near goal            12844        0.667          0.891            0.0                  0.654                 0.068
+push(not near goal)  73909        0.546          0.907            0.0                  0.511                 0.090
+
+```

@@ -1,0 +1,9 @@
+HYPOTHESIS: The main cause is the target controller's ±0.15 per-component velocity cap, which distorts the direction and curvature of the base commands and halves their speed. Together with the real Spot's longer actuation lag (vy 0.5 s), this warps the paths of a strongly self-latching policy, so its pushes overshoot and episodes overrun 60 s. Fix A (+B) removes the distortion and makes the closed loop a time-scaled copy of training.
+
+The alternative fix family, latch weakening (Fix L, λ = 0.7-0.9 on the vy/wz last_action columns), does not work. It releases 0% of the over-rotation pushes in the target data, yet flips up to 2% of vy decisions elsewhere, including in training situations that already work. So it is ineffective for the targeted symptom and mildly disruptive, while Fix A removes a measured 10.6° mean direction distortion with exactly zero side effects on the arm. Before finalising A+B, I will check that B (×2 on the measured vx, vy and yaw rate inputs) keeps the policy's velocity inputs within the training distribution. Under A the target base moves at most at 0.15, so doubled readings should fall in the training range (|v| ≤ ~0.35). I will compare percentiles of these three inputs in training against target ×1 and target ×2. If target ×2 matches training percentiles better than ×1, B is justified as restoring the trained input distribution; if ×2 overshoots the training range, I will leave B out.
+
+```python
+for j,nm in [(0,'vx'),(1,'vy'),(5,'wz')]:
+    print(nm, 'train |v| pct 50/90/99/max', np.percentile(np.abs(Otr[:,j]),[50,90,99,100]).round(3),
+          ' target x1', np.percentile(np.abs(Otg[:,j]),[50,90,99,100]).round(3), ' target x2', np.percentile(2*np.abs(Otg[:,j]),[50,90,99,100]).round(3))
+```

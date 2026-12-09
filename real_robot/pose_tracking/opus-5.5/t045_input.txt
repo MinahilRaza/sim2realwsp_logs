@@ -1,0 +1,9 @@
+OUTPUT of code run 44 of at most 150:
+```
+TRAIN successes: commanded tip-goal dist (cm) recorded body hist 3.19 | body hist=(0,0,+1) 3.90 | (0,0,0) 3.64
+   frac improved with (0,0,1): 0.29; p90 change 2.34 cm
+TARGET goal 1: recorded 3.90 cm -> (0,0,1) 5.13 cm
+TARGET goal 2: recorded 4.70 cm -> (0,0,1) 5.20 cm
+TARGET goal 3: recorded 5.54 cm -> (0,0,1) 5.92 cm
+
+```

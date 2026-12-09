@@ -1,0 +1,12 @@
+OUTPUT of code run 51 of at most 150:
+```
+Reach paths in the training-side model (first 5 s, 100 goals): minimum clearances, original vs saved policy
+  tip_height    original min 0.214 p5 0.228 | saved min 0.169 p5 0.216 | change per goal: median -0.001, worst -0.078; goals with >3 cm less clearance: 18
+  wrist_height  original min 0.343 p5 0.381 | saved min 0.327 p5 0.371 | change per goal: median +0.000, worst -0.055; goals with >3 cm less clearance: 10
+  tip_body      original min 0.194 p5 0.268 | saved min 0.196 p5 0.276 | change per goal: median +0.000, worst -0.053; goals with >3 cm less clearance: 7
+  wrist_body    original min 0.188 p5 0.405 | saved min 0.221 p5 0.411 | change per goal: median +0.000, worst -0.063; goals with >3 cm less clearance: 1
+  joint path difference saved vs original: max over time per goal, median 0.21 rad, p90 0.41 rad; at 5 s median 0.124 rad
+  recorded contact rollout (training k=66), goal [0.14 0.54 0.4 ] : model min tip-body distance original 0.265, saved 0.276; tip height 0.400 / 0.382
+time 1 s
+
+```

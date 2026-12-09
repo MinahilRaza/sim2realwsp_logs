@@ -1,0 +1,8 @@
+OUTPUT of code run 35 of at most 150:
+```
+B        REAL g0: final d 0.071 dmin 0.071 succ 0/2 | g1-3: succ 6/6 final d 0.041 max spd 0.00 | SIM: succ 14/15 final d 0.032 dmin 0.029 max spd 0.00
+B+e1.25  REAL g0: final d 0.066 dmin 0.066 succ 0/2 | g1-3: succ 6/6 final d 0.036 max spd 0.00 | SIM: succ 14/15 final d 0.029 dmin 0.026 max spd 0.00
+B+e1.5   REAL g0: final d 0.062 dmin 0.062 succ 0/2 | g1-3: succ 6/6 final d 0.032 max spd 0.00 | SIM: succ 14/15 final d 0.025 dmin 0.024 max spd 0.00
+B+e2.0   REAL g0: final d 0.056 dmin 0.056 succ 0/2 | g1-3: succ 6/6 final d 0.026 max spd 0.00 | SIM: succ 13/15 final d 0.092 dmin 0.060 max spd 1.41
+
+```

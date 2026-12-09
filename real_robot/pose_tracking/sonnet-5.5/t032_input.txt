@@ -1,0 +1,9 @@
+OUTPUT of code run 29 of at most 150:
+```
+sim fail dist 17 speed 30 | rec fail dist 10 speed 1
+late speed mean sim 0.078 rec 0.034 median sim 0.0683017133429349 rec 0.03340494632720947
+late joint vel std rec [0.021 0.02  0.032 0.047 0.038 0.098] 
+                 sim [0.019 0.066 0.088 0.096 0.072 0.099]
+late open-loop: sim qd std [0.014 0.025 0.032 0.054 0.048 0.135] rec [0.029 0.026 0.039 0.057 0.047 0.136] R2 [ 0.03 -0.64  0.61  0.96  0.93  0.99]
+
+```

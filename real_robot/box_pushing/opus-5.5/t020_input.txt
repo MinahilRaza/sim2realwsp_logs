@@ -1,0 +1,13 @@
+OUTPUT of code run 19 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-19>", line 1, in <module>
+    from shapely.geometry import Polygon
+  File "<prelude>", line 117, in _guarded_import
+ModuleNotFoundError: No module named 'shapely'
+
+```

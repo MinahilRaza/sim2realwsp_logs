@@ -1,0 +1,9 @@
+OUTPUT of code run 54 of at most 150:
+```
+layer-0 units: velocity share of pre-activation fluctuation: median 0.60, units with share>0.6: 256, >0.8: 24
+zero velocity inputs of top 32 velocity-dominated units: diag |H| @4.9Hz [ 6.   6.9  3.4  3.7  3.4 12.2] -> [ 5.7  6.7  3.3  3.8  3.3 12. ]
+zero velocity inputs of top 64 velocity-dominated units: diag |H| @4.9Hz [ 6.   6.9  3.4  3.7  3.4 12.2] -> [ 5.3  6.7  3.   3.5  3.3 11.4]
+zero velocity inputs of top 128 velocity-dominated units: diag |H| @4.9Hz [ 6.   6.9  3.4  3.7  3.4 12.2] -> [4.8 6.2 2.8 3.4 3.1 9.5]
+top-10 units (index, vel share, frac active): [(73, 0.88, 1.0), (314, 0.85, 1.0), (328, 0.85, 1.0), (182, 0.85, 1.0), (116, 0.85, 1.0), (9, 0.84, 1.0), (250, 0.84, 1.0), (53, 0.84, 1.0), (52, 0.84, 1.0), (451, 0.83, 1.0)]
+
+```

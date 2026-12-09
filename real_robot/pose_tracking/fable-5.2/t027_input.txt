@@ -1,0 +1,5 @@
+OUTPUT of code run 26 of at most 150:
+```
+setup ok 20 (409, 7) ['arm_q', 'arm_qd', 'arm_ref_desired', 'arm_ref_goal', 'arm_ref_q', 'arm_ref_v', 'current_target_b', 'hold_held', 'loop_t', 'policy_arm_des', 'sent_arm', 'sent_arm_t', 't']
+
+```

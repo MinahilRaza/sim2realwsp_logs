@@ -1,0 +1,13 @@
+OUTPUT of code run 12 of at most 150:
+```
+fraction of consecutive identical arm_q rows (target): 0.0
+tg ['sh0 shift 0 gain(fd/qd) 1.03 R2 0.98', 'sh1 shift 0 gain(fd/qd) 1.02 R2 0.98', 'el0 shift 0 gain(fd/qd) 1.03 R2 0.98', 'el1 shift 0 gain(fd/qd) 1.03 R2 0.98', 'wr0 shift 0 gain(fd/qd) 1.03 R2 0.98', 'wr1 shift 0 gain(fd/qd) 1.04 R2 0.98']
+tr ['sh0 shift 0 gain(fd/qd) 1.00 R2 1.00', 'sh1 shift 0 gain(fd/qd) 1.00 R2 1.00', 'el0 shift 0 gain(fd/qd) 1.00 R2 1.00', 'el1 shift 0 gain(fd/qd) 1.00 R2 1.00', 'wr0 shift 0 gain(fd/qd) 1.00 R2 1.00', 'wr1 shift 0 gain(fd/qd) 1.00 R2 1.00']
+sh0 sent->dq best lag 3 gain 0.153 R2 0.82  R2 by lag [np.float64(0.07), np.float64(0.31), np.float64(0.63), np.float64(0.82), np.float64(0.77), np.float64(0.53), np.float64(0.14), np.float64(0.02), np.float64(0.0), np.float64(0.0), np.float64(0.02), np.float64(0.14)]
+sh1 sent->dq best lag 4 gain 0.119 R2 0.75  R2 by lag [np.float64(0.34), np.float64(0.49), np.float64(0.66), np.float64(0.74), np.float64(0.75), np.float64(0.68), np.float64(0.4), np.float64(0.29), np.float64(0.22), np.float64(0.19), np.float64(0.21), np.float64(0.27)]
+el0 sent->dq best lag 3 gain 0.15 R2 0.79  R2 by lag [np.float64(0.11), np.float64(0.32), np.float64(0.59), np.float64(0.79), np.float64(0.77), np.float64(0.58), np.float64(0.22), np.float64(0.07), np.float64(0.01), np.float64(0.0), np.float64(0.01), np.float64(0.1)]
+el1 sent->dq best lag 3 gain 0.144 R2 0.77  R2 by lag [np.float64(0.01), np.float64(0.31), np.float64(0.66), np.float64(0.77), np.float64(0.6), np.float64(0.28), np.float64(0.0), np.float64(0.05), np.float64(0.1), np.float64(0.07), np.float64(0.0), np.float64(0.14)]
+wr0 sent->dq best lag 2 gain 0.141 R2 0.76  R2 by lag [np.float64(0.02), np.float64(0.4), np.float64(0.76), np.float64(0.75), np.float64(0.47), np.float64(0.14), np.float64(0.02), np.float64(0.17), np.float64(0.19), np.float64(0.09), np.float64(0.0), np.float64(0.16)]
+wr1 sent->dq best lag 2 gain 0.139 R2 0.75  R2 by lag [np.float64(0.01), np.float64(0.4), np.float64(0.75), np.float64(0.72), np.float64(0.41), np.float64(0.08), np.float64(0.09), np.float64(0.29), np.float64(0.3), np.float64(0.15), np.float64(0.0), np.float64(0.2)]
+
+```

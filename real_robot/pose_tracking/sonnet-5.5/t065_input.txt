@@ -1,0 +1,10 @@
+OUTPUT of code run 62 of at most 150:
+```
+shapes (512, 240) (512,) 0.49336903542280197 0.2340358980000019
+['W0', 'b0']
+changed W0 columns: 84 untouched groups: act_hist True arm_q True base True
+SAVED                        TG20 20/20 by goal [5, 5, 5, 5] late d 0.023 v 0.0 | TG-diverse  98/100 d 0.026 v 0.001 | TRAIN  98/100 v 0.006
+saved: new-goal chains target-surr 150 /150 train-surr 150 /150
+1131
+
+```

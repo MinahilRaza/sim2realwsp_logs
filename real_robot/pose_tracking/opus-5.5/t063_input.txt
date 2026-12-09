@@ -1,0 +1,5 @@
+OUTPUT of code run 62 of at most 150:
+```
+edited ['W0'] | qd6 [0.3] tv [0.3] err [1.35] f1x max 0.0 | other cols max diff 0.0 | other tensors unchanged True
+
+```

@@ -1,0 +1,24 @@
+OUTPUT of code run 40 of at most 150:
+```
+Per-frame gain (frames hist0..hist5, oldest first), direct path, in rad of joint target per rad/s; sum over frames = slow-motion gain
+  wr1 target <- wr1 vel    [-0.086  0.054  0.09   0.129 -0.07  -0.235]  sum -0.118  sum|.| 0.663
+  wr1 target <- el1 vel    [ 0.045  0.041 -0.021 -0.037 -0.032  0.018]  sum +0.013  sum|.| 0.194
+  el0 target <- el0 vel    [ 0.005 -0.001  0.001 -0.007  0.016  0.049]  sum +0.063  sum|.| 0.080
+  el1 target <- el1 vel    [-0.008 -0.001 -0.003  0.03   0.074 -0.008]  sum +0.085  sum|.| 0.124
+  sh1 target <- sh1 vel    [-0.018  0.029 -0.003  0.02   0.055  0.032]  sum +0.116  sum|.| 0.157
+  wr0 target <- wr0 vel    [-0.    -0.019  0.01   0.017  0.07  -0.026]  sum +0.052  sum|.| 0.142
+  el0 target <- tip vel z  [ 0.04  -0.034 -0.079 -0.075  0.009  0.33 ]  sum +0.191  sum|.| 0.566
+  wr1 target <- tip vel y  [-0.059 -0.002  0.093  0.033 -0.055 -0.152]  sum -0.141  sum|.| 0.394
+  sh1 target <- tip vel x  [-0.04  -0.004  0.017  0.02   0.002 -0.078]  sum -0.083  sum|.| 0.161
+  over all (target, velocity input) pairs: mean |sum over frames| 0.072   mean sum over frames of |.| 0.205   ratio 2.85
+
+Margin scan in the pessimistic robot-side loop (100 goals): number still oscillating / successes
+  A scale 0.15     | nominal: osc   0 succ  96 | dead x2: osc   0 succ  96 | sh1 play: osc   0 succ  82
+  A scale 0.2      | nominal: osc   0 succ  96 | dead x2: osc   0 succ  96 | sh1 play: osc   0 succ  82
+  C average x1     | nominal: osc   0 succ  96 | dead x2: osc   0 succ  96 | sh1 play: osc   0 succ  86
+  C average x1.5   | nominal: osc   1 succ  95 | dead x2: osc   3 succ  93 | sh1 play: osc   1 succ  86
+  C average x2     | nominal: osc  17 succ  79 | dead x2: osc  17 succ  76 | sh1 play: osc  14 succ  77
+  C average x3     | nominal: osc  79 succ  20 | dead x2: osc  83 succ  15 | sh1 play: osc  81 succ  16
+time 28 s
+
+```

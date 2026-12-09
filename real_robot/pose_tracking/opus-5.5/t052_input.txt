@@ -1,0 +1,7 @@
+OUTPUT of code run 51 of at most 150:
+```
+C TRAIN: far states n=1296 angle between commanded displacements median 8.1 deg p90 17.9; length ratio median 1.049 p10 0.833 p90 1.295 | first step: angle median 6.5 ratio median 1.157
+C TARGET: far states n=80 angle between commanded displacements median 9.7 deg p90 30.2; length ratio median 1.213 p10 1.027 p90 1.538 | first step: angle median 3.5 ratio median 1.178
+A TRAIN: far states n=1296 angle between commanded displacements median 4.1 deg p90 10.0; length ratio median 0.951 p10 0.776 p90 1.027 | first step: angle median 0.3 ratio median 1.000
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of code run 40 of at most 150:
+```
+orig       TARGET inits: succ 0/20 (g1-3: 0/15) final d 0.100 spd 1.10 | TRAIN inits: succ 8/50 final d 0.086 (90% 0.242) spd 0.99 max-spd>0.2: 42
+B          TARGET inits: succ 15/20 (g1-3: 15/15) final d 0.049 spd 0.00 | TRAIN inits: succ 48/50 final d 0.033 (90% 0.045) spd 0.00 max-spd>0.2: 0
+time 120s
+B failures: ['tg0(g0)(d=0.069,sp=0.00)', 'tg4(g0)(d=0.073,sp=0.00)', 'tg8(g0)(d=0.068,sp=0.00)', 'tg12(g0)(d=0.071,sp=0.00)', 'tg16(g0)(d=0.075,sp=0.00)', 'tr0(d=0.072,sp=0.00)', 'tr38(d=0.235,sp=0.00)']
+
+```

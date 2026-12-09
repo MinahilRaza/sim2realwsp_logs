@@ -1,0 +1,15 @@
+OUTPUT of code run 18 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-18>", line 147, in <module>
+    otr = simulate(W0orig,'tr',init_tr,T=400,noise=1.0)
+  File "<cell-18>", line 77, in simulate
+    dd = sol.x[0] if dead is None else dead; tt = sol.x[1] if tau is None else tau; ds = sol.x[2] if Ds is None else Ds
+                                                                                         ~~~~~^^^
+IndexError: index 2 is out of bounds for axis 0 with size 2
+
+```

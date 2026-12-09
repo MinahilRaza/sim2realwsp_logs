@@ -1,0 +1,17 @@
+OUTPUT of code run 55 of at most 150:
+```
+C vs orig, TRAIN
+  max-joint |dtheta| (rad) mean/p90 by phase: {'far': (np.float64(0.2262), np.float64(0.5803), 9985), 'near_moving': (np.float64(0.0337), np.float64(0.0664), 6509), 'near_calm': (np.float64(0.025), np.float64(0.0527), 23189)}
+  near_calm commanded-tip shift (cm) mean/p90/max [0.65 1.15 2.52]
+  body output |da| mean [0.046 0.046 0.05 ]
+C vs orig, TARGET
+  max-joint |dtheta| (rad) mean/p90 by phase: {'far': (np.float64(0.0685), np.float64(0.1819), 3391), 'near_moving': (np.float64(0.1467), np.float64(0.2726), 3614), 'near_calm': (np.float64(0.1429), np.float64(0.2181), 29)}
+  near_calm commanded-tip shift (cm) mean/p90/max [3.42 5.29 7.53]
+  body output |da| mean [0.065 0.044 0.084]
+TG0 goal0: last-100 d mean 0.068 tip speed mean 0.084 max 0.177
+TG4 goal0: last-100 d mean 0.074 tip speed mean 0.106 max 0.230
+TG8 goal0: last-100 d mean 0.078 tip speed mean 0.235 max 0.407
+orig goal-0 states robot loop max|lam| at phase0 [low|mid|high]: 0.57|0.00|1.77
+C goal-0 states robot loop max|lam| at phase0 [low|mid|high]: 0.63|0.00|0.88
+
+```

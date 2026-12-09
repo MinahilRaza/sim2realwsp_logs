@@ -1,0 +1,9 @@
+OUTPUT of code run 43 of at most 150:
+```
+orig SIM   target 11/20 (g1-3 11/15) train 16/25 | #max-spd>0.2: 12 | median final d train 0.035 | dmin median 0.027 | recorded train succ on these: 22/25
+B SIM      target 15/20 (g1-3 15/15) train 22/25 | #max-spd>0.2: 0 | median final d train 0.033 | dmin median 0.030 | recorded train succ on these: 22/25
+A0.25 SIM  target 15/20 (g1-3 15/15) train 22/25 | #max-spd>0.2: 0 | median final d train 0.029 | dmin median 0.032 | recorded train succ on these: 22/25
+C0.5 SIM   target 15/20 (g1-3 15/15) train 22/25 | #max-spd>0.2: 0 | median final d train 0.032 | dmin median 0.032 | recorded train succ on these: 22/25
+time 26s
+
+```

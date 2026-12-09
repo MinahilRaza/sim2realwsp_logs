@@ -1,0 +1,18 @@
+OUTPUT of code run 17 of at most 150:
+```
+vt 0 r2=0.999 top idx [ 0 10] [ 0.498 -0.018] b=0.025
+vt 1 r2=0.999 top idx [ 1 11] [ 0.501 -0.024] b=-0.011
+vt 2 r2=1.000 top idx [2 8] [0.5  0.01] b=-0.003
+<cell-17>:8: RuntimeWarning: invalid value encountered in scalar divide
+  r2=1-np.var(Y[:,j]-X@coef)/np.var(Y[:,j])
+pt 0 r2=nan top idx [0 1] [0. 0.] b=0.000
+pt 1 r2=nan top idx [0 1] [0. 0.] b=0.000
+pt 2 r2=nan top idx [0 1] [0. 0.] b=0.000
+ref 0 r2=0.996 top idx [6 3] [1.498 0.387] b=0.252
+ref 1 r2=0.380 top idx [11  8] [1.183 0.868] b=-0.904
+ref 2 r2=0.859 top idx [ 8 11] [1.549 1.158] b=1.594
+ref 3 r2=0.984 top idx [ 9 10] [2.156 1.206] b=-0.820
+ref 4 r2=0.931 top idx [10 11] [1.425 0.982] b=-0.032
+ref 5 r2=0.874 top idx [11  8] [0.684 0.079] b=-0.041
+
+```

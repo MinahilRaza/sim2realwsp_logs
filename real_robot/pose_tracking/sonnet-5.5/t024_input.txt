@@ -1,0 +1,40 @@
+OUTPUT of code run 21 of at most 150:
+```
+0 q sim [-0.145 -0.338  0.437  2.05   0.825  2.874] rec [-0.145 -0.338  0.437  2.05   0.825  2.874]
+0 a sim [-0.104  0.56  -0.499  0.701  0.63   1.087] rec [-0.103  0.561 -0.498  0.701  0.627  1.089]
+   obs diff max by field {'base_lin_vel': 0.014, 'base_ang_vel': 0.009, 'projected_gravity': 0.008, 'body_pose': 0.008, 'hist5_arm_q_rel': 0.0, 'hist5_arm_qd': 0.028, 'hist5_target_b': 0.0, 'hist5_err5': 0.0, 'hist5_tip_vel': 0.016, 'act_hist9': 0.0}
+1 q sim [-0.145 -0.337  0.438  2.05   0.825  2.875] rec [-0.143 -0.337  0.437  2.05   0.825  2.874]
+1 a sim [-0.102  0.55  -0.505  0.695  0.633  1.061] rec [-0.11   0.552 -0.502  0.696  0.627  1.062]
+   obs diff max by field {'base_lin_vel': 0.014, 'base_ang_vel': 0.018, 'projected_gravity': 0.008, 'body_pose': 0.008, 'hist5_arm_q_rel': 0.002, 'hist5_arm_qd': 0.086, 'hist5_target_b': 0.001, 'hist5_err5': 0.011, 'hist5_tip_vel': 0.086, 'act_hist9': 0.009}
+2 q sim [-0.145 -0.337  0.438  2.049  0.825  2.875] rec [-0.14  -0.336  0.44   2.05   0.827  2.874]
+2 a sim [-0.112  0.539 -0.524  0.706  0.641  1.065] rec [-0.122  0.535 -0.541  0.719  0.651  1.074]
+   obs diff max by field {'base_lin_vel': 0.012, 'base_ang_vel': 0.022, 'projected_gravity': 0.007, 'body_pose': 0.007, 'hist5_arm_q_rel': 0.005, 'hist5_arm_qd': 0.232, 'hist5_target_b': 0.001, 'hist5_err5': 0.024, 'hist5_tip_vel': 0.173, 'act_hist9': 0.019}
+3 q sim [-0.145 -0.336  0.44   2.047  0.824  2.876] rec [-0.138 -0.336  0.447  2.05   0.835  2.874]
+3 a sim [-0.117  0.54  -0.532  0.716  0.645  1.086] rec [-0.128  0.534 -0.551  0.727  0.677  1.088]
+   obs diff max by field {'base_lin_vel': 0.009, 'base_ang_vel': 0.038, 'projected_gravity': 0.007, 'body_pose': 0.007, 'hist5_arm_q_rel': 0.01, 'hist5_arm_qd': 0.629, 'hist5_target_b': 0.002, 'hist5_err5': 0.043, 'hist5_tip_vel': 0.255, 'act_hist9': 0.075}
+5 q sim [-0.146 -0.333  0.443  2.043  0.823  2.877] rec [-0.129 -0.334  0.482  2.039  0.867  2.874]
+5 a sim [-0.121  0.535 -0.519  0.708  0.655  1.084] rec [-0.127  0.516 -0.576  0.745  0.77   1.112]
+   obs diff max by field {'base_lin_vel': 0.017, 'base_ang_vel': 0.061, 'projected_gravity': 0.004, 'body_pose': 0.004, 'hist5_arm_q_rel': 0.044, 'hist5_arm_qd': 0.914, 'hist5_target_b': 0.005, 'hist5_err5': 0.113, 'hist5_tip_vel': 0.422, 'act_hist9': 0.237}
+8 q sim [-0.134 -0.328  0.499  2.028  0.876  2.879] rec [-0.113 -0.324  0.557  2.019  0.932  2.875]
+8 a sim [-0.14   0.495 -0.587  0.765  0.817  1.083] rec [-0.123  0.55  -0.535  0.685  0.796  1.071]
+   obs diff max by field {'base_lin_vel': 0.011, 'base_ang_vel': 0.037, 'projected_gravity': 0.002, 'body_pose': 0.002, 'hist5_arm_q_rel': 0.059, 'hist5_arm_qd': 0.487, 'hist5_target_b': 0.009, 'hist5_err5': 0.14, 'hist5_tip_vel': 0.241, 'act_hist9': 0.091}
+12 q sim [-0.099 -0.328  0.652  2.004  1.051  2.88 ] rec [-0.104 -0.321  0.635  2.019  1.049  2.874]
+12 a sim [-0.115  0.582 -0.377  0.556  0.767  0.91 ] rec [-0.137  0.544 -0.441  0.625  0.772  0.923]
+   obs diff max by field {'base_lin_vel': 0.007, 'base_ang_vel': 0.064, 'projected_gravity': 0.006, 'body_pose': 0.006, 'hist5_arm_q_rel': 0.017, 'hist5_arm_qd': 0.433, 'hist5_target_b': 0.004, 'hist5_err5': 0.048, 'hist5_tip_vel': 0.122, 'act_hist9': 0.168}
+20 q sim [-0.107 -0.337  0.824  1.95   1.266  2.762] rec [-0.113 -0.314  0.795  1.87   1.255  2.829]
+20 a sim [-0.114  0.512 -0.509  0.687  0.939  1.228] rec [-0.128  0.556 -0.393  0.568  0.822  0.866]
+   obs diff max by field {'base_lin_vel': 0.011, 'base_ang_vel': 0.048, 'projected_gravity': 0.005, 'body_pose': 0.005, 'hist5_arm_q_rel': 0.08, 'hist5_arm_qd': 1.709, 'hist5_target_b': 0.006, 'hist5_err5': 0.075, 'hist5_tip_vel': 1.182, 'act_hist9': 0.362}
+30 q sim [-0.112 -0.377  0.983  1.86   1.405  2.628] rec [-0.117 -0.329  0.927  1.651  1.45   2.67 ]
+30 a sim [-0.073  0.487 -0.512  0.722  0.91   1.384] rec [-0.12   0.525 -0.332  0.548  0.819  0.801]
+   obs diff max by field {'base_lin_vel': 0.01, 'base_ang_vel': 0.079, 'projected_gravity': 0.007, 'body_pose': 0.007, 'hist5_arm_q_rel': 0.209, 'hist5_arm_qd': 1.696, 'hist5_target_b': 0.004, 'hist5_err5': 0.201, 'hist5_tip_vel': 2.109, 'act_hist9': 0.698}
+50 q sim [ 0.035 -0.59   1.303  1.501  1.493  2.215] rec [-0.083 -0.424  1.156  1.555  1.443  2.197]
+50 a sim [-0.038  0.455 -0.34   0.621  0.729  1.255] rec [-0.124  0.444 -0.238  0.603  0.776  0.89 ]
+   obs diff max by field {'base_lin_vel': 0.014, 'base_ang_vel': 0.055, 'projected_gravity': 0.008, 'body_pose': 0.008, 'hist5_arm_q_rel': 0.166, 'hist5_arm_qd': 1.818, 'hist5_target_b': 0.005, 'hist5_err5': 0.445, 'hist5_tip_vel': 2.302, 'act_hist9': 0.749}
+80 q sim [ 0.097 -0.716  1.568  1.021  0.966  1.652] rec [-0.045 -0.474  1.308  1.609  1.313  2.01 ]
+80 a sim [-0.019  0.457 -0.28   0.541  0.486  1.191] rec [-0.113  0.436 -0.155  0.566  0.694  0.822]
+   obs diff max by field {'base_lin_vel': 0.005, 'base_ang_vel': 0.043, 'projected_gravity': 0.007, 'body_pose': 0.007, 'hist5_arm_q_rel': 0.588, 'hist5_arm_qd': 2.93, 'hist5_target_b': 0.008, 'hist5_err5': 0.638, 'hist5_tip_vel': 2.681, 'act_hist9': 0.835}
+110 q sim [ 0.155 -0.561  1.431  1.092  0.446  1.341] rec [-0.044 -0.465  1.305  1.52   1.296  2.245]
+110 a sim [ 0.024  0.476 -0.33   0.609  0.412  1.31 ] rec [-0.123  0.495 -0.12   0.512  0.677  0.406]
+   obs diff max by field {'base_lin_vel': 0.018, 'base_ang_vel': 0.13, 'projected_gravity': 0.007, 'body_pose': 0.007, 'hist5_arm_q_rel': 0.905, 'hist5_arm_qd': 3.556, 'hist5_target_b': 0.007, 'hist5_err5': 0.475, 'hist5_tip_vel': 2.683, 'act_hist9': 1.764}
+
+```

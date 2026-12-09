@@ -1,0 +1,11 @@
+OUTPUT of code run 26 of at most 150:
+```
+kqd=1 ktv=1 kact=1: TG low 0.45@0.3 high 1.13@4.8999999999999995 | TR low 0.00@None high 0.86@5.699999999999999 | 
+kqd=0.5 ktv=1 kact=1: TG low 0.35@0.3 high 1.05@4.6 | TR low 0.00@None high 0.58@6.199999999999999 | 
+kqd=1 ktv=0.5 kact=1: TG low 0.53@0.3 high 0.90@5.3999999999999995 | TR low 0.39@0.3 high 0.84@5.6 | 
+kqd=0.7 ktv=0.7 kact=1: TG low 0.46@0.39999999999999997 high 0.81@4.8999999999999995 | TR low 0.00@None high 0.60@5.699999999999999 | 
+kqd=0.5 ktv=0.5 kact=1: TG low 0.47@0.3 high 0.59@4.8999999999999995 | TR low 0.00@None high 0.43@5.699999999999999 | 
+kqd=1 ktv=1 kact=0.5: TG low 0.42@0.3 high 1.07@6.199999999999999 | TR low 0.10@0.39999999999999997 high 0.73@5.699999999999999 | 
+kqd=1 ktv=1 kact=0.0: TG low 0.41@0.3 high 1.03@6.199999999999999 | TR low 0.09@0.8999999999999999 high 0.63@5.699999999999999 | 
+
+```

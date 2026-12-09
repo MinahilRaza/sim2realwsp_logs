@@ -1,0 +1,18 @@
+OUTPUT of code run 44 of at most 150:
+```
+original       NEW goals: TARGET surr   9/200 d med 0.061 v95 1.317 | TRAIN surr 151/200 d med 0.037 | near body(<0.02) 10/10
+D              NEW goals: TARGET surr 164/200 d med 0.035 v95 0.002 | TRAIN surr 155/200 d med 0.038 | near body(<0.02) 10/10
+D+err1.3       NEW goals: TARGET surr 176/200 d med 0.030 v95 0.002 | TRAIN surr 167/200 d med 0.032 | near body(<0.02) 10/10
+D+err1.5       NEW goals: TARGET surr 179/200 d med 0.027 v95 0.003 | TRAIN surr 175/200 d med 0.029 | near body(<0.02) 10/10
+D+err1.6       NEW goals: TARGET surr 181/200 d med 0.026 v95 0.003 | TRAIN surr 178/200 d med 0.028 | near body(<0.02) 10/13
+D+err1.75      NEW goals: TARGET surr 184/200 d med 0.024 v95 0.004 | TRAIN surr 179/200 d med 0.026 | near body(<0.02) 13/13
+C+err1.5       NEW goals: TARGET surr 179/200 d med 0.028 v95 0.004 | TRAIN surr 173/200 d med 0.030 | near body(<0.02) 10/11
+B+err1.5       NEW goals: TARGET surr 177/200 d med 0.027 v95 0.008 | TRAIN surr 175/200 d med 0.028 | near body(<0.02) 11/12
+D+err1.6                     TG20 15/20 by goal [0, 5, 5, 5] late d 0.038 v 0.001 | TG-diverse  95/100 d 0.023 v 0.001 | TRAIN  96/100 v 0.008
+D+err1.75                    TG20 15/20 by goal [0, 5, 5, 5] late d 0.035 v 0.001 | TG-diverse  94/100 d 0.023 v 0.001 | TRAIN  96/100 v 0.020
+C+err1.5                     TG20 15/20 by goal [0, 5, 5, 5] late d 0.039 v 0.003 | TG-diverse  98/100 d 0.025 v 0.002 | TRAIN  98/100 v 0.013
+B+err1.5                     TG20 15/20 by goal [0, 5, 5, 5] late d 0.037 v 0.003 | TG-diverse  96/100 d 0.023 v 0.003 | TRAIN  96/100 v 0.007
+D+err1.3 train rollouts clearly closer to body than original: [(54, -0.007, -0.045), (76, 0.0, -0.039)]
+D+err1.5 train rollouts clearly closer to body than original: [(54, -0.007, -0.046), (76, 0.0, -0.059)]
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 57 of at most 150:
+```
+Traceback (most recent call last):
+  File "/harness/kernel.py", line 37, in <module>
+    exec(compile(tree, _fname, "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<prelude>", line 156, in _exec
+  File "<cell-57>", line 2, in <module>
+    g2=lat[lat.duration==0.2]
+           ^^^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'duration'
+
+```

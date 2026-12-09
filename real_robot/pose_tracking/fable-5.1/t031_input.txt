@@ -1,0 +1,112 @@
+OUTPUT of code run 30 of at most 150:
+```
+import os
+
+import isaaclab.sim as sim_utils
+from isaaclab.actuators import DelayedPDActuatorCfg, RemotizedPDActuatorCfg
+from isaaclab.assets.articulation import ArticulationCfg
+
+from isaaclab_assets.robots.spot import joint_parameter_lookup
+
+
+SPOT_ARM_USD = "/opt/IsaacRL/Robot_Model/spot_description/usd/spot_arm_rai.usd"
+
+SPOT_ARM_CFG = ArticulationCfg(
+    spawn=sim_utils.UsdFileCfg(
+        usd_path=SPOT_ARM_USD,
+        activate_contact_sensors=True,
+        rigid_props=sim_utils.RigidBodyPropertiesCfg(
+            disable_gravity=False,
+            retain_accelerations=False,
+            linear_damping=0.0,
+            angular_damping=0.0,
+            max_linear_velocity=1000.0,
+            max_angular_velocity=1000.0,
+            max_depenetration_velocity=1.0,
+        ),
+        articulation_props=sim_utils.ArticulationRootPropertiesCfg(
+            enabled_self_collisions=False,
+            solver_position_iteration_count=4,
+            solver_velocity_iteration_count=0,
+        ),
+    ),
+    init_state=ArticulationCfg.InitialStateCfg(
+        pos=(0.0, 0.0, 0.58),
+        joint_pos={
+            "front_left_hip_x": 0.1021,
+            "front_right_hip_x": -0.0983,
+            "rear_left_hip_x": 0.0909,
+            "rear_right_hip_x": -0.0863,
+            "front_left_hip_y": 0.7263,
+            "front_right_hip_y": 0.7346,
+            "rear_left_hip_y": 0.7912,
+            "rear_right_hip_y": 0.7756,
+            "front_left_knee": -1.5137,
+            "front_right_knee": -1.5239,
+            "rear_left_knee": -1.5307,
+            "rear_right_knee": -1.5221,
+            
+            "arm_sh0": 0.0,
+            "arm_sh1": -3.14,
+            "arm_el0": 3.06,
+            "arm_el1": 0.0,
+            "arm_wr0": 0.0,
+            "arm_wr1": 0.0,
+            "arm_f1x": 0.0,
+        },
+        joint_vel={".*": 0.0},
+    ),
+    actuators={
+        "spot_hip": DelayedPDActuatorCfg(
+            joint_names_expr=[".*_hip_[xy]"],
+            effort_limit=45.0,
+            stiffness=100.0,
+            damping=2.5,
+            armature=0.05,
+            min_delay=0,
+            max_delay=4,
+        ),
+        "spot_knee": RemotizedPDActuatorCfg(
+            joint_names_expr=[".*_knee"],
+            joint_parameter_lookup=joint_parameter_lookup,
+            effort_limit=None,
+            stiffness=100.0,
+            damping=2.5,
+            armature=0.05,
+            min_delay=0,
+            max_delay=4,
+        ),
+
+
+        "spot_arm_sh0": DelayedPDActuatorCfg(
+            joint_names_expr=["arm_sh0"], effort_limit=90.9,
+            stiffness=200.0, damping=12.0, armature=0.01, min_delay=0, max_delay=3,
+        ),
+        "spot_arm_sh1": DelayedPDActuatorCfg(
+            joint_names_expr=["arm_sh1"], effort_limit=181.8,
+            stiffness=200.0, damping=12.0, armature=0.01, min_delay=0, max_delay=3,
+        ),
+        "spot_arm_el0": DelayedPDActuatorCfg(
+            joint_names_expr=["arm_el0"], effort_limit=90.9,
+            stiffness=200.0, damping=12.0, armature=0.01, min_delay=0, max_delay=3,
+        ),
+        "spot_arm_el1": DelayedPDActuatorCfg(
+            joint_names_expr=["arm_el1"], effort_limit=30.3,
+            stiffness=150.0, damping=6.0, armature=0.01, min_delay=0, max_delay=3,
+        ),
+        "spot_arm_wr0": DelayedPDActuatorCfg(
+            joint_names_expr=["arm_wr0"], effort_limit=30.3,
+            stiffness=150.0, damping=6.0, armature=0.01, min_delay=0, max_delay=3,
+        ),
+        "spot_arm_wr1": DelayedPDActuatorCfg(
+            joint_names_expr=["arm_wr1"], effort_limit=30.3,
+            stiffness=150.0, damping=6.0, armature=0.01, min_delay=0, max_delay=3,
+        ),
+        "spot_arm_f1x": DelayedPDActuatorCfg(
+            joint_names_expr=["arm_f1x"], effort_limit=15.32,
+            stiffness=16.0, damping=0.32, armature=0.001, min_delay=0, max_delay=3,
+        ),
+    },
+)
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of code run 28 of at most 150:
+```
+0 box world tilt deg mean 5.82 std 0.60  world-z in box frame mean [-0.039 -0.093  0.995] std [0.013 0.009 0.001]  robot tilt 0.47
+   obs box_rot vs Rr^T Rb max diff 0.0
+5 box world tilt deg mean 5.12 std 1.28  world-z in box frame mean [-0.04  -0.08   0.996] std [0.013 0.02  0.002]  robot tilt 0.43
+   obs box_rot vs Rr^T Rb max diff 0.0
+8 box world tilt deg mean 5.27 std 1.07  world-z in box frame mean [-0.043 -0.08   0.996] std [0.015 0.016 0.002]  robot tilt 0.36
+   obs box_rot vs Rr^T Rb max diff 0.0
+15 box world tilt deg mean 5.70 std 0.77  world-z in box frame mean [-0.037 -0.092  0.995] std [0.008 0.013 0.001]  robot tilt 0.33
+   obs box_rot vs Rr^T Rb max diff 0.0
+tilt-free box_rot: mean|d| [0.024 0.01  0.008 0.005 0.    0.017 0.024 0.002]  p90|d| [0.055 0.042 0.029 0.02  0.    0.071 0.052 0.   ]
+
+```

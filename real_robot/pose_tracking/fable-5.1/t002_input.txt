@@ -1,0 +1,165 @@
+OUTPUT of code run 1 of at most 150:
+```
+notes exists: False
+edited: []
+
+== /data
+COLUMNS.md 6129
+edit_rules.json 285
+policy.npz 2312126
+robot_checks <dir>
+robot_code <dir>
+robot_logs <dir>
+rollout_labels.csv 6663
+target_rollouts.npz 1517602
+train_env_code <dir>
+train_rollouts.npz 13801998
+
+== /data/robot_logs
+locomotion_debug_20261201_163504_409_03_goal_x+1.250_y+0.000_z+0.850.csv 1068796
+locomotion_debug_20261201_163504_409_04_goal_x+1.000_y+0.200_z+0.550.csv 484008
+locomotion_debug_20261201_163504_409_05_goal_x+0.800_y-0.200_z+0.750.csv 479462
+locomotion_debug_20261201_163504_409_06_goal_x+0.600_y-0.500_z+0.550.csv 178411
+locomotion_debug_20261201_163638_982_03_goal_x+1.250_y+0.000_z+0.850.csv 800930
+locomotion_debug_20261201_163638_982_04_goal_x+1.000_y+0.200_z+0.550.csv 556129
+locomotion_debug_20261201_163638_982_05_goal_x+0.800_y-0.200_z+0.750.csv 495146
+locomotion_debug_20261201_163638_982_06_goal_x+0.600_y-0.500_z+0.550.csv 152368
+locomotion_debug_20261201_163813_803_03_goal_x+1.250_y+0.000_z+0.850.csv 332107
+locomotion_debug_20261201_163813_803_04_goal_x+1.000_y+0.200_z+0.550.csv 398650
+locomotion_debug_20261201_163813_803_05_goal_x+0.800_y-0.200_z+0.750.csv 447374
+locomotion_debug_20261201_163813_803_06_goal_x+0.600_y-0.500_z+0.550.csv 164014
+locomotion_debug_20261201_163935_266_03_goal_x+1.250_y+0.000_z+0.850.csv 333439
+locomotion_debug_20261201_163935_266_04_goal_x+1.000_y+0.200_z+0.550.csv 452110
+locomotion_debug_20261201_163935_266_05_goal_x+0.800_y-0.200_z+0.750.csv 337815
+locomotion_debug_20261201_163935_266_06_goal_x+0.600_y-0.500_z+0.550.csv 218609
+locomotion_debug_20261201_164036_102_03_goal_x+1.250_y+0.000_z+0.850.csv 272675
+locomotion_debug_20261201_164036_102_04_goal_x+1.000_y+0.200_z+0.550.csv 435137
+locomotion_debug_20261201_164036_102_05_goal_x+0.800_y-0.200_z+0.750.csv 482930
+locomotion_debug_20261201_164036_102_06_goal_x+0.600_y-0.500_z+0.550.csv 203155
+policy_debug_20261201_163504_409_03_goal_x+1.250_y+0.000_z+0.850.csv 6654975
+policy_debug_20261201_163504_409_04_goal_x+1.000_y+0.200_z+0.550.csv 2984999
+policy_debug_20261201_163504_409_05_goal_x+0.800_y-0.200_z+0.750.csv 2951691
+policy_debug_20261201_163504_409_06_goal_x+0.600_y-0.500_z+0.550.csv 1105182
+policy_debug_20261201_163638_982_03_goal_x+1.250_y+0.000_z+0.850.csv 4989478
+policy_debug_20261201_163638_982_04_goal_x+1.000_y+0.200_z+0.550.csv 3431725
+policy_debug_20261201_163638_982_05_goal_x+0.800_y-0.200_z+0.750.csv 3046905
+policy_debug_20261201_163638_982_06_goal_x+0.600_y-0.500_z+0.550.csv 943995
+policy_debug_20261201_163813_803_03_goal_x+1.250_y+0.000_z+0.850.csv 2069947
+policy_debug_20261201_163813_803_04_goal_x+1.000_y+0.200_z+0.550.csv 2460795
+policy_debug_20261201_163813_803_05_goal_x+0.800_y-0.200_z+0.750.csv 2756533
+policy_debug_20261201_163813_803_06_goal_x+0.600_y-0.500_z+0.550.csv 1017361
+policy_debug_20261201_163935_266_03_goal_x+1.250_y+0.000_z+0.850.csv 2075625
+policy_debug_20261201_163935_266_04_goal_x+1.000_y+0.200_z+0.550.csv 2788095
+policy_debug_20261201_163935_266_05_goal_x+0.800_y-0.200_z+0.750.csv 2080309
+policy_debug_20261201_163935_266_06_goal_x+0.600_y-0.500_z+0.550.csv 1353116
+policy_debug_20261201_164036_102_03_goal_x+1.250_y+0.000_z+0.850.csv 1698828
+policy_debug_20261201_164036_102_04_goal_x+1.000_y+0.200_z+0.550.csv 2687254
+policy_debug_20261201_164036_102_05_goal_x+0.800_y-0.200_z+0.750.csv 2975436
+policy_debug_20261201_164036_102_06_goal_x+0.600_y-0.500_z+0.550.csv 1257830
+
+== /data/robot_code
+config.py 233
+console.py 2668
+run_controller_python_spot_arm.py 35765
+spot_arm_pose_reach_policy_wrapper.py 24111
+
+== /data/robot_checks
+README.md 618
+arm_latency.csv 73232
+
+== /data/train_env_code
+action_and_observation_terms.py 56755
+env_config.py 14389
+robot_and_actuators_cfg.py 3897
+
+==== COLUMNS.md ====
+# Column guide for /data (read this first)
+
+Every file in `/data/robot_logs/` belongs to one target rollout. `policy_debug_<session>_<k>_goal_<x,y,z>.csv` and
+`locomotion_debug_<same name>.csv` have one row per control-loop step and the same number of rows (the last row of a run can be a
+shutdown row without policy data). The 20 `policy_debug` files, sorted by name, are the 20 rollouts of `target_rollouts.npz` in
+the same order. All values of a row belong to the same loop step. The code that produced them is in `/data/robot_code/`
+(`run_controller_python_spot_arm.py`: loop, sending, logging; `spot_arm_pose_reach_policy_wrapper.py`: observation,
+action mapping, reference generator, hold gate).
+
+## 1. POLICY INPUT AND OUTPUT (the only columns the policy sees or produces)
+
+| Column | Meaning |
+|---|---|
+| `onnx.session.in.obs[0..239]` | **Policy input**: the 240-value observation of this step, exactly as fed to the network (= `obs` in `target_rollouts.npz`). |
+| `onnx.session.out.actions[0..8]` | **Policy output**: the network's 9 outputs of this step, before any clipping. |
+| `raw_0..raw_8` | The same output clipped to [-3, 3]: this is what enters the action history of the next observation (= `actions` in `target_rollouts.npz`). |
+
+## 2. ENVIRONMENT SIGNALS (for understanding the target environment; the policy never sees them)
+
+Command path from the policy output to the arm (in the order the code applies it):
+
+| Column | Meaning |
+|---|---|
+| `hold_held`, `hold_action[0..8]` | Hold gate of the wrapper (1 = the arm action is frozen at `hold_action`). |
+| `policy_arm_des[0..5]` | Arm joint target from the action: centre + clip(a, -1, 1) * half (rad; sh0, sh1, el0, el1, wr0, wr1). |
+| `arm_ref_desired[0..5]` | Target after the action filter (0.5 old + 0.5 new). |
+| `arm_ref_goal[0..5]` | Filtered target clipped to the joint limits (the goal of the reference generator). |
+| `arm_ref_q[0..5]`, `arm_ref_v[0..5]` | Reference generator state after this step (position rad, velocity rad/s; 1.2 rad/s, 8 rad/s^2, tau 0.10 s). |
+| `arm_ref_target[0..5]`, `ref_0..ref_5` | Copies of `arm_ref_q`. |
+| `sent_arm_t`, `sent_arm_duration`, `sent_arm[0..5]` | The last arm command sent to the robot: wall time it was sent (s), trajectory duration (s), joint positions (rad). Repeats until the next command; a new value of `sent_arm_t` marks a new command. |
+| `body_pitch_des`, `body_roll_des`, `body_height_des` | Body command from the policy outputs 6-8. |
+| `body_pitch_sent`, `body_roll_sent`, `body_height_sent` | Body command after the body mode (frozen: always 0, 0, 0.52 m). |
+
+Measured robot state (read from the robot at the start of the step):
+
+| Column | Meaning |
+|---|---|
+| `arm_q[0..6]`, `arm_qd[0..6]` | Arm joint positions (rad) and velocities (rad/s): sh0, sh1, el0, el1, wr0, wr1, gripper f1x. `arm_sh1`, `arm_el0` are copies. |
+| `leg_q[0..11]`, `leg_qd[0..11]` | Leg joint positions and velocities (order fl, fr, hl, hr; hx, hy, kn). |
+| `position[0..2]`, `quat_wxyz[0..3]` | Body position (m) and orientation in the odometry frame. |
+| `lin_vel_b[0..2]`, `ang_vel_b[0..2]` | Body linear (m/s) and angular (rad/s) velocity in the body frame. |
+| `meas_height` | Body height used in the observation (m). |
+| `tip_b[0..2]` | Fingertip position in the body frame from forward kinematics of `arm_q` (m). |
+
+Goal and error:
+
+| Column | Meaning |
+|---|---|
+| `goal_anchor[0..2]` | Goal in the anchor frame (body position and yaw when the policy was switched on; z above ground). |
+| `goal_anchor_xy_odom`, `goal_anchor_yaw`, `goal_odom_xy_height` | Anchor frame and goal in the odometry frame. |
+| `current_target_b[0..2]` | Goal in the current body frame (= the goal in the observation). |
+| `tip_to_goal_b[0..2]`, `dist_tip_goal`, `err` | Goal minus fingertip (body frame) and its length (m). |
+| `dist_body_goal_xy` | Horizontal distance from the body to the goal (m). |
+
+Timing and bookkeeping:
+
+| Column | Meaning |
+|---|---|
+| `t` | Wall time when the row was written, after the step's commands were handled (s). |
+| `loop_t` | Wall time after the state was read, before the policy ran (s). |
+| `step` | Loop counter. |
+| `goal_index`, `run_index` | Goal counter and segment counter of the session. |
+| `rl_active`, `policy_ran`, `policy_error`, `manual_arm_motion`, `is_down` | Status flags (all rows used here have the policy running). |
+| `onnx.session.calls` | Number of policy calls so far. |
+
+Only in `locomotion_debug_*.csv`: `base_height_gpe`, `base_height_used` (body height above the ground estimate, m),
+`target_height`, `default_stand_h_gpe`, `body_mode` (frozen), `lin_vel_odom[0..2]`, `twist_command[0..2]` (always 0),
+`policy_body_des[0..2]`, `desired_body[0..2]`, `sent_body_t`, `sent_body_duration`, `sent_body_pitch_roll_hoff[0..2]`
+(the body command sent: pitch, roll, height offset).
+
+Removed from the logs (not informative for this task): three text columns with the wrapper's and console's settings as JSON
+and captured terminal output.
+
+## 3. TRAINING ROLLOUTS: the same signals on the training side (`/data/train_rollouts.npz`, per step, NaN after the end)
+
+| Array | Matching robot column | Meaning |
+|---|---|---|
+| `obs`, `actions` | `onnx.session.in.obs`, `raw_*` | Policy input and output (clipped to [-3, 3]). |
+| `filtered_goal` | `arm_ref_desired` | Target after the action filter. |
+| `reference_goal` | `arm_ref_goal` | Goal of the reference generator: the filtered target after the 0.04 s arm delay, clipped to the joint limits. |
+| `reference_q`, `reference_qd` | `arm_ref_q`, `arm_ref_v` | Reference generator state. |
+| `pd_target` | `sent_arm` | Joint position target of the simulated joint PD controllers (the reference, updated every 2 ms). |
+| `arm_q`, `arm_qd` | `arm_q`, `arm_qd` | Simulated joint positions and velocities (6 joints, no gripper; without observation noise). |
+| `hold_held` | `hold_held` | Hold gate. |
+
+`obs` and `actions` are recorded before the step; the other arrays at the end of the same step (after the 0.02 s of simulation).
+The training environment's code for these stages is in `/data/train_env_code/` (verbatim excerpts).
+
+
+```

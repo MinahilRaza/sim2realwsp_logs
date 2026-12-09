@@ -1,0 +1,13 @@
+OUTPUT of code run 38 of at most 150:
+```
+sh0: a1 +1.735 a2 -0.788 c0 -0.945 c1 +0.890 | one-step R2 0.999 | poles |.| [0.887 0.887] angle [0.21 0.21] rad/step
+sh1: a1 +1.907 a2 -0.950 c0 -0.812 c1 +0.766 | one-step R2 0.999 | poles |.| [0.975 0.975] angle [0.21 0.21] rad/step
+el0: a1 +1.741 a2 -0.771 c0 -0.891 c1 +0.859 | one-step R2 0.998 | poles |.| [0.878 0.878] angle [0.13 0.13] rad/step
+el1: a1 +1.429 a2 -0.441 c0 -0.904 c1 +0.887 | one-step R2 1.000 | poles |.| [0.979 0.451] angle [0. 0.] rad/step
+wr0: a1 +1.433 a2 -0.455 c0 -0.884 c1 +0.856 | one-step R2 0.999 | poles |.| [0.959 0.474] angle [0. 0.] rad/step
+wr1: a1 +1.418 a2 -0.427 c0 -0.836 c1 +0.823 | one-step R2 1.000 | poles |.| [0.984 0.434] angle [0. 0.] rad/step
+
+training model v2, ORIGINAL policy: success 94/100 (recorded 94); per-rollout agreement 0.98; tail speed mean 0.019; wr1 action std tail 0.018 (recorded ~0.021); latched 18 (recorded 19)
+final distance model vs recorded: corr 0.219, mean abs diff 0.0119 | model fails [ 0  3 37 38 53 93]
+
+```

@@ -1,0 +1,12 @@
+OUTPUT of code run 31 of at most 150:
+```
+vel readout R2 [0.9999 0.9999 0.9999 0.9999 0.9999 1.    ]
+train surrogate success 93 recorded 94 agreement 0.97
+fail dist 5 speed 4
+late speed mean 0.031 rec 0.034
+late joint vel std rec [0.021 0.02  0.032 0.047 0.038 0.098] 
+                 sim [0.031 0.018 0.038 0.055 0.048 0.1  ]
+late dist: corr 0.9908744878311175 mean abs diff 0.0021467023742572965 median 0.0015775693388196746 0.03461025416324235 0.03426374999037055
+disagree [(8, True, np.float64(0.035), np.float64(0.031)), (58, True, np.float64(0.04), np.float64(0.033)), (66, False, np.float64(nan), np.float64(0.034))]
+
+```

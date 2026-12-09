@@ -1,0 +1,28 @@
+OUTPUT of code run 16 of at most 150:
+```
+TRAIN
+1 still mean [ 0.0002  0.0001  0.0001 -0.0001  0.     -0.0001] std [0.0019 0.0015 0.0013 0.0012 0.0006 0.0016] | mov mean [-0.    -0.    -0.     0.001 -0.001  0.001]
+2 still mean [ 0.      0.0001 -0.0001 -0.0001  0.      0.0001] std [0.0011 0.0013 0.0018 0.0012 0.0016 0.0016] | mov mean [ 0.001  0.    -0.001  0.001 -0.001  0.001]
+3 still mean [-0.     -0.      0.     -0.      0.      0.0001] std [0.0014 0.0015 0.001  0.0008 0.002  0.002 ] | mov mean [ 0.  0. -0.  0.  0. -0.]
+4 still mean [ 0.      0.0002  0.     -0.0001 -0.     -0.    ] std [0.0007 0.0017 0.0007 0.0009 0.0005 0.    ] | mov mean [-0.002 -0.     0.    -0.005 -0.002  0.   ]
+5 still mean [-0.      0.     -0.      0.0002 -0.0001 -0.    ] std [0.0003 0.0013 0.0011 0.0008 0.0005 0.0003] | mov mean [-0.     0.001  0.001  0.005 -0.001 -0.003]
+TARGET
+1 still mean [-0.0091 -0.0019  0.0081 -0.0135 -0.0087  0.0179] std [0.0071 0.0053 0.0254 0.0181 0.0292 0.0153] | mov mean [-0.002  0.004 -0.006  0.004  0.004 -0.003] nstill 3
+2 still mean [ 0.0056  0.0046 -0.0109  0.0096  0.013  -0.0263] std [0.0038 0.0079 0.0248 0.0447 0.0251 0.0426] | mov mean [ 0.002  0.001 -0.007 -0.004 -0.001 -0.   ] nstill 4
+3 still mean [-0.016   0.0013 -0.0161  0.0279  0.0453 -0.0554] std [0.0199 0.0036 0.0105 0.0086 0.0174 0.0132] | mov mean [ 0.005 -0.006  0.002 -0.015  0.008 -0.007] nstill 3
+5 still mean [-0.0021  0.0009  0.0031 -0.0153 -0.0102  0.0088] std [0.0137 0.0105 0.0242 0.0292 0.0259 0.0355] | mov mean [-0.003  0.005 -0.009  0.01   0.006  0.001] nstill 5
+<cell-16>:17: RuntimeWarning: Mean of empty slice
+  print(k,'still mean',np.round(er[~mov].mean(0),4),'std',np.round(er[~mov].std(0),4),'| mov mean',np.round(er[mov].mean(0),3), 'nstill',(~mov).sum())
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:178: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/opt/python/lib/python3.13/site-packages/numpy/_core/_methods.py:208: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+6 still mean [nan nan nan nan nan nan] std [nan nan nan nan nan nan] | mov mean [ 0.003  0.001 -0.005  0.001  0.006  0.002] nstill 0
+9 still mean [-0.0164  0.0073  0.0255 -0.0083 -0.0218  0.0217] std [0.0074 0.013  0.0047 0.0193 0.0029 0.0031] | mov mean [-0.003  0.005 -0.008  0.004  0.01   0.006] nstill 3
+10 still mean [ 0.0069  0.006   0.0219 -0.0141 -0.0331  0.0488] std [0.0016 0.0037 0.0001 0.0055 0.0139 0.005 ] | mov mean [ 0.006  0.001 -0.008 -0.001  0.001  0.005] nstill 2
+
+```

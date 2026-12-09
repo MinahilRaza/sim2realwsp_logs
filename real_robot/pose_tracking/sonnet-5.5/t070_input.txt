@@ -1,0 +1,34 @@
+OUTPUT of code run 67 of at most 150:
+```
+condition (TG surrogate)   SUBMITTED                                           
+nominal                    lib  98 v95 0.004 | TG20 20 [5, 5, 5, 5]            
+dead +20ms                 lib  98 v95 0.005 | TG20 20 [5, 5, 5, 5]            
+dead +40ms                 lib  98 v95 0.005 | TG20 20 [5, 5, 5, 5]            
+dead +80ms                 lib  97 v95 0.007 | TG20 20 [5, 5, 5, 5]            
+dead -15ms                 lib  98 v95 0.004 | TG20 20 [5, 5, 5, 5]            
+traj 0.28s                 lib  98 v95 0.005 | TG20 20 [5, 5, 5, 5]            
+traj 0.12s                 lib  98 v95 0.004 | TG20 20 [5, 5, 5, 5]            
+loop x1.2                  lib  98 v95 0.008 | TG20 20 [5, 5, 5, 5]            
+loop x0.9                  lib  98 v95 0.004 | TG20 20 [5, 5, 5, 5]            
+send every 8               lib  98 v95 0.005 | TG20 20 [5, 5, 5, 5]            
+arm resid x1.5             lib  98 v95 0.005 | TG20 20 [5, 5, 5, 5]            
+noise x5                   lib  98 v95 0.011 | TG20 20 [5, 5, 5, 5]            
+no hold gate               lib  98 v95 0.004 | TG20 20 [5, 5, 5, 5]            
+dead +150ms                lib  97 v95 0.015 | TG20 20 [5, 5, 5, 5]            
+dead+40 & traj .28         lib  97 v95 0.008 | TG20 20 [5, 5, 5, 5]            
+traj .12 & dead -15        lib  98 v95 0.003 | TG20 20 [5, 5, 5, 5]            
+arm resid x0               lib  98 v95 0.004 | TG20 19 [4, 5, 5, 5]            
+seed 1 noise x2            lib  98 v95 0.006 | TG20 20 [5, 5, 5, 5]            
+send phase 1               lib  98 v95 0.004 | TG20 20 [5, 5, 5, 5]            
+send every 1               lib  97 v95 0.012 | TG20 20 [5, 5, 5, 5]            
+indep model                lib  98 v95 0.003 | TG20 19 [4, 5, 5, 5]            
+indep + play .006          lib  95 v95 0.003 | TG20 17 [2, 5, 5, 5]            
+indep + play .012          lib  91 v95 0.003 | TG20 15 [0, 5, 5, 5]            
+train +0ms delay           train surr  98 v95 0.013                            
+train +40ms delay          train surr  98 v95 0.013                            
+train +100ms delay         train surr  98 v95 0.014                            
+train +160ms delay         train surr  97 v95 0.015                            
+far100 (reach > 0.9 m) submitted target-surr 74 / 100 | original in train-surr 11 | gross 0
+new200 submitted target-surr 194 / 200 | original in train-surr 151 | gross 0
+
+```

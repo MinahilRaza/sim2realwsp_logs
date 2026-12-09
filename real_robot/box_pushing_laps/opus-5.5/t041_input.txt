@@ -1,0 +1,20 @@
+OUTPUT of code run 40 of at most 150:
+```
+all distorted          n= 53347 median rel gain vx,vy,wz=[1.65 0.89 0.95] | which comp most inflated: vx 0.83 vy 0.09 wz 0.08 | mean ang 15.0
+distorted & near       n= 12025 median rel gain vx,vy,wz=[1.66 1.54 0.89] | which comp most inflated: vx 0.76 vy 0.20 wz 0.04 | mean ang 14.5
+distorted & not near   n= 41322 median rel gain vx,vy,wz=[1.65 0.87 1.36] | which comp most inflated: vx 0.85 vy 0.06 wz 0.09 | mean ang 15.1
+distorted & cm<0.15    n=  9319 median rel gain vx,vy,wz=[1.69 1.42 0.9 ] | which comp most inflated: vx 0.89 vy 0.09 wz 0.03 | mean ang 14.9
+[ 0.146 -0.13   0.3  ] -> [ 0.146 -0.13   0.15 ] 19deg
+[-0.126 -0.3    0.088] -> [-0.126 -0.15   0.088] 19deg
+[-0.058  0.3   -0.066] -> [-0.058  0.15  -0.066] 14deg
+[ 0.02  0.3  -0.11] -> [ 0.02  0.15 -0.11] 16deg
+[ 0.053  0.031 -0.3  ] -> [ 0.053  0.031 -0.15 ] 11deg
+[-0.036 -0.3    0.119] -> [-0.036 -0.15   0.119] 17deg
+[-0.018 -0.3   -0.162] -> [-0.018 -0.15  -0.15 ] 17deg
+[-0.034  0.3   -0.141] -> [-0.034  0.15  -0.141] 18deg
+[ 0.059  0.3   -0.072] -> [ 0.059  0.15  -0.072] 15deg
+[0.3   0.3   0.089] -> [0.15  0.15  0.089] 11deg
+[-0.095 -0.3    0.231] -> [-0.095 -0.15   0.15 ] 12deg
+[0.3   0.149 0.3  ] -> [0.15  0.149 0.15 ] 16deg
+
+```

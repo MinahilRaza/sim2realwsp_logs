@@ -1,0 +1,9 @@
+OUTPUT of code run 46 of at most 150:
+```
+B+e1.5 real lat3 target 15/20 (g1-3 15/15) train 23/25 | #max-spd>0.2: 0 | median final d train 0.026 | dmin median 0.024
+B+e1.5 real lat2 dur0.3 target 15/20 (g1-3 15/15) train 23/25 | #max-spd>0.2: 0 | median final d train 0.026 | dmin median 0.024
+B+e1.5 real lat2 vg1 ph2 target 15/20 (g1-3 15/15) train 24/25 | #max-spd>0.2: 0 | median final d train 0.026 | dmin median 0.025
+B+e1.5 SIM noise target 15/20 (g1-3 15/15) train 24/25 | #max-spd>0.2: 0 | median final d train 0.026 | dmin median 0.025
+time 61s
+
+```

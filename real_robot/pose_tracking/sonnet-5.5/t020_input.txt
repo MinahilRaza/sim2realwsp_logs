@@ -1,0 +1,10 @@
+OUTPUT of code run 17 of at most 150:
+```
+sh0 [12.465  0.258] val vel R2 0.936
+sh1 [152.278   3.   ] val vel R2 0.891
+el0 [30.343  0.594] val vel R2 0.899
+el1 [59.429  0.914] val vel R2 0.999
+wr0 [55.638  0.86 ] val vel R2 0.998
+wr1 [74.571  1.072] val vel R2 0.999
+
+```

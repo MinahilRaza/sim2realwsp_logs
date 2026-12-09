@@ -1,0 +1,17 @@
+OUTPUT of code run 46 of at most 150:
+```
+original         clearance 54,76 train-surr [-0.007 -0.   ] target-surr [-0.     0.042]
+D (lp+vel0.5)    clearance 54,76 train-surr [-0.026  0.002] target-surr [-0.02   0.015]
+D+err1.3         clearance 54,76 train-surr [-0.045 -0.039] target-surr [-0.036 -0.019]
+D+err1.5         clearance 54,76 train-surr [-0.046 -0.058] target-surr [-0.04 -0.04]
+C (lp only)      clearance 54,76 train-surr [-0.011  0.005] target-surr [-0.007  0.037]
+C+err1.5         clearance 54,76 train-surr [-0.047 -0.053] target-surr [-0.041 -0.019]
+orig+err1.5      clearance 54,76 train-surr [-0.043 -0.049] target-surr [-0.035 -0.012]
+B (vel0.25)      clearance 54,76 train-surr [-0.033 -0.005] target-surr [-0.029  0.005]
+vel0.75+lp       clearance 54,76 train-surr [-0.019  0.004] target-surr [-0.012  0.026]
+goal0 target_b [ 1.252 -0.021  0.341] IK solutions 33 best residual 5.109299450558902e-14
+closest IK to policy pose [-0.026 -0.214  0.302  2.538  0.338  2.194] 
+policy settle pose [-0.074 -0.317  0.44   2.06   0.834  2.88 ]
+policy tip [1.214 0.051 0.37 ]
+
+```

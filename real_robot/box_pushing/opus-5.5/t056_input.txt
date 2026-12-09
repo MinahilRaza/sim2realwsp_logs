@@ -1,0 +1,10 @@
+OUTPUT of code run 55 of at most 150:
+```
+vx sign +1: target gain 1.101 (n=18914, meas 0.165)   train gain 0.973 (n=13719, meas 0.292)
+vx sign -1: target gain 0.901 (n=6510, meas -0.135)   train gain 1.026 (n=758, meas -0.308)
+vy sign +1: target gain 0.996 (n=29263, meas 0.149)   train gain 0.923 (n=12078, meas 0.277)
+vy sign -1: target gain 1.010 (n=38196, meas -0.152)   train gain 0.990 (n=99802, meas -0.297)
+wz sign +1: target gain 1.032 (n=36353, meas 0.155)   train gain 0.976 (n=109883, meas 0.293)
+wz sign -1: target gain 0.913 (n=27331, meas -0.137)   train gain 0.814 (n=5428, meas -0.244)
+
+```

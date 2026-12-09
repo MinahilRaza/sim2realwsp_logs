@@ -1,0 +1,14 @@
+OUTPUT of code run 65 of at most 150:
+```
+W0 disk dtype float64 orig dtype float64 rebuild dtype float64 | exact after cast False | max abs diff 1.4901161193847656e-08 n differing 38161
+b0 disk dtype float64 orig dtype float64 rebuild dtype float64 | exact after cast False | max abs diff 5.842298256286682e-09 n differing 512
+W1 disk dtype float64 orig dtype float64 rebuild dtype float64 | exact after cast True | max abs diff 0.0 n differing 0
+b1 disk dtype float64 orig dtype float64 rebuild dtype float64 | exact after cast True | max abs diff 0.0 n differing 0
+W2 disk dtype float64 orig dtype float64 rebuild dtype float64 | exact after cast True | max abs diff 0.0 n differing 0
+b2 disk dtype float64 orig dtype float64 rebuild dtype float64 | exact after cast True | max abs diff 0.0 n differing 0
+W3 disk dtype float64 orig dtype float64 rebuild dtype float64 | exact after cast True | max abs diff 0.0 n differing 0
+b3 disk dtype float64 orig dtype float64 rebuild dtype float64 | exact after cast True | max abs diff 0.0 n differing 0
+disk vs FINAL (saved source): {'W0': False, 'b0': False}
+best_1 files ['b0.npy', 'W0.npy'] edited ['b0.npy', 'W0.npy']
+
+```

@@ -1,0 +1,19 @@
+OUTPUT of code run 56 of at most 150:
+```
+vx
+|u|<0.01  n=  6331: vel_target 0.0153 | smoothed 0.0147 | sdk 0.0146 | meas 0.0102
+|u|<0.14  n= 55969: vel_target 1.065u+0.0137 | smoothed 0.973u+0.0153 | sdk 0.972u+0.0153 | meas 0.950u+0.0138
+all       n= 90891: vel_target 1.059u+0.0115 | smoothed 0.968u+0.0147 | sdk 0.967u+0.0148 | meas 0.943u+0.0156
+vy
+|u|<0.01  n=  1929: vel_target -0.0085 | smoothed -0.0047 | sdk -0.0045 | meas 0.0353
+|u|<0.14  n= 18241: vel_target 1.171u-0.0050 | smoothed 1.016u-0.0023 | sdk 1.013u-0.0022 | meas 0.505u+0.0245
+all       n= 90891: vel_target 1.031u+0.0034 | smoothed 0.983u+0.0028 | sdk 0.982u+0.0028 | meas 0.955u+0.0016
+wz
+|u|<0.01  n=   705: vel_target 0.0216 | smoothed 0.0167 | sdk 0.0158 | meas 0.0160
+|u|<0.14  n= 20295: vel_target 1.095u+0.0177 | smoothed 1.014u+0.0125 | sdk 1.012u+0.0125 | meas 1.021u+0.0141
+all       n= 90891: vel_target 1.008u+0.0088 | smoothed 0.964u+0.0089 | sdk 0.964u+0.0090 | meas 0.969u+0.0099
+train vx |u|<0.01 n=6501 walk 0.0035 meas -0.0027  | |u|<0.29 walk 0.955u+0.0029  meas 0.979u+0.0020
+train vy |u|<0.01 n=1222 walk 0.0010 meas -0.0186  | |u|<0.29 walk 0.946u-0.0024  meas 0.902u-0.0241
+train wz |u|<0.01 n=1478 walk 0.0084 meas 0.0071  | |u|<0.29 walk 0.971u+0.0086  meas 0.915u+0.0104
+
+```

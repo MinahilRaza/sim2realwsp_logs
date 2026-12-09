@@ -1,0 +1,32 @@
+OUTPUT of code run 14 of at most 150:
+```
+5 wrapper_out.pose_target mean [0. 0. 0.] std [0. 0. 0.] min [-0. -0.  0.] max [-0. -0.  0.]
+5 wrapper_out.pose_smoothed mean [0. 0. 0.] std [0. 0. 0.] min [0. 0. 0.] max [0. 0. 0.]
+<cell-14>:4: RuntimeWarning: Mean of empty slice
+  a=arr(c,base,3); print(k, base, 'mean', np.nanmean(a,0).round(3), 'std', np.nanstd(a,0).round(3), 'min',np.nanmin(a,0).round(3),'max',np.nanmax(a,0).round(3))
+/opt/python/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1997: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+<cell-14>:4: RuntimeWarning: All-NaN slice encountered
+  a=arr(c,base,3); print(k, base, 'mean', np.nanmean(a,0).round(3), 'std', np.nanstd(a,0).round(3), 'min',np.nanmin(a,0).round(3),'max',np.nanmax(a,0).round(3))
+5 body_override mean [nan nan nan] std [nan nan nan] min [nan nan nan] max [nan nan nan]
+5 sdk_sent_pose mean [0. 0. 0.] std [0. 0. 0.] min [0. 0. 0.] max [0. 0. 0.]
+5 sdk_sent_height_offset 0.005 0.0
+5 base_height 0.52 0.003
+5 pitch mean 0.005 roll -0.0
+5 arm_locked 0.0 arm_hold 0.0
+15 wrapper_out.pose_target mean [0. 0. 0.] std [0. 0. 0.] min [-0. -0.  0.] max [-0. -0.  0.]
+15 wrapper_out.pose_smoothed mean [0. 0. 0.] std [0. 0. 0.] min [0. 0. 0.] max [0. 0. 0.]
+15 body_override mean [nan nan nan] std [nan nan nan] min [nan nan nan] max [nan nan nan]
+15 sdk_sent_pose mean [0. 0. 0.] std [0. 0. 0.] min [0. 0. 0.] max [0. 0. 0.]
+15 sdk_sent_height_offset 0.01 0.0
+15 base_height 0.523 0.003
+15 pitch mean 0.002 roll -0.0
+15 arm_locked 0.0 arm_hold 0.0
+train mid_out mean [ 0.151 -0.381  0.448 -3.073 -2.453  2.431  0.147  0.944 -0.649 -0.052
+  0.492  0.006]
+std [0.357 0.438 0.391 0.318 0.278 0.352 0.283 0.074 0.09  0.148 0.029 0.012]
+targ low out mean [ 9.600e-02 -1.700e-02  2.100e-02 -3.000e+00 -2.486e+00  2.821e+00
+  1.730e-01  9.510e-01 -6.740e-01 -5.400e-02  4.870e-01  2.000e-03]
+std [0.232 0.297 0.296 0.178 0.187 0.303 0.295 0.038 0.057 0.144 0.033 0.009]
+
+```

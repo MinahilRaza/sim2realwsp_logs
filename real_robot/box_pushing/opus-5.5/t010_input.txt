@@ -1,0 +1,17 @@
+OUTPUT of code run 9 of at most 150:
+```
+obs vs npz 4.7656249968497377e-07
+linvel obs-meas maxdiff [0.135 0.062 0.088] lag corr [np.float64(1.0), np.float64(0.997), np.float64(0.989), np.float64(0.981)]
+angvel [0.2   0.138 0.077]
+armq [0.004 0.004 0.008 0.004 0.002]
+armqd [0.136 0.147 0.281 0.128 0.08 ]
+last_action [0.0028 0.0108 0.0031 0.0033 0.0052 0.0187 0.0014 0.0056] [0. 0. 0. 0. 0. 0. 0. 0.]
+dt stats 0.0209 [0.0074 0.0203 0.039 ]
+sdk update fraction 0.2 sdk dt 0.115
+joint 0 |target-q| mean 0.032 lag(best) 13
+joint 1 |target-q| mean 0.176 lag(best) 13
+joint 2 |target-q| mean 0.098 lag(best) 12
+joint 3 |target-q| mean 0.044 lag(best) 11
+joint 4 |target-q| mean 0.041 lag(best) 17
+
+```

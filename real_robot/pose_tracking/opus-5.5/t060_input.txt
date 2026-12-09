@@ -1,0 +1,12 @@
+OUTPUT of code run 59 of at most 150:
+```
+kv=0.5: code-robot nominal osc/calm high 0.88/0.86 (low 0.42, mid 0.00); x1.4 high 1.23/1.20 low 0.58 mid 0.00 | ARX worst of 9: 0.84
+   kv=0.5 TRAIN approach: n=2776 commanded-tip shift along goal dir mean +1.15 cm (p10 -1.03, p90 +3.51); lateral mean 2.20 cm
+kv=0.4: code-robot nominal osc/calm high 0.72/0.69 (low 0.43, mid 0.00); x1.4 high 1.01/0.97 low 0.60 mid 0.00 | ARX worst of 9: 0.69
+   kv=0.4 TRAIN approach: n=2776 commanded-tip shift along goal dir mean +0.97 cm (p10 -1.51, p90 +3.53); lateral mean 2.47 cm
+kv=0.35: code-robot nominal osc/calm high 0.64/0.60 (low 0.43, mid 0.03); x1.4 high 0.90/0.85 low 0.60 mid 0.04 | ARX worst of 9: 0.63
+   kv=0.35 TRAIN approach: n=2776 commanded-tip shift along goal dir mean +0.88 cm (p10 -1.77, p90 +3.50); lateral mean 2.61 cm
+kv=0.3: code-robot nominal osc/calm high 0.56/0.52 (low 0.44, mid 0.04); x1.4 high 0.79/0.73 low 0.61 mid 0.06 | ARX worst of 9: 0.64
+   kv=0.3 TRAIN approach: n=2776 commanded-tip shift along goal dir mean +0.78 cm (p10 -2.09, p90 +3.51); lateral mean 2.75 cm
+
+```

@@ -1,0 +1,12 @@
+OUTPUT of code run 41 of at most 150:
+```
+saved edit B; edited tensors: ['W0']  files: ['W0.npy']
+changed columns: 60 all velocity columns: True
+A0.25      TARGET inits: succ 15/20 (g1-3: 15/15) final d 0.049 spd 0.00 | TRAIN inits: succ 48/50 final d 0.030 (90% 0.045) spd 0.00 max-spd>0.2: 0
+C0.5       TARGET inits: succ 15/20 (g1-3: 15/15) final d 0.049 spd 0.00 | TRAIN inits: succ 48/50 final d 0.033 (90% 0.045) spd 0.00 max-spd>0.2: 0
+time 122s
+A0.25 failures: ['tg0(g0)(d=0.069)', 'tg4(g0)(d=0.073)', 'tg8(g0)(d=0.068)', 'tg12(g0)(d=0.071)', 'tg16(g0)(d=0.075)', 'tr0(d=0.072)', 'tr38(d=0.235)']
+C0.5 failures: ['tg0(g0)(d=0.069)', 'tg4(g0)(d=0.073)', 'tg8(g0)(d=0.068)', 'tg12(g0)(d=0.071)', 'tg16(g0)(d=0.075)', 'tr0(d=0.072)', 'tr38(d=0.235)']
+recorded training success of tr38: False  final d recorded: 0.23746064
+
+```

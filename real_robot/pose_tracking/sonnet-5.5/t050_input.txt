@@ -1,0 +1,29 @@
+OUTPUT of code run 47 of at most 150:
+```
+depth counts: n(clearance<-0.03), n(<-0.05); success; success with clearance>-0.035 (counted contact-free)
+1.0 tr100/tg:  1, 1 succ  96 safe-succ  95 | tr100/trn:  1, 1 succ  95 safe-succ  94 | new200/tg:  3, 2 succ 164 safe-succ 162 | new200/trn:  2, 2 succ 155 safe-succ 153
+1.15 tr100/tg:  2, 1 succ  96 safe-succ  95 | tr100/trn:  2, 1 succ  96 safe-succ  94 | new200/tg:  3, 2 succ 168 safe-succ 166 | new200/trn:  2, 2 succ 163 safe-succ 161
+1.3 tr100/tg:  2, 1 succ  96 safe-succ  94 | tr100/trn:  3, 1 succ  96 safe-succ  93 | new200/tg:  3, 2 succ 176 safe-succ 174 | new200/trn:  3, 2 succ 167 safe-succ 165
+1.5 tr100/tg:  3, 0 succ  96 safe-succ  93 | tr100/trn:  3, 1 succ  97 safe-succ  94 | new200/tg:  3, 2 succ 179 safe-succ 177 | new200/trn:  3, 2 succ 175 safe-succ 173
+orig tr100/tg:  1, 1 succ   2 safe-succ   2 | tr100/trn:  1, 1 succ  93 safe-succ  92 | new200/tg:  2, 2 succ   9 safe-succ   9 | new200/trn:  2, 2 succ 151 safe-succ 149
+orig deep train rollouts [66] [-0.088]
+1.0 deep train rollouts [66] [-0.07]
+1.3 deep train rollouts [54 66 76] [-0.045 -0.05  -0.039]
+original   chain tg: succ [False, False, False, False, False, False, False, False] 
+      min clear 0.133 late d [0.102, 0.055, 0.054, 0.06, 0.122, 0.051, 0.041, 0.053]
+original   chain trn: succ [False, True, True, False, False, True, True, False] 
+      min clear 0.133 late d [0.071, 0.037, 0.045, 0.051, 0.071, 0.035, 0.045, 0.051]
+D          chain tg: succ [False, True, True, True, False, True, True, True] 
+      min clear 0.133 late d [0.068, 0.032, 0.042, 0.047, 0.068, 0.032, 0.042, 0.047]
+D          chain trn: succ [False, True, True, False, False, True, True, False] 
+      min clear 0.133 late d [0.073, 0.036, 0.045, 0.051, 0.073, 0.036, 0.045, 0.051]
+D+err1.3   chain tg: succ [False, True, True, True, False, True, True, True] 
+      min clear 0.133 late d [0.063, 0.027, 0.035, 0.04, 0.063, 0.027, 0.035, 0.04]
+D+err1.3   chain trn: succ [False, True, True, True, False, True, True, True] 
+      min clear 0.133 late d [0.067, 0.031, 0.038, 0.043, 0.067, 0.031, 0.038, 0.043]
+D+err1.5   chain tg: succ [False, True, True, True, False, True, True, True] 
+      min clear 0.133 late d [0.059, 0.025, 0.032, 0.036, 0.059, 0.025, 0.032, 0.036]
+D+err1.5   chain trn: succ [False, True, True, True, False, True, True, True] 
+      min clear 0.133 late d [0.064, 0.028, 0.035, 0.039, 0.064, 0.028, 0.035, 0.039]
+
+```

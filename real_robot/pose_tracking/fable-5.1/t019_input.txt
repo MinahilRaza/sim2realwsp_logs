@@ -1,0 +1,18 @@
+OUTPUT of code run 18 of at most 150:
+```
+TARGET first-order (dead time steps, tau) / second-order (d, wn, zeta):
+sh0: 1st d=0 tau=0.1 mse=2.59e-05 | 2nd d=0 wn=20 zeta=0.3 mse=1.96e-06
+sh1: 1st d=0 tau=0.2 mse=2.68e-05 | 2nd d=0 wn=10 zeta=0.3 mse=1.48e-06
+el0: 1st d=0 tau=0.1 mse=4.84e-05 | 2nd d=0 wn=20 zeta=0.3 mse=3.98e-06
+el1: 1st d=0 tau=0.25 mse=1.86e-04 | 2nd d=0 wn=20 zeta=0.3 mse=1.83e-05
+wr0: 1st d=0 tau=0.15 mse=1.31e-04 | 2nd d=0 wn=20 zeta=0.3 mse=1.28e-05
+wr1: 1st d=0 tau=0.12 mse=4.22e-04 | 2nd d=0 wn=25 zeta=0.3 mse=4.08e-05
+TRAINING:
+sh0: 1st d=0 tau=0.04 mse=2.30e-05 | 2nd d=0 wn=15 zeta=0.3 mse=1.80e-07
+sh1: 1st d=0 tau=0.08 mse=3.77e-05 | 2nd d=0 wn=10 zeta=0.3 mse=1.39e-07
+el0: 1st d=0 tau=0.05 mse=1.87e-05 | 2nd d=0 wn=10 zeta=0.3 mse=1.78e-07
+el1: 1st d=0 tau=0.03 mse=2.34e-06 | 2nd d=0 wn=20 zeta=0.3 mse=2.36e-07
+wr0: 1st d=0 tau=0.03 mse=1.63e-06 | 2nd d=0 wn=20 zeta=0.3 mse=1.85e-07
+wr1: 1st d=0 tau=0.03 mse=1.77e-06 | 2nd d=0 wn=20 zeta=0.3 mse=5.92e-07
+
+```

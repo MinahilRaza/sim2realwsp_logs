@@ -1,0 +1,13 @@
+OUTPUT of code run 24 of at most 150:
+```
+forearm pt in base frame (x,y) pct 10/50/90 train
+ [[ 0.606 -0.142]
+ [ 0.638  0.169]
+ [ 0.68   0.228]]
+target
+ [[ 0.622 -0.237]
+ [ 0.663  0.223]
+ [ 0.698  0.245]]
+matched (sh0,el0,el1,wr0) n=8500: target-train forearm pt dx,dy median [ 0.011 -0.001] sh1 diff -0.106
+
+```

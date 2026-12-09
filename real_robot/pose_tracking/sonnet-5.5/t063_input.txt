@@ -1,0 +1,14 @@
+OUTPUT of code run 60 of at most 150:
+```
+orig                   | tg newchain 12/150 safe 12 deep<-0.05 0 | trn newchain 122/150 safe 122 deep<-0.05 0 | far100 tg 0 gross 3 deep 1 safe-succ 0 | new200 tg 9 gross 2 deep 2 safe-succ 9 | lib safe-succ 2
+                         goal-wise late d: nominal [0.169 0.114 0.042 0.05 ] play.006 [0.102 0.061 0.043 0.053] play.012 [0.08  0.041 0.051 0.054]
+D                      | tg newchain 134/150 safe 134 deep<-0.05 0 | trn newchain 126/150 safe 126 deep<-0.05 0 | far100 tg 18 gross 0 deep 1 safe-succ 18 | new200 tg 164 gross 0 deep 2 safe-succ 162 | lib safe-succ 95
+                         goal-wise late d: nominal [0.068 0.033 0.041 0.048] play.006 [0.078 0.031 0.042 0.054] play.012 [0.085 0.031 0.04  0.06 ]
+F kx.02                | tg newchain 150/150 safe 150 deep<-0.05 0 | trn newchain 150/150 safe 150 deep<-0.05 0 | far100 tg 71 gross 0 deep 1 safe-succ 71 | new200 tg 194 gross 0 deep 2 safe-succ 192 | lib safe-succ 96
+                         goal-wise late d: nominal [0.041 0.013 0.018 0.028] play.006 [0.049 0.017 0.024 0.032] play.012 [0.054 0.022 0.023 0.037]
+F kx.03                | tg newchain 150/150 safe 150 deep<-0.05 0 | trn newchain 150/150 safe 150 deep<-0.05 0 | far100 tg 72 gross 0 deep 1 safe-succ 72 | new200 tg 194 gross 0 deep 2 safe-succ 192 | lib safe-succ 95
+                         goal-wise late d: nominal [0.038 0.013 0.018 0.029] play.006 [0.047 0.017 0.024 0.033] play.012 [0.051 0.022 0.023 0.038]
+F k.03 kx.02           | tg newchain 150/150 safe 150 deep<-0.05 0 | trn newchain 150/150 safe 150 deep<-0.05 0 | far100 tg 74 gross 0 deep 1 safe-succ 74 | new200 tg 194 gross 0 deep 2 safe-succ 192 | lib safe-succ 96
+                         goal-wise late d: nominal [0.039 0.016 0.016 0.017] play.006 [0.046 0.019 0.021 0.03 ] play.012 [0.051 0.025 0.019 0.035]
+
+```

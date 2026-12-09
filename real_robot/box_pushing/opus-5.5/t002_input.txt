@@ -1,0 +1,93 @@
+OUTPUT of code run 1 of at most 150:
+```
+# Column guide for /data (read this first)
+
+Every target rollout has three files in `/data/robot_logs/`, with the same name stem
+`<date>_<session>_<k>_goal_x<..>_y<..>_yaw<..>`:
+`push_debug_<stem>.csv` (the push policy: its input, output and the box / robot / goal state),
+`control_debug_<stem>.csv` (the command path below the push policy and the measured robot state) and
+`terminal_<stem>.log` (the controller's printed output: once per second a status line, operator inputs, warnings, and a
+summary at the end). Both CSV files have one row per control-loop step (about 49 per second) and the same rows: row i of
+one file and row i of the other belong to the same loop step (same `t`). The 16 `push_debug` files, sorted by name, are the
+16 rollouts of `target_rollouts.npz` in the same order. Goal, box and robot positions in the logs are in the motion-capture
+(world) frame: metres, yaw in radians; in the .npz files they are given in the box-start frame instead.
+
+## 1. POLICY INPUT AND OUTPUT (the only columns the push policy sees or produces) - push_debug
+
+| Column | Meaning |
+|---|---|
+| `obs[0..45]`, `push.policy.s.in.obs[0..45]` | **Policy input**: the 46-value observation of this step (= `obs` in `target_rollouts.npz`). |
+| `push.policy.s.out.actions[0..7]`, `raw[0..7]` | **Policy output**: the 8 network outputs of this step, unclipped (= `actions` in `target_rollouts.npz`). |
+
+## 2. ENVIRONMENT SIGNALS (for understanding the target environment; the push policy never sees them)
+
+push_debug:
+
+| Column | Meaning |
+|---|---|
+| `act_vel[0..2]` | Base velocity command from the action: 0.3 * clip(a[0:3], -1, 1) (vx, vy m/s, yaw rate rad/s), before the controller's velocity limit. |
+| `act_arm[0..5]` | Arm joint targets from the action (rad; sh0, sh1, el0, el1, wr0, wr1). |
+| `box_pos[0..2]`, `box_quat_xyzw[0..3]`, `box_yaw` | Box pose from motion capture. |
+| `robot_pos[0..2]`, `robot_quat_xyzw[0..3]`, `robot_yaw` | Robot body pose used for the observation. |
+| `odom_pos[0..2]`, `odom_yaw` | Robot body pose from the robot's odometry. |
+| `goal_x`, `goal_y`, `goal_yaw`, `goal_index` | Goal pose of the box (world frame) and goal counter of the session. |
+| `goal_dx`, `goal_dy`, `goal_dist`, `goal_dist_change`, `yaw_err`, `yaw_err_deg` | Goal minus box centre, its length (m), its change since the last step, and goal yaw minus box yaw. |
+| `box_step_xy[0..1]`, `box_disp_xy[0..1]`, `box_path_len` | Box movement in this step, since the start, and the summed path length. |
+| `robot_box_dist` | Horizontal distance robot body - box centre (m). |
+| `corner_err[0..3]`, `corner_max` | Horizontal errors of the 4 box corners against the goal pose, and their maximum (m). |
+| `hold_t`, `success` | Time the box has been at the goal (max corner error < 0.08 m) without interruption, and the success flag (hold_t >= 1 s; the policy is then switched off). |
+
+control_debug (the arm-control stage between the push policy and the robot):
+
+| Column | Meaning |
+|---|---|
+| `cmd_vel[0..2]` | Velocity command given to the arm-control stage: `act_vel` after the controller's velocity limit (it is also part of the arm-control network's input). |
+| `arm_target_abs[0..5]` | Arm joint targets given to the arm-control stage (rad). |
+| `low.policy.s.in.obs[0..131]`, `low.policy.s.out.action[0..11]` | Input and output of the arm-control network (the same network the training environment uses between the push policy and the robot). |
+| `wrapper_out.obs[..]`, `wrapper_out.raw[..]` | Copies of the arm-control network's input and output. |
+| `wrapper_out.vel_target[0..2]`, `wrapper_out.vel_smoothed[0..2]` | Base velocity the arm-control stage asks for, before and after smoothing. |
+| `wrapper_out.pose_target[0..2]`, `wrapper_out.pose_smoothed[0..2]`, `body_override[0..2]` | Body pose command (pitch, roll, height offset), before and after smoothing, and the override applied. |
+| `wrapper_out.arm_ref[0..6]`, `wrapper_out.arm_ref_vel[0..6]` | Arm joint reference (rad) and its velocity (rad/s). |
+| `sdk_sent_t`, `sdk_sent_vel[0..2]`, `sdk_sent_pose[0..2]`, `sdk_sent_height_offset`, `sdk_sent_arm[0..5]` | The last command sent to the robot: wall time, base velocity, body pose, body height offset and arm joint positions. A new value of `sdk_sent_t` marks a new command. On the robot, the legs are driven by the robot's own walking controller from these commands. |
+| `arm_locked`, `arm_hold` | Arm lock / hold flags of the controller (0 = the arm follows the policy). |
+
+Measured robot state (control_debug, read at the start of the step):
+
+| Column | Meaning |
+|---|---|
+| `lin_vel_b[0..2]`, `ang_vel_b[0..2]` | Body linear (m/s) and angular (rad/s) velocity in the body frame. |
+| `quat_wxyz[0..3]` | Body orientation. |
+| `arm_q[0..6]`, `arm_qd[0..6]` | Arm joint positions (rad) and velocities (rad/s): sh0, sh1, el0, el1, wr0, wr1, gripper f1x. |
+| `base_height` | Body height (m). |
+
+Timing and bookkeeping (both files): `t` (wall time when the row was written, s), `step` (loop counter),
+`push.policy.s.calls`, `low.policy.s.calls` (number of network calls so far).
+
+Not logged on the robot: contact forces (the near_box phase in the .npz files is computed from the observation, the same
+way for both environments).
+
+## 3. TRAINING ROLLOUTS: environment signals on the training side (`/data/train_rollouts.npz`, per step, NaN after the end)
+
+| Array | Closest robot column | Meaning |
+|---|---|---|
+| `obs`, `actions` | `obs`, `raw` | Policy input and output. |
+| `box_pose`, `robot_pose` | `box_pos`/`box_yaw`, `robot_pos`/`robot_yaw` | Box and robot body pose (x, y m, yaw rad) in the box-start frame. |
+| `corner_error` | `corner_err` | The 4 corner errors (m). |
+| `forearm_force` | (none) | Contact force on the forearm (el0 / el1 links), N. |
+| `vel_command` | `cmd_vel` | Base velocity command from the push policy (0.3 * clipped action). |
+| `mid_out` | `low.policy.s.out.action` | Output of the arm-control network (12 values). |
+| `walk_cmd_vel` | `sdk_sent_vel` | Base velocity command given to the walking controller (a learned walking network in training). |
+| `arm_target_rel` | `arm_target_abs` | Arm joint targets given to the arm-control stage, relative to the stow pose (rad). |
+| `arm_q`, `arm_qd` | `arm_q`, `arm_qd` | Arm joint positions and velocities (7 joints). |
+| `base_lin_vel_b`, `base_ang_vel_b` | `lin_vel_b`, `ang_vel_b` | Body velocities in the body frame. |
+
+Per rollout (both files): `box_mass` (kg) and `box_com_height` (centre-of-mass height as a fraction of the box height) of
+the training box; NaN for the target rollouts (not known exactly on the robot).
+
+`obs` and `actions` are recorded before the step; the other arrays at the end of the same step (after 0.02 s).
+
+['COLUMNS.md', 'robot_logs', 'target_rollouts.npz', 'policy.npz', 'rollout_labels.csv', 'edit_rules.json', 'train_rollouts.npz']
+['control_debug_20261202_174859_01_goal_x+0.502_y-0.252_yaw+48.1.csv', 'control_debug_20261202_174859_02_goal_x+0.848_y-0.074_yaw+169.1.csv', 'control_debug_20261202_174859_03_goal_x+0.438_y-0.115_yaw-101.7.csv', 'control_debug_20261202_174859_04_goal_x-0.504_y+0.097_yaw+20.8.csv', 'control_debug_20261202_181051_01_goal_x-0.025_y-0.130_yaw+25.3.csv', 'control_debug_20261202_181051_02_goal_x+0.139_y+0.185_yaw+59.3.csv', 'control_debug_20261202_181051_03_goal_x+0.463_y+0.799_yaw-143.8.csv', 'control_debug_20261202_181051_04_goal_x+0.291_y+1.273_yaw-54.7.csv', 'control_debug_20261202_181051_05_goal_x+0.632_y+0.603_yaw+15.4.csv', 'control_debug_20261202_181051_06_goal_x+0.691_y+0.839_yaw+161.6.csv', 'control_debug_20261202_183202_01_goal_x+0.300_y+0.553_yaw+9.6.csv', 'control_debug_20261202_183202_02_goal_x-0.038_y+0.931_yaw-148.3.csv', 'control_debug_20261202_184104_01_goal_x-0.048_y+0.089_yaw+119.4.csv', 'control_debug_20261202_184104_02_goal_x-0.012_y+0.104_yaw-87.7.csv', 'control_debug_20261202_184104_03_goal_x+0.141_y-0.055_yaw+0.3.csv', 'control_debug_20261202_184104_04_goal_x+0.095_y+0.179_yaw+12.3.csv', 'push_debug_20261202_174859_01_goal_x+0.502_y-0.252_yaw+48.1.csv', 'push_debug_20261202_174859_02_goal_x+0.848_y-0.074_yaw+169.1.csv', 'push_debug_20261202_174859_03_goal_x+0.438_y-0.115_yaw-101.7.csv', 'push_debug_20261202_174859_04_goal_x-0.504_y+0.097_yaw+20.8.csv', 'push_debug_20261202_181051_01_goal_x-0.025_y-0.130_yaw+25.3.csv', 'push_debug_20261202_181051_02_goal_x+0.139_y+0.185_yaw+59.3.csv', 'push_debug_20261202_181051_03_goal_x+0.463_y+0.799_yaw-143.8.csv', 'push_debug_20261202_181051_04_goal_x+0.291_y+1.273_yaw-54.7.csv', 'push_debug_20261202_181051_05_goal_x+0.632_y+0.603_yaw+15.4.csv', 'push_debug_20261202_181051_06_goal_x+0.691_y+0.839_yaw+161.6.csv', 'push_debug_20261202_183202_01_goal_x+0.300_y+0.553_yaw+9.6.csv', 'push_debug_20261202_183202_02_goal_x-0.038_y+0.931_yaw-148.3.csv', 'push_debug_20261202_184104_01_goal_x-0.048_y+0.089_yaw+119.4.csv', 'push_debug_20261202_184104_02_goal_x-0.012_y+0.104_yaw-87.7.csv', 'push_debug_20261202_184104_03_goal_x+0.141_y-0.055_yaw+0.3.csv', 'push_debug_20261202_184104_04_goal_x+0.095_y+0.179_yaw+12.3.csv', 'terminal_20261202_174859_01_goal_x+0.502_y-0.252_yaw+48.1.log', 'terminal_20261202_174859_02_goal_x+0.848_y-0.074_yaw+169.1.log', 'terminal_20261202_174859_03_goal_x+0.438_y-0.115_yaw-101.7.log', 'terminal_20261202_174859_04_goal_x-0.504_y+0.097_yaw+20.8.log', 'terminal_20261202_181051_01_goal_x-0.025_y-0.130_yaw+25.3.log', 'terminal_20261202_181051_02_goal_x+0.139_y+0.185_yaw+59.3.log', 'terminal_20261202_181051_03_goal_x+0.463_y+0.799_yaw-143.8.log', 'terminal_20261202_181051_04_goal_x+0.291_y+1.273_yaw-54.7.log', 'terminal_20261202_181051_05_goal_x+0.632_y+0.603_yaw+15.4.log', 'terminal_20261202_181051_06_goal_x+0.691_y+0.839_yaw+161.6.log', 'terminal_20261202_183202_01_goal_x+0.300_y+0.553_yaw+9.6.log', 'terminal_20261202_183202_02_goal_x-0.038_y+0.931_yaw-148.3.log', 'terminal_20261202_184104_01_goal_x-0.048_y+0.089_yaw+119.4.log', 'terminal_20261202_184104_02_goal_x-0.012_y+0.104_yaw-87.7.log', 'terminal_20261202_184104_03_goal_x+0.141_y-0.055_yaw+0.3.log', 'terminal_20261202_184104_04_goal_x+0.095_y+0.179_yaw+12.3.log']
+False
+
+```

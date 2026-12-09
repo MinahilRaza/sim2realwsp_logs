@@ -1,0 +1,18 @@
+OUTPUT of code run 50 of at most 150:
+```
+commanded height pct [0.35  0.35  0.355 0.432 0.52 ] pitch a pct [-0.29  1.    1.  ]
+correlation with err x,y,z (goal - tip):
+  a_pitch        [ 0.31  0.07 -0.78]
+  a_roll         [ 0.53 -0.82 -0.21]
+  drop(0.52-h)   [-0.13  0.44 -0.54]
+  goal x         [ 0.71 -0.03 -0.6 ]
+  goal y         [-0.32  0.82 -0.02]
+  goal z         [ 0.31 -0.02  0.13]
+  reach          [ 0.32  0.1  -0.37]
+recorded train: corr err_z with drop -0.7 with pitch -0.92 with reach 0.03
+drop -1-0.01: n=15 mean err z +0.007 err x +0.000
+drop 0.01-0.08: n=28 mean err z -0.014 err x +0.009
+drop 0.08-0.14: n=35 mean err z -0.030 err x +0.015
+drop 0.14-0.18: n=122 mean err z -0.026 err x +0.003
+
+```

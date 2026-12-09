@@ -1,0 +1,8 @@
+OUTPUT of code run 50 of at most 150:
+```
+signed dist forearm point -> box footprint (m): train contact(F>5) pct 10/50/90 [0.074 0.103 0.14 ]  n 38176
+                                                target moving&near pct 10/50/90 [-0.004  0.06   0.108]  n 9520
+train near&F>5 [0.071 0.099 0.112]
+forearm z in box frame: train contact [0.084 0.104 0.121]  target [0.068 0.101 0.134]
+
+```

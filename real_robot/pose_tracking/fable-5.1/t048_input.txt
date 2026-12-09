@@ -1,0 +1,9 @@
+OUTPUT of code run 47 of at most 150:
+```
+B        reach<0.05 in 90% of cases, median first-near step 77, median max dist after first near 0.049, mean|Δa| 0.0012
+B+e1.5   reach<0.05 in 91% of cases, median first-near step 64, median max dist after first near 0.049, mean|Δa| 0.0015
+B+e1.3   reach<0.05 in 90% of cases, median first-near step 68, median max dist after first near 0.049, mean|Δa| 0.0013
+edited: ['W0']  max|W0 - orig| = 0.4081745552830398  changed cols: 78
+680
+
+```

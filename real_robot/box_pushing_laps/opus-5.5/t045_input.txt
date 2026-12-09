@@ -1,0 +1,9 @@
+OUTPUT of code run 44 of at most 150:
+```
+    sign_agree_now  sign_agree_pred  mad_now  mad_pred  ee_err_now  ee_err_pred
+H                                                                              
+5           0.9755           0.9765   0.0490    0.0479      0.0247       0.0239
+10          0.9584           0.9600   0.0820    0.0797      0.0361       0.0356
+16          0.9402           0.9423   0.1148    0.1107      0.0466       0.0476
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of code run 45 of at most 150:
+```
+train p1/p50/p99 [[-0.275 -0.382 -0.379]
+ [ 0.08  -0.27   0.257]
+ [ 0.344  0.325  0.533]]
+target p1/p50/p99 [[-0.2   -0.251 -0.242]
+ [ 0.048 -0.016  0.   ]
+ [ 0.254  0.234  0.276]]
+2x target p1/p99 [[-0.4   -0.501 -0.484]
+ [ 0.507  0.469  0.551]]
+frac of 2x target outside train p0.5-p99.5 [0.137 0.18  0.027]
+effect of velocity-perception doubling on target: mean|da| [0.017 0.003 0.008 0.019 0.    0.007 0.022 0.002]  sign flips vy,wz [0.007 0.005]
+
+```

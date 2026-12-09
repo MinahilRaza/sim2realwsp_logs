@@ -1,0 +1,12 @@
+OUTPUT of code run 28 of at most 150:
+```
+{'sim_delay': 2, 'sim_tau': 0.02} agree 8/25, mean final speed 0.16, median final dist 0.032
+{'sim_delay': 0, 'sim_tau': 0.02} agree 25/25, mean final speed 0.01, median final dist 0.033
+{'sim_delay': 2, 'sim_tau': 0.0} agree 8/25, mean final speed 0.16, median final dist 0.032
+{'sim_delay': 2, 'sim_tau': 0.04} agree 13/25, mean final speed 0.11, median final dist 0.034
+{'sim_delay': 2, 'sim_tau': 0.02, 'vel_gain': 1.0} agree 5/25, mean final speed 0.20, median final dist 0.033
+{'sim_delay': 1, 'sim_tau': 0.02} agree 10/25, mean final speed 0.13, median final dist 0.033
+{'sim_delay': 2, 'sim_tau': 0.02, 'hold_gate': False} agree 6/25, mean final speed 0.18, median final dist 0.032
+recorded training: mean final speed 0.03, median final dist 0.033
+
+```

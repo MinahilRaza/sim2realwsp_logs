@@ -1,0 +1,13 @@
+OUTPUT of code run 52 of at most 150:
+```
+D+err1.3                   new200 succ 172 med 0.032 p75 0.041 far med 0.059 z -0.022 | lib succ 93/96 p90 0.038 max 0.040 | 4 goals [0.065 0.03  0.036 0.042]
++ vgoal z -0.015           new200 succ 188 med 0.020 p75 0.030 far med 0.050 z -0.007 | lib succ 93/96 p90 0.047 max 0.049 | 4 goals [0.055 0.013 0.022 0.02 ]
++ vgoal z -0.03            new200 succ 192 med 0.022 p75 0.029 far med 0.045 z +0.006 | lib succ 75/96 p90 0.058 max 0.060 | 4 goals [0.048 0.014 0.015 0.006]
++ bodycomp g=0.05          new200 succ 175 med 0.023 p75 0.034 far med 0.057 z -0.012 | lib succ 92/96 p90 0.037 max 0.040 | 4 goals [0.063 0.014 0.024 0.029]
++ bodycomp g=0.1           new200 succ 178 med 0.024 p75 0.033 far med 0.058 z -0.002 | lib succ 91/96 p90 0.037 max 0.051 | 4 goals [0.062 0.019 0.015 0.011]
++ bodycomp g=0.2           new200 succ 128 med 0.040 p75 0.055 far med 0.063 z +0.021 | lib succ 73/96 p90 0.062 max 0.067 | 4 goals [0.065 0.054 0.029 0.016]
+D+err1.5                   new200 succ 176 med 0.029 p75 0.038 far med 0.055 z -0.020 | lib succ 95/96 p90 0.035 max 0.036 | 4 goals [0.061 0.027 0.033 0.038]
+D+err1.5 vgoal z -0.02     new200 succ 193 med 0.019 p75 0.026 far med 0.045 z -0.002 | lib succ 92/96 p90 0.048 max 0.049 | 4 goals [0.049 0.01  0.018 0.011]
+D+err1.5 bodycomp 0.1      new200 succ 184 med 0.023 p75 0.032 far med 0.055 z +0.001 | lib succ 92/96 p90 0.034 max 0.040 | 4 goals [0.058 0.021 0.013 0.006]
+
+```

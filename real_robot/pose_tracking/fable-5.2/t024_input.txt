@@ -1,0 +1,9 @@
+OUTPUT of code run 23 of at most 150:
+```
+rollout 1: max |ref_q model - log| 7.49e-04   max |predict(0.2) - sent| 7.16e-04  (n sends 81)
+rollout 6: max |ref_q model - log| 5.17e-14   max |predict(0.2) - sent| 1.19e-07  (n sends 83)
+rollout 15: max |ref_q model - log| 9.33e-15   max |predict(0.2) - sent| 1.19e-07  (n sends 36)
+send time minus loop_t (ms): median 8.1  p10 7.8 p90 9.2
+step duration (ms) by position after a send step: median [28.6, 20.1, 20.1, 19.9, 20.1]  mean [29.4, 20.0, 20.0, 20.0, 20.1]
+
+```

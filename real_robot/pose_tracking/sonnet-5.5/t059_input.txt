@@ -1,0 +1,15 @@
+OUTPUT of code run 56 of at most 150:
+```
+library96  n= 95 mean e [-0.002   0.0104 -0.0022] median [-0.0007  0.0118 -0.0013] std [0.0113 0.0143 0.0183]
+new200     n=200 mean e [ 0.0054  0.0067 -0.0222] median [ 0.0045  0.0071 -0.025 ] std [0.0133 0.0185 0.0143]
+new150     n=150 mean e [ 0.0026  0.0067 -0.0217] median [ 0.0026  0.0076 -0.0234] std [0.0094 0.0146 0.0137]
+far100     n=100 mean e [ 0.0158  0.0097 -0.0373] median [ 0.0162  0.0092 -0.0387] std [0.0174 0.0362 0.0103]
+ALL mean [ 0.0053  0.0079 -0.0213] median [ 0.0043  0.0085 -0.0249]
+ reach 0-0.6 n=167 median e [ 0.0035  0.0085 -0.0154]
+ reach 0.6-0.8 n=172 median e [ 0.0017  0.0073 -0.0213]
+ reach 0.8-0.9 n=75 median e [ 0.0009  0.0095 -0.0276]
+ reach 0.9-1.2 n=131 median e [ 0.0164  0.0127 -0.0374]
+recorded training data (library goals, original policy) median e [ 0.0013  0.0141 -0.0055]
+recorded target late mean e (4 goals, 20 rollouts) [ 0.018   0.0062 -0.0418]
+
+```

@@ -1,0 +1,17 @@
+OUTPUT of code run 51 of at most 150:
+```
+new goals: commanded-body tip displacement mean [ 0.022  0.001 -0.286] std [0.042 0.058 0.116]
+  err_x vs disp_x: corr 0.67 ratio(through origin) 0.220
+  err_y vs disp_y: corr 0.85 ratio(through origin) 0.274
+  err_z vs disp_z: corr 0.75 ratio(through origin) 0.079
+  recorded err_x vs disp_x: corr 0.23 ratio 0.071
+  recorded err_y vs disp_y: corr 0.56 ratio 0.216
+  recorded err_z vs disp_z: corr 0.83 ratio 0.079
+read pitch command -0.2: mean change in err (goal-tip) [ 0.0019 -0.0013  0.0035]  med|err| 0.027 (base 0.031)
+read pitch command +0.2: mean change in err (goal-tip) [-0.0035  0.0011 -0.0016]  med|err| 0.034 (base 0.031)
+read roll command -0.2: mean change in err (goal-tip) [-0.0002  0.0017  0.009 ]  med|err| 0.024 (base 0.031)
+read roll command +0.2: mean change in err (goal-tip) [ 0.0002 -0.0012 -0.0104]  med|err| 0.042 (base 0.031)
+read height command -0.2: mean change in err (goal-tip) [ 0.0005 -0.0044  0.0057]  med|err| 0.022 (base 0.031)
+read height command +0.2: mean change in err (goal-tip) [-0.001   0.0028 -0.0081]  med|err| 0.042 (base 0.031)
+
+```
